@@ -793,6 +793,9 @@
     transition: all 0.15s;
   }
   .btn-load-bc3:hover { border-color: var(--green); background: #0a1f12; }
+  /* Enlace a la página de licitaciones (mismo botón, en naranja) */
+  .btn-licitaciones { color: var(--orange); text-decoration: none; }
+  .btn-licitaciones:hover { border-color: var(--orange); background: #2a1606; }
 
   /* LOADING */
   #loading {
@@ -909,6 +912,7 @@
 
   @media (max-width: 600px) {
     header { flex-wrap: wrap; height: auto; padding: 10px 16px; row-gap: 6px; }
+    header > div { flex-wrap: wrap; row-gap: 6px; }
     header h1 { font-size: 20px; }
     .pres-meta { grid-template-columns: 1fr; }
   }
@@ -961,6 +965,8 @@
 <header>
   <h1>⚡ PRESUPUESTADOR</h1>
   <div style="display:flex;align-items:center;gap:12px">
+    <a href="../index.html" class="btn-load-bc3" title="Volver a la página principal de ObraTudela">← Inicio</a>
+    <a href="licitaciones.html" class="btn-load-bc3 btn-licitaciones" title="Licitaciones públicas de obra con su presupuesto en BC3">🏛️ Licitaciones públicas</a>
     <button type="button" class="btn-load-bc3" onclick="document.getElementById('bc3-db-input').click()" title="Cargar otra base de precios FIEBDC-3 (.bc3)">📂 Cargar BC3</button>
     <input type="file" id="bc3-db-input" accept=".bc3,.BC3" style="display:none" onchange="loadBC3AsDatabase(event)" />
     <span id="db-info">BASE DE PRECIOS · CARGANDO...</span>

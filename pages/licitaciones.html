@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-T26SL49M');</script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Licitaciones públicas de obra — presupuestos en BC3 | ObraTudela</title>
+  <meta name="description" content="Licitaciones públicas de obra con su presupuesto descargable en BC3, CSV y JSON: organismo, expediente, número de partidas e importe. Recopiladas de la Plataforma de Contratación del Sector Público.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.obratudela.com/pages/licitaciones.html">
+  <link rel="icon" href="../img/logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="../css/licitaciones.css">
+
+  <!-- App instalable (PWA) -->
+  <link rel="manifest" href="../manifest.json">
+  <meta name="theme-color" content="#ff6b00">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ObraTudela">
+  <script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('../sw.js').catch(() => {}); }); }</script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T26SL49M"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+<nav class="barra">
+  <a href="../index.html" class="barra-logo">
+    <img src="../img/logo.jpg" alt="ObraTudela">
+    <span>ObraTudela</span>
+  </a>
+  <span class="barra-enlaces">
+    <a href="gestor-presupuestos.html" class="barra-volver">Gestor de presupuestos</a>
+    <a href="../index.html" class="barra-volver barra-inicio">← Volver al inicio</a>
+  </span>
+</nav>
+
+<main class="lic">
+  <header class="lic-cabecera">
+    <h1>Licitaciones públicas</h1>
+    <p class="lic-intro">
+      Obras que han salido a concurso con su presupuesto completo. Descarga el BC3 y ábrelo en el
+      <a href="gestor-presupuestos.html">gestor de presupuestos</a> con «Cargar BC3», o la hoja CSV para Excel.
+    </p>
+    <p class="lic-resumen" id="resumen" aria-live="polite">Cargando licitaciones…</p>
+    <p class="lic-acciones">
+      <a class="boton boton-principal" href="https://contrataciondelestado.es/wps/portal/plataforma/buscadores/busqueda" target="_blank" rel="noopener">Buscar más en la Plataforma de Contratación</a>
+      <a class="boton" href="../licitaciones/indice.json" download>Descargar el índice (JSON)</a>
+    </p>
+  </header>
+
+  <section class="lic-filtros" aria-label="Filtrar licitaciones">
+    <label class="campo campo-buscar">
+      <span>Buscar</span>
+      <input type="search" id="buscar" placeholder="Obra, ayuntamiento, expediente…" autocomplete="off">
+    </label>
+    <label class="campo">
+      <span>Ordenar por</span>
+      <select id="orden">
+        <option value="importe-desc">Importe, de mayor a menor</option>
+        <option value="importe-asc">Importe, de menor a mayor</option>
+        <option value="partidas-desc">Más partidas</option>
+        <option value="titulo">Nombre de la obra</option>
+      </select>
+    </label>
+    <label class="campo-check">
+      <input type="checkbox" id="solo-cerca">
+      <span>Solo Valladolid y Castilla y León</span>
+    </label>
+  </section>
+
+  <ol class="lic-lista" id="lista"></ol>
+
+  <p class="lic-vacio" id="vacio" hidden>
+    Ninguna licitación coincide con la búsqueda. Prueba con otra palabra o quita el filtro de Valladolid.
+  </p>
+
+  <p class="lic-nota">
+    Los importes son la suma del presupuesto que viene en el BC3 de cada licitación (sin IVA). El importe
+    oficial de licitación y los plazos están en el documento oficial de cada expediente, en la ficha de la obra.
+  </p>
+</main>
+
+<footer class="pie">
+  <span>© Excavaciones y Servicios Arturo S.L. — Tudela de Duero (Valladolid)</span>
+  <span class="pie-enlaces">
+    <a href="../index.html">Inicio</a>
+    <a href="gestor-presupuestos.html">Gestor de presupuestos</a>
+    <a href="aviso-legal.html">Aviso legal</a>
+  </span>
+</footer>
+
+<script src="../js/licitaciones.js"></script>
+</body>
+</html>
