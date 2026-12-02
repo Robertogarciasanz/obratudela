@@ -95,6 +95,25 @@
     color: var(--orange); white-space: nowrap;
   }
 
+  /* ENLACE A MQDUERO */
+  .mqduero {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    margin: -16px 0 32px; padding: 16px 20px;
+    background: var(--surface); border: 1px solid var(--border);
+    border-left: 3px solid var(--orange); border-radius: 6px;
+    color: var(--muted); font-size: 0.9rem; line-height: 1.5; text-decoration: none;
+  }
+  .mqduero strong { display: block; color: var(--text); }
+  .mqduero-ir {
+    flex-shrink: 0; padding: 8px 14px; border-radius: 4px;
+    background: var(--orange); color: #000; font-weight: 600; font-size: 0.85rem;
+  }
+  .mqduero:hover { border-color: var(--orange); }
+  .mqduero:hover .mqduero-ir { background: var(--orange2); }
+  @media (max-width: 600px) {
+    .mqduero { flex-direction: column; align-items: flex-start; }
+  }
+
   /* AVISO */
   .aviso {
     margin-top: 40px; padding: 16px 20px;
