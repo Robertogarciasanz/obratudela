@@ -92,18 +92,23 @@ export function generarHTMLExportacion() {
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Presupuesto - EXCAVACIONES Y SERVICIOS ARTURO S.L.</title>
+  <title>Presupuesto</title>
   <style>
     @page { margin: 2cm; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: Arial, sans-serif; padding: 20px; line-height: 1.6; color: #333; }
     .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid #ff6b00; padding-bottom: 20px; margin-bottom: 30px; }
     .logo { display: flex; align-items: center; gap: 15px; }
-    .logo img { height: 80px; border-radius: 8px; }
-    .logo-text h1 { color: #ff6b00; font-size: 24px; margin-bottom: 5px; }
-    .logo-text p { font-size: 12px; color: #666; }
+    .logo-text h1 { color: #ff6b00; font-size: 24px; margin-bottom: 5px; min-height: 1.2em; }
+    .logo-text p { font-size: 12px; color: #666; min-height: 1em; }
     .company-info { text-align: right; font-size: 13px; line-height: 1.8; }
     .company-info strong { color: #ff6b00; }
+    .campo { outline: 1px dashed #ccc; outline-offset: 2px; min-width: 120px; display: inline-block; }
+    .campo:focus, .logo-text h1:focus, .logo-text p:focus { outline: 1px dashed #ff6b00; }
+    .campo:empty::before, .logo-text h1:empty::before, .logo-text p:empty::before { content: attr(data-placeholder); color: #aaa; font-weight: normal; }
+    .barra { background: #fff3e6; border: 1px solid #ff6b00; border-radius: 6px; padding: 10px 14px; margin-bottom: 20px; font-size: 13px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .barra button { background: #ff6b00; color: #fff; border: 0; border-radius: 4px; padding: 8px 16px; font-weight: 600; cursor: pointer; }
+    @media print { .campo:empty::before, .logo-text h1:empty::before, .logo-text p:empty::before { content: none; } }
     .presupuesto-info { background: #f5f5f5; padding: 15px; border-radius: 8px; margin-bottom: 30px; }
     .presupuesto-info h2 { color: #ff6b00; font-size: 18px; margin-bottom: 10px; }
     table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
@@ -123,18 +128,22 @@ export function generarHTMLExportacion() {
   </style>
 </head>
 <body>
+  <div class="no-print barra">
+    <span>Escribe los datos de tu empresa en los recuadros (son editables) y pulsa Imprimir.</span>
+    <button type="button" onclick="window.print()">Imprimir / Guardar PDF</button>
+  </div>
   <div class="header">
     <div class="logo">
-      <img src="../img/logo.jpg" alt="Logo ObraTudela">
       <div class="logo-text">
-        <h1>EXCAVACIONES Y SERVICIOS ARTURO S.L.</h1>
-        <p>Movimiento de tierras y construcción</p>
+        <h1 contenteditable="true" data-placeholder="Nombre de tu empresa"></h1>
+        <p contenteditable="true" data-placeholder="Actividad (opcional)"></p>
       </div>
     </div>
     <div class="company-info">
-      <strong>NIF:</strong> B47489612<br>
-      <strong>Email:</strong> excavacionesart@gmail.com<br>
-      <strong>Teléfono:</strong> 607 444 903
+      <div><strong>NIF:</strong> <span class="campo" contenteditable="true" data-placeholder="NIF"></span></div>
+      <div><strong>Dirección:</strong> <span class="campo" contenteditable="true" data-placeholder="Dirección"></span></div>
+      <div><strong>Email:</strong> <span class="campo" contenteditable="true" data-placeholder="Email"></span></div>
+      <div><strong>Teléfono:</strong> <span class="campo" contenteditable="true" data-placeholder="Teléfono"></span></div>
     </div>
   </div>
   <div class="presupuesto-info">
@@ -201,9 +210,5 @@ export function exportarPresupuesto() {
 
   ventanaImpresion.document.write(htmlContent);
   ventanaImpresion.document.close();
-
-  // Activar impresión después de cargar
-  setTimeout(() => {
-    ventanaImpresion.print();
-  }, 500);
+  // Sin impresión automática: el usuario rellena los datos de su empresa y pulsa Imprimir
 }

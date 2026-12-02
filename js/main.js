@@ -12,7 +12,7 @@ import {
   actualizarCantidad,
   eliminarPartida,
   exportarPresupuesto
-} from './presupuesto.js?v=2.1';
+} from './presupuesto.js?v=2.2';
 import {
   addMessage,
   renderPresupuesto,

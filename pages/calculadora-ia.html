@@ -31,30 +31,30 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js" integrity="sha512-g2TeAWw5GPnX7z0Kn8nFbYfeHcvAu/tx6d6mrLe/90mkCxO+RcptyYpksUz35EO337F83bZwcmUyHiHamspkfg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
   <script src="https://unpkg.com/fuse.js@6.6.2/dist/fuse.min.js"></script>
   <link rel="stylesheet" href="../css/cookie-consent.css">
-  <link rel="preload" href="../fonts/ibm-plex-sans-300-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../fonts/ibm-plex-sans-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/open-sans-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../fonts/open-sans-600-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
     @font-face {
       font-family: 'Open Sans';
       font-style: normal;
       font-weight: 300;
       font-display: swap;
-      src: url('../fonts/ibm-plex-sans-300-latin.woff2') format('woff2');
+      src: url('../fonts/open-sans-300-latin.woff2') format('woff2');
     }
     @font-face {
       font-family: 'Open Sans';
       font-style: normal;
       font-weight: 400;
       font-display: swap;
-      src: url('../fonts/ibm-plex-sans-400-latin.woff2') format('woff2');
+      src: url('../fonts/open-sans-400-latin.woff2') format('woff2');
     }
     @font-face {
       font-family: 'Open Sans';
       font-style: normal;
       font-weight: 600;
       font-display: swap;
-      src: url('../fonts/ibm-plex-sans-600-latin.woff2') format('woff2');
+      src: url('../fonts/open-sans-600-latin.woff2') format('woff2');
     }
 
     :root {
@@ -134,7 +134,8 @@
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 24px;
-      height: calc(100vh - 100px);
+      height: calc(100vh - 80px);
+      min-height: 560px;
     }
 
     .panel {
@@ -352,6 +353,11 @@
       width: 100%;
       margin-top: 12px;
       background: var(--green);
+      color: #fff;
+    }
+
+    .btn-export:hover:not(:disabled) {
+      background: #17633a;
     }
 
     .loading {
@@ -436,6 +442,7 @@
       .container {
         grid-template-columns: 1fr;
         height: auto;
+        min-height: 0;
         gap: 16px;
         padding: 20px 16px;
       }
@@ -474,15 +481,6 @@
       #userInput {
         font-size: 16px; /* Evita zoom en iOS */
         min-height: 60px;
-      }
-
-      .ejemplos {
-        gap: 6px;
-      }
-
-      .ejemplo-btn {
-        padding: 8px 12px;
-        font-size: 0.8rem;
       }
 
       .partida {
@@ -549,7 +547,7 @@
           aria-label="Describe el trabajo que necesitas"
           rows="2"
         ></textarea>
-        <button class="btn" id="sendBtn" onclick="sendMessage()">Enviar</button>
+        <button class="btn" id="sendBtn">Enviar</button>
       </div>
     </div>
 
