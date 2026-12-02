@@ -26,6 +26,11 @@ jobs:
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
 
+      # Los scripts (generador y buscador de licitaciones, precios...) se ejecutan
+      # en el ordenador de la oficina: se guardan en el repositorio pero no van a la web
+      - name: Quitar lo que no es de la web
+        run: rm -rf scripts
+
       - name: Subir archivos
         uses: actions/upload-pages-artifact@v3
         with:
