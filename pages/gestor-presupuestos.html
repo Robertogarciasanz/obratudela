@@ -794,6 +794,7 @@
   }
   .btn-load-bc3:hover { border-color: var(--green); background: #0a1f12; }
   /* Enlace a la página de licitaciones (mismo botón, en naranja) */
+  a.btn-load-bc3 { text-decoration: none; color: var(--text); }
   .btn-licitaciones { color: var(--orange); text-decoration: none; }
   .btn-licitaciones:hover { border-color: var(--orange); background: #2a1606; }
 
@@ -1132,6 +1133,23 @@ let CAT_GROUPS = [
 ];
 
 async function init() {
+  // Si se viene de «Ver en presupuestos» (?licitacion=...), se carga solo esa
+  // licitación y no se prepara la base general de precios.
+  const vieneDeLicitacion = new URLSearchParams(location.search).has('licitacion');
+  if (vieneDeLicitacion) {
+    document.getElementById('load-status').textContent = 'Cargando la licitación...';
+    if (await cargarLicitacionDesdeURL()) {
+      document.getElementById('loading').style.display = 'none';
+      prepararPantalla();
+      return;
+    }
+    // Si la licitación no se ha podido abrir, se sigue con la base general
+  }
+  await cargarBaseGeneral();
+  prepararPantalla();
+}
+
+async function cargarBaseGeneral() {
   document.getElementById('load-status').textContent = 'Descomprimiendo base de datos...';
   await new Promise(r => setTimeout(r, 50));
 
@@ -1158,6 +1176,10 @@ async function init() {
   buildCategories();
   const first = firstChapterKey();
   if (first) selectCat(first);
+}
+
+// Lo que se prepara siempre, venga la base general o una licitación
+function prepararPantalla() {
   document.getElementById('pres-fecha').valueAsDate = new Date();
   // Debounce para búsqueda rápida
   let searchTimeout = null;
@@ -1182,6 +1204,76 @@ async function init() {
   initLogo();
   initEmpresa();
   initTextMode();
+}
+
+// Abrir una licitación pública como presupuesto. Lo usa el botón
+// «Ver en presupuestos» de pages/licitaciones.html:
+//   gestor-presupuestos.html?licitacion=<carpeta dentro de licitaciones/>
+// Mete en el panel PRESUPUESTO todas sus partidas con su cantidad y su precio.
+// Devuelve true si la ha abierto.
+async function cargarLicitacionDesdeURL() {
+  const carpeta = new URLSearchParams(location.search).get('licitacion');
+  if (!carpeta) return false;
+  if (!/^[A-Za-z0-9_-]+$/.test(carpeta)) { toast('Licitación no válida'); return false; }
+  try {
+    const r = await fetch('../licitaciones/' + carpeta + '/datos.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const d = await r.json();
+    const partidas = Array.isArray(d.partidas) ? d.partidas : [];
+    if (partidas.length === 0) { toast('Esta licitación no trae partidas'); return false; }
+    const ahora = Date.now();
+    presupuesto = partidas.map((p, i) => {
+      const descLong = p.descripcion && p.descripcion !== p.resumen ? String(p.descripcion) : '';
+      return {
+        cod: String(p.codigo || ''),
+        uni: String(p.unidad || ''),
+        res: String(p.resumen || ''),
+        precio: Number(p.precio) || 0,
+        descLong,
+        cat: p.capitulo || 'GENERAL',
+        qty: Number(p.cantidad) || 0,
+        id: ahora + i + Math.random(),
+        textMode: (globalTextMode === 'long' && descLong) ? 'long' : 'short'
+      };
+    });
+    // A la izquierda, en vez de la base general, solo los capítulos y partidas
+    // de esta licitación (en su orden). Los capítulos vienen como
+    // «DEPENDENCIAS > CIMENTACIONES»: lo de antes del primer « > » es el grupo.
+    const datosLic = {};
+    const gruposLic = [];
+    for (const it of presupuesto) {
+      if (!datosLic[it.cat]) {
+        datosLic[it.cat] = [];
+        const partes = String(it.cat).split(' > ');
+        const grupo = partes.length > 1 ? partes[0] : 'Capítulos';
+        CAT_LABELS[it.cat] = partes.length > 1 ? partes.slice(1).join(' > ') : it.cat;
+        let g = gruposLic.find(x => x.name === grupo);
+        if (!g) gruposLic.push(g = { num: String(gruposLic.length + 1), name: grupo.slice(0, 48), keys: [] });
+        g.keys.push(it.cat);
+      }
+      datosLic[it.cat].push({ cod: it.cod, uni: it.uni, res: it.res, precio: it.precio, descLong: it.descLong, cat: it.cat });
+    }
+    allData = datosLic;
+    dbSource = 'licitacion';
+    CAT_GROUPS = gruposLic;
+    buildCategories();
+    selectCat('ALL');
+    document.getElementById('db-info').textContent =
+      'LICITACIÓN ' + (d.expediente || '') + ' · ' + partidas.length.toLocaleString('es-ES') + ' PARTIDAS';
+
+    document.getElementById('pres-titulo').value = d.titulo || '';
+    document.getElementById('pres-cliente').value = d.organismo || '';
+    document.getElementById('pres-obs').value =
+      'Licitación pública, expediente ' + (d.expediente || '—') +
+      '. Partidas, cantidades y precios del presupuesto de licitación.';
+    renderPres();
+    toast('Licitación abierta: ' + partidas.length.toLocaleString('es-ES') + ' partidas');
+    return true;
+  } catch (err) {
+    console.error(err);
+    toast('No se ha podido abrir la licitación; se carga la base general');
+    return false;
+  }
 }
 
 function createCatItem(key, count) {

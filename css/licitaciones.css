@@ -63,6 +63,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   border-left: 6px solid var(--orange); padding-left: 18px;
 }
 .lic-intro { max-width: 62ch; margin: 20px 0 0 24px; color: #c4c4c4; font-size: 1.02rem; }
+.lic-pasos { max-width: 62ch; margin: 12px 0 0 24px; padding-left: 1.4em; color: #c4c4c4; }
+.lic-pasos li { margin: 6px 0; padding-left: 4px; }
+.lic-pasos li::marker { color: var(--orange); font-family: 'Barlow Condensed', sans-serif; font-weight: 800; }
+.lic-pasos strong { color: var(--text); }
+.lic-intro-nota { margin-top: 12px; font-size: .92rem; color: var(--muted); }
 .lic-resumen { margin: 14px 0 0 24px; color: var(--muted); font-size: .95rem; }
 .lic-resumen strong { color: var(--text); font-weight: 600; }
 
@@ -168,7 +173,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .barra-volver { font-size: .8rem; text-align: right; }
   .barra-logo span { display: none; }
   .lic { padding: 36px 18px 56px; }
-  .lic-intro, .lic-resumen, .lic-acciones { margin-left: 0; }
+  .lic-intro, .lic-pasos, .lic-resumen, .lic-acciones { margin-left: 0; }
   .lic-item { grid-template-columns: 1fr; }
   .lic-item.cerca { margin-left: -14px; padding-left: 10px; }
   .lic-importe { text-align: left; order: -1; }
@@ -178,3 +183,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 @media (prefers-reduced-motion: reduce) {
   .regla-relleno { transition: none; }
 }
+
+/* Botón «Ver en presupuestos» (abre la licitación en el gestor) */
+.lic-descargas a.lic-ver { color: #111; background: var(--orange); border-color: var(--orange); }
+.lic-descargas a.lic-ver:hover { color: #111; background: var(--orange2); border-color: var(--orange2); }

@@ -17,7 +17,7 @@
 
   let licitaciones = [];
 
-  const fmtEuros = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0 });
+  const fmtEuros = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 0, useGrouping: 'always' });
   const fmtFecha = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric' });
 
   // Quita tildes y pasa a minúsculas para que «demolicion» encuentre «Demolición»
@@ -51,6 +51,16 @@
       .replace(/"/g, '&quot;');
   }
 
+  // Los BC3 muy grandes (más de 45 MB) no se suben a la web: en el índice
+  // llevan "bc3": false y, si lo hay, "enlace_documento" con el original oficial.
+  function enlaceBC3(l, base) {
+    if (l.bc3 !== false) return `<a href="${base}original.bc3" download>Descargar BC3</a>`;
+    if (l.enlace_documento && /^https:\/\//.test(l.enlace_documento)) {
+      return `<a href="${escapar(l.enlace_documento)}" target="_blank" rel="noopener nofollow">BC3 en la web oficial</a>`;
+    }
+    return '';
+  }
+
   function fecha(iso) {
     const d = new Date(iso + 'T00:00:00');
     return isNaN(d) ? iso : fmtFecha.format(d);
@@ -78,7 +88,7 @@
       <li class="lic-item${l._cerca ? ' cerca' : ''}">
         <div class="lic-texto">
           ${l._cerca ? '<span class="lic-etiqueta">En Castilla y León</span>' : ''}
-          <h2 class="lic-titulo"><a href="${base}">${escapar(l.titulo)}</a></h2>
+          <h2 class="lic-titulo">${escapar(l.titulo)}</h2>
           <p class="lic-organismo">${escapar(l.organismo)}</p>
           <p class="lic-datos">
             <span>Expediente ${escapar(l.expediente)}</span>
@@ -86,10 +96,9 @@
             <span>${fmtEuros.format(l.partidas)} partidas</span>
           </p>
           <p class="lic-descargas">
-            <a href="${base}">Ver partidas</a>
-            <a href="${base}original.bc3" download>Descargar BC3</a>
+            <a class="lic-ver" href="gestor-presupuestos.html?licitacion=${encodeURIComponent(l._carpeta)}">Ver en presupuestos</a>
+            ${enlaceBC3(l, base)}
             <a href="${base}partidas.csv" download>Hoja CSV</a>
-            <a href="${base}datos.json" download>JSON</a>
           </p>
         </div>
         <div class="lic-importe">
