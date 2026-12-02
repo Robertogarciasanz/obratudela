@@ -25,6 +25,10 @@ import sys
 import unicodedata
 
 URL_WEB = 'https://www.obratudela.com/licitaciones/'
+# GitHub avisa a partir de 50 MB por archivo y rechaza los de mas de 100 MB: lo que pase de aqui no se sube
+MAX_WEB = 45 * 1024 * 1024
+DESCARGAS = (('original.bc3', 'BC3', 'text/plain'), ('partidas.csv', 'CSV', 'text/csv'),
+             ('datos.json', 'JSON', 'application/json'))
 CORREO = re.compile(rb'[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9.-]{1,80}\.[A-Za-z]{2,10}')   # con tope: sin el se atasca
 DNI = re.compile(rb'\b(?:\d{8}[A-HJ-NP-TV-Z]|[XYZ]\d{7}[A-Z])\b')
 
@@ -127,6 +131,12 @@ def coma(v):
 def seguro_excel(s):
   s = str(s)
   return "'" + s if s[:1] in ('=', '+', '-', '@') else s
+
+
+def enlaces_descarga(prefijo, archivos):
+  # El JSON es de uso interno (lo leen la web y los agentes): no se ensena un boton para descargarlo
+  return ' · '.join(f'<a href="{prefijo}{f}" download>{etq}</a>' for f, etq, _ in DESCARGAS
+                    if f in archivos and etq != 'JSON')
 
 
 def pagina(titulo, descripcion, cuerpo, url, extra=''):
@@ -260,40 +270,48 @@ def main():
       continue
     dest = os.path.join(web, carpeta)
     shutil.copytree(local, dest)
+    archivos = []
+    for f, _, _ in DESCARGAS:
+      if os.path.getsize(os.path.join(dest, f)) > MAX_WEB:
+        os.remove(os.path.join(dest, f))
+        print(f'  {carpeta}/{f}: pasa de {MAX_WEB // 2**20} MB, no se sube a la web')
+      else:
+        archivos.append(f)
     url = URL_WEB + carpeta + '/'
     ld = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': d['titulo'][:200],
           'description': f"Presupuesto de la licitacion {d['expediente']} de {d['organismo']} en BC3, CSV y JSON.",
           'url': url, 'identifier': d['expediente'], 'datePublished': d['fecha'], 'inLanguage': 'es',
           'creator': {'@type': 'Organization', 'name': d['organismo']}, 'isAccessibleForFree': True,
           'distribution': [{'@type': 'DataDownload', 'encodingFormat': m, 'contentUrl': url + f}
-                           for f, m in (('original.bc3', 'text/plain'), ('partidas.csv', 'text/csv'),
-                                        ('datos.json', 'application/json'))]}
+                           for f, _, m in DESCARGAS if f in archivos]}
     enlace = (f'<p><a href="{html.escape(d["enlace_documento"])}" rel="nofollow">Documento oficial</a></p>'
               if d.get('enlace_documento', '').startswith('https://contrataciondelestado.es/') else '')
-    cuerpo = (f'<p><a href="../">← Licitaciones</a></p>\n<h1>{html.escape(d["titulo"])}</h1>\n'
+    cuerpo = (f'<p><a href="../../">← Inicio</a> · <a href="../">Licitaciones</a></p>\n<h1>{html.escape(d["titulo"])}</h1>\n'
               f'<p>{html.escape(d["organismo"])}<br>Expediente {html.escape(d["expediente"])} · {d["fecha"]}<br>'
               f'{len(partidas)} partidas · presupuesto del BC3: {euros(suma)}</p>\n'
-              '<p>Descargar: <a href="original.bc3" download>BC3</a> · <a href="partidas.csv" download>CSV</a> · '
-              f'<a href="datos.json" download>JSON</a></p>\n{enlace}')
+              f'<p>Descargar: {enlaces_descarga("", archivos)}</p>\n{enlace}')
     script = '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     with open(os.path.join(dest, 'index.html'), 'w', encoding='utf-8') as f:
       f.write(pagina(d['titulo'], ld['description'], cuerpo, url, script))
-    publicadas.append(dict(d, carpeta=carpeta, partidas=len(partidas), total=suma))
+    publicadas.append(dict(d, carpeta=carpeta, partidas=len(partidas), total=suma, archivos=archivos))
 
   publicadas.sort(key=lambda x: x['fecha'], reverse=True)
   lis = ''.join(
     f'<li><a href="{p["carpeta"]}/">{html.escape(p["titulo"][:160])}</a><br><small>{html.escape(p["organismo"])} · '
-    f'{p["fecha"]}</small><br><a href="{p["carpeta"]}/original.bc3" download>BC3</a> · '
-    f'<a href="{p["carpeta"]}/partidas.csv" download>CSV</a> · <a href="{p["carpeta"]}/datos.json" download>JSON</a></li>\n'
+    f'{p["fecha"]}</small><br>{enlaces_descarga(p["carpeta"] + "/", p["archivos"])}</li>\n'
     for p in publicadas)
   with open(os.path.join(web, 'index.html'), 'w', encoding='utf-8') as f:
-    f.write(pagina('Licitaciones públicas: presupuestos en BC3, CSV y JSON',
-                   'Presupuestos de licitaciones de obra ordenados y descargables en BC3, CSV y JSON.',
-                   f'<h1>Licitaciones públicas</h1>\n<p>{len(publicadas)} presupuestos · '
-                   f'<a href="indice.json">índice JSON</a></p>\n<ul>\n{lis}</ul>', URL_WEB))
+    f.write(pagina('Licitaciones públicas: presupuestos en BC3 y CSV',
+                   'Presupuestos de licitaciones de obra ordenados y descargables en BC3 y CSV.',
+                   f'<p><a href="../">← Volver al inicio</a></p>\n'
+                   f'<h1>Licitaciones públicas</h1>\n<p>{len(publicadas)} presupuestos</p>\n<ul>\n{lis}</ul>', URL_WEB))
   with open(os.path.join(web, 'indice.json'), 'w', encoding='utf-8') as f:
+    # "bc3": false si el original pasa de MAX_WEB (pages/licitaciones.html enlaza entonces el documento oficial)
     json.dump([dict({k: p[k] for k in ('expediente', 'organismo', 'titulo', 'fecha', 'partidas', 'total')},
-                    url=URL_WEB + p['carpeta'] + '/') for p in publicadas], f, ensure_ascii=False, indent=1)
+                    url=URL_WEB + p['carpeta'] + '/',
+                    **({} if 'original.bc3' in p['archivos'] else
+                       {'bc3': False, 'enlace_documento': p.get('enlace_documento', '')}))
+               for p in publicadas], f, ensure_ascii=False, indent=1)
   urls = [URL_WEB] + [URL_WEB + p['carpeta'] + '/' for p in publicadas]
   with open(os.path.join(web, 'sitemap.xml'), 'w', encoding='utf-8') as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

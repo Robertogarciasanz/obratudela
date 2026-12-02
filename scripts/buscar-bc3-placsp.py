@@ -66,6 +66,22 @@ def fetch(url, timeout=30):
         return resp.read()
 
 
+def es_bc3(data):
+    """Un BC3 de verdad empieza por un registro "~"; la Plataforma a veces devuelve una pagina de error."""
+    return data.lstrip(b'\xef\xbb\xbf \t\r\n').startswith(b'~')
+
+
+def descargar_bc3(url, espera=5):
+    """Descarga el BC3; si no lo es (peticion rechazada...), espera y lo intenta una vez mas. None si falla."""
+    for intento in (1, 2):
+        data = fetch(url)
+        if es_bc3(data):
+            return data
+        if intento == 1:
+            time.sleep(espera)
+    return None
+
+
 def sanitizar(nombre, max_len=60):
     nombre = unicodedata.normalize('NFKD', nombre)
     nombre = nombre.encode('ascii', 'ignore').decode('ascii')
@@ -85,7 +101,17 @@ def parsear_resumen(summary_text):
     return campos
 
 
-def procesar_entrada(entry, cutoff, encontrados, max_expedientes, verbose, downloads_ok):
+def leer_fecha(txt):
+    """Fecha escrita como 01/11/2026, 1-11-2026 o 2026-11-01."""
+    for formato in ('%d/%m/%Y', '%d-%m-%Y', '%Y-%m-%d', '%d/%m/%y'):
+        try:
+            return datetime.strptime(txt.strip(), formato).date()
+        except ValueError:
+            pass
+    sys.exit(f'No entiendo la fecha "{txt}". Escribela asi: 01/11/2026')
+
+
+def procesar_entrada(entry, cutoff, encontrados, max_expedientes, verbose, downloads_ok, hasta=None):
     ns = NS
     updated_txt = entry.findtext('atom:updated', default='', namespaces=ns)
     fecha = None
@@ -97,6 +123,8 @@ def procesar_entrada(entry, cutoff, encontrados, max_expedientes, verbose, downl
 
     if fecha and fecha < cutoff:
         return 'fuera_de_rango', fecha
+    if fecha and hasta and fecha.date() > hasta:
+        return 'posterior', fecha
 
     titulo = entry.findtext('atom:title', default='(sin titulo)', namespaces=ns)
     summary = entry.findtext('atom:summary', default='', namespaces=ns)
@@ -136,8 +164,16 @@ def procesar_entrada(entry, cutoff, encontrados, max_expedientes, verbose, downl
             if not nombre_archivo.lower().endswith('.bc3'):
                 nombre_archivo += '.bc3'
             destino = os.path.join(OUT_DIR, nombre_archivo)
+            # Si ya se descargo en una busqueda anterior, no se vuelve a pedir a la Plataforma
+            if os.path.exists(destino) and es_bc3(open(destino, 'rb').read(64)):
+                archivos_guardados.append(destino)
+                log(f'     ya estaba: {destino}', verbose, force=True)
+                continue
             try:
-                data = fetch(doc['url'])
+                data = descargar_bc3(doc['url'])
+                if data is None:
+                    log(f'     RECHAZADO {doc["nombre"]}: la Plataforma no devolvio un BC3; no se guarda', verbose, force=True)
+                    continue
                 with open(destino, 'wb') as f:
                     f.write(data)
                 archivos_guardados.append(destino)
@@ -154,7 +190,17 @@ def procesar_entrada(entry, cutoff, encontrados, max_expedientes, verbose, downl
         'documentos_bc3': bc3_docs,
         'archivos_guardados': archivos_guardados,
     })
+    guardar_resumen(encontrados)
     return 'encontrado', fecha
+
+
+def guardar_resumen(encontrados):
+    """Se guarda tras cada licitacion encontrada: si la busqueda se corta, no se pierden las fichas."""
+    os.makedirs(OUT_DIR, exist_ok=True)
+    temporal = os.path.join(OUT_DIR, 'resumen.json.tmp')
+    with open(temporal, 'w', encoding='utf-8') as f:
+        json.dump(encontrados, f, ensure_ascii=False, indent=2)
+    os.replace(temporal, os.path.join(OUT_DIR, 'resumen.json'))
 
 
 def main():
@@ -163,8 +209,14 @@ def main():
     )
     ap.add_argument('--dias', type=int, default=30,
                      help='Solo licitaciones actualizadas en los ultimos N dias (por defecto 30).')
-    ap.add_argument('--max-expedientes', type=int, default=20,
-                     help='Maximo de licitaciones con BC3 a recoger (por defecto 20).')
+    ap.add_argument('--max-expedientes', type=int, default=None,
+                     help='Maximo de licitaciones con BC3 a recoger (por defecto 20; sin tope si se dan fechas).')
+    ap.add_argument('--desde', help='Fecha inicial, p. ej. 01/11/2026 (en lugar de --dias).')
+    ap.add_argument('--hasta', help='Fecha final, p. ej. 15/11/2026 (por defecto hoy).')
+    ap.add_argument('--rango', help='Las dos juntas: "01/11/2026 15/11/2026". Vacio o un numero = ultimos dias.')
+    ap.add_argument('--desde-ultima', action='store_true',
+                     help='Empieza donde termino la ultima busqueda completa (anotada en ultima-busqueda.txt '
+                          'de la carpeta de salida). Si no hay ninguna anotada, busca los ultimos --dias.')
     ap.add_argument('--verbose', action='store_true', help='Muestra el progreso pagina a pagina.')
     ap.add_argument('--no-descargar', action='store_true',
                      help='Solo lista lo encontrado, sin descargar los archivos .bc3.')
@@ -175,22 +227,62 @@ def main():
     OUT_DIR = args.salida
     print(f'Las licitaciones se guardan en: {os.path.abspath(OUT_DIR)}')
 
-    cutoff = datetime.now(timezone.utc) - timedelta(days=args.dias)
-    print(f'Buscando licitaciones con BC3 desde hace {args.dias} dias '
-          f'(a partir de {cutoff.date()}), hasta {args.max_expedientes} expedientes...')
+    marca_ultima = os.path.join(OUT_DIR, 'ultima-busqueda.txt')
+    if args.desde_ultima and not args.desde and os.path.exists(marca_ultima):
+        args.desde = open(marca_ultima, encoding='utf-8').read().strip()
+        print(f'Ultima busqueda completa: {args.desde}. Se busca desde ese dia.')
+
+    if args.rango:
+        partes = re.findall(r'[0-9][0-9/-]*', args.rango)
+        if len(partes) == 1 and partes[0].isdigit():
+            args.dias = int(partes[0])
+        elif partes:
+            args.desde = partes[0]
+            args.hasta = partes[1] if len(partes) > 1 else args.hasta
+    desde = leer_fecha(args.desde) if args.desde else None
+    hasta = leer_fecha(args.hasta) if args.hasta else None
+    if desde and hasta and desde > hasta:
+        desde, hasta = hasta, desde
+    if desde:
+        cutoff = datetime(desde.year, desde.month, desde.day).astimezone()
+    else:
+        cutoff = datetime.now(timezone.utc) - timedelta(days=args.dias)
+        if hasta:
+            cutoff = datetime(hasta.year, hasta.month, hasta.day).astimezone() - timedelta(days=args.dias)
+    por_fechas = bool(desde or hasta)
+    tope = args.max_expedientes or (100000 if por_fechas else 20)
+    max_paginas = 3000 if por_fechas else MAX_PAGINAS
+    print(f'Buscando licitaciones con BC3 del {cutoff.date()} al {hasta or "dia de hoy"}'
+          + ('' if tope >= 100000 else f', hasta {tope} expedientes') + '...')
 
     encontrados = []
     url = FEED_ROOT
     pagina = 0
     entradas_vistas = 0
 
-    while url and pagina < MAX_PAGINAS and len(encontrados) < args.max_expedientes:
+    ultima_fecha = None
+    completo = False
+    while url and pagina < max_paginas and len(encontrados) < tope:
         pagina += 1
-        log(f'[pagina {pagina}] {url}', args.verbose)
-        try:
-            raw = fetch(url)
-        except (urllib.error.URLError, TimeoutError) as err:
-            print(f'ERROR de red en la pagina {pagina}: {err}. Se detiene la busqueda aqui.')
+        log(f'[pagina {pagina}] llegado hasta {ultima_fecha.date() if ultima_fecha else "hoy"}', args.verbose,
+            force=por_fechas and pagina % 20 == 0)
+        raw = None
+        for intento in range(1, 5):
+            try:
+                raw = fetch(url)
+            except (urllib.error.URLError, TimeoutError) as err:
+                print(f'Fallo de red en la pagina {pagina} ({err}); intento {intento} de 4.')
+                raw = None
+            # Si la Plataforma nos frena devuelve una pagina "Request Rejected" en vez del XML
+            if raw and b'Request Rejected' not in raw[:400]:
+                break
+            if raw:
+                print(f'La Plataforma ha rechazado la pagina {pagina}; intento {intento} de 4.')
+            raw = None
+            if intento < 4:
+                time.sleep(60 * intento)
+        if raw is None:
+            print(f'No se pudo leer la pagina {pagina}. Se detiene la busqueda aqui.')
             break
 
         try:
@@ -208,10 +300,12 @@ def main():
         for entry in entries:
             entradas_vistas += 1
             estado, fecha = procesar_entrada(
-                entry, cutoff, encontrados, args.max_expedientes, args.verbose,
-                downloads_ok=not args.no_descargar,
+                entry, cutoff, encontrados, tope, args.verbose,
+                downloads_ok=not args.no_descargar, hasta=hasta,
             )
+            ultima_fecha = fecha or ultima_fecha
             if estado == 'fuera_de_rango':
+                completo = True
                 parar = True
                 break
             if estado == 'limite_alcanzado':
@@ -230,15 +324,22 @@ def main():
         time.sleep(0.2)  # cortesia con el servidor
 
     print()
+    if not completo:
+        print('AVISO: la busqueda no llego a la fecha inicial'
+              + (f' (se quedo en el {ultima_fecha.date()})' if ultima_fecha else '') + '.')
     print(f'Paginas recorridas: {pagina} | Licitaciones vistas: {entradas_vistas} | '
           f'Con BC3: {len(encontrados)}')
 
-    if encontrados:
+    # Solo se anota si se llego a la fecha inicial: si la busqueda se corto (red, bloqueo de la
+    # Plataforma), la siguiente vuelve a empezar desde el mismo dia y no se pierde nada.
+    if completo and not hasta:
         os.makedirs(OUT_DIR, exist_ok=True)
-        resumen_path = os.path.join(OUT_DIR, 'resumen.json')
-        with open(resumen_path, 'w', encoding='utf-8') as f:
-            json.dump(encontrados, f, ensure_ascii=False, indent=2)
-        print(f'Resumen guardado en: {resumen_path}')
+        with open(marca_ultima, 'w', encoding='utf-8') as f:
+            f.write(datetime.now().strftime('%d/%m/%Y'))
+
+    if encontrados:
+        guardar_resumen(encontrados)
+        print(f'Resumen guardado en: {os.path.join(OUT_DIR, "resumen.json")}')
         print()
         print(f'{"Expediente":<20} {"Importe":>14}  Órgano / Título')
         print('-' * 90)
