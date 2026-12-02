@@ -20,7 +20,6 @@
 ### Datos Corporativos
 - **Nombre comercial:** ObraTudela
 - **Razón social:** Excavaciones y Servicios Arturo S.L.
-- **NIF:** B47489612
 - **Dirección:** Calle Manzano, 2 — 47320 Tudela de Duero, Valladolid
 - **Teléfono:** 607 444 903
 - **Email:** excavacionesart@gmail.com
