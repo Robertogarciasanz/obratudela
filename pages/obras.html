@@ -64,9 +64,9 @@
   <meta name="apple-mobile-web-app-title" content="ObraTudela">
   <script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('../sw.js').catch(() => {}); }); }</script>
   <link rel="stylesheet" href="../css/global.css">
-  <link rel="stylesheet" href="../css/header.css">
-  <link rel="stylesheet" href="../css/correcciones.css">
-  <link rel="stylesheet" href="../css/obras.css">
+  <link rel="stylesheet" href="../css/header.css?v=2">
+  <link rel="stylesheet" href="../css/correcciones.css?v=2">
+  <link rel="stylesheet" href="../css/obras.css?v=2">
 </head>
 
 <body>
@@ -85,9 +85,9 @@
       </a>
 
       <nav class="main-nav">
-        <a href="index.html#inicio">Inicio</a>
+        <a href="../index.html#inicio">Inicio</a>
         <div class="nav-dropdown">
-          <a href="index.html#servicios" class="nav-dropdown-toggle">Servicios</a>
+          <a href="../index.html#servicios" class="nav-dropdown-toggle">Servicios</a>
           <div class="nav-dropdown-menu">
             <a href="obras.html">Obras y Reformas</a>
             <a href="https://mqduero.es/" target="_blank" rel="noopener">Alquileres</a>
@@ -95,8 +95,8 @@
             <a href="topografia.html">Topografía</a>
           </div>
         </div>
-        <a href="index.html#contacto">Contacto</a>
-        <a href="#" onclick="event.preventDefault(); togglePresupuestosMenu()">Presupuestos ▾</a>
+        <a href="../index.html#contacto">Contacto</a>
+        <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Presupuestos ▾</button>
       </nav>
 
       <button class="hamburger-menu" id="hamburgerMenu" aria-label="Abrir menú" aria-expanded="false">
@@ -107,14 +107,14 @@
 
   <!-- PANEL MENÚ MÓVIL -->
   <div class="mobile-menu" id="mobileMenuPanel">
-    <a href="index.html#inicio">Inicio</a>
-    <a href="index.html#servicios">Servicios</a>
+    <a href="../index.html#inicio">Inicio</a>
+    <a href="../index.html#servicios">Servicios</a>
     <a href="obras.html" style="padding-left: 20px;">&ndash; Obras y Reformas</a>
     <a href="https://mqduero.es/" target="_blank" rel="noopener" style="padding-left: 20px;">&ndash; Alquileres</a>
     <a href="anuncios.html" style="padding-left: 20px;">&ndash; Anuncios</a>
     <a href="topografia.html" style="padding-left: 20px;">&ndash; Topografía</a>
-    <a href="index.html#contacto">Contacto</a>
-    <a href="#" onclick="event.preventDefault(); togglePresupuestosMenu()">Presupuestos ▾</a>
+    <a href="../index.html#contacto">Contacto</a>
+    <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Presupuestos ▾</button>
   </div>
 
   <!-- Menú Desplegable Presupuestos -->
@@ -128,8 +128,13 @@
       🧮 Presupuesto con IA
       <small>Cálculo inteligente de presupuestos</small>
     </a>
+    <a href="licitaciones.html">
+      🏛️ Licitaciones públicas
+      <small>Presupuestos de obra pública en BC3</small>
+    </a>
   </div>
 
+  <main>
   <div class="page-hero">
     <p class="page-hero-tag">Construcción y reforma</p>
     <h1>OBRAS Y<br>REFORMAS INTEGRALES</h1>
@@ -138,12 +143,13 @@
     <a href="tel:+34607444903" class="btn-cta">Solicitar presupuesto</a>
   </div>
 
-  <main>
+  <div class="obras-cuerpo">
     <div class="section-intro">
       <p>Nos encargamos de todo el proceso: desde el movimiento de tierras y la cimentación hasta el acabado final,
         coordinando cada fase de la obra para que no tengas que preocuparte de nada.</p>
     </div>
 
+    <h2 class="obras-titulo">Qué hacemos</h2>
     <div class="obras-grid">
       <div class="obras-item">
         <div class="obras-item-icon">🏗️</div>
@@ -167,59 +173,46 @@
       </div>
     </div>
 
+    <h2 class="obras-titulo">Trabajos realizados</h2>
     <div class="obras-gallery">
       <img src="../img/cocina-reforma-800w.webp"
         srcset="../img/cocina-reforma-400w.webp 400w, ../img/cocina-reforma-800w.webp 800w"
-        sizes="(max-width:600px) 100vw, 400px" alt="Reforma de cocina" loading="lazy">
+        sizes="(max-width:600px) 100vw, 400px" alt="Reforma de cocina" loading="lazy" decoding="async">
       <img src="../img/cocina-reforma-2-800w.webp"
         srcset="../img/cocina-reforma-2-400w.webp 400w, ../img/cocina-reforma-2-800w.webp 800w"
-        sizes="(max-width:600px) 100vw, 400px" alt="Reforma de cocina moderna" loading="lazy">
+        sizes="(max-width:600px) 100vw, 400px" alt="Reforma de cocina moderna" loading="lazy" decoding="async">
       <img src="../img/cocina6-800w.webp" srcset="../img/cocina6-400w.webp 400w, ../img/cocina6-800w.webp 800w"
-        sizes="(max-width:600px) 100vw, 400px" alt="Reforma completa de cocina" loading="lazy">
+        sizes="(max-width:600px) 100vw, 400px" alt="Reforma completa de cocina" loading="lazy" decoding="async">
       <img src="../img/obra-restauracion-tejado-800w.webp"
         srcset="../img/obra-restauracion-tejado-400w.webp 400w, ../img/obra-restauracion-tejado-800w.webp 800w"
-        sizes="(max-width:600px) 100vw, 400px" alt="Restauración de cubierta y tejado" loading="lazy">
+        sizes="(max-width:600px) 100vw, 400px" alt="Restauración de cubierta y tejado" loading="lazy" decoding="async">
       <img src="../img/obra-viga-hormigon-800w.webp"
         srcset="../img/obra-viga-hormigon-400w.webp 400w, ../img/obra-viga-hormigon-800w.webp 800w"
-        sizes="(max-width:600px) 100vw, 400px" alt="Refuerzo estructural con viga de hormigón" loading="lazy">
+        sizes="(max-width:600px) 100vw, 400px" alt="Refuerzo estructural con viga de hormigón" loading="lazy" decoding="async">
       <img src="../img/obra-demolicion-suelo-800w.webp"
         srcset="../img/obra-demolicion-suelo-400w.webp 400w, ../img/obra-demolicion-suelo-800w.webp 800w"
-        sizes="(max-width:600px) 100vw, 400px" alt="Demolición de solado antiguo" loading="lazy">
+        sizes="(max-width:600px) 100vw, 400px" alt="Demolición de solado antiguo" loading="lazy" decoding="async">
       <img src="../img/obra-enfoscado-esquina-800w.webp"
         srcset="../img/obra-enfoscado-esquina-400w.webp 400w, ../img/obra-enfoscado-esquina-800w.webp 800w"
-        sizes="(max-width:600px) 100vw, 400px" alt="Enfoscado de paredes en reforma interior" loading="lazy">
+        sizes="(max-width:600px) 100vw, 400px" alt="Enfoscado de paredes en reforma interior" loading="lazy" decoding="async">
       <img src="../img/obra-zanja-instalacion-800w.webp"
         srcset="../img/obra-zanja-instalacion-400w.webp 400w, ../img/obra-zanja-instalacion-800w.webp 800w"
-        sizes="(max-width:600px) 100vw, 400px" alt="Zanja para instalación de saneamiento" loading="lazy">
+        sizes="(max-width:600px) 100vw, 400px" alt="Zanja para instalación de saneamiento" loading="lazy" decoding="async">
     </div>
 
     <div class="aviso">
       <strong>¿Tienes un proyecto en mente?</strong> Cuéntanos qué necesitas y te preparamos un presupuesto sin
       compromiso en el <strong>607 444 903</strong> o en <strong>excavacionesart@gmail.com</strong>.
     </div>
+  </div>
   </main>
 
   <footer>
-    <p>© 2026 Excavaciones y Servicios Arturo S.L. · NIF B47489612 · Tudela de Duero, Valladolid &nbsp;·&nbsp; <a
+    <p>© 2026 Excavaciones y Servicios Arturo S.L. · Tudela de Duero, Valladolid &nbsp;·&nbsp; <a
         href="aviso-legal.html">Aviso legal</a></p>
   </footer>
 
-  <script src="../js/global-features.js" defer></script>
-
-  <script>
-    function togglePresupuestosMenu() {
-      const dropdown = document.getElementById('presupuestosDropdown');
-      dropdown.classList.toggle('active');
-    }
-    document.addEventListener('click', function(event) {
-      const dropdown = document.getElementById('presupuestosDropdown');
-      const target = event.target;
-      if (!target.closest('.presupuestos-dropdown') &&
-          !target.textContent.includes('Presupuestos')) {
-        dropdown.classList.remove('active');
-      }
-    });
-  </script>
+  <script src="../js/global-features.js?v=2" defer></script>
 
 </body>
 

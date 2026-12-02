@@ -64,7 +64,7 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         // Cerrar menú al hacer clic en un enlace (para navegación en la misma página)
-        mobileMenuPanel.querySelectorAll('a').forEach(link => {
+        mobileMenuPanel.querySelectorAll('a, button').forEach(link => {
             link.addEventListener('click', () => {
                 closeMenu();
             });
@@ -84,6 +84,37 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('click', (e) => {
         if (!e.target.closest('.nav-dropdown')) {
             document.querySelectorAll('.nav-dropdown.open').forEach(d => d.classList.remove('open'));
+        }
+    });
+
+    // Menú "Presupuestos"
+    const presupuestos = document.getElementById('presupuestosDropdown');
+    const botones = document.querySelectorAll('[data-presupuestos]');
+    let botonUsado = null;
+    const ponerPresupuestos = (abierto) => {
+        if (!presupuestos) return;
+        presupuestos.classList.toggle('active', abierto);
+        botones.forEach(b => b.setAttribute('aria-expanded', abierto));
+    };
+    botones.forEach(boton => boton.addEventListener('click', () => {
+        botonUsado = boton;
+        ponerPresupuestos(!presupuestos.classList.contains('active'));
+    }));
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.presupuestos-dropdown, [data-presupuestos]')) ponerPresupuestos(false);
+    });
+
+    // Escape cierra cualquier menú abierto
+    document.addEventListener('keydown', (e) => {
+        if (e.key !== 'Escape') return;
+        document.querySelectorAll('.nav-dropdown.open').forEach(d => d.classList.remove('open'));
+        if (presupuestos && presupuestos.classList.contains('active')) {
+            ponerPresupuestos(false);
+            if (botonUsado) botonUsado.focus();
+        }
+        if (mobileMenuPanel && mobileMenuPanel.classList.contains('open')) {
+            hamburgerBtn.click();
+            hamburgerBtn.focus();
         }
     });
 });

@@ -14,9 +14,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Excavaciones en Valladolid y Movimiento de Tierras | ObraTudela</title>
   <meta name="description"
-    content="Empresa de excavaciones en Valladolid con sede en Tudela de Duero: movimiento de tierras, demoliciones y obra civil. Maquinaria propia. Pide presupuesto.">
+    content="Empresa de excavaciones en Valladolid con sede en Tudela de Duero: movimiento de tierras, retirada de escombros con minicargadora y contenedores, demoliciones y obra civil. Pide presupuesto.">
   <meta name="keywords"
-    content="excavaciones tudela de duero, movimiento de tierras valladolid, demoliciones valladolid, alquiler maquinaria obra, obra civil tudela de duero, piscinas tudela de duero">
+    content="excavaciones tudela de duero, movimiento de tierras valladolid, retirada de escombros valladolid, retirada de escombros tudela de duero, contenedor de escombros valladolid, minicargadora tudela de duero, demoliciones valladolid, obra civil tudela de duero, piscinas tudela de duero">
   <meta name="robots" content="index, follow">
   <link rel="icon" href="img/logo.jpg" type="image/jpeg">
   <!-- App instalable (PWA) -->
@@ -38,7 +38,6 @@
     "url": "https://www.obratudela.com",
     "telephone": "+34607444903",
     "email": "excavacionesart@gmail.com",
-    "taxID": "B47489612",
     "foundingDate": "2010",
     "slogan": "Excavaciones y movimiento de tierras con maquinaria propia en Tudela de Duero",
     "address": {
@@ -77,6 +76,7 @@
     "priceRange": "€€",
     "knowsAbout": [
       "Excavaciones",
+      "Retirada de escombros",
       "Movimiento de tierras",
       "Demoliciones",
       "Obra civil",
@@ -174,8 +174,8 @@
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "Gestión de residuos y escombros",
-            "description": "Retirada y gestión de escombros con contenedores de 8 m³."
+            "name": "Retirada de escombros con minicargadora y contenedores",
+            "description": "Retirada de escombros con minicargadora y con contenedores de 8 m³, con transporte a vertedero autorizado, en Tudela de Duero y Valladolid."
           }
         }
       ]
@@ -187,17 +187,15 @@
   <link rel="alternate" type="text/plain" href="llms.txt" title="Resumen para IA (llms.txt)">
   <meta property="og:title" content="Excavaciones en Valladolid y Movimiento de Tierras | ObraTudela">
   <meta property="og:description"
-    content="Empresa de excavaciones en Valladolid con sede en Tudela de Duero: movimiento de tierras, demoliciones y obra civil. Maquinaria propia. Pide presupuesto.">
+    content="Empresa de excavaciones en Valladolid con sede en Tudela de Duero: movimiento de tierras, retirada de escombros con minicargadora y contenedores, demoliciones y obra civil. Pide presupuesto.">
   <meta property="og:url" content="https://www.obratudela.com/">
   <meta property="og:image" content="https://www.obratudela.com/img/bobcat-1200w.webp">
   <meta property="og:type" content="website">
+  <link rel="preload" href="fonts/barlow-condensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/open-sans-300-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/open-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bebas-neue-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/ibm-plex-sans-300-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/ibm-plex-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="fonts/ibm-plex-sans-600-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" as="image" fetchpriority="high"
-    imagesrcset="img/bobcat-400w.webp 400w, img/bobcat-800w.webp 800w, img/bobcat-1200w.webp 1200w" imagesizes="100vw"
-    href="img/bobcat-800w.webp">
+  <link rel="preload" as="image" fetchpriority="high" href="img/bobcat-1200w.webp" type="image/webp">
   <!-- CSS crítico inline para LCP óptimo -->
   <style>
     :root {
@@ -236,144 +234,26 @@
 
 
 
-    .hero {
-      height: calc(100vh - 64px);
-      margin-top: 64px;
-      position: relative;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      overflow: hidden
-    }
-
-    .hero-bg {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      filter: brightness(.7)
-    }
-
-    .hero-content {
-      position: relative;
-      z-index: 2;
-      text-align: center;
-      color: #fff;
-      max-width: 900px;
-      padding: 40px
-    }
-
     .hero-title {
-      font-family: 'Barlow Condensed', sans-serif;
-      font-weight: 800;
-      font-size: 5rem;
-      letter-spacing: 8px;
-      text-shadow: 2px 2px 12px rgba(0, 0, 0, .8);
       margin-bottom: 24px
     }
 
-    @media (max-width:768px) {
-      nav {
-        padding: 0 16px
-      }
-
-      .hero-title {
-        font-size: 3rem
-      }
-
-      .hero-secondary-title {
-        font-size: 1.5rem;
-        /* Ajusta según necesidad para móviles */
-        letter-spacing: 2px;
-      }
-    }
-
-    .hero-secondary-title {
-      font-family: 'Open Sans', sans-serif;
-      font-size: 2rem;
-      /* Tamaño para escritorio */
-      color: #fff;
-      text-shadow: 1px 1px 8px rgba(0, 0, 0, .6);
-      margin-top: -15px;
-      /* Ajuste para acercar al título principal */
-      margin-bottom: 20px;
-      /* Espacio con el siguiente párrafo */
-    }
-
-    /* MENU DESPLEGABLE PRESUPUESTOS */
-    .presupuestos-dropdown {
-      position: fixed;
-      top: 64px;
-      right: 40px;
-      background: white;
-      border: 2px solid var(--orange);
-      border-radius: 8px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
-      padding: 12px;
-      z-index: 999;
-      display: none;
-      min-width: 280px;
-    }
-
-    .presupuestos-dropdown.active {
-      display: block;
-      animation: fadeIn 0.2s ease;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(-10px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .presupuestos-dropdown a {
-      display: block;
-      padding: 12px 16px;
-      color: var(--text);
-      text-decoration: none;
-      border-radius: 4px;
-      transition: all 0.2s;
-      font-size: 0.85rem;
-      font-weight: 600;
-      text-transform: none;
-      letter-spacing: 0.5px;
-      margin-bottom: 4px;
-    }
-
-    .presupuestos-dropdown a:hover {
-      background: var(--orange);
-      color: white;
-    }
-
-    .presupuestos-dropdown a small {
-      display: block;
-      font-size: 0.75em;
-      opacity: 0.7;
-      font-weight: 400;
-      margin-top: 2px;
-    }
-
-    .presupuestos-dropdown .dropdown-title {
-      font-size: 0.7rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      padding: 8px 16px 4px;
-      font-weight: 600;
-    }
+    /* Fuentes propias (las mismas que css/global.css) */
+    @font-face{font-family:'Bebas Neue';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/bebas-neue-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+    @font-face{font-family:'Bebas Neue';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/bebas-neue-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+    @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/barlow-condensed-800-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+    @font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url('fonts/barlow-condensed-800-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+    @font-face{font-family:'Open Sans';font-style:normal;font-weight:300;font-display:swap;src:url('fonts/open-sans-300-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+    @font-face{font-family:'Open Sans';font-style:normal;font-weight:300;font-display:swap;src:url('fonts/open-sans-300-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+    @font-face{font-family:'Open Sans';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/open-sans-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+    @font-face{font-family:'Open Sans';font-style:normal;font-weight:400;font-display:swap;src:url('fonts/open-sans-400-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+    @font-face{font-family:'Open Sans';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/open-sans-600-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+    @font-face{font-family:'Open Sans';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/open-sans-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
   </style>
-  <!-- CSS completo cargado de forma asíncrona -->
-  <link rel="preload" href="css/index.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link rel="stylesheet" href="css/index.css">
-  </noscript>
-  <link rel="stylesheet" href="css/header.css">
-
-  <link rel="preload" href="css/correcciones.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link rel="stylesheet" href="css/correcciones.css">
-  </noscript>
+  <!-- Hojas de estilo: son pequeñas y definen la primera pantalla, se cargan sin diferir -->
+  <link rel="stylesheet" href="css/index.css?v=4">
+  <link rel="stylesheet" href="css/header.css?v=2">
+  <link rel="stylesheet" href="css/correcciones.css?v=2">
 </head>
 
 <body>
@@ -402,7 +282,7 @@
           </div>
         </div>
         <a href="index.html#contacto">Contacto</a>
-        <a href="#" onclick="event.preventDefault(); togglePresupuestosMenu()">Presupuestos ▾</a>
+        <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Presupuestos ▾</button>
       </nav>
 
       <!-- Menú Desplegable Presupuestos -->
@@ -437,7 +317,7 @@
     <a href="pages/anuncios.html" style="padding-left: 20px;">&ndash; Anuncios</a>
     <a href="pages/topografia.html" style="padding-left: 20px;">&ndash; Topografía</a>
     <a href="index.html#contacto">Contacto</a>
-    <a href="#" onclick="event.preventDefault(); togglePresupuestosMenu()">Presupuestos ▾</a>
+    <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Presupuestos ▾</button>
   </div>
 
 
@@ -451,14 +331,34 @@
         Valladolid.</p>
       <div class="hero-ctas">
         <a href="#contacto" class="btn-primary">Pedir presupuesto</a>
+        <a href="tel:+34607444903" class="btn-outline">Llamar 607 444 903</a>
         <a href="#servicios" class="btn-outline">Ver servicios</a>
       </div>
       <a href="#servicios" class="hero-scroll" aria-label="Bajar">↓</a>
     </section>
 
+    <!-- ── DESTACADO: RETIRADA DE ESCOMBROS ── -->
+    <section id="escombros" class="destacado-escombros" aria-labelledby="escombrosTitulo">
+      <picture>
+        <source srcset="img/bobcat-400w.webp 400w, img/bobcat-800w.webp 800w" type="image/webp"
+          sizes="(max-width:900px) 100vw, 560px">
+        <img class="destacado-escombros-img" src="img/bobcat.png"
+          alt="Minicargadora cargando escombro con la pala" loading="lazy" width="800" height="447">
+      </picture>
+      <div class="destacado-escombros-texto">
+        <p class="section-tag">Servicio destacado</p>
+        <h2 id="escombrosTitulo" class="section-title">Retirada de escombros</h2>
+        <p>Con minicargadora y con contenedores. Cargamos el escombro, lo sacamos de la obra y lo llevamos a
+          vertedero autorizado, en Tudela de Duero y Valladolid.</p>
+        <div class="destacado-escombros-ctas">
+          <a href="tel:+34607444903" class="btn-primary">Llamar 607 444 903</a>
+          <a href="#contacto" class="btn-outline">Pedir precio</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ── SERVICIOS ── -->
-    <section id="servicios" itemscope itemtype="https://schema.org/ItemList">
-      <meta itemprop="name" content="Servicios — ObraTudela">
+    <section id="servicios">
       <div class="section-header">
         <p class="section-tag">Lo que hacemos</p>
         <h2 class="section-title">Nuestros Servicios</h2>
@@ -466,45 +366,30 @@
           tierras y obra civil.</p>
       </div>
       <div class="servicios-grid">
-        <div class="servicio-card" itemprop="itemListElement" itemscope itemtype="https://schema.org/Service">
-          <meta itemprop="position" content="1">
-          <span itemprop="provider" itemscope itemtype="https://schema.org/Organization">
-            <meta itemprop="name" content="Excavaciones y Servicios Arturo S.L.">
-            <meta itemprop="url" content="https://www.obratudela.com">
-          </span>
+        <div class="servicio-card">
           <img class="servicio-card-img servicio-card-img-clicable" id="fotoObraMolino" src="img/excavadora-800w.webp"
             alt="Excavadora trabajando en movimiento de tierras en Valladolid — clic para ver más fotos de esta obra"
             loading="lazy">
-          <h3 itemprop="name">Excavaciones, Movimiento de Tierras y Nivelaciones</h3>
-          <p itemprop="description">Zanjas, pozos, desmontes, terraplenes, rellenos y nivelación de terrenos. Con
+          <h3>Excavaciones, Movimiento de Tierras y Nivelaciones</h3>
+          <p>Zanjas, pozos, desmontes, terraplenes, rellenos y nivelación de terrenos. Con
             maquinaria propia para cualquier escala de proyecto.</p>
         </div>
-        <div class="servicio-card" itemprop="itemListElement" itemscope itemtype="https://schema.org/Service">
-          <meta itemprop="position" content="2">
-          <span itemprop="provider" itemscope itemtype="https://schema.org/Organization">
-            <meta itemprop="name" content="Excavaciones y Servicios Arturo S.L.">
-            <meta itemprop="url" content="https://www.obratudela.com">
-          </span>
+        <div class="servicio-card">
           <img class="servicio-card-img" src="img/gemini-400w.webp" alt="Máquina realizando una demolición controlada"
             loading="lazy">
-          <h3 itemprop="name">Demoliciones</h3>
-          <p itemprop="description">Derribo controlado de edificaciones, muros y estructuras con gestión completa de
+          <h3>Demoliciones</h3>
+          <p>Derribo controlado de edificaciones, muros y estructuras con gestión completa de
             residuos y escombros.</p>
         </div>
-        <div class="servicio-card" itemprop="itemListElement" itemscope itemtype="https://schema.org/Service">
-          <meta itemprop="position" content="3">
-          <span itemprop="provider" itemscope itemtype="https://schema.org/Organization">
-            <meta itemprop="name" content="Excavaciones y Servicios Arturo S.L.">
-            <meta itemprop="url" content="https://www.obratudela.com">
-          </span>
+        <div class="servicio-card">
           <picture>
             <source srcset="img/yanmar-400w.webp 400w, img/yanmar-800w.webp 800w" type="image/webp"
               sizes="(max-width:600px) 100vw, 360px">
             <img class="servicio-card-img" src="img/yanmar.jpg" alt="Mini excavadora Yanmar para desbroce de parcela"
               loading="lazy" width="360" height="240">
           </picture>
-          <h3 itemprop="name">Desbroce y Limpieza</h3>
-          <p itemprop="description">Limpieza de solares, desbroce de vegetación y preparación de terrenos para nuevas
+          <h3>Desbroce y Limpieza</h3>
+          <p>Limpieza de solares, desbroce de vegetación y preparación de terrenos para nuevas
             construcciones o usos agrícolas.</p>
         </div>
         <!-- Los alquileres los lleva Maquiduero: la tarjeta lleva a MQDuero.es -->
@@ -520,36 +405,24 @@
             Pulsa para ir a MQDuero.es.</p>
           <span style="display:inline-block;margin-top:12px;font-size:0.8rem;color:var(--orange);">Ver catálogo →</span>
         </a>
-        <a href="pages/anuncios.html" class="servicio-card" itemprop="itemListElement" itemscope
-          itemtype="https://schema.org/Service">
-          <meta itemprop="position" content="5">
-          <meta itemprop="url" content="https://www.obratudela.com/pages/anuncios.html">
-          <span itemprop="provider" itemscope itemtype="https://schema.org/Organization">
-            <meta itemprop="name" content="Excavaciones y Servicios Arturo S.L.">
-            <meta itemprop="url" content="https://www.obratudela.com">
-          </span>
+        <a href="pages/anuncios.html" class="servicio-card">
           <picture>
             <source srcset="img/bobcat-400w.webp 400w, img/bobcat-800w.webp 800w" type="image/webp"
               sizes="(max-width:600px) 100vw, 360px">
             <img class="servicio-card-img" src="img/bobcat.png" alt="Anuncios de compraventa de maquinaria de obra"
               loading="lazy" width="360" height="240">
           </picture>
-          <h3 itemprop="name">Anuncios de Compraventa</h3>
-          <p itemprop="description">Portal gratuito de compra y venta de maquinaria, herramientas y materiales en
+          <h3>Anuncios de Compraventa</h3>
+          <p>Portal gratuito de compra y venta de maquinaria, herramientas y materiales en
             Castilla y León.</p>
           <span style="display:inline-block;margin-top:12px;font-size:0.8rem;color:var(--orange);">Ver anuncios →</span>
         </a>
-        <div class="servicio-card" itemprop="itemListElement" itemscope itemtype="https://schema.org/Service">
-          <meta itemprop="position" content="6">
-          <span itemprop="provider" itemscope itemtype="https://schema.org/Organization">
-            <meta itemprop="name" content="Excavaciones y Servicios Arturo S.L.">
-            <meta itemprop="url" content="https://www.obratudela.com">
-          </span>
+        <div class="servicio-card">
           <img class="servicio-card-img" src="img/obra-demolicion-suelo-800w.webp"
             srcset="img/obra-demolicion-suelo-400w.webp 400w, img/obra-demolicion-suelo-800w.webp 800w"
             sizes="(max-width:600px) 100vw, 360px" alt="Escombros de un suelo demolido, listos para su retirada" loading="lazy">
-          <h3 itemprop="name">Retirada y Recogida de Escombros</h3>
-          <p itemprop="description">Contenedores de 8 m³ para escombros y tierras de obra, con retirada y transporte
+          <h3>Retirada y Recogida de Escombros</h3>
+          <p>Contenedores de 8 m³ para escombros y tierras de obra, con retirada y transporte
             a vertedero autorizado.</p>
         </div>
       </div>
@@ -600,18 +473,14 @@
         <p class="section-desc">Solicita tu presupuesto sin compromiso. Respondemos en menos de 24 horas.</p>
       </div>
       <div class="contacto-layout">
-        <div class="contacto-info" itemscope itemtype="https://schema.org/LocalBusiness">
-          <meta itemprop="name" content="Excavaciones y Servicios Arturo S.L.">
-          <meta itemprop="url" content="https://www.obratudela.com">
-          <meta itemprop="image" content="https://www.obratudela.com/img/logo.jpg">
+        <div class="contacto-info">
           <div class="contacto-item">
             <div class="contacto-icon">📍</div>
             <div>
               <h3>Dirección</h3>
-              <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-                <span itemprop="streetAddress">Calle Manzano, 2</span><br>
-                <span itemprop="postalCode">47320</span> <span itemprop="addressLocality">Tudela de Duero</span>, <span
-                  itemprop="addressRegion">Valladolid</span>
+              <p>
+                <span>Calle Manzano, 2</span><br>
+                <span>47320</span> <span>Tudela de Duero</span>, <span>Valladolid</span>
               </p>
             </div>
           </div>
@@ -619,27 +488,27 @@
             <div class="contacto-icon">📞</div>
             <div>
               <h3>Teléfono</h3>
-              <a href="tel:+34607444903" itemprop="telephone">607 444 903</a>
+              <a href="tel:+34607444903">607 444 903</a>
             </div>
           </div>
           <div class="contacto-item">
             <div class="contacto-icon">✉️</div>
             <div>
               <h3>Email</h3>
-              <a href="mailto:excavacionesart@gmail.com" itemprop="email">excavacionesart@gmail.com</a>
+              <a href="mailto:excavacionesart@gmail.com">excavacionesart@gmail.com</a>
             </div>
           </div>
           <div class="contacto-item">
             <div class="contacto-icon">🏢</div>
             <div>
               <h3>Empresa</h3>
-              <p><span itemprop="legalName">Excavaciones y Servicios Arturo S.L.</span><br>NIF: <span
-                  itemprop="taxID">B47489612</span></p>
+              <p><span>Excavaciones y Servicios Arturo S.L.</span></p>
             </div>
           </div>
-          <div style="display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;">
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
             <a href="pages/gestor-presupuestos.html" class="btn-primary contacto-cta">📋 Gestor Básico<br><small style="font-size: 0.75em; opacity: 0.8;">63.447 partidas</small></a>
             <a href="pages/calculadora-ia.html" class="btn-primary contacto-cta">🧮 Presupuesto IA<br><small style="font-size: 0.75em; opacity: 0.8;">Cálculo inteligente</small></a>
+            <a href="pages/licitaciones.html" class="btn-primary contacto-cta">🏛️ Licitaciones<br><small style="font-size: 0.75em; opacity: 0.8;">Obra pública en BC3</small></a>
           </div>
         </div>
       </div>
@@ -650,10 +519,10 @@
   <!-- ── FOOTER ── -->
   <footer>
     <div class="footer-left">
-      <img src="img/logo.jpg" alt="ObraTudela" width="300" height="225" decoding="async" loading="lazy">
+      <img src="img/logo.jpg" alt="ObraTudela" width="43" height="32" decoding="async" loading="lazy">
       <span>ObraTudela</span>
     </div>
-    <p class="footer-copy">© 2026 Excavaciones y Servicios Arturo S.L. · NIF B47489612 · Tudela de Duero, Valladolid</p>
+    <p class="footer-copy">© 2026 Excavaciones y Servicios Arturo S.L. · Tudela de Duero, Valladolid</p>
     <div class="footer-links">
       <a href="pages/aviso-legal.html">Aviso legal</a>
       <a href="pages/api-agentes.html">API para agentes de IA</a>
@@ -674,27 +543,8 @@
     <p class="lightbox-contador" id="lightboxObraContador"></p>
   </div>
 
-  <script src="js/index.js" defer></script>
-  <script src="js/global-features.js" defer></script>
-
-  <script>
-    // Toggle menú desplegable de presupuestos
-    function togglePresupuestosMenu() {
-      const dropdown = document.getElementById('presupuestosDropdown');
-      dropdown.classList.toggle('active');
-    }
-
-    // Cerrar menú al hacer clic fuera
-    document.addEventListener('click', function(event) {
-      const dropdown = document.getElementById('presupuestosDropdown');
-      const target = event.target;
-
-      if (!target.closest('.presupuestos-dropdown') &&
-          !target.textContent.includes('Presupuestos')) {
-        dropdown.classList.remove('active');
-      }
-    });
-  </script>
+  <script src="js/index.js?v=2" defer></script>
+  <script src="js/global-features.js?v=2" defer></script>
 
 </body>
 

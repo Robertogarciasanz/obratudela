@@ -2,7 +2,7 @@
   .page-hero {
     background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('../img/retro-pequena-800w.webp') center/cover no-repeat;
     background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), image-set(url('../img/retro-pequena-800w.webp') type("image/webp")) center/cover no-repeat;
-    padding: 64px 40px 56px;
+    padding: 120px 40px 56px;
     text-align: center;
   }
   .page-hero-tag {
@@ -31,7 +31,11 @@
   .btn-cta:hover { background: var(--orange2); transform: scale(1.03); }
 
   /* MAIN */
-  main { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+  .obras-cuerpo { max-width: 900px; margin: 0 auto; padding: 48px 24px 80px; }
+  .obras-titulo {
+    font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.8rem;
+    letter-spacing: 1px; text-align: center; margin-bottom: 20px;
+  }
 
   .section-intro { text-align: center; margin-bottom: 40px; }
   .section-intro p {
@@ -90,6 +94,6 @@
 
   @media (max-width: 600px) {
     nav { padding: 0 16px; }
-    .page-hero { padding: 48px 20px 40px; }
-    main { padding: 32px 16px 60px; }
+    .page-hero { padding: 104px 20px 40px; }
+    .obras-cuerpo { padding: 32px 16px 60px; }
   }

@@ -60,8 +60,8 @@
   <meta name="apple-mobile-web-app-title" content="ObraTudela">
   <script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('../sw.js').catch(() => {}); }); }</script>
   <link rel="stylesheet" href="../css/global.css">
-  <link rel="stylesheet" href="../css/header.css">
-  <link rel="stylesheet" href="../css/correcciones.css">
+  <link rel="stylesheet" href="../css/header.css?v=2">
+  <link rel="stylesheet" href="../css/correcciones.css?v=2">
   <link rel="stylesheet" href="../css/anuncios.css">
 </head>
 
@@ -82,9 +82,9 @@
       </a>
 
       <nav class="main-nav">
-        <a href="index.html#inicio">Inicio</a>
+        <a href="../index.html#inicio">Inicio</a>
         <div class="nav-dropdown">
-          <a href="index.html#servicios" class="nav-dropdown-toggle">Servicios</a>
+          <a href="../index.html#servicios" class="nav-dropdown-toggle">Servicios</a>
           <div class="nav-dropdown-menu">
             <a href="obras.html">Obras y Reformas</a>
             <a href="https://mqduero.es/" target="_blank" rel="noopener">Alquileres</a>
@@ -92,8 +92,8 @@
             <a href="topografia.html">Topografía</a>
           </div>
         </div>
-        <a href="index.html#contacto">Contacto</a>
-        <a href="#" onclick="event.preventDefault(); togglePresupuestosMenu()">Presupuestos ▾</a>
+        <a href="../index.html#contacto">Contacto</a>
+        <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Presupuestos ▾</button>
       </nav>
 
       <button class="hamburger-menu" id="hamburgerMenu" aria-label="Abrir menú" aria-expanded="false">
@@ -106,14 +106,14 @@
 
   <!-- PANEL MENÚ MÓVIL -->
   <div class="mobile-menu" id="mobileMenuPanel">
-    <a href="index.html#inicio">Inicio</a>
-    <a href="index.html#servicios">Servicios</a>
+    <a href="../index.html#inicio">Inicio</a>
+    <a href="../index.html#servicios">Servicios</a>
     <a href="obras.html" style="padding-left: 20px;">&ndash; Obras y Reformas</a>
     <a href="https://mqduero.es/" target="_blank" rel="noopener" style="padding-left: 20px;">&ndash; Alquileres</a>
     <a href="anuncios.html" style="padding-left: 20px;">&ndash; Anuncios</a>
     <a href="topografia.html" style="padding-left: 20px;">&ndash; Topografía</a>
-    <a href="index.html#contacto">Contacto</a>
-    <a href="#" onclick="event.preventDefault(); togglePresupuestosMenu()">Presupuestos ▾</a>
+    <a href="../index.html#contacto">Contacto</a>
+    <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Presupuestos ▾</button>
   </div>
 
   <!-- Menú Desplegable Presupuestos -->
@@ -126,6 +126,10 @@
     <a href="calculadora-ia.html">
       🧮 Presupuesto con IA
       <small>Cálculo inteligente de presupuestos</small>
+    </a>
+    <a href="licitaciones.html">
+      🏛️ Licitaciones públicas
+      <small>Presupuestos de obra pública en BC3</small>
     </a>
   </div>
 
@@ -237,7 +241,7 @@
   <!-- FOOTER -->
   <footer>
     <div class="footer-logo">Obra<span>Tudela</span></div>
-    <p>Excavaciones y Servicios Arturo S.L. · NIF B47489612 · Tudela de Duero, Valladolid</p>
+    <p>Excavaciones y Servicios Arturo S.L. · Tudela de Duero, Valladolid</p>
     <p style="margin-top:12px;">
       <a href="aviso-legal.html">Aviso legal</a>
       <a href="tel:+34607444903">607 444 903</a>
@@ -282,22 +286,7 @@
 
   <script src="../js/global.js" defer></script>
   <script src="../js/anuncios.js" defer></script>
-  <script src="../js/global-features.js" defer></script>
-
-  <script>
-    function togglePresupuestosMenu() {
-      const dropdown = document.getElementById('presupuestosDropdown');
-      dropdown.classList.toggle('active');
-    }
-    document.addEventListener('click', function(event) {
-      const dropdown = document.getElementById('presupuestosDropdown');
-      const target = event.target;
-      if (!target.closest('.presupuestos-dropdown') &&
-          !target.textContent.includes('Presupuestos')) {
-        dropdown.classList.remove('active');
-      }
-    });
-  </script>
+  <script src="../js/global-features.js?v=2" defer></script>
 </body>
 
 </html>
