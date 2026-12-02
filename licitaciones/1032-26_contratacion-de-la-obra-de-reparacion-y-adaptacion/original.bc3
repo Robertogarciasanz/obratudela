@@ -1,0 +1,803 @@
+~V|RIB Spain|FIEBDC-3/2020\31072026|Presto 25.01||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\2\3\2\2\2\2\EUR\|3\17\6\0\21|3\2\\3\3\\2\2\2\2\2\2\2\2\EUR\|
+~X||GWP-total_C1\Potencial de calentamiento global total\kg CO2eq\H2O\Consumo de agua\m3\GWP-total_B2\Potencial de calentamiento global\kg CO2 eq.\mp\Materia prima\%\GWP-total_B1\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B6\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B4\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B7\Potencial de calentamiento global\kg CO2 eq.\ce\Coste energético\MJ\GWP-total_A1\Potencial de calentamiento global\kg CO2 eq.\ce\Coste energético\MJ\GWP-total_C\Potencial de calentamiento global\kg CO2 eq.\pre\Contenido reciclado preconsumo\%\GWP-total_B\Potencial de calentamiento global\kg CO2 eq.\post\Contenido reciclado postconsumo\%\GWP-total_A5\Potencial de calentamiento global total\kg CO2eq\GWP-total_D\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A2\Potencial de calentamiento global\kg CO2 eq.\GWP-total_C2\Potencial de calentamiento global total\kg CO2eq\GWP-total_B3\Potencial de calentamiento global\kg CO2 eq.\eCO2\Emisión de CO2\kg CO2eq\GWP-total_B5\Potencial de calentamiento global\kg CO2 eq.\GWP-total_C4\Potencial de calentamiento global total\kg CO2eq\GWP-total_A3\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A1-A3\Potencial de calentamiento global\kg CO2eq\GWP-total_A4\Potencial de calentamiento global total\kg CO2eq\eCO2\Emisión de CO2\kg CO2eq\GWP-total_C3\Potencial de calentamiento global total\kg CO2eq\GWP-total_A0\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A0\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A1\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A1-A3\Potencial de calentamiento global\kg CO2eq\GWP-total_A2\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A3\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A4\Potencial de calentamiento global total\kg CO2eq\GWP-total_A5\Potencial de calentamiento global total\kg CO2eq\GWP-total_B\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B1\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B2\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B3\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B4\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B5\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B6\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B7\Potencial de calentamiento global\kg CO2 eq.\GWP-total_C\Potencial de calentamiento global\kg CO2 eq.\GWP-total_C1\Potencial de calentamiento global total\kg CO2eq\GWP-total_C2\Potencial de calentamiento global total\kg CO2eq\GWP-total_C3\Potencial de calentamiento global total\kg CO2eq\GWP-total_C4\Potencial de calentamiento global total\kg CO2eq\GWP-total_D\Potencial de calentamiento global\kg CO2 eq.\ler\Lista Europea de Residuos\\m\Masa\kg\v\Volumen\m3\|
+~C|%0200|%|Costes directos complementarios|2||0|
+~X|%0200|H2O\0\ce\0\ce\0\eCO2\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\m\0\v\0\|
+~C|%50500|%|Material auxiliar|5|010424|0|
+~X|%50500|GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\H2O\0\ce\0\ce\0\eCO2\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\m\0\v\0\|
+~C|%PM0200|%|Pequeño Material|2|270318|0|
+~A|%PM0200|MATERIAL\PEQUEÑO\|
+~X|%PM0200|H2O\0\ce\0\ce\0\eCO2\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\m\0\v\0\|
+~C|01#||DEMOLICIONES Y TRABAJOS PREVIOS|11442.69|010424|0|
+~D|01#|E01EKM010m\1\45.47\E01EIE020\1\1\E01EIF001\1\1\E01EIF010\1\1\E01DFC240m\1\169.54\E01EWM030\1\1.94\E01EEA010\1\107.39\E01DEC010\1\40.24\E01EFC030\1\3.96\E01EPP050\1\71.5\E01EPS010\1\86.34\U01CRL005\1\271.8\E01DFC020\1\11.36\E01ESS030\1\1.23\E01EIS170\1\3.5\|
+~C|02#||ACONDICIONAMIENTO DEL TERRENO|1047.79|270318|0|
+~D|02#|E02ZM030\1\43.08\E02SZ080\1\27.52\|
+~C|03#||ESTRUCTURA, REFUERZOS Y ALBAÑILERIA|2483.05|020116|0|
+~D|03#|E06CLP040\1\3.76\EAK010\1\5.54\R01REA020\1\283.34\E07WS050\1\4.2\E05CK050m\1\4\E07RC060\1\4.2\E07RE010\1\14.85\|
+~C|04#||VASO DE PISCINA/DEPÓSITO|39490.62|010110|0|
+~D|04#|E04SMT040m2\1\38.5\E05NB080m\1\178\E05NB040m\1\560\UPG025L2\1\59.8\E04SMT040\1\167.4\E04LA1dda\1\6.5\E04MDT160M\1\11.53\E06CLP010\1\42.97\E07CTC020M\1\18.38\|
+~C|05#||INSTALACIONES|57145.19|270318|0|
+~D|05#|05.01\1\1\05.02\1\1\05.03\1\1\05.04\1\1\05.05\1\1\|
+~X|05|ce\151.45\eCO2\7.45\|
+~C|05.01#||ELECTRICIDAD|11842.96|270318|0|
+~D|05.01#|INT01.01\1\1\INT01.03\1\1\INT01.04\1\1\|
+~C|05.02#||DEPURACIÓN|40189.64|140122|0|
+~D|05.02#|D37RJ009\1\1\D37RP105\1\1\D38RP0200\1\1\|
+~X|05.02|ce\151.45\eCO2\7.45\|
+~C|05.03#||FONTANERÍA - RIEGO|2366.72|270318|0|
+~D|05.03#|INT03.01\1\1\INT03.02\1\1\|
+~C|05.04#||PROTECCIÓN CONTRA INCENDIOS|179.94|281221|0|
+~D|05.04#|08PIE90023\1\1\08PIE90033\1\1\08PIS90105\1\3\08PIS90107\1\2\|
+~C|05.05#||SANEAMIENTO|2565.93|270318|0|
+~D|05.05#|U14C014\1\1\E03AACR030\1\4\E03ISF010\1\2\E03CPE350\1\14.8\E03CPE345\1\9.6\|
+~C|06#||PAVIMENTOS Y REVESTIMIENTOS|50751.15|020116|0|
+~D|06#|E08PNR110\1\73.95\E08EM150\1\14.32\E08EM170\1\16.32\NIA120F\1\378.55\U16SR025\1\167\U16SR020\1\71.25\U16SP020\1\55.8\U16SR045\1\12\E11HF010\1\40.8\|
+~C|07#||CERRAJERÍA Y CARPINTERÍA METÁLICA|9765.6|010424|0|
+~D|07#|E13JDVA010m\1\4.2\E13JDBI030\1\28\|
+~C|08#||EQUIPAMIENTO|7033.06|160122|0|
+~D|08#|UPS010\1\1\U10SE080\1\5\|
+~C|08ECC00126|m|CIRCUITO MONOFÁSICO 3x1,5 mm2 H07Z1-K(AS) SUPERFICIE|5.11|160122|0|
+~D|08ECC00126|O01BL200\1\0.093\IE01900\1\3.03\WW00300\1\0.6\WW00400\1\0.3\IE17100\1\1.01\|
+~T|08ECC00126|Circuito monofásico instalado con cable de cobre de tres conductores  H07Z1-K(AS) de 1,5 mm2 de sección nominal, aislado con tubo de PVC rígido de 20 mm de diámetro, en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección REBT hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECC00127|m|CIRCUITO MONOFÁSICO 3x2,5 mm2 H07Z1-K(AS) SUPERFICIE|5.72|160122|0|
+~D|08ECC00127|O01BL200\1\0.093\IE02000\1\3.03\IE17100\1\1.01\WW00300\1\0.6\WW00400\1\0.3\|
+~T|08ECC00127|Circuito monofásico instalado con cable de cobre de tres conductores  H07Z1-K(AS) de 2,5 mm2 de sección nominal, aislado con tubo de PVC rígido de 20 mm de diámetro, en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección REBT hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECC00129|m|CIRCUITO MONOFÁSICO 3x6 mm2 H07Z1-K(AS) SUPERFICIE|8.81|160122|0|
+~D|08ECC00129|O01BL200\1\0.093\IE02200\1\3.03\IE17105\1\1.01\WW00300\1\0.6\WW00400\1\0.5\|
+~T|08ECC00129|Circuito monofásico instalado con cable de cobre de tres conductores  H07Z1-K(AS) de 6 mm2 de sección nominal, aislado con tubo de PVC rígido de 25 mm de diámetro, en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección REBT hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECC00130|m|CIRCUITO MONOFÁSICO 3x10 mm2 RZ1-K(AS) SUPERFICIE|25.09|160122|0|
+~D|08ECC00130|O01BL200\1\0.093\IE02750N\1\3.03\IE17105\1\1.01\WW00300\1\0.6\WW00400\1\0.5\|
+~T|08ECC00130|Circuito monofásico instalado con cable de cobre de tres conductores RZ1-K(AS) de 10 mm2 de sección nominal, aislado con tubo de PVC rígido de 25 mm de diámetro, en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección REBT hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECC00210|m|CIRCUITO TRIFÁSICO 3x25+2x16 mm2 H07Z1-K(AS) EMPOTRADO|40.37|160122|0|
+~D|08ECC00210|ATC00100\1\0.028\O01BL200\1\0.093\IE02600\1\2.02\IE02800e\1\3.03\IE12400\1\1.01\WW00300\1\0.5\WW00400\1\1\|
+~T|08ECC00210|Circuito trifásico instalado con cable de cobre de tres conductores H07Z1-K(AS) de 25 mm2 y dos H07Z1-K(AS) de 16 mm2 de sección nominal, empotrado y aislado con tubo de PVC flexible de 48 mm, de diámetro, incluso p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección REBT hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECK00145|m|MANGUERA Cu RZ1-K(AS) 0.6/1 KV 5X2.5mm2|3.87|160122|0|
+~D|08ECK00145|O01BL200\1\0.043\IE14205\1\1.01\WW00400\1\1\WW00300\1\0.5\|
+~T|08ECK00145|Conductor eléctrico, instalado con cable, de cinco conductores RZ1-K(AS) de 2,5 mm2 de sección nominal y 0,6/1kV de tensión nominal, con aislamiento de polietileno reticulado (XLPE) y cubierta de Poliolefina termoplástica, bajo tubo o en bandeja, incluso p.p. de cajas de derivación y ayudas de albañilería. Según normas UNE, REBT y de la compañía suministradora. Medida la longitud ejecutada|
+~C|08ECW0705|m|TUBO RÍGIDO DIÁM. 25 MM LIBRE HALÓGENOS|4.52|120526|0|
+~D|08ECW0705|O01BL200\1\0.037\O01OA060\1\0.047\IE17105\1\1.01\|
+~T|08ECW0705|Tubo rígido de policarbonato, exento de halógenos según UNE-EN 50267-2-2, enchufable, curvable en caliente, de color gris RAL 7035, de 25 mm de diámetro nominal, para instalaciones eléctricas en edificios públicos y para evitar emisiones de humo y gases ácidos. Resistencia a la compresión 1250 N, resistencia al impacto 6 julios, temperatura de trabajo -15°C hasta 90°C, con grado de protección IP44 según UNE 20324, propiedades eléctricas: aislante, no propagador de la llama. Según UNE-EN 61386-1 y UNE-EN 61386-22. Incluso abrazaderas, elementos de sujeción y accesorios (curvas, manguitos, tes, codos y curvas flexibles) y cajas de registro. Construido según REBT. Medida la longitud ejecutada.|
+~C|08ELL00027|u|PUNTO DE LUZ CONMUTADO MÚLTIPLE MONTAJE SUPERFICIAL|144.82|281221|0|
+~D|08ELL00027|O01BL200\1\2.794\O01OA060\1\0.14\IE01900\1\60\IE07500\1\2\IE12500\1\20.2\WW00300\1\9\WW00400\1\1.2\|
+~T|08ELL00027|Punto de luz conmutado múltiple, en montaje superficial, instalado con cable de cobre H07Z1-K(AS) de 1,5 mm2 de sección nominal, aislado con tubo de PVC rígido de 20 mm de diámetro y 1 mm de pared, interruptores de corte bipolar, formado por caja estanca, mecanismo y tapa articulada, colocado con prensaestopas, muelle de acero inoxidable y conos, incluso cajas de conexiones, grapas, ayudas de albañilería y conexiones; construido según REBT. Medida la cantidad ejecutada.|
+~C|08ELL00035|u|PUNTO DE LUZ CONMUTADO MONTAJE SUPERFICIAL|103.82|281221|0|
+~D|08ELL00035|O01BL200\1\1.583\O01OA060\1\0.13\IE01900\1\36\IE07500\1\2\IE12500\1\13.2\WW00300\1\18\WW00400\1\2\|
+~T|08ELL00035|Punto de luz conmutado, en montaje superficial, instalado con cable de cobre H07Z1-K(AS) de 1,5 mm2 de sección nominal, aislado con tubo de PVC rígido de 20 mm de diámetro y 1 mm de pared, interruptores de corte bipolar, formado por caja estanca, mecanismo y tapa articulada, colocado con prensaestopas, muelle de acero inoxidable y conos, incluso cajas de conexiones, grapas, ayudas de albañilería y conexiones; construido según REBT. Medida la cantidad ejecutada.|
+~C|08ELW00002|u|PUNTO DE LUZ DE EMERGENCIA EN MONTAJE SUPERFICIAL|39.99|160122|0|
+~D|08ELW00002|O01BL200\1\0.931\O01OA060\1\0.065\IE01900\1\18\IE12500\1\6.06\WW00300\1\3\WW00400\1\0.5\|
+~T|08ELW00002|Punto de luz de emergencia, en montaje superficial, instalado con cable de cobre H07Z1-K(AS) de 1,5 mm2 de sección nominal, aislado con tubo de PVC rígido de 20 mm de diámetro, y 1 mm de pared, incluso p.p. de cajas de conexiones, grapas, ayudas de albañilería y conexiones construido según REBT. Medida la cantidad ejecutada.|
+~C|08EPP00003|u|ARQUETA DE CONEXIÓN DE PUESTA A TIERRA DE 38x50x25 cm|131.8|270318|0|
+~D|08EPP00003|ATC00200\1\2.328\O01BL200\1\0.466\A02A080\1\0.005\P03AC090\1\3.5\P03AL160\1\3.5\P01HCM003\1\0.03\P01LT010\1\16\IE11600\1\1\WW00300\1\1\WW00400\1\1\|
+~T|08EPP00003|Arqueta de conexión de puesta a tierra de 38x50x25cm formada por fábrica de ladrillo macizo de medio pie de espesor, solera de hormigón HM-20 y tapa de hormigón HM-20 con cerco de perfil laminado L 60.6, tubo de fibrocemento de 60 mm de diámetro interior y punto de puesta a tierra, incluso excavación, relleno y conexiones; construida según REBT. Medida la cantidad ejecutada.|
+~C|08EPP00005e|u|PICA DE PUESTA A TIERRA|37.41|160122|0|
+~D|08EPP00005e|O01A050\1\0.652\IE11300\1\1\IE03800e\1\1.01\WW00300\1\3\|
+~T|08EPP00005e|Pica de puesta a tierra formada por electrodo de acero recubierto de cobre de 14 mm de diámetro y 2 m de longitud, incluso colocación de conductor de cobre aislado de 16 mm2 de sección nominal, hincado de la pica y conexiones, construida según REBT. Medida la cantidad ejecutada.|
+~C|08EPP00054e|m|DERIVACIÓN ELEMENTOS METÁLICOS|3.81|160122|0|
+~D|08EPP00054e|ATC00100\1\0.028\O01BL200\1\0.039\IE02200\1\1.01\IE12010\1\1.01\WW00300\1\0.3\WW00400\1\0.5\|
+~T|08EPP00054e|Derivación de elementos metálicos a red equipotencial, con conductor de cobre aislado H07Z1-K de 6 mm2 de sección nominal, 450/750 V, colocar verde-amarillo, empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, incluso ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde el elemento metálico hasta la conducción de puesta a tierra.|
+~C|08EPP00101e|m|LÍNEA PRINCIPAL PUESTA TIERRA 16 mm2|5.33|160122|0|
+~D|08EPP00101e|O01BL200\1\0.047\O01OA060\1\0.047\IE02600e\1\1.01\IE12010\1\1.01\WW00300\1\0.3\WW00400\1\0.5\|
+~T|08EPP00101e|Línea principal de puesta a tierra instalada con conductor de cobre aislado de 16 mm2 de sección nominal, 450/750 V, colocado bajo tubería PE ligera de 90 mm de diámetro, incluso p.p. de cajas de derivación y conexión al punto de puesta a tierra; construida según REBT. Medida longitud ejecutada.|
+~C|08EPP00152|m|CONDUCCIÓN PUESTA TIERRA, COND. COBRE DESNUDO 35 mm2|9.88|120526|0|
+~D|08EPP00152|O01BL200\1\0.14\O01OA060\1\0.047\IE03800\1\1.01\|
+~T|08EPP00152|Conducción de puesta a tierra enterrada a una profundidad no menor de 0,8 m, instalada con conductor de cobre desnudo de 35 mm2 de sección nominal, incluso excavación, relleno, p.p. de ayudas de albañilería y conexiones; construida según REBT. Medida longitud ejecutada desde la arqueta de conexión hasta la ultima pica.|
+~C|08ETT00026|u|TOMA CORRIENTE MONTAJE SUPERFICIAL 16 A CON 2,5 mm2|32.42|160122|0|
+~D|08ETT00026|O01BL200\1\0.466\O01OA060\1\0.047\IE01500\1\1\IE02000\1\9\IE12500\1\3.03\WW00300\1\3\WW00400\1\0.5\|
+~T|08ETT00026|Toma de corriente en montaje superficial de 16 A con puesta a tierra, instalada con cable de cobre H07Z1-K(AS) de 2,5 mm2 de sección nominal, aislado con tubo de PVC rígido de 20 mm de diámetro y 1 mm de pared, toma de corriente formada por caja estanca, mecanismo y tapa articulada, colocado con prensaestopas, muelles de acero inoxidable y conos, incluso cajas de conexiones, grapas, ayudas de albañilería y conexiones; construida según REBT. Medida la cantidad ejecutada.|
+~C|08EWW00150e|u|ARMARIO CUADRO MANDO Y PROTECCIÓN SUPERFICIE 540x400x200mm|2317.09|160122|0|
+~D|08EWW00150e|O01BL200\1\4.656\O01A050\1\0.931\IE16055e\1\1\IE10705e\1\1\IE14800e\1\1\IE10710e\1\1\IE14100e\1\1\IE14105e\1\2\IE14015e\1\1\IE08500\1\3\IE08600e\1\1\IE09610e\1\1\IE14810e\1\1\WW00300\1\10\WW00400\1\10\|
+~T|08EWW00150e|Armario para cuadro de mando y distribución, de superficie, de dimensiones aproximadas 540x400x200mm. IP66. IK10. Clase II. Tensión de aislamiento 1000V. Caja de poliéster reforzado con fibra de vidrio. Autoextinguible 960 °C. Puerta reversible, con apertura de 180°. Ejes inoxidables imperdibles. Tipo de cierre doble barra con 2 cierres. Placa de montaje plana de acero. Incluido carriles, embarrados de circuitos y protección, mecanismos de protección diferencial y magnetotérmica, contactores, y demás elementos según esquema. Incluso dsmontaje y montaje de protecciones de cuadro eléctrico existente a mantener. Totalmente cableado, conexionado y rotulado. Instalado según normas UNE, REBT e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~C|08EWW00200e_1|u|ARMARIO CUADRO MANDO Y PROTECCIÓN SUPERFICIE 800x600x300mm|3910.34|160122|0|
+~D|08EWW00200e_1|O01BL200\1\4.656\O01A050\1\1.862\IE16050e\1\1\IE10700e\1\1\IE10800e\1\2\IE08500\1\6\IE13940e\1\2\IE0825e\1\2\IE00040e\1\1\IE14005_1\1\5\IE13930e_1\1\2\IE14000_1\1\3\IE0835e_1\1\2\IE0830e_1\1\2\IE0920e_1\1\1\WW00300\1\20\WW00400\1\20\|
+~T|08EWW00200e_1|Armario para cuadro de mando y distribución, de superficie, de dimensiones aproximadas 800x600x300mm. IP66. IK10. Clase II. Tensión de aislamiento 1000V. Caja de poliéster reforzado con fibra de vidrio. Autoextinguible 960 °C. Puerta reversible, con apertura de 180°. Ejes inoxidables imperdibles. Tipo de cierre doble barra con 2 cierres. Placa de montaje plana de acero. Incluido carriles, embarrados de circuitos y protección, mecanismos de protección diferencial y magnetotérmica, contactores, y demás elementos según esquema, y por equipo de bombeo: selector de 3 posiciones (MAN-0-AUT), piloto led de señalización verde (bomba en marcha), piloto led de señalización rojo (fallo térmico bomba), piloto led de señalización ámbar (falta de flujo, alarma químico), pulsador de parada de emergencia, así como elementos de medida de tensión y amperaje, en frontal de caja. Totalmente cableado, conexionado y rotulado. Instalado según normas UNE, REBT e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~C|08EWW00500e|u|PANTALLA ESTANCA LED 60W 6000K DV60-6|55.36|160122|0|
+~D|08EWW00500e|O01BL200\1\0.372\IEW0010\1\1\WW00300\1\1\WW00400\1\1\|
+~A|08EWW00500e|INCLINABLE\ILUMINACION\INYECTADO\CONEXIONADO\PROTECCION\TEMPERATURA\INSTALADO\REGLAMENTO\ARQUITECTONICA\INTEGRADO\EQUIPADO\ANCLAJE\OPTICA\POTENCIA\DRIVER\MODULO\MARCADO\REPLANTEO\CLASE\TEMPLADO\GRADO\SUELO\COLOR\ACCESORIOS\VIDRIO\CONSUMO\RECTANGULAR\ALUMINIO\MEDIO\PROYECTOR\CIERRE\INCLUYENDO\PARED\CARCASA\TECHO\COLOCAR\|
+~T|08EWW00500e|Pantalla estanca led modelo DV60-6 o equivalente. Flujo: 8250lm. CRI: 80%. Temperatura de color: 6000K. Ángulo de apertura: 135º. Versión: Estándar. Modo de instalación: Adosada techo directa. Eficiencia: 80%. Expectativa de vida: 54.000h L70B10. Elipses de MacAdam: 3. UGR: 22. Alimentación: 220-240V 50/60Hz. Potencia: 54W. Consumo: 60W. Factor de potencia: 0,9. Clase: II. IP: 66. IK: 08. Hilo incandescente: 850ºC. Acabado: Blanco. Dimensiones: 1500x53x41mm. Peso: 0,61kg. Temperatura de trabajo: de -20ºC a 40ºC. Instalada, incluso anclajes y conexionado.|
+~C|08FFP90020|m|CANALIZACIÓN POLIETILENO RETICULADO, EMPOTRADA, DIÁM. 20x1,9 mm|6.3|281221|0|
+~D|08FFP90020|ATC00200\1\0.028\O01BO170\1\0.056\IF92951\1\1.01\IF92974\1\1.01\WW00300\1\3.05\WW00400\1\0.7\|
+~T|08FFP90020|Canalización de polietileno retículado, empotrado, de 20 mm de diámetro exterior y 1,90 mm de espesor, apto uso alimentario, PN 10, incluso p.p. de enfundado de protección, piezas especiales, pequeño material y ayudas de albañilería; instalada según CTE. Medida la longitud ejecutada.|
+~C|08FFP90040|m|CANALIZACIÓN POLIETILENO RETICULADO, EMPOTRADA, DIÁM. 32x2,9 mm|14.35|281221|0|
+~D|08FFP90040|ATC00200\1\0.033\O01BO170\1\0.065\IF92953\1\1.01\IF92976\1\1.01\WW00300\1\11.1\WW00400\1\0.7\|
+~T|08FFP90040|Canalización de polietileno retículado, empotrado, de 32 mm de diámetro exterior y 2,90 mm de espesor, apto uso alimentario, PN 10, incluso p.p. de enfundado de protección, piezas especiales, pequeño material y ayudas de albañilería; instalada según CTE. Medida la longitud ejecutada.|
+~C|08FGW00002|u|EQUIPO GRIFERÍA PUNTO RIEGO EN PARAM. VERTICAL|25.76|281221|0|
+~D|08FGW00002|O01BO170\1\0.186\IF12900\1\1\WW00300\1\1\WW00400\1\1\|
+~T|08FGW00002|Equipo de grifería para punto de riego en paramento vertical, formado por llaves, cruceta cromada de primera calidad; construido según CTE e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~C|08FVL00095N|u|LLAVE PASO CON GRIFO DE VACIADO 2"|46.6|160122|0|
+~D|08FVL00095N|O01BO170\1\0.233\WW00400\1\1\IF22310N\1\1\|
+~T|08FVL00095N|Llave de paso con grifo de vaciado colocada en canalización de 2" de diámetro, incluso pequeño material; construida según CTE, e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~C|08PIE90023|u|EXTINTOR MÓVIL DE POLVO ABC, 6 KG EFICACIA 21A-113B C|30.05|281221|0|
+~D|08PIE90023|ATC00400\1\0.093\IP07801\1\1\WW00300\1\1\WW00400\1\1\|
+~T|08PIE90023|Extintor móvil de polvo abc, con 6kg. de capacidad eficacia 21A-113B, formado por recipiente de chapa de acero electrosoldada, con presión incorporada, válvula de descarga, de asiento con palanca para interrupción manómetro, herrajes de cuelgue, placa de timbre, incluso pequeño material, montaje y ayudas de albañilería. Instalado según CTE. Medida la cantidad ejecutada.|
+~C|08PIE90033|u|EXTINTOR MÓVIL DE ANHIDRIDO CARBÓNICO, 5KG EFICACIA 89B|88.78|281221|0|
+~D|08PIE90033|ATC00400\1\0.093\IP07301\1\1\WW00300\1\1\WW00400\1\1\|
+~T|08PIE90033|Extintor móvil de anhídrido carbónico, con 5 Kg. de capacidad, eficacia 89B, formado por recipiente de chapa de acero electrosoldada, con presión incorporada, válvula de descarga, de asiento con palanca para interrupción, manómetro, herrajes de cuelgue, placa de timbre, incluso pequeño material, montaje y ayudas de albañilería. Instalado según CTE. Medida la cantidad ejecutada.|
+~C|08PIS00015e|u|LUMINARIA EMERGENCIA 150 Lúm. DE-150L|61.48|160122|0|
+~D|08PIS00015e|O01BL200\1\0.279\IP04000e\1\1\WW00300\1\1\WW00400\1\1\|
+~T|08PIS00015e|Luminaria de emergencia modelo DE-150L o equivalente. Flujo: 170lm. Autonomia: 1h. Batería: Ni-Cd 3.6V/600mAh. Modo de funcionamiento: No permanente. Compatible con telemando S-TE. Versión: Estándar. Temperatura de color: 5700K. CRI: 80. Alimentación: 230V 50/60Hz. Potencia: 0,6W. Factor de potencia: 0,07. Clase: II. Modo de instalación: Superficie. IP: 65. IK: 10. Hilo incandescente: 850ºC. Descripción de materiales: Base: ABS Autoextinguible. Tapabornas: Policarbonato. Difusor: Policarbonato. Óptica: Policarbonato. Junta: Caucho EPDM. Grapas: Acero Inoxidable. Acabado: Blanco. Dimensiones: 361x131x69mm. Peso: 0,75kg. Temperatura de trabajo: de 5ºC a 35ºC. Fabricado según la norma: UNE 60598-2-22. Instalada, incluso anclajes y conexionado.|
+~C|08PIS90105|u|ROTULO SALIDA, DIM 297X210 MM|11.17|281221|0|
+~D|08PIS90105|ATC00400\1\0.093\IP05212\1\1\WW00300\1\1\WW00400\1\1\|
+~T|08PIS90105|Rótulo de señalización fotoluminiscente, de identificación de medios de salidas, dimensión 297x210mm incluso pequeño material y montaje; según CTE. Medido la unidad instalada.|
+~C|08PIS90107|u|ROTULO MEDIOS DE INTERVENCIÓN DIM 297X210 MM|11.17|281221|0|
+~D|08PIS90107|ATC00400\1\0.093\IP05207\1\1\WW00300\1\1\WW00400\1\1\|
+~T|08PIS90107|Rótulo de señalización fotoluminiscente, de identificación de medios de intervención, dimensión 297x210 mm incluso pequeño material y montaje; según CTE. Medido la unidad instalada.|
+~C|09#||GESTIÓN DE RESIDUOS|2570.73|020116|0|
+~D|09#|G03BE045\1\9.6\G02C080\1\15.56\G01VRP020\1\1\G01VRM010\1\1\R01VRC010\1\1\G01RVA010\1\1\|
+~C|A01MA020|m3|MORTERO CEMENTO M-15 C/HORMIGONERA|122|270318|0|
+~D|A01MA020|O01OA070\1\1.583\P01CC020\1\0.41\P01AA020\1\0.955\P01DW050\1\0.26\M03HH030\1\0.4\|
+~T|A01MA020|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-15 para uso corriente (G), con resistencia a compresión a 28 días de 20 N/mm2, confeccionado con hormigonera de 200 l, s/RC-16 y UNE-EN 998-2:2004.|
+~C|A01MA030|m3|MORTERO CEMENTO M-10|117.68|270318|0|
+~D|A01MA030|O01OA070\1\1.583\P01CC020\1\0.38\P01AA020\1\1\P01DW050\1\0.26\M03HH030\1\0.4\|
+~C|A01MA130|m3|MORTERO CEMENTO M-7,5 C/HORMIGONERA|112.74|270318|0|
+~D|A01MA130|O01OA070\1\1.583\P01CC020\1\0.35\P01AA020\1\1.01\P01DW050\1\0.25\M03HH030\1\0.4\|
+~T|A01MA130|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-7,5 para uso corriente (G), con resistencia a compresión a 28 días de 7,5 N/mm2, confeccionado con hormigonera de 200 l, s/RC-16 y UNE-EN 998-2:2004.|
+~C|A01MS020|m3|MORTERO CEMENTO HIDRÓFUGO M-10|116.57|270318|0|
+~D|A01MS020|O01OA070\1\1.676\P01CC020\1\0.35\P01AA020\1\1.03\P01DW050\1\0.24\P01DH020\1\1.75\M03HH030\1\0.4\|
+~C|A02A080|m3|MORTERO CEMENTO M-5 C/HORMIGONERA|100.52|270318|0|
+~D|A02A080|O01OA070\1\1.583\M03HH030\1\0.4\P01CC020\1\0.27\P01AA020\1\1.09\P01DW050\1\0.255\|
+~A|A02A080|CORRIENTE\CONFECCIONADO\HORMIGONERA\ARENA\MORTERO\COMPRESION\CEMENTO\RESISTENCIA\|
+~T|A02A080|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-5 para uso corriente (G), con resistencia a compresión a 28 días de 5,0 N/mm2, confeccionado con hormigonera de 200 l, s/RC-08 y UNE-EN 998-2:2004.|
+~C|A03VT020|m3|VERTIDO HORMIGÓN CON TUBERÍA EN ZAPATAS / ZANJAS|40.26|010110|0|
+~D|A03VT020|O01OA030\1\0.233\O01OA070\1\0.233\M11HV150\1\0.25\M01HBN010\1\0.017\M01HBU020\1\1\%PM0200\1\0.02\|
+~A|A03VT020|ZAPATAS\COLOCACION\SUMINISTRADO\MEDIO\CONFORME\VERTIDO\FABRICACION\CAMION\HORMIGON\RELLENO\TUBERIA\VIBRADO\ZANJAS\BOMBA\ENCAMILLADO\MUROS\CIMENTACION\TOTALMENTE\PILARES\PLANTA\|
+~T|A03VT020|Vertido de hormigón suministrado de planta de fabricación, realizado por medio de camión-bomba con tubería (hasta 80 m) en relleno de zapatas y zanjas de cimentación. Totalmente realizado; i/p.p. de encamillado de pilares y muros, vibrado y colocación. Conforme a CTE DB SE-C, EHE-08 y NTE-CSZ.|
+~C|A03VT030|m3|VERTIDO HORMIGÓN CON TUBERÍA EN LOSAS|42.37|010110|0|
+~D|A03VT030|O01OA030\1\0.251\O01OA070\1\0.251\M11HV150\1\0.12\M11HR020\1\0.15\M01HBN010\1\0.02\M01HBU020\1\1\%PM0200\1\0.02\|
+~A|A03VT030|COLOCACION\SUMINISTRADO\MEDIO\CONFORME\VERTIDO\FABRICACION\CAMION\HORMIGON\RELLENO\TUBERIA\VIBRADO\BOMBA\ENCAMILLADO\MUROS\LOSAS\CIMENTACION\TOTALMENTE\PILARES\PLANTA\|
+~T|A03VT030|Vertido de hormigón suministrado de planta de fabricación, realizado por medio de camión-bomba con tubería (hasta 80 m) en relleno de losas de cimentación. Totalmente realizado; i/p.p. de encamillado de pilares y muros, vibrado y colocación. Conforme a CTE DB SE-C, Cod.E y NTE-CSL.|
+~C|A03VT050|m3|VERTIDO HORMIGÓN CON TUBERÍA EN SOLERAS/LOSAS INCLINADAS|49.44|010110|0|
+~D|A03VT050|O01OA030\1\0.372\O01OA070\1\0.372\M11HR020\1\0.367\M01HBN010\1\0.02\M01HBU020\1\1\%PM0200\1\0.02\|
+~A|A03VT050|COLOCACION\SUMINISTRADO\MEDIO\CONFORME\VERTIDO\FABRICACION\CAMION\HORMIGON\RELLENO\TUBERIA\VIBRADO\BOMBA\SOLERAS\ENCAMILLADO\MUROS\TOTALMENTE\PILARES\PLANTA\|
+~T|A03VT050|Vertido de hormigón suministrado de planta de fabricación, realizado por medio de camión-bomba con tubería (hasta 80 m) en relleno en soleras inclinadas. Totalmente realizado; i/p.p. de encamillado de pilares y muros, vibrado y colocación. Conforme a Cod.E DB SE-C, EHE-08 y NTE-CSZ.|
+~C|A03VT060|m3|VERTIDO HORMIGÓN CON TUBERÍA EN MUROS|49.67|010110|0|
+~D|A03VT060|O01OB010\1\0.466\O01OB020\1\0.466\M11HV150\1\0.5\M01HBN020\1\0.02\M01HBU020\1\1\%PM0200\1\0.02\|
+~A|A03VT060|COLOCACION\SUMINISTRADO\MEDIO\CONFORME\VERTIDO\FABRICACION\CAMION\HORMIGON\RELLENO\TUBERIA\VIBRADO\BOMBA\MUROS\TOTALMENTE\PLANTA\|
+~T|A03VT060|Vertido de hormigón suministrado de planta de fabricación, realizado por medio de camión-bomba con tubería (hasta 80 m) en relleno de muros. Totalmente realizado; i/p.p. de vibrado y colocación. Según Código Estructural, CTE DB SE-C y CTE DB SE-F.|
+~C|A07MD010|m2|ALQUILER DIARIO SIST. ENCOFRADO MURO 2 CARAS h<3 m|4.09|020116|0|
+~D|A07MD010|M13EAA010\1\2.667\M13EAA060\1\8\M13EAA090\1\12\M13EAA080\1\12\M13EAA100\1\6\|
+~A|A07MD010|CARAS\DOBLE\AGLOMERADO\UNIDOS\BASTIDORES\ENCOFRADO\MORDAZAS\MODULAR\TABLERO\DIARIO\RECUPERABLE\BARRAS\HORMIGON\PASADORES\FENOLICO\PANELES\EQUIVALENTE\ROSCADAS\ALTURA\DYWIDAG\MUROS\METALICOS\MADERA\ALQUILER\SISTEMA\TUERCAS\|
+~T|A07MD010|Alquiler de sistema de encofrado recuperable modular para muros de hormigón a doble cara hasta 3 m de altura, formado por paneles de encofrado de bastidores metálicos y tablero de madera de aglomerado fenólico de 3 m de altura, unidos entre sí mediante mordazas, tuercas y pasadores de barras roscadas tipo dywidag o equivalente.|
+~C|A07MU020|m2|ALQUILER DIARIO SIST. ENCOFRADO MURO 1 CARA h=3 a 4 m|5.24|020116|0|
+~D|A07MU020|M13EAA010\1\2.333\M13EAA060\1\16\M13EAA140\1\1.75\M13EAA070\1\4.666\M13EAA090\1\4.666\M13EAA100\1\4.666\M13EAA190\1\2.333\|
+~A|A07MU020|CORREAS\AGLOMERADO\UNIDOS\BASTIDORES\ALINEACION\ENCOFRADO\PUNTALES\MORDAZAS\MODULAR\TABLERO\DIARIO\RECUPERABLE\BARRAS\HORMIGON\ESTABILIZADORES\PASADORES\FENOLICO\PANELES\EQUIVALENTE\ROSCADAS\ALTURA\DYWIDAG\MUROS\METALICOS\MADERA\APEOS\ALQUILER\SISTEMA\TUERCAS\|
+~T|A07MU020|Alquiler de sistema de encofrado recuperable modular para muros de hormigón a una cara, entre 3 y 4 m de altura, formado por paneles de encofrado de bastidores metálicos y tablero de madera de aglomerado fenólico de 3 m de altura, unidos entre sí mediante mordazas, correas de alineación, tuercas y pasadores de barras roscadas tipo dywidag o equivalente, y apeos con puntales estabilizadores.|
+~C|ATC00100|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 1ª Y PEÓN ESP.|42.36|120526|1|
+~D|ATC00100|O01OA030\1\0.931\O01OA060\1\0.931\|
+~T|ATC00100|Cuadrilla albañilería, formada por oficial 1ª y peón especial.|
+~C|ATC00200|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 2ª Y PEÓN ESP.|41.62|120526|1|
+~D|ATC00200|O01A040\1\0.931\O01OA060\1\0.931\|
+~T|ATC00200|Cuadrilla albañilería, formada por oficial 2ª y peón especial.|
+~C|ATC00400|h|CUADRILLA FORMADA POR OFICIAL 1ª INSTALADOR Y AYUDANTE|42.45|120526|1|
+~D|ATC00400|O01A050\1\0.931\O01OA030\1\0.931\|
+~T|ATC00400|Cuadrilla formada por un oficial 1ª instalador y ayudante especialista.|
+~C|D36OG520|m|TUBERÍA POLIETILENO AD 50/10 atm|13.65|270318|0|
+~D|D36OG520|O01BO170\1\0.186\O01OA060\1\0.186\P01AA020\1\0.21\U37OG520\1\1.05\|
+~T|D36OG520|Tubería de polietileno alta densidad de D=50 mm apta para uso alimentario, para presión de trabajo de 10 atmósferas, incluso p.p. de piezas especiales, junta, excavación, cama de arena de 20 cm, rasanteo de la misma, colocación de la tubería, relleno de arena de 15 cm, y terminación de relleno con tierra procedente de excavación, totalmente colocada.|
+~C|D36OG525|m|TUBERÍA POLIETILENO AD 63/10 atm|14.33|270318|0|
+~D|D36OG525|O01BO170\1\0.186\O01OA060\1\0.186\P01AA020\1\0.21\U37OG525\1\1.05\|
+~T|D36OG525|Tubería de polietileno alta densidad de D=63 mm apta para uso alimentario, para presión de trabajo de 10 atmósferas, incluso p.p. de piezas especiales, junta, excavación, cama de arena de 20 cm, rasanteo de la misma, colocación de la tubería, relleno de arena de 15 cm, y terminación de relleno con tierra procedente de excavación, totalmente colocada.|
+~C|D36PC080e|u|VÁLVULA DE ESFERA DN50|128.18|140325|0|
+~D|D36PC080e|O01BO170\1\0.466\O01OA060\1\0.466\U37PC080e\1\1\|
+~T|D36PC080e|Válvula de esfera de PVC, DN50 PN-10 para conectar en tubería PEAD. Totalmente instalada, probada y funcionando, i/ p.p. de pequeño material y medios auxiliares. Conforme a CTE DB HS-4.|
+~C|D37RJ009|u|EQUIPO DE FILTRACIÓN PARA VASO DE RECREO|23014.22|160122|0|
+~D|D37RJ009|O01BO170\1\19.556\O01A050\1\19.556\ATC00200\1\3.725\U38RJ500\1\2\U38RJ910\1\2\U38RL100\1\4\U38RL101\1\4\U38RJ902\1\3\U38RJ655\1\20\U38RL205\1\1\U38RW100\1\2850\WW00300\1\100\WW00400\1\100\|
+~T|D37RJ009|Equipo de filtración para vaso de piscina desbordante de 210m3, compuesto por 2 filtros de poliéster bobinado fabricados en resina de poliéster y fibra de vidrio, de diámetro 1200mm, para velocidad de filtración 20-30m3/h/m2, superficie de filtración 1,13m2, equipados con manómetro y válvulas para purga de aire y agua manuales, tapa superior de Ø 400 mm, salida de descarga de arena de 2 1/2", colector de PVC D75mm y batería manual de 5 válvulas de mariposa D75mm para  filtración, lavado, enjuague, recirculación, vaciado y cerrado, 2 bombas centrífugas de velocidad variable trifásicas de 4,5CV, de potencia máxima 4.2kw y capacidad de 65.6m3/h, compatibles con agua salina hasta 6 g/l, prefiltros de cabello, cestillos coladores, 2 manómetros, válvulas antirretorno, contador, carga de material filtrante, circuito cerrado de tuberías de PVC de conexión con elementos en vaso de piscina y enlace del filtro con el grupo motobomba. Incluso elementos de vaso constituidos por: 3 sumideros de fondo antitorbellino de poliéster y 20 boquillas de impulsión de ABS. Se incluye colocación y fijación del equipo, instalación de conducciones y colocación y fijación de accesorios y piezas especiales, bridas metálicas, manguitos pasamuros,.... Comprobación del correcto funcionamiento de la instalación. Medida la unidad ejecutada y puesta en marcha.|
+~C|D37RP105|u|EQUIPO CONTROL Y CLORACIÓN AUTOMÁTICO PARA VASO DE RECREO|14217.48|160122|0|
+~D|D37RP105|O01BO170\1\7.077\O01A050\1\7.077\U38RP105\1\1\U38RP110\1\2\U30IDD090\1\1\U38RL105\1\1\WW00300\1\20\WW00400\1\20\|
+~T|D37RP105|Equipo de electrólisis salina para generación de cloro con control automático del pH/ORP potencial Redox y regulación, para una piscina de 210 m³ de capacidad, producción de cloro mediante dos células de electrólisis hasta 190 g/h, con pantalla táctil, detector de gas, flujostato, portasondas compacto, bomba dosificadora, electrodos de titanio activado con sistema de autolimpieza, entradas y salidas digitales para control de otros equipos de la piscina, puerto Ethernet y posibilidad de control desde smartphone o tablet mediante aplicación para IOS (iPhone e iPad) y Android. Con panel de control externo para regular la producción en función de los valores de pH y ORP, con módulo que permita controlar más de una unidad, centralizar y mandar la señal de parada/arranque a ambos cloradores a la vez, bombas dosificadoras de producto químico, sondas físicas de calibración pH/ORP, depósito de 250 litros para el almacenamiento y mezcla de los diversos productos químicos y aditivos, construido en polietileno lineal, enriquecido con aditivos UV, calidad alimentaria, con escala exterior para una fácil lectura de nivel, parte superior reforzada y boca superior provista de tapa roscada estanca Ø 125 mm. Se incluye colocación y fijación del equipo, instalación de conducciones y colocación y fijación de accesorios y piezas especiales, bridas metálicas, ... Comprobación del correcto funcionamiento de la instalación. Medida la unidad ejecutada y puesta en marcha.|
+~C|D38RP0200|u|CIRCUITO HIDRÁULICO VASO COMPENSACIÓN|1787.37|140122|0|
+~D|D38RP0200|O01BO170\1\4.656\O01A050\1\4.656\ATC00200\1\0.466\P30IDC020\1\1\U40AB200\1\1\U24AA006\1\1\U37OC107\1\25\U37OC117\1\65\U37OC121\1\6\U38RL101\1\1\|
+~A|D38RP0200|TORNILLOS\ELECTROVALVULA\ROSCADOS\MACHO\VALVULA\VALVULAS\ARQUETA\PIEZAS\ESPECIALES\DIAMETROS\EMISOR\COMPENSACION\SONDA\VASOS\MANGUITOS\JUNTAS\TUBERIA\NIVEL\LLENADO\COLOCACION\CONEXIONADO\CONTADOR\ESFERAS\ABASTECIMIENTO\VARIOS\PRESION\BRIDAS\MONTAJE\AUTOMATICO\|
+~X|D38RP0200|ce\147.039\eCO2\7.232\|
+~T|D38RP0200|Circuito hidráulico de llenado de vaso de compensación y recogida perimetral de rebosadero de vaso de piscina, mediante sondas de nivel, incluso juego de 5 sondas de acero AISI-316L, electroválvula, válvulas de retención y llaves de corte, contador tipo woltman DN50, y los elementos de control eléctrico y relés temporizado de nivel, tuberías de PVC de distintos diámetros de 10 atm. de presión y piezas especiales, codos, bridas, manguitos pasamuros,... Montaje, colocación y conexionado. Incluidas p.p. de ayudas de albañilería. Medida la unidad totalmente montada y funcionando.|
+~C|E01DEC010|m2|PICADO GUARNECIDOS YESO VERTICALES A MANO|13.82|120526|0|
+~D|E01DEC010|O01OA070\1\0.633\|
+~A|E01DEC010|PARAMENTOS\PICADO\VERTEDERO\PARTE\MEDICION\ESCOMBROS\RETIRADA\MANUALES\FABRICA\DESCUBIERTO\TRANSPORTE\PROPORCIONAL\VERTICALES\GUARNECIDOS\LIMPIEZA\EJECUTADA\POSTERIOR\ELIMINANDOLOS\MEDIOS\TOTALIDAD\SOPORTE\SUPERFICIE\CARGA\REVESTIMIENTO\REALMENTE\DEJANDO\|
+~T|E01DEC010|Picado de guarnecidos de yeso en paramentos verticales, por medios manuales, eliminándolos en su totalidad y dejando la fábrica soporte al descubierto, para su posterior revestimiento, incluso limpieza y retirada de escombros a contenedor, sin transporte al vertedero y con parte proporcional de medios auxiliares. Medición de superficie realmente ejecutada.|
+~C|E01DFC020|m3|DEMOLICIÓN FÁBRICA LADRILLO HUECO DOBLE ENFOSCADO 2 CARAS C/COMPRESOR|151.03|010424|0|
+~D|E01DFC020|O01OA060\1\3.259\O01OA070\1\3.259\M06CM030\1\1.3\M06MR110\1\1.3\|
+~A|E01DFC020|CARAS\DOBLE\ESPESOR\VOLUMEN\HUECO\VERTEDERO\PARTE\MEDICION\ESCOMBROS\ENFOSCADO\MEDIO\COMPRESOR\RETIRADA\PARTIR\FABRICA\DEMOLICION\TRANSPORTE\PROPORCIONAL\LADRILLO\LIMPIEZA\MEDIOS\MUROS\MEDIDAS\PROTECCION\COLECTIVAS\CARGA\EJECUTADO\REALMENTE\|
+~T|E01DFC020|Demolición de muros de fábrica de ladrillo hueco doble enfoscado a dos caras, a partir de pie y medio de espesor, con compresor, incluso limpieza y retirada de escombros a contenedor, sin transporte al vertedero y con parte proporcional de medios auxiliares, sin medidas de protección colectivas. Medición de volumen realmente ejecutado.|
+~C|E01DFC240m|m2|DEMOLICIÓN TABIQUERÍA INTERIOR LADRILLO REVESTIDA  2 CARAS A MANO|13.62|120526|0|
+~D|E01DFC240m|O01OA070\1\0.624\|
+~A|E01DFC240m|CARAS\DOBLE\ESPESOR\HUECO\VERTEDERO\PARTE\MEDICION\ESCOMBROS\RETIRADA\MANUALES\DEMOLICION\TABICONES\TRANSPORTE\PROPORCIONAL\LADRILLO\ALICATADO\LIMPIEZA\EJECUTADA\MEDIOS\SUPERFICIE\CARGA\REALMENTE\|
+~T|E01DFC240m|Demolición de tabiquería interior revestida a dos caras, por medios manuales, incluso limpieza y retirada de escombros a contenedor, sin transporte al vertedero y con parte proporcional de medios auxiliares. Medición de superficie realmente ejecutada.|
+~C|E01EEA010|m2|DEMOLICIÓN ALICATADOS A MANO|14.23|120526|0|
+~D|E01EEA010|O01OA070\1\0.652\|
+~T|E01EEA010|Demolición de alicatados de plaquetas de cualquier tipo recibidos con pasta adhesiva o con mortero de cemento, por medios manuales, incluso retirada de pasta o mortero de agarre hasta paramento base sin afectación de este, limpieza y retirada de escombros a contenedor, sin transporte a vertedero y con p.p. de medios auxiliares. Superficie medida según criterios o documentación gráfica de Proyecto.|
+~C|E01EFC030|m2|DEMOLICIÓN FORRADO CERÁMICO VIGAS DE CUELGUE|2.84|120526|0|
+~D|E01EFC030|O01OA070\1\0.13\|
+~T|E01EFC030|Demolición de forrado de vigas de cuelgue de cualquier tipo metálicos, hormigón, piedra, madera, placas de cartón yeso o fábrica de ladrillo cerámico y revestimiento, con medios manuales, incluso limpieza y retirada de escombros a contenedor, sin transporte a vertedero y con p.p. de medios auxiliares. Superficie medida según criterios o documentación gráfica de Proyecto.|
+~C|E01EIE020|ud|LEVANTADO INSTALACIÓN ELÉCTRICA 1 LOCAL|298.91|120526|0|
+~D|E01EIE020|O01A040\1\4.191\O01OA070\1\7.45\O01BL220\1\1.862\|
+~T|E01EIE020|Levantado de canalizaciones eléctricas y de telefonía de un local hasta 200 m2, por medios manuales, incluso desmontaje previo de líneas y mecanismos, con limpieza y retirada de escombros a contenedor, sin transporte a vertedero y con p.p. de medios auxiliares.|
+~C|E01EIF001|ud|LEVANTADO INSTALACIÓN FONTANERÍA/DESAGÜES VESTUARIO|249.69|120526|0|
+~D|E01EIF001|O01A040\1\1.862\O01OA070\1\3.725\O01BO170\1\1.862\O01BO195\1\3.725\|
+~T|E01EIF001|Levantado de tuberías de fontanería y de desagües de local destinado a vestuarios hasta 200 m2, por medios manuales, incluso desmontaje previo de aparatos sanitarios, calentadores y accesorios, con limpieza y retirada de escombros a contenedor, sin transporte a vertedero y con p.p. de medios auxiliares.|
+~C|E01EIF010|ud|LEVANTADO INSTALACIÓN FONTANERÍA/DESAGÜES SALA DEPURADORA|374.54|120526|0|
+~D|E01EIF010|O01A040\1\2.794\O01OA070\1\5.587\O01BO170\1\2.794\O01BO195\1\5.587\|
+~T|E01EIF010|Levantado de conjunto de  instalación para depuración en piscina pública por medios manuales, incluso limpieza y retirada de escombros contenedor, sin transporte a vertedero y con p.p. cortes y ejecución de encuentros con elementos a mantener de medios auxiliares.|
+~C|E01EIS170|m|DEMOLICIÓN SANEAMIENTO ENTERRADO TUBERÍA FIBROCEMENTO D<40 A MANO|27.63|010424|0|
+~D|E01EIS170|M07RW110\1\1\|
+~T|E01EIS170|Demolición de colectores de saneamiento enterrados, de tubos de fibrocemento con amianto en su composición, de hasta 40 cm. de diámetro, por medios manuales y sin aprovechamiento del material desmontado, incluso limpieza y retirada de escombros a pie de carga, con transporte a centro de tratamiento específico, siendo retirado por una empresa especializada en la retirada de productos peligrosos, utilizando los operarios todos los medios auxiliares necesarios en este tipo de trabajos, en cumplimiento del Real Decreto 396/2006, y con p.p. de medios auxiliares.|
+~C|E01EKM010m|m2|LEVANTADO CARPINTERIA/CERRAJERIA EN TABIQUES/MUROS A MANO|14.33|120526|0|
+~D|E01EKM010m|O01A050\1\0.326\O01OA070\1\0.326\|
+~T|E01EKM010m|Levantado de carpintería/cerrajería de cualquier tipo en tabiques o muros, incluidos cercos, hojas y accesorios, por medios manuales, incluso limpieza y retirada de escombros a contenedor, sin transporte a vertedero y con p.p. de medios auxiliares.|
+~C|E01EPP050|m2|DEMOLICIÓN SOLADO CERÁMICO MEDIOS MECÁNICOS|5.26|010424|0|
+~D|E01EPP050|O01OA070\1\0.205\M06CM030\1\0.18\M06MI110\1\0.18\|
+~T|E01EPP050|Demolición de pavimentos de baldosas cerámicas o de gres, por medios mecánicos (martillo eléctrico o similar), incluso limpieza y retirada de escombros a contenedor, sin transporte a vertedero y con p.p. de medios auxiliares.|
+~C|E01EPS010|m2|DEMOLICIÓN SOLERAS HORMIGÓN EN MASA <15cm. CON COMPRESOR|18.5|010424|0|
+~D|E01EPS010|O01OA060\1\0.372\O01OA070\1\0.372\M06CM030\1\0.35\M06MR110\1\0.35\|
+~T|E01EPS010|Demolición de soleras de hormigón en masa o ligeramente armada, hasta 15 cm. de espesor, con compresor, incluso limpieza y retirada de escombros a contenedor, sin transporte a vertedero y con p.p. de medios auxiliares.|
+~C|E01ESS030|m3|DEMOLICIÓN ELEMENTO ESTRUCTURAL DE HORMIGÓN CON COMPRESOR|356.02|010424|0|
+~D|E01ESS030|O01OA060\1\6.332\O01OA070\1\6.332\M06CM040\1\6\M06MP110\1\6\|
+~T|E01ESS030|Demolición parcial y selectiva de elementos estructurales o de cimentación de hormigón armado, con compresor, para acomodo de nuevos elementos estructurales o paso de instalaciones, incluso picado de hormigón, descubierto de redondos a mantener y/o retirar, ejecución de encuentro con elementos estructurares a mantener, con limpieza y retirada de escombros a contenedor, sin transporte al vertedero y p.p. de medios auxiliares.|
+~C|E01EWM030|m3|APERTURA HUECOS >1m2 LADRILLO MACIZO CON COMPRESOR|13.73|010424|0|
+~D|E01EWM030|O01OA060\1\0.256\O01OA070\1\0.279\M06CM010\1\0.4\M06MR110\1\0.4\|
+~T|E01EWM030|Apertura de huecos mayores de 1,00 m2, en fábricas de ladrillo macizo, con compresor, incluso corte y ejecución de encuentros con elementos a mantener, limpieza y retirada de escombros a contenedor, sin transporte al vertedero y con p.p. de medios auxiliares para estabilización o apuntalamiento provisional.|
+~C|E02SZ080|m3|RELLENO/COMPACTACIÓN ZANJA CON PLANCHA VIBRANTE SIN APORTE|18.41|270318|0|
+~D|E02SZ080|O01OA070\1\0.745\P01DW050\1\1\M08RB070\1\0.15\|
+~T|E02SZ080|Relleno, extendido y compactado de tierras propias en zanjas, por medios manuales, con plancha vibrante, en tongadas de 30 cm. de espesor, sin aporte de tierras, incluso regado de las mismas, y con p.p. de medios auxiliares. Según CTE DB SE-C. Volumen medido sobre los perfiles de los planos topográficos de Proyecto, que definen el movimiento de tierras a realizar en obra.|
+~C|E02ZM030|m3|EXCAVACIÓN ZANJA A MÁQUINA TERRENO COMPACTO|11.85|010424|0|
+~D|E02ZM030|O01OA070\1\0.116\M05EN030\1\0.196\|
+~T|E02ZM030|Excavación en zanjas, en terrenos compactos, por medios mecánicos, con extracción de tierras a los bordes, sin carga ni transporte al vertedero y con p.p. de medios auxiliares. Según CTE DB SE-C Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.|
+~C|E03AACR030|u|ARQUETA REGISTRO 63x63x80 cm.|220.11|270318|0|
+~D|E03AACR030|O01OA030\1\2.421\O01OA060\1\2.421\P01HCM001\1\0.085\P01LT020\1\133\A01MA020\1\0.055\A01MA130\1\0.035\P02AC040\1\1\%50500\1\0.05\|
+~T|E03AACR030|Arqueta de registro de 63x63x80 cm. de medidas interiores, construida con fábrica de ladrillo macizo tosco de 1/2 pie de espesor, recibido con mortero de cemento, colocado sobre solera de hormigón HL-150/B/20 de 10 cm de espesor, enfoscada y bruñida por el interior con mortero de cemento, realizando medias cañas en los encuentros entre paramentos y con tapa de hormigón armado prefabricada , conformando un cierre hermético mediante la colocación de una junta de goma perimetral, totalmente terminada y con p.p. de medios auxiliares, sin incluir la excavación, ni el relleno perimetral posterior, s/normas de diseño recogidas en el CTE DB HS-5.|
+~C|E03CPE345|m|TUBERÍA ENTERR.PVC ESTRUCTURADA SN4 D=125|23.66|270318|0|
+~D|E03CPE345|O01OA030\1\0.093\O01OA060\1\0.093\P02TP090\1\1\%50500\1\0.05\P01AA020\1\0.316\|
+~T|E03CPE345|Tubería enterrada de PVC estructurada para saneamiento, de unión en copa con junta elástica labiada, de 125 mm. de diámetro exterior y rigidez 4 kN/m2, colocada sobre cama de arena de río de 10 cm de espesor, relleno lateral y superior hasta 15 cm. por encima de la generatriz con la misma arena; compactando ésta hasta los riñones, sin incluir la excavación ni el tapado posterior de la zanja, incluso con p.p. de piezas especiales, sin incluir excavación ni el tapado posterior de las zanjas, y con p.p. de medios auxiliares, cumpliendo normas de colocación y diseños recogidas en el CTE DB HS-5.|
+~C|E03CPE350|m|TUBERÍA ENTERR.PVC ESTRUCTURADA SN4 D=160|23.66|270318|0|
+~D|E03CPE350|O01OA030\1\0.093\O01OA060\1\0.093\P02TP090\1\1\%50500\1\0.05\P01AA020\1\0.316\|
+~T|E03CPE350|Tubería enterrada de PVC estructurada para saneamiento, de unión en copa con junta elástica labiada, de 160 mm. de diámetro exterior y rigidez 4 kN/m2, colocada sobre cama de arena de río de 10 cm de espesor, relleno lateral y superior hasta 15 cm. por encima de la generatriz con la misma arena; compactando ésta hasta los riñones, sin incluir la excavación ni el tapado posterior de la zanja, incluso con p.p. de piezas especiales, sin incluir excavación ni el tapado posterior de las zanjas, y con p.p. de medios auxiliares, cumpliendo normas de colocación y diseños recogidas en el CTE DB HS-5.|
+~C|E03ISF010|u|SUMIDERO SIFÓNICO FUNDICIÓN 15x15|18.32|010424|0|
+~D|E03ISF010|O01OA030\1\0.279\O01OA060\1\0.14\P17KF010\1\1\P01DW020\1\1\|
+~T|E03ISF010|Sumidero sifónico de hierro fundido, para recogida de aguas pluviales o de locales húmedos, de 15x15 cm., totalmente instalado y conexionado a la red general de desagüe, incluso con p.p. de pequeño material de agarre y medios auxiliares, y sin incluir arqueta de apoyo, s/ normas de diseño y ejecución recogidas en el CTE DB HS-5.|
+~C|E04AB040|kg|ACERO CORRUGADO SOLDABLE B500 S/SD TALLER INDUSTRIAL+OBRA|1.64|010424|0|
+~D|E04AB040|O01BF030\1\0.007\O01BF040\1\0.007\P03AC210\1\1.08\P03AAA020\1\0.005\P03W040\1\0.75\|
+~T|E04AB040|Acero corrugado soldable B500 S/SD, en barras o rollos, para elaboración de armadura (enderezado; si es rollo, doblado y cortado) y armado de ferralla (mediante atado por alambre) en taller industrial y montaje de armaduras pasivas en obra. Incluso, p.p. de despuntes y tolerancia de acero (8%). Según Código Estructural, CTE DB SE-C y CTE DB SE-F.|
+~C|E04CZE040|m2|ENCOFRADO PERDIDO LADRILLO ZAPATAS+VIGAS ARRIOSTRADO+PLINTOS|29.5|270318|0|
+~D|E04CZE040|O01OA030\1\0.568\O01OA070\1\0.284\P01LT010\1\40\A01MA130\1\0.02\P03AC090\1\0.75\|
+~T|E04CZE040|Encofrado perdido de ladrillo cerámico para cimentaciones directas en zapatas, vigas de arriostrado y pozos de cimentación, etc., tipología: plinto, realizado con fábrica de ladrillos perforados cerámicos de 25x12x10 cm., de 1/2 pie de espesor, recibidos con mortero de cemento CEM II/B-M 32,5R y arena de río 1/5, tipo M-7,5, i/p.p. Cumpliendo con todas las características establecidas en la Código Estructural, CTE DB SE-F y RC-16, adecuada ejecución y completamente terminado. Superficie de encofrado en contacto con el hormigón, medida según documentación gráfica de Proyecto.|
+~C|E04FMM010|m2|ENCOFRADO EN MUROS 2 CARAS 3,00 m|30.61|020116|0|
+~D|E04FMM010|O01OB010\1\0.652\O01OB020\1\0.652\A07MD010\1\0.15\P01DC030\1\0.1\P01UC030\1\0.02\|
+~A|E04FMM010|CARAS\CONSIDERANDO\ENCOFRADO\DESENCOFRADO\MEDIDO\MODULARES\PANELES\VISTAS\ALTURA\MUROS\METALICOS\POSTURAS\|
+~T|E04FMM010|Encofrado y desencofrado en muros de dos caras vistas de 3,00 m de altura máxima, con paneles metálicos modulares considerando 20 posturas. Medido a una cara.|
+~C|E04FMM030|m2|ENCOFRADO EN MUROS 1 CARA 3,00 m|30.83|020116|0|
+~D|E04FMM030|O01OB010\1\0.652\O01OB020\1\0.652\A07MU020\1\0.15\P01DC030\1\0.1\P01UC030\1\0.04\|
+~A|E04FMM030|CONSIDERANDO\ENCOFRADO\VISTA\DESENCOFRADO\MEDIDO\MODULARES\PANELES\ALTURA\MUROS\METALICOS\POSTURAS\|
+~T|E04FMM030|Encofrado y desencofrado en muros de una cara vista de 3,00 m de altura, con paneles metálicos modulares de 3,00 m de altura considerando 20 posturas. Medido por una cara.|
+~C|E04FZ020|m2|ENCOFRADO MADERA ZAPATAS, VIGAS RIOS. Y ENCEPADOS|22.23|270318|0|
+~D|E04FZ020|O01OB010\1\0.326\O01OB020\1\0.326\P01EM290\1\0.026\P03AAA020\1\0.1\P01UC030\1\0.05\|
+~A|E04FZ020|ZAPATAS\CONSIDERANDO\VIGAS\ENCOFRADO\DESENCOFRADO\SUELTA\ZANJAS\RIOSTRAS\MADERA\POSTURAS\ENCEPADOS\|
+~T|E04FZ020|Encofrado y desencofrado con madera suelta en zapatas, zanjas, vigas riostras y encepados, considerando 4 posturas. Según NTE-EME.|
+~C|E04LA1dda|m3|LOSA CIMENTACIÓN HORM. ARM. HA-30/B/20/XD2 VERT. TUBERÍA|286.97|010110|0|
+~D|E04LA1dda|E04AB040\1\80\A03VT030\1\1\P01HCA112\1\1.08\|
+~A|E04LA1dda|IIASR\MANUAL\ARMADO\EXTERIORES\RELATIVAS\QUIMICO\PRECIPITACION\ENTERRADOS\MEDIAS\MEDIO\CUANTIA\MANUALES\REGLAMENTO\DECLARACION\ACERO\SOMETIDOS\CONDESACIONES\CONFORME\VERTIDO\TAMAÑO\HORMIGON\DESPUNTES\COLOCADO\VIBRADO\EUROPEO\ALTAS\MARCADO\SULFORRESISTENTE\INTERIORES\EJECUTADA\CONSISTENCIA\BLANDA\NORMAS\MEDIOS\MAXIMO\ATAQUE\CIMENTACION\COMPONENTES\TOTALMENTE\COMPRESION\CEMENTO\PRESTACIONES\CENTRAL\HUMEDADES\CARACTERISTICA\CORRUGADO\ELABORADO\RESISTENCIA\ARIDO\ARMADURA\|
+~T|E04LA1dda|Losa de cimentación de hormigón armado HA-30/B/20/XD2 en piscinas, elaborado en central, de resistencia característica a compresión de 30 MPa (N/mm2), de consistencia blanda, tamaño máximo del árido de 20 mm, para piscinas/vasos de compensación, elaborado con cemento resistente a cloruros. Totalmente ejecutada; i/p.p. de armadura de acero corrugado B 500 S/SD conforme a UNE 36068:2011, con una cuantía de 80 kg/m3; despuntes; vertido por medio de camión-bomba equipado con tubería (hasta 80 m), extendido, formación de pendientes, vibrado y regleado. Según  Cod.E y CTE. Medido el volumen teórico ejecutado.|
+~C|E04MDT160M|m3|HORMIGÓN ARM. MURO 2 CARAS e=25 cm h<3 m HA-30/F/16/XD2 VERT. TUBERÍA|531.35|010110|0|
+~D|E04MDT160M|E04CZE040\1\2.75\E04FMM030\1\2.55\E04FMM010\1\2.35\E04AB040\1\80\A03VT060\1\1\P01HCA174\1\1.1\|
+~A|E04MDT160M|IIASR\CARAS\ARMADO\EXTERIORES\ESPESOR\RELATIVAS\QUIMICO\PRECIPITACION\ENTERRADOS\ENCOFRADO\MEDIAS\MEDIO\CUANTIA\REGLAMENTO\DECLARACION\ACERO\SOMETIDOS\CONDENSACIONES\VERTIDO\CAMION\TAMAÑO\BARRAS\HORMIGON\TUBERIA\COLOCADO\VIBRADO\EUROPEO\ALTAS\MARCADO\SULFORRESISTENTE\EQUIPADO\INTERIORES\FUERTE\CONSISTENCIA\BLANDA\BOMBA\ALTURA\NORMAS\MUROS\MAXIMO\ATAQUE\COMPONENTES\TOTALMENTE\COMPRESION\CEMENTO\PRESTACIONES\CENTRAL\HUMEDADES\CARACTERISTICA\CORRUGADO\ELABORADO\RESISTENCIA\ARIDO\ARMADURA\|
+~T|E04MDT160M|Hormigón armado en muros de 25 cm de espesor, con encofrado a 2 caras (chapa interior+chapa o ladrillo exterior) hasta 3 m de altura, HA-30/F/20/XD2, elaborado en central, de resistencia característica a compresión 30 MPa (N/mm2), de consistencia fluida, tamaño máximo del árido de 16 mm, en vasos de compensación para piscinas, elaborado con cemento resistente a los cloruros. Totalmente realizado; i/p.p. de armadura de barras de acero corrugado con cuantía de 80 kg/m3, vertido por medio de camión-bomba equipado con tubería (hasta 80 m), vibrado y colocado. Según normas Cod.E, CTE-SE-C y NTE-CCM. Medido el volumen teórico ejecutado.|
+~C|E04SMT040|m2|SOLERA HORMIGÓN EN MASA HM-30/B/20/XD2 VERT. TUBERÍA e=25 cm|70.89|010110|0|
+~D|E04SMT040|E04AB040\1\17.76\A03VT050\1\0.25\P01HCA112\1\0.28\|
+~A|E04SMT040|EXTERIORES\ESPESOR\RELATIVAS\PRECIPITACION\ENTERRADOS\MEDIAS\MEDIO\REGLAMENTO\DECLARACION\SOMETIDOS\SOLERA\CONDENSACIONES\VERTIDO\REGLEADO\CAMION\TAMAÑO\HORMIGON\TUBERIA\VIBRADO\ALTAS\MARCADO\EQUIPADO\INTERIORES\EXTENDIDO\CONSISTENCIA\BLANDA\BOMBA\NORMAS\MAXIMO\COMPONENTES\TOTALMENTE\COMPRESION\PRESTACIONES\CENTRAL\HUMEDADES\CARACTERISTICA\ELABORADO\RESISTENCIA\ARIDO\|
+~T|E04SMT040|Solera de hormigón en masa HM-30/B/20/XD2, elaborado en central, de resistencia característica a compresión 30 MPa (N/mm2), de consistencia blanda, tamaño máximo del árido de 20 mm, en soleras inclinadas de piscina, para elementos sumergidos en agua que contienen cloruros, elaborado con cemento resistente a cloruros; con un espesor de 25 cm. Totalmente ejecutada; i/p.p. de armadura de acero corrugado B 500 S/SD conforme a UNE 36068:2011, en doble emparrillado de Ø 12 mm cd 20 cm; despuntes; vertido por medio de camión-bomba equipado con tubería (hasta 80 m), extendido, formación de pendientes, vibrado y regleado. Según  Cod.E y CTE. Medido el volumen teórico ejecutado.|
+~C|E04SMT040m2|m3|RELLENO HORMIGÓN EN MASA H-20 VERT. TUBERÍA|150.96|010110|0|
+~D|E04SMT040m2|A03VT050\1\1\P01HCM001\1\1.08\|
+~A|E04SMT040m2|EXTERIORES\ESPESOR\RELATIVAS\PRECIPITACION\ENTERRADOS\MEDIAS\MEDIO\REGLAMENTO\DECLARACION\SOMETIDOS\SOLERA\CONDENSACIONES\VERTIDO\REGLEADO\CAMION\TAMAÑO\HORMIGON\TUBERIA\VIBRADO\ALTAS\MARCADO\EQUIPADO\INTERIORES\EXTENDIDO\CONSISTENCIA\BLANDA\BOMBA\NORMAS\MAXIMO\COMPONENTES\TOTALMENTE\COMPRESION\PRESTACIONES\CENTRAL\HUMEDADES\CARACTERISTICA\ELABORADO\RESISTENCIA\ARIDO\|
+~T|E04SMT040m2|Relleno de hormigón no estructural HM-20/B/40, elaborado en central, de resistencia característica a compresión 20 MPa (N/mm2), de consistencia blanda, tamaño máximo del árido de 40 mm, en elementos no estructurales de relleno inclinado. Totalmente realizada; i/p.p. de vertido por medio de camión-bomba equipado con tubería (hasta 80 m), extendido, formación de pendientes, vibrado y regleado. Según  Cod.E y CTE. Medido el volumen teórico ejecutado.|
+~C|E05CK050m|m|CARGADERO DOBLE PERFIL IPE-180|41.19|020116|0|
+~D|E05CK050m|O01OB130\1\0.14\O01BC042\1\0.14\O01OB230\1\0.14\O01OA030\1\0.279\O01A050\1\0.279\P03ALP264\1\20\P25OU080\1\0.052\P01LH010\1\10\A02A080\1\0.005\|
+~A|E05CK050m|RECORTES\CARGADERO\PORCENTAJE\MINIO\PERFIL\LAMINADO\CALIENTE\REGLAMENTO\DECLARACION\ACERO\DESPUNTES\COLOCADO\INCLUYENDO\TRABAJADO\MARCADO\PINTADO\PRESTACIONES\NORMALIZADO\TOLERANCIAS\|
+~T|E05CK050m|Cargadero IPE-180 perfil normalizado de acero S275 JR, laminado en caliente s/UNE EN 10025 y UNE EN 10 210-1, trabajado, colocado en obra y pintado de minio, según CTE DB SE-A, incluyendo, apoyo y/o empotramiento en paramento, emparchado o revestido con LHS, porcentaje de despuntes, recortes y tolerancias del 10%. Acero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Medido a interior de hueco.|
+~C|E05NB040m|u|ANCLAJE BARRA B-500S D=8 mm RESINA EPOXI|9.14|020116|0|
+~D|E05NB040m|O01OA060\1\0.261\M12T050\1\0.252\P03ACC020\1\0.265\P03R070\1\0.047\|
+~A|E05NB040m|ARMADO\TALADRO\MEDIDA\PROFUNDIDAD\ACRILATO\HUMEDAD\ACERO\SOPLADO\REALIZACION\BOQUILLA\RESINA\SIMILAR\DOSIFICACION\AUTOMATICA\HORMIGON\RESISTENCIAS\BARRA\DIAMETRO\ALTAS\APROXIMADO\TIEMPO\LIMPIEZA\EJECUTADA\BASF\MEZCLA\ANCLAJE\EPOXI\ENDURECIMIENTO\UNIDAD\MASTERFLOW\|
+~T|E05NB040m|Anclaje químico estructural para conexión de corrugado instalado a posteriori, para hormigones fisurados y no fisurados, ejecutado conforme a las especificaciones del producto, mediante perforación de 12 mm de diámetro y 113 mm de profundidad, relleno del orificio con inyección de resina epoxi, libre de estireno, de dos componentes, con dosificador y boquilla de mezcla automática, para anclajes estructurales verticales y horizontales HIT-HY 200-A V3 o equivalente, posterior inserción de barra corrugada de acero UNE-EN 10080 B 500 S, de 8 mm de diámetro y 780/560 mm de longitud; incluso realización de taladro, soplado y limpieza. Medida la unidad ejecutada.|
+~C|E05NB080m|u|ANCLAJE BARRA B-500S D=12 mm RESINA EPOXI|13.11|020116|0|
+~D|E05NB080m|O01OA060\1\0.307\M12T060\1\0.297\P03ACC040\1\0.533\P03R070\1\0.089\|
+~A|E05NB080m|ARMADO\TALADRO\MEDIDA\PROFUNDIDAD\ACRILATO\HUMEDAD\ACERO\SOPLADO\REALIZACION\BOQUILLA\RESINA\SIMILAR\DOSIFICACION\AUTOMATICA\HORMIGON\RESISTENCIAS\BARRA\DIAMETRO\ALTAS\APROXIMADO\TIEMPO\LIMPIEZA\EJECUTADA\BASF\MEZCLA\ANCLAJE\EPOXI\ENDURECIMIENTO\UNIDAD\MASTERFLOW\|
+~T|E05NB080m|Anclaje químico estructural para conexión de corrugado instalado a posteriori, para hormigones fisurados y no fisurados, ejecutado conforme a las especificaciones del producto, mediante perforación de 16 mm de diámetro y 170 mm de profundidad, relleno del orificio con inyección de resina epoxi, libre de estireno, de dos componentes, con dosificador y boquilla de mezcla automática, para anclajes estructurales verticales y horizontales HIT-HY 200-R V3 o equivalente, posterior inserción de barra corrugada de acero UNE-EN 10080 B 500 S, de 12 mm de diámetro y 600 mm de longitud; incluso realización de taladro, soplado y limpieza. Medida la unidad ejecutada.|
+~C|E06CLP010|m2|FÁBRICA LADRILLO PERFORADO REVESTIR 7cm 1/2 PIÉ|30.07|270318|0|
+~D|E06CLP010|O01OA030\1\0.577\O01OA070\1\0.289\P01LT020\1\55\A02A080\1\0.025\|
+~T|E06CLP010|Fábrica de ladrillo perforado de 25x12x7 cm. de 1/2 pie de espesor en fachada, recibido con mortero de cemento CEM II/B-M 32,5 R y arena de río 1/6, mortero tipo M-5,  para revestir, i/replanteo, nivelación y aplomado, p.p. de enjarjes, mermas, roturas, humedecido de las piezas, rejuntado, limpieza y medios auxiliares, s/CTE DB SE-F y RC-16, según Normativa armonizada europea o similar. Medida deduciendo huecos superiores a 1 m2.|
+~C|E06CLP040|m2|FÁBRICA LADRILLO PERFORADO A REVESTIR 10cm 1 PIÉ|48.63|270318|0|
+~D|E06CLP040|O01OA030\1\0.894\O01OA070\1\0.447\P01LT010\1\77\A02A080\1\0.04\|
+~T|E06CLP040|Fábrica de ladrillo perforado de 25x12x10 cm. de 1 pie de espesor recibido con mortero de cemento CEM II/B-M 32,5 R y arena de río 1/6, mortero tipo M-5, para revestir, i/replanteo, nivelación y aplomado, p.p. de enjarjes, mermas, roturas, humedecido de las piezas, rejuntado, limpieza y medios auxiliares, s/CTE DB SE-F y RC-16, según Normativa armonizada europea o similar. Medida deduciendo huecos superiores a 1 m2.|
+~C|E07CTC020M|m2|TABLERO CERÁMICO MACHIHEMBRADO C/ HORMIGÓN Y ARMADO|33.18|270318|0|
+~D|E07CTC020M|O01OA030\1\0.372\O01A050\1\0.372\A02A080\1\0.001\P01LG115\1\7\P03AM490\1\1.2\P01HCA112\1\0.05\|
+~T|E07CTC020M|Tablero machihembrado 60x25x4 cm. apoyado fabrica de ladrillo y capa de compresión con HA-30/B/20/XD2 de 50 mm espesor,  incluso mallazo electrosoldado de 20x30 cm. D = 5/5 mm., embebido en la capa de compresión, regleado, medios auxiliares y elementos de seguridad, medido en verdadera magnitud. Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E07RC060|m2|RECIBIDO PUERTA GARAJE MORTERO|33.8|270318|0|
+~D|E07RC060|O01OB130\1\0.298\O01OA030\1\0.298\O01OA070\1\0.838\A02A080\1\0.015\|
+~A|E07RC060|MECANICO\MEDIDA\MONTAJE\INCLUIR\APLOMADO\MATERIAL\CIERRE\MOTOR\COLOCADO\METALICA\GARAJE\LIMPIEZA\EJECUTADA\ARENA\MORTERO\MEDIOS\PUERTA\MOTORIZADO\TOTALMENTE\CEMENTO\SUPERFICIE\MECANISMOS\RECIBIDO\REALMENTE\|
+~T|E07RC060|Recibido de puerta metálica de garaje con mortero de cemento CEM II/B-P 32,5 N y arena de río tipo M-5, totalmente colocado y aplomado, incluso mecanismos de cierre mecánico o motorizado, sin incluir montaje de motor. Incluso material auxiliar, limpieza y medios auxiliares. Según RC-16. Medida la superficie realmente ejecutada.|
+~C|E07RE010|m|RECIBIDO BARANDILLA MORTERO|21.95|270318|0|
+~D|E07RE010|O01OA030\1\0.372\O01OA060\1\0.372\A02A080\1\0.05\|
+~A|E07RE010|MEDIDA\ESCALERAS\REALIZANDO\ESPECIFICOS\HUECOS\ANCLAJES\MATERIAL\TAPADO\LONGITUD\METALICA\APLOMADA\LIMPIEZA\EJECUTADA\ARENA\MORTERO\COLOCADA\BARANDILLA\MEDIOS\ESCALERA\MADERA\TOTALMENTE\CEMENTO\PELDAÑOS\RECIBIDO\GARRAS\APERTURA\REALMENTE\|
+~T|E07RE010|Recibido de barandilla, con mortero de cemento CEM II/B-P 32,5 N y arena de río tipo M-5, o realizando anclajes específicos sobre peldaños o pavimento, totalmente colocada y aplomada, i/apertura y tapado de huecos para garras, material auxiliar, limpieza y medios auxiliares. Según RC-16. Medida la longitud realmente ejecutada.|
+~C|E07WS050|m|PILAR 1 1/2P PERFORADO 10 cm MORTERO|55.75|270318|0|
+~D|E07WS050|O01OA030\1\0.978\O01OA070\1\0.978\P01LT010\1\44\A02A080\1\0.035\|
+~A|E07WS050|ESPESOR\REPLANTEO\TOSCO\PILAR\MERMAS\ENJARJES\REJUNTADO\APLOMADO\MEDIDO\HUMEDECIDO\MAXIMA\LADRILLO\SENTADO\LIMPIEZA\ARENA\ROTURAS\ALTURA\MORTERO\MEDIOS\PERFORADO\CEMENTO\PIEZAS\NIVELACION\|
+~T|E07WS050|Pilar de ladrillo perforado tosco de 25x12x10 cm, de 1 pie por 1 1/2 pies de espesor hasta una altura máxima de 3,50 m, sentado con mortero de cemento y arena de río tipo M-5, i/replanteo, nivelación, aplomado, enjarjes, mermas y roturas, humedecido de las piezas, rejuntado, limpieza y medios auxiliares. Según RC-16, NTE-FFL, CTE DB-SE-F. Medido en su altura.|
+~C|E08EM150|m2|ENFOSCADO MAESTREADO HIDRÓFUGO M-10 VERTICAL <3 m|17.11|270318|0|
+~D|E08EM150|O01OA030\1\0.428\O01A050\1\0.214\A01MS020\1\0.02\|
+~T|E08EM150|Enfoscado maestreado y fratasado con mortero hidrófugo y arena de río M-10 en paramentos verticales, i/regleado, sacado de aristas y rincones con maestras cada 3 m. y andamiaje (hasta 3 m de altura), medido deduciendo huecos. Según NTE-RPE-07, medido deduciendo huecos. Mortero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E08EM170|m2|ENFOSCADO MAESTREADO HIDRÓFUGO M-10 HORIZONTAL <3 m|17.99|270318|0|
+~D|E08EM170|O01OA030\1\0.447\O01A050\1\0.223\A01MS020\1\0.022\|
+~T|E08EM170|Enfoscado maestreado y fratasado con mortero hidrófugo y arena de río M-10 en paramentos horizontales, i/regleado, sacado de aristas y rincones con maestras cada 3 m. y andamiaje (hasta 3 m de altura), medido deduciendo huecos. Según NTE-RPE-07, medido deduciendo huecos. Mortero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E08PNR110|m2|REVOCO MORTERO HIDRÓFUGO BLANCO (GP-CSIII-W2)|15.32|270318|0|
+~D|E08PNR110|O01OA030\1\0.335\O01A050\1\0.168\P04RW020\1\0.25\P01MS150\1\0.022\P01DW050\1\0.01\|
+~A|E08PNR110|COLOCACION\ESPESOR\MEDICION\REVOCO\MAQUINA\ACABADO\REGLAMENTO\DECLARACION\FABRICA\PROYECTADO\FRATASADO\HORMIGON\LADRILLO\CSIII\MARCADO\BLANCO\MORTERO\MEDIOS\HIDROFUGO\APLICADOS\BLOQUES\SOPORTE\JUNQUILLOS\PRESTACIONES\TRABAJO\PROYECTAR\DIRECTAMENTE\LAVADO\|
+~T|E08PNR110|Revoco con mortero CSIII-W2 hidrófugo a base de cal y conglomerante hidráulico, para interiores y exteriores, extrablanco con acabado liso, lavado o fratasado, según UNE-EN 998-1:2010, en espesor de 10-15 mm aplicado directamente sobre el soporte (fábrica de bloques de hormigón, fábrica de ladrillo, revoco de mortero, etc.), incluyendo parte proporcional de colocación de malla de fibra de vidrio 10x10 mm y 110 gr/m2 en en puntos singulares (unión soportes de distinta naturaleza, ventanas, etc..) i/p.p. de medios auxiliares, medición s/NTE-RPR-9, con colocación de junquillos de trabajo. Mortero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E11HF010|m2|PAVIMENTO HORMIGÓN HA-25 CON ARMADURA e=10 cm|20.99|020116|0|
+~D|E11HF010|O01OA030\1\0.168\O01OA070\1\0.14\M11HR020\1\0.1\P03AMD010\1\1\P01HAV270M\1\0.1\P08H040\1\0.111\|
+~A|E11HF010|MANUAL\ARMADO\ESPESOR\DILATACION\PRESION\ACABADO\REGLAMENTO\DECLARACION\PAVIMENTO\MEDIDO\FRATASADO\HORMIGON\CURADO\MARCADO\MALLA\LIMPIEZA\EJECUTADA\RETRACCION\CORTE\ADITIVOS\TOTALMENTE\PRESTACIONES\SUPERFICIE\JUNTAS\REALMENTE\ELECTROSOLDADA\ARMADURA\|
+~T|E11HF010|Pavimento de hormigon armado HA-25/P/20/II de 5 cm de espesor, con malla electrosoldada de #100x100x5 mm, con acabado fratasado manual. Totalmente realizado; i/p.p. de curado de hormigón, corte de juntas de dilatación/retracción y limpieza del hormigón con agua a presión. Aditivos de hormigón con marcado CE y DdP (declaración de prestaciones) según Reglamento UE 305/2011. Medido en superficie realmente ejecutada.|
+~C|E13JDBI030|m|BARANDA ESCALERA/RAMPA ACERO INOXIDABLE ACCESIBILIDAD PASAMANOS DOBLE|294.51|120526|0|
+~D|E13JDBI030|O01BC041\1\0.27\O01BC042\1\0.27\P13BI010\1\1\|
+~T|E13JDBI030|Barandilla de tubo de acero inoxidable con prolongación para anclaje, con doble pasamanos, a una altura entre 65 y 75 cm el inferior y entre 90 y 110 cm el superior, sin interrumpirse en los descansillos intermedios y prolongados al menos 30 cm en el comienzo y el final de la escalera, incluyendo curva de tubo de unión entre ambos pasamanos, la separación entre los pasamos y el paramento al que se adosan no será inferior a 4 cm., secciones circulares u ovales con diámetros comprendidos entre 4 y 6 cm para pasamanos y montantes cada dos metros, anclajes a barandilla en forma de L para que la mano nunca suelte el pasamanos y chapa de acero perforado de 1,5 mm. de espesor con perforaciones circulares de 10 mm en entrepaños. Ejecutada conforme a planos de carpintería, elaborada en taller y montaje en obra, recibida con tornillería inoxidable de la misma calidad. Medida la longitud ejecutada.|
+~C|E13JDVA010m|m2|CARPINTERÍA ABATIBLE LAMAS FIJAS GALVANIZADAS|293.99|010424|0|
+~D|E13JDVA010m|O01BC041\1\0.359\O01BC042\1\0.359\P13DT010\1\1\|
+~T|E13JDVA010m|Carpintería de hojas abatibles y lamas fijas de acero, formada por lamas con plegadura sencilla en Z los bordes de 70x1,5 mm., cerco y bastidor con perfiles tubulares huecos de acero laminado en frío galvanizado de 60x40x2 mm. y herrajes de colgar, cierre y seguridad, elaborada en taller conforme memoria de carpíntería y montaje en obra (sin incluir recibido de albañilería). Según Normativa armonizada europea o similar.|
+~C|EAK010|m2|LIMPIEZA SUPERFICIAL DE PERFILES METÁLICOS EN ESTRUCTURAS DE ACERO|13.79|010424|0|
+~D|EAK010|O01OA070\1\0.248\O01OA060\1\0.248\M11W010\1\0.24\M10TI040\1\0.24\P34LF035\1\2.25\%0200\1\0.02\|
+~T|EAK010|Limpieza superficial de perfiles metálicos, quitando los restos deteriorados de mortero, pintura, protección ignífuga y otros revestimientos, mediante la proyección en seco de material abrasivo formado por partículas de silicato de aluminio, hasta alcanzar un grado de preparación Sa 2 según UNE-EN ISO 8501-1, eliminando el óxido visible y las partículas extrañas del soporte, hasta quedar la superficie limpia y de color gris y limpieza posterior con aspirador de polvo, aire comprimido limpio y seco o cepillo limpio, para proceder posteriormente a la aplicación de una protección antioxidante (no incluida en el precio). Incluso montaje y preparación del equipo, aplicación mecánica del chorro de abrasivo, desmontaje del equipo, limpieza de la superficie soporte, retirada y acopio del material proyectado y los restos generados, carga del material proyectado y los restos generados sobre camión o contenedor. Medida la superficie realmente ejecutada según especificaciones de Proyecto.|
+~E|ENT0007||Sergio García Gallego|C\\\\\\\\\\|\\\|
+~C|G01RVA010|u|GESTIÓN RESIDUOS ACERO Y OTROS METALES CONTENEDOR 5m3.GESTOR|24.94|020116|0|
+~D|G01RVA010|M07N320\1\1\M13O135\1\1\|
+~T|G01RVA010|Canon para el alquiler, transporte y gestión  de un contenedor de 5 m3., para acero y otros metales, desde la obra hasta las instalaciones de un gestor intermedio autorizado por la comunidad autónoma, para su recuperación, reutilización, o valorización.|
+~C|G01VRM010|u|GESTIÓN RESIDUOS MADERA CONTENEDOR 5 m3. GESTOR|47.38|020116|0|
+~D|G01VRM010|M07N380\1\1\M13O135\1\1\|
+~T|G01VRM010|Canon para el alquiler, transporte y gestión  de un contenedor de 5 m3., para madera, desde la obra hasta las instalaciones de un gestor intermedio autorizado por la comunidad autónoma, para su recuperación, reutilización, o valorización.|
+~C|G01VRP020|u|GESTIÓN RESIDUOS PLÁSTICOS CONTENEDOR 8 m3. GESTOR|59.19|020116|0|
+~D|G01VRP020|M07N300\1\1\M13O170\1\1\|
+~T|G01VRP020|Canon para el alquiler, transporte y gestión  de un contenedor de 8 m3., para plásticos, desde la obra hasta las instalaciones de un gestor intermedio autorizado por la comunidad autónoma, para su recuperación, reutilización, o valorización.|
+~C|G02C080|m3|CARGA Y TRANSPORTE PLANTA RCD DE TIERRAS LIMPIAS<20 km CARGA MECÁNICA CON CANON|25.66|020116|0|
+~D|G02C080|M05EN030\1\0.32\M07CB030\1\0.24\M07N080sg\1\1\|
+~A|G02C080|AUTONOMA\AMBIENTE\CONSTRUCCION\CONSIDERANDO\COMUNIDAD\VERTEDERO\BASCULANTE\AUTORIZADO\PARTE\DECRETO\MEDIO\MAQUINA\CANON\GESTION\LIMPIAS\DEMOLICION\REGULA\PRODUCCION\DISTANCIA\CAMION\TRANSPORTE\PROPORCIONAL\MEDIOS\VUELTA\TIERRAS\RESIDUOS\MENOR\CARGADO\TRANSPORTISTA\CORRESPONDIENTE\MECANICA\CONSEJERIA\CARGA\PLANTA\FEBRERO\|
+~T|G02C080|Carga y transporte de tierras limpias al vertedero autorizado por transportista autorizado (por la Consejería de Medio Ambiente de la comunidad autónoma correspondiente), a una distancia menor de 20 km, considerando ida y vuelta, con camión basculante cargado a máquina, canon de vertedero, carga y parte proporcional de medios auxiliares. Según Real Decreto 105/2008, de 1 de febrero por el que se regula la producción y gestión de los residuos de construcción y demolición.|
+~C|G03BE045|u|ENTREGA, ALQUILER, RECOGIDA Y CANON DE CONTENEDOR RCD 8 m3|199.94|020116|0|
+~D|G03BE045|M13O165\1\1\M07N200\1\4\|
+~A|G03BE045|CONTENEDOR\AMBIENTE\CONSTRUCCION\COSTE\AUTORIZADO\DECRETO\MEDIO\CANON\GESTION\CAPACIDAD\PELIGROSOS\DEMOLICION\REGULA\PRODUCCION\RECOGIDA\PERMITIDO\RESIDUOS\RESIDUO\ENTREGA\GESTOR\ALQUILER\CONSEJERIA\FEBRERO\|
+~T|G03BE045|Coste del alquiler de contenedor de 8 m3 de capacidad para RCD, sólo permitido éste tipo de residuo en el contenedor por el gestor de residuos no peligrosos (autorizado por la Consejería de Medio Ambiente). Según Real Decreto 105/2008, de 1 de febrero por el que se regula la producción y gestión de los residuos de construcción y demolición.|
+~C|IE00040e|u|ELEMENTOS MANIOBRA MOTORES (V, A, MAN-0-AUTO, PILOTOS LED, PARO EMERG.)|501.12|120526|3|
+~C|IE01500|u|BASE ENCHUFE II+T 16 A SUP. CAJA ESTANCA C/TAPA|9.31|051222|3|
+~C|IE01900|m|CABLE COBRE 1x1,5 mm2 H07Z1-K(AS)|0.31||3|
+~C|IE02000|m|CABLE COBRE 1x2,5 mm2 H07Z1-K(AS)|0.51||3|
+~C|IE02200|m|Cable cobre 1x6 mm2 H07Z1-K(AS)|1.15|120526|3|
+~C|IE02600|m|CABLE COBRE 1x16 mm2 RZ1-K (AS) 0,6/1KV|2.68||3|
+~C|IE02600e|m|Cable cobre 1x16 mm2 H07Z1-K(AS)|2.63|120526|3|
+~C|IE02750N|m|CABLE COBRE 1x10 mm2 RZ1-K(AS)|6.52|160222|3|
+~C|IE02800e|m|CABLE COBRE 1x25 mm2 H07Z1-K(AS)|9.86|051222|3|
+~C|IE03800|m|Cable de cobre desnudo 35 mm2|5.5|120526|3|
+~C|IE03800e|kg|Cable de cobre aislado 16 mm2 450/750 V|3.16||3|
+~C|IE07500|u|INTERRUPTOR CONMT. DE SUP. CAJA ESTANCA C/TAPA|10.62|281221|3|
+~C|IE0825e|u|CONTACTOR III 16A|62.01|120526|3|
+~C|IE0830e_1|u|CONTACTOR II 16A|24.3|120526|3|
+~C|IE0835e_1|u|CONTACTOR II 10A|24.02|120526|3|
+~C|IE08500|u|INTERRUPTOR DIFERENCIAL II 25 A/30mA TIPO AC|50.66|120526|3|
+~C|IE08600e|u|INTERRUPTOR DIFERENCIAL II 40 A/30 mA TIPO B|200.04|120526|3|
+~C|IE0920e_1|u|INTERRUPTOR HORARIO PROGRAM. DIGITAL|102.4||3|
+~C|IE09610e|u|INTERRUPTOR DIFERENCIAL IV 63 A/30 mA TIPO AC|240.9|120526|3|
+~C|IE10700e|u|INTERRUPTOR AUT. MAGNETOTÉRMICO III 63A 6-10KA C|230.9|120526|3|
+~C|IE10705e|u|INTERRUPTOR AUT. MAGNETOTÉRMICO REG. III 100A 15KA|250.9|120526|3|
+~C|IE10710e|u|INTERRUPTOR AUT. MAGNETOTÉRMICO III 63A 15KA C|184.25|120526|3|
+~C|IE10800e|u|INTERRUPTOR AUT. MAGNETOTÉRMICO III 16A 6-10KA C|74.58|120526|3|
+~C|IE11300|u|Pica de acero cobrizado (2 m) gra.|18||3|
+~C|IE11600|u|Punto de puesta a tierra|10.47|261124|3|
+~C|IE12010|m|Tubo PVC flexible corrugado diám. 20 mm|0.19|120526|3|
+~C|IE12400|m|TUBO PVC FLEXIBLE CORRUGADO DIÁM. 48 mm LH|1.07|051222|3|
+~C|IE12500|m|TUBO PVC RIGIDO LH DIÁM. 20 mm|1.51||3|
+~T|IE12500|Medida la longitud útil descargada|
+~C|IE13930e_1|u|INTERRUPTOR DIFERENCIAL II 25A/30mA TIPO A SI|179.15|120526|3|
+~T|IE13930e_1|Medida la cantidad útil descargada|
+~C|IE13940e|u|INTERRUPTOR DIFERENCIAL IV 25A/30mA TIPO B|190.1|120526|3|
+~C|IE14000_1|u|INTERRUPTOR AUT. MAGNETOTÉRMICO II 10A 6-10KA C|50.4|120526|3|
+~T|IE14000_1|Medida la cantidad útil descargada|
+~C|IE14005_1|u|INTERRUPTOR AUT. MAGNETOTÉRMICO II 16A 6-10KA C|51.5|120526|3|
+~T|IE14005_1|Medida la cantidad útil descargada|
+~C|IE14015e|u|INTERRUPTOR AUT. MAGNETOTÉRMICO II 32A 10-16KA C|57.5|051222|3|
+~T|IE14015e|Medida la cantidad útil descargada|
+~C|IE14100e|u|INTERRUPTOR AUT. MAGNETOTÉRMICO II 10A 10-16KA C|61.66|120526|3|
+~T|IE14100e|Medida la cantidad útil descargada|
+~C|IE14105e|u|INTERRUPTOR AUT. MAGNETOTÉRMICO II 16A 10-16KA C|62.9|120526|3|
+~T|IE14105e|Medida la cantidad útil descargada|
+~C|IE14205|m|CABLE COBRE 5x2.5 mm2 RZ1-K(AS)|2.21||3|
+~C|IE14800e|u|LIMITADOR SOBRETENSIÓN TRANS+PERM. T1+T2 III 20A 15KA Up 1.5KV 15KA|257.05|120526|3|
+~T|IE14800e|Medida la cantidad útil descargada|
+~C|IE14810e|u|LIMITADOR SOBRETENSIÓN TRANS+PERM. T1+T2 II 20A 10KA Up 1.5KV 40KA|102.05|120526|3|
+~T|IE14810e|Medida la cantidad útil descargada|
+~C|IE16050e|u|ARMARIO MANDO Y PROT. SUPERFICIE 800x600x300MM IP66 IK10|1085.83|120526|3|
+~C|IE16055e|u|Armario mando y prot. superficie 540x400x200mm IP66 IK10|545.75|120526|3|
+~C|IE17100|m|TUBO RÍGIDO LH DIÁM. 20 mm|1.51||3|
+~T|IE17100|Medida la longitud útil descargada|
+~C|IE17105|m|TUBO RÍGIDO LH DIÁM. 25 mm|2.59||3|
+~T|IE17105|Medida la longitud útil descargada|
+~C|IEW0010|u|PANTALLA ESTANCA LED 60W SUPERFICIE|45.7|120526|3|
+~C|IF12900|u|GRIFO CROMADO BOCA ROSCADA C/PARED DE 1ª CAL.|20.46|281221|3|
+~C|IF22310N|u|LLAVE PASO CON GRIFO VACIADO 2"|40.8|160222|3|
+~T|IF22310N|Medida la cantidad útil descargada|
+~C|IF92951|m|TUBO POLIETILENO RETICULADO DIÁM. 20x1,9 mm|1.52|051222|3|
+~T|IF92951|Medida la longitud útil descargada|
+~C|IF92953|m|TUBO POLIETILENO RETICULADO DIÁM. 32x2,9 mm|3.93|051222|3|
+~T|IF92953|Medida la longitud útil descargada|
+~C|IF92974|m|TUBO CORRUGADO P/POLIETILENO DIÁM. 25 mm|0.22|281221|3|
+~T|IF92974|Medida la longitud útil descargada|
+~C|IF92976|m|TUBO CORRUGADO P/POLIETILENO DIÁM. 40 mm|0.58|281221|3|
+~T|IF92976|Medida la longitud útil descargada|
+~C|INT01.01#||PUESTA A TIERRA|1932.05|270318|0|
+~D|INT01.01#|08EPP00003\1\1\08EPP00005e\1\8\08EPP00101e\1\10\08EPP00152\1\130\08EPP00054e\1\28\|
+~C|INT01.03#||INSTALACIÓN ELÉCTRICA|9309.21|281221|0|
+~D|INT01.03#|08EWW00150e\1\1\08EWW00200e_1\1\1\08ECC00210\1\15\08ECC00126\1\36\08ECC00127\1\40\08ECC00129\1\6\08ECC00130\1\36\08ECK00145\1\48\08ECW0705\1\48\08ELL00035\1\1\08ELL00027\1\1\08ELW00002\1\3\08ETT00026\1\2\|
+~C|INT01.04#||ALUMBRADO Y EQUIPAMIENTO|601.7|160122|0|
+~D|INT01.04#|08EWW00500e\1\5\08PIS00015e\1\5\|
+~C|INT03.01#||URBANIZACIÓN|2088.87|270318|0|
+~D|INT03.01#|D36OG525\1\60\D36OG520\1\36\D36PC080e\1\3\U07SA110\1\3\|
+~C|INT03.02#||SALAS TÉCNICAS|277.85|281221|0|
+~D|INT03.02#|08FFP90040\1\12\08FFP90020\1\4\08FGW00002\1\1\08FVL00095N\1\1\|
+~C|IP04000e|u|EQUIPO AUTÓNOMO ALUMB. EMERGENCIA MOD. DE-150L|54|120526|3|
+~C|IP05207|u|ROTULO MEDIOS DE INTERVENCIÓN DIM 297X210 MM|6.29|281221|3|
+~T|IP05207|Medida la cantidad útil descargada|
+~C|IP05212|u|ROTULO SALIDA, DIM 297X210 MM|6.29|281221|3|
+~C|IP07301|u|EXTINTOR MOVIL, DE ANHIDRIDO CARBÓNICO, CON 5KG|83.9|281221|3|
+~C|IP07801|u|EXTINTOR MOVIL, POLVO ABC, 6KG.EFICACIA 21-A,144-B|25.17|281221|3|
+~C|M01HBN010|h|Desplazamiento bomba|110|010110|2|
+~A|M01HBN010|BOMBA\DESPLAZAMIENTO\|
+~C|M01HBN020|km|Desplazamiento camión-bomba d>40 km|2|010110|2|
+~A|M01HBN020|CAMION\BOMBA\DESPLAZAMIENTO\|
+~C|M01HBU020|m3|Bombeo hormigón 41 a 55 m3 con tubería|26.66|010110|2|
+~A|M01HBU020|HORMIGON\TUBERIA\BOMBEO\|
+~C|M03HH030|h|Hormigonera 200 l gasolina|2.31|010424|2|
+~C|M05EN030|h|Excav.hidr.neumáticos 100 CV|47.57|010424|2|
+~C|M06CM010|h|Compresor portátil diesel media presión 2 m3/min|2.5|010424|2|
+~C|M06CM030|h|Compresor portátil diesel media presión 5m3/min|3.75|010424|2|
+~C|M06CM040|h|Compr.port. diesel m.p.10m3/min|11.62|010424|2|
+~C|M06CP010|h|Compresor portátil diesel alta presión 8 m3/min.|5.4|010424|2|
+~C|M06MI010|h|Martillo manual picador eléctrico hasta 9kg|1.9|010424|2|
+~C|M06MI110|h|Martillo manual picador neumático hasta 9kg|0.53|010424|2|
+~C|M06MP110|h|Martillo manual perforador neumatico hasta 20 kg|1.44|010424|2|
+~C|M06MR110|h|Martillo manual rompedor eléctrico hasta 24kg.|2.5|010424|2|
+~C|M07CB030|h|Camión basculante 6x4 de 20 t|39.01|020116|2|
+~A|M07CB030|BASCULANTE\CAMION\|
+~C|M07N080sg|m3|Canon de tierra a vertedero|1.08|160420|2|
+~A|M07N080sg|VERTEDERO\CANON\TIERRA\|
+~C|M07N200|t|Canon escombro sucio a planta RCD|35.82|020116|2|
+~A|M07N200|CANON\ESCOMBRO\SUCIO\PLANTA\|
+~C|M07N300|t|Canon gestión plásticos conten. 8 m3|9.86|010424|2|
+~C|M07N320|t|Canon gestión acero y otros metales conten. 5 m3|1.99|010424|2|
+~C|M07N350|t|Canon gestión papel y cartón conten. 5 m3|22.68|010424|2|
+~C|M07N380|t|Canon gestión madera conten. 5 m3|24.43|010424|2|
+~C|M07RW110|m|Desmontaje y gestión de conducción fibrocemento con amianto|27.63|010424|2|
+~C|M08RB070|h|Bandeja vib.300kg (70 cm) rever.|5.89|010424|2|
+~C|M10HC040|h|Cortadora diesel hormig.D=500mm|12|010424|2|
+~C|M10TI040|h|Grupo electrógeno INS 60 KVAs|4.92|010424|2|
+~C|M11HR020|h|Regla vibrante eléctrica 3 m|7.52|020116|2|
+~A|M11HR020|VIBRANTE\REGLA\ELECTRICA\|
+~C|M11HV150|h|Vibrador hormigón 230V Aguja 50 mm|1.5|020116|2|
+~A|M11HV150|HORMIGON\VIBRADOR\AGUJA\|
+~C|M11W010|h|Equipo chorro aire presión|3.78|010424|2|
+~C|M12T050|h|Taladro percutor eléctrico pequeño|1.12|020116|2|
+~A|M12T050|TALADRO\ELECTRICO\PERCUTOR\PEQUEÑO\|
+~C|M12T060|h|Taladro percutor eléctrico medio|1.5|020116|2|
+~A|M12T060|TALADRO\MEDIO\ELECTRICO\PERCUTOR\|
+~C|M13EAA010|u|Alq. diario panel encof. met.-fenólico 3000x1000 mm|1.07|020116|2|
+~A|M13EAA010|PANEL\DIARIO\FENOLICO\ENCOF\|
+~C|M13EAA060|u|Alq. diario mordaza unión paneles encofrado|0.08|020116|2|
+~A|M13EAA060|ENCOFRADO\DIARIO\PANELES\UNION\MORDAZA\|
+~C|M13EAA070|u|Alq. diario mordaza corredera unión paneles encof.|0.1|270318|2|
+~A|M13EAA070|DIARIO\CORREDERA\ENCOF\PANELES\UNION\MORDAZA\|
+~C|M13EAA080|u|Alq. diario placa-tuerca encofrado|0.02|020116|2|
+~A|M13EAA080|ENCOFRADO\DIARIO\TUERCA\PLACA\|
+~C|M13EAA090|u|Alq. diario tuerca barra unión encof.|0.02|020116|2|
+~A|M13EAA090|DIARIO\BARRA\ENCOF\TUERCA\UNION\|
+~C|M13EAA100|u|Alq. diario barra roscada tipo dywidag 1000 mm|0.02|020116|2|
+~A|M13EAA100|DIARIO\BARRA\ROSCADA\DYWIDAG\|
+~C|M13EAA140|u|Alq. diario correa panel encof. 3000 mm|0.25|270318|2|
+~A|M13EAA140|PANEL\DIARIO\CORREA\ENCOF\|
+~C|M13EAA190|u|Alq. diario esc. puntal estabiliz. muro 1 cara h=3-4 m|0.16|270318|2|
+~A|M13EAA190|DIARIO\PUNTAL\ESTABILIZ\|
+~C|M13O135|u|Entrega y recogida contenedor 5 m3 d<10 km|22.95|020116|2|
+~A|M13O135|CONTENEDOR\RECOGIDA\ENTREGA\|
+~C|M13O165|u|Entrega y recogida contenedor 8 m3|56.66|120526|2|
+~A|M13O165|CONTENEDOR\RECOGIDA\ENTREGA\|
+~C|M13O170|u|Entrega y recogida contenedor 8 m3 d>10 km|49.33|020116|2|
+~A|M13O170|CONTENEDOR\RECOGIDA\ENTREGA\|
+~C|NIA120F|m2|MORTERO IMPERMEABILIZANTE CEMENTOSO BICOMPONENTE FLEXIBLE|32.24|020116|0|
+~D|NIA120F|O01OA030\1\0.186\O01A050\1\0.186\P01MEY255\1\3.6\P06SR055\1\4.4\P04RW070\1\1.05\P06WJ245m\1\0.1\%0200\1\0.02\|
+~T|NIA120F|Mortero cementoso para impermeabilización de piscinas o depósitos, mediante sistema Drypool GRUPO PUMA*, formado por tres capas de mortero flexible bicomponente (Morcem Dry F)* resistente a sulfatos y cloruros, compuesto por ligantes hidráulicos y resinas sintéticas, resistencia a presión hidrostática positiva y negativa de 15 bar, con certificado de potabilidad, extendido con rodillo con rendimiento de 1,5 kg/m2 en espesores mínimos de 1 mm por capa, reforzada con malla de fibra de vidrio antiálcalis (Malla Drypool)* dispuesta en aproximadamente un 20 % de su superficie, embebida entre dos capas de mortero impermeabilizante, banda de refuerzo (Bandtec)* de 100 mm de anchura, compuesta por una lámina viscoelástica revestida de geotextil no tejido en puntos singulares; previo repicado y reparación de fisuras y grietas, ejecución de ángulo cóncavo a media caña en encuentros, realizados con mortero reparador (Morcemrest RF35)*, reforzado con fibras, resistente a los sulfatos, clase R3, tipo CC, según UNE-EN 1504-3. Incluso limpieza y preparación de la superficie soporte, repicado y saneado de grietas hasta alcanzar un mínimo de 5 mm de ancho y profundidad, ejecución de ángulos a media caña, aplicación de la primera capa de impermeabilizante, colocación de la banda de refuerzo, aplicación de la segunda capa de impermeabilizante, colocación de la malla y aplicación de la tercera capa de impermeabilizante. Medida la superficie ejecutada.
+*toda referencia al sistema, marca y productos han de entenderse como "o equivalente".|
+~C|O01A040|h|Oficial segunda|22.69|120526|1|
+~C|O01A050|h|Ayudante|22.12|120526|1|
+~C|O01A090|h|Cuadrilla A|52.62|120526|1|
+~D|O01A090|O01OA030\1\0.931\O01A050\1\0.931\O01OA070\1\0.466\|
+~C|O01BC041|h|Oficial primera cerrajero|23.48|120526|1|
+~C|O01BC042|h|Ayudante cerrajero|22.12|120526|1|
+~C|O01BF030|h|Oficial primera ferrallista|23.48|120526|1|
+~C|O01BF040|h|Ayudante ferrallista|22.12|120526|1|
+~C|O01BL200|h|Oficial primera electricista|23.48|120526|1|
+~C|O01BL220|h|Ayudante electricista|22.12|120526|1|
+~C|O01BO170|h|Oficial primera fontanero|23.48|120526|1|
+~C|O01BO195|h|Ayudante fontanero|22.12|120526|1|
+~C|O01OA030|h|Oficial primera|23.48|120526|1|
+~A|O01OA030|OFICIAL\PRIMERA\|
+~C|O01OA060|h|Peón especializado|22.02|120526|1|
+~A|O01OA060|ESPECIALIZADO\|
+~C|O01OA070|h|Peón ordinario|21.83|120526|1|
+~A|O01OA070|ORDINARIO\|
+~C|O01OB010|h|Oficial 1ª encofrador|23.48|120526|1|
+~A|O01OB010|OFICIAL\ENCOFRADOR\|
+~C|O01OB020|h|Ayudante encofrador|22.12|120526|1|
+~A|O01OB020|ENCOFRADOR\AYUDANTE\|
+~C|O01OB090|h|Oficial solador alicatador|23.48|120526|1|
+~A|O01OB090|ALICATADOR\SOLADOR\OFICIAL\|
+~C|O01OB100|h|Ayudante solador alicatador|22.12|120526|1|
+~A|O01OB100|ALICATADOR\SOLADOR\AYUDANTE\|
+~C|O01OB130|h|Oficial 1ª cerrajero|23.48|120526|1|
+~A|O01OB130|OFICIAL\CERRAJERO\|
+~C|O01OB230|h|Oficial 1ª pintura|23.48|120526|1|
+~A|O01OB230|OFICIAL\PINTURA\|
+~C|P01AA020|m3|Arena de río 0/6 mm|17.27|270318|3|
+~A|P01AA020|ARENA\|
+~C|P01CC020|t|Cemento CEM II/B-M 32,5 R sacos|170|120526|3|
+~C|P01DC030|l|Desencofrante alta calidad mat. no porosos-metal|2.33|270318|3|
+~A|P01DC030|POROSOS\CALIDAD\METAL\DESENCOFRANTE\|
+~C|P01DH020|kg|Aditivo hidrófugo mortero y horrmigón|0.84|010424|3|
+~C|P01DW020|u|Pequeño material|0.85|010424|3|
+~C|P01DW050|m3|Agua|1.27|270318|3|
+~C|P01EM290|m3|Madera pino encofrar 26 mm|274.12|270318|3|
+~A|P01EM290|MADERA\ENCOFRAR\|
+~C|P01FA060|t|Mortero cola int/ext p/baldosas blanco C2TE|317.1|270318|3|
+~A|P01FA060|BLANCO\MORTERO\BALDOSAS\|
+~C|P01FA067|t|Mortero cola revestimiento piscina gris C1T|178.38|270318|3|
+~A|P01FA067|PISCINA\MORTERO\REVESTIMIENTO\|
+~C|P01FA420|kg|Adhesivo cementoso flexible piezas muy pesadas C2FTES2|1.02|270318|3|
+~A|P01FA420|FLEXIBLE\ADHESIVO\PIEZAS\PESADAS\CEMENTOSO\|
+~C|P01FJ011|kg|Junta resina mortero epoxi blanco 2-15 mm RG|1.11|270318|3|
+~A|P01FJ011|JUNTA\RESINA\BLANCO\MORTERO\EPOXI\|
+~C|P01FJ015|t|Mortero int./ext. p/rejuntado junta color CG2-W-ArS1|495.51|270318|3|
+~A|P01FJ015|COLOR\JUNTA\REJUNTADO\MORTERO\|
+~C|P01HAV270M|m3|Hormigón HA-25/B/40/XC2 central|98|120526|3|
+~A|P01HAV270M|HORMIGON\CENTRAL\|
+~C|P01HCA060|m3|Hormigón HA-25/B/40/X0 central|98|120526|3|
+~C|P01HCA112|m3|Hormigón HA-30/B/20/XD2 central|105|120526|3|
+~C|P01HCA174|m3|Hormigón HA-30/F/16/XD2 central|108|120526|3|
+~C|P01HCM001|m3|Hormigón HM-20/B/40/X0 central|94|010424|3|
+~C|P01HCM003|m3|Hormigón HM-20/B/20/X0 central|94|010424|3|
+~C|P01LG115|u|Rasillón cerámico machihembrado 60x25x4|1.09|120526|3|
+~C|P01LH010|u|Ladrillo hueco sencillo 24x12x4|0.13|010424|3|
+~C|P01LT010|u|Ladrillo perforado tosco 25x12x10|0.18|010424|3|
+~C|P01LT020|u|Ladrillo perforado tosco 25x12x7|0.14|010424|3|
+~C|P01MEY255|kg|Mort. reparación resist. sulfatos inhib. corrosión|0.71|120526|3|
+~A|P01MEY255|SULFATOS\CORROSION\REPARACION\RESIST\INHIB\|
+~C|P01MS150|t|Mortero enfoscado revoco ext. hidrófugo blanco(GP-CSIII-W2)|163.28|261124|3|
+~A|P01MS150|ENFOSCADO\REVOCO\PROYECTADO\CSIII\BLANCO\MORTERO\HIDROFUGO\|
+~C|P01UC030|kg|Puntas de acero 20x100 mm cabeza plana|1.95|270318|3|
+~A|P01UC030|PLANA\ACERO\PUNTAS\CABEZA\|
+~C|P02AC040|u|Tapa arqueta HA 70x70x6 cm.|62.2||3|
+~C|P02AC380|u|Cerco/tapa FD/40 junta insonoriz.D=60|65.55|010424|3|
+~C|P02PW010|u|Pates PP 30x25|7.78|010424|3|
+~C|P02TP090|m|Tubo estructurado PVC saneamiento junta labiada 160 mm. s.B|13.1|010424|3|
+~C|P02TP870|m|Tubo PVC corrugado doble junta elástica SN8 D=250mm|34.8|010424|3|
+~C|P03AAA020|kg|Alambre atar 1,30 mm|1.4|120526|3|
+~A|P03AAA020|ALAMBRE\|
+~C|P03AC090|kg|Acero corrugado B 400 S/SD|0.68|120526|3|
+~C|P03AC210|kg|Ferr. elab. taller ind. acero barr. corr.,UNE-EN10080 B500S/SD v. diam.|1.2|010424|3|
+~C|P03ACC020|kg|Acero corrugado B 500 S/SD 8 mm|0.77|020116|3|
+~A|P03ACC020|ACERO\CORRUGADO\|
+~C|P03ACC040|kg|Acero corrugado B 500 S/SD 12 mm|0.73|020116|3|
+~A|P03ACC040|ACERO\CORRUGADO\|
+~C|P03AL160|kg|Acero laminado S 275 JR|1.14|010424|3|
+~C|P03ALP264|kg|Perfil IPE de 180 mm|0.83|020116|3|
+~A|P03ALP264|PERFIL\|
+~C|P03AM490|m2|ME 200X300 ø 5-5 6000X2200 150/150-100/100-400 B500T UNE-EN 1008|2.7|010424|3|
+~C|P03AM500|m2|ME 150X300 ø 5-5 6000X2200 150/150-125/125-300 B500T UNE-EN 1008|2.6|010424|3|
+~C|P03AMD010|m2|Malla electrosoldada B500 SD/T #100x100x5 mm - 3,087 kg/m2|2.99|270318|3|
+~A|P03AMD010|MALLA\ELECTROSOLDADA\|
+~C|P03R070|u|Resina epoxi anclaje (cartucho 500 ml)|61.87|120526|3|
+~A|P03R070|RESINA\FOSROC\LOKFIX\ANCLAJE\EPOXI\CARTUCHO\|
+~C|P03W040|u|Separador de hormigón para armaduras|0.03|010424|3|
+~C|P04RW020|m2|Malla fibra vidrio 10x10 mm 110 g/m2|0.52|261124|3|
+~A|P04RW020|FIBRA\MALLA\VIDRIO\|
+~C|P04RW070|m2|Malla fibra vidrio antiálcalis 4x4 mm|2.7|020116|3|
+~A|P04RW070|ANTIALCALIS\FIBRA\MALLA\VIDRIO\|
+~C|P06SR055|kg|Mortero flexible impermeabilizante bicomponente|3.92|120526|3|
+~A|P06SR055|FLEXIBLE\MORTERO\BICOMPONENTE\IMPERMEABILIZANTE\|
+~C|P06WJ245m|m|Banda refuerzo lámina viscoelástica 100 mm|4.83||3|
+~C|P08EPP150|m|Rodapié gres porcelánico 8x60 cm esmaltado|5.6|020116|3|
+~A|P08EPP150|PORCELANICO\RODAPIE\ESMALTADO\|
+~C|P08H040|l|Aditivo curado pavim. hormigón / mortero incoloro|4.07|020116|3|
+~A|P08H040|ADITIVO\HORMIGON\INCOLORO\CURADO\MORTERO\PAVIM\|
+~C|P13BI010|m|Barandilla inox rampa accesible|282.2|120526|3|
+~C|P13DT010|m2|Carpinteria abatible lamas galvanizadas|277.62|010424|3|
+~C|P17KF010|u|Sumidero sifónico fund. 15x15 cm|7.84|010424|3|
+~C|P24OU050|kg|Minio electrolítico|12.47|010424|3|
+~C|P25OU080|l|Minio electrolítico|7.47|270318|3|
+~A|P25OU080|MINIO\ELECTROLITICO\|
+~C|P26DW030|u|Rgtro.acomet.acera fund.40x40 cm|33.65|010424|3|
+~C|P30IDC020|u|EQUIPO LLENADO COMPLETO VASO AGUA SALINA|495.15|140122|3|
+~A|P30IDC020|LLENADO\EQUIPO\COMPLETO\|
+~C|P30IE090|u|Escalera 4 peldaños a.inox.|360.2|120526|3|
+~C|P30IE0955m|u|Ascensor acuático hidráulico, inox 150 kg|3745||3|
+~C|P30IE160|u|Mortero expansivo|4.07|010424|3|
+~C|P30IE230|u|Anclaje acero inox. escalera|34.62|010424|3|
+~C|P30IP099|u|Rejilla ceramica Monocompact 291x244x25|38.61|120526|3|
+~A|P30IP099|REJILLA\PLASTICO\|
+~C|P30IP099es|u|Pieza especial rejilla ceramica Monocompact 244x25|107.06|120526|3|
+~A|P30IP099es|REJILLA\PLASTICO\|
+~C|P30IP115|m2|Pieza gres porcelanico esmaltado 300x600 mm|28.64|120526|3|
+~A|P30IP115|ESMALTADA\PIEZA\|
+~C|P30IP116|m2|Pieza gres porcelanico esmaltado 600x600 mm|28.64|120526|3|
+~A|P30IP116|ESMALTADA\PIEZA\|
+~C|P30IP119|m|Pieza bordes, rinconera, cantonera, etc...|22.15|120526|3|
+~A|P30IP119|ANTIDESLIZANTE\PIEZA\BORDE\|
+~C|P30IP120|u|Pieza bordes desbordante 600x325|43.27|120526|3|
+~A|P30IP120|ANTIDESLIZANTE\PIEZA\BORDE\|
+~C|P30IP120es|u|Pieza especial bordes desbordante 325|116.72|120526|3|
+~A|P30IP120es|ANTIDESLIZANTE\PIEZA\BORDE\|
+~C|P30PW040|m|Junta dilat. poliestireno expan.|0.43|010424|3|
+~C|P30PW060|m|Sellado juntas masilla poliuret.|3.74|010424|3|
+~C|P34LF035|kg|Granalla férrica chorreados|0.25|120526|3|
+~C|PPO24-27_VH##||Reparación y adaptación de piscina municipal. Villaharta (Córdoba)|181729.88|010110|0|
+~D|PPO24-27_VH##|01\1\1\02\1\1\03\1\1\04\1\1\05\1\1\06\1\1\07\1\1\08\1\1\09\1\1\|
+~X|PPO24-27_VH|ce\151.45\eCO2\7.45\|
+~C|R01REA020|kg|ACERO S 275 JR REFUERZOS ESTRUCTURALES|4.53|010424|0|
+~D|R01REA020|O01OA030\1\0.071\O01OA060\1\0.071\P03AL160\1\1\P24OU050\1\0.01\P01DW020\1\0.05\|
+~T|R01REA020|Suministro y colocación de acero laminado S 275 JR, unido por electrosoldadura en refuerzo de elementos estructurales existentes, con p.p. de presillas, anclajes, cosidos, piezas de apoyo y especiales, pintura de minio de plomo, i/p.p. despuntes y recortes.|
+~C|R01VRC010|u|GESTIÓN RESIDUOS PAPEL/CARTÓN CONTENEDOR 5m3.GESTOR|45.63|020116|0|
+~D|R01VRC010|M07N350\1\1\M13O135\1\1\|
+~T|R01VRC010|Canon para el alquiler, transporte y gestión  de un contenedor de 5 m3., para papel y cartón, desde la obra hasta las instalaciones de un gestor intermedio autorizado por la comunidad autónoma, para su recuperación, reutilización, o valorización.|
+~C|U01CRL005|m|CORTE CON DISCO|3.23|010424|0|
+~D|U01CRL005|O01OA070\1\0.093\M10HC040\1\0.1\|
+~T|U01CRL005|Corte de pavimento mediante serrado con máquina de disco hasta una profundidad máxima de 20 cm.|
+~C|U07SA110|u|ARQUETA ALOJAMIENTO VÁLVULAS 40x40x60 cm.|97.42|270318|0|
+~D|U07SA110|O01OA030\1\1.117\O01OA070\1\1.117\P01LT020\1\0.07\A01MA130\1\0.06\A01MA020\1\0.02\P01HCM003\1\0.042\P26DW030\1\1\|
+~T|U07SA110|Arqueta para alojamiento de válvula de corte en acometida de 40x40x60 cm. interior, construida con fábrica de ladrillo macizo tosco de 1/2 pie de espesor, recibido con mortero de cemento, colocado sobre solera de hormigón en masa HM/20/P/20/X0, enfoscada y bruñida por el interior con mortero de cemento, y con tapa de fundición, terminada y con p.p. de medios auxiliares, sin incluir la excavación, ni el relleno perimetral posterior.|
+~C|U10SE080|u|ESCALERA ACERO INOXIDABLE 4 PELDAÑOS|591.69|160122|0|
+~D|U10SE080|O01A090\1\0.931\O01BL200\1\0.466\O01BL220\1\0.466\P30IE090\1\1\P30IE230\1\4\P30IE160\1\4\IE03800\1\1.01\WW00300\1\1\WW00400\1\1\|
+~T|U10SE080|Escalera en acero inoxidable con tubo de diámetro 43 mm, con topes de goma, 4 peldaños, anclajes en acero inoxidable, embellecedores, recibido de anclajes, montaje y colocación, i/ puesta a tierra.|
+~C|U14C014|u|ACOMETIDA RED GENERAL SANEAMIENTO PVC D=250 C/ POZO|996.82|270318|0|
+~D|U14C014|O01OA030\1\6.984\O01A040\1\1.862\O01OA060\1\1.862\O01OA070\1\3.492\M06CP010\1\1\M06MI010\1\1\M10HC040\1\3\M05EN030\1\1\M08RB070\1\1\P01HCA060\1\0.453\P03AM500\1\2.27\P01LT020\1\0.913\P02PW010\1\6\P02AC380\1\1\A02A080\1\0.495\A01MA020\1\0.138\P02TP870\1\8\P01DW050\1\1\P01HCM001\1\0.72\|
+~T|U14C014|Acometida domiciliaria de saneamiento a la red general municipal, hasta una distancia máxima de 8 m., formada por: corte de pavimento por medio de sierra de disco, rotura del pavimento con martillo picador, excavación mecánica de zanjas de saneamiento en terrenos de consistencia dura, rotura, conexión y reparación del colector existente, colocación de tubería de PVC corrugado de 250 mm. de diámetro interior, tapado posterior de la acometida y reposición del pavimento con hormigón en masa HM-20/P/40/X0. Incluso formación del pozo en el punto de acometida de 110 cm. de diámetro interior y de 2 m. de profundidad libre, construido con fábrica de ladrillo perforado tosco de 1 pie de espesor, recibido con mortero de cemento M-5, colocado sobre solera de hormigón HA-25/B/40/X0 de 20 cm. de espesor, ligeramente armada con mallazo; enfoscado y bruñido por el interior, con mortero de cemento y arena de río, M-15, recibido de pates, formación de canal en el fondo del pozo y de brocal asimétrico en la coronación, cerco y tapa de fundición tipo calzada, recibido, totalmente terminado, y con p.p. medios auxiliares.|
+~C|U16SP020|m|REBOSADERO GRES CANAL C/REJILLA 375 mm|321.52|270318|0|
+~D|U16SP020|O01OB090\1\0.372\O01OB100\1\0.372\O01OA070\1\0.186\P01FA067\1\0.002\P01FJ015\1\0.002\P30IP115\1\1.05\P30IP120\1\1.716\P30IP120es\1\0.25\P30IP099\1\3.58\P30IP099es\1\0.25\P30PW040\1\0.158\P30PW060\1\0.158\|
+~A|U16SP020|PISCINA\CUATRO\COLOR\HORIZONTAL\RECIBIDAS\TAPAJUNTAS\NATURAL\COLOCADAS\VITRIFICADO\JUNTA\REJUNTADO\ADHESIVO\RANURADA\FINLANDES\NIVEL\DESNIVEL\RANURADAS\LIMPIEZA\MORTERO\ANCHO\PIEZAS\AGARRE\SISTEMA\PLAQUETAS\SUPERFICIE\REBOSADERO\JUNTAS\LINEA\DESBORDANTE\BORDE\|
+~T|U16SP020|Sistema de rebosadero de piscina de gres porcelánico con nivel desbordante de Gres Aragón, modelo Urban Blanco o equivalente formado por pieza de borde desbordante de 325 mm de ancho y 25 mm de desnivel, con una longitud de 597 mm; revestimiento de canaleta de 240x240 mm con plaqueta de gres porcelánico de 300x600 mm; rejilla cerámica Monocompact o equivalente de 291x244x25 mm colocada con ranuras paralelas al borde según especificaciones del fabricante; y remate exterior con plaqueta de gres porcelánico antideslizante de 300x600 mm modelo Urban Blanco de Gres Aragón o equivalente; colocado con juntas de 5 mm de ancho sobre hormigón existente, recibido con adhesivo C2TE según EN-12004, asentada en mortero de limpieza y nivelación, rejuntado con mortero tapajuntas CG2 según EN-13888 junta color a definir por la DF. Incluso pp incluso formación de perfil de apoyo para rejilla, recibido de tuberías de desagüe, boquillas y tomas del sistema de depuración (no incluidos en esta partida), piezas especiales para esquinas interiores y exteriores para borde y rejilla de los mismos materiales; juntas de dilatación y retracción selladas con polisulfuro. Medido en el canto del borde de piscina|
+~C|U16SR020|m2|REVESTIMIENTO PISCINA GRES ESMALTADO PAREDES 300x600 mm|68.04|270318|0|
+~D|U16SR020|O01OB090\1\0.419\O01OB100\1\0.419\O01OA070\1\0.233\P01FA420\1\4.5\P30IP115\1\1.03\P30IP119\1\0.338\P01FJ011\1\0.15\P30PW040\1\0.5\P30PW060\1\0.5\|
+~A|U16SR020|COLOR\PAREDES\CALLES\RECIBIDAS\TAPAJUNTAS\COLOCADAS\PLAQUETA\DILATACION\JUNTA\MARCAJE\REJUNTADO\ADHESIVO\DISTINTO\ESMALTADO\PISCINAS\VASOS\MORTERO\RETRACCION\ANCHO\SELLADAS\POLISULFURO\PLAQUETAS\JUNTAS\REVESTIMIENTO\SEÑALIZACION\|
+~T|U16SR020|Revestimiento de paredes en vasos de piscinas, con plaqueta de gres porcelánico de 300x600 mm modelo Urban Blanco de Gres Aragón o equivalente, colocadas con juntas de 5 mm de ancho, recibidas con adhesivo C2 TE S1 o C2 TE S2 según EN-12004 en doble encolado, rejuntado con mortero tapajuntas CG2 según EN-13888 junta color a definir por la DF. Incluso pp de piezas especiales para rinconera, cantonera, esquina y escocia;  juntas de dilatación y retracción selladas con polisulfuro.|
+~C|U16SR025|m2|REVESTIMIENTO PISICNA GRES ANTIDESLIZANTE SUELO 300x600 mm|65.89|270318|0|
+~D|U16SR025|O01OB090\1\0.372\O01OB100\1\0.372\O01OA070\1\0.233\P01FA420\1\4.5\P30IP115\1\1.03\P30IP119\1\0.338\P01FJ011\1\0.15\P30PW040\1\0.5\P30PW060\1\0.5\|
+~A|U16SR025|COLOR\CALLES\ANTIDESLIZANTE\SUELOS\RECIBIDAS\TAPAJUNTAS\COLOCADAS\PLAQUETA\DILATACION\JUNTA\MARCAJE\REJUNTADO\ADHESIVO\DISTINTO\PISCINAS\VASOS\SUELO\MORTERO\RETRACCION\ANCHO\SELLADAS\POLISULFURO\PLAQUETAS\JUNTAS\REVESTIMIENTO\SEÑALIZACION\|
+~T|U16SR025|Revestimiento de suelos en vasos de piscinas, con plaqueta de gres porcelánico antideslizante de 300x600 mm modelo Urban Blanco de Gres Aragón o equivalente, colocadas con juntas de 5 mm de ancho, recibidas con adhesivo C2 TE S1 o C2 TE S2 según EN-12004 en doble encolado, rejuntado con mortero tapajuntas CG2 según EN-13888 junta color a definir por la DF. Incluso pp de piezas especiales para rinconera, cantonera, esquina y escocia;  juntas de dilatación y retracción selladas con polisulfuro.|
+~C|U16SR045|m2|REVESTIMIENTO GRES ANTIDESLIZANTE PLAYAS 600x600 mm|62.21|020116|0|
+~D|U16SR045|O01OB090\1\0.326\O01OB100\1\0.326\O01OA070\1\0.279\A01MA030\1\0.03\P30IP116\1\1.03\P01FA060\1\0.003\P01FJ015\1\0.002\P08EPP150\1\0.75\P30PW040\1\0.5\P30PW060\1\0.5\|
+~A|U16SR045|COLOR\CALLES\ANTIDESLIZANTE\RECIBIDAS\TAPAJUNTAS\NATURAL\COLOCADAS\PLAQUETA\DILATACION\JUNTA\MARCAJE\PLAYAS\REJUNTADO\ADHESIVO\DISTINTO\PISCINAS\VASOS\MORTERO\RETRACCION\ANCHO\SELLADAS\POLISULFURO\PLAQUETAS\JUNTAS\REVESTIMIENTO\SEÑALIZACION\|
+~T|U16SR045|Revestimiento de playas de vasos de piscinas, con plaqueta de gres porcelánico antideslizante de 600x600 mm modelo Urban Blanco de Gres Aragón o equivalente,  colocadas con juntas de 5 mm de ancho sobre solera de hormigón existente, recibidas con adhesivo C2TE según EN-12004, asentada en mortero de limpieza y nivelación, rejuntado con mortero tapajuntas CG2 según EN-13888 junta color a definir por la DF, incluso pp ejecución de junta con encuentro de pavimento existente, piezas de rodapié 600x80 mm del mismo material en encuentro con paramento vertical, juntas de dilatación y retracción selladas con polisulfuro.|
+~C|U24AA006|u|CONTADOR TIPO WOLTMAN DN50|195.82|120526|3|
+~C|U30IDD090|u|DEPÓSITO PE 250LITROS ALMACENAMIENTO Y DOSIFICACIÓN DE PRODUCTOS QUÍMICOS|198.07|120526|3|
+~A|U30IDD090|POLIETILENO\DEPOSITO\|
+~C|U37OC107|m|TUBERÍA PVC 75 MM, 10 ATM|2.04|140325|3|
+~C|U37OC117|m|TUBERÍA PVC 160 MM, 10 ATM|7.15|140325|3|
+~C|U37OC121|m|TUBERÍA PVC 200 MM, 10 ATM|11.03|140325|3|
+~C|U37OG520|m|Tubería polietileno AD50/10 atm|1.48|140325|3|
+~C|U37OG525|m|Tubería polietileno AD63/10 atm|2.12|140325|3|
+~C|U37PC080e|u|VÁLVULA ESFERA DN50mm|106.98|140325|3|
+~C|U38RJ500|u|FILTRO DEPURACIÓN POLIÉSTER BOBINADO D1200MM 20-30m3/h/m2 CON BATERIA 5 VALV.|3167.27|120526|3|
+~C|U38RJ655|u|BOQUILLA DE IMPULSIÓN REGULABLE DE FONDO|60.58|120526|3|
+~C|U38RJ902|u|Sumidero tapa antivortex plana|203|120526|3|
+~C|U38RJ910|u|BOMBA VELOCIDAD VARIABLE MOD. MAXIM VS450 - POT. 4.2KW - CAPAC. 65.6M3/H|2980.9|120526|3|
+~C|U38RL100|u|CIRCUITO TUBERÍAS DISTINTOS DIÁMETROS, VÁLVULAS Y CONEXIÓN ACCESORIOS|630|120526|3|
+~C|U38RL101|u|BRIDAS, JUNTAS, MANGUITOS PASAMUROS Y MATERIAL AUXILIAR|210|120526|3|
+~C|U38RL105|u|Circuito tuberías distintos diámetros, válvulas y conexión cloración PH/ORP|158.3|120526|3|
+~C|U38RL205|u|Caudalimetro DN100|265|120526|3|
+~C|U38RP105|u|EQUIPO AUTOMÁTICO REGULACIÓN Y CONTROL SALINO pH/ORP|992.56|120526|3|
+~C|U38RP110|u|CLORADOR SALINO PISCINA 190g/h PH/ORP|6263.62|120526|3|
+~A|U38RP110|CLORADOR\SALINO\PISCINA\BOMBA\|
+~C|U38RW100|kg|CARGA DE VIDRIO ACTIVADO|1.45|120526|3|
+~C|U40AB200|u|ELECTROVÁLVULA CUERPO DE PVC Y POLIPROPILENO 2"|72.77|120526|3|
+~X|U40AB200|ce\147.039\eCO2\7.232\|
+~C|UPG025L2|m|MÉNSULA HORMIGÓN BORDE PISCINA DESBORDANTE|55.49|010110|0|
+~D|UPG025L2|E04FZ020\1\1\E04AB040\1\5.6\A03VT020\1\0.16\P01HCA112\1\0.168\|
+~T|UPG025L2|Ménsula en "U" para formación de canaleta in-situ de 240x240 mm para sistema desbordante de piscina de hormigón armado para borde de piscina desbordante, realizada con hormigón HA-30/B/20/XD2 elaborado en central con cemento resistente a los cloruros, resistencia característica a compresión de 30 MPa (N/mm2), de consistencia blanda, tamaño máximo del árido de 20 mm; vertido por medio de camión-bomba equipado con tubería (hasta 80 m), vibrado y colocado, armadura de acero corrugado B 500 S/SD conforme a UNE 36068:2011, con una cuantía de 35 kg/m3; montaje y desmontaje de encofrado; recibido de tuberías de desagüe, boquillas y toma del sistema de depuración (no incluidos en esta partida). Ejecutado conforme documentación gráfica e indicaciones de la DF. Medida la longitud totalmente terminada lista para revestir.|
+~C|UPS010|u|ASCENSOR ACUÁTICO ACCESIBILIDAD PISCINA|3869.77|160122|0|
+~D|UPS010|O01A090\1\1.35\O01BL200\1\0.466\O01BL220\1\0.466\P30IE0955m\1\1\P03R070\1\0.42\IE03800\1\1.01\WW00300\1\1\WW00400\1\1\|
+~T|UPS010|Ascensor acuático hidráulico, móvil, para la accesibilidad autónoma de personas con movilidad reducida a la piscina, de acero inoxidable AISI 316, con 150 kg de capacidad de carga y un desplazamiento vertical del asiento de 1,06 m, formado por soporte metálico, unido a un cilindro con una estructura soporte tubular en U en su extremo, unida a su vez a un asiento desmontable de PVC, con capacidad de desplazamiento vertical y giro, con casquillo metálico, mecanismos para conexión equipotencial, pistón, válvula de 3 vías y conexión a la toma de agua, requiriendo una presión de entre 3,5 y 5,5 kg/m²; introducción del soporte en casquillo metálico fijado con resina epoxi, en taladro previamente ejecutado en el borde de la piscina. Incluso posicionado del ascensor acuático en su lugar de colocación; replanteo, ejecución y relleno del taladro con resina, inserción del casquillo, colocación del ascensor acuático, conexionado con las redes de conducción de agua y de puesta a tierra. Medida la unidad realmente ejecutada según especificaciones de Proyecto.|
+~C|WW00300|u|Material complementario o pzas. especiales|0.6|160122|3|
+~C|WW00400|u|Pequeño material|0.33|160122|3|
+~M|01\E01EKM010m|1\1\|45.47|\Puertas\\\\\\cabinas vestuario 1\9\\0.7\2.1\\cabinas vestuario 2\9\\0.7\2.1\\acceso vestuario 2\1\\0.8\2.1\\acceso vestuario 1\1\\1.15\2.1\\acceso sala técnica\1\\1\1.7\\\1\\1.5\1.7\\almacén 4\1\\0.7\2.1\\almacén 3\1\\0.8\2.1\\distribuidor\1\\0.7\2.1\\Ventanas\\\\\\pasillo vestuario 1\1\\0.8\1.1\\almacén 3\1\\0.8\1.1\\aseos vestuario 1\2\\0.4\0.4\\aseos vestuario1\1\\1\1\\Rejas\\\\\\pasillo vestuario 1\1\\0.8\1.1\\almacén 3\1\\0.8\1.1\\aseos vestuario 1\2\\0.4\0.4\\aseos vestuario1\1\\0.8\1.1\1\\\\\\|
+~M|01\E01EIE020|1\2\|1|\\1\\\\1\\\\\\|
+~M|01\E01EIF001|1\3\|1|\\1\\\\1\\\\\\|
+~M|01\E01EIF010|1\4\|1|\\1\\\\1\\\\\\|
+~M|01\E01DFC240m|1\5\|169.54|\Almacén 3\1\2.8\\2.55\\\1\4.75\\2.55\\\1\1.1\\2.55\\distribuidores\1\1.7\\2\\\1\1.45\\2\\\1\4.3\\2.55\\\1\1.44\\2.55\\\2\6.15\\2.55\\\2\6.05\\2.55\\vestuario/aseos\1\1.44\\2.55\\\6\1.55\\2.55\\\4\1.25\\2.55\\\4\1.35\\2.55\\hornacina distribuidor\2\0.75\\0.9\\\2\0.7\\0.9\\hornacina sala técnica\2\1.15\\1.9\\\2\0.9\\1.9\1\\\\\\|
+~M|01\E01EWM030|1\6\|1.94|\Apertura ventana cargadero a suelo\2\0.8\0.25\0.9\\Apertura para nueva P3\1\2.75\0.25\2.3\1\\\\\\|
+~M|01\E01EEA010|1\7\|107.39|\Sobre cerramiento a mantener no enlucido\\\\\\almacén 3\1\3.02\\2.55\\vestuario 1\1\1.5\\2.55\\\1\1.8\\2.55\\\1\3.7\\2.55\\vestuario 2\1\4.15\\2.55\\piscina grande\2\16.7\\1.31\\\1\10\\0.9\\\1\10\\1.85\1\\\\\\|
+~M|01\E01DEC010|1\8\|40.24|\Sobre cerrramiento a conservar no alicatado\1\6.7\\2.05\\\1\0.8\\2.05\\\1\1.95\\2.55\\\1\1.8\\2.55\\\1\6\\2.55\1\\\\\\|
+~M|01\E01EFC030|1\9\|3.96|\Vigas en forjado de vestuario\1\5.6\\0.08\\\2\5.6\\0.16\\\1\4.3\\0.08\\\2\4.3\\0.16\1\\\\\\|
+~M|01\E01EPP050|1\10\|71.5|\distribuidor 1\1\2.8\2\\\almacen 3\1\3.15\3.05\\\distribuidor 2\1\4.4\1.75\\\almacen 4-vestuario1\1\6.15\4.2\\\vestuario 2\1\6.15\3.7\\1\\\\\\|
+~M|01\E01EPS010|1\11\|86.34|\Bancada en cuarto de depuradora\1\6.2\2\\\apertura nueva losa para escalera\1\1.5\4.25\\\nueva acometida abastecimiento\1\1\0.6\\\nueva red abastecimento\\\\\\63 mm\1\50\0.4\\\50 mm\1\30\0.4\\\desbordante piscina grande\2\11.5\0.4\\\\2\20\0.4\\\red saneamiento\\\\\\160 mm\1\4\0.4\\\\1\4.2\0.4\\\\1\6.6\0.4\\\125 mm\1\3\0.4\\\\1\2.5\0.4\\\\1\2.6\0.4\\\\1\1.5\0.4\\1\\\\\\|
+~M|01\U01CRL005|1\12\|271.8|\63 mm\2\50\\\\50 mm\2\30\\\\desbordante piscina grande\2\11.5\\\\\2\20\\\\red saneamiento\\\\\\160 mm\2\4\\\\\2\4.2\\\\\2\6.6\\\\125 mm\2\3\\\\\2\2.5\\\\\2\2.6\\\\\2\1.5\\\1\\\\\\|
+~M|01\E01DFC020|1\13\|11.36|\Cerramietno junto a actual escalera a sótano\1\6.9\0.25\2.8\\\1\6.9\0.15\1.6\\cerramiento nueva escalera\1\4.05\0.25\2.55\\\1\4.05\0.15\1.6\\\1\1.5\0.25\2.55\\\1\1.5\0.15\1.6\1\\\\\\|
+~M|01\E01ESS030|1\14\|1.23|\Descabezado de muro\\\\\\forjado en zona terraza\1\6.86\0.25\0.3\\Demolición para cimiento nuevo\\\\\\muro forjado\1\5.25\0.25\0.55\1\\\\\\|
+~M|01\E01EIS170|1\15\|3.5|\intercepción con nuevo abastecimiento\1\1.5\\\\\1\2\\\1\\\\\\|
+~M|02\E02ZM030|2\1\|43.08|\red abastecimento\\\\\\63 mm\1\50\0.4\0.6\\50 mm\1\30\0.4\0.6\\arquetas\3\0.6\0.6\0.8\\desbordante piscina grande\2\11.5\0.4\0.6\\\2\20\0.4\0.6\\red saneamiento\\\\\\160 mm\1\4\0.4\0.6\\\1\4.2\0.4\0.6\\\1\6.6\0.4\0.6\\125 mm\1\3\0.4\0.6\\\1\2.5\0.4\0.6\\\1\2.6\0.4\0.6\\\1\1.5\0.4\0.6\\arquetas\4\0.8\0.8\0.8\1\\\\\\|
+~M|02\E02SZ080|2\2\|27.52|\red abastecimento\\\\\\63 mm\1\50\0.4\0.4\\50 mm\1\30\0.4\0.4\\desbordante piscina grande\2\11.5\0.4\0.4\\\2\20\0.4\0.4\\red saneamiento\\\\\\160 mm\1\4\0.4\0.4\\\1\4.2\0.4\0.4\\\1\6.6\0.4\0.4\\125 mm\1\3\0.4\0.4\\\1\2.5\0.4\0.4\\\1\2.6\0.4\0.4\\\1\1.5\0.4\0.4\\arquetas\0.51\\\\\arquetas\0.22\\\\1\\\\\\|
+~M|03\E06CLP040|3\1\|3.76|\Cerrado hueco ventanas\\\\\\aseo vestuario 1\2\0.4\\0.4\\pasillo vesuario 2\1\0.8\\1.1\\hueco ventana cargadero\1\0.8\\2.1\\aseo vestuaio 2\1\0.8\\1.1\1\\\\\\|
+~M|03\EAK010|3\2\|5.54|\Vigas en forjado de vestuario\3\5.6\0.08\\\\2\5.6\0.16\\\\3\4.3\0.08\\\\2\4.3\0.16\\1\\\\\\|
+~M|03\R01REA020|3\3\|283.34|\IPE 180\1\6\\18.8\\\1\4.7\\18.8\\Llantas\46.08\\\\\\36.1\\\\1\\\\\\|
+~M|03\E07WS050|3\4\|4.2|\Apoyos dintele P3\2\2.1\\\1\\\\\\|
+~M|03\E05CK050m|3\5\|4|\P3\2\2\\\1\\\\\\|
+~M|03\E07RC060|3\6\|4.2|\P3\1\2\\2.1\1\\\\\\|
+~M|03\E07RE010|3\7\|14.85|\B3\1\14.85\\\1\\\\\\|
+~M|04\E04SMT040m2|4\1\|38.5|\Relleno fondo piscina\1\16.74\10\0.23\1\\\\\\|
+~M|04\E05NB080m|4\2\|178|\Conectores vaso piscina grande\178\\\\1\\\\\\|
+~M|04\E05NB040m|4\3\|560|\En mensula pisicna desbordante\\560\\\1\\\\\\|
+~M|04\UPG025L2|4\4\|59.8|\\1\59.8\\\1\\\\\\|
+~M|04\E04SMT040|4\5\|167.4|\Fondo piscina grande\1\16.74\10\\1\\\\\\|
+~M|04\E04LA1dda|4\6\|6.5|\vaso de compensación\1\26\\0.25\1\(superficie irregular x altura)\\\\\|
+~M|04\E04MDT160M|4\7\|11.53|\Vaso compensación\1\1.85\0.25\1.5\\\1\6.75\0.25\1.5\\\1\1.45\0.25\1.5\\\1\4.8\0.25\1.5\\\1\2.9\0.25\1.5\\\1\7.25\0.25\1.5\\\1\0.6\0.25\1.5\\\1\5.15\0.25\1.5\1\\\\\\|
+~M|04\E06CLP010|4\8\|42.97|\En formación de rampa\3\15.4\\0.93\1\\\\\\|
+~M|04\E07CTC020M|4\9\|18.38|\En formación de rampa\1\15.32\1.2\\1\\\\\\|
+~M|INT01.01\08EPP00003|5\1\1\1\|1|\\1\\\\1\\\\\\|
+~M|INT01.01\08EPP00005e|5\1\1\2\|8|\\8\\\\1\\\\\\|
+~M|INT01.01\08EPP00101e|5\1\1\3\|10|\\1\10\\\1\\\\\\|
+~M|INT01.01\08EPP00152|5\1\1\4\|130|\SALAS TÉCNICAS\1\50\\\\URBANIZACIÓN VASOS PISCINA\1\80\\\1\\\\\\|
+~M|INT01.01\08EPP00054e|5\1\1\5\|28|\ESCALERAS VASOS\4\2\\\\BARANDILLA VASOS\3\2\\\\DUCHAS\6\1\\\\URBANIZACIÓN\4\2\\\1\\\\\\|
+~M|INT01.03\08EWW00150e|5\1\2\1\|1|\CUADRO GENERAL\1\\\\1\\\\\\|
+~M|INT01.03\08EWW00200e_1|5\1\2\2\|1|\SALA DEPURACIÓN\1\\\\1\\\\\\|
+~M|INT01.03\08ECC00210|5\1\2\3\|15|\SUBCUADRO DEPURACIÓN\1\15\\\1\\\\\\|
+~M|INT01.03\08ECC00126|5\1\2\4\|36|\\1\36\\\1\\\\\\|
+~M|INT01.03\08ECC00127|5\1\2\5\|40|\\1\40\\\1\\\\\\|
+~M|INT01.03\08ECC00129|5\1\2\6\|6|\\1\6\\\1\\\\\\|
+~M|INT01.03\08ECC00130|5\1\2\7\|36|\\1\36\\\1\\\\\\|
+~M|INT01.03\08ECK00145|5\1\2\8\|48|\\1\48\\\1\\\\\\|
+~M|INT01.03\08ECW0705|5\1\2\9\|48|\\1\48\\\1\\\\\\|
+~M|INT01.03\08ELL00035|5\1\2\10\|1|\SALA DEPURACIÓN\1\\\\1\\\\\\|
+~M|INT01.03\08ELL00027|5\1\2\11\|1|\SALA DEPURACIÓN\1\\\\1\\\\\\|
+~M|INT01.03\08ELW00002|5\1\2\12\|3|\SALA DEPURACIÓN\3\\\\1\\\\\\|
+~M|INT01.03\08ETT00026|5\1\2\13\|2|\SAL A DEPURACIÓN\2\\\\1\\\\\\|
+~M|INT01.04\08EWW00500e|5\1\3\1\|5|\SALA DEPURACIÓN\5\\\\1\\\\\\|
+~M|INT01.04\08PIS00015e|5\1\3\2\|5|\SALA DEPURACIÓN\3\\\\\SALA TÉCNICA\2\\\\1\\\\\\|
+~M|05.02\D37RJ009|5\2\1\|1|\PISCINA DE RECREO\1\\\\1\\\\\\|
+~M|05.02\D37RP105|5\2\2\|1|\PISCINA DE RECREO\1\\\\1\\\\\\|
+~M|05.02\D38RP0200|5\2\3\|1|\\1\\\\1\\\\\\|
+~M|INT03.01\D36OG525|5\3\1\1\|60|\ URBANIZACIÓN\1.2\50\\\1\\\\\\|
+~M|INT03.01\D36OG520|5\3\1\2\|36|\URBANIZACIÓN\1.2\30\\\1\\\\\\|
+~M|INT03.01\D36PC080e|5\3\1\3\|3|\RIEGO\1\\\\\CONEXIÓN CON RED EXISTENTE\1\\\\\ARQUETA DE PLAYA\1\\\\1\\\\\\|
+~M|INT03.01\U07SA110|5\3\1\4\|3|\\3\\\\1\\\\\\|
+~M|INT03.02\08FFP90040|5\3\2\1\|12|\ABASTECIMIENTO A SALAS TÉCNICAS\1.2\10\\\1\\\\\\|
+~M|INT03.02\08FFP90020|5\3\2\2\|4|\TOMAS DE AGUA\2\2\\\1\\\\\\|
+~M|INT03.02\08FGW00002|5\3\2\3\|1|\SALAS DEPURACIÓN\1\\\\1\\\\\\|
+~M|INT03.02\08FVL00095N|5\3\2\4\|1|\SALAS TÉCNICAS\1\\\\1\\\\\\|
+~M|05.04\08PIE90023|5\4\1\|1|\SALAS TÉCNICAS\1\\\\1\\\\\\|
+~M|05.04\08PIE90033|5\4\2\|1|\SALAS TÉCNICAS\1\\\\1\\\\\\|
+~M|05.04\08PIS90105|5\4\3\|3|\SALAS TÉCNICAS\3\\\\1\\\\\\|
+~M|05.04\08PIS90107|5\4\4\|2|\SALAS TÉCNICAS\2\\\\1\\\\\\|
+~M|05.05\U14C014|5\5\1\|1|\\1\\\\1\\\\\\|
+~M|05.05\E03AACR030|5\5\2\|4|\\4\\\\1\\\\\\|
+~M|05.05\E03ISF010|5\5\3\|2|\sala depuración\2\\\\1\\\\\\|
+~M|05.05\E03CPE350|5\5\4\|14.8|\\1\4\\\\\1\4.2\\\\\1\6.6\\\1\\\\\\|
+~M|05.05\E03CPE345|5\5\5\|9.6|\\1\3\\\\\1\2.5\\\\\1\2.6\\\\\1\1.5\\\1\\\\\\|
+~M|06\E08PNR110|6\1\|73.95|\Sala depuradoras\1\7.7\\2.55\\\1\4.15\\2.55\\\1\4.45\\2.55\\\1\1\\2.55\\\1\6.15\\2.55\\\1\4.15\\2.55\\\1\1.4\\2.55\1\\\\\\|
+~M|06\E08EM150|6\2\|14.32|\Lateral rampa piscina\1\15.4\\0.93\1\\\\\\|
+~M|E08EM150\A01MS020|6\2\3\|0.02|\MORTERO CEMENTO HIDRÓFUGO M-10\0.02\\\\1\\\\\\|
+~M|06\E08EM170|6\3\|16.32|\vaso compensación\\\\\\techo bajo\1\1.9\5.15\\\\1\1.5\1.65\\\\1\5.4\0.75\\1\\\\\\|
+~M|06\NIA120F|6\4\|378.55|\Vaso piscina grande\1\16.7\10\\\\2\16.7\\1.31\\\1\10\\0.9\\\1\10\\1.85\\canal\1\57.1\0.33\\\\1\59.4\0.25\\\\2\59.4\\0.25\\vaso compensación\\\\\\fondo\1\1.4\4.65\\\\1\1.9\1.05\\\\1\4.7\2.25\\\techo bajo\1\1.9\5.15\\\\1\1.5\1.65\\\\1\5.4\0.75\\\paredes\1\6.55\\1.5\\\1\1.2\\1.5\\\1\4.35\\1.5\\\1\2.3\\1.5\\\1\6.9\\1.5\\\1\0.35\\1.5\\\1\4.65\\1.5\\\1\1.35\\1.5\1\\\\\\|
+~M|06\U16SR025|6\5\|167|\Vaso piscina grande\1\16.7\10\\1\\\\\\|
+~M|06\U16SR020|6\6\|71.25|\Piscina grande\2\16.7\\1.31\\\1\10\\0.9\\\1\10\\1.85\1\\\\\\|
+~M|06\U16SP020|6\7\|55.8|\Piscina grande\1\9.3\\\\\1\\0.3\\\\1\0.7\\\\\1\\9.3\\\\2\0.3\\\\\1\\0.7\\\\1\\7.3\\\\1\0.7\\\\\1\\0.3\\\\1\8.6\\\\\1\\0.3\\\\1\0.7\\\\\1\\17\\1\\\\\\|
+~M|06\U16SR045|6\8\|12|\Piscina grande\1\10\1.2\\1\\\\\\|
+~M|U16SR045\A01MA030|6\8\4\|0.03|\MORTERO CEMENTO M-10\0.03\\\\1\\\\\\|
+~M|06\E11HF010|6\9\|40.8|\Sala depuración (superficie irreular)\1\40.8\\\1\\\\\\|
+~M|07\E13JDVA010m|7\1\|4.2|\P4\1\2\\2.1\1\\\\\\|
+~M|07\E13JDBI030|7\2\|28|\B2.2 en piscina\1\13\\\\\1\15\\\1\\\\\\|
+~M|08\UPS010|8\1\|1|\\1\\\\1\\\\\\|
+~M|08\U10SE080|8\2\|5|\\5\\\\1\\\\\\|
+~M|09\G03BE045|9\1\|9.6|\Considerado 0.125 ud/m3 con 25% esp\\\\\\Pda 01.05\0.16\169.54\\0.15\\Pda 01.06\0.16\1.94\\\\Pda 01.07\0.16\107.39\\0.03\\Pda 01.08\0.16\40.24\\0.03\\Pda 01.09\0.16\3.96\\0.05\\Pda 01.10\0.16\71.5\\0.1\\Pda 01.12\0.16\11.36\\\\Pda 01.13\0.16\9.47\\\1\\\\\\|
+~M|09\G02C080|9\2\|15.56|\Pda 01.01\1\43.08\\\\Pda 01.02\-1\27.52\\\1\\\\\\|
+~M|09\G01VRP020|9\3\|1|\\1\\\\1\\\\\\|
+~M|09\G01VRM010|9\4\|1|\\1\\\\1\\\\\\|
+~M|09\R01VRC010|9\5\|1|\\1\\\\1\\\\\\|
+~M|09\G01RVA010|9\6\|1|\\1\\\\1\\\\\\|

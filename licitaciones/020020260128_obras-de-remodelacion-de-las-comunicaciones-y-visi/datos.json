@@ -1,0 +1,1423 @@
+{
+ "expediente": "020020260128",
+ "organismo": "Subdirección General de Planificación y Gestión Económica",
+ "titulo": "Obras de remodelación de las comunicaciones y visita en el centro penitenciario de Valladolid dependiente de la Secretaría General de Instituciones Penitenciarias.",
+ "fecha": "2026-11-27",
+ "importe_anuncio": "305192.95 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=uusj21cmfVvLRKvyr8fFc9FITsbT1fmJwUTVhqvwTXt501YnCsAboJ5abbO3pebtrMEnjFmUgvgncDrZjgG7ACfnXEhZLPvPNbJkMqnz1tn3GVhXrFFqN7yFncy7YfRK",
+ "provincia": "Valladolid",
+ "comunidad": "Castilla y León",
+ "archivo_origen": "020020260128_PLANOS_BC3_.bc3",
+ "total_bc3": 256464.66,
+ "suma_partidas": 256464.66,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "C01",
+   "resumen": "DEMOLICIONES",
+   "importe": 23258.9
+  },
+  {
+   "codigo": "C02",
+   "resumen": "GESTIÓN DE RESIDUOS",
+   "importe": 5541.72
+  },
+  {
+   "codigo": "C03",
+   "resumen": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "importe": 28309.33
+  },
+  {
+   "codigo": "C04",
+   "resumen": "SOLADOS Y ALICATADOS",
+   "importe": 23362.78
+  },
+  {
+   "codigo": "C05",
+   "resumen": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "importe": 78216.42
+  },
+  {
+   "codigo": "C06",
+   "resumen": "VIDRIERÍA",
+   "importe": 22317.62
+  },
+  {
+   "codigo": "C07",
+   "resumen": "PINTURA",
+   "importe": 6782.64
+  },
+  {
+   "codigo": "C08",
+   "resumen": "FONTANERÍA Y SANEAMIENTO",
+   "importe": 15852.01
+  },
+  {
+   "codigo": "C09",
+   "resumen": "ELECTRICIDAD E ILUMINACIÓN",
+   "importe": 18916.25
+  },
+  {
+   "codigo": "C10",
+   "resumen": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "importe": 31691.75
+  },
+  {
+   "codigo": "C11",
+   "resumen": "CALEFACCIÓN",
+   "importe": 609.97
+  },
+  {
+   "codigo": "C12",
+   "resumen": "PROTECCIÓN CONTRA INCENDIOS",
+   "importe": 288.47
+  },
+  {
+   "codigo": "C13",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 1316.8
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DEW010",
+   "unidad": "m2",
+   "resumen": "PREPARACIÓN Y LIMPIEZA PARAM.",
+   "cantidad": 124.8,
+   "precio": 10.01,
+   "importe": 1249.25,
+   "descripcion": "Preparación y limpieza de paramentos verticales y/o horizontales, por medios manuales, para su posterior revestimiento, incluso retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares, sin medidas de protección colectivas."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DFL030",
+   "unidad": "m2",
+   "resumen": "DEM.FÁB.L.PERFORADO 1/2 PIE C/MART.",
+   "cantidad": 323.99,
+   "precio": 23.99,
+   "importe": 7772.52,
+   "descripcion": "Demolición de muros de fábrica de ladrillo macizo de 1/2 pie de espesor, con martillo eléctrico, incluso revestimientos existentes, incluso limpieza y retirada de escombros a pie de carga, sin transporte al vertedero y con p.p. de medios auxiliares, sin medidas de protección colectivas."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DET020",
+   "unidad": "m2",
+   "resumen": "DEMOL.F.TECHO CONT.ESCAYOLA",
+   "cantidad": 267.06,
+   "precio": 8.39,
+   "importe": 2240.63,
+   "descripcion": "Demolición de falsos techos continuos de placas de escayola, yeso, corcho o material similar, por medios manuales, incluso limpieza y retirada de escombros a pie de carga, sin transporte al vertedero y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DPP020",
+   "unidad": "m2",
+   "resumen": "DEMOL.SOLADO BALDOSAS A MANO",
+   "cantidad": 264.0,
+   "precio": 14.63,
+   "importe": 3862.32,
+   "descripcion": "Demolición de pavimentos de baldosas hidráulicas, de terrazo, cerámicas o de gres, por medios manuales, incluso limpieza y retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares, sin medidas de protección colectivas."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DEA010",
+   "unidad": "m2",
+   "resumen": "DEMOLIC.ALICATADOS C/MART.ELEC.",
+   "cantidad": 57.07,
+   "precio": 15.34,
+   "importe": 875.45,
+   "descripcion": "Demolición de alicatados de plaquetas recibidos con mortero de cemento, con martillo eléctrico, incluso limpieza y retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DKA010",
+   "unidad": "m2",
+   "resumen": "LEVANTADO REJAS EN MUROS A MANO",
+   "cantidad": 34.45,
+   "precio": 10.4,
+   "importe": 358.28,
+   "descripcion": "Levantado de rejas de cerrajería en muros, por medios manuales, incluso limpieza y retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares, sin medidas de protección colectivas."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DKA030",
+   "unidad": "m2",
+   "resumen": "LEVANT.CERJ.EN MUROS A MANO C/REC.",
+   "cantidad": 13.86,
+   "precio": 11.55,
+   "importe": 160.08,
+   "descripcion": "Levantado de carpintería metálica con recuperación, en cualquier tipo de muros, incluidos cercos, hojas y accesorios, por medios manuales, con acopio para su posterior reutilización, incluso limpieza, retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DKW030",
+   "unidad": "m2",
+   "resumen": "LEVANTADO MAMPARA, I/VIDRIO",
+   "cantidad": 229.34,
+   "precio": 17.33,
+   "importe": 3974.46,
+   "descripcion": "Levantado, por medios manuales, de mampara fabricada en madera, aluminio, PVC o equivalentes, i/retirada previa del acristalamiento existente, apilado de materiales aprovechables en el lugar de acopio, retirada de escombros a pie de carga y p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DKW020",
+   "unidad": "m.",
+   "resumen": "LEVANT. DIVISIÓN PANELADO MADERA",
+   "cantidad": 3.72,
+   "precio": 13.48,
+   "importe": 50.15,
+   "descripcion": "Levantado de divisiones interiores en madera formada por estructura y tablero atornillado, por medios manuales, incluso limpieza y retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares, sin medidas de protección colectivas."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DEC120",
+   "unidad": "m2",
+   "resumen": "LEVANTADO ENCIMERA METÁLICA",
+   "cantidad": 34.94,
+   "precio": 33.37,
+   "importe": 1165.95,
+   "descripcion": "Levantado, por medios manuales, de revestimiento encimera metálica de acero de locutorios, i/arranque de estructura auxiliar, retirada de escombros a pie de carga y p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DIF010",
+   "unidad": "ud",
+   "resumen": "LEVANT.INST.FONT./DESAG",
+   "cantidad": 1.0,
+   "precio": 230.85,
+   "importe": 230.85,
+   "descripcion": "Levantado de tuberías de fontanería y de desagües de 4 aseos incluso aparatos sanitarios (5 lavabos, 3 bidés, 4 inodoros, 3 bañeras, 1 vertedero), por medios manuales, incluso limpieza y retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares, sin medidas de protección colectivas."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DIE010",
+   "unidad": "ud",
+   "resumen": "LEVANT.INSTALAC.ELÉCTRICA E ILUMINACIÓN",
+   "cantidad": 1.0,
+   "precio": 939.9,
+   "importe": 939.9,
+   "descripcion": "Levantado de instalación eléctrica y de ilumianción de un local de hasta 265 m2, por medios manuales, incluso, desconexinado, cuadros de mando, desmontaje previo de líneas, canalizaciones, soportaciones , apilado de materiales aprovechables en el lugar de acopio y mecanismos, limpieza y retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DIC010",
+   "unidad": "ud",
+   "resumen": "LEVANTADO INST. CLIMATIZACIÓN C/REC",
+   "cantidad": 1.0,
+   "precio": 228.0,
+   "importe": 228.0,
+   "descripcion": "Levantado de instalación de climatización consistente en conductos de lana mineral o metálicos, por medios manuales,incluso desmontaje de rejillas, accesorios, anclajes, sujección, limpieza y retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DIC020",
+   "unidad": "ud",
+   "resumen": "LEVANTADO RADIADORES A MANO C/REC",
+   "cantidad": 2.0,
+   "precio": 34.01,
+   "importe": 68.02,
+   "descripcion": "Levantado de radiadores y accesorios con recuperación, por medios manuales, incluso desconexionado, canalizaciones, soportes, con acopio para su posterior reutilización, limpieza y retirada de escombros a pie de carga, sin transporte a vertedero y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DWR03",
+   "unidad": "m.",
+   "resumen": "REALIZACIÓN CALO M.HORMIGÓN D=150 mm",
+   "cantidad": 0.75,
+   "precio": 54.99,
+   "importe": 41.24,
+   "descripcion": "Realización de calo en muro de hormigón con sierra de corona diamantada D=150 mm, incluso limpieza y retirada de escombros a pie de carga, sin transporte al vertedero y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "E01DWR040",
+   "unidad": "m.",
+   "resumen": "REALIZACIÓN CALO M.HORMIGÓN D=300 mm",
+   "cantidad": 0.5,
+   "precio": 83.59,
+   "importe": 41.8,
+   "descripcion": "Realización de calo en muro de hormigón con sierra de corona diamantada D=300 mm, incluso limpieza y retirada de escombros a pie de carga, sin transporte al vertedero y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "E01DTW010",
+   "unidad": "m3",
+   "resumen": "COSTE TRATAMIENTO DE RCDs PETREOS NIVEL II",
+   "cantidad": 69.93,
+   "precio": 11.25,
+   "importe": 786.71,
+   "descripcion": "Clasificación y tratamiento de residuos de naturaleza petrea Nivel II, operaciones de separación y clasificación, operaciones de reutilización, valorización o eliminación de residuos."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "E01DTW011",
+   "unidad": "m3",
+   "resumen": "COSTE TRATAMIENTO DE RCDs NO PETREOS NIVEL II",
+   "cantidad": 44.22,
+   "precio": 11.25,
+   "importe": 497.48,
+   "descripcion": "Clasificación y tratamiento de residuos de naturaleza no petrea Nivel II, operaciones de separación y clasificación, operaciones de reutilización, valorización o eliminación de residuos."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "E01DTC010",
+   "unidad": "m3",
+   "resumen": "CARGA ESCOMBROS S/CONTENEDOR",
+   "cantidad": 114.15,
+   "precio": 15.6,
+   "importe": 1780.74,
+   "descripcion": "Carga de escombros sobre dumper, contenedor o camión pequeño, por medios manuales, a granel, y considerando dos peones ordinarios en la carga, sin incluir transporte, sin medidas de protección colectivas."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "E01DTW060",
+   "unidad": "ud",
+   "resumen": "ALQ. CONTENEDOR 6 m3.",
+   "cantidad": 18.26,
+   "precio": 135.64,
+   "importe": 2476.79,
+   "descripcion": "Servicio de entrega y recogida de contenedor de 6 m3. de capacidad, colocado a pie de carga."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E07LP013",
+   "unidad": "m2",
+   "resumen": "FÁB.LADR.PERF.7cm. 1/2P.INT.MORT.M-5",
+   "cantidad": 274.56,
+   "precio": 27.89,
+   "importe": 7657.48,
+   "descripcion": "Fábrica de ladrillo perforado tosco de 24x11,5x7 cm., de 1/2 pie de espesor en interior, recibido con mortero de cemento CEM II/B-P 32,5 N y arena de río tipo M-5, preparado en central y suministrado a pie de obra, para revestir, i/replanteo, nivelación y aplomado, p.p. de enjarjes, mermas, roturas, humedecido de las piezas, rejuntado, cargaderos, mochetas, plaquetas, esquinas, limpieza y medios auxiliares. Según UNE-EN-998-1:2004, RC-03, NTE-FFL, CTE-SE-F y RL-88, medida deduciendo huecos superiores a 1 m2."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E08PEM010",
+   "unidad": "m2",
+   "resumen": "GUARNECIDO MAESTREADO Y ENLUCIDO",
+   "cantidad": 138.74,
+   "precio": 14.95,
+   "importe": 2074.16,
+   "descripcion": "Guarnecido maestreado con yeso negro y enlucido con yeso blanco en paramentos verticales y horizontales de 15 mm. de espesor, con maestras cada 1,50 m., incluso formación de rincones, guarniciones de huecos, remates con pavimento, p.p. de guardavivos de plástico y metal y colocación de andamios, s/NTE-RPG, medido deduciendo huecos superiores a 1 m2."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E08PEM030",
+   "unidad": "m2",
+   "resumen": "ENLUCIDO YESO",
+   "cantidad": 173.25,
+   "precio": 11.8,
+   "importe": 2044.35,
+   "descripcion": "Guarnecido maestreado de yeso proyectado a máquina en paramentos verticales y horizontales de 15 mm. de espesor con maestras cada 1,50 m., incluso formación de rincones, guarniciones de huecos, remates con pavimento, p.p. de guardavivos de plástico y metal, colocación de andamios y limpieza s/NTE-RPG, medido deduciendo huecos superiores a 1 m2."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E08PFM020",
+   "unidad": "m2",
+   "resumen": "ENFOSC. MAESTR.-FRATAS. M-10 VER.",
+   "cantidad": 142.79,
+   "precio": 16.12,
+   "importe": 2301.77,
+   "descripcion": "Enfoscado maestreado y fratasado con mortero de cemento CEM II/B-P 32,5 N y arena de río M-10, en paramentos verticales de 20 mm. de espesor, i/regleado, sacado de aristas y rincones con maestras cada 3 m. y andamiaje, s/NTE-RPE-7, medido deduciendo huecos."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E07RC020",
+   "unidad": "m2",
+   "resumen": "RECIBIDO CERCOS EN MUROS INT. C/MORTERO",
+   "cantidad": 15.96,
+   "precio": 21.57,
+   "importe": 344.26,
+   "descripcion": "Recibido y aplomado de cercos o precercos de cualquier material en muro interior,con mortero de cemento CEM II/B-P 32,5 N y arena de río tipo M-10, totalmente colocado y aplomado. Incluso material auxiliar, limpieza y medios auxiliares. Según RY-85. Medida la superficie realmente ejecutada."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E07RS030",
+   "unidad": "ud",
+   "resumen": "RECIBIDO DUCHA LHS 4cm. MORT.",
+   "cantidad": 3.0,
+   "precio": 40.34,
+   "importe": 121.02,
+   "descripcion": "Recibido de plato de ducha y tabicado de su faldón con ladrillo cerámico hueco sencillo 24x11,5x4 cm., con mortero de cemento CEM II/B-P 32,5 N y arena de río tipo M-10, i/ replanteo, apertura de huecos para garras y/o entregas, material auxiliar, limpieza y medios auxiliares. Según RC-03. Medida la unidad realmente ejecutada."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "NIH010",
+   "unidad": "m2",
+   "resumen": "IMPERMEABILIZACIÓN BAJO REV.LOCALES HUM.",
+   "cantidad": 2.21,
+   "precio": 253.96,
+   "importe": 561.25,
+   "descripcion": "Impermeabilización bajo revestimiento cerámico o pétreo, en paramentos verticales y horizontales de locales húmedos, con lámina impermeabilizante flexible de polietileno, con ambas caras revestidas de geotextil no tejido, de 0,5 mm de espesor y 285 g/m², fijada al soporte con adhesivo cementoso mejorado, C2 TE S1, según UNE-EN 12004, deformable, con deslizamiento reducido y tiempo abierto ampliado, color gris, a base de cemento, áridos de granulometría fina, resinas sintéticas y aditivos especiales. Incluso complementos de refuerzo en tratamiento de puntos singulares con banda de refuerzo de polietileno, con ambas caras revestidas de geotextil no tejido, de 120 mm de anchura y de 0,7 mm de espesor; y mortero cementoso impermeabilizante flexible bicomponente, de color gris. El precio no incluye el revestimiento."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "NIH099",
+   "unidad": "m2",
+   "resumen": "IMPERMEABILIZACIÓN BAJO REV.LOCALES HUM.C/SUM",
+   "cantidad": 2.73,
+   "precio": 313.05,
+   "importe": 854.63,
+   "descripcion": "Impermeabilización bajo revestimiento cerámico o pétreo, en paramentos verticales y horizontales de locales húmedos con sumidero, con lámina impermeabilizante flexible de polietileno, con ambas caras revestidas de geotextil no tejido, de 0,5 mm de espesor y 285 g/m² fijada al soporte con adhesivo cementoso mejorado, C2 TE S1, según UNE-EN 12004, deformable, con deslizamiento reducido y tiempo abierto ampliado, color gris, a base de cemento, áridos de granulometría fina, resinas sintéticas y aditivos especiales, con unión termosellada al sumidero sifónico de PVC de 60 mm de altura, salida horizontal de 40 mm de diámetro, con rejilla para empotrar de acero inoxidable 105x105 mm, . Incluso complementos de refuerzo en tratamiento de puntos singulares con banda de refuerzo de polietileno, con ambas caras revestidas de geotextil no tejido, de 120 mm de anchura y de 0,7 mm de espesor; y mortero cementoso impermeabilizante flexible bicomponente, de color gris. El precio no incluye el revestimiento."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E08TAK050",
+   "unidad": "m2",
+   "resumen": "PANEL ACÚSTICO CONTINUO",
+   "cantidad": 24.48,
+   "precio": 71.83,
+   "importe": 1758.4,
+   "descripcion": "Panel acústico en lana de vidrio de alta densidad ECOPHON FOCUS SQ acabado SUPERFICIE SUPER G o similar de dimensiones 1200x600 mm y 20 mm de espesor, cantos pintados y reverso cubierto por un fino tisú de vidrio. Instalación directa adherida sobre falso techo continuo en placa de yeso laminado (no incluido) mediante cola de impacto Connect Absorber o similar, i/p.p. de elementos de remate, fijación y montaje y desmontaje de andamios, terminado, s/NTE-RTC, medido deduciendo huecos superiores a 2 m2."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E08TAM200",
+   "unidad": "m2",
+   "resumen": "FALSO TECHO ACÚSTICO REGIST. e=20 1200x600",
+   "cantidad": 10.08,
+   "precio": 36.27,
+   "importe": 365.6,
+   "descripcion": "Falso techo registrable acústico ECOPHON FOCUS o similar de 1200x600 mm. y espesor de 20 mm., en lana de roca de alta densidad, con refuerzos de velo de vidrio en ambas caras, aportando altas prestaciones térmicas y de absorción acústica (Alpha W 0,90), con máxima resistencia a la humedad (HR 100%), reacción al fuego según euroclase A2s1d0 y EF=30 minutos, instalado sobre perfilería oculta de acero galvanizado, i/p.p. de perfiles primarios, secundarios y ángulo, piezas de cuelgue, accesorios de fijación, andamiaje, instalado s/NTE-RTP, medido descontando huecos superiores a 2 m2."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "S16.C05.15",
+   "unidad": "ud",
+   "resumen": "CORTE Y PINTURA DE PANEL",
+   "cantidad": 16.0,
+   "precio": 6.15,
+   "importe": 98.4,
+   "descripcion": "Corte de panel y posterior remate de los lados cortados con pintura silent de ecophon. incluso piezas de cuelgue connect espiral hueca acabada en gancho y cable. totalmente terminado y rematado. y retirada de sobrante a vertedero."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E08TAK010",
+   "unidad": "m2",
+   "resumen": "FALSO TECHO YESO LAM. LISO N-13",
+   "cantidad": 239.81,
+   "precio": 29.48,
+   "importe": 7069.6,
+   "descripcion": "Falso techo formado por una placa de yeso laminado de 13 mm. de espesor, colocada sobre una estructura oculta de acero galvanizado, formada por perfiles T/C de 40 mm. cada 40 cm. y perfilería U de 34x31x34 mm., i/replanteo auxiliar, accesorios de fijación, nivelación y repaso de juntas con cinta y pasta, montaje y desmontaje de andamios, terminado s/NTE-RTC, medido deduciendo huecos superiores a 2 m2."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E08TAW130",
+   "unidad": "m.",
+   "resumen": "FAJA/TABICA PERIMETRAL YESO LAM.",
+   "cantidad": 8.4,
+   "precio": 22.53,
+   "importe": 189.25,
+   "descripcion": "Faja perimetral o tabica de yeso laminado para falsos techos desmontables o lisos hasta 30 cm. de ancho, colocado sobre una estructura oculta de acero galvanizado, formada por perfiles T/C de 47 mm. cada 40 cm. y perfilería, i/replanteo auxiliar, accesorios de fijación, nivelación y repaso de juntas con cinta y pasta, montaje y desmontaje de andamios, terminado s/NTE-RTC, medido en su longitud."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E08TAW140",
+   "unidad": "ud",
+   "resumen": "TRAMPILLA REGISTRO CHAPA 40x40 cm.",
+   "cantidad": 3.0,
+   "precio": 60.82,
+   "importe": 182.46,
+   "descripcion": "Trampilla de registro de acero galvanizado lacado color blanco de 400x400 mm., formada por marco y puerta con llave, para falso techo continuo de placas de yeso laminado, incluso accesorios de montaje, montaje y desmontaje de andamios, terminado s/NTE-RTC, medido en su longitud."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E07WA013",
+   "unidad": "ud",
+   "resumen": "AYUDA ALBAÑ. INST. ELECTRICA E INTERFONÍA",
+   "cantidad": 1.0,
+   "precio": 925.05,
+   "importe": 925.05,
+   "descripcion": "Ayuda de albañilería a instalación de electricidad e interfonía, incluyendo mano de obra en carga y descarga, materiales, apertura y tapado de rozas, recibidos, remates y ayudas a puesta a tierra, caja general de protección, línea general de alimentación, contador en fachada, derivaciones individuales y cuadros de mando y protección, i/p.p. material auxiliar, limpieza y medios auxiliares.(5% sobre instalación de electricidad)."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E07WA023",
+   "unidad": "ud",
+   "resumen": "AYUDA ALBAÑ. INST. FONTANERÍA Y SANEAMIENTO",
+   "cantidad": 1.0,
+   "precio": 792.6,
+   "importe": 792.6,
+   "descripcion": "Ayuda de albañilería a instalación de fontanería y saneamiento, incluyendo mano de obra en carga y descarga, materiales, apertura y tapado de rozas, recibido, accesorios y piezas especiales, i/p.p. de material auxiliar, limpieza y medios auxiliares. (5% sobre instalación de fontanería y saneamiento)."
+  },
+  {
+   "capitulo": "ALBAÑILERÍA Y FALSOS TECHOS",
+   "codigo": "E07WA073",
+   "unidad": "ud",
+   "resumen": "AYUDA ALBAÑ. INST. AA, CALEFACCIÓN Y VENTILACIÓN",
+   "cantidad": 1.0,
+   "precio": 969.05,
+   "importe": 969.05,
+   "descripcion": "Ayuda de albañilería a instalación de climatización y ventilación, incluyendo mano de obra en carga y descarga, materiales, apertura y tapado de rozas, recibido, accesorios y piezas especiales, i/p.p. de material auxiliar, limpieza y medios auxiliares. (3% sobre instalación de climatización y ventilación)."
+  },
+  {
+   "capitulo": "SOLADOS Y ALICATADOS",
+   "codigo": "E11CCC035",
+   "unidad": "m2",
+   "resumen": "RECRECIDO 5 cm. MORTERO M-5",
+   "cantidad": 89.15,
+   "precio": 11.65,
+   "importe": 1038.6,
+   "descripcion": "Recrecido del soporte de pavimentos con mortero de cemento CEM II/B-P 32,5 N y arena de río (M-5) de 5 cm. de espesor, maestreado, medido en superficie realmente ejecutada."
+  },
+  {
+   "capitulo": "SOLADOS Y ALICATADOS",
+   "codigo": "E11CTB040",
+   "unidad": "m2",
+   "resumen": "SOL.T. U/INTENSO G.MEDIO 40x40 C/CLARO",
+   "cantidad": 174.0,
+   "precio": 47.58,
+   "importe": 8278.92,
+   "descripcion": "Solado de terrazo interior grano medio, uso intensivo, s/norma UNE 127020, de 40x40 cm. en color claro colocado a tresbolillo o en línea, con pulido inicial en fábrica para pulido y abrillantado final en obra incluido este, con marca AENOR o en posesión de ensayos de tipo, en ambos casos con ensayos de tipo para la resistencia al deslizamiento/resbalamiento, recibida con mortero de cemento CEM II/B-P 32,5 N y arena de miga (M-5), i/rodapié del mismo material, cama de arena de 2 cm. de espesor, rejuntado con pasta para juntas, i/limpieza, s/NTE-RSR-6 y NTE-RSR-26, medido en superficie realmente ejecutada."
+  },
+  {
+   "capitulo": "SOLADOS Y ALICATADOS",
+   "codigo": "E11EXG051",
+   "unidad": "m2",
+   "resumen": "SOLADO GRES PORC.40x40cm..C/ROD.C/SOL",
+   "cantidad": 75.35,
+   "precio": 62.02,
+   "importe": 4673.21,
+   "descripcion": "Solado de baldosa de gres porcelánico de 40x40 cm. (AI,AIIa s/UNE-EN-67), recibido con adhesivo C2 s/EN-12004, p.p. de rodapié del mismo material de 7x40 cm., i/rejuntado con mortero tapajuntas CG2 s/nEN-13888 Texjunt color y limpieza, s/NTE-RSR-2, medido en superficie realmente ejecutada."
+  },
+  {
+   "capitulo": "SOLADOS Y ALICATADOS",
+   "codigo": "E11EXG052",
+   "unidad": "m2",
+   "resumen": "SOLADO GRES PORC. ANTIDESL. 40x40cm.C/SOL",
+   "cantidad": 13.8,
+   "precio": 56.06,
+   "importe": 773.63,
+   "descripcion": "Solado de baldosa de gres porcelánico antideslizante de 40x40 cm. (AI,AIIa s/UNE-EN-67), recibido con adhesivo C2 s/EN-12004, i/rejuntado con mortero tapajuntas CG2, s/nEN-13888 Texjunt color y limpieza, s/NTE-RSR-2, medido en superficie realmente ejecutada."
+  },
+  {
+   "capitulo": "SOLADOS Y ALICATADOS",
+   "codigo": "E12AC166",
+   "unidad": "m2",
+   "resumen": "ALIC.GRES PORC. COLORES 20x40cm.",
+   "cantidad": 87.41,
+   "precio": 74.23,
+   "importe": 6488.44,
+   "descripcion": "Alicatado azulejo de gres porcelánico color en dimensiones de 20x40 cm. (BIII s/UNE-EN-67), recibido con adhesivo C2 según EN-12004 en posición apaisada, sin incluir enfoscado de mortero, i/p.p. de cortes, ingletes, piezas especiales, rejuntado con lechada de cemento blanco BL-V 22,5 y limpieza, s/NTE-RPA-3, medido deduciendo huecos superiores a 1 m2."
+  },
+  {
+   "capitulo": "SOLADOS Y ALICATADOS",
+   "codigo": "E12AC085",
+   "unidad": "m2",
+   "resumen": "ALIC.AZULEJO COLOR 20x20cm. C/ADH.",
+   "cantidad": 55.38,
+   "precio": 38.1,
+   "importe": 2109.98,
+   "descripcion": "Alicatado con azulejo color de 20x20 cm. (BIII s/UNE-EN-67), recibido con adhesivo CO según EN-12004, sin incluir enfoscado de mortero, p.p. de cortes, ingletes, piezas especiales, rejuntado con adhesivo CG2 según EN-13888 Texjunt Borada, s/NTE-RPA-4, medido deduciendo huecos superiores a 1 m2."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E14AAM010",
+   "unidad": "m2",
+   "resumen": "MAMPARA ALUMINIO LACADO .P/ACRIS.100%",
+   "cantidad": 138.96,
+   "precio": 177.87,
+   "importe": 24716.82,
+   "descripcion": "Mampara fija aluminio ALUGOM serie Alg 55 Estándar o similar, acabado lacado color, para acristalar al 100%, marco de 55 mm, compuesta por bastidor general de perfiles de aluminio y paños fijos, para acristalar, i/ herrajes de colgar y de seguridad, i/remates en chapa de alumino lacado 1,5 mm, instalada, incluso con p.p. de medios auxiliares. s/NTE-FCL-3."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E14AAM020",
+   "unidad": "m2",
+   "resumen": "PUERTA ALUMINIO LACADO .P/ACRIS.100%",
+   "cantidad": 55.65,
+   "precio": 444.42,
+   "importe": 24731.97,
+   "descripcion": "Puerta abatible de aluminio ALUGOM serie Alg 55 Estándar o similar, acabado lacado color, para acristalar al 100%, compuesta por bastidor general de perfiles de aluminio, i/tirador, bisagras con muelle, zócalo, herrajes de colgar y de seguridad, i/remates en chapa de alumino lacado 1,5 mm, instalada, incluso con p.p. de medios auxiliares. s/NTE-FCL-3."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E15CPL120",
+   "unidad": "ud",
+   "resumen": "PUERTA CHAPA PLEGADA 90x200 P.EPOXI",
+   "cantidad": 3.0,
+   "precio": 220.25,
+   "importe": 660.75,
+   "descripcion": "Puerta de chapa plegada (tipo Pegaso o equivalente) de 1 hoja de 90x200 cm., realizada con doble chapa de acero de 1 mm. de espesor y panel intermedio, rigidizadores con perfiles de acero conformado en frío, herrajes de colgar, cerradura de seguridad según especificaciones, cerco de perfil de acero conformado en frío con garras para recibir a la obra, acabado con capa de pintura epoxi polimerizada al horno, elaborada en taller, ajuste y fijación en obra. (sin incluir recibido de albañilería)."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E15CPL110",
+   "unidad": "ud",
+   "resumen": "PUERTA CHAPA PLEGADA 80x200 P.EPOXI",
+   "cantidad": 1.0,
+   "precio": 208.25,
+   "importe": 208.25,
+   "descripcion": "Puerta de chapa plegada (tipo Pegaso) de 1 hoja de 80x200 cm., realizada con doble chapa de acero de 1 mm. de espesor y panel intermedio, rigidizadores con perfiles de acero conformado en frío, herrajes de colgar, cerco de perfil de acero conformado en frío con garras para recibir a la obra, acabado con capa de pintura epoxi polimerizada al horno, elaborada en taller, ajuste y fijación en obra. (sin incluir recibido de albañilería)."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E14AAP010",
+   "unidad": "m2",
+   "resumen": "COLOCACIÓN DE PUERTA DE CHAPA RECUPERADA",
+   "cantidad": 7.14,
+   "precio": 103.25,
+   "importe": 737.21,
+   "descripcion": "Colocación de puerta de chapa plegada recupera recibida con garras, totalmente instalada (sin incluir recibido de albañilería)."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E26FLB220",
+   "unidad": "ud",
+   "resumen": "P. EI2-60 150x210 cm 2H C/MIRILLA Y ANTIPÁN.",
+   "cantidad": 1.0,
+   "precio": 1238.98,
+   "importe": 1238.98,
+   "descripcion": "Puerta metálica cortafuegos de dos hojas pivotantes de 1,50x2,10 m., homologada EI2-60-C5, construida con dos chapas de acero electrocincado de 0,80 mm. de espesor y cámara intermedia de material aislante ignífugo, sobre cerco abierto de chapa de acero galvanizado de 1,20 mm. de espesor, con siete patillas para fijación a obra, cerradura embutida y cremona de cierre automático, elaborada en taller, ajuste y fijación en obra, incluso acabado en pintura epoxi polimerizada al horno. Incluso colocación de mirilla circular de 360 mm de diámetro, vidrio para mirilla y cierre antipánico tipo push 2 hojas, cierra puertas con selector de hoja, totalmente instalados (sin incluir recibido de albañilería)."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E15WW010",
+   "unidad": "m.",
+   "resumen": "ENCIMERA ACERO INOX.DESARROLLO 120 cm.",
+   "cantidad": 40.44,
+   "precio": 329.96,
+   "importe": 13343.58,
+   "descripcion": "Encimera de acero inoxidable 18/8 y 1,5 mm. de espesor de 120 cm de desarrollo colocada sobre tablero de aglomerado de madera de 10mm de espesor construida en tres piezas con estructura interior de tubo de acero negro 40.40.1.5 , ip.p. de recibido de estructura auxilar con patillas metálicas a fábrica de ladrillo, montaje, soldadura y pulido. Terminado."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E15WW011",
+   "unidad": "m",
+   "resumen": "ENCIMERA ACERO INOX.DESARROLLO 150 cm.",
+   "cantidad": 2.6,
+   "precio": 381.21,
+   "importe": 991.15,
+   "descripcion": "Encimera de acero inoxidable 18/8 y 1,5 mm. de espesor de 150 cm de desarrollo colocada sobre tablero de aglomerado de madera de 10mm de espesor construida en tres piezas con estructura interior de tubo de acero negro 40.40.1.5 , ip.p. de recibido de estructura auxilar con patillas metálicas a fábrica de ladrillo, montaje, soldadura y pulido. Terminado."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E15WF040",
+   "unidad": "m2",
+   "resumen": "REVESTIMIENTO ACERO INOXIDABLE 1,5 mm",
+   "cantidad": 27.23,
+   "precio": 256.4,
+   "importe": 6981.77,
+   "descripcion": "Chapado de acero inoxidable 18/8 de 1,5 mm. de espesor colocada sobre tablero de aglomerado de madera de 10mm de espesor construida con entrecalles y estructura interior de tubo de acero negro 10.40.1 , i/p.p. de recibido de estructura auxilar con patillas metálicas a fábrica de ladrillo,de montaje, soldadura y pulido. Terminado."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E05AW010",
+   "unidad": "kg",
+   "resumen": "ACERO A-42b DINTEL PERFIL LAM.",
+   "cantidad": 1220.65,
+   "precio": 2.42,
+   "importe": 2953.97,
+   "descripcion": "Cargadero metálico formado mediante medios perfiles de acero laminado A-42b HEA (horizontal) y tubo hueco estructural (vertical) (según detalle), para apoyo de carpintería metálica en locutorios, apoyo de los HEA sobre muro de hormigón soldado sobre angulares de acero laminado (sin incluir), i/ pintura de minio de plomo, colocado. Según NTE y CTE-DB-SE-A."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E05AW060",
+   "unidad": "ud",
+   "resumen": "ANGULAR DE 100 mm. APOYO",
+   "cantidad": 29.0,
+   "precio": 29.93,
+   "importe": 867.97,
+   "descripcion": "Angular de 100 mm. con acero laminado A-42b en caliente, para apoyo de dintel metálico sobre muro de hormigón, i/p.p. de sujeción, nivelación, aplomado, pintura de minio electrolítico y pintura de esmalte (dos manos), empalmes por soldadura, cortes y taladros, colocado. Según normas NTE y CTE-DB-SE-A."
+  },
+  {
+   "capitulo": "CARPINTERÍA METÁLICA Y CERRAJERÍA",
+   "codigo": "E05AA050",
+   "unidad": "ud",
+   "resumen": "PLAC.ANCLAJ.A-42b 10x10x1,5cm",
+   "cantidad": 40.0,
+   "precio": 19.6,
+   "importe": 784.0,
+   "descripcion": "Placa de anclaje de acero A-42b en perfil plano, de dimensiones 10x10x1,5 cm. atornillada a muro de fábrica, i/taladro central, colocada. Según NTE y CTE-DB-SE-A."
+  },
+  {
+   "capitulo": "VIDRIERÍA",
+   "codigo": "E16DS010",
+   "unidad": "m2",
+   "resumen": "V.LAMINAR SEG. STADIP 10+10+2,5",
+   "cantidad": 35.6,
+   "precio": 219.28,
+   "importe": 7806.37,
+   "descripcion": "Acristalamiento de vidrio laminar de seguridad Stadip compuesto por dos vidrios de 10 mm. y uno de 2,5mm. de espesor unidos mediante láminas de butiral de polivinilo incoloro de 0,38 mm., clase de resistencia BR3-S, homologado frente a ataque manual con nivel de seguridad A según DBT-2102, fijado sobre carpintería con acuñado mediante calzos de apoyo perimetrales y laterales y sellado en frío con silicona estructural, sin colocación de junquillos, canteado, según NTE-FVP."
+  },
+  {
+   "capitulo": "VIDRIERÍA",
+   "codigo": "E16DM040",
+   "unidad": "m2",
+   "resumen": "V.LAMINAR SEG. STADIP SILENCE 66.1 INCOLORO",
+   "cantidad": 159.01,
+   "precio": 91.26,
+   "importe": 14511.25,
+   "descripcion": "Acristalamiento de vidrio laminar de seguridad Stadip compuesto por dos vidrios de 6 mm. de espesor unidos mediante lámina de butiral de polivinilo acústico incoloro Silence, homologado frente a ataque manual con nivel de seguridad A según DBT-2102, fijado sobre carpintería con acuñado mediante calzos de apoyo perimetrales y laterales y sellado en frío con silicona neutra, incluso colocación de junquillos, canteado, según NTE-FVP."
+  },
+  {
+   "capitulo": "PINTURA",
+   "codigo": "E27EPA020",
+   "unidad": "m2",
+   "resumen": "P. PLÁST. LISA MATE ESTÁNDAR OBRA B/COLOR",
+   "cantidad": 699.6,
+   "precio": 8.44,
+   "importe": 5904.62,
+   "descripcion": "Pintura plástica lisa mate lavable estándar obra nueva en blanco o pigmentada, sobre paramentos horizontales y verticales, dos manos, incluso mano de imprimación y plastecido. Medido deduciendo huecos > 1 m2."
+  },
+  {
+   "capitulo": "PINTURA",
+   "codigo": "E27HEC010",
+   "unidad": "m2",
+   "resumen": "ESMALTE SATINADO S/METAL",
+   "cantidad": 33.48,
+   "precio": 15.58,
+   "importe": 521.62,
+   "descripcion": "Pintura al esmalte satinado, dos manos y una mano de minio o antioxidante sobre carpintería metálica o cerrajería, i/rascado de los óxidos y limpieza manual."
+  },
+  {
+   "capitulo": "PINTURA",
+   "codigo": "E27SS040",
+   "unidad": "ud",
+   "resumen": "ROTULACIÓN VINILO",
+   "cantidad": 36.0,
+   "precio": 9.9,
+   "importe": 356.4,
+   "descripcion": "Letra o número suelto de 20 cm de altura, para rotulación de locutorio con lámina de PVC de 0,9 mm de espesor con tratamiento de protección supercial PURm colocación con adhesivo a base de resina acrílica en dispersión acuosa i/limpieza de superficies."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E20XEU020",
+   "unidad": "ud",
+   "resumen": "INS.UNIPIPE BAÑO COMPLETO",
+   "cantidad": 4.0,
+   "precio": 472.84,
+   "importe": 1891.36,
+   "descripcion": "Instalación de fontanería para un baño dotado de lavabo, inodoro con fluxor, bidé y ducha realizada con tuberías multicapa Uponor Unipipe PERT-AL-PERT para las redes de agua fría y caliente utilizando el sistema Uponor M-Fitting de derivaciones por tes y con tuberías de PVC serie C, UNE-EN-1453, para la red de desagüe con los diámetros necesarios para cada punto de servicio, con bote sifónico de PVC, incluso p.p. de bajante de PVC de 110 mm. y manguetón de enlace para el inodoro, terminada y sin aparatos sanitarios. Las tomas de agua y los desagües se entregarán con tapones. s/CTE-HS-4/5."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E20WBV010",
+   "unidad": "m.",
+   "resumen": "TUBERÍA PVC SERIE B 32 mm.",
+   "cantidad": 30.0,
+   "precio": 4.13,
+   "importe": 123.9,
+   "descripcion": "Tubería de PVC de evacuación (UNE EN1453-1) serie B, de 32 mm. de diámetro, colocada en instalaciones interiores de desagüe, para baños y cocinas, con p.p. de piezas especiales de PVC y con unión pegada, instalada y funcionando. s/CTE-HS-5"
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E20WGI040",
+   "unidad": "ud",
+   "resumen": "DESAGÜE PVC C/SIFÓN EN CURVO",
+   "cantidad": 1.0,
+   "precio": 12.77,
+   "importe": 12.77,
+   "descripcion": "Suministro y colocación de desagüe de PVC individual, consistente en la colocación de un sifón de PVC curvo, con salida horizontal de 40 mm. de diámetro, y con registro inferior, y conexión de éste mediante tubería de PVC de 40 mm. de diámetro, hasta el punto de desagüe existente, instalado, con uniones roscadas o pegadas; y válido para fregaderos de 1 seno, lavabos o bidés, incluso con p.p. de piezas especiales de PVC. s/CTE-HS-5."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21ANC020",
+   "unidad": "ud",
+   "resumen": "INOD. ACERO INOX. TRONCO CÓNICO FLUXOR",
+   "cantidad": 4.0,
+   "precio": 952.89,
+   "importe": 3811.56,
+   "descripcion": "Inodoro de acero inoxidableAISI 304 satinado MOD 13013 S de Nofer o similar, tronco cónico con salida al suelo, asiento con tapa en madera lacada con bisagras de acero, fluxor de empotrar 1 1/4\", antivandalico de emportrar PRESTO PC19460 con marco para pulsador 1000 E Xl o similar con tubo de descarga , instalado."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21ATX010",
+   "unidad": "ud",
+   "resumen": "BIDÉ ACERO INOX.",
+   "cantidad": 3.0,
+   "precio": 842.28,
+   "importe": 2526.84,
+   "descripcion": "Bidé mural de acero inoxidable AISI 304 satinado MOD 13009 de Nofer o similar, sin tapa, de 380x355x540 cm., con grifo mezclador de repisa temporizado de marca PRESTO 4000SBC o similar, incluso válvula de desagüe de 32 mm., llaves de escuadra de 1/2\" cromadas y latiguillos flexibles de 20 cm. y 1/2\", instalado."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21ALC080",
+   "unidad": "ud",
+   "resumen": "LAV.ACERO INOX. S.MURAL D=360 mm.",
+   "cantidad": 4.0,
+   "precio": 720.55,
+   "importe": 2882.2,
+   "descripcion": "Lavabo de acero inoxidable AISI 304 satinado de D=360 mm. Modelo 13036 CS de Nofer o similar, con soportes mural a pared, con grifo mezclador de repisa temporizado de marca PRESTO 4000SBC o similar , incluso válvula de desagüe de 32 mm. y sifón, llaves de escuadra de 1/2\" cromadas y latiguillos flexibles de 20 cm., instalado y funcionando."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21ADC040",
+   "unidad": "ud",
+   "resumen": "P.DUCHA ACERO INOX. 70x70 CM.",
+   "cantidad": 3.0,
+   "precio": 729.03,
+   "importe": 2187.09,
+   "descripcion": "Plato de ducha de acero inoxidable, de 70x70x3 cm. Mod 13052.70.S de Nofer o similar, con grifería marca PRESTO mod. Alpa 80 empotrado cromado o similar, con rociador antivandálico de latón cromado con regulador automático de caudal, pulsador de mando único para apertura del mezclador y selección de temperatura, con limitador de temperatura máxima a 40 ºC. y incluso válvula de desagüe sifónica articulada, con salida de 40 mm., instalada y funcionando."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21MI030",
+   "unidad": "ud",
+   "resumen": "DOSIFIC. JABÓN ACERO INOX. SUPERFICE.",
+   "cantidad": 8.0,
+   "precio": 117.61,
+   "importe": 940.88,
+   "descripcion": "Dosificador de jabón de acero inoxidable 03001.06.S DE Nofer o similar, con capacidad de 0,6 l. mural. Instalado con tacos a la pared."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21MI070",
+   "unidad": "ud",
+   "resumen": "PORTARROLLOS ACERO INOX. C/CERR.",
+   "cantidad": 4.0,
+   "precio": 106.36,
+   "importe": 425.44,
+   "descripcion": "Portarrollos de acero inoxidable satinado, modelo 05107.S de Nofer o similar con rollo de reserva oculto de 14x29,5x12,85 cm. y cerradura. Instalado con tacos a la pared."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21MC070",
+   "unidad": "ud",
+   "resumen": "BARRA APOYO ABAT. ACERO INOX. 85 cm.",
+   "cantidad": 1.0,
+   "precio": 237.78,
+   "importe": 237.78,
+   "descripcion": "Suministro y colocación de barra de apoyo abatible en acero inoxidable AISI 304 con acabado satinado marca Mediclinics modelo BG0800cs de 32 mm de diámetro con gancho portarrollos, sistema de seguridad para bloqueo de barra en posición vertical y tornilleria de acero inoxidable, totalmente instalado y teminado."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21MC050",
+   "unidad": "ud",
+   "resumen": "BARRA APOYO ESC. ACERO INOX. 40 cm.",
+   "cantidad": 1.0,
+   "precio": 140.35,
+   "importe": 140.35,
+   "descripcion": "Barra de apoyo en escuadra de acero inoxidable (AISI-304) de D=30 mm. y longitud 40 cm. a cada lado, BD0700C de Mediclinics o similiar con cubretornillos de fijación. Instalado con tacos de plástico y tornillos a la pared."
+  },
+  {
+   "capitulo": "FONTANERÍA Y SANEAMIENTO",
+   "codigo": "E21MA040",
+   "unidad": "ud",
+   "resumen": "ESPEJO ANTIVANDALICO INOX 70x50cm.",
+   "cantidad": 4.0,
+   "precio": 167.96,
+   "importe": 671.84,
+   "descripcion": "Espejo antivandálico de chapa de acero inixidable ASI 304 pulida Mod 08071.B de Nofer o similiar, de 70x50 cm. de medidas totales, fijado mediante adhesivo a la pared."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17CL010",
+   "unidad": "m.",
+   "resumen": "LÍNEA GRAL. ALIMENTACIÓN 3(1x6)mm2 Cu",
+   "cantidad": 40.0,
+   "precio": 27.69,
+   "importe": 1107.6,
+   "descripcion": "Línea general de alimentación a cuadro (LGA) en canalización entubada formada por conductor de Cu 3(1x10) mm2 con aislamiento 0,6/1 kV libre de halógenos. Instalación incluyendo conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "D245GE03",
+   "unidad": "Ud",
+   "resumen": "MODIFICACION CUADRO EXISTENTE",
+   "cantidad": 1.0,
+   "precio": 185.04,
+   "importe": 185.04,
+   "descripcion": "Mecanización de cuadro en puesto de control para colocación de la aparamente de protección de líneas mediante interruptor de 32 A II, y diferencial de 40 A II y 300 mA totalmente instalado y funcionando."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "300-30",
+   "unidad": "ud",
+   "resumen": "CUADRO PROTECCION 1",
+   "cantidad": 1.0,
+   "precio": 1657.0,
+   "importe": 1657.0,
+   "descripcion": "Cuadro protección 1 electrificación, formado para la aparamenta prevista más un 25% de reserva, de doble aislamiento de superficie, con puerta ciega o transperente a decidir por la D.F. , perfil omega, embarrado de protección,aparamenta de primera marca (Schneider, ABB, Siemens o similar) s/proyecto incluyendo, rotulación, punteras cableado y conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "D27JP315",
+   "unidad": "Ml",
+   "resumen": "CIRCUITO ELEC. P.C. 3X2,5 MM2 (0,6/1Kv)",
+   "cantidad": 70.0,
+   "precio": 7.45,
+   "importe": 521.5,
+   "descripcion": "Ml. Circuito eléctrico para el interior del edificio, tendido directamente en bandeja o bajo tubo de PCV rígido y conductores de cobre unipolares aislados pública concurrencia ES07Z1-K 3(1x2,5 mm2), en sistema monofásico, (activo, neutro y protección), incluído p./p. de cajas de registro y regletas de conexión, rotulación de líneas cada 5m."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17CDO010",
+   "unidad": "m.",
+   "resumen": "CANALETA REJIBAND 100X60MM.",
+   "cantidad": 25.0,
+   "precio": 14.16,
+   "importe": 354.0,
+   "descripcion": "Canaleta en montaje empotrado de rejilla tipo Rejiband 100x60 mm., de material aislante, instalada, incluyendo elementos de fijación."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17CDV020",
+   "unidad": "m.",
+   "resumen": "CANALETA ALUMINIO. 2 COMP. 55x160 mm.",
+   "cantidad": 5.0,
+   "precio": 104.45,
+   "importe": 522.25,
+   "descripcion": "Suministro y colocación de canal de alumnio de aluminio anodizado en su color con dos separadores canal de dimensiones 55x160 modelo K45 de Simon o similar , apta para la colocación de mecanismos compatibles con la misma y compartimentación flexible, con p.p. de accesorios y montada directamente sobre paramentos verticales. Conforme al reglamento electrotécnico de baja tensión. Con protección contra impactos IPXX-(5), de material aislante y de reacción al fuego M0."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17BD100",
+   "unidad": "ud",
+   "resumen": "RED EQUIPOTENCIAL BAÑO",
+   "cantidad": 4.0,
+   "precio": 36.61,
+   "importe": 146.44,
+   "descripcion": "Red equipotencial en cuarto de baño realizada con conductor de 4 mm2, conectando a tierra todas las canalizaciones metálicas existentes y todos los elementos conductores que resulten accesibles según R.E.B.T."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "D27KA885",
+   "unidad": "Ud",
+   "resumen": "PUNTO DE LUZ SIN INTERRUPTOR P.C.",
+   "cantidad": 16.0,
+   "precio": 20.44,
+   "importe": 327.04,
+   "descripcion": "Ud. Punto de luz sencillo, realizado en tubo de PVC rígido de D=20 y p.p conductor de cobre unipolar aislados pública concurrencia ES07Z1-K 2,5 mm2, totalmente montado e instalado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17MSA010",
+   "unidad": "ud",
+   "resumen": "P.LUZ SENCILLO SIMÓN K45",
+   "cantidad": 6.0,
+   "precio": 43.56,
+   "importe": 261.36,
+   "descripcion": "Punto de luz sencillo realizado con tubo PVC corrugado de M 20/gp5 y conductor rígido de 1,5 mm2 de Cu., y aislamientoES07Z1-K ., incluyendo caja de registro, caja de mecanismo universal con tornillos, interruptor unipolar Simón serie K45, p.p de línea de alimentación desde cuadro instalado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17MSA040",
+   "unidad": "ud",
+   "resumen": "P.DOBLE INTERRUPTOR SIMÓN K45",
+   "cantidad": 29.0,
+   "precio": 34.18,
+   "importe": 991.22,
+   "descripcion": "Punto doble interruptor realizado con tubo PVC corrugado de M 20/gp5 y conductor rígido de 1,5 mm2 de Cu., y aislamiento ES07Z1-K., incluyendo caja de registro, caja de mecanismo universal con tornillos, doble interruptor Simón serie K45, p.p de línea de alimentación desde cuadro instalado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17MSB010",
+   "unidad": "ud",
+   "resumen": "P.LUZ SENCILLO SIMÓN 32",
+   "cantidad": 6.0,
+   "precio": 34.31,
+   "importe": 205.86,
+   "descripcion": "Punto de luz sencillo realizado con tubo PVC corrugado de M 20/gp5 y conductor rígido de 1,5 mm2 de Cu., y aislamiento VV 750 V., incluyendo caja de registro, caja de mecanismo universal con tornillos, interruptor unipolar Simón serie 32, instalado, p.p de línea de alimentación desde cuadro instalado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17MSB040",
+   "unidad": "ud",
+   "resumen": "P.DOBLE INTERRUPTOR SIMÓN 32",
+   "cantidad": 12.0,
+   "precio": 55.68,
+   "importe": 668.16,
+   "descripcion": "Punto doble interruptor realizado con tubo PVC corrugado de M 20/gp5 y conductor rígido de 1,5 mm2 de Cu., y aislamiento VV 750 V., incluyendo caja de registro, caja de mecanismo universal con tornillos, doble interruptor Simón serie 32, instalado, p.p de línea de alimentación desde cuadro instalado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17MSA090",
+   "unidad": "ud",
+   "resumen": "B.ENCHUFE SCHUKO SIMÓN K45",
+   "cantidad": 6.0,
+   "precio": 40.02,
+   "importe": 240.12,
+   "descripcion": "Base de enchufe con toma de tierra lateral realizada con tubo PVC corrugado de M 20/gp5 y conductor rígido de 2,5 mm2 de Cu., y aislamiento ES07Z1-K., en sistema monofásico con toma de tierra (fase, neutro y tierra), incluyendo caja de registro, caja de mecanismo universal con tornillos, base de enchufe sistema schuko 10-16 A. (II+t.) Simón serie K45, p.p de línea de alimentación desde cuadro instalada."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E17MSA100",
+   "unidad": "ud",
+   "resumen": "TOMA RJ45 SIMÓN K45",
+   "cantidad": 4.0,
+   "precio": 62.19,
+   "importe": 248.76,
+   "descripcion": "Toma de RJ45 realizada con tubo PVC corrugado de M 20/gp5 y guía de alambre galvanizado, para instalación de línea telefónica, incluyendo caja de registro, caja de mecanismo universal con tornillos, toma de teléfono con marco Simón serie K45, p.p de línea de alimentación desde cuadro instalada."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E18IEB020",
+   "unidad": "ud",
+   "resumen": "LUMIN. LED MADRID DIF.POLICAR.28 W 4K",
+   "cantidad": 17.0,
+   "precio": 222.35,
+   "importe": 3779.95,
+   "descripcion": "Luminaria LED para empotrar, modelo MADRID de DISANO o similar en chapa de lacada en color blanco. difusor opal policarbonato de 2 mm. de espesor lámpara LED con flujo luminoso de 3192 lm y 4000K , fuente de alimentación, consumo 28W y bornes de conexión. Instalada, incluyendo replanteo, accesorios de anclaje y conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E18IEB100",
+   "unidad": "m",
+   "resumen": "LUMIN. CONTINUA DIF.POLICAR. 5 W/M 3K",
+   "cantidad": 30.0,
+   "precio": 102.87,
+   "importe": 3086.1,
+   "descripcion": "Luminaria continua LED con perfil para empotrar, modelo STRIP 60 LD de FOSNOVA o similar en perfil de aluminio lacado en color blanco difusor opal policarbonato de 2 mm. de espesor. lámpara LED con flujo luminoso de 100 lm/m y 3000K, consumo 5w/m, fuente de alimentación y bornes de conexión. Instalada, incluyendo replanteo, accesorios de anclaje y conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E18IMC060",
+   "unidad": "ud",
+   "resumen": "DOWNLIGHT 883 EMPOTRAR 14W 3K",
+   "cantidad": 20.0,
+   "precio": 89.11,
+   "importe": 1782.2,
+   "descripcion": "Luminaria de empotrar LED de 14 W modelo 883 de DISANO o similar , cuerpo de aluminio pintado de color blanco condispador integrado y difusor de material termoplástico, lámpara LED con flujo luminoso de 1702 lm y 3000K , fuente de alimentación y bornes de conexión. Instalada, incluyendo replanteo, accesorios de anclaje y conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E18ERA010",
+   "unidad": "ud",
+   "resumen": "PLAFON PARED OBLO 2.0 3K",
+   "cantidad": 4.0,
+   "precio": 173.15,
+   "importe": 692.6,
+   "descripcion": "Luminaria de empotrar LED de 15 W modelo OBLO 2.0 de DISANO o similar, cuerpo y difusot de policarbonato V2 irrompible blanco condispador integrado y difusor de material termoplástico, lámpara LED con flujo luminoso de 1328 lm y 3000K, fuente de alimentación y bornes de conexión. Instalada, incluyendo replanteo, accesorios de anclaje y conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "E18GDA010",
+   "unidad": "ud",
+   "resumen": "E1 HYDRA LED N2A",
+   "cantidad": 5.0,
+   "precio": 73.39,
+   "importe": 366.95,
+   "descripcion": "Suministro e instalación de luminaria emergencia DAISALUX modelo HYDRA LD N2 A o similar IP44 IK04 Clase II de superficie (100 lúmenes) con cuerpo rectangular con aristas redondeadas que consta de una carcasa fabricada en policarbonato y difusor en idéntico material, con lámpara de emergencia LED, con autotest. Autonomía 1 hora. Equipado con batería Ni-Cd estanca de alta temperatura. Construido según normas UNE 20-392-93 y UNE-EN 60598-2-22, i/replanteo, pequeño material y conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "NOVA3",
+   "unidad": "ud",
+   "resumen": "E2 IZARD N30 A",
+   "cantidad": 11.0,
+   "precio": 145.0,
+   "importe": 1595.0,
+   "descripcion": "Suministro e instalación de luminaria emergencia DAISALUX modelo IZRAR N30 A o similar IP43 IK04 Clase II de superficie (200 lúmenes) con cuerpo circular y lente para evacuación, con lámpara de emergencia LED, piloto testigo de carga LED dotada de autotest. Autonomía 1 hora. Equipado con batería Ni-Cd estanca de alta temperatura. Construido según normas UNE 20-392-93 y UNE-EN 60598-2-22, i/replanteo, pequeño material y conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD E ILUMINACIÓN",
+   "codigo": "PY2412.08",
+   "unidad": "ud.",
+   "resumen": "KIT DE BANDEROLA CON ROTULO INDICATIVO DE SALIDA",
+   "cantidad": 2.0,
+   "precio": 88.55,
+   "importe": 177.1,
+   "descripcion": "Kit de banderola con rótulo indicativo de salida de medidas 324 x 160 mm. Descolgada de techo queda alumbrada por emergencia tipo hydra, totalmente montada e instalada. (Según REBT)."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "PY1713.07",
+   "unidad": "ud.",
+   "resumen": "BOMBA DE CALOR PARTIDA 14/16 kW",
+   "cantidad": 1.0,
+   "precio": 19222.45,
+   "importe": 19222.45,
+   "descripcion": "Suministro e instalación de unidad exterior de aire acondicionado, para sistema aire-aire multi-split, con caudal variable de refrigerante, bomba de calor, para gas R-410A, alimentación monofásica 240V/50Hz, gama City Multi, serie Multi-S, modelo PUMY-SP112-VKM2 \"MITSUBISHI ELECTRIC\" o similar, potencia frigorífica nominal 12,5 kW (temperatura de bulbo húmedo del aire interior 19°C, temperatura de bulbo seco del aire exterior 35°C), EER = 2,80, consumo eléctrico nominal en refrigeración 4,46 kW, rango de funcionamiento de temperatura de bulbo seco del aire exterior en refrigeración desde -5 hasta 46°C, potencia calorífica nominal 14 kW (temperatura de bulbo seco del aire interior 20°C, temperatura de bulbo húmedo del aire exterior 6°C), COP = 3,83, consumo eléctrico nominal en 3.9 kW, presión sonora 52/54 dBA, caudal de aire 77 m³/min. Incluso elementos antivibratorios y soportes de apoyo. Totalmente montada, conexionada y puesta en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento. Incluye: - 2 unidades split MITSUBISHI PKFYMS25VLM-E o similar. - 2 unidades medios cassettes MITSUBISHI PMFY-P20VBM-E o similar. - 1 unidad cassette MITSUBISHI PLFY-MS20VFM-E o similar. Incluye: Replanteo de la unidad. Instalación de la unidad, termostatos PAR33MAA para cada unidad. Conexionado del equipo a las líneas frigoríficas de cobre incluidas estas,. Suministro y carga de la instalación con gas refrigerante R-410A. Conexionado del equipo a la red eléctrica. Conexionado del equipo a la red de desagüe mediantes bombas incluidas estas. Puesta en marcha. Conexionado del equipo al circuito de control incluido este realizado mediante cable bus de comunicaciones, apantallado, de 2 hilos, de 1,5 mm² de sección por hilo."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23EBA020",
+   "unidad": "ud",
+   "resumen": "BOMBA DE CALOR PARTIDA 2,5/3,2 kW",
+   "cantidad": 1.0,
+   "precio": 3148.46,
+   "importe": 3148.46,
+   "descripcion": "Suministro e instalación de unidad exterior de aire acondicionado, para sistema aire-aire split 1x1, bomba de calor, para gas R-32A, alimentación monofásica 240V/50Hz, gama Mr. Slim, Set modelo MSLZ-25VA2 \"MITSUBISHI ELECTRIC\" o similar, potencia frigorífica nominal 2,5 kW (temperatura de bulbo húmedo del aire interior 19°C, temperatura de bulbo seco del aire exterior 35°C), EER = 6,3, consumo eléctrico nominal en refrigeración 0,65 kW, rango de funcionamiento de temperatura de bulbo seco del aire exterior en refrigeración desde -5 hasta 46°C, potencia calorífica nominal 3,2 kW (temperatura de bulbo seco del aire interior 20°C, temperatura de bulbo húmedo del aire exterior 6°C), COP = 4,3, consumo eléctrico nominal en 0,88 kW, presión sonora 45 dBA (u. exterior) y 28 dBA (u. interior), caudal de aire 7 m3/min (u. exterior) 36,3 m³/min (u. interior) . Incluso elementos antivibratorios y soportes de apoyo. Totalmente montada, conexionada y puesta en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento. Incluye: - 1 condensadora MITSUBISHI SUZ-M25VA o similar. - 1 unidade cassette MITSUBISHI SLZ-M25FA2 o similar. Incluye: Replanteo de la unidad. Instalación de la unidad, termostato PAR33MAA. Conexionado del equipo a las líneas frigoríficas de cobre incluidas estas,. Suministro y carga de la instalación con gas refrigerante R-32A. Conexionado del equipo a la red eléctrica. Conexionado del equipo a la red de desagüe mediantes bombas incluidas estas. Puesta en marcha. Conexionado del equipo al circuito de control incluido este realizado mediante cable bus de comunicaciones, apantallado, de 2 hilos, de 1,5 mm² de sección por hilo."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23VC003",
+   "unidad": "ud",
+   "resumen": "CAJA VENTILACIÓN ESTANCA 1910 m3/h",
+   "cantidad": 2.0,
+   "precio": 1926.58,
+   "importe": 3853.16,
+   "descripcion": "Caja de ventilación acústica de S&P modelo CAB-315 ECOWATT RE o similar, de bajo nivel sonoro, bajo perfil, fabricadas en chapa de acero galvanizado, con aislamiento acústico ininflamable (M0) de 50 mm de espesor, silenciador acústico en la aspiración, juntas estancas en aspiración y descarga, cierres estancos de tipo tracción giratorio, de fácil apertura, y ventilador centrífugo de álabes hacia atrás. Motor brushless de corriente continua, de alto rendimiento y bajo consumo, alimentación 230V±15% 50/60Hz, IP44, clase B, rodamientos a bolas, protector térmico. Interruptor ON/OFF con potenciómetro incorporado para ajustar la velocidad del 10 al 100%, entrada analógica para controlar el ventilador con una señal de 0-10V, capacitados para trabajar de -20ºC a +40ºC, totalmente colocada, todo ello homologado y p.p de canalización de aire de hasta 315 mm de coducto de chapa o Climaver plus de 25 mm a rejilla exterior (incluida) según planos de proyecto, i/p.p conexión eléctrica (s/REBT), regulador electrónico REB, embocaduras, derivaciones, elementos de fijación, colocación de antivibratorios y piezas especiales, homologado según normas UNE y RITE."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23VD010",
+   "unidad": "ud",
+   "resumen": "EXTRACTOR ASEO 95 m3/h.",
+   "cantidad": 4.0,
+   "precio": 81.14,
+   "importe": 324.56,
+   "descripcion": "Extractor para aseo y baño SOLER&PALAU modelo SILENT-100 o similar de 95 m3/h., fabricado en plástico inyectado de color blanco, con motor monofásico."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DCH110",
+   "unidad": "m.",
+   "resumen": "TUB.H.PAR.LISA GALVANIZADA D=225mm",
+   "cantidad": 8.85,
+   "precio": 37.72,
+   "importe": 333.82,
+   "descripcion": "Tubería helicoidal de pared lisa de D=225 mm. en chapa de acero galvanizada espesor 0,5 mm., i/p.p. de codos, derivaciones, manguitos y demás accesorios."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DCH100",
+   "unidad": "m.",
+   "resumen": "TUB.H.PAR.LISA GALVANIZADA D=200mm",
+   "cantidad": 8.0,
+   "precio": 35.56,
+   "importe": 284.48,
+   "descripcion": "Tubería helicoidal de pared lisa de D=200 mm. en chapa de acero galvanizada espesor 0,5 mm., i/p.p. de codos, derivaciones, manguitos y demás accesorios."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DCH090",
+   "unidad": "m.",
+   "resumen": "TUB.H.PAR.LISA GALVANIZADA D=175mm",
+   "cantidad": 4.95,
+   "precio": 33.73,
+   "importe": 166.96,
+   "descripcion": "Tubería helicoidal de pared lisa de D=175 mm. en chapa de acero galvanizada espesor 0,5 mm., i/p.p. de codos, derivaciones, manguitos y demás accesorios."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DCH080",
+   "unidad": "m.",
+   "resumen": "TUB.H.PAR.LISA GALVANIZADA D=150mm",
+   "cantidad": 35.9,
+   "precio": 32.13,
+   "importe": 1153.47,
+   "descripcion": "Tubería helicoidal de pared lisa de D=150 mm. en chapa de acero galvanizada espesor 0,5 mm., i/p.p. de codos, derivaciones, manguitos y demás accesorios."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DCH070",
+   "unidad": "m.",
+   "resumen": "TUB.H.PAR.LISA GALVANIZADA D=125mm",
+   "cantidad": 13.2,
+   "precio": 31.28,
+   "importe": 412.9,
+   "descripcion": "Tubería helicoidal de pared lisa de D=125 mm. en chapa de acero galvanizada espesor 0,5 mm., i/p.p. de codos, derivaciones, manguitos y demás accesorios."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DCH060",
+   "unidad": "ud",
+   "resumen": "TUB.H.PAR.LISA GALVANIZADA D=100mm",
+   "cantidad": 29.3,
+   "precio": 30.61,
+   "importe": 896.87,
+   "descripcion": "Tubería helicoidal de pared lisa de D=100 mm. en chapa de acero galvanizada espesor 0,5 mm., i/p.p. de codos, derivaciones, manguitos y demás accesorios."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DCH010",
+   "unidad": "m.",
+   "resumen": "COND. FLEXIBLE ALUMINIO D=102mm",
+   "cantidad": 29.75,
+   "precio": 11.19,
+   "importe": 332.9,
+   "descripcion": "Conducto flexible de 102 mm. de diámetro, para distribución de aire climatizado, obtenido por enrrollamiento en hélice con espiral de alambre y bandas de aluminio con poliéster, resistencia al fuego M1 y temperaturas de uso entre -20ºC y 250ºC, i/p.p. de corte, derivaciones, instalación y costes indirectos."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DRS010",
+   "unidad": "ud",
+   "resumen": "REJILLA IMP. 200x200 SIMPLE",
+   "cantidad": 4.0,
+   "precio": 36.38,
+   "importe": 145.52,
+   "descripcion": "Rejilla de impulsión simple deflexión con fijación invisible 200x200 y láminas horizontales ajustables individualmente en aluminio extruído, instalada, homologado, según normas UNE y NTE-ICI-24/26."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DRR010",
+   "unidad": "ud",
+   "resumen": "BOCA EXTRACCIÓN REGULABLE 100 mm",
+   "cantidad": 37.0,
+   "precio": 36.22,
+   "importe": 1340.14,
+   "descripcion": "Boca de extracción regulable fabricada en aluminio extruído 100 mm., incluso con marco de montaje, instalada s/NTE-IC-27."
+  },
+  {
+   "capitulo": "CLIMATIZACIÓN Y VENTILACIÓN",
+   "codigo": "E23DPW070",
+   "unidad": "m2",
+   "resumen": "REJ.P/TOMA AIRE EXT. LAMAS FIJAS ACERO",
+   "cantidad": 0.53,
+   "precio": 143.5,
+   "importe": 76.06,
+   "descripcion": "Rejilla de intemperie de chapa de acero galvanizado con lamas fijas horizontales antilluvia y malla metálica posterior de protección anti-pájaros y anti-insectos para toma de aire o salida de aire de condensación, instalada sobre muro de hormigón, s/NTE-ICI-27."
+  },
+  {
+   "capitulo": "CALEFACCIÓN",
+   "codigo": "E22SEP190",
+   "unidad": "ud",
+   "resumen": "PANEL DOBLE CHAPA 1148 KCAL/H",
+   "cantidad": 1.0,
+   "precio": 175.45,
+   "importe": 175.45,
+   "descripcion": "Panel doble con convector doble, de chapa de acero, en instalaciones de agua caliente hasta 6 bar y 110°C, de 600x750x100 mm, emisión calorífica 1148 kcal/h para una diferencia media de temperatura de 50°C entre el radiador y el ambiente, según UNE-EN 442-1, incluso tapones, reducciones y juntas, en instalación de calefacción centralizada por agua, con sistema bitubo. Incluso llave de paso termostática, detentor, purgador, anclajes, soportes, racores de conexión a la tubería de distribución, plafones y todos aquellos accesorios necesarios para su correcto funcionamiento. Totalmente montado, conexionado y probado."
+  },
+  {
+   "capitulo": "CALEFACCIÓN",
+   "codigo": "E22SEP200",
+   "unidad": "ud",
+   "resumen": "PANEL DOBLE CHAPA 1607 KCAL/H",
+   "cantidad": 1.0,
+   "precio": 248.1,
+   "importe": 248.1,
+   "descripcion": "Panel doble con convector doble, de chapa de acero, en instalaciones de agua caliente hasta 6 bar y 110°C, de 600x1050x100 mm, emisión calorífica 1607 kcal/h para una diferencia media de temperatura de 50°C entre el radiador y el ambiente, según UNE-EN 442-1, incluso tapones, reducciones y juntas, en instalación de calefacción centralizada por agua, con sistema bitubo. Incluso llave de paso termostática, detentor, purgador, anclajes, soportes, racores de conexión a la tubería de distribución, plafones y todos aquellos accesorios necesarios para su correcto funcionamiento. Totalmente montado, conexionado y probado."
+  },
+  {
+   "capitulo": "CALEFACCIÓN",
+   "codigo": "E22SEP210",
+   "unidad": "ud",
+   "resumen": "INSTALACIÓN RADIADOR RECUPERADO",
+   "cantidad": 2.0,
+   "precio": 51.86,
+   "importe": 103.72,
+   "descripcion": "Instalación de radiador recuperado, i/p.p. de llave monogiro de 1/2\", tapones, detentores, purgador, anclajes, soportes, racores de conexión a la tubería de distribución, plafones y todos aquellos accesorios necesarios para su correcto funcionamiento. Totalmente montado, conexionado y probado."
+  },
+  {
+   "capitulo": "CALEFACCIÓN",
+   "codigo": "E22NTC020",
+   "unidad": "m.",
+   "resumen": "TUBERÍA DE COBRE D=13-15 mm.",
+   "cantidad": 10.0,
+   "precio": 8.27,
+   "importe": 82.7,
+   "descripcion": "Tubería de cobre de 13-15 mm. de diámetro, Norma UNE 37.141, para red de distribución de calefacción, con p.p. de accesorios, soldadura, pequeño material y aislamiento térmico s/IT.IC, probado a 10 kg/cm2."
+  },
+  {
+   "capitulo": "PROTECCIÓN CONTRA INCENDIOS",
+   "codigo": "E26FJ150",
+   "unidad": "ud",
+   "resumen": "SEÑAL POLIESTIRENO 210x197mm.FOTOLUM.",
+   "cantidad": 11.0,
+   "precio": 3.59,
+   "importe": 39.49,
+   "descripcion": "Señalización de equipos contra incendios fotoluminiscente, de riesgo diverso, advertencia de peligro, prohibición, evacuación y salvamento, en poliestireno de 1,5 mm fotoluminiscente, de dimensiones 210x297 mm. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "PROTECCIÓN CONTRA INCENDIOS",
+   "codigo": "E26FEA030",
+   "unidad": "ud",
+   "resumen": "EXTINTOR POLVO ABC 6 kg.PR.INC",
+   "cantidad": 1.0,
+   "precio": 75.94,
+   "importe": 75.94,
+   "descripcion": "Extintor de polvo químico ABC polivalente antibrasa, de eficacia 34A/183B, de 6 kg. de agente extintor, con soporte, manómetro comprobable y manguera con difusor, según Norma UNE, certificado AENOR. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "PROTECCIÓN CONTRA INCENDIOS",
+   "codigo": "E26FEE200",
+   "unidad": "ud",
+   "resumen": "EXTINTOR CO2 5 kg.",
+   "cantidad": 1.0,
+   "precio": 173.04,
+   "importe": 173.04,
+   "descripcion": "Extintor de nieve carbónica CO2, de eficacia 89B, de 5 kg. de agente extintor, construido en acero, con soporte y manguera con difusor, según Norma UNE. Equipo con certificación AENOR. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D41AG801",
+   "unidad": "Ud",
+   "resumen": "BOTIQUIN DE OBRA",
+   "cantidad": 1.0,
+   "precio": 178.27,
+   "importe": 178.27,
+   "descripcion": "Botiquín de urgencia, provisto de desinfectantes y antisépticos autorizados, gasas estériles, algodón hidrófilo, venda, esparadrapo, apósitos adhesivos, un par de tijeras, pinzas, guantes desechables, bolsa de goma para agua y hielo, antiespasmódicos, analgésicos, tónicos cardíacos de urgencia, un torniquete, un termómetro clínico y jeringuillas desechables. Instalado."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28EC030",
+   "unidad": "ud",
+   "resumen": "PANEL COMPLETO PVC 700x1000 mm.",
+   "cantidad": 2.0,
+   "precio": 3.04,
+   "importe": 6.08,
+   "descripcion": "Panel completo serigrafiado sobre planchas de PVC blanco de 0,6 mm. de espesor nominal. Tamaño 700x1000 mm. Válido para incluir hasta 15 símbolos de señales, incluso textos \"Prohibido el paso a toda persona ajena a la obra\", amortizable en cuatro usos, i/colocación y desmontaje. s/R.D. 485/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RA010",
+   "unidad": "ud",
+   "resumen": "CASCO DE SEGURIDAD AJUST. RUEDA",
+   "cantidad": 6.0,
+   "precio": 4.91,
+   "importe": 29.46,
+   "descripcion": "Casco de seguridad con arnés de cabeza ajustable por medio de rueda dentada, para uso normal y eléctrico hasta 440 V. Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RA040",
+   "unidad": "ud",
+   "resumen": "PANTALLA DE CABEZA SOLDADOR",
+   "cantidad": 2.0,
+   "precio": 3.26,
+   "importe": 6.52,
+   "descripcion": "Pantalla de cabeza de seguridad para soldador, de fibra vulcanizada, con cristal de 110 x 55 mm., (amortizable en 5 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RA090",
+   "unidad": "ud",
+   "resumen": "GAFAS ANTIPOLVO",
+   "cantidad": 6.0,
+   "precio": 1.17,
+   "importe": 7.02,
+   "descripcion": "Gafas antipolvo antiempañables, panorámicas, (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RA070",
+   "unidad": "ud",
+   "resumen": "GAFAS CONTRA IMPACTOS",
+   "cantidad": 6.0,
+   "precio": 3.09,
+   "importe": 18.54,
+   "descripcion": "Gafas protectoras contra impactos, incoloras, (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RA100",
+   "unidad": "ud",
+   "resumen": "MASCARILLA ANTIPOLVO",
+   "cantidad": 6.0,
+   "precio": 9.89,
+   "importe": 59.34,
+   "descripcion": "Ud. Mascarilla antipolvo, (amortizable en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92. ."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RA130",
+   "unidad": "ud",
+   "resumen": "JUEGO TAPONES ANTIRUIDO SILIC.",
+   "cantidad": 6.0,
+   "precio": 0.72,
+   "importe": 4.32,
+   "descripcion": "Juego de tapones antiruído de silicona ajustables. Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RC070",
+   "unidad": "ud",
+   "resumen": "MONO DE TRABAJO POLIESTER-ALGODÓN",
+   "cantidad": 6.0,
+   "precio": 31.64,
+   "importe": 189.84,
+   "descripcion": "Mono de trabajo de una pieza de poliéster-algodón (amortizable en un uso). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RC140",
+   "unidad": "ud",
+   "resumen": "MANDIL CUERO PARA SOLDADOR",
+   "cantidad": 2.0,
+   "precio": 5.83,
+   "importe": 11.66,
+   "descripcion": "Mandil de cuero para soldador, (amortizable en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RC010",
+   "unidad": "ud",
+   "resumen": "FAJA DE PROTECCIÓN LUMBAR",
+   "cantidad": 6.0,
+   "precio": 7.77,
+   "importe": 46.62,
+   "descripcion": "Faja protección lumbar, (amortizable en 4 usos). Certificado CE EN385. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RC030",
+   "unidad": "ud",
+   "resumen": "CINTURÓN PORTAHERRAMIENTAS",
+   "cantidad": 6.0,
+   "precio": 7.26,
+   "importe": 43.56,
+   "descripcion": "Cinturón portaherramientas, (amortizable en 4 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RM020",
+   "unidad": "ud",
+   "resumen": "PAR GUANTES DE LONA REFORZADOS",
+   "cantidad": 6.0,
+   "precio": 4.22,
+   "importe": 25.32,
+   "descripcion": "Par guantes de lona reforzados. Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RM100",
+   "unidad": "ud",
+   "resumen": "PAR GUANTES SOLDADOR",
+   "cantidad": 2.0,
+   "precio": 0.89,
+   "importe": 1.78,
+   "descripcion": "Par de guantes para soldador, (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RM110",
+   "unidad": "ud",
+   "resumen": "PAR GUANTES AISLANTES 5000 V.",
+   "cantidad": 6.0,
+   "precio": 12.29,
+   "importe": 73.74,
+   "descripcion": "Par de guantes aislantes para protección de contacto eléctrico en tensión hasta 5.000 V., (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RP070",
+   "unidad": "ud",
+   "resumen": "PAR DE BOTAS DE SEGURIDAD",
+   "cantidad": 6.0,
+   "precio": 12.4,
+   "importe": 74.4,
+   "descripcion": "Par de botas de seguridad con plantilla y puntera de acero, (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RP090",
+   "unidad": "ud",
+   "resumen": "PAR DE POLAINAS SOLDADURA",
+   "cantidad": 2.0,
+   "precio": 3.06,
+   "importe": 6.12,
+   "descripcion": "Par de polainas para soldador, (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28RP150",
+   "unidad": "ud",
+   "resumen": "PAR RODILLERAS",
+   "cantidad": 2.0,
+   "precio": 3.28,
+   "importe": 6.56,
+   "descripcion": "Par de rodilleras ajustables de protección ergonómica, (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28PE130",
+   "unidad": "ud",
+   "resumen": "CUADRO OBRA Pmáx.40kW",
+   "cantidad": 1.0,
+   "precio": 405.55,
+   "importe": 405.55,
+   "descripcion": "Cuadro de obra para una potencia máxima de 40 kW. compuesto por armario metálico con revestimiento de poliéster, de 90x60 cm., índice de protección IP 559, con cerradura, interruptor automático magnetotérmico+diferencial de 4x125 A., dos interruptores automático magnetotérmico de 4x63 A., dos de 4x30 A., dos de 2x25 A. y dos de 2x16 A., dos bases de enchufe IP 447 de 400 V. 63 A. 3p+T., dos de 400 V. 32 A. 3p+T., dos de 230 V. 32 A. 2p+T. y dos de 230 V. 16 A. 2p+T. incluyendo cableado, rótulos de identificación de circuitos, bornes de salida y p.p. de conexión a tierra, para una resistencia no superior de 80 Ohmios, instalado, (amortizable en 4 obras). s/R.D. 486/97. s/ITC-BT-33 del REBT, RD 842/2002 de 02/08/2002 y R.D. 614/2001."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "E28PF010",
+   "unidad": "ud",
+   "resumen": "EXTINTOR POLVO ABC 6 kg. PR.INC.",
+   "cantidad": 3.0,
+   "precio": 40.7,
+   "importe": 122.1,
+   "descripcion": "Extintor de polvo químico ABC polivalente antibrasa de eficacia 21A/113B, de 6 kg. de agente extintor, con soporte, manómetro comprobable y boquilla con difusor, según norma EN-3:1996. Medida la unidad instalada. s/R.D. 486/97."
+  }
+ ]
+}

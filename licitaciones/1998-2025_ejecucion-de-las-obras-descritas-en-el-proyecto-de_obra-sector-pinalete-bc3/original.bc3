@@ -1,0 +1,1501 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2004|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|0\13\6\\0|\2\\\3\\2\2\3\-9\3\3\EUR\||
+~C|2025_07_06_EXP_1716_2024_MEJORAS_PINALETE_AJUSTE_IGIC##||EXP_1716 2024 MEJORAS PINALETE|155550.95|200425|0|
+~D|2025_07_06_EXP_1716_2024_MEJORAS_PINALETE_AJUSTE_IGIC##
+|01#\\1
+\02#\\1
+\03#\\1
+\04#\\1
+\05#\\1
+\06#\\1
+\07#\\1
+\|
+~C|01#||MOVIMIENTO DE TIERRAS Y DEMOLICIONES|21726.56|120625|0|
+~D|01#
+|E01001\\1120
+\E01067\\6426
+\E01050\\866.25
+\E020042\\138.6
+\E02005\\67.65
+\ANA002\\10
+\|
+~C|E01001|ml|Corte de pavimento|3.36|020725|0|
+~T|E01001|Corte de pavimento mediante maquina de disco de acero, incluso premarcaje.|
+~D|E01001
+|C025\\0.1
+\B003\\0.101
+\%1\\0.05
+\|
+~C|C025|h|Maquina corta firmes|14.779|020725|2|
+~T|C025|Maquina corta firmes mediante disco de acero.|
+~C|B003|h|Peón|17.02|221010|1|
+~T|B003|Peón|
+~C|%1|%|Costes indirectos|0||%|
+~T|%1|Costes indirectos|
+~C|E01067|m²cm|Fresado de pavimento asfáltico|0.89|020725|0|
+~T|E01067|Fresado de pavimento asfáltico de espesor de 1 cm en horario nocturno o diurno, incluso carga de material y transporte a vertedero|
+~D|E01067
+|D02001\\0.02
+\C073\\0.001
+\C034\\0.003
+\B003\\0.003
+\%1\\0.05
+\|
+~C|D02001|m3|Agua|0.968|020725|3|
+~C|C073|H|Fresadora|685.069|020725|2|
+~T|C073|Fresadora|
+~C|C034|h|Camión basculante 11-15m3|30.908|020725|2|
+~T|C034|Camión basculante 11-15m3|
+~C|E01050|m2|Demolición de pavimento asfáltico|6.59|020725|0|
+~T|E01050|Demolición de pavimento asfáltico por medios mecánicos hasta 15 cm, incluso carga y transporte de productos a vertedero|
+~D|E01050
+|C019\\0.05
+\C034\\0.1
+\B003\\0.05
+\%1\\0.05
+\|
+~C|C019|h|Retroexcavadora con cuchara|46.788|020725|2|
+~T|C019|Retroexcavadora con cuchara. Accesorios, mantenimiento y maquinista.|
+~C|E020042|m3|Excavación en zanja por medios mecánicos de pequeño tamaño, en todo tipo de terreno|22.34|020725|0|
+~T|E020042|Excavación en zanja por medios mecánicos de pequeño tamaño, en todo tipo de terreno, transporte por medio de dumper de 2,5t a lugar de acopio provisional ,incluso carga y transporte de los productos extraídos a lugar de empleo o vertedero.|
+~D|E020042
+|C039\\0.15
+\C079\\0.15
+\C024\\0.08
+\C005\\0.08
+\B003\\0.152
+\%1\\0.05
+\|
+~C|C039|H|Mini-Retroexcavadora|38.873|020725|2|
+~T|C039|Mini-Retroexcavadora|
+~C|C079|h|Dumper de 2,5 t|32.493|020725|2|
+~T|C079|Dumper de 2,5 t|
+~C|C024|h|Retroexcavadora con martillo.|64.139|020725|2|
+~T|C024|Retroexcavadora con martillo. Accesorios, mantenimiento y maquinista.|
+~C|C005|h|Camión basculante de 18 Tn.|35.789|020725|2|
+~T|C005|Camión basculante de 18 Tn. Accesorios, mantenimiento y conductor.|
+~C|E02005|m3|Excavación en zanja por medios manuales|42.76|020725|0|
+~T|E02005|Excavación en zanja por medios manuales,en todo tipo de terreno, incluso transporte de los productos extraídos a lugar de empleo o vertedero.|
+~D|E02005
+|C009\\1
+\C046\\0.1
+\C034\\0.1
+\B003\\1.008
+\%1\\0.05
+\|
+~C|C009|h|Compresor móvil|16.925|020725|2|
+~T|C009|Compresor móvil 30 cv. y 1 martillo. Accesorios y mantenimiento|
+~C|C046|h|Retroexcavadora sobre neumáticos|35.385|020725|2|
+~T|C046|Retroexcavadora sobre neumáticos|
+~C|ANA002|Ud|Nivelación y enrase de tapas de arquetas y pozos de registro y de rejillas, en calzada o aceras|54.66|020725|0|
+~T|ANA002|Nivelación y enrase de tapas de arquetas y pozos de registro y de rejillas, en calzada o aceras|
+~D|ANA002
+|B001\\0.501
+\B003\\0.501
+\C009\\0.5
+\D01034\\0.3
+\%1\\0.05
+\|
+~C|B001|h|Oficial de 1ª|18.01|221010|1|
+~T|B001|Oficial de 1ª|
+~C|D01034|m3|Mortero de 350 kg de cemento, de central|86.841|020725|3|
+~T|D01034|Mortero de 350 kg de cemento, de central|
+~C|02#||INSTALACIONES|66084.74|120625|0|
+~D|02#
+|E02034\\25.988
+\E02035\\95.782
+\IUA010\\1
+\E05010111\\866.25
+\E02036\\51.563
+\Ar60_400\\6
+\ARQT1\\2
+\E040521\\1
+\E05450\\55
+\GUI016\\55
+\VRP80\\3
+\PCR50\\1
+\ARQTIP\\1
+\ARQtapa\\1
+\AZA003\\3
+\E04022\\1
+\E04023\\1
+\IFC010_C13x\\55
+\IFC010_C20x\\1
+\LS42\\2
+\|
+~C|E02034|m3|Solera de arena de picón|25.85|020725|0|
+~T|E02034|Solera de arena de picón en servicios, tamaño max. 2 cm, zanjas de 0,20 a 1,50 mts de ancho, incluso rasanteo y compactación.|
+~D|E02034
+|D01007\\1
+\D02001\\0.25
+\C003\\0.25
+\B001\\0.303
+\B003\\0.504
+\%1\\0.05
+\|
+~C|D01007|m3|Arena volcánica|7.682|020725|3|
+~C|C003|h|Bandeja vibrante 700 kg.|10.645|020725|2|
+~T|C003|Bandeja vibrante 700 kg. Accesorios, mantenimiento y peón.|
+~C|E02035|m3|Relleno de zanjas con arena basáltica e machaqueo|17.22|020725|0|
+~T|E02035|Relleno de zanjas con arena de picón, tamaño max. 2 cm, incluso extensión y compactación.|
+~D|E02035
+|D01007\\1
+\D02001\\0.25
+\C003\\0.15
+\B003\\0.404
+\%1\\0.05
+\|
+~C|IUA010|m|Tubo en fundición dúctil NATURAL BioZinalium D80 L=6m C100 unión STANDARD no acerrojado PFA 64 bar + Junta STD|46.87|020725|0|
+~T|IUA010|Tubo en fundición dúctil NATURAL BioZinalium DN80
+ L=6m C100 unión STANDARD no acerrojado PFA 64 bar + Junta STD. Incluso juntas de goma y lubricante para montaje.
+
+Criterio de valoración económica: El precio incluye los equipos y la maquinaria necesarios para el desplazamiento y la disposición en obra de los elementos.
+Incluye: Replanteo del recorrido de la tubería. Descenso y colocación de los tubos en el fondo de la zanja. Montaje, conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IUA010
+|mt37tfd010ea\\1
+\mt11ade100a\\0.004
+\mq04cag010a\\0.011
+\FONTD\\0.033
+\FONTAUX\\0.033
+\%1\\0.02
+\|
+~C|mt37tfd010ea|m|Tubo en fundición dúctil NATURAL BioZinalium DN80 L=6m C64 unión STANDARD no acerrojado PFA 64 bar + Junta STD|44.051|020725|3|
+~C|mt11ade100a|kg|Lubricante para unión mediante junta elástica de tubos y accesorios.|22.967|020725|3|
+~C|mq04cag010a|h|Camión con grúa de hasta 6 t.|56.536|020725|2|
+~C|FONTD|Hr|Oficial de Fontanero|18.5|101218|1|
+~T|FONTD|Oficial de Fontanero|
+~C|FONTAUX|Hr|Auxiliar de Fontanero|17.5|101218|1|
+~T|FONTAUX|Auxiliar de Fontanero|
+~C|E05010111|ml|Tubería Polietileno 25 Atm. PE-100 DN 40 mm.|12.44|020725|0|
+~T|E05010111|Tubería Polietileno 25Atm. PE-100 DN 40 mm, incluso p.p. de piezas especiales de latón estampado, anclajes de hormigón, colocación y prueba.|
+~D|E05010111
+|D1301821b\\1
+\%2\\0.1
+\B001\\0.05
+\B003\\0.05
+\%1\\0.05
+\|
+~C|D1301821b|ml|Tubería Polietileno 25 Atm. PE-100 ø63 mm.|9.184|020725|3|
+~T|D1301821b|Tubería Polietileno 25 Atm. PE-100 DN 40 mm.|
+~C|%2|%|Piezas especiales|15||%|
+~T|%2|Piezas especiales|
+~C|E02036|m3|Relleno de zanjas con material seleccionado|6.02|020725|0|
+~T|E02036|Relleno de zanjas con material seleccionado, procedente de la excavación ó prestamos, tamaño max. 10 cm, incluso compactación y refino.|
+~D|E02036
+|D01015\\1.1
+\D02001\\0.2
+\C047\\0.1
+\B003\\0.202
+\%1\\0.05
+\|
+~C|D01015|m3|Material seleccionado|1.008|020725|3|
+~T|D01015|Material seleccionado|
+~C|C047|h|Compactador manual|9.864|020725|2|
+~T|C047|Compactador manual|
+~C|Ar60_400|Ud|Arqueta de fábrica de bloque doble cámara 60x60cm interior con tapa y cerco D400|441.76|160121|0|
+~T|Ar60_400|Arqueta de fábrica de bloque hueco de doble cámara, enfoscada interiormente con mortero M-5 de dimensiones 60x60cm interior con tapa y cerco D400|
+~D|Ar60_400
+|D07AA0070\\3.8
+\D07L0010\\3.8
+\D03A0020b\\0.15
+\60TapD400b\\1
+\%1\\0.05
+\|
+~C|D07AA0070|m²|Fábrica bl.hueco doble cámara 20x25x50 cm|36.69|020725|0|
+~T|D07AA0070|Fábrica de bloques huecos con doble cámara de hormigón vibrado de 20 cm de espesor (20x25x50), con marcado CE, categoría I según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso replanteo, aplomado, nivelado, humedecido, grapas metálicas de unión a la estructura y parte proporcional de armadura de refuerzo de acero B 400 S.|
+~D|D07AA0070
+|B001\\0.58
+\B003\\0.58
+\E10AC0020\\8.4
+\A02A0120\\0.02
+\E10CB0010\\0.5
+\A04A0020\\0.15
+\E31CD0030\\0.001
+\%0.03\\0.03
+\|
+~C|E10AC0020|ud|Bloque de hormigón de áridos de picón 20x25x50 cm doble cámara, CE cat. I|1.342|020725|3|
+~T|E10AC0020|Bloque de hormigón de áridos de picón 20x25x50 cm doble cámara, con marcado CE, categoría I s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|A02A0120|m³|Mortero industrial M 2,5|179.55|020725|0|
+~T|A02A0120|Mortero industrial seco M 2,5 (UNE-EN 998-2), confeccionado con hormigonera, s/RC-08.|
+~D|A02A0120
+|B003\\2.403
+\E01FG0090\\1700
+\E01E0010\\0.24
+\QAD0010\\0.5
+\|
+~C|E01FG0090|kg|Mortero seco M 2,5 p/albañilería|0.08|020725|3|
+~T|E01FG0090|Mortero industrial seco M 2,5 (UNE-EN 998-2) p/albañilería, conductividad térmica 0,52-0,65 W/mK, reacción al fuego Clase A1, con marcado CE|
+~C|E01E0010|m³|Agua|2.398|020725|3|
+~T|E01E0010|Agua|
+~C|QAD0010|h|Hormigonera portátil 250 l|4.145|020725|2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|E10CB0010|m|Fleje metálico perforado.|0.16|020725|3|
+~T|E10CB0010|Fleje metálico perforado.|
+~C|A04A0020|kg|Acero corrugado B 500 S, elaborado y colocado.|2.23|020725|0|
+~T|A04A0020|Acero corrugado B 500 S, elaborado y colocado, con parte proporcional de despuntes.|
+~D|A04A0020
+|B001\\0.02
+\B003\\0.02
+\E01AA0020\\1.05
+\E09A0010\\0.02
+\|
+~C|E01AA0020|kg|Acero corrugado B 500 S (precio medio)|1.432|020725|3|
+~T|E01AA0020|Acero corrugado B 500 S, UNE 36068 (precio medio)|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|1.631|020725|3|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~C|E31CD0030|ud|Andamio para interiores verticales.|27.082|020725|3|
+~T|E31CD0030|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|%0.03|%|Costes indirectos|0||%|
+~T|%0.03|Costes indirectos|
+~C|D07L0010|m²|Enfosc maestread fratasado vert inter.acabd mort 1:5|22.95|020725|0|
+~T|D07L0010|Enfoscado maestreado fratasado en paramentos verticales interiores con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en juntas de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte.|
+~D|D07L0010
+|B001\\0.57
+\B003\\0.57
+\A02A0030\\0.015
+\A02D0030\\0.005
+\E37KB0030\\0.2
+\E31CD0030\\0.001
+\E01E0010\\0.005
+\|
+~C|A02A0030|m³|Mortero 1:5 de cemento|109.45|020725|0|
+~T|A02A0030|Mortero 1:5 de cemento y arena, M-7,5, confeccionado con hormigonera, s/RC-08
+.|
+~D|A02A0030
+|B003\\2.403
+\E01BA0040\\0.3
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|E01BA0040|t|Cemento portland, CEM II/B-P 32,5 R, granel|121.587|020725|3|
+~T|E01BA0040|Cemento portland, CEM II/B-P 32,5 R, UNE-EN 197-1, tipo II/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CA0020|m³|Arena seca|26.731|020725|3|
+~T|E01CA0020|Arena seca|
+~C|A02D0030|m³|Mortero bastardo 1:2:10, cemento, cal y arena fina|137.92|020725|0|
+~T|A02D0030|Mortero bastardo 1:2:10 de cemento, cal y arena fina, M 1, confeccionado con hormigonera, s/RC-08.|
+~D|A02D0030
+|B003\\2.403
+\E01BA0040\\0.195
+\E01CA0050\\0.75
+\E01BB0010\\207
+\E01E0010\\0.167
+\QAD0010\\0.8
+\|
+~C|E01CA0050|m³|Arena fina de picón.|21.025|020725|3|
+~T|E01CA0050|Arena fina de picón.|
+~C|E01BB0010|kg|Cal hidratada|0.26|020725|3|
+~T|E01BB0010|Cal hidratada, con marcado CE s/UNE-EN 459-1.|
+~C|E37KB0030|m²|Malla fibra vidrio impregnada PVC, 10x10 mm (precio medio)|3.034|020725|3|
+~T|E37KB0030|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general (precio medio)|
+~C|D03A0020b|m³|Hormigón en masa de fck= 20 N/mm²|92.3|020725|0|
+~T|D03A0020b|Hormigón en masa de fck= 20 N/mm², de 10 cm de espesor medio, en base de cimentaciones, incluso elaboración, puesta en obra, curado y nivelación de la superficie. Según C.T.E. DB SE y DB SE-C.|
+~D|D03A0020b
+|B003\\2.002
+\E01BA0040\\0.27
+\E01CA0010\\0.62
+\E01CB0070\\1.25
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01CA0010|t|Arena seca|14.61|020725|3|
+~T|E01CA0010|Arena seca|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|11.032|020725|3|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~C|60TapD400b|Ud|Tapa y cerco para registro 60x60 - D400, de Benito Urban o similar|180.242|020725|3|
+~T|60TapD400b|Tapa y cerco para registro 60x60 - D400, de Benito Urban o similar|
+~C|ARQT1|Ud|Arqueta Tipo 1 - Según plano de detalle (2.5m x 1.5m)|7641.12|291120|0|
+~T|ARQT1|Arqueta Tipo 1 - Según plano de detalle, de dimensiones libres interiores (2.5m X 1.5m), que incluye:
+
+- Corte y demolición de pavimento existente (Hormigón, asfalto o baldosa).
+- Excavación de hasta 3 metros de profundidad
+- Hormigón de limpieza para nivelación
+- Hormigón armado en: Losa, muros y forjado.
+- Protección e impermeabilización de muros.
+- Registros D400 para acceso y mantenimiento.
+- Relleno de trasdós de muros.
+- Incluso dados de ancleje interiores de la canalización, pasamuros ejecutados según detalle con cordón de bentonita sódica y resinas de sellado, pates de acceso y reposición de firme.
+
+
+Notas:
+ Las dimensiones interiores son : 2.5 x 1.5 x H(variable)
+ Los espesores de los muros son de 30cm
+ La intervención desde el corte tendrá unas dimensiones de: (3.7 x 2.7 x H(variable)|
+~D|ARQT1
+|DMC010a\\13
+\D02C0010a\\32
+\D03A0020b\\1.25
+\D03F0040\\2
+\D03EB0040\\8.5
+\D05CA0040\\2.1
+\D29DBC0050\\1
+\D02D0010baux\\10
+\DAD0025\\2
+\%1\\0.05
+\|
+~C|DMC010a|m|Corte de pavimento de aglomerado asfáltico, mediante máquina cortadora de pavimento, y carga manual sobre camión o contenedor.|1.38|020725|0|
+~T|DMC010a|Corte de pavimento de aglomerado asfáltico, mediante máquina cortadora de pavimento, y carga manual sobre camión o contenedor.
+Incluye: Replanteo de las zonas a cortar. Corte del pavimento. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|DMC010a
+|mq11eqc010\\0.061
+\B003\\0.061
+\%\\0.02
+\|
+~C|mq11eqc010|h|Cortadora de pavimento con arranque, desplazamiento y regulación del disco de corte manuales.|5.006|020725|2|
+~C|%|%|Costes directos complementarios|0||%|
+~C|D02C0010a|m³|Excav. en zanjas, pozos cualquier terreno, medios mecánicos|14.3|020725|0|
+~T|D02C0010a|Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado.|
+~D|D02C0010a
+|B003\\0.1
+\QAA0020\\0.3
+\QAB0030\\0.1
+\|
+~C|QAA0020|h|Retroexcavadora 72 kW|30.956|020725|2|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~C|QAB0030|h|Camión basculante 15 t|33.141|020725|2|
+~T|QAB0030|Camión basculante 15 t|
+~C|D03F0040|m³|Horm.armado losas cimentac. HA-30/F/20/XC2, B500S.|228.86|170522|0|
+~T|D03F0040|Hormigón armado en losas de cimentación, HA-30/B/20/IIIa, armado 50 kg/m³ de acero B 500 S, incluso elaboración, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/EHE-08 y C.T.E. DB SE y DB SE-C.|
+~D|D03F0040
+|E01HCC0060\\1.02
+\A04A0020\\50
+\|
+~C|E01HCC0060|m³|Horm prep HA-30/F/20/XC2|115.06|020725|3|
+~T|E01HCC0060|Hormigón preparado HA-30/B/20/IIIa|
+~C|D03EB0040|m³|Horm.armado muros HA-30/F/20/XC2, B500S, encof. 2 caras.|411.7|020725|0|
+~T|D03EB0040|Hormigón armado en muros de contención, HA-30/B/20/IIIa, armado con 50 kg/m³ de acero B 500 S, incluso elaboración, encofrado a dos caras (cuantía = 7 m²/m³), desencofrado, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/EHE-08 y C.T.E. DB SE y DB SE-C.|
+~D|D03EB0040
+|B001\\0.5
+\B003\\0.5
+\E01HCC0060\\1.02
+\A04A0020\\50
+\A05AB0020\\7
+\QBA0010\\0.5
+\E01E0010\\0.105
+\E13DA0130\\26
+\|
+~C|A05AB0020|m²|Encofrado y desencof. en muros a una cara y 3.5 m. alt.|19.56|020725|0|
+~T|A05AB0020|Encofrado y desencofrado en muros a una cara y 3.5 m. alt.(8 puestas) i/desencofrante.|
+~D|A05AB0020
+|B001\\0.52
+\B003\\0.52
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\E01DB0120\\0.02
+\|
+~C|E01IB0010|m³|Madera pino gallego en tablas|279.827|020725|3|
+~T|E01IB0010|Madera pino gallego en tablas|
+~C|E01IA0110|m³|Madera pino gallego|311.514|020725|3|
+~T|E01IA0110|Madera pino gallego|
+~C|E01MA0020|kg|Clavos 2"|0.841|020725|3|
+~T|E01MA0020|Clavos 2"|
+~C|E01DB0120|l|Desencofrante concentrado, D 120, Würth|8.28|020725|3|
+~T|E01DB0120|Desencofrante concentrado a base de aceites sintéticos y emulsionantes especiales para diluir con agua, consumo 80-120 m²/l, D 120, Würth|
+~C|QBA0010|h|Vibrador eléctrico|10.012|020725|2|
+~T|QBA0010|Vibrador eléctrico|
+~C|E13DA0130|ud|Separ plást arm vert r 50 mm D acero 12-20|0.89|020725|3|
+~T|E13DA0130|Separador plástico arm. vertical, r 50 mm, D acero 12-20|
+~C|D05CA0040|m³|Horm. arm losas HA-30/F/20/XC2 100kg/m³ B500S.|488.84|020725|0|
+~T|D05CA0040|Hormigón armado en losas, HA-30/B/20/IIIa, armado con 100 kg/m³ de acero B 500 S, incluso elaboración, colocación de las armaduras, separadores, encofrado, vertido, desencofrado, vibrado y curado, s/EHE-08 y C.T.E. DB SE.|
+~D|D05CA0040
+|B001\\0.501
+\B003\\0.501
+\E01HCC0060\\1.02
+\A04A0020\\100
+\A05AF0010\\5
+\QBA0010\\0.5
+\E01E0010\\0.075
+\E13DA0150\\7
+\|
+~C|A05AF0010|m²|Encofrado y desencof. de madera en losas.|25.02|020725|0|
+~T|A05AF0010|Encofrado y desencof. de madera en losas. (8 puestas).|
+~D|A05AF0010
+|B001\\0.64
+\B003\\0.64
+\E31AB0050\\4
+\E01IB0010\\0.003
+\E01IA0110\\0.002
+\E01MA0020\\0.02
+\|
+~C|E31AB0050|ud|Puntal metál 3 m (50 puestas)|0.28|020725|3|
+~T|E31AB0050|Puntal metálico 3 m (50 puestas).|
+~C|E13DA0150|ud|Separ hormigón r 40-50 mm uso universal|0.091|020725|3|
+~T|E13DA0150|Separador de hormigón, r 40-50 mm, de uso universal.|
+~C|D29DBC0050|ud|Trampillon Triangular 1650x870 Registro reforzado (tapa y cerco) fundición dúctil D400|1539.75|020725|0|
+~T|D29DBC0050|ampillon Triangular 1650x870 Registro reforzado (tapa y cerco) fundición dúctil D400|
+~D|D29DBC0050
+|E28BC0030\\1
+\A03A0030\\0.05
+\B001\\1.001
+\B003\\0.901
+\|
+~C|E28BC0030|ud|Reg calzad D400 D 600mm tapa/marco articul fund dúctil EJ-Norinco Brio SR|1501.756|020725|3|
+~T|E28BC0030|Registro calzadas D 600 mm, tapa y marco, articul.,fundición dúctil, D400, UNE-EN 124, EJ-Norinco Brio SR|
+~C|A03A0030|m³|Hormigón en masa de fck= 20 N/mm²|92.308|020725|0|
+~T|A03A0030|Hormigón en masa de fck= 20 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~C|D02D0010baux|m³|Relleno medios mecánicos productos de excavación|3.21|020725|0|
+~T|D02D0010baux|Relleno realizado con medios mecánicos, con productos seleccionados procedentes del desmonte y excavación, compactado por capas de 30 cm, al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0010baux
+|B003\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 96 kW|38.258|020725|2|
+~T|QAA0070|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~C|QAA0160|h|Compactador de suelo 62 kW|36.726|020725|2|
+~T|QAA0160|Compactador de suelo 62 kW, peso en orden de trabajo 6990 kg|
+~C|QAF0010|h|Camión caja fija con cisterna/agua de 10 t|42.382|020725|2|
+~T|QAF0010|Camión de caja fija con cisterna para agua con carga máxima autorizada de 10 t|
+~C|DAD0025|Ud|Dado de Hormigón para anclaje de tubería de hasta 150mm|65.38|020725|0|
+~T|DAD0025|Dado de Hormigón para anclaje de tubería de hasta 150mm, de dimensiones de hasta (50x50x50)|
+~D|DAD0025
+|B001\\0.501
+\B003\\0.501
+\E01HCC0060\\0.125
+\A04A0020\\15
+\|
+~C|E040521|ml|Imbornal con rejilla modelo Barcino de 500 mm de ancho|1125.78|020725|0|
+~T|E040521|Imbornal con rejilla articulada rectangular amovible marca EJ modelo Barcino o similar, de dimensiones exteriores 1030x528 mm, conforme a la clase D-400 de la norma EN 124, con certificado AENOR de producto, con barrotes a 45º con un marco rectangular monobloque de 100 mm de altura, rejas reversibles 90º sobre plano horizontal para poder colocarse a cada lado de la calzada, asiente en V con blocaje, estabilidad, ausencia de ruido y registrable para su mantenimiento, incluso kit de 4 anclajes con su tornillería, con pintura hidrosoluble negra, no tóxica, no inflamable y no contaminante según BS 2416, incluso excavación, estructura de hormigón HM-25, colocación de reja y conexión de salida, terminado|
+~D|E040521
+|D14122\\1
+\B001\\1.502
+\B003\\1.502
+\E02004\\4.25
+\E02036\\2.57
+\E030272\\0.448
+\E040391\\0.648
+\%1\\0.05
+\|
+~C|D14122|Ud|REJILLA ARTIC. RECT. AMOVIBLE/REVERS. EJ/NORINCO "BARCINO" 1030 x 528 CL D400 CON KIT DE 7 ANCLAJES DE SUJECIÓN EXTRA|690.36|020725|3|
+~T|D14122|Rejilla articulada BARCINO de EJ antiguo NORINCO y/o equivalente de fundición GE 500-7 según ISO 1083/EN 1563, en Clase D400 según norma EN-124:2015, con certificación AENOR, apertura libre 910x408 mm, dimensión exterior 1030x528 mm, altura 102 mm. Peso del conjunto 116,8 kg (peso rejilla 39,2 kg). Conjunto compuesto por 2 rejillas articuladas extraíbles de 500x500 mm con barrotes inclinados a 45º. Se pueden girar 90º en su marco sobre un plano horizontal, con tal de que se puedan colocar por cada lado de la calzada en función de la dirección del agua. Apertura hasta 105º. Aseguramiento rejilla/marco a través de asiento en V con encaje, anti-ruido y anti-desplazamiento. Superficie tragante 2012 cm². Marco monobloque moldeado diseñado para permitir modularidad en forma de L, canaleta o instalada pegada a la acera. Instalación juntamente con Kit de 7 anclaje (KIT SCLT BARCINO), incluso corte de pletina y soldadura a la armadura. Revestimiento de pintura hidrosoluble negra, no tóxica, no inflamable y no contaminante.|
+~C|E02004|m3|Excavación en zanja por medios mecánicos en todo tipo de terreno|11.38|020725|0|
+~T|E02004|Excavación en zanja por medios mecánicos en todo tipo de terreno, incluso transporte de los productos extraídos a lugar de empleo o vertedero.|
+~D|E02004
+|C024\\0.1
+\C005\\0.1
+\B003\\0.05
+\%1\\0.05
+\|
+~C|E030272|m3|Hormigón HM-25/F/20 en soleras|158.43|020725|0|
+~T|E030272|Hormigón HM-25/F/20 en soleras, puesta en obra y curado.|
+~D|E030272
+|D01021\\1
+\B001\\0.3
+\B003\\0.901
+\%1\\0.05
+\|
+~C|D01021|m3|Hormigón fck 25 MPa /F/20, de central|130.152|020725|3|
+~T|D01021|Hormigón en masa de resistencia característica 25 MPa, de consistencia fluida y de 20mm de tamaño máximo del árido.|
+~C|E040391|m3|Hormigón HM-25/F/20 con encofrado, puesta en obra, en arquetas|299.97|020725|0|
+~T|E040391|Hormigón HM-25/F/25 con encofrado,puesta en obra,vibración y curado, en arquetas.|
+~D|E040391
+|D01021\\1
+\A018\\8
+\C023\\0.1
+\B001\\0.501
+\B003\\1.502
+\%1\\0.05
+\|
+~C|A018|m2|Encofrado de madera en zapatas 8 puestas|14.99|020725|0|
+~D|A018
+|D04003\\0.003
+\D04004\\0.001
+\D02007\\0.02
+\B003\\0.4
+\B001\\0.4
+\|
+~C|D04003|m3|Madera pino gallego en tablas|223.892|020725|3|
+~C|D04004|m3|Madera pino gallego en vigas|281.94|020725|3|
+~C|D02007|kg|Clavos de 2"|1.292|020725|3|
+~C|C023|h|Vibrador de aguja 30 a 60 mm.|10.352|020725|2|
+~T|C023|Vibrador de aguja 30 a 60 mm. Accesorios, mantenimiento y peón.|
+~C|E05450|Ud|Acometida a red terciaria abast. con tub. PE AD, DN-25 mm, 25 atm.|74.55|020725|0|
+~T|E05450|Acometida a la red terciaria municipal de agua potable, con tubería de polietileno PE-100, de 25 mm (1") de diámetro y 25 atm. de presión, con collarín de toma y piezas especiales de latón, totalmente terminada y probada|
+~D|E05450
+|D130172\\1
+\D1365\\1
+\D1366\\1
+\B001\\0.504
+\FONTD\\1.008
+\FONTAUX\\1.008
+\%1\\0.05
+\|
+~C|D130172|ml|Tubería Polietileno 25 Atm. PE-100 DN 25 mm.|2.369|020725|3|
+~T|D130172|Tubería Polietileno 25 Atm. PE-100 DN 25 mm.|
+~C|D1365|Ud|Collarín de toma de latón 50x1", Itap|18.287|020725|3|
+~T|D1365|Collarín de toma de latón 50x1", UNE EN 1254, Itap|
+~C|D1366|Ud|Codo de latón 25 mm, Itap|4.97|020725|3|
+~T|D1366|Codo de latón 25 mm (3/4"), UNE EN 1254, Itap|
+~C|GUI016|ud|Arqueta de registro de 12x12, en aceras y peatonales|57.13|020725|0|
+~T|GUI016|Arqueta de registro de 12x12 cm, en aceras y peatonales, tapa ciega, incluso tapa y cerco de fundición, terminada.|
+~D|GUI016
+|E02005\\0.15
+\E04004\\0.05
+\MAT038\\0.2
+\MAT001\\1
+\%3\\0.05
+\D13005\\1
+\B001\\0.605
+\B003\\0.605
+\%1\\0.05
+\|
+~C|E04004|m3|Relleno de picón, tamaño max. 2 cm.|17.2|020725|0|
+~T|E04004|Relleno de picón, tamaño max. 2 cm, incluso extensión y compactación.|
+~D|E04004
+|D01007\\1
+\D02001\\0.25
+\C003\\0.15
+\B003\\0.403
+\%1\\0.05
+\|
+~C|MAT038|ml|Tubería de PVC 110|10.379|020725|3|
+~T|MAT038|Tubería de PVC 110|
+~C|MAT001|Ud|Tapa ciega, colocada|8.305|020725|3|
+~T|MAT001|Tapa ciega, colocada|
+~C|%3|%|Pequeño material|0||%|
+~T|%3|Pequeño material|
+~C|D13005|ud|Boca de llave en Acera Modelo CANARIAS dimensiones exteriores 120x120mm articulada antirrobo marcado "AGUA"|14.668|020725|3|
+~T|D13005|Boca de llave de fundición dúctil para instalación en aceras modelo CANARIAS o similar, no sometida -al igual que el resto de bocas de llave- a la Norma Europea de Producto EN 124, marco y tapa cuadrados, paso libre 100x80mm, exterior de marco 120x120mm, exterior tapa 100x83mm, altura marco 27mm, asiento de sellado sencillo resistente a las solicitaciones propias de una acera, tapa abisagrada / articulada en el marco como sistema antirrobo y antiaspiración de la tapa ante el paso de máquinas de limpieza después de la instalación, tras la última capa de mortero, marcado antideslizante en alto relieve con el servicio "AGUA", muesca para apertura ergonómica mediante barra.|
+~C|VRP80|Ud|Suministro e instalación de VRP80mm modelo "HYDROSTAB K1/11 - con Control Horario" o similar|4048.6|020725|0|
+~T|VRP80|Suministro e instalación de VRP80mm modelo "HYDROSTAB K1/11 - con Control Horario" o similar, consistente en:
+- VRP 80mm
+- 2 Válvulas de compuerta de compuerta de cierre elástico Dn80mm
+- Filtro "Tipo Cla-val modelo Aqua 90-501 de paso recto" o similar Dn80mm
+- Carrete Brida - Brida Dn80mm
+- Collarín de banda universal multidiámetro con salida rosca hembra 2"
+
+Totalmente instalado, probado y funcionando.|
+~D|VRP80
+|FDBENCHUF200\\2
+\FDCONO200-100\\2
+\FDVALD80\\2
+\FDFILTROCLA80\\1
+\VRP80XG\\1
+\FDCARR80\\1
+\FDTE80\\1
+\HGVENT2H\\1
+\B002\\2.843
+\FONTD\\4.006
+\FONTAUX\\4.006
+\FONTD_NOCT\\6.008
+\FONTAUX_NOCT\\6.008
+\%0.03\\0.03
+\|
+~C|FDBENCHUF200|Ud|Brida Enchufe FD DN200,Fertor o equivalente|156.183|020725|3|
+~T|FDBENCHUF200|Brida Enchufe FD DN200|
+~C|FDCONO200-100|Ud||109.128|020725|3|
+~T|FDCONO200-100|Cono de reducción en FD de 200mm a 100mm - Brida - Brida|
+~C|FDVALD80|ud||140.01|020725|3|
+~T|FDVALD80|Válvula de compuerta de cierre elástico DN80 B-B|
+~C|FDFILTROCLA80|Ud||206.241|020725|3|
+~T|FDFILTROCLA80|Filtro "Tipo Cla-val modelo AQUA 90-501 de paso recto" o similar, Brida Brida, DN80|
+~C|VRP80XG|Ud|Válvula reductora de presión "HYDROSTAB K1/11 - con Control Horario" o similar de 80mm|2152.516|020725|3|
+~T|VRP80XG|Válvula reductora de presión "Hydrobloc XG" o similar de 80mm|
+~C|FDCARR80|Ud|Carrete Fundición BB DN80 L=150|45.053|020725|3|
+~T|FDCARR80|Carrete Fundición BB DN80 L=150|
+~C|FDTE80|Ud||90.105|020725|3|
+~T|FDTE80|Te 3 bocas iguales FD DN80 B-B-B|
+~C|HGVENT2H|Ud|Ventosa de 2" pulgadas en HG, rosca macho|143.261|020725|3|
+~T|HGVENT2H|Ventosa de 2" pulgadas en HG, rosca macho|
+~C|B002|Hr|Encargado de Obra|20|101218|1|
+~T|B002|Encargado de Obra|
+~C|FONTD_NOCT|Hr|Oficial de Fontanero (horario nocturno)|24.1|060722|1|
+~T|FONTD_NOCT|Oficial de Fontanero (horario nocturno)|
+~C|FONTAUX_NOCT|Hr|Auxiliar de Fontanero (horario nocturno)|22.8|060722|1|
+~T|FONTAUX_NOCT|Auxiliar de Fontanero (horario nocturno)|
+~C|PCR50|Ud|Suministro e instalación de PCR (Punto de Control de Red) - "Sensus Plus DN50mm" o similar-|1345.44|020725|0|
+~T|PCR50|Suministro e instalación de PCR (Punto de Control de Red), consistente en:
+
+- Válvula de compuerta Dn50mm
+- Contador tipo "Sensus MeiStream Plus", bridado Dn50mm
+- Filtro "Tipo Cla-val modelo Aqua 90-501 de paso recto" o similar Dn50mm
+- Carrete Fundición BB DN50 L=250|
+~D|PCR50
+|FDBENCHUF100\\2
+\FDCONO1001\\2
+\FDVALD50\\2
+\FDFILTROCLA50\\1
+\FDWOLTMANN50\\1
+\FDCARR50\\1
+\FDCARR502\\1
+\%0.03\\0.03
+\B002\\3.046
+\FONTD\\6.055
+\FONTAUX\\6.057
+\|
+~C|FDBENCHUF100|Ud|Brida Enchufe FD DN100, Fertor o equivalente|71.098|020725|3|
+~T|FDBENCHUF100|Brida Enchufe FD DN100|
+~C|FDCONO1001|Ud||50.068|020725|3|
+~T|FDCONO1001|Cono de reducción en FD de 100mm a 50mm - Brida - Brida|
+~C|FDVALD50|ud|Válvula de compuerta de cierre elástico DN50 B-B|105.145|020725|3|
+~T|FDVALD50|Válvula de compuerta de cierre elástico DN50 B-B|
+~C|FDFILTROCLA50|Ud||120.165|020725|3|
+~T|FDFILTROCLA50|Filtro "Tipo Cla-val modelo AQUA 90-501 de paso recto" o similar, Brida Brida, DN50|
+~C|FDWOLTMANN50|Ud||360.497|020725|3|
+~T|FDWOLTMANN50|Contador Mecánico Tipo Woltmann "Sensus Plus DN50mm" o similar|
+~C|FDCARR50|Ud|Carrete Fundición BB DN50 L=150|51.071|020725|3|
+~T|FDCARR50|Carrete Fundición BB DN50 L=150|
+~C|FDCARR502|Ud|Carrete Fundición BB DN50 L=250|51.071|020725|3|
+~T|FDCARR502|Carrete Fundición BB DN50 L=250|
+~C|ARQTIP|Ud|Arqueta Tipo 1 (Sobrepuesta)|637.32|231218|0|
+~T|ARQTIP|Arqueta Tipo 1, ejecutada en fábrica de de bloque hueco sencillo de 20cm de espesor, de dimensiones interiores 1.70m x 0.80 m formado por:
+
+- Preparación/regularización de superficie hasta 25cm de espesor con medios manuales.
+- Solera arm. c/malla 15x30x0,5, 10cm horm. HM-20/B/20/Ide espesor para regularización y apoyo defábrica de bloque.
+- Fábrica de bloque hueco sencillo de 20cm de espesor (4 caras)
+- Acabado con enfoscado interior y exterior con mortero blanco.
+- Pasatubos para canalizaciones y drenajes
+
+Totalmente terminada y rematada.|
+~D|ARQTIP
+|D03A0070\\2.55
+\D07AA0020\\7
+\D07L0040\\14
+\E28CA0110\\2
+\%0.03\\0.03
+\|
+~C|D03A0070|m²||22.16|020725|0|
+~T|D03A0070|Solera ligera de hormigón en masa HM-20/B/20/I, de 10 cm de espesor, armada con malla electrosoldada # 15x30 cm D 5mm, incluso vertido, extendido, curado y formación de juntas de dilatación. S/NTE-RSS.|
+~D|D03A0070
+|B001\\0.2
+\B003\\0.27
+\E01CC0020\\0.3
+\E01HCA0010\\0.11
+\E01AB0020\\1.05
+\E01E0010\\0.015
+\%0.03\\0.03
+\|
+~C|E01CC0020|m³|Piedra en rama tamaño maximo 30 cm|14.207|020725|3|
+~T|E01CC0020|Piedra en rama tamaño maximo 30 cm|
+~C|E01HCA0010|m³|Horm prep HM-20/B/20/I|69.381|020725|3|
+~T|E01HCA0010|Hormigón preparado HM-20/B/20/I|
+~C|E01AB0020|m²|Malla electros. cuadrícula 15x30 cm, ø 5-5 mm|1.312|020725|3|
+~T|E01AB0020|Malla electrosoldada ME 15x30 ø 5-5 B 500 T 6x2,20, UNE 36092|
+~C|D07AA0020|m²|Fábrica bl.hueco sencillo 20x25x50 cm|28.09|020725|0|
+~T|D07AA0020|Fábrica de bloques huecos de hormigón vibrado de 20 cm de espesor (20x25x50), con marcado CE, categoría I según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso, aplomado, nivelado, replanteo humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo con armaduras de acero B 400 S en esquinas y cruces.|
+~D|D07AA0020
+|B001\\0.4
+\B003\\0.4
+\E10AB0020\\8.4
+\A02A0120\\0.02
+\E10CB0010\\0.5
+\A04A0010\\0.15
+\E31CD0030\\0.001
+\%0.03\\0.03
+\|
+~C|E10AB0020|ud|Bloque de hormigón de áridos de picón 20x25x50 cm, CE cat. I|1.111|020725|3|
+~T|E10AB0020|Bloque de hormigón de áridos de picón 20x25x50 cm, con marcado CE, categoría I s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|A04A0010|kg|Acero corrugado B 400 S, elaborado y colocado.|1.5|020725|0|
+~T|A04A0010|Acero corrugado B 400 S, elaborado y colocado, con parte proporcional de despuntes.|
+~D|A04A0010
+|B001\\0.02
+\B003\\0.02
+\E01AA0010\\1.05
+\E09A0010\\0.02
+\|
+~C|E01AA0010|kg|Acero corrugado B 400 S (precio medio)|0.731|020725|3|
+~T|E01AA0010|Acero corrugado B 400 S, UNE 36068 (precio medio)|
+~C|D07L0040|m²|Enfosc maestread fratasado vert exter.acabd marmolina.|25.88|020725|0|
+~T|D07L0040|Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y polvo de mármol (marmolina), incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte.|
+~D|D07L0040
+|B001\\0.62
+\B003\\0.62
+\A02A0030\\0.015
+\A02D0040\\0.005
+\E37KB0010\\0.2
+\E01E0010\\0.005
+\%0.03\\0.03
+\|
+~C|A02D0040|m³|Mortero bastardo 1:2:10 cemento, cal y marmolina|222.17|020725|0|
+~T|A02D0040|Mortero bastardo 1:2:10 de cemento, cal y polvo de mármol (marmolina), M 1, confeccionado con hormigonera, s/RC-08.|
+~D|A02D0040
+|B003\\2.403
+\E01BA0040\\0.195
+\E01CF0050\\1.11
+\E01BB0010\\207
+\E01E0010\\0.167
+\QAD0010\\0.8
+\|
+~C|E01CF0050|t|Polvo mármol blanco 0-0,9 mm marmolina granel.|90.105|020725|3|
+~T|E01CF0050|Polvo de mármol blanco 0-0,9 mm (marmolina) a granel|
+~C|E37KB0010|m²|Malla fibra vidrio impregnada PVC, 10x10 mm, MALLA MORTERO|3.264|020725|3|
+~T|E37KB0010|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general, Malla Mortero de Parex|
+~C|E28CA0110|m|Tub. PVC-U aguas residuales D 40 mm serie B Adequa|1.652|020725|3|
+~T|E28CA0110|Tub. PVC-U aguas residuales DN(exterior) 40 mm, e=3,0 mm, UNE EN 1329-1, serie B, Adequa de Uralita|
+~C|ARQtapa|ud|Tapa para arqueta realizada con marco de acero galvanizado perfil en L 30x3mm + Tapa formada por plancha de acero galvanizado de 2mm de espesor plegada a 4 aguas y con reborde, según detalle adjunto en planos, de dimensiones 1700x800mm, incluso orejas para anclaje a fabrica de bloque, soporte para candados, candados y dos manos de pintura color azul, corte, montaje, pequeño material.|350.74|291218|0|
+~T|ARQtapa|Tapa para arqueta realizada con marco de acero galvanizado perfil en L 30x3mm + Tapa formada por plancha de acero galvanizado de 2mm  de espesor plegada a 4 aguas y con reborde, según detalle adjunto en planos, de dimensiones 1700x800mm, incluso orejas  para anclaje a fabrica de bloque, recibido y colocación, soporte para candados, candados, imprimación antioxidante y dos manos de pintura color azul, corte, montaje, pequeño material.|
+~D|ARQtapa
+|B006\\4
+\B005\\4
+\B001\\1
+\B003\\1
+\E09CA0070\\1.5
+\E09EA0030\\5
+\E35LAD0160\\2
+\E09F0020\\51
+\A02A0010\\0.015
+\D28CB0010\\5
+\%0.03\\0.03
+\|
+~C|B006|h|Oficial cerrajero|21||1|
+~T|B006|Oficial cerrajero|
+~C|B005|h|Ayudante cerrajero|19.5||1|
+~T|B005|Ayudante cerrajero|
+~C|E09CA0070|m²|Chapa acero galvaniz 2 mm|16.77|020725|3|
+~T|E09CA0070|Chapa acero galvaniz. 2 mm|
+~C|E09EA0030|m|Perfil laminado "L" 35x15 mm galvaniz.|2.543|020725|3|
+~T|E09EA0030|Perfil laminado "L" 35x15 mm, galvanizado|
+~C|E35LAD0160|l|Imprim fosfocromatante, Palverol Metal Primer|16.399|020725|3|
+~T|E35LAD0160|Imprimación fosfocromatante, para superficies férricas y no férricas, gris, acabado semi-mate, rendimiento 14-16 m²/l, Palverol Metal Primer, de Palcanarias|
+~C|E09F0020|ud|p.p. pequeño material (electrodos, discos)|0.1|020725|3|
+~T|E09F0020|p.p. pequeño material (electrodos, discos ..)|
+~C|A02A0010|m³|Mortero 1:3 de cemento CEM IV/B (P) 32,5 N|114.24|020725|0|
+~T|A02A0010|Mortero 1:3 de cemento CEM IV/B (P) 32,5 N y arena, M 15, confeccionado con hormigonera, s/RC-08.|
+~D|A02A0010
+|B003\\2.403
+\E01BA0030\\0.44
+\E01CA0020\\0.98
+\E01E0010\\0.26
+\QAD0010\\0.5
+\%0.03\\0.03
+\|
+~C|E01BA0030|t|Cemento puzolánico, CEM IV/B (P) 32,5 N, ensacado.|93.449|020725|3|
+~T|E01BA0030|Cemento puzolánico, CEM IV/B (P) 32,5 N, UNE-EN 197-1, tipo IV/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y resistencia inicial normal, ensacado, con marcado CE.|
+~C|D28CB0010|m²|Pintura al esmalte sintético brillante, Palverol de PALCANARIAS, s/superf. metálicas|13.2|020725|0|
+~T|D28CB0010|Pintura al esmalte sintético brillante sobre soporte metálico, Palverol de PALCANARIAS o equivalente, i/imprimación, lijado y empaste, acabado a 2 manos.|
+~D|D28CB0010
+|B001\\0.3
+\B003\\0.3
+\E35EA0110\\0.18
+\%0.03\\0.03
+\|
+~C|E35EA0110|l|Esmalte sintético int/ext brillante, Palverol Esmalte Sintético|12.845|020725|3|
+~T|E35EA0110|Esmalte sintético autonivelante para madera, yeso o metal, brillante, para interior y exteror, rendimiento 10-12 m²/l, Palverol Esmalte Sintético, de Palcanarias|
+~C|AZA003|Ud|Conexión con la red principal de abastecimiento de fundición existente|524.56|170918|0|
+~T|AZA003|Conexión con la red principal de abastecimiento de fundición existente, incluso corte de la tubería, piezas especiales y acoples. Totalmente probado y terminado.|
+~D|AZA003
+|D130703\\1
+\%2\\0.2
+\FONTD\\4
+\FONTAUX\\4
+\%1\\0.05
+\|
+~C|D130703|Ud|Junta desmontaje autoportante FDC ø100 mm, PN-16|296.32|101111|3|
+~T|D130703|Junta desmontaje autoportante FDC ø100 mm, PN-16|
+~C|E04022|ud|Parte fija de pozo de registro|732.83|020725|0|
+~T|E04022|Parte fija de pozo de registro D.N.1100 mm., consistente en solera, media caña en fondo de pozo, cono y tapa de fundición ductil D-600 mm. con asiento elástico y cierre de seguridad, según plano de detalle teminada.|
+~D|E04022
+|D13006\\1
+\E04005\\0.31
+\E0403911\\1.175
+\B001\\1.001
+\B003\\1.001
+\%1\\0.05
+\|
+~C|D13006|ud|Registro D400 REXESS Ø600|153.91|020725|3|
+~T|D13006|Registro D400 REXESS Ø600, tapa y marco.|
+~C|E04005|m3|Hormigón HM-10/P/20 en nivelación y soleras|89.08|020725|0|
+~T|E04005|Hormigón HM-10/P/20 en nivelación y soleras, puesta en obra y curado.|
+~D|E04005
+|A023\\1
+\B001\\0.3
+\B003\\0.901
+\%1\\0.05
+\|
+~C|A023|m3|Hormigón Fck 10 MPa/P/20|64.1|020725|0|
+~D|A023
+|D01001\\0.225
+\D01006\\0.6
+\D01010\\1.2
+\D02001\\0.2
+\C012\\0.5
+\B003\\0.367
+\|
+~C|D01001|tn|Cemento CEM-IV-A, 32,5 MPa, ensacado|111.126|020725|3|
+~T|D01001|Cemento CEM-IV-A, 32,5 MPa, ensacado|
+~C|D01006|m3|Arena lavada 0/5 mm|7.41|020725|3|
+~T|D01006|Arena lavada 0/5 mm.|
+~C|D01010|m3|Arido de machaqueo 20/40 mm|11.513|020725|3|
+~C|C012|h|Hormigonera móvil de 500 l.|28.772|020725|2|
+~T|C012|Hormigonera móvil de 500 l. Accesorios, mantenimientos y dos peones.|
+~C|E0403911|m3|Hormigón HM-25/P/20 en arquetas|409.65|020725|0|
+~T|E0403911|Hormigón Hormigón HM-25/P/20 con encofrado, puesta en obra, vibración y curado, en arquetas.|
+~D|E0403911
+|D01022\\1
+\A013\\16
+\C023\\0.2
+\B001\\0.501
+\B003\\1.502
+\%1\\0.05
+\|
+~C|D01022|m3|Hormigón fck 25 MPa /P/20, de central|96.212|020725|3|
+~T|D01022|Hormigón en masa de resistencia característica 25 MPa, de consistencia plástica y de 20mm de tamaño máximo del árido.|
+~C|A013|m2|Encofrado y desen. de madera en paramentos verticales|16.08|020725|0|
+~T|A013|Encofrado y desencofrado de madera en parametros verticales.|
+~D|A013
+|D04003\\0.003
+\D04004\\0.001
+\D02007\\0.02
+\C007\\0.15
+\B003\\0.3
+\B001\\0.3
+\|
+~C|C007|h|Camión grúa 1.500 kg.|30.626|020725|2|
+~T|C007|Camión grúa 1.500 kg. Accesorios, mantenimiento y conductor.|
+~C|E04023|ml|Parte variable de pozo de registro|444.22|020725|0|
+~T|E04023|Parte variable de pozo de registro D.N. 1100mm., consistente en hormigón, pates y remates, según plano de detalle terminada.|
+~D|E04023
+|E04039111\\1.06
+\E04024\\3.33
+\B001\\1.502
+\B003\\1.502
+\%1\\0.05
+\|
+~C|E04039111|m3|Hormigón HM-25/P/20 en pozos de registro|308.34|020725|0|
+~T|E04039111|Hormigón Hormigón HM-25/P/20 con encofrado,puesta en obra,vibración y curado, en pozos de registro|
+~D|E04039111
+|D01022\\1
+\A013\\10
+\C023\\0.2
+\B001\\0.501
+\B003\\1.502
+\%1\\0.05
+\|
+~C|E04024|ud|Pate de acero D.N. 20 mm.|13.1|020725|0|
+~T|E04024|Pate de acero D.N. 20 mm, incluso colocación y pintura.|
+~D|E04024
+|D03003\\2.466
+\B001\\0.3
+\B003\\0.3
+\%1\\0.05
+\|
+~C|D03003|kg|Acero en redondos de alta resistencia|0.8|020725|3|
+~T|D03003|Acero en redondos de alta resistencia.|
+~C|IFC010_C13x|Ud|Instalación de contador general de agua de DN 13 mm, colocado en hornacina existente y adaptado a la instalación existente.|84.63|310121|0|
+~T|IFC010_C13x|Preinstalación de contador general de agua DN 13 mm, colocado en hornacina existente y adaptando a al instalación existente con pequeño material.
+
+Incluso demás material auxiliar. Totalmente montada, conexionada y probada.
+
+Incluye: Replanteo. Colocación y fijación de accesorios y piezas especiales. Conexionado.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+Criterio de valoración económica: El precio no incluye el contador.|
+~D|IFC010_C13x
+|S220_13\\1
+\mt37www010\\1
+\FONTD\\0.02
+\FONTAUX\\0.79
+\%0.03\\0.05
+\|
+~C|S220_13|Ud|Contador HoneyWell S220P Dn13 (3/8")|65|240121|3|
+~T|S220_13|Contador Honeywell S220 Dn13 (1/2")|
+~C|mt37www010|Ud|Material auxiliar para instalaciones de fontanería.|1.4|240121|3|
+~C|IFC010_C20x|Ud|Instalación de contador general de agua de 3/4" DN 20 mm, colocado en hornacina existente y adaptado a la instalación existente.|87.59|310121|0|
+~T|IFC010_C20x|Preinstalación de contador general de agua 3/4" DN 20 mm, colocado en hornacina existente y adaptando a al instalación existente con pequeño material.
+
+Incluso demás material auxiliar. Totalmente montada, conexionada y probada.
+
+Incluye: Replanteo. Colocación y fijación de accesorios y piezas especiales. Conexionado.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+Criterio de valoración económica: El precio no incluye el contador.|
+~D|IFC010_C20x
+|S220_20\\1
+\mt37www010\\1
+\FONTD\\0.02
+\FONTAUX\\0.8
+\%0.03\\0.05
+\|
+~C|S220_20|Ud|Contador Honeywell S220P Dn20 (3/4")|67.65|240121|3|
+~T|S220_20|Contador Honeywell S220 Dn20 (3/4")|
+~C|LS42|Ud|Data logger tipo SOFREL LS42 o similar|2178.45|071218|0|
+~T|LS42|Data logger tipo SOFREL LS42 o similar para 4 entradas digitales y 2 analógicas. Incluye módem cuatribanda GSM/GPRS/EDGE. Totalmente instalada, conectada y configurada .|
+~D|LS42
+|LOGGABN0420000\\1
+\LOGGLB0420200\\1
+\LOGGT0020303\\1
+\REMT5300011\\1
+\REMT0013016\\1
+\LOGGANT001\\1
+\%0.03\\0.03
+\|
+~C|LOGGABN0420000|UD|Data Logger LS42 o similar|1700|071218|3|
+~T|LOGGABN0420000|Data Logger LS42 o similar con antena interna y pila estándar sin cable I/O|
+~C|LOGGLB0420200|UD|Gestión de dos entradas analógicas|150|071218|3|
+~T|LOGGLB0420200|Gestión de dos entradas analógicas 4-20 mA para el Data Logger LS42/LS-V|
+~C|LOGGT0020303|UD|Cable de entradas LS42/LT42|40|071218|3|
+~T|LOGGT0020303|Cable de entradas LS42/LT42|
+~C|REMT5300011|Ud|Protección alimentación Baja Tensión (230 V).|75|071218|3|
+~T|REMT5300011|Protección alimentación Baja Tensión (230 V). Incluye extensión de garantía de las estaciones remotas de la gama SOFREL S500 de 1 a 3 años|
+~C|REMT0013016|Ud|Batería de respaldo de 12 Vcc-12Ah plomo gelificado|40|071218|3|
+~T|REMT0013016|Batería de respaldo de 12 Vcc-12Ah plomo gelificado|
+~C|LOGGANT001|Ud|Antena externa|110|071218|3|
+~T|LOGGANT001|Antena externa|
+~C|03#||PAVIMENTOS|42270.73|120625|0|
+~D|03#
+|E07002\\4
+\E073\\866.25
+\E070293\\166.32
+\E074\\2259.075
+\E070271\\217.123
+\2.3\\52.5
+\|
+~C|E07002|m3|Base de zahorra artificial|20.4|020725|0|
+~T|E07002|Base de zahorra artificial, medida sobre perfil compactado, incluso extensión, compactación y refino.|
+~D|E07002
+|D02001\\0.2
+\D01003\\1
+\C006\\0.025
+\C008\\0.05
+\C014\\0.025
+\B003\\0.025
+\%1\\0.05
+\|
+~C|D01003|m3|Zahorra de machaqueo|16.019|020725|3|
+~T|D01003|Zahorra de machaqueo|
+~C|C006|h|Camión cisterna 10.000 l.|26.07|020725|2|
+~T|C006|Camión cisterna 10.000 l. Accesorios, mantenimiento y conductor.|
+~C|C008|h|Compactador vibratorio 8 t.|15.787|020725|2|
+~T|C008|Compactador vibratorio autopropulsado 8 t. Accesorios, mantenimiento y maquinista.|
+~C|C014|h|Motoniveladora.|54.083|020725|2|
+~T|C014|Motoniveladora. Accesorios, matenimiento y maquinista.|
+~C|E073|m2|Riego de imprimación realizado con emulsión C50BF4 IMP (ECI)|1.77|020725|0|
+~T|E073|Riego de imprimación realizado con emulsión bituminosa C50BF4 IMP (antigua ECI), (1,5 kg/m²), incluso aportación de arena, (3 Tn por Tn de riego), extendido.|
+~D|E073
+|D01004\\0.003
+\D01068\\1.5
+\C004\\0.003
+\B001\\0.01
+\B003\\0.01
+\%1\\0.05
+\|
+~C|D01004|m3|Arena machaqueo 0/5 mm|14.567|020725|3|
+~T|D01004|Arena machaqueo 0/5 mm.|
+~C|D01068|kg|Emulsión bituminosa catiónica C50BF4 IMP (ECI) a granel|0.781|020725|3|
+~T|D01068|Emulsión bituminosa catiónica C50BF4 IMP (antigua ECI), a granel, para riegos de imprimación, s/UNE-EN 13808.|
+~C|C004|h|Bituminador 6.700 l.s/cam.|42.291|020725|2|
+~T|C004|Bituminador 6.700 l.s/cam. Accesorios, mantenimiento y conductor.|
+~C|E070293|Tm|Mezcla bituminosa en caliente tipo AC22 base 50/70 G|91.26|020725|0|
+~T|E070293|Mezcla bituminosa en caliente tipo AC22 base 50/70 G, extendida y compactada|
+~D|E070293
+|D010311\\1
+\C011\\0.07
+\C008\\0.05
+\C005\\0.15
+\B003\\0.12
+\%1\\0.05
+\|
+~C|D010311|Tm|Mezcla bituminosa en caliente, tipo AC22 base 50/70 G|73.065|010825|3|
+~T|D010311|Mezcla bituminosa en caliente, tipo AC22 base 50/70 G|
+~C|C011|h|Extendedora de mezcla asfáltica|80.6|020725|2|
+~T|C011|Extendedora de mezcla asfáltica 64 cv. Accesorios, mantenimiento y personal.|
+~C|E074|m2|Riego de adherencia termoadherente realizado con emulsión C60B3 TER (ECR-1)|1|020725|0|
+~T|E074|Riego de adherencia termoadherente realizado con emulsión bituminosa C60B3 TER (antigua ECR-1), 0,6 kg/m², extendido.|
+~D|E074
+|D01069\\0.6
+\C004\\0.003
+\B001\\0.01
+\B003\\0.01
+\%1\\0.05
+\|
+~C|D01069|kg|Emulsión bituminosa termoadherente catiónica C60B3 TER (ECR-1) a granel|0.776|020725|3|
+~T|D01069|Emulsión bituminosa catiónica termoadherente C60B3 TER (antigua ECR-1), a granel, para riegos de adherencia s/UNE-EN 13808.|
+~C|E070271|Tm|Mezcla bituminosa en caliente tipo AC16 surf 50/70 D|93.5|020725|0|
+~T|E070271|Mezcla bituminosa en caliente tipo AC16 SURF 50/70 D, extendida y compactada|
+~D|E070271
+|D010291\\1
+\C011\\0.07
+\C008\\0.05
+\C005\\0.15
+\B003\\0.122
+\%1\\0.05
+\|
+~C|D010291|Tm|Mezcla bituminosa en caliente tipo AC16 SURF 50/70 D|75.167|010825|3|
+~T|D010291|Mezcla bituminosa en caliente tipo AC16 SURF 50/70 D|
+~C|2.3|m3|Suministro, extendido y compactación de SC 4 %|55.57|020725|0|
+~T|2.3|Suministro, extendido y compactación de suelo - cemento en capa de subbase, con un espesor menor de 30 cm (e<30cm), constituido por suelo seleccionado con CBR>20 y cemento portland tipo CEM I 32,5 R (dotación 4% en peso), compactado al 100% del P.M.|
+~D|2.3
+|PJP.ZAH001\\1
+\PJP.CEM001\\0.08
+\PJP.AGU001\\0.1
+\MJP.COM010\\0.2
+\C034\\0.3
+\B003\\0.351
+\B001\\0.401
+\%1\\0.03
+\|
+~C|PJP.ZAH001|m3|Zahorra artificial|16.118|020725|3|
+~C|PJP.CEM001|tn|Cemento I-32,5 a granel|105.853|020725|3|
+~C|PJP.AGU001|m3|Agua|0.515|020725|3|
+~C|MJP.COM010|h|Rodillo vibratorio autoprop. 8 a 10 tn|34.266|020725|2|
+~C|04#||SERVICIOS AFECTADOS - VARIOS|8048.68|120625|0|
+~D|04#
+|DRE010\\1
+\G09AA0060\\1
+\G09G0010\\1
+\G04D0010\\0.1
+\G04A0005\\1
+\G04F0010\\0.1
+\G05C0010\\0.1
+\E07026\\0.1
+\E07013\\1
+\MAT003\\1
+\E030271\\1
+\E070171\\1
+\E04022\\1
+\E04023\\1
+\|
+~C|DRE010|PAJ|Partida alzada a justificar para el mantenimiento y la reposición de servicios|6500|020725|0|
+~T|DRE010|Partida alzada a justificar para el mantenimiento y la reposición de servicios|
+~C|G09AA0060|m²|Fábrica bl.hueco doble cámara 20x25x50 cm|37.19|020725|0|
+~T|G09AA0060|Fábrica de bloques huecos con doble cámara de hormigón vibrado de 20 cm de espesor (20x25x50), con marcado CE, categoría I según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso replanteo, aplomado, nivelado, humedecido, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de armadura de refuerzo de acero B 500 SD.|
+~D|G09AA0060
+|B001\\0.502
+\B003\\0.502
+\L05B0080\\8.4
+\I010040\\0.02
+\L01AE0020\\0.5
+\I070020\\0.15
+\L17CD0010\\0.001
+\|
+~C|L05B0080|ud|Bloque de hormigón de áridos de picón 20x25x50 cm doble cámara, CE cat. I / II|1.552|020725|3|
+~T|L05B0080|Bloque de hormigón de áridos de picón 20x25x50 cm doble cámara, con marcado CE, categoría I / II s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|I010040|m³|Mortero industrial M 2,5|301.13|020725|0|
+~T|I010040|Mortero industrial seco M 2,5 (UNE-EN 998-2), confeccionado con hormigonera, s/RC-08.|
+~D|I010040
+|B003\\2.403
+\L01FC0010\\1700
+\L01E0010\\0.24
+\PB0010\\0.5
+\|
+~C|L01FC0010|kg|Mortero seco M 2,5 p/albañilería|0.151|020725|3|
+~T|L01FC0010|Mortero industrial seco M 2,5 (UNE-EN 998-2) p/albañilería, conductividad térmica 0,52-0,65 W/mK, reacción al fuego Clase A1, con marcado CE|
+~C|L01E0010|m³|Agua|2.112|020725|3|
+~T|L01E0010|Agua|
+~C|PB0010|h|Hormigonera portátil 250 l|6.037|020725|2|
+~T|PB0010|Hormigonera portátil 250 l|
+~C|L01AE0020|m|Fleje metálico perforado.|0.37|020725|3|
+~T|L01AE0020|Fleje metálico perforado.|
+~C|I070020|kg|Acero corrugado B 500 SD, elaborado y colocado.|2.18|020725|0|
+~T|I070020|Acero corrugado B 500 SD, elaborado y colocado, con parte proporcional de despuntes.|
+~D|I070020
+|B001\\0.02
+\B003\\0.02
+\L01AA0090\\1.05
+\L01AE0010\\0.02
+\|
+~C|L01AA0090|kg|Acero corrugado B 500 SD (precio medio)|1.372|020725|3|
+~T|L01AA0090|Acero corrugado B 500 SD, UNE 36068 (precio medio)|
+~C|L01AE0010|kg|Alambre de atar de 1,2 mm|2.102|020725|3|
+~T|L01AE0010|Alambre de atar de 1,2 mm|
+~C|L17CD0010|ud|Andamio para interiores verticales.|27.082|020725|3|
+~T|L17CD0010|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|G09G0010|m²|Enfosc maestread fratasado vert inter.acabd mort 1:5|23.29|020725|0|
+~T|G09G0010|Enfoscado maestreado fratasado en paramentos verticales interiores con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en juntas de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte.|
+~D|G09G0010
+|B001\\0.572
+\B003\\0.572
+\I010010\\0.015
+\I010050\\0.005
+\L15CB0020\\0.2
+\L17CD0010\\0.001
+\L01E0010\\0.005
+\|
+~C|I010010|m³|Mortero 1:5 de cemento|120.52|020725|0|
+~T|I010010|Mortero 1:5 de cemento y arena, M-7,5, confeccionado con hormigonera, s/RC-08
+.|
+~D|I010010
+|B003\\2.403
+\L01BA0020\\0.3
+\L01CA0010\\1.1
+\L01E0010\\0.25
+\PB0010\\0.5
+\|
+~C|L01BA0020|t|Cemento portland, CEM II/B-P 32,5 R, granel|154.43|020725|3|
+~T|L01BA0020|Cemento portland, CEM II/B-P 32,5 R, UNE-EN 197-1, tipo II/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|L01CA0010|m³|Arena seca|27.032|020725|3|
+~T|L01CA0010|Arena seca|
+~C|I010050|m³|Mortero bastardo 1:2:10, cemento, cal y arena fina|158.95|020725|0|
+~T|I010050|Mortero bastardo 1:2:10 de cemento, cal y arena fina, M 1, confeccionado con hormigonera, s/RC-08.|
+~D|I010050
+|B003\\2.403
+\L01BA0020\\0.195
+\L01CA0030\\0.75
+\L01BC0010\\207
+\L01E0010\\0.167
+\PB0010\\0.8
+\|
+~C|L01CA0030|m³|Arena fina de picón.|22.026|020725|3|
+~T|L01CA0030|Arena fina de picón.|
+~C|L01BC0010|kg|Cal hidratada|0.32|020725|3|
+~T|L01BC0010|Cal hidratada, con marcado CE s/UNE-EN 459-1.|
+~C|L15CB0020|m²|Malla fibra vidrio impregnada PVC, 10x10 mm|3.034|020725|3|
+~T|L15CB0020|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general|
+~C|G04D0010|m³|Horm.armado vigas riostras HA-25/B/20/XC2, 150 kg/m³ B500SD.|508.36|020725|0|
+~T|G04D0010|Hormigón armado en vigas riostras de cimentación, HA-25/B/20/XC2, armado con 150 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 6 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|G04D0010
+|B001\\0.3
+\B003\\0.3
+\L01GA0065\\1.02
+\I070020\\150
+\I060030\\3
+\PB0020\\0.4
+\L01E0010\\0.09
+\L02ADA0010\\16
+\|
+~C|L01GA0065|m³|Horm prep HA-25/B/20/XC2|108.116|020725|3|
+~T|L01GA0065|Hormigón preparado HA-25/B/20/XC2|
+~C|I060030|m²|Encofrado y desencofrado en vigas riostras.|18.68|020725|0|
+~T|I060030|Encofrado y desencofrado en vigas riostras (8 puestas)|
+~D|I060030
+|B001\\0.491
+\B003\\0.491
+\L01HA0010\\0.003
+\L01HC0010\\0.001
+\L01JA0020\\0.02
+\|
+~C|L01HA0010|m³|Madera pino gallego en tablas 25 mm|350.41|020725|3|
+~T|L01HA0010|Madera pino gallego en tablas 25 mm|
+~C|L01HC0010|m³|Madera pino gallego|375.439|020725|3|
+~T|L01HC0010|Madera pino gallego|
+~C|L01JA0020|kg|Clavos 2"|2.503|020725|3|
+~T|L01JA0020|Clavos 2"|
+~C|PB0020|h|Vibrador eléctrico|7.258|020725|2|
+~T|PB0020|Vibrador eléctrico|
+~C|L02ADA0010|ud|Separ. plást. arm. horiz. D=12-20 r 40 mm|0.09|020725|3|
+~T|L02ADA0010|Separador plástico arm. horizontal, D=12-20, recub. 40 mm|
+~C|G04A0005|m²|Hormigón masa limpieza fck 15 N/mm², e=10 cm|13.69|020725|0|
+~T|G04A0005|Hormigón en masa de limpieza y nivelación, con hormigón de fck=15 N/mm², de 10 cm de espesor medio, en base de cimentaciones, incluso elaboración, puesta en obra, curado y nivelación de la superficie. Según C.T.E. DB SE y DB SE-C.|
+~D|G04A0005
+|B003\\0.161
+\I020030\\0.1
+\L01E0010\\0.015
+\|
+~C|I020030|m³|Hormigón en masa de fck= 15 N/mm²|109.15|020725|0|
+~T|I020030|Hormigón en masa de fck= 15 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~D|I020030
+|B003\\2.002
+\L01BA0020\\0.27
+\L01CA0020\\0.62
+\L01CB0045\\1.25
+\L01E0010\\0.2
+\PB0010\\0.5
+\|
+~C|L01CA0020|t|Arena seca|18.021|020725|3|
+~T|L01CA0020|Arena seca|
+~C|L01CB0045|t|Arido machaqueo 4-16 mm|15.018|020725|3|
+~T|L01CB0045|Arido machaqueo 4-16 mm|
+~C|G04F0010|m³|Horm.armado losas cimentac. HA-25/B/20/XC2, B500SD.|232.27|020725|0|
+~T|G04F0010|Hormigón armado en losas de cimentación, H-25/B/20/XC2, armado con 50 kg/m³ de acero B 500 SD, incluso elaboración, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|G04F0010
+|B001\\0.3
+\B003\\0.3
+\L01GA0065\\1.02
+\I070020\\50
+\PB0020\\0.25
+\L01E0010\\0.02
+\L02ADA0010\\7
+\|
+~C|G05C0010|m³|Horm. arm losas HA-25/F/20/XC1, 100kg/m³ B500SD.|476.12|020725|0|
+~T|G05C0010|Hormigón armado en losas, HA-25/F/20/XC1, armado con 100 kg/m³ de acero B 500 SD, incluso elaboración, colocación de las armaduras, separadores, encofrado, vertido, vibrado, desencofrado y curado, s/Código Estructural y C.T.E. DB SE.|
+~D|G05C0010
+|B001\\0.3
+\B003\\0.3
+\L01GB0030\\1.02
+\I070020\\100
+\I060090\\5
+\PB0020\\0.5
+\L01E0010\\0.075
+\L02ADA0010\\7
+\|
+~C|L01GB0030|m³|Horm prep HA-25/F/20/XC1|113.613|020725|3|
+~T|L01GB0030|Hormigón preparado HA-25/F/20/XC1|
+~C|I060090|m²|Encofrado y desencof. de madera en losas.|25.46|020725|0|
+~T|I060090|Encofrado y desencof. de madera en losas. (8 puestas).|
+~D|I060090
+|B001\\0.642
+\B003\\0.642
+\L17A0010\\4
+\L01HA0010\\0.003
+\L01HC0010\\0.002
+\L01JA0020\\0.02
+\|
+~C|L17A0010|ud|Puntal metál 3 m (50 puestas)|0.28|020725|3|
+~T|L17A0010|Puntal metálico 3 m (50 puestas).|
+~C|E07026|m3|Cimiento y tacón de bordillo|117.18|020725|0|
+~T|E07026|Cimiento y tacón de bordillo con hormigón HM-15/P/20, incluso encofrado, desencofrado y vertido.|
+~D|E07026
+|D01019\\1
+\D04003\\0.03
+\B001\\0.301
+\B003\\0.301
+\%1\\0.05
+\|
+~C|D01019|m3|Hormigón fck 15 MPa /P/20, de central|94.34|020725|3|
+~T|D01019|Hormigón en masa de resistencia característica 15 MPa, de consistencia plástica y de 20mm de tamaño máximo del árido.|
+~C|E07013|ml|Bordillo 100 x 30 x 15-18 cm|25.73|020725|0|
+~T|E07013|Bordillo prefabricado de l00 x 30 x 15-18 cm, incluso p.p. de bordillos curvos y de bordillos rebajados para pasos de minusválidos, incluso mortero de asiento, colocación y rejuntado.|
+~D|E07013
+|D06002\\1
+\A022\\0.01
+\B001\\0.4
+\B003\\0.4
+\%1\\0.05
+\|
+~C|D06002|ud|Bordillo hormigón 100x30x15/18 cm|9.691|020725|3|
+~T|D06002|Bordillo hormigón 100x30x15/18 cm|
+~C|A022|m3|Mortero de 350 kg de cemento|80.46|020725|0|
+~D|A022
+|D01001\\0.35
+\D01006\\1
+\D02001\\0.2
+\B003\\1.563
+\B001\\0.409
+\|
+~C|MAT003|m2|Nivelación y compactación de capa de base existente en acera|2.85|020725|0|
+~T|MAT003|Nivelación y compactación de capa de base existente en acera, incluso extendido, nivelación, riego y compactación.|
+~D|MAT003
+|D02001\\0.2
+\D01015\\0.05
+\C003\\0.1
+\B003\\0.083
+\%1\\0.05
+\|
+~C|E030271|m3|Hormigón HM-20/P/20 en soleras|105.97|020725|0|
+~T|E030271|Hormigón HM-20/P/20 en soleras, puesta en obra y curado.|
+~D|E030271
+|A027\\1
+\B001\\0.303
+\B003\\0.908
+\%1\\0.05
+\|
+~C|A027|m3|Hormigón Fck 20 MPa/P/20|80.01|020725|0|
+~D|A027
+|D01001\\0.35
+\D01006\\0.65
+\D01009\\1.3
+\D02001\\0.2
+\C012\\0.5
+\B003\\0.352
+\|
+~C|D01009|m3|Arido de machaqueo 10/20 mm|12.097|020725|3|
+~C|E070171|m2|Acera de loseta hidráulica 30x30cm|29.51|020725|0|
+~T|E070171|Acera de loseta hidráulica de 30x30 cm, color a definir en obra, incluso mortero de asiento, colocación, p.p. de juntas de dilatación, p.p. de piezas especiales en paso de minusválidos y rejuntado con lechada de cemento, terminado.|
+~D|E070171
+|D100011\\1
+\A022\\0.02
+\B001\\0.205
+\B003\\0.206
+\%1\\0.05
+\|
+~C|D100011|m2|Loseta hidráulica 30x30|19.287|020725|3|
+~C|05#||SEÑALIZACIÓN|6907.95|120625|0|
+~D|05#
+|E08001\\1775.3
+\E08005\\39.9
+\N00500\\3
+\E10053\\100
+\URS010\\25
+\E10051\\10
+\E08013\\4
+\E08014\\2
+\|
+~C|E08001|ml|Banda de señalización de 10 cm, blanca o amarilla, reflectante|1.69|020725|0|
+~T|E08001|Banda de señalización de 10 cm de ancho, blanca o amarilla, reflectante, dos componentes, continua o discontinua, incluso premarcaje.|
+~D|E08001
+|D21004\\0.05
+\D21005\\0.01
+\C013\\0.025
+\B003\\0.025
+\%1\\0.05
+\|
+~C|D21004|kg|Pintura tráfico no reflexiva|12.515|020725|3|
+~T|D21004|Pintura tráfico no reflexiva|
+~C|D21005|kg|Esferitas de vidrio|2.613|020725|3|
+~T|D21005|Esferitas de vidrio|
+~C|C013|h|Máquina pintabandas de 7 cv.|20.694|020725|2|
+~T|C013|Máquina pintabandas de 7 cv. Accesorios, mentenimiento y personal.|
+~C|E08005|m2|Superficie pintada reflectante, de cualquier color|12.05|020725|0|
+~T|E08005|Superficie pintada reflectante en señalización horizontal, de cualquier color, incluso premarcaje.|
+~D|E08005
+|D21004\\0.5
+\D21005\\0.1
+\C013\\0.1
+\B003\\0.17
+\%1\\0.05
+\|
+~C|N00500|ud|Equipo de señalización para desvíos de tráfico|621.08|171298|0|
+~T|N00500|Equipo de señalización para realización de los desvíos de tráfico que incluye señalistas, señales verticales, elementos de balizamento, iluminación, colocación y retirada y demás elementos auxiliares, en horario nocturno y diurno.|
+~D|N00500
+|PJP.ILU326\\0.04
+\CAMIÓN CUADRI\\8
+\SEÑALES\\0.004
+\B001\\8
+\B003\\16
+\%1\\0.05
+\|
+~C|PJP.ILU326|ud|Luminaria de señalización autónoma Legrand tipo Arcor|154.956|140822|3|
+~C|CAMIÓN CUADRI|h|Camión de cuadrilla doble cabina con caja|13.97|140822|2|
+~C|SEÑALES|ud|Juego de señales y material de balizamiento|14284.035|140822|3|
+~C|E10053|Ud|Baliza fluorescente troncocónica|4.6|100302|0|
+~T|E10053|Baliza fluorescente troncocónica de 50cm de altura, amortizable en 5 usos, totalmente colocada.|
+~D|E10053
+|D21019\\0.2
+\B003\\0.05
+\%1\\0.01
+\|
+~C|D21019|Ud|Baliza troncocónica fluorescente 50cm altura|18.5|190109|3|
+~C|URS010|Ud|Baliza luminosa intermitente para señalización, de color ámbar, con lámpara Led, amortizable en 10 usos, alimentada por 2 pilas de 6 V 4R25|13.33|251118|0|
+~T|URS010|Baliza luminosa intermitente para señalización, de color ámbar, con lámpara Led, amortizable en 10 usos, alimentada por 2 pilas de 6 V 4R25, colocada.|
+~D|URS010
+|URS011\\1
+\B003\\0.05
+\%1\\0.01
+\|
+~C|URS011|Ud|Baliza luminosa intermitente para señalización, de color ámbar, con lámpara Led, amortizable en 10 usos, alimentada por 2 pilas de 6 V 4R25|12.35|251118|3|
+~T|URS011|Baliza luminosa intermitente para señalización, de color ámbar, con lámpara Led, amortizable en 10 usos, alimentada por 2 pilas de 6 V 4R25|
+~C|E10051|Ud|Señal de peligro, fondo amarillo, 90cm de lado|46.55|100302|0|
+~T|E10051|Señal de peligro con fondo amarillo, para señalización de obras, de 90 cm de lado, amortizable en 5 usos, incluso postes y tornillería, colocada|
+~D|E10051
+|D21016\\1
+\D21018\\0.2
+\E02005\\0.125
+\A024\\0.06
+\B003\\0.2
+\%1\\0.01
+\|
+~C|D21016|ud|Señal de tráfico para obra de peligro, fondo amarillo de 90 cm|29.99|190109|3|
+~T|D21016|Señal de tráfico para obra de peligro, fondo amarillo de 90 cm|
+~C|D21018|Ud|Poste galvanizado para señal|16.76|190109|3|
+~C|A024|m3|Hormigón Fck 15 MPa/P/20|66.59|060499|0|
+~D|A024
+|D01001\\0.25
+\D01006\\0.6
+\D01010\\1.2
+\D02001\\0.2
+\C012\\0.5
+\B003\\0.35
+\|
+~C|E08013|Ud|Panel direccional|47.73|051101|0|
+~T|E08013|Panel direccional amortizable en 5 usos|
+~D|E08013
+|D21009\\0.2
+\B003\\1.2
+\%1\\0.05
+\|
+~C|D21009|ud|Panel direccional|125.22|230120|3|
+~T|D21009|Panel direccional amortizable en 8 usos|
+~C|E08014|Ud|Panel informativo|56.99|051101|0|
+~T|E08014|Panel informativo para desvío de tráfico, amortizable en 5 usos|
+~D|E08014
+|D21010\\0.2
+\B003\\1.2
+\%1\\0.05
+\|
+~C|D21010|ud|Panel informativo|169.32|190109|3|
+~T|D21010|Panel informativo para desvío de tráfico|
+~C|06#||GESTIÓN DE RESIDUOS|4004.68|120625|0|
+~D|06#
+|GesRe\\1
+\|
+~C|GesRe|Ud|Partida alzada a justificar según el anejo nº8 de Gestión de Residuos|4004.682|020725|0|
+~T|GesRe|Partida alzada a justificar según el anejo nº7 de Gestión de Residuos|
+~C|07#||SEGURIDAD Y SALUD|6507.61|120625|0|
+~D|07#
+|SYSal\\1
+\|
+~C|SYSal|Ud|Partida a justificar según el anejo nº7 Seguridad y Salud|6507.607|020725|0|
+~T|SYSal|Partida a justificar según el anejo nº6 Seguridad y Salud|
+~M|01#\E01001|1\1\|1120|
+\Corte de pavimento en zona de actuación - zanja fuera de suelo urbano\2\560.000\\\|
+~M|01#\E01067|1\2\|6426|
+\Fresado entorno urbano\4\980.000\\1.050\
+\Fresado bajada playa\4\550.000\\1.050\|
+~M|01#\E01050|1\3\|866.25|
+\CONDUCCIÓN ø40MM - Entorno urbano\1.05\264.000\1.000\\
+\CONDUCCIÓN ø40MM - Fuera entorno urbano\1.05\561.000\1.000\\|
+~M|01#\E020042|1\4\|138.6|
+\CONDUCCIÓN ø40MM - Entorno urbano\1.05\264.000\0.200\0.800\
+\CONDUCCIÓN ø40MM - Fuera entorno urbano\1.05\561.000\0.200\0.800\
+\ARQUETAS\\\\\
+\\\\\\|
+~M|01#\E02005|1\5\|67.65|
+\CONDUCCIÓN ø40MM - Entorno urbano\1.05\264.000\0.200\0.200\
+\CONDUCCIÓN ø40MM - Fuera entorno urbano\1.05\561.000\0.200\0.200\
+\ACOMETIDAS\55\3.000\0.200\\|
+~M|02#\E02034|2\1\|25.988|
+\CONDUCCIÓN ø40MM - Entorno urbano\1.05\264.000\0.030\\
+\CONDUCCIÓN ø40MM - Fuera entorno urbano\1.05\561.000\0.030\\
+\\\\\\|
+~M|02#\E02035|2\2\|95.782|
+\CONDUCCIÓN ø40MM - Entorno urbano\1.05\264.000\0.100\\
+\CONDUCCIÓN ø40MM - Fuera entorno urbano\1.05\561.000\0.100\\
+\Deducción canlización\-1.05\825.000\0.018\\
+\ACOMETIDAS\55\3.000\0.150\\|
+~M|02#\IUA010|2\3\|1|
+\Canalización de FDCø100mm\1\\\\|
+~M|02#\E05010111|2\4\|866.25|
+\RAMAL PEAD ø40 \1.05\825.000\\\|
+~M|02#\E02036|2\5\|51.563|
+\CONDUCCIÓN ø40MM - Entorno urbano\1.05\264.000\0.050\\
+\CONDUCCIÓN ø40MM - Fuera entorno urbano\1.05\561.000\0.050\\
+\ACOMETIDAS\55\3.000\0.050\\|
+~M|02#\Ar60_400|2\6\|6|
+\Arquetas para conexionado de terciarias\6\\\\|
+~M|02#\ARQT1|2\7\|2|
+\Arqueta para VRP\2\\\\|
+~M|02#\E040521|2\8\|1|
+\\1\\\\|
+~M|02#\E05450|2\9\|55|
+\ACOMETIDAS AFECTADAS\1\55.000\\\|
+~M|02#\GUI016|2\10\|55|
+\ACOMETIDAS AFECTADAS\1\55.000\\\|
+~M|02#\PCR50|2\12\|1|
+\Para la Instalación en PCR:\\\\\
+\PCR 1\1\\\\
+\\\\\\|
+~M|02#\ARQTIP|2\13\|1|
+\\1\\\\|
+~M|03#\E07002|3\1\|4|
+\Sobreanchos\1\10.000\2.000\0.200\|
+~M|03#\E073|3\2\|866.25|
+\CONDUCCIÓN ø40MM - Entorno urbano\1.05\264.000\1.000\\
+\CONDUCCIÓN ø40MM - Fuera entorno urbano\1.05\561.000\1.000\\|
+~M|03#\E070293|3\3\|166.32|
+\Ámbito zanja (capa base)  PK 0.00 - PK 915\2.52\825.000\2.000\0.040\|
+~M|03#\E074|3\4\|2259.075|
+\Reposición  entorno urbano\1.05\980.000\\\
+\Reposición  bajada la playa	\1.05\550.000\\\
+\Adherencia reposición de zona zanja\1.05\\1.100\565.000\|
+~M|03#\E070271|3\5\|217.123|
+\Reposición  entorno urbano\1.05\980.000\2.400\0.040\
+\Adherencia reposición de zona zanja\1.05\624.000\2.400\0.040\
+\Bajada la playa\1.05\550.000\2.400\0.040\|
+~M|03#\2.3|3\6\|52.5|
+\Relleno para refuerzos de tramos\1.05\100.000\0.500\\|
+~M|04#\DRE010|4\1\|1|
+\\1\\\\|
+~M|04#\E07026|4\8\|0.1|
+\REPOSICIÓN DE BORDILLOS EN SECUNDARIAS\1\1.000\\0.100\|
+~M|05#\E08001|5\1\|1775.3|
+\Linea de borde\2.05\866.000\\\|
+~M|05#\E08005|5\2\|39.9|
+\PASO DE PEATÓN\\\\\
+\\1.05\8.000\4.000\\
+\LÍMITE VELOCIDAD\3.15\2.000\\\|
+~M|05#\E10053|5\4\|100|
+\DESVÍOS DE TRÁFICO\100\\\\|
+~M|05#\URS010|5\5\|25|
+\DESVÍOS DE TRÁFICO\25\\\\|
+~M|05#\E10051|5\6\|10|
+\\10\\\\|
+~M|05#\E08013|5\7\|4|
+\DESVÍOS DE TRÁFICO\4\\\\|
+~M|05#\E08014|5\8\|2|
+\DEWSVÍOS DE TRÁFICO\2\\\\|

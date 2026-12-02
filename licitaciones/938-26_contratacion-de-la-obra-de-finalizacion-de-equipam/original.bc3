@@ -1,0 +1,945 @@
+~V|RIB Spain|FIEBDC-3/2020\18092026|Presto 25.01||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\2\3\2\2\2\2\EUR\|3\17\6\0\21|3\2\\3\3\\2\2\2\2\2\2\2\2\EUR\|
+~X||ler\Código LER\\\\\ce\Coste energético\MJ\m\Masa del elemento\kg\INFORMACION_GENERADOR\Parámetros de configuración del generador de precios\\v\Volumen\m3\INFORMACION_SEGSALUD_GENERADOR\Seguridad y salud\\ler\Código ler de la lista europea de residuos\\eCO2\Emisión de CO2\kg\GWP-total_A\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A0\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A1\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A1-A3\Potencial de calentamiento global\kg CO2eq\GWP-total_A2\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A3\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A4\Potencial de calentamiento global total\kg CO2eq\GWP-total_A5\Potencial de calentamiento global total\kg CO2eq\GWP-total_B\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B1\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B2\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B3\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B4\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B5\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B6\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B7\Potencial de calentamiento global\kg CO2 eq.\GWP-total_C\Potencial de calentamiento global\kg CO2 eq.\GWP-total_C1\Potencial de calentamiento global total\kg CO2eq\GWP-total_C2\Potencial de calentamiento global total\kg CO2eq\GWP-total_C3\Potencial de calentamiento global total\kg CO2eq\GWP-total_C4\Potencial de calentamiento global total\kg CO2eq\GWP-total_D\Potencial de calentamiento global\kg CO2 eq.\|
+~C|%PM0050|%|Pequeño Material|0.5|270318|3|
+~A|%PM0050|MATERIAL\PEQUEÑO\|
+~X|%PM0050|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~C|%PM0100|%|Pequeño Material|1|270318|3|
+~A|%PM0100|MATERIAL\PEQUEÑO\|
+~X|%PM0100|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~C|%PM0200|%|Pequeño Material|2|270318|3|
+~A|%PM0200|MATERIAL\PEQUEÑO\|
+~X|%PM0200|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~C|%PM2000|%|Pequeño Material|20|270318|3|
+~A|%PM2000|MATERIAL\PEQUEÑO\|
+~X|%PM2000|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~C|01#||TRABAJOS PREVIOS|931.74|290722|0|
+~D|01#|U01AM060\1\121.5\01XFW00001SG\1\5.18\|
+~C|01XFW00001SG|m2|APERTURA HUECO EN FORJADO|78.08|290722|0|
+~D|01XFW00001SG|O01OA060\1\1.5\O01OA070\1\1.5\MC00100\1\0.5\MK01300\1\1.718\|
+~T|01XFW00001SG|Apertura de hueco con medios manuales y martillo compresor en forjado unidireccional con viguetas de hormigón, retirando bovedillas, mallazo y capa de compresión de hormigón sin afección de las viguetas, incluso corte y reparación de encuentros con elementos a mantener, recogida, limpieza y retirada de escombros a contenedor. Medida la superficie ejecutada.|
+~C|02#||ACONDICIONAMIENTO DEL TERRENO|5089.57|290722|0|
+~D|02#|E02CMA050\1\9.36\E02SI010SG\1\111.92\E02SI010SGZ\1\29.97\E04CN060m\1\694.52\E02CMA110\1\17.54\|
+~C|03#||CUBIERTA|93920.34|270318|0|
+~D|03#|E05ML020m2red\1\28.76\E09GSS080m\1\531.38\E09PC210m\1\153.55\E09CGB060m\1\141.98\E09AIB070m\1\62.4\E09PS121\1\10\E20WNL050\1\50\E20WJL020\1\19.5\|
+~C|04#||AISLAMIENTO, IMPERMEABILIZACIÓN, PROTECCIÓN|3822.5|270318|0|
+~D|04#|U02LZC060\1\153.5\IND030\1\20\E23DRR010\1\2\HPH010\1\8\|
+~C|05#||CERRAMIENTOS Y ALBAÑILERÍA|86478.53|270318|0|
+~D|05#|E06CBAT030\1\1137.65\E06CBAT010\1\52.12\E07LD130\1\31.72\E07WTSG1\1\7.23\E12PVP320m\1\41.75\E12PAH120\1\209\E08PNR180m2\1\1194.4\E10IJ600\1\29.41\|
+~C|06#||PAVIMENTOS Y REVESTIMIENTOS|29573.33|160420|0|
+~D|06#|U04VCH025m\1\593.46\E11HP010m\1\216.17\|
+~C|07#||CERRAJERÍA Y CARPINTERÍA|57214.77|270318|0|
+~D|07#|E15EE010m1\1\1\E15EE010m2\1\1\E15EE010m4\1\4\E15BC020\1\34.7\E14A41db\1\42\LCY015\1\5\E14A24sg2\1\5\E14A24sg3\1\5\E15AS030m3\1\4\E15AS030m4\1\1\|
+~C|08#||INSTALACIONES Y URBANIZACIÓN|21720.54|020116|0|
+~D|08#|08.01\1\1\08.02\1\1\08.03\1\1\08.04\1\1\08.05\1\1\|
+~C|08.01#||ACERADO, PAVIMENTACIÓN Y OBRA CIVIL|1220.17|270318|0|
+~D|08.01#|E02CMA050\1\34.02\E04ZAM010\1\2.7\E02SI010SG\1\33.6\|
+~C|08.02#||SANEAMIENTO|18799.98|020116|0|
+~D|08.02#|E03ZLR020\1\5\E03ALB010\1\1\E03ALS050\1\4\E03ALA030\1\4\E03ALR060\1\16\E03ALP020\1\4\E03OEP330\1\3\E03OEP320\1\49\E03OEP310\1\16\E03OEP300\1\74\E03OEP290\1\20\E03OCP020\1\22\E03OCP040\1\9.5\E20WBJ040\1\42\E02ZMA010\1\108.27\E02SZ080\1\26.66\E02PMA210\1\2.05\|
+~C|08.03#||SUMINISTRO DE AGUA|337.89|290722|0|
+~D|08.03#|U06TPA300\1\44\E02ZMA010\1\5.5\E02SZ080\1\2.75\|
+~C|08.04#||ELECTRICIDAD|671.53|290722|0|
+~D|08.04#|08EPP00010\1\11\U090002\1\70\E02ZMA010\1\4.38\E02SZ080\1\2.19\|
+~C|08.05#||TELECOMUNICACIONES|690.97|270318|0|
+~D|08.05#|ILA020\1\30\E02ZMA010\1\3.75\E02SZ080\1\1.88\|
+~C|08EPP00010|u|ARQUETA TOMA DE TIERRA 300X300 MM|38.9|290722|0|
+~D|08EPP00010|O01OA140\1\0.01\O01OA050\1\0.223\O01OB200\1\0.223\IE11301\1\1\IE11300\1\1\IE03800\1\0.25\WW00300\1\3\|
+~T|08EPP00010|Toma de tierra compuesta por pica de acero cobreado de 2 m de longitud, hincada en el terreno, conectada a puente para comprobación, dentro de una arqueta de registro de polipropileno de 30x30 cm. Incluso grapa abarcón para la conexión del electrodo con la línea de enlace y aditivos para disminuir la resistividad del terreno. Incluso conexión del electrodo con la línea de enlace, conexión a la red de tierra. Montaje, conexionado y comprobación de su correcto funcionamiento. Realización de pruebas de servicio. Medida la unidad realmente ejecutada.|
+~C|09#||GESTIÓN DE RESIDUOS|748.77|290722|0|
+~D|09#|G02C060\1\6.87\G03BE040\1\4.6\17RRBN0240Nm\1\0.49\G03CC100SG\1\2.04\G03CC010SG\1\6.19\G03CC200SG\1\1.16\G03CR100SG\1\1.7\G03CR010SG\1\1\G05B560\1\1\|
+~C|17RRBN0240Nm|m3|RETIRADA EN CONTENEDOR 3 m3 RESIDUOS MEZCLA BITUMINOSA 30 km|28.48|290722|0|
+~D|17RRBN0240Nm|O01OA070\1\0.022\M13O110\1\0.891\EH00150N\1\1\|
+~T|17RRBN0240Nm|Retirada en contenedor de 3 m3 de residuos de mezcla bituminosa en obra de nueva planta o demolición a planta de valorización situada a una distancia aproximada de 30 km, formada por: carga, transporte a planta, descarga y canon de gestión. Medido el volumen esponjado.|
+~C|21-12869##\PPIL_OJ||Finalización de Equipamiento Comercial, Obejo (Córdoba)|299500.09|020116|0|
+~D|21-12869##|01\1\1\02\1\1\03\1\1\04\1\1\05\1\1\06\1\1\07\1\1\08\1\1\09\1\1\|
+~G|21-12869##|3QE0h_A1j7Qg5Sp4dO8t26Bg.png\||
+~C|A02A020|m3|MORTERO CEMENTO M-5 AMASADO A MANO|110.19|290722|0|
+~D|A02A020|O01OA070\1\2.672\P01CC020\1\0.27\P01AA020\1\1.1\P01DW050\1\0.255\|
+~A|A02A020|AMASADO\ARENA\MORTERO\CEMENTO\|
+~T|A02A020|Mortero de cemento CEM II/B-P 32,5 N y arena de río M-5, amasado a mano, s/RC-16.|
+~C|A02A070|m3|MORTERO CEMENTO M-7,5 C/HORMIGONERA|94.32|290722|0|
+~D|A02A070|O01OA070\1\1.514\M03HH020\1\0.356\P01CC020\1\0.35\P01AA020\1\1.01\P01DW050\1\0.255\|
+~A|A02A070|CORRIENTE\CONFECCIONADO\HORMIGONERA\ARENA\MORTERO\COMPRESION\CEMENTO\RESISTENCIA\|
+~T|A02A070|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-7,5 para uso corriente (G), con resistencia a compresión a 28 días de 7,5 N/mm2, confeccionado con hormigonera de 200 l, s/RC-16 y UNE-EN 998-2:2004.|
+~C|A02A080|m3|MORTERO CEMENTO M-5 C/HORMIGONERA|85.55|290722|0|
+~D|A02A080|O01OA070\1\1.514\M03HH020\1\0.356\P01CC020\1\0.27\P01AA020\1\1.09\P01DW050\1\0.255\|
+~A|A02A080|CORRIENTE\CONFECCIONADO\HORMIGONERA\ARENA\MORTERO\COMPRESION\CEMENTO\RESISTENCIA\|
+~C|A02A120|m3|MORTERO CEMENTO M-5 C/HORMIGONERA BOMBEADO|99.89|270318|0|
+~D|A02A120|O01OA070\1\1.647\M03HH020\1\0.356\P01CC020\1\0.27\P01AA020\1\1.09\P01DW050\1\0.255\P01HW060\1\1\%PM0050\1\0.005\|
+~A|A02A120|BOMBEADO\CORRIENTE\CONFECCIONADO\EQUIPO\HORMIGONERA\BOMBEO\ARENA\MORTERO\DIARIOS\COMPRESION\CEMENTO\RESISTENCIA\|
+~T|A02A120|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-5 para uso corriente (G), con resistencia a compresión a 28 días de 5,0 N/mm2, confeccionado con hormigonera de 200 l y bombeado con equipo de bombeo entre 40 y 100 m3  diarios, s/RC-16 y UNE-EN 998-2:2004.|
+~C|A02A126|m3|MORTERO CEMENTO CENTRAL M-7,5|78.86|070725|0|
+~D|A02A126|P01MC030\1\1\|
+~A|A02A126|PREPARADO\SUMINISTRADO\CORRIENTE\ARENA\MORTERO\COMPRESION\CEMENTO\CENTRAL\RESISTENCIA\|
+~T|A02A126|Mortero de cemento CEM II/B-M 32,5 N y arena de río de tipo M-7,5 para uso corriente (G), con resistencia a compresión a 28 días de 7,5 N/mm2, preparado en central y suministrado a pie de obra, s/RC-16 y UNE-EN 998-2:2004.|
+~C|A03H090|m3|HORMIGÓN DOSIFICACIÓN 330 kg/m3 CEMENTO Tmáx.20 mm|88.92|290722|0|
+~D|A03H090|O01OA070\1\0.845\M03HH065\1\0.845\P01CC038\1\0.34\P01AA030\1\0.617\P01AG020\1\1.292\P01DW050\1\0.18\|
+~A|A03H090|PUESTA\RODADO\PREPARADO\PROCEDIERA\MANUALES\INCLUIDOS\DOSIFICACION\VERTIDO\LITROS\HORMIGON\VIBRADO\HORMIGONERA\PLASTICA\CONSISTENCIA\POSTERIOR\ARENA\PROCEDIMIENTOS\SACOS\CEMENTO\PORTATIL\ARIDO\|
+~T|A03H090|Hormigón realizado con dosificación de 330 kg/m3 de cemento CEM II/B-L 32,5 N en sacos, arena de río y árido rodado Tmáx 20 mm, de consistencia plástica; realizado por procedimientos manuales en obra con hormigonera portátil de 200 litros, preparado para posterior puesta en obra, vertido y vibrado si procediera (no incluidos).|
+~C|A03VM020|m3|VERTIDO HORMIGÓN MANUAL EN ZAPATAS / ZANJAS|10.62|270318|0|
+~D|A03VM020|O01OA030\1\0.223\O01OA070\1\0.223\M11HV150\1\0.223\%PM0200\1\0.02\|
+~A|A03VM020|ZAPATAS\MANUAL\COLOCACION\SUMINISTRADO\MANUALES\CONFORME\VERTIDO\FABRICACION\HORMIGON\RELLENO\VIBRADO\ZANJAS\MEDIOS\ENCAMILLADO\MUROS\CIMENTACION\TOTALMENTE\PILARES\PLANTA\|
+~T|A03VM020|Vertido de hormigón suministrado de planta de fabricación, realizado por medios manuales en relleno de zapatas y zanjas de cimentación. Totalmente realizado; i/p.p. de encamillado de pilares y muros, vibrado y colocación. Conforme a CTE DB SE-C, EHE-08 y NTE-CSZ.|
+~C|AG00400|m3|Grava diám. 40/60 mm (bolos)|11.32|070725|3|
+~T|AG00400|Medido el volumen aparente útil descargado|
+~C|E02CMA050|m3|EXCAVACIÓN VACIADO A MÁQUINA TERRENOS COMPACTOS <2 m ACOPIO OBRA|3.78|290722|0|
+~D|E02CMA050|O01OA070\1\0.071\M07AF030\1\0.071\M05RN040\1\0.071\|
+~A|E02CMA050|PROFUNDIDAD\PARTE\ABIERTO\MAQUINA\COMPACTOS\EXCAVACION\CIELO\ACOPIO\TERRENOS\VACIADO\DISTANCIA\CAMION\EXTRACCION\PROPORCIONAL\MECANICOS\MEDIOS\VUELTA\TIERRAS\MENOR\INTERIOR\|
+~T|E02CMA050|Excavación en vaciado de hasta 2 m de profundidad en terrenos compactos en espacios interiores o de pequeñas dimensiones, por medios mecánicos, con extracción de tierras y acopio en el interior de la obra a una distancia menor de 150 m, ida y vuelta del vaciado. Incluida parte proporcional de medios auxiliares. Según CTE-DB-SE-C y NTE-ADV.|
+~C|E02CMA110|m3|EXCAVACIÓN VACIADO C/MARTILLO ROMPEDOR ROCA <2 m ACOPIO EN OBRA|17.13|290722|0|
+~D|E02CMA110|O01OA070\1\0.178\M05RN060\1\0.134\M05RN020\1\0.267\M07AF030\1\0.445\|
+~A|E02CMA110|PROFUNDIDAD\PARTE\ABIERTO\ROMPEDOR\EXCAVACION\CIELO\ACOPIO\TERRENOS\VACIADO\DISTANCIA\CAMION\EXTRACCION\PROPORCIONAL\MECANICOS\MEDIOS\VUELTA\TIERRAS\MENOR\MARTILLO\INTERIOR\|
+~T|E02CMA110|Excavación en vaciado de hasta 2 m de profundidad en terrenos de roca, por medios mecánicos, en espacios interiores o de pequeñas dimensiones, con extracción de tierras y acopio en el interior de la obra a una distancia menor de 150 m, ida y vuelta del vaciado. Incluida parte proporcional de medios auxiliares. Según CTE-DB-SE-C y NTE-ADV.|
+~C|E02EMA120|m3|EXCAVACIÓN ZANJA A MÁQUINA TERRENOS COMPACTOS ACOPIO OBRA|15.7|290722|0|
+~D|E02EMA120|O01OA070\1\0.119\M05EN030\1\0.249\M07CB030\1\0.071\|
+~A|E02EMA120|VERTIDO\INTERIOR\PROPORCIONAL\TIERRAS\PARTE\ZANJA\DISTACIA\COMPACTOS\MAQUINA\MECANICOS\ZANJAS\EXTRACCION\TERRENOS\ACOPIO\CAMION\MENOR\MEDIOS\EXCAVACION\VUELTA\|
+~T|E02EMA120|Excavación en zanjas de terrenos compactos por medios mecánicos, con extracción de tierras sobre camión y vertido en el interior de obra a una distancia menor de 150 m ida y vuelta de la zanja. Incluida parte proporcional de medios auxiliares. Según CTE-DB-SE-C y NTE-ADZ. Medido el volumen teórico ejecutado.|
+~C|E02PMA210|m3|EXCAVACIÓN POZOS C/MARTILLO ROMPEDOR ROCA A BORDES|32.99|290722|0|
+~D|E02PMA210|O01OA070\1\0.712\M05RN060\1\0.223\M05RN020\1\0.312\M07AF030\1\0.445\|
+~A|E02PMA210|PARTE\ROMPEDOR\EXCAVACION\TERRENOS\EXTRACCION\PROPORCIONAL\BLANDA\MEDIOS\MARTILLO\BORDES\POZOS\|
+~T|E02PMA210|Excavación en pozos en terrenos de roca con martillo rompedor, en espacios interiores o de pequeñas dimensiones, con extracción de tierras y acopio en el interior de la obra a una distancia menor de 150 m, ida y vuelta del vaciado. Incluida parte proporcional de medios auxiliares. Según CTE-DB-SE-C y NTE-ADV.|
+~C|E02SI010SG|m3|RELLENO/APISONADO MAQUINARIA LIGERA MECÁNICO TERRENO|9.61|290722|0|
+~D|E02SI010SG|O01OA070\1\0.338\M07AF030\1\0.089\M08RL020\1\0.134\P01DW050\1\1\|
+~A|E02SI010SG|ZAHORRAS\PROPORCIONAL\INCLUIDO\COMPACTACION\PARTE\MISMAS\MECANICO\REGADO\TALUDES\CONSEGUIR\APISONADO\PROCTOR\MECANICOS\RELLENO\EXTENDIDO\GRADO\REFINO\ESPESOR\TONGADAS\CIELO\MEDIOS\ZAHORRA\ABIERTO\CONSIDERANDO\NORMAL\|
+~T|E02SI010SG|Relleno, extendido y apisonado con terreno procedente de la excavación, en espacios interiores o de pequeñas dimensiones, en tongadas de 30 cm de espesor máximo, hasta conseguir un grado de compactación del 95% del proctor modificado, incluido transporte del material de relleno desde zona de acopio, regado del mismo, refino de taludes y con parte proporcional de medios auxiliares, considerando el terreno acopiado en la propia obra. Según CTE-DB-SE-C. Medido el volumen teórico ejecutado.|
+~C|E02SI010SGZ|m3|SUMINISTRO ZAHORRA RELLENO/APISONADO MAQUINARIA LIGERA MECÁNICO|30.71|290722|0|
+~D|E02SI010SGZ|O01OA070\1\0.338\M07AF030\1\0.089\M08RL020\1\0.134\P01ARH030\1\2.2\P01DW050\1\1\|
+~A|E02SI010SGZ|ZAHORRAS\PROPORCIONAL\INCLUIDO\COMPACTACION\PARTE\MISMAS\MECANICO\REGADO\TALUDES\CONSEGUIR\APISONADO\PROCTOR\MECANICOS\RELLENO\EXTENDIDO\GRADO\REFINO\ESPESOR\TONGADAS\CIELO\MEDIOS\ZAHORRA\ABIERTO\CONSIDERANDO\NORMAL\|
+~T|E02SI010SGZ|Suministro, relleno, extendido y apisonado de zahorra artificial/producto reciclado, en espacios interiores o de pequeñas dimensiones, en tongadas de 30 cm de espesor máximo, hasta conseguir un grado de compactación del 95% del proctor modificado, incluido transporte del material de relleno desde zona de acopio, regado del mismo, refino de taludes y con parte proporcional de medios auxiliares, considerando el terreno acopiado en la propia obra. Según CTE-DB-SE-C. Medido el volumen teórico ejecutado.|
+~C|E02SZ080|m3|RELLENO/COMPACTADO C/PLANCHA VIBRATORIA S/APORTE|17.62|290722|0|
+~D|E02SZ080|O01OA070\1\0.73\M08RB020\1\0.134\P01DW050\1\1\|
+~A|E02SZ080|ESPESOR\REGADO\PARTE\APORTE\MANUALES\PLANCHA\TONGADAS\COMPACTADO\RELLENO\PROPORCIONAL\VIBRATORIA\ZANJAS\EXTENDIDO\VIBRANTE\INCLUIDO\MEDIOS\TIERRAS\MISMAS\PROPIAS\|
+~T|E02SZ080|Relleno, extendido y compactado de tierras propias en zanjas por medios manuales, con plancha vibrante, en tongadas de 30 cm de espesor, sin aporte de tierras, incluido regado de las mismas y con parte proporcional de medios auxiliares. Según CTE-DB-SE-C.|
+~C|E02ZMA010|m3|EXCAVACIÓN ZANJA CANALIZACIONES A MÁQUINA TERRENO COMPACTOS|15.81|290722|0|
+~D|E02ZMA010|O01OA070\1\0.623\M05EC110\1\0.089\|
+~A|E02ZMA010|PARTE\MAQUINA\EXCAVACION\TERRENOS\EXTRACCION\ZANJA\PROPORCIONAL\MECANICOS\ZANJAS\CONSISTENCIA\FLOJA\TERRENO\MEDIOS\TIERRAS\SANEAMIENTO\BORDES\FLOJO\|
+~T|E02ZMA010|Excavación en zanjas para canalizaciones enterradas, en terrenos de consistencia compacta por medios mecánicos, con extracción de tierras a los bordes. Incluida parte proporcional de medios auxiliares. Según CTE-DB-HS.|
+~C|E03ALA030|u|ARQUETA LADRILLO PIE/BAJANTE 63x63x80 cm|192.01|290722|0|
+~D|E03ALA030|O01OA030\1\3.295\O01OA060\1\2.315\P01HMV250\1\0.11\P01LT040\1\0.125\P01MC040\1\0.046\P04RR070\1\18\P02CVC010\1\1\P02EAT040\1\1\|
+~A|E03ALA030|MACIZO\ARMADO\BAJADA\ESPESOR\REDONDEANDO\BRUÑIDA\GOLPE\TOSCO\REGISTRABLE\PERIMETRAL\INCLUIR\FABRICA\EXCAVACION\TERMINADA\SOLERA\BAJANTE\ANGULOS\HORMIGON\RELLENO\COLOCADO\LADRILLO\INTERIORES\MARCO\POSTERIOR\MORTERO\MEDIOS\MEDIDAS\CEMENTO\CONSTRUIDA\PREFABRICADA\ARQUETA\RECIBIDO\INTERIOR\ENFOSCADA\EVITAR\|
+~T|E03ALA030|Arqueta a pie de bajante registrable, de 63x63x80 cm de medidas interiores, construida con fábrica de ladrillo macizo tosco de 1/2 pie de espesor, recibido con mortero de cemento M-5, colocado sobre solera de hormigón en masa HM-20/P/40/X0 de 10 cm de espesor, enfoscada y bruñida por el interior con mortero de cemento CSIV-W2 redondeando ángulos, con codo de PVC de 45º, para evitar el golpe de bajada en la solera, con tapa y marco de hormigón armado prefabricada, terminada y con p.p. de medios auxiliares, sin incluir la excavación, ni el relleno perimetral posterior, s/ CTE-HS-5, UNE-EN 998-1:2010 y UNE-EN 998-2:2012.|
+~C|E03ALB010|u|ARQUETA BOMBEO 100x100x100 cm C/BOMBA|1543.68|020116|0|
+~D|E03ALB010|O01OA030\1\7.169\O01OA060\1\4.274\A03H090\1\0.23\P03AMU010\1\2.33\P01LT040\1\0.525\P01MC040\1\0.242\P04RR070\1\108\P02CVC400\1\1\P02EAT060\1\1\O01OB200\1\1\O01OB220\1\1\M01DS170\1\2\P15GK080\1\3\P15UEH020\1\6\P15NCT020\1\50\P15FHS020\1\1\P15FRB040\1\1\P15FD010\1\1\P15FRU020\1\2\IE0830e_1\1\2\P15IA090\1\2\|
+~A|E03ALB010|MACIZO\IMPULSION\ARMADO\ELEVACION\ESPESOR\MALLAZO\REDONDEANDO\ARMADA\LIGERAMENTE\BRUÑIDA\TOSCO\REGISTRABLE\FABRICA\EXCAVACION\TERMINADA\SOLERA\SIFON\ANGULOS\HORMIGON\RECOGIDA\RELLENO\LADRILLO\BOMBEO\INTERIORES\POSTERIOR\BOMBA\ALTURA\MORTERO\FONDO\MEDIOS\MEDIDAS\LARGO\CEMENTO\AGUAS\CONSTRUIDA\ARQUETA\CAUDAL\RECIBIDO\INTERIOR\ENFOSCADA\FECALES\INSTALADA\|
+~T|E03ALB010|Arqueta registrable de recogida y elevación de aguas fecales por bombeo, de 100x100x100 cm de medidas interiores, construida con fábrica de ladrillo macizo tosco de 1 pie, recibido con mortero de cemento M-5, sobre solera de hormigón HA-30/B/40/XC4+XA2 de 20 cm de espesor, ligeramente armada con mallazo; enfoscada y bruñida por el interior, con mortero de cemento CSIV-W2 redondeando ángulos; sifón formado por un codo de 87,5º de PVC largo, con tapa registrable de hormigón armado y con dos bombas de funcionamiento alterno para impulsión de fecales de 0,75 kW, instaladas en el fondo de la arqueta, con un caudal de 12/18 m3/hora hasta una altura de 6 m, incluso juego sondas, elementos de control eléctrico y relés temporizado de nivel, tuberías de PVC de distintos diámetros y piezas especiales, codos, bridas, manguitos pasamuros,...,toma para puesta en marcha, circuito de alimentación con protección bajo diferencial y magnetotérmico, fijación y montaje en superficie. Montaje, colocación y conexionado. Incluidas p.p. de medios auxiliares y ayudas de albañilería, sin excavación ni relleno posterior, s/ CTE-HS-5, UNE-EN 998-1:2010 y UNE-EN 998-2:2012. Medida la unidad totalmente montada y funcionando.|
+~C|E03ALP020|u|ARQUETA LADRILLO DE PASO 51x51x65 cm|123.46|290722|0|
+~D|E03ALP020|O01OA030\1\2.716\O01OA060\1\1.647\P01HMV250\1\0.059\P01LT040\1\0.085\P01MC040\1\0.035\P04RR070\1\1.4\P01LG910\1\3\P03AMU010\1\0.59\P01HMV220\1\0.021\|
+~A|E03ALP020|MACIZO\RASILLONES\CERRADA\ESPESOR\MALLAZO\REDONDEANDO\ARMADA\MACHIHEMBRADOS\ENTERRADA\LIGERAMENTE\BRUÑIDA\TOSCO\REGISTRABLE\PERIMETRAL\INCLUIR\TABLERO\FABRICA\EXCAVACION\TERMINADA\SOLERA\ANGULOS\HORMIGON\RELLENO\COLOCADO\LADRILLO\INTERIORES\POSTERIOR\MORTERO\MEDIOS\MEDIDAS\CEMENTO\CONSTRUIDA\ARQUETA\RECIBIDO\INTERIOR\ENFOSCADA\SUPERIORMENTE\SELLADA\|
+~T|E03ALP020|Arqueta enterrada no registrable, de 51x51x65 cm de medidas interiores, construida con fábrica de ladrillo macizo tosco de 1/2 pie de espesor, recibido con mortero de cemento M-5, colocado sobre solera de hormigón en masa HM-20/P/40/X0 de 10 cm de espesor, enfoscada y bruñida por el interior con mortero de cemento CSIV-W2 redondeando ángulos, y cerrada superiormente con un tablero de rasillones machihembrados y losa de hormigón HM-20/P/20/I ligeramente armada con mallazo, terminada y sellada con mortero de cemento y con p.p. de medios auxiliares, sin incluir la excavación, ni el relleno perimetral posterior, s/ CTE-HS-5, UNE-EN 998-1:2010 y UNE-EN 998-2:2012.|
+~C|E03ALR060|u|ARQUETA LADRILLO REGISTRO 63x63x80 cm|176.24|290722|0|
+~D|E03ALR060|O01OA030\1\3.295\O01OA060\1\2.315\P01HMV250\1\0.079\P01LT040\1\0.125\P01MC040\1\0.046\P04RR070\1\2.6\P03AMU010\1\0.83\P02EAT040\1\1\|
+~A|E03ALR060|ARMADO\ESPESOR\MALLAZO\REDONDEANDO\ARMADA\LIGERAMENTE\BRUÑIDA\TOSCO\PERIMETRAL\INCLUIR\FABRICA\EXCAVACION\TERMINADA\SOLERA\ANGULOS\HORMIGON\RELLENO\COLOCADO\LADRILLO\REGISTRO\INTERIORES\MARCO\POSTERIOR\MORTERO\MEDIOS\PERFORADO\MEDIDAS\CEMENTO\CONSTRUIDA\PREFABRICADA\ARQUETA\RECIBIDO\INTERIOR\ENFOSCADA\|
+~T|E03ALR060|Arqueta de registro de 63x63x80 cm de medidas interiores, construida con fábrica de ladrillo perforado tosco de 1/2 pie de espesor, recibido con mortero de cemento M-5, colocado sobre solera de hormigón en masa HM-20/P/40/X0 de 10 cm de espesor, enfoscada y bruñida por el interior con mortero de cemento CSIV-W2 redondeando ángulos con solera ligeramente armada con mallazo, y con tapa y marco de hormigón armado prefabricada, terminada y con p.p. de medios auxiliares, sin incluir la excavación, ni el relleno perimetral posterior, s/ CTE-HS-5, UNE-EN 998-1:2010 y UNE-EN 998-2:2012.|
+~C|E03ALS050|u|ARQUETA LADRILLO SIFÓNICA 63x63x105 cm|311.08|290722|0|
+~D|E03ALS050|O01OA030\1\3.918\O01OA060\1\2.752\P01HMV250\1\0.094\P01LT040\1\0.148\P01MC040\1\0.054\P04RR070\1\71\P02CVC400\1\1\P02EPT070m\1\1\|
+~A|E03ALS050|SIFONICA\ESPESOR\REDONDEANDO\BRUÑIDA\TOSCO\REGISTRABLE\PERIMETRAL\INCLUIR\FABRICA\EXCAVACION\TERMINADA\SOLERA\SIFON\ANGULOS\HORMIGON\RELLENO\COLOCADO\LADRILLO\INTERIORES\MARCO\POSTERIOR\MORTERO\MEDIOS\PERFORADO\MEDIDAS\LARGO\CEMENTO\CONSTRUIDA\ARQUETA\RECIBIDO\INTERIOR\ENFOSCADA\|
+~T|E03ALS050|Arqueta sifónica registrable de 63x63x111 cm de medidas interiores, construida con fábrica de ladrillo perforado tosco de 1/2 pie de espesor, recibido con mortero de cemento M-5, colocado sobre solera de hormigón en masa HM-20/P/40/X0 de 10 cm de espesor, enfoscada y bruñida por el interior con mortero de cemento CSIV-W2 redondeando ángulos, con sifón formado por un codo de 87,5º de PVC largo, y con tapa y marco de fundición ductil hormigonable, terminada y con p.p. de medios auxiliares, sin incluir la excavación, ni el relleno perimetral posterior, s/ CTE-HS-5, UNE-EN 998-1:2010 y UNE-EN 998-2:2012.|
+~C|E03OCP020|m|COLECTOR COLGADO PVC SERIE B/BD D=110 mm|18.51|290722|0|
+~D|E03OCP020|O01OB170\1\0.196\O01OB180\1\0.196\P02TVO450\1\1\P02CVC300\1\0.2\P02CVW034\1\3.33\P02CVW030\1\0.011\|
+~A|E03OCP020|COLOR\INSTALADO\ABRAZADERAS\SERIE\DIAMETRO\COLECTOR\ESPECIALES\ENCOLADO\DESVIOS\UNION\MEDIOS\METALICAS\SANEAMIENTO\TOTALMENTE\PIEZAS\COLGADO\|
+~T|E03OCP020|Colector de saneamiento colgado de PVC liso color gris serie "B" o "BD", de diámetro 110 mm y con unión por encolado; colgado mediante abrazaderas metálicas, incluso p.p. de piezas especiales en desvíos y medios auxiliares, totalmente instalado, s/ CTE-HS-5 y UNE-EN 1329-1:2014.|
+~C|E03OCP040|m|COLECTOR COLGADO PVC SERIE B/BD D=160 mm|27.72|290722|0|
+~D|E03OCP040|O01OB170\1\0.267\O01OB180\1\0.267\P02TVO470\1\1\P02CVC320\1\0.2\P02CVW040\1\3.333\P02CVW030\1\0.02\|
+~A|E03OCP040|COLOR\INSTALADO\ABRAZADERAS\SERIE\DIAMETRO\COLECTOR\ESPECIALES\ENCOLADO\DESVIOS\UNION\MEDIOS\METALICAS\SANEAMIENTO\TOTALMENTE\PIEZAS\COLGADO\|
+~T|E03OCP040|Colector de saneamiento colgado de PVC liso color gris serie "B" o "BD", de diámetro 160 mm y con unión por encolado; colgado mediante abrazaderas metálicas, incluso p.p. de piezas especiales en desvíos y medios auxiliares, totalmente instalado, s/ CTE-HS-5 y UNE-EN 1329-1:2014.|
+~C|E03OEP290|m|TUBO PVC PARED MULTICAPA JUNTA ELÁSTICA SN4 COLOR TEJA 125 mm|18.15|290722|0|
+~D|E03OEP290|O01OA030\1\0.178\O01OA060\1\0.178\P01AA020\1\0.237\P02CVM005\1\0.2\P02CVW010\1\0.003\P02TVE005\1\1\|
+~A|E03OEP290|COLOR\ELASTICA\ESTRUCTURADA\MISMA\ENCIMA\JUNTA\NIVELADA\DEBIDAMENTE\INCLUIR\EXCAVACION\ENTERRADO\COMPACTANDO\TAPADO\ZANJA\RELLENO\COLOCADO\DIAMETRO\ZANJAS\PARED\POSTERIOR\COLECTOR\ARENA\UNION\MEDIOS\RIÑONES\SANEAMIENTO\LATERALMENTE\RIGIDEZ\SUPERIORMENTE\GENERATRIZ\COMPACTADA\|
+~T|E03OEP290|Colector de saneamiento enterrado de PVC de pared estructurada multicapa de color teja y rigidez 4 kN/m2; con un diámetro 125 mm y de unión por junta elástica. Colocado en zanja, sobre una cama de arena de río de 10 cm debidamente compactada y nivelada, relleno lateralmente y superiormente hasta 10 cm por encima de la generatriz con la misma arena; compactando esta hasta los riñones. I.p.p. de medios auxiliares, conexionado y recibido en pozos/arquetas, sin incluir la excavación ni el tapado posterior de las zanjas, s/ CTE-HS-5 y PNE-prEN 13476.|
+~C|E03OEP300|m|TUBO PVC PARED MULTICAPA JUNTA ELÁSTICA SN4 COLOR TEJA 160 mm|24.62|290722|0|
+~D|E03OEP300|O01OA030\1\0.214\O01OA060\1\0.214\P01AA020\1\0.244\P02CVM010\1\0.33\P02CVW010\1\0.004\P02TVE010\1\1\|
+~A|E03OEP300|COLOR\ELASTICA\ESTRUCTURADA\MISMA\ENCIMA\JUNTA\NIVELADA\DEBIDAMENTE\INCLUIR\EXCAVACION\ENTERRADO\COMPACTANDO\TAPADO\ZANJA\RELLENO\COLOCADO\DIAMETRO\ZANJAS\PARED\POSTERIOR\COLECTOR\ARENA\UNION\MEDIOS\RIÑONES\SANEAMIENTO\LATERALMENTE\RIGIDEZ\SUPERIORMENTE\GENERATRIZ\COMPACTADA\|
+~T|E03OEP300|Colector de saneamiento enterrado de PVC de pared estructurada multicapa de color teja y rigidez 4 kN/m2; con un diámetro 160 mm y de unión por junta elástica. Colocado en zanja, sobre una cama de arena de río de 10 cm debidamente compactada y nivelada, relleno lateralmente y superiormente hasta 10 cm por encima de la generatriz con la misma arena; compactando esta hasta los riñones. I.p.p. de medios auxiliares, conexionado y recibido en pozos/arquetas, sin incluir la excavación ni el tapado posterior de las zanjas, s/ CTE-HS-5 y PNE-prEN 13476.|
+~C|E03OEP310|m|TUBO PVC PARED MULTICAPA JUNTA ELÁSTICA SN4 COLOR TEJA 200 mm|31.93|290722|0|
+~D|E03OEP310|O01OA030\1\0.249\O01OA060\1\0.249\P01AA020\1\0.389\P02CVM020\1\0.2\P02CVW010\1\0.005\P02TVE015\1\1\|
+~A|E03OEP310|COLOR\ELASTICA\ESTRUCTURADA\MISMA\ENCIMA\JUNTA\NIVELADA\DEBIDAMENTE\INCLUIR\EXCAVACION\ENTERRADO\COMPACTANDO\TAPADO\ZANJA\RELLENO\COLOCADO\DIAMETRO\ZANJAS\PARED\POSTERIOR\COLECTOR\ARENA\UNION\MEDIOS\RIÑONES\SANEAMIENTO\LATERALMENTE\RIGIDEZ\SUPERIORMENTE\GENERATRIZ\COMPACTADA\|
+~T|E03OEP310|Colector de saneamiento enterrado de PVC de pared estructurada multicapa de color teja y rigidez 4 kN/m2; con un diámetro 200 mm y de unión por junta elástica. Colocado en zanja, sobre una cama de arena de río de 10 cm debidamente compactada y nivelada, relleno lateralmente y superiormente hasta 10 cm por encima de la generatriz con la misma arena; compactando esta hasta los riñones.I.p.p. de medios auxiliares, conexionado y recibido en pozos/arquetas, sin incluir la excavación ni el tapado posterior de las zanjas, s/ CTE-HS-5 y PNE-prEN 13476.|
+~C|E03OEP320|m|TUBO PVC PARED MULTICAPA JUNTA ELÁSTICA SN4 COLOR TEJA 250 mm|50.1|290722|0|
+~D|E03OEP320|O01OA030\1\0.294\O01OA060\1\0.294\P01AA020\1\0.4\P02CVM030\1\0.2\P02CVW010\1\0.005\P02TVE020\1\1\|
+~A|E03OEP320|COLOR\ELASTICA\ESTRUCTURADA\MISMA\ENCIMA\JUNTA\NIVELADA\DEBIDAMENTE\INCLUIR\EXCAVACION\ENTERRADO\COMPACTANDO\TAPADO\ZANJA\RELLENO\COLOCADO\DIAMETRO\ZANJAS\PARED\POSTERIOR\COLECTOR\ARENA\UNION\MEDIOS\RIÑONES\SANEAMIENTO\LATERALMENTE\RIGIDEZ\SUPERIORMENTE\GENERATRIZ\COMPACTADA\|
+~T|E03OEP320|Colector de saneamiento enterrado de PVC de pared estructurada multicapa de color teja y rigidez 4 kN/m2; con un diámetro 250 mm y de unión por junta elástica. Colocado en zanja, sobre una cama de arena de río de 10 cm debidamente compactada y nivelada, relleno lateralmente y superiormente hasta 10 cm por encima de la generatriz con la misma arena; compactando esta hasta los riñones.I.p.p. de medios auxiliares, conexionado y recibido en pozos/arquetas, sin incluir la excavación ni el tapado posterior de las zanjas, s/ CTE-HS-5 y PNE-prEN 13476.|
+~C|E03OEP330|m|TUBO PVC PARED MULTICAPA JUNTA ELÁSTICA SN4 COLOR TEJA 315 mm|69.39|290722|0|
+~D|E03OEP330|O01OA030\1\0.347\O01OA060\1\0.347\P01AA020\1\0.411\P02CVM040\1\0.2\P02CVW010\1\0.007\P02TVE025\1\1\|
+~A|E03OEP330|COLOR\ELASTICA\ESTRUCTURADA\MISMA\ENCIMA\JUNTA\NIVELADA\DEBIDAMENTE\INCLUIR\EXCAVACION\ENTERRADO\COMPACTANDO\TAPADO\ZANJA\RELLENO\COLOCADO\DIAMETRO\ZANJAS\PARED\POSTERIOR\COLECTOR\ARENA\UNION\MEDIOS\RIÑONES\SANEAMIENTO\LATERALMENTE\RIGIDEZ\SUPERIORMENTE\GENERATRIZ\COMPACTADA\|
+~T|E03OEP330|Colector de saneamiento enterrado de PVC de pared estructurada multicapa de color teja y rigidez 4 kN/m2; con un diámetro 315 mm y de unión por junta elástica. Colocado en zanja, sobre una cama de arena de río de 10 cm debidamente compactada y nivelada, relleno lateralmente y superiormente hasta 10 cm por encima de la generatriz con la misma arena; compactando esta hasta los riñones. I.p.p. de medios auxiliares, conexionado y recibido en pozos/arquetas, sin incluir la excavación ni el tapado posterior de las zanjas, s/ CTE-HS-5 y PNE-prEN 13476.|
+~C|E03ZLR020|u|POZO LADRILLO REGISTRO D=80 cm h=1,50 m|533.82|290722|0|
+~D|E03ZLR020|O01OA030\1\6.501\O01OA060\1\4.942\A03H090\1\0.28\P03AMU010\1\1.35\P01LT040\1\0.378\P01MC040\1\0.45\P04RR070\1\105\P02EPW020\1\5\P02EPT020\1\1\|
+~A|E03ZLR020|MACIZO\BRUÑIDO\ARMADO\BROCAL\ESPESOR\MALLAZO\REDONDEANDO\ARMADA\PROFUNDIDAD\LIGERAMENTE\TOSCO\ENFOSCADO\CANAL\PERIMETRAL\LIBRE\FORMACION\INCLUIR\CERCO\FABRICA\EXCAVACION\SOLERA\ANGULOS\HORMIGON\RELLENO\COLOCADO\LADRILLO\DIAMETRO\REGISTRO\TERMINADO\CORONACION\RECIBIR\POSTERIOR\MORTERO\FONDO\MEDIOS\ASIMETRICO\CEMENTO\PATES\RECIBIDO\INTERIOR\|
+~T|E03ZLR020|Pozo de registro de 80 cm de diámetro interior y de 1,5 m de profundidad libre máxima, construido con fábrica de ladrillo macizo tosco de 1 pie de espesor, recibido con mortero de cemento M-5, colocado sobre solera de hormigón HA-30/B/40/XC4+XA2 de 20 cm de espesor, ligeramente armada con mallazo; enfoscado y bruñido por el interior redondeando ángulos, con mortero de cemento CSIV-W2, incluso con p.p. de recibido de pates, formación de canal en el fondo del pozo y formación de brocal asimétrico en la coronación, recibido el cerco y la tapa de fundición ductil D-400, terminado con p.p. de medios auxiliares, sin incluir la excavación ni el relleno perimetral posterior, s/ CTE-HS-5, UNE-EN 998-1:2010 y UNE-EN 998-2:2012.|
+~C|E04AB040|kg|ACERO CORRUGADO ELABORADO / ARMADO B 500 S/SD|1.43|290722|0|
+~D|E04AB040|O01OB030\1\0.012\O01OB040\1\0.012\P03ACD010\1\1.05\P03AAA020\1\0.006\|
+~A|E04AB040|ALAMBRE\ARMADO\ARMADA\ATADO\TALLER\SUMINISTRADO\PREFORMADA\REGLAMENTO\DECLARACION\ACERO\ELABORADA\CONFORME\BARRAS\DESPUNTES\COLOCADO\EUROPEO\MARCADO\MONTADO\MANERA\TOTALMENTE\PRESTACIONES\CORRUGADO\ELABORADO\|
+~T|E04AB040|Acero corrugado B 500 S ó B 500 SD conforme a UNE 36068:2011, suministrado de manera elaborada o armada (preformada) de taller, y colocado en obra. Totalmente montado; i/p.p. de despuntes y alambre de atado. Conforme a CE-21 y CTE-SE-A. Barras de acero con marcado CE y DdP (Declaración de prestaciones) según Reglamento Europeo (UE) 305/2011.|
+~C|E04CN060m|m2|ENCACHADO FILTRANTE DE BOLOS 40/60 e=20 cm|3.76|290722|0|
+~D|E04CN060m|O01OA070\1\0.022\M05EN020\1\0.022\AG00400\1\0.22\|
+~A|E04CN060m|NIVELADO\ESPESOR\NATURAL\MEDIO\ENCACHADO\PIEDRA\SOLERA\EXTENDIDO\COLOCADA\TOTALMENTE\GRAVILLA\GRANULOMETRIA\MACHAQUEO\|
+~T|E04CN060m|Encachado de bolos granulometría 40/60 mm, para un espesor medio de 20 cm, en ejecución de relleno filtrante para formación de sistema de despresurización antiradón bajo solera; i.p.p. de extendido, ejecución de envoltura de tubería y nivelado. Medida la superficie totalmente realizada.|
+~C|E04FZ020|m2|ENCOFRADO MADERA ZAPATAS, VIGAS RIOS. Y ENCEPADOS|20.79|290722|0|
+~D|E04FZ020|O01OB010\1\0.312\O01OB020\1\0.312\P01EM290\1\0.026\P03AAA020\1\0.1\P01UC030\1\0.05\|
+~A|E04FZ020|ZAPATAS\CONSIDERANDO\VIGAS\ENCOFRADO\DESENCOFRADO\SUELTA\ZANJAS\RIOSTRAS\MADERA\POSTURAS\ENCEPADOS\|
+~T|E04FZ020|Encofrado y desencofrado con madera suelta en zapatas, zanjas, vigas riostras y encepados, considerando 4 posturas. Según NTE-EME.|
+~C|E04ZAM010|m3|HORMIGÓN ARMADO CIMENT. ZAPATAS HA-25/B/20/XC1 VERT. MANUAL|271.55|270318|0|
+~D|E04ZAM010|E04FZ020\1\3.333\A03VM020\1\1\E04AB040\1\60\P01HAV190\1\1.08\|
+~A|E04ZAM010|ZAPATAS\MANUAL\ARMADO\EXTERIORES\RELATIVAS\PRECIPITACION\ENTERRADOS\VIGAS\CIMENT\MEDIAS\CUANTIA\MANUALES\REGLAMENTO\DECLARACION\ACERO\SOMETIDOS\CONDENSACIONES\VERTIDO\TAMAÑO\BARRAS\HORMIGON\COLOCADO\VIBRADO\ALTAS\MARCADO\ZANJAS\RIOSTRAS\INTERIORES\CONSISTENCIA\BLANDA\NORMAS\MEDIOS\MAXIMO\CIMENTACION\COMPONENTES\TOTALMENTE\COMPRESION\PRESTACIONES\CENTRAL\HUMEDADES\CARACTERISTICA\CORRUGADO\ELABORADO\RESISTENCIA\ARIDO\ARMADURA\|
+~T|E04ZAM010|Hormigón armado en zapatas, riostras, vigas o zanjas de cimentación HA-25/B/20/XC1, elaborado en central, de resistencia característica a compresión 25 MPa (N/mm2), de consistencia blanda, tamaño máximo del árido de 20 mm, en elementos enterrados, o interiores sometidos a humedades relativas medias-altas (>65%) o a condensaciones, o elementos exteriores con alta precipitación. Totalmente realizado; i/p.p. de encofrados, armadura de barras de acero corrugado con cuantía de 60 kg/m3, vertido por medios manuales, vibrado y colocado. Según normas EHE-08 y CTE-SE-C. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E05AAL005|kg|ACERO S275 JR EN ESTRUCTURA SOLDADA|2.25|290722|0|
+~D|E05AAL005|O01OB130\1\0.013\O01OB140\1\0.013\P03ALP010\1\1.05\P25OU080\1\0.01\M02GMH010\1\0.009\P01DW090\1\0.1\|
+~A|E05AAL005|CORREAS\CORTES\PERFILES\PLOMO\IMPRIMACION\MINIO\VIGAS\UNIONES\LAMINADO\CALIENTE\ZUNCHOS\REGLAMENTO\DECLARACION\ACERO\MANOS\LAMINADOS\DESPUNTES\COLOCADO\MARCADO\PINTURA\SOLDADA\MONTADO\ESPECIALES\SOLDADURAS\PRESTACIONES\ESTRUCTURA\PIEZAS\PILARES\SOLDADAS\|
+~T|E05AAL005|Acero laminado S275 JR, en perfiles laminados en caliente para vigas, pilares, zunchos y correas, mediante uniones soldadas; i/p.p. de soldaduras, cortes, piezas especiales, despuntes y dos manos de imprimación con pintura de minio de plomo, montado y colocado, según NTE-EAS/EAV, CTE-DB-SE-A y EAE. Acero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E05AP010m|u|PLACA ANCLAJE S275 250x250x15 mm|31.54|290722|0|
+~D|E05AP010m|O01OB130\1\0.374\O01OB140\1\0.374\O01OB010\1\0.178\P13TP010\1\8.5\P03ACA080\1\1.15\M12O010\1\0.045\P01DW090\1\0.12\|
+~A|E05AP010m|CUATRO\TALADRO\PERFIL\REGLAMENTO\DECLARACION\ACERO\DIAMETRO\LONGITUD\MARCADO\ANCLAJE\COLOCADA\GARROTAS\PLANO\PRESTACIONES\CENTRAL\PLACA\CORRUGADO\DIMENSIONES\SOLDADAS\|
+~T|E05AP010m|Placa de anclaje de acero S275 en perfil plano, de dimensiones 250x250x15 mm con cuatro garrotas de acero corrugado de 12 mm de diámetro y 30 cm de longitud total, soldadas, i/taladro central, colocada. Según NTE, CTE-DB-SE-A y EAE. Acero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E05AP010m2|u|PLACA ANCLAJE S275 300x250x15 mm|35.32|290722|0|
+~D|E05AP010m2|O01OB130\1\0.374\O01OB140\1\0.374\O01OB010\1\0.178\P13TP010\1\12\P03ACA080\1\1.15\M12O010\1\0.045\P01DW090\1\0.12\|
+~A|E05AP010m2|CUATRO\TALADRO\PERFIL\REGLAMENTO\DECLARACION\ACERO\DIAMETRO\LONGITUD\MARCADO\ANCLAJE\COLOCADA\GARROTAS\PLANO\PRESTACIONES\CENTRAL\PLACA\CORRUGADO\DIMENSIONES\SOLDADAS\|
+~T|E05AP010m2|Placa de anclaje de acero S275 en perfil plano, de dimensiones 300x250x15 mm con cuatro garrotas de acero corrugado de 12 mm de diámetro y 30 cm de longitud total, soldadas, i/taladro central, colocada. Según NTE, CTE-DB-SE-A y EAE. Acero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E05ML020m2red|m3|MADERA LAMINADA EN JÁCENAS L<10 m|1869.73|290722|0|
+~D|E05ML020m2red|O01OB150\1\1.1\O01OB160\1\1.1\M02PAD010\1\1.1\M07CG010\1\1.1\P01EW630red\1\1\P01EW620\1\6\|
+~A|E05ML020m2red|ENSAMBLAJE\CALIENTE\REGLAMENTO\DECLARACION\ACERO\FUNGICIDA\MARCADO\JACENA\JACENAS\MADERA\LAMINADA\PROTECCION\ACCESORIOS\PRESTACIONES\ABETO\GALVANIZADA\SUECO\TORNILLERIA\HERRAJES\INSTALADA\|
+~T|E05ML020m2red|Viga de madera laminada GL-24 de coníferas, en jácenas de directriz recta de hasta 10 m de luz, con tratamiento contra agentes bióticos con penetración media; i.p.p. de uniones mecánicas conforme documentación gráfica mediante anclajes tipo Alumidi de Rotho Blas o equivalentes, anclajes químicos a hormigón, barillas y tornillería; montado conforme las indicaciones de la documentación gráfica, las indicaciones de la DF y según Código Estructural, CTE DB SE-M y CTE DB SE-AE. Medido el volumen ejecutado.|
+~C|E06CBAT010|m2|FÁBRICA BLOQUE ARCILLA ALIGERADA 30x19x14 cm|25.89|290722|0|
+~D|E06CBAT010|O01OA030\1\0.3\O01OA050\1\0.15\P01BT040\1\16.67\P03ACD010\1\1.08\A03H090\1\0.002\A02A070\1\0.01\|
+~T|E06CBAT010|Fábrica de bloque cerámico machihembrado de arcilla aligerada de 30x19x14 cm, para revestir, constituidos por mezcla de arcilla y otros materiales granulares, recibidos con mortero de cemento CEM II/B-M 32,5 N y arena de río M-7,5, i/p.p. de formación de dinteles (hormigón y armaduras, según normativa), jambas y ejecución de encuentros, roturas, replanteo, nivelación, aplomado, limpieza y medios auxiliares. Medida deduciendo huecos superiores a 1 m2. Según NTE-FFB, UNE-EN 771-1:2011+A1:2016 y CTE DB-SE-F F y RC-16. Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E06CBAT030|m2|FÁBRICA BLOQUE ARCILLA ALIGERADA 30x19x24 cm h > 3 m|44.9|290722|0|
+~D|E06CBAT030|O01OA030\1\0.5\O01OA050\1\0.25\M12AA635\1\0.5\P01BT080\1\16.67\P03ACD010\1\1.14\A03H090\1\0.003\A02A070\1\0.03\|
+~T|E06CBAT030|Fábrica de bloque cerámico machihembrado de arcilla aligerada de 30x19x24 cm, para revestir, constituidos por mezcla de arcilla y otros materiales granulares, recibidos con mortero de cemento CEM II/B-M 32,5 N y arena de río M-7,5, i/p.p. de formación de dinteles (bloque en U, hormigón y armaduras, según normativa), jambas, ejecución de encuentros y emparchados de forjados y pilares, roturas, replanteo, nivelación, aplomado, limpieza y medios auxiliares. Medida deduciendo huecos superiores a 1 m2. Según NTE-FFB, UNE-EN 771-1:2011+A1:2016 y CTE DB-SE-F F y RC-16. Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E07LD130|m2|TABICÓN LADRILLO HUECO DOBLE 24x11,5x7 cm MORTERO M-5|18.5|290722|0|
+~D|E07LD130|O01OA030\1\0.312\O01OA070\1\0.312\P01LH130\1\0.036\P01MC040\1\0.017\|
+~A|E07LD130|DOBLE\PREPARADO\REPLANTEO\HUECO\SUMINISTRADO\MATERIALES\REGLAMENTO\DECLARACION\REVESTIR\REJUNTADO\APLOMADO\MEDIDO\LADRILLO\TABICON\MARCADO\LIMPIEZA\ARENA\MORTERO\MEDIOS\CORRIDA\CEMENTO\PRESTACIONES\CERAMICO\CENTRAL\CINTA\RECIBIDO\NIVELACION\|
+~T|E07LD130|Tabicón de ladrillo cerámico hueco doble 24x11,5x7 cm, recibido con mortero de cemento CEM II/B-M 32,5 N y arena de río, tipo M-5, preparado en central y suministrado a pie de obra, para revestir, i/replanteo, nivelación y aplomado, rejuntado, limpieza y medios auxiliares. Según UNE-EN 998-2:2012, RC-16, NTE-PTL y CTE DB-SE-F, medido a cinta corrida. Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E07WTSG1|m2|TABLERO DE RASILLÓN 100x25x4 cm RECIBIDO CON MORTERO CEMENTO|19.41|290722|0|
+~D|E07WTSG1|O01OA030\1\0.312\O01OA050\1\0.312\P01LG910\1\4.24\A02A080\1\0.005\|
+~A|E07WTSG1|SEPARADOS\PERFILES\REPLANTEO\MALLAZO\MERMAS\ACERO\ENJARJES\TABLERO\REJUNTADO\APLOMADO\HUECOS\MEDIDO\DOSIFICACION\HUMEDECIDO\HORMIGON\MACHIHEMBRADO\LIMPIEZA\RASILLON\RECIBIR\ROTURAS\MEDIOS\COMPRESION\PIEZAS\ELABORADO\NIVELACION\APERTURA\|
+~T|E07WTSG1|Tablero formado por rasillón machihembrado de 100x25x4 cm recibidos con mortero de cemento M5, replanteo, nivelación, aplomado, enjarjes, mermas y roturas, humedecido de las piezas, rejuntado, limpieza y medios auxiliares. Según RC-16, CTE DB-SE-F y NTE-EAV. Medido deduciendo huecos.|
+~C|E08PNR180m2|m2|REVOCO MORTERO PROYECTADO HIDRÓFUGO BLANCO TOTAL (GP-CSIII-W2) h > 3m|19.86|290722|0|
+~D|E08PNR180m2|O01OA030\1\0.12\O01OA050\1\0.12\O01OA070\1\0.18\M11HM010\1\0.1\M12AA635\1\1\P04RW020\1\0.25\P01MS240\1\0.027\P04RW230\1\0.75\P01DW050\1\0.015\|
+~A|E08PNR180m2|COLOCACION\ESPESOR\EXTRA\MEDICION\REVOCO\MAQUINA\ACABADO\REGLAMENTO\DECLARACION\FABRICA\PROYECTADO\FRATASADO\HORMIGON\LADRILLO\MARCADO\BLANCO\MONOCAPA\MORTERO\MEDIOS\HIDROFUGO\APLICADOS\BLOQUES\SOPORTE\JUNQUILLOS\PRESTACIONES\TRABAJO\PROYECTAR\DIRECTAMENTE\LAVADO\|
+~T|E08PNR180m2|Revoco con mortero CSIII-W2 monocapa hidrófugo extra-blanco con acabado liso, lavado o fratasado, según UNE-EN 998-1:2010, en espesor de 15 mm aplicados a máquina de proyectar directamente sobre el soporte (fábrica de bloques de hormigón, fábrica de ladrillo, revoco de mortero, etc.), incluyendo parte proporcional de colocación de malla de fibra de vidrio 10x10 mm y 110 gr/m2 en en puntos singulares (unión soportes de distinta naturaleza, ventanas, etc..), jambas y dinteles de huecos,  i/p.p. de de medios auxiliares, con colocación de junquillos de trabajo y formación de goterón según documentación gráfica. Mortero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Medida la superficie ejecutada deduciendo huecos superiores de 2 m2.|
+~L|E08PNR180m2||TEX\3GIE66F0k713Bkq5b3Aew77i.rtf\||
+~C|E09AIB070m|m2|CUBIERTA PLANA TRANSITABLE|32.48|270318|0|
+~D|E09AIB070m|O01OA030\1\0.107\O01OA050\1\0.107\E09OP010\1\1\E09OP020\1\1\E11HF010m\1\1\P06BI010\1\0.3\P06BSN040\1\1.1\|
+~A|E09AIB070m|MASTICO\CUBIERTA\SINGULARES\ARMADO\PREPARADO\ESPESOR\TEJIDO\AISLAMIENTO\TENDIDO\GEOTEXTIL\POLIESTER\MEDIO\PLANA\LAMINA\INVERTIDA\PUNTOS\SIMILAR\FORMACION\TERMINADA\ADHESIVO\REFORZADO\TERMICA\BETUN\FIBRA\CONTAR\POLIESTIRENO\CONSTITUIDA\TERMICO\PANELES\ADHERIDA\MONOCAPA\MORTERO\SOPORTE\PERIMETROS\PROTECCION\TOTALMENTE\PENDIENTES\SEPARADORA\CEMENTO\RECRECIDO\TRANSITABLE\TRANSMITANCIA\EXTRUIDO\SOLAPES\SUPERFICIE\FIELTRO\ASFALTICA\JUNTAS\MODIFICADO\PREPARADA\SOLAR\|
+~T|E09AIB070m|Cubierta plana transitable, constituida por: formación de pendientes mediante recrecido con mortero de cemento de 5-7 cm de espesor medio; lámina asfáltica a base de mástico de betún modificado (SBS) armado con fieltro de poliéster reforzado, de tipo LBM-40 FP, adherida al soporte en toda su superficie y en puntos singulares y perímetros, con capa de protección y acabado de tendido de mortero de cemento CEM II/B-M 32,5 N y arena de río (M-7,5) de 3 cm de espesor, con acabado fratasado manual. Totalmente realizado; i/p.p. de curado de mortero con aditivo incoloro, corte de juntas de dilatación/retracción y limpieza del hormigón con agua a presión. Aditivos de hormigón con marcado CE y DdP (declaración de prestaciones) según Reglamento UE 305/2011. Medido en superficie realmente ejecutada.|
+~C|E09CGB060m|m2|CUBIERTA PLANA INVERTIDA NO TRANSITABLE BICAPA + XPS 60 mm CON GRAVA|39.37|270318|0|
+~D|E09CGB060m|O01OA030\1\0.149\O01OA050\1\0.149\O01OA070\1\0.149\E09OP010\1\1\E09OP020\1\1\P06GL020\1\1.1\P06BSN010\1\1.1\P06BSN040\1\1.1\P07TX620\1\1\P06GL030\1\1.1\P01AG050\1\0.07\|
+~A|E09CGB060m|MASTICO\CUBIERTA\SINGULARES\DOBLE\ARMADO\ESPESOR\PANEL\TEJIDO\AISLAMIENTO\GEOTEXTIL\POLIESTER\MEDIO\PLANA\LAMINA\CUBIERTAS\INVERTIDA\PUNTOS\FORMACION\TERMINADA\ANTERIOR\REFORZADO\TERMICA\BETUN\FIBRA\CONTAR\POLIESTIRENO\CONSTITUIDA\TERMICO\PANELES\ADHERIDA\CONSTRUCTIVOS\FLOTANTE\APROX\COMPATIBLE\MORTERO\SALVO\SOPORTE\PERIMETROS\PROTECCION\TOTALMENTE\PENDIENTES\SEPARADORA\CEMENTO\RECRECIDO\BICAPA\TRANSITABLE\TRANSMITANCIA\CATALOGO\EXTRUIDO\GRAVA\VIDRIO\SOLAPES\FIELTRO\ASFALTICA\JUNTAS\PESADA\MODIFICADO\|
+~T|E09CGB060m|Cubierta plana invertida no transitable, con capa de protección pesada de grava, constituida por: formación de pendientes mediante recrecido con mortero de cemento de 5-7 cm de espesor medio; lámina separadora de fieltro geotextil no tejido de fibra de poliéster de 150 gr/m2; lámina asfáltica a base de mástico de betún modificado (SBS) armado con fieltro de fibra de vidrio, de tipo LBM-30 FV, no adherida (flotante) salvo en puntos singulares y perímetros; y lámina asfáltica a base de mástico de betún modificado (SBS) armado con fieltro de poliéster reforzado, de tipo LBM-40-FP, adherida a la anterior lámina; capa separadora de fieltro geotextil no tejido de fibra de poliéster de 150 gr/m2; paneles de aislamiento térmico de poliestireno extruido (XPS), de 60 mm de espesor; capa separadora de fieltro geotextil no tejido de fibra de poliéster de 200 gr/m2 y capa de protección de grava 20/40 de aprox. 5-8 cm de espesor. Totalmente terminada; i/p.p. de solapes, juntas y refuerzo de catilletes de ventilación/intalaciones con lámina asfáltica autoprotegida. Compatible con cubiertas C5 según catálogo de elementos constructivos del CTE.|
+~C|E09GSS080m|m2|CUBIERTA PANEL SÁNDWICH CHAPA PRELACADA + AISLAM. PIR 100 mm|45.36|270318|0|
+~D|E09GSS080m|O01OA030\1\0.08\O01OA050\1\0.08\M13W210\1\0.04\P05WTA110m\1\1.15\%PM0200\1\0.02\|
+~A|E09GSS080m|CARAS\CORREAS\CUBIERTA\AISLANTE\ELEVACION\ESPESOR\AMBAS\MEDIDA\PANEL\PERFIL\SANDWICH\POLIURETANO\CHAPA\ACERO\FORMADA\CONFORME\COMERCIAL\PRELACADA\TRANSPORTE\ESTRUCTURAL\NUCLEO\VERDADERA\FIJACION\AISLAM\EXTERIOR\MAGNITUD\ESTANQUEIDAD\INCLUIDO\MEDIOS\MONTADA\METALICAS\MEDIDAS\SOPORTE\SEGURIDAD\TOTALMENTE\ACCESORIOS\SOLAPES\COLECTIVAS\INTERIOR\JUNTAS\ESPUMA\|
+~T|E09GSS080m|Formación de cubierta mediante panel sándwich de chapas de acero galvanizado lacado (blanco exterior-imitación madera interior) en perfil comercial de 100 mm de espesor para cubiertas Delfos PIR BS1D0 de Europerfil o equivalente, formado por chapa exterior de 0,6 mm de espesor; aislamiento intermedio de 100 mm de espesor con núcleo de Poliisocianurato PIR, con activadores amínicos y retardantes de llama para mejorar la capacidad aislante e ignífuga del aislante, sin CFC´s; chapa interior de 0,4 mm espesor, fijado directamente a correas existentes interiores; i/p.p. de solapes, sellado, accesorios de fijación, juntas de estanqueidad, tapetas para ocultación de canto de espuma y medios auxiliares, según instrucciones de montaje del fabricante. Conforme a NTE-QTG-8. Medida en verdadera magnitud.|
+~C|E09OP010|m2|MAESTRAS/TABICAS LADRILLO PARA FORMACIÓN DE PENDIENTES e=5-7 cm|1.28|270318|0|
+~D|E09OP010|O01OA030\1\0.023\O01OA050\1\0.023\P01LT040\1\0.001\A02A020\1\0.001\%PM0100\1\0.01\|
+~A|E09OP010|NIVELADO\CUBIERTA\REPLANTEO\TERMINADAS\MERMAS\CUBIERTAS\REPERCUSION\ENJARJES\FORMACION\FABRICA\APLOMADO\REALIZADAS\LADRILLO\SIMILARES\EJECUTADA\ROTURAS\MEDIA\ALTURA\MORTERO\MAESTRAS\PERFORADO\TABICAS\MISMAS\TOTALMENTE\PENDIENTES\CEMENTO\PLANAS\RECIBIDOS\ELABORADO\|
+~T|E09OP010|Formación de maestras/tabicas para formación de pendientes en cubiertas planas o similares, con una altura media de 5-7 cm. Realizadas con fábrica de ladrillo perforado de 1/2 pie recibidos con mortero de cemento M-5 elaborado en obra; con repercusión de las mismas por m2 de cubierta ejecutada. Totalmente terminadas; i/p.p. de replanteo, nivelado, aplomado, roturas, mermas y enjarjes.|
+~C|E09OP020|m2|RECRECIDO FORMACIÓN PENDIENTES MORTERO CEMENTO e=5-7 cm|11.09|270318|0|
+~D|E09OP020|O01OA030\1\0.085\O01OA050\1\0.085\A02A120\1\0.07\%PM0200\1\0.02\|
+~A|E09OP020|NIVELADO\CUBIERTA\ESCOCIA\ELEVACION\ESPESOR\HORIZONTAL\MEDIO\CUBIERTAS\PERIMETRAL\FORMACION\MEDIDO\DOSIFICACION\VERTIDO\TRANSPORTE\INCLUYENDO\TERMINADO\SIMILARES\ARENA\MORTERO\MEDIOS\TOTALMENTE\PENDIENTES\CEMENTO\RECRECIDO\PLANAS\SUPERFICIE\EJECUION\|
+~T|E09OP020|Recrecido para formación de pendientes en cubiertas planas o similares, realizado con mortero de cemento y arena de río con dosificación 1:6 (M-5), con un espesor medio de 5-7 cm. Totalmente terminado, medido sobre superficie de cubierta en horizontal; incluyendo p.p. de ejecuión de escocia perimetral, vertido, nivelado y medios auxiliares (excepto elevación y transporte).|
+~C|E09PC210m|m|REMATE CHAPA PRELACADA 0,6 mm D=500 mm|20|270318|0|
+~D|E09PC210m|O01OA030\1\0.223\O01OA050\1\0.223\P05CGP310m\1\1.15\%PM0100\1\0.01\|
+~A|E09PC210m|PERFIL\INSTALADO\CHAPA\ACERO\MEDIDO\COMERCIAL\PRELACADA\PRELACADO\REMATE\CUMBRERA\VERDADERA\FIJACION\EXTERIOR\MAGNITUD\ESTANQUEIDAD\LATERAL\DESARROLLO\MEDIOS\SEGURIDAD\TOTALMENTE\ACCESORIOS\SOLAPES\JUNTAS\|
+~T|E09PC210m|Remate de chapa de acero de 0,6 mm en perfil comercial prelacado por cara exterior de 500 mm de desarrollo, en cumbrera, lima o remate lateral, i/p.p. de solapes accesorios de fijación y juntas de estanqueidad, totalmente instalado, i/medios auxiliares y elementos de seguridad, s/NTE-QTG-9-10 y 11. Medido en verdadera magnitud.|
+~C|E09PS121|u|CAZOLETA EPDM DE SALIDA VERTICAL|39.13|290722|0|
+~D|E09PS121|O01OB170\1\0.267\P06WC011\1\1\P06WC091\1\1\|
+~A|E09PS121|CALOR\CUENTA\TODAS\MANEJABLE\MEDIDA\RESISTENTE\DUCTIL\MEMBRANAS\CAZOLETAS\CORROSION\TIENE\CAUCHO\CONFORME\DISTINTOS\BETUN\BAJANTE\CALCULO\FORMA\LLAMA\ENCAJAR\HERMETICAMENTE\DIAMETRO\RELIEVE\ADAPTABLE\CONICA\CAZOLETA\DANOSA\MANGUETON\INTEMPERIE\COMPATIBLE\POLIETILENO\UNICA\PENETRACION\UNIVERSAL\EVACUACION\SOPORTE\SALIDA\DESAGUE\BITUMINOSAS\PARAGRAVILLAS\VERTICAL\PLUVIALES\SOLDADURA\DIAMETROS\DENSIDAD\PIEZA\PERFECTAMENTE\|
+~T|E09PS121|Cazoleta sifónica de salida vertical fabricada en caucho EPDM, de diámetro conforme a cálculo de evacuación de pluviales (80-110mm), compatible con todas las membranas bituminosas, mediante soldadura por calor, resistente a la llama, corrosión y la intemperie. Fabricada de una sola pieza con base soporte con relieve, para facilitar la penetración del betún, con manguetón cónico para encajar herméticamente en la salida de la bajante. Incluso paragravillas universal de polietileno de alta densidad (PEAD), de medida única y adaptable a los distintos diámetros de cazoletas de desagüe. Medida la unida colocada|
+~C|E10IJ600|m|SELLADO POLIURETANO JUNTA DILATACIÓN PU a=25 mm|6.41|270318|0|
+~D|E10IJ600|O01OA040\1\0.116\P06WJ301\1\1.03\P06WJ370\1\0.333\%PM0100\1\0.01\|
+~A|E10IJ600|CERRADA\MONOCOMPONENTE\PREPARADO\COLOCACION\CLASE\CONSTRUCCION\PROFUNDIDAD\RESISTENTE\RAPIDO\POLIURETANO\JUNTA\TECNOLOGIA\ENRASADO\FOSROC\SELLADOR\CONFORME\SOPORTES\CONSISTENTE\CURACION\NITOSEAL\EQUIVALENTE\CELULA\LIMPIEZA\MODULO\POLICORD\POLIETILENO\SELLADO\FONDO\ANCHO\PRODUCTO\SOPORTE\PROTECCION\TOTALMENTE\BASADO\ELASTOMERICO\MINIMA\BUENA\APLICACION\ADHERENCIA\CINTA\GRADO\PERIODO\RAYOS\ESPUMA\|
+~T|E10IJ600|Sellado de junta de dilatación de 25 mm de anchura, en paramentos exteriores, con masilla elastómera monocomponente a base de poliuretano, de color blanco, sobre cordón de polietileno expandido de celdas cerradas, de sección circular de 30 mm de diámetro; acabado mediante alisado del material con espátula.|
+~C|E11HF010m|m2|PAVIMENTO MORTERO CENTRAL M-7,5|10.07|290722|0|
+~D|E11HF010m|O01OA030\1\0.16\O01OA070\1\0.134\M11HR020\1\0.089\A02A126\1\0.03\P08H040\1\0.111\|
+~A|E11HF010m|MANUAL\ARMADO\ESPESOR\DILATACION\PRESION\ACABADO\REGLAMENTO\DECLARACION\PAVIMENTO\MEDIDO\FRATASADO\HORMIGON\CURADO\MARCADO\MALLA\LIMPIEZA\EJECUTADA\RETRACCION\CORTE\ADITIVOS\TOTALMENTE\PRESTACIONES\SUPERFICIE\JUNTAS\REALMENTE\ELECTROSOLDADA\ARMADURA\|
+~T|E11HF010m|Pavimento de capa de mortero de cemento CEM II/B-M 32,5 N y arena de río (M-7,5) de 3 cm de espesor, con acabado fratasado manual. Totalmente realizado; i/p.p. de curado de hormigón, corte de juntas de dilatación/retracción y limpieza del hormigón con agua a presión. Aditivos de mortero con marcado CE y DdP (declaración de prestaciones) según Reglamento UE 305/2011. Medido en superficie realmente ejecutada.|
+~C|E11HP010m|m2|PAVIMENTO HORMIGÓN PULIDO e=10 cm GRIS NATURAL|24.66|160420|0|
+~D|E11HP010m|O01OA030\1\0.1\O01OA050\1\0.1\O01OA070\1\0.018\M01HE010\1\0.05\M11HR010\1\0.022\M11HF020\1\0.045\P06P020\1\1.05\P03AMV020\1\1.15\P01HMC030\1\0.105\P08H010\1\5\P08H040\1\0.111\P08H050\1\0.4\|
+~A|E11HP010m|NIVELADO\PUESTA\COLOR\ESPOLVOREO\ESPESOR\ADITIVO\MECANICO\REPLANTEO\MALLAZO\FORJADO\MEDIDA\SUMINISTRO\NATURAL\INCORPORACION\ENCOFRADO\DIAMANTE\POLIURETANO\LAMINA\BARRERA\ENCACHADO\ACERO\DISCO\SIMILAR\PAVIMENTO\INCLUIDOS\MASILLA\SOLERA\DESENCOFRADO\LITRO\ELECTROSOLDADO\FRATASADO\HORMIGON\INCOLORO\CUARZO\CURADO\ALISADO\EXTENDIDO\LIMPIEZA\EJECUTADA\APROX\POLIETILENO\SELLADO\RETRACCION\MEDIOS\CORTE\RODADURA\PULIDO\REGLADO\MONOLITICO\PULIMENTADO\SUPERFICIE\JUNTAS\VAPOR\RENDIMIENTO\ARIDO\|
+~T|E11HP010m|Suministro y puesta en obra de pavimento monolítico de cuarzo de hormigón pulido HA-25/P/20/X0, de 10 cm de espesor, color gris natural, sobre encachado, solera o forjado de hormigón (no incluidos). Incluye replanteo de solera, encofrado y desencofrado, vertido y extendido del hormigón; reglado y nivelado de solera; incorporación de capa de rodadura en base de árido de cuarzo mediante espolvoreo (rendimiento aprox. 5,0 kg/m2); fratasado mecánico, alisado y pulimentado; curado del hormigón con aditivo incoloro (rendimiento 1 litro/8-10 m2); i/p.p. de lámina de polietileno de barrera de vapor, mallazo de acero electrosoldado #200x200x5 mm, corte de juntas de retracción con disco de diamante, y sellado con masilla de poliuretano o similar. Medida la superficie ejecutada; i/p.p. de replanteo, limpieza y medios auxiliares.|
+~C|E12PAH120|m|ALBARDILLA HORMIGÓN PREFABRICADO BLANCO a=25 cm|23.86|290722|0|
+~D|E12PAH120|O01OA030\1\0.267\A02A080\1\0.005\P10AH130\1\2\|
+~A|E12PAH120|LECHADA\GOTERON\MEDIDA\REGLAMENTO\DECLARACION\REJUNTADO\RECIBIDA\HORMIGON\ALBARDILLA\LONGITUD\MARCADO\BLANCO\LIMPIEZA\ARENA\MORTERO\ANCHO\LARGO\CEMENTO\PRESTACIONES\PIEZAS\PREFABRICADO\|
+~T|E12PAH120|Albardilla de hormigón prefabricado en blanco en piezas de 25 cm de ancho y 50 cm de largo con goterón, recibida con mortero de cemento CEM II/B-P 32,5 N y arena de río M-5, i/rejuntado con lechada de cemento blanco BL-V 22,5 y limpieza, medida en su longitud. Con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E12PVP320m|m|VIERTEAGUAS HORMIGÓN POLÍMERO PENDIENTE Y GOTERÓN SIMPLE 305 mm e=25 mm|45.45|290722|0|
+~D|E12PVP320m|O01OA030\1\0.303\O01OA070\1\0.303\P10VP610m\1\1.12\P01MC043\1\0.006\P01FA064\1\0.001\P01UA260\1\0.062\P01DW090\1\6\|
+~A|E12PVP320m|ESPESOR\GOTERON\POLIMERO\REGLAMENTO\DECLARACION\REJUNTADO\VIERTEAGUAS\MEDIDO\PENDIENTE\HORMIGON\LONGITUD\MARCADO\LIMPIEZA\ARENA\MORTERO\CEMENTO\PRESTACIONES\SIMPLE\RECIBIDO\|
+~T|E12PVP320m|Vierteaguas de hormigón polímero de superficie pulida tipo ULMA, Modelo L-28 o equivalente en color blanco, con frente de 25 mm. y goterón inferior, ancho exterior de 305 mm. e interior de apoyo de 280 mm, con longitud máxima de piezas de 2600mm, con anclajes metálicos de acero inoxidable para la sujeción de la pieza y grava para la adherencia de la pieza al resto de la obra en la parte posterior. Recibido con un mortero de alta flexibilidad y gran adherencia (C2S2), incluso p.p. de preparación y regularización de soporte, ejecución de juntas de 5 mm con sistema antihumedad junta de evacuación J-Max o equivalente de PVC rígido con vuelo a partir del paramento vertical para evacuación de agua y selladas con masilla de poliuretano impermeable, pequeño material y medios auxiliares. Medido en su longitud, con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|E14A24sg2|u|VENTANA FIJO+2 OSCILOBATIENTES ALUMINIO LACADO COLOR RPT 63 mm 400x75 cm|1053.86|290722|0|
+~D|E14A24sg2|O01OB130\1\3.384\O01OB140\1\2.226\O01OB250\1\1.336\P12PW010\1\9.5\P12A14sg2\1\1\P14EA180\1\3\P14KW060\1\25\P01DW090\1\3.69\|
+~A|E14A24sg2|COLOR\SERVICIO\CLASE\HOJAS\INSTALADORA\SUMINISTRO\NORMA\TALLER\PROBADA\VENTANA\DESLIZAMIENTO\REGLAMENTO\SECCION\DECLARACION\MONTAJE\CERCO\ELABORADA\AJUSTE\TERMICA\MICRAS\PERMEABILIDAD\MAXIMA\TOTALES\FINAL\EMPRESA\PRUEBAS\MARCADO\MARCO\LIMPIEZA\VIENTO\ESTANQUEIDAD\CARPINTERIA\SELLADO\LACADO\MONTADA\COMPUESTA\MEDIDAS\SEGURIDAD\TOTALMENTE\PRESTACIONES\PERFILERIA\TRANSMITANCIA\ALUMINIO\OSCILOBATIENTE\JUNTAS\RESISTENCIA\PRECERCO\HERRAJES\CORRESPONDIENTES\INSTALADA\|
+~T|E14A24sg2|Suministro y montaje de ventana  de aluminio con marco con RPT de 63 mm de sección, con parte fija y dos hojas oscilobatientes conforme a documentación gráfica, de aluminio lacado color de 60 micras a definir por la DF, de 400x75 cm de medidas totales. Con una transmitancia térmica de la carpintería máxima U=3,50 W/m2K. Compuesta por cerco, hojas y herrajes de deslizamiento y de seguridad. Elaborada en taller, totalmente montada y probada por la empresa instaladora mediante las correspondientes pruebas de servicio. Permeabilidad al aire según Norma UNE-EN 12207:2000-CLASE 3; estanqueidad al agua según Norma UNE-EN 12208:2000-CLASE E1200; resistencia al viento según Norma UNE-EN 12210:2000-CLASE C5. Instalada sobre precerco de aluminio. Doble acristalamiento formado por un vidrio de 4 mm de espesor, cámara de aire deshidratado de 15 mm de espesor con perfil separador de aluminio y vidrio laminar de seguridad incoloro de 3+3 mm compuesto por dos lunas de vidrio de 3 mm unidas mediante doble lámina de butiral de polivinilo incoloro, incluido sellado perimetral de silicona neutra, sellado de juntas ajuste final en obra y limpieza. Perfilería, juntas y herrajes con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011, norma UNE-EN 14351-1.|
+~C|E14A24sg3|u|VENTANA 2 HOJAS OSCILOBATIENTES ALUMINIO LACADO COLOR RPT 63 mm 172x75 cm|569.24|290722|0|
+~D|E14A24sg3|O01OB130\1\1.336\O01OB140\1\0.891\O01OB250\1\0.23\P12PW010\1\5\P12A14sg3\1\1\P14EA180\1\1.29\P14KW060\1\12.9\P01DW090\1\1.95\|
+~A|E14A24sg3|COLOR\SERVICIO\CLASE\HOJAS\INSTALADORA\SUMINISTRO\NORMA\TALLER\PROBADA\VENTANA\DESLIZAMIENTO\REGLAMENTO\SECCION\DECLARACION\MONTAJE\CERCO\ELABORADA\AJUSTE\TERMICA\MICRAS\PERMEABILIDAD\MAXIMA\TOTALES\FINAL\EMPRESA\PRUEBAS\MARCADO\MARCO\LIMPIEZA\VIENTO\ESTANQUEIDAD\CARPINTERIA\SELLADO\LACADO\MONTADA\COMPUESTA\MEDIDAS\SEGURIDAD\TOTALMENTE\PRESTACIONES\PERFILERIA\TRANSMITANCIA\ALUMINIO\OSCILOBATIENTE\JUNTAS\RESISTENCIA\PRECERCO\HERRAJES\CORRESPONDIENTES\INSTALADA\|
+~T|E14A24sg3|Suministro y montaje de ventana  de aluminio con marco con RPT de 63 mm de sección, de dos hojas oscilobatientes conforme a documentación gráfica, de aluminio lacado color de 60 micras a definir por la DF, de 172x75 cm de medidas totales. Con una transmitancia térmica de la carpintería máxima U=3,50 W/m2K. Compuesta por cerco, hojas y herrajes de deslizamiento y de seguridad. Elaborada en taller, totalmente montada y probada por la empresa instaladora mediante las correspondientes pruebas de servicio. Permeabilidad al aire según Norma UNE-EN 12207:2000-CLASE 3; estanqueidad al agua según Norma UNE-EN 12208:2000-CLASE E1200; resistencia al viento según Norma UNE-EN 12210:2000-CLASE C5. Instalada sobre precerco de aluminio. Doble acristalamiento formado por un vidrio de 4 mm de espesor, cámara de aire deshidratado de 15 mm de espesor con perfil separador de aluminio y vidrio laminar de seguridad incoloro de 3+3 mm compuesto por dos lunas de vidrio de 3 mm unidas mediante doble lámina de butiral de polivinilo incoloro, incluido sellado perimetral de silicona neutra, sellado de juntas ajuste final en obra y limpieza. Perfilería, juntas y herrajes con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011, norma UNE-EN 14351-1.|
+~C|E14A41db|m2|VENTANAL FIJO ALUMINIO LACADO COLOR EN ESCAPARATE >4 m2|225.33|290722|0|
+~D|E14A41db|O01OB130\1\0.223\O01OB140\1\0.223\O01OB250\1\0.178\P12PW010\1\0.29\P12A31db\1\1\P14EA300SG\1\1\P14KW050\1\3\P01DW090\1\1.5\|
+~A|E14A41db|COLOR\CERRAMIENTOS\VENTANALES\VENTANA\FIJOS\ESCAPARATE\GENERAL\ACRISTALAR\CERCO\CIERRE\CARRILES\CARPINTERIA\LACADO\MEDIOS\PERSIANA\COMPUESTA\MAYORES\JUNQUILLOS\ACCESORIOS\SUPERFICIE\ALUMINIO\PRECERCO\INSTALADA\ESCAPARATES\|
+~T|E14A41db|Carpintería de aluminio con marco con RPT de 63 mm de sección, en ventanales fijos para escaparates o cerramientos en general mayores de 4 m2 de superficie, lacada de 60 micras en color a definir por la DF. Instalada sobre precerco de aluminio. Doble acristalamiento de seguridad laminar 3+3/15/3+3 conjunto formado por vidrio exterior laminar incoloro de 3+3 mm compuesto por dos lunas de vidrio de 3 mm, unidas mediante doble lámina de butiral de polivinilo incoloro, cámara de aire deshidratada con perfil separador de aluminio y doble sellado perimetral de 15 mm, y vidrio interior laminar incoloro de 3+3 mm de espesor compuesto por dos lunas de vidrio de 3 mm, unidas mediante una lámina de butiral de polivinilo incoloro, incluido sellado perimetral de silicona neutra, sellado de juntas ajuste final en obra y limpieza. Perfilería, juntas y herrajes con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011, norma UNE-EN 14351-1.|
+~C|E15AS030m3|u|PUERTA SECCIONAL INDUSTRIAL CHAPA SÁNDWICH 4,00x4,50 m AUTOMATIZABLE|3360.36|290722|0|
+~D|E15AS030m3|O01OB130\1\14.248\O01OB140\1\14.248\M02PAD010\1\14.248\P13GS110\1\1\P13WD250\1\2\|
+~A|E15AS030m3|GRUPO\AYUDAS\DOBLE\ELEVACION\IMPRESO\ELECTROMECANICO\EXPANDIDO\TALLER\MATERIALES\SANDWICH\GOFRADO\FOTOCELULA\INTEGRADO\ARMARIO\POLIURETANO\CHAPA\LAMINADO\EMISOR\CHAPAS\SECCIONAL\REGLAMENTO\DECLARACION\ACERO\ELECTRONICOS\MONTAJE\INCLUIR\CADENA\CIRCUITO\TORSION\ELABORADA\AJUSTE\ELECTRICIDAD\AUTOMATICA\PATILLAS\SILENCIOSA\DIGITAL\DISTANCIA\GUIAS\CAMARA\INDUSTRIAL\ESTANDAR\REFUERZO\EQUIPO\TECHO\MARCADO\PANELES\MONOCANAL\MUELLES\FIJACION\REGULABLES\ESTANQUEIDAD\ACCIONAMIENTO\ALBAÑILERIA\TRANSMISION\RECEPTOR\LACADO\MANIOBRA\PUERTA\SEGURIDAD\COMPONENTES\ELECTRONICO\CINCADO\PRESTACIONES\CONSTRUIDA\FLEXIBLES\INTERIOR\JUNTAS\ULTRASONICO\APERTURA\PULSADOR\|
+~T|E15AS030m3|Puerta seccional industrial de 4,00x4,50 m con paso peatonal tipo INKEMA o equivalente, construida en paneles de 40 mm de doble chapa de acero laminado, cincado y lacado color a definir por la DF, con cámara interior de poliuretano expandido y chapas de refuerzo, juntas flexibles de estanqueidad, guías, muelles de torsión regulables y con guía de elevación en techo estándar, apertura manual automatizable, incluso torno, muelles de torsión, poleas, guías, accesorios y cerradura central con llave de seguridad y demás elementos necesarios para su instalación y funcionamiento, premarco de perfil tubular galvanizado y lacada para recepción a obra conforme indicaciones de fabricante, elaborada en taller, ajuste y montaje en obra (incluso ayudas de albañilería y electricidad). Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Medida la unidad totalmente montada y funcionando.|
+~C|E15AS030m4|u|PUERTA SECCIONAL INDUSTRIAL CHAPA SÁNDWICH 4,50x5,35 m AUTOMATIZABLE|4799.47|290722|0|
+~D|E15AS030m4|O01OB130\1\17.809\O01OB140\1\17.809\M02PAD010\1\17.809\P13GS115\1\1\P13WD250\1\2\|
+~A|E15AS030m4|GRUPO\AYUDAS\DOBLE\ELEVACION\IMPRESO\ELECTROMECANICO\EXPANDIDO\TALLER\MATERIALES\SANDWICH\GOFRADO\FOTOCELULA\INTEGRADO\ARMARIO\POLIURETANO\CHAPA\LAMINADO\EMISOR\CHAPAS\SECCIONAL\REGLAMENTO\DECLARACION\ACERO\ELECTRONICOS\MONTAJE\INCLUIR\CADENA\CIRCUITO\TORSION\ELABORADA\AJUSTE\ELECTRICIDAD\AUTOMATICA\PATILLAS\SILENCIOSA\DIGITAL\DISTANCIA\GUIAS\CAMARA\INDUSTRIAL\ESTANDAR\REFUERZO\EQUIPO\TECHO\MARCADO\PANELES\MONOCANAL\MUELLES\FIJACION\REGULABLES\ESTANQUEIDAD\ACCIONAMIENTO\ALBAÑILERIA\TRANSMISION\RECEPTOR\LACADO\MANIOBRA\PUERTA\SEGURIDAD\COMPONENTES\ELECTRONICO\CINCADO\PRESTACIONES\CONSTRUIDA\FLEXIBLES\INTERIOR\JUNTAS\ULTRASONICO\APERTURA\PULSADOR\|
+~T|E15AS030m4|Puerta seccional industrial de 4,50x5,35 m con paso peatonal tipo INKEMA o equivalente, construida en paneles de 40 mm de doble chapa de acero laminado, cincado y lacado color a definir por la DF, con cámara interior de poliuretano expandido y chapas de refuerzo, juntas flexibles de estanqueidad, guías, muelles de torsión regulables y con guía de elevación en techo estándar, apertura manual automatizable, incluso torno, muelles de torsión, poleas, guías, accesorios y cerradura central con llave de seguridad y demás elementos necesarios para su instalación y funcionamiento, premarco de perfil tubular galvanizado y lacada para recepción a obra conforme indicaciones de fabricante, elaborada en taller, ajuste y montaje en obra (incluso ayudas de albañilería y electricidad). Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Medida la unidad totalmente montada y funcionando.|
+~C|E15BC020|m|BARANDILLA ACERO LAMINADO, ENTREP. MALLA|77.62|270318|0|
+~D|E15BC020|O01OB130\1\0.534\O01OB140\1\0.534\P13TA030\1\4.2\P13VE060\1\0.8\P13BP080\1\1\E27HEC010\1\1.8\%PM0200\1\0.02\|
+~A|E15BC020|MACIZO\SENCILLO\TALLER\MATERIALES\LAMINADO\CALIENTE\REGLAMENTO\DECLARACION\ACERO\MONTAJE\INCLUIR\FABRICA\ELABORADA\FORMADA\BASTIDOR\ENTREPAÑO\MARCADO\ANCLAJE\ALBAÑILERIA\FORJADOS\CUADRADILLO\BARANDILLA\PRESTACIONES\PLETINA\RECIBIDO\BARROTES\|
+~T|E15BC020|Barandilla en acero macizo laminado en caliente formada por: bastidor de perfiles en L y U, entrepaño de malla lisa electrosoldada, pasamanos de tubo de 40 mm de diámetro y elementos para anclaje a elemento estructural metálico, fábrica o forjados, elaborada en taller y montaje en obra conforme a documentación gráfica, incluso p.p. de una mano de minio o antioxidante, dos manos de lacado con pintura al esmalte satinado, material de agarre y colocación. Medida la longitud ejecutada.|
+~C|E15EE010m1|u|ESCALERA METÁLICA TIPO A|4036.16|270318|0|
+~D|E15EE010m1|O01OB130\1\2.672\O01OB140\1\2.672\E02EMA120\1\0.72\E04ZAM010\1\0.72\E05AAL005\1\545\E05AP010m\1\2\E05AP010m2\1\2\P13EP020\1\20\P13EP020n\1\1\P13TA030\1\61.74\P13VE060\1\11.76\P13BP080\1\1.4\E27HEC010\1\46.8\E26IMP030\1\13.72\%PM0200\1\0.02\|
+~A|E15EE010m1|PERFILES\AYUDAS\IMPRIMACION\ESPESOR\TRAMOS\PERFIL\TALLER\RESISTENTE\MATERIALES\FUEGO\CHAPA\LAMINADO\REGLAMENTO\DECLARACION\ACERO\MONTAJE\INTERMEDIOS\INCLUIR\CONFORMADO\RECTA\PERIMETRO\MAXIMA\LAGRIMADA\ESTANDAR\MARCADO\ANTIOXIDANTE\MODULO\ALTURA\ALBAÑILERIA\ANCHO\BARANDILLA\MEDIOS\ESCALERA\EMERGENCIA\PRESTACIONES\ESTRUCTURA\PILARES\PELDAÑOS\CARGA\ZANCAS\PLANTA\|
+~T|E15EE010m1|Escalera metálica instalada en interior Tipo A, con directriz recta estándar de dos tramos por planta de 4,00 m de altura máxima y dos pilares intermedios, con un ancho útil de 100 cm, realizada la estructura con perfiles de acero laminado S 275JR en zancas y pilares HEB-120, peldaños de chapa estampada a definir por la DF de 2-3 mm de espesor en huella y tabica, barandilla de 0,90 m de altura con pasamanos d=40 y malla electrosoldada 50.50.4 enmarcada en perfil L y U de 30.30.3, desarrollada por todo su perímetro, con montantes del mismo perfil cada 150 cm, incluso imprimación antioxidante y lacado con esmalte mate, resistente al fuego REI-90, según CTE DB-SI 3, realizada en taller y montaje en obra. Mediada la unidad totalmente terminada según documentación gráfica.|
+~C|E15EE010m2|u|ESCALERA METÁLICA TIPO B|4744.79|270318|0|
+~D|E15EE010m2|O01OB130\1\2.672\O01OB140\1\2.672\E05AAL005\1\710\P13EP020\1\20\P13EP020n\1\2\P13TA030\1\61.95\P13VE060\1\11.8\P13BP080\1\14.75\E27HEC010\1\53.8\E26IMP030\1\17.82\%PM0200\1\0.02\|
+~A|E15EE010m2|PERFILES\AYUDAS\IMPRIMACION\ESPESOR\TRAMOS\PERFIL\TALLER\RESISTENTE\MATERIALES\FUEGO\CHAPA\LAMINADO\REGLAMENTO\DECLARACION\ACERO\MONTAJE\INTERMEDIOS\INCLUIR\CONFORMADO\RECTA\PERIMETRO\MAXIMA\LAGRIMADA\ESTANDAR\MARCADO\ANTIOXIDANTE\MODULO\ALTURA\ALBAÑILERIA\ANCHO\BARANDILLA\MEDIOS\ESCALERA\EMERGENCIA\PRESTACIONES\ESTRUCTURA\PILARES\PELDAÑOS\CARGA\ZANCAS\PLANTA\|
+~T|E15EE010m2|Escalera metálica instalada en interior tipo B, con directriz recta estándar de tres tramos por planta de 4,00 m de altura máxima y tres pilares intermedios, con un ancho útil de 100 cm, realizada la estructura con perfiles de acero laminado S 275JR en zancas y pilares HEB-120, peldaños de chapa estampada a definir por la DF de 2-3 mm de espesor en huella y tabica, barandilla de 0,90 m de altura con pasamanos d=40 y malla electrosoldada 50.50.4 enmarcada en perfil L y U de 30.30.3, desarrollada por todo su perímetro, con montantes del mismo perfil cada 150 cm, incluso imprimación antioxidante y lacado con esmalte mate, resistente al fuego REI-90, según CTE DB-SI 3, realizada en taller y montaje en obra. Mediada la unidad totalmente terminada según documentación gráfica.|
+~C|E15EE010m4|u|CIMENTACIÓN ESCALERA METÁLICA TIPO C|479.69|270318|0|
+~D|E15EE010m4|O01OB130\1\0.672\O01OB140\1\0.672\E02EMA120\1\1.065\E04ZAM010\1\1.065\E05AP010m\1\2\E05AP010m2\1\2\%PM0200\1\0.02\|
+~A|E15EE010m4|PERFILES\AYUDAS\IMPRIMACION\ESPESOR\TRAMOS\PERFIL\TALLER\RESISTENTE\MATERIALES\FUEGO\CHAPA\LAMINADO\REGLAMENTO\DECLARACION\ACERO\MONTAJE\INTERMEDIOS\INCLUIR\CONFORMADO\RECTA\PERIMETRO\MAXIMA\LAGRIMADA\ESTANDAR\MARCADO\ANTIOXIDANTE\MODULO\ALTURA\ALBAÑILERIA\ANCHO\BARANDILLA\MEDIOS\ESCALERA\EMERGENCIA\PRESTACIONES\ESTRUCTURA\PILARES\PELDAÑOS\CARGA\ZANCAS\PLANTA\|
+~T|E15EE010m4|Cimentación escalera metálica instalada en interior tipo C, con directriz recta estándar de dos tramos por planta de 4,00 m de altura máxima y dos pilares intermedios, con un ancho útil de 100 cm, realizada la estructura con perfiles de acero laminado S 275JR en zancas y pilares HEB-120,, según CTE DB-SI 3, realizada en taller y montaje en obra realizada conforme a documentación grafica e instrucciones de la DF. Mediada la unidad totalmente terminada según documentación gráfica.|
+~C|E20WBJ040|m|BAJANTE PVC SERIE B JUNTA PEGADA D=110 mm|10.37|270318|0|
+~D|E20WBJ040|O01OB170\1\0.067\O01OB180\1\0.067\P17VC060\1\1\P17VPC060\1\0.5\P17VPI060\1\0.3\P17VPA040\1\0.75\%PM0200\1\0.02\|
+~A|E20WBJ040|SERIE\FUEGO\JUNTA\ENCHUFE\INSTALACIONES\CONFORME\BAJANTE\CIERRE\INCORPORADO\INCLUYENDO\COLLARIN\DIAMETRO\INTERIORES\CODOS\RESIDUALES\ESPECIALES\COLOCADA\UNION\MEDIOS\MONTADA\PEGADA\EVACUACION\TOTALMENTE\AGUAS\PIEZAS\DERIVACIONES\SISTEMA\RESISTENCIA\|
+~T|E20WBJ040|Bajante de PVC, serie B, de 110 mm de diámetro, con sistema de unión por enchufe con junta pegada, conforme UNE EN1453-1; con una resistencia al fuego B-s1,d0, conforme UNE-EN 13501-1; colocada en instalaciones interiores de evacuación de aguas residuales, con collarín con cierre incorporado. Totalmente montada, incluyendo p.p. de piezas especiales (codos, derivaciones, etc) y p.p de medios auxiliares. Conforme a CTE DB HS-5.|
+~C|E20WJL020|m|BAJANTE PRELACADA D100 mm|16.73|270318|0|
+~D|E20WJL020|O01OB170\1\0.089\O01OB180\1\0.089\P17JL020\1\1.1\P17JL360\1\0.75\%PM0200\1\0.02\|
+~A|E20WJL020|CHAPA\CONEXIONADA\ACERO\CONFORME\BAJANTE\MATERIAL\PRELACADA\DIAMETRO\ESPECIALES\MEDIOS\PEQUEÑO\TOTALMENTE\PIEZAS\INSTALADA\CIRCULAR\|
+~T|E20WJL020|Bajante circular de chapa de acero prelacada de 100 mm de diámetro, formada por piezas preformadas, con sistema de unión por remaches, y sellado con silicona en los empalmes, colocadas con abrazaderas metálicas, instalada en el exterior del edificio. Totalmente instalada y conexionada, i/ p.p. de piezas especiales, pequeño material y medios auxiliares. Conforme a CTE DB HS-5.|
+~C|E20WNL050|m|CANALÓN PRELACADO CUADRADO DESARROLLO 900 mm|38.08|270318|0|
+~D|E20WNL050|O01OA030\1\0.312\O01OA050\1\0.156\P17NL080m\1\1.07\%PM0200\1\0.02\|
+~A|E20WNL050|GALVANIZADOS\ESPESOR\VISTO\INSTALADO\REMATES\FIJADO\CHAPA\CONEXIONADO\SECCION\ACERO\CONFORME\MATERIAL\SOLADURAS\PENDIENTE\SOPORTES\PRELACADA\PRELACADO\CANALON\PROBADO\ESPECIALES\ALERO\DESARROLLO\MEDIOS\PEQUEÑO\TOTALMENTE\MINIMA\CUADRADA\PIEZAS\COLOCADOS\CUADRADO\|
+~T|E20WNL050|Canalón visto de chapa de acero prelacada de 1 mm de espesor, de sección cuadrada, con un desarrollo de 1000 mm, rijidizado al alero mediante tirantes del mismo material colocados cada 50 cm, con una pendiente mínima de 1 %, conforme UNE-EN 612. Totalmente instalado, conexionado y probado, i/ p.p. de piezas especiales, boquillas, tapas y remates, soladuras, pequeño material y medios auxiliares. Conforme a CTE DB HS-5.|
+~C|E23DRR010|u|REJILLA VENTILACION LAMAS HORIZONTALES 200x200 mm|35.14|270318|0|
+~D|E23DRR010|O01OB170\1\0.045\O01OB190\1\0.089\P21DRR010m\1\1\%PM0200\1\0.02\|
+~A|E23DRR010|LAMAS\FIJAS\MONTAJE\RETORNO\HORIZONTALES\MARCO\REJILLA\EXTRUIDO\ALUMINIO\INSTALADA\|
+~T|E23DRR010|Rejilla de ventilación con lamas fijas a 45º fabricada en aluminio lacado de 200x200 mm, incluso tornillos de fijación.|
+~C|E26IMP030|m2|PROTECC. INCENDIO ESTRUCT. METÁLICA PINTURA IGNÍFUGA REI=90|40.79|270318|0|
+~D|E26IMP030|O01OA030\1\0.249\O01OA050\1\0.249\M11U080\1\0.249\P23J290\1\3.6\%PM0050\1\0.005\|
+~A|E26IMP030|COLOR\PERFILES\MONOCOMPONENTE\ELEVACION\ESPESOR\NORMA\OXIDOS\VIGAS\TENER\APLICADO\FUEGO\MEDIO\GRASAS\FUERA\LIBRE\PROTECC\NECESARIO\EQUIPOS\MICRAS\TRANSPORTE\METALICA\PROYECCION\PINTURA\TRATAMIENTO\BLANCO\MINUTOS\LIMPIEZA\APROX\LIMPIA\INCENDIO\MEDIOS\SOPORTE\CONSIDERACION\PROTECCION\TOTALMENTE\APLICACION\ESTRUCTURA\PILARES\PREVIO\IGNIFUGA\SUPERFICIE\RESITENCIA\RENDIMIENTO\ESTRUCT\|
+~T|E26IMP030|Protección contra el fuego de incendio de estructura metálica, para una resitencia al fuego de 90 minutos (REI-90), mediante la proyección de pintura ignífuga monocomponente al agua, en color blanco. Espesor medio aplicado de aprox. de 1700 micras, a tener en consideración para perfiles, pilares y vigas según norma UNE-EN 13381-8:2010. Rendimiento aprox. 2 kg/m2 por mm de espesor. Aplicación sobre superficie seca, limpia, libre de grasas y óxidos. Totalmente aplicado; i/p.p. de equipos de proyección, limpieza de tajo y medios auxiliares (excepto elevación y/o transporte). No incluye tratamiento previo del soporte si fuera necesario.|
+~C|E27HEC010|m2|ESMALTE SATINADO S/METAL|12.62|290722|0|
+~D|E27HEC010|O01OB230\1\0.312\P25OU060\1\0.35\P25JA100\1\0.2\P25WW220\1\0.08\|
+~A|E27HEC010|RASCADO\MANUAL\CERRAJERIA\MINIO\OXIDOS\SATINADO\MANOS\METALICA\PINTURA\ANTIOXIDANTE\LIMPIEZA\CARPINTERIA\METAL\ESMALTE\|
+~T|E27HEC010|Pintura al esmalte satinado, dos manos y una mano de minio o antioxidante sobre carpintería metálica o cerrajería, i/rascado de los óxidos y limpieza manual.|
+~C|EH00150N|m3|Canon gestion de mezcla bituminosa|4.27|070725|3|
+~T|EH00150N|Medido el volumen aparente descargado en almacén|
+~C|EMV120|m|Viga de madera laminada encolada.|0|270318|0|
+~X|EMV120|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~T|EMV120|Viga de madera laminada encolada homogénea de abeto (Abies alba) procedente del Norte y Nordeste de Europa con certificado PEFC, "MADERA PINOSORIA", de 200x640 mm de sección, clase resistente GL-24h y clase E1 en emisión de formaldehído según UNE-EN 14080; para clase de uso 1 según UNE-EN 335, con protección frente a agentes bióticos que se corresponde con la clase de penetración NP1 según UNE-EN 351-1, con acabado cepillado.
+Incluye: Replanteo y marcado de ejes, en los puntos de apoyo de las vigas. Colocación y fijación provisional de la viga. Aplomado y nivelación. Ejecución de las uniones. Comprobación final del aplomado y de los niveles.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, incluyendo las entregas.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas. Se consideran incluidos todos los elementos integrantes de la estructura señalados en los planos y detalles del Proyecto.|
+~C|EMV120m|m|Viga de madera laminada encolada.|0|270318|0|
+~X|EMV120m|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~T|EMV120m|Viga de madera laminada encolada homogénea de abeto rojo (Picea abies) procedente del Norte y Nordeste de Europa con certificado PEFC, de 240x600 mm de sección, clase resistente GL-24h y clase E1 en emisión de formaldehído según UNE-EN 14080; para clase de uso 1 según UNE-EN 335, con protección frente a agentes bióticos que se corresponde con la clase de penetración NP1 según UNE-EN 351-1, con acabado cepillado.
+Incluye: Replanteo y marcado de ejes, en los puntos de apoyo de las vigas. Colocación y fijación provisional de la viga. Aplomado y nivelación. Ejecución de las uniones. Comprobación final del aplomado y de los niveles.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, incluyendo las entregas.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas. Se consideran incluidos todos los elementos integrantes de la estructura señalados en los planos y detalles del Proyecto.|
+~E|ENT0001||Sergio García Gallego|C\\\\\\\\\\|\\\|
+~C|G02C060|m3|CARGA Y TRANSPORTE PLANTA RCD DE TIERRAS LIMPIAS<10 km CARGA MECÁNICA CON CANON|11.47|070725|0|
+~D|G02C060|M05PN010\1\0.285\M07CB010\1\0.107\M07N080sg\1\0.891\|
+~A|G02C060|PROPORCIONAL\TIERRAS\RESIDUOS\CANON\TRANSPORTISTA\PRODUCCION\CONSEJERIA\PARTE\MECANICA\DISTANCIA\TRANSPORTE\DECRETO\GESTION\DEMOLICION\MAQUINA\PLANTA\CARGA\VERTEDERO\CONSTRUCCION\AMBIENTE\COMUNIDAD\BASCULANTE\REGULA\AUTORIZADO\CAMION\CARGADO\MEDIO\LIMPIAS\MENOR\MEDIOS\FEBRERO\CORRESPONDIENTE\VUELTA\AUTONOMA\CONSIDERANDO\|
+~T|G02C060|Carga y transporte de tierras limpias al vertedero autorizado por transportista autorizado (por la Consejería de Medio Ambiente de la comunidad autónoma correspondiente), a una distancia menor de 10 km, considerando ida y vuelta, con camión basculante cargado a máquina, canon de vertedero, carga y parte proporcional de medios auxiliares. Según Real Decreto 105/2008, de 1 de febrero por el que se regula la producción y gestión de los residuos de construcción y demolición.|
+~C|G03BE040|u|ENTREGA, ALQUILER, RECOGIDA Y CANON DE CONTENEDOR RCD 8 m3 <10 km|135.38|070725|0|
+~D|G03BE040|M13O160\1\0.891\M07N200\1\3.562\|
+~A|G03BE040|PELIGROSOS\RESIDUO\RECOGIDA\RESIDUOS\CANON\PRODUCCION\CONSEJERIA\DECRETO\GESTION\DEMOLICION\CONTENEDOR\CONSTRUCCION\PERMITIDO\AMBIENTE\CAPACIDAD\ENTREGA\REGULA\AUTORIZADO\GESTOR\ALQUILER\MEDIO\FEBRERO\COSTE\|
+~T|G03BE040|Coste de contenedor de 8 m3 de capacidad para RCD, sólo permitido éste tipo de residuo en el contenedor por el gestor de residuos no peligrosos (autorizado por la Consejería de Medio Ambiente). Según Real Decreto 105/2008, de 1 de febrero por el que se regula la producción y gestión de los residuos de construcción y demolición.|
+~C|G03CC010SG|t|RECUPERACIÓN DE METALES MEZCLADO EN OBRA COMO RESIDUO VALORABLE|-55.11|290722|0|
+~D|G03CC010SG|O01OA070\1\6.234\M13O250\1\0.891\M13O380\1\0.891\P35BR090SG\1\1\|
+~A|G03CC010SG|AUTONOMA\MISMO\AMBIENTE\CONSTRUCCION\COMUNIDAD\RECUPERACION\DECRETO\MEDIO\ACERO\GESTION\VALORABLE\DEMOLICION\REGULA\PRODUCCION\EMPRESA\MEZCLADO\TRATAMIENTO\INCLUIDO\RESIDUOS\RESIDUO\AYUDA\MEDIDAS\PROTECCION\CORRESPONDIENTE\PESAJE\CONSEJERIA\COLECTIVAS\DESCARGA\PLANTA\FEBRERO\AUTORIZADA\|
+~T|G03CC010SG|Recuperación de metales mezclado como residuo valorable de obra en planta de tratamiento, incluido gestión del mismo por empresa autorizada (por la Consejería de Medio Ambiente de la comunidad autónoma correspondiente), incluido ayuda con peón para su pesaje y descarga. Según Real Decreto 105/2008, de 1 de febrero por el que se regula la producción y gestión de los residuos de construcción y demolición.|
+~C|G03CC100SG|t|RETIRADA DE RESIDUOS MADERA A PUNTO DE RECOGIDA PARA VALORIZ. DIST. MÁX. 30 km|32.03|290722|0|
+~D|G03CC100SG|O01OA070\1\0.445\M07CB005\1\0.891\|
+~T|G03CC100SG|Retirada de residuos de madera de obra o demolición a punto de rocogida para valorización situada a una distancia máxima de 30 km, formada por: carga, transporte y descarga. Medido el peso teórico retirado.|
+~C|G03CC200SG|t|RETIRADA DE RESIDUOS PAPEL/CARTÓN A PUNTO DE RECOGIDA PARA VALORIZ. DIST. MÁX. 30 km|51.49|290722|0|
+~D|G03CC200SG|O01OA070\1\1.336\M07CB005\1\0.891\|
+~T|G03CC200SG|Retirada de residuos de papel/cartón de obra o demolición a punto de rocogida para valorización situada a una distancia máxima de 30 km, formada por: carga, transporte y descarga. Medido el peso teórico retirado.|
+~C|G03CR010SG|u|ENTREGA, ALQUILER, RECOGIDA Y CANON DE CONTENEDOR VIDRIO 4 m3 >10 km|49.2|070725|0|
+~D|G03CR010SG|M13O130\1\0.891\M07N300SG\1\3.562\|
+~A|G03CR010SG|CONTENEDOR\AMBIENTE\CONSTRUCCION\COSTE\AUTORIZADO\DECRETO\MEDIO\CANON\GESTION\CAPACIDAD\PELIGROSOS\DEMOLICION\REGULA\PRODUCCION\RECOGIDA\PERMITIDO\RESIDUOS\RESIDUO\ENTREGA\GESTOR\ALQUILER\CONSEJERIA\FEBRERO\|
+~T|G03CR010SG|Coste del alquiler de contenedor de 4 m3 de capacidad para residuos inertes vítreos producidos en obras de construcción y/o demolición, retirado a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, incluso el servicio de entrega, recogida, transporte y canon de vertido.|
+~C|G03CR100SG|t|RETIRADA DE RESIDUOS PLASTICO A PUNTO DE RECOGIDA DIST. MÁX. 30 km|51.49|290722|0|
+~D|G03CR100SG|O01OA070\1\1.336\M07CB005\1\0.891\|
+~T|G03CR100SG|Retirada de residuos de plastico de obra o demolición a punto de rocogida para tratamiento situado a una distancia máxima de 30 km, formada por: carga, transporte y descarga. Medido el peso teórico retirado.|
+~C|G05B560|u|TRATAMIENTO BIDÓN 200 LITROS ENVASE PLÁSTICO CONTAMINADO|90.83|290722|0|
+~D|G05B560|O01OA070\1\0.089\P35BB110\1\1\P35BV140\1\0.5\P35BP160\1\1\|
+~A|G05B560|AUTONOMA\AMBIENTE\CONSTRUCCION\BOTES\ENVASES\COMUNIDAD\CONTAMINADO\ALMACENADAS\AUTORIZADO\PARTE\BIDON\ENVASE\DECRETO\BIDONES\MEDIO\GESTION\PRIMERA\DEMOLICION\REGULA\PRODUCCION\LITROS\SELLANTES\VACIOS\TRATAMIENTO\ADQUIRIRSE\ETIQUETACION\INSTALACION\RESIDUOS\DEBEN\SILICONA\PALETIZADOS\GESTOR\CORRESPONDIENTE\CONTAMINADOS\CONSEJERIA\PLASTICO\DESENCOFRANTE\PLANTA\FEBRERO\|
+~T|G05B560|Tratamiento en planta por gestor autorizado (por la Consejería de Medio Ambiente de la Comunidad Autónoma correspondiente) de envases de plástico vacíos contaminados (ej. botes de desencofrante, sellantes de silicona..) almacenadas en la instalación en bidones de 200 l. y paletizados, que deben adquirirse la primera vez, i/ etiquetación por parte de peón del bidón correspondiente. Según Real Decreto 105/2008, de 1 de febrero por el que se regula la producción y gestión de los residuos de construcción y demolición.|
+~C|HPH010|u|PERFORACIÓN HORMIGÓN PASO DE INSTALACIONES 160 mm|46.34|270318|0|
+~D|HPH010|M11HC160sg\1\0.962\O01OA060\1\0.962\%PM0200\1\0.02\|
+~T|HPH010|Perforación por vía seca en muro/vigas horizontal de hormigón macizo, de 172 mm de diámetro, hasta una profundidad máxima de 35 cm, realizada con perforadora con corona diamantada, para el paso de instalaciones. Incluso replanteo de las zonas a perforar, perforación con corona diamantada, fragmentación de los escombros en piezas manejables, retirada y acopio de escombros, limpieza de los restos de obra y carga manual de escombros sobre camión o contenedor. Medida la unidad realmente ejecutada.|
+~C|IE03800|m|Cable de cobre desnudo 35 mm2|2.33|070725|3|
+~C|IE0830e_1|u|Contactor II 16A|24.3|120526|3|
+~C|IE11300|u|Pica de acero cobrizado (2.00 m)|12.34|070725|3|
+~C|IE11301|u|Arqueta polipropileno toma de tierra 300x300 mm con tapa registro|13.82|070725|3|
+~C|ILA020|m|CANALIZACIÓN EXTERNA ENTERRADA|19.28|270318|0|
+~D|ILA020|O01OA030\1\0.053\O01OA070\1\0.053\P15UDT030\1\4\P27TT060\1\1.5\P01HMV080\1\0.07\%PM0200\1\0.02\|
+~T|ILA020|Canalización externa, desde red distribución hasta arqueta de entrada y desde la arqueta de entrada al registro de enlace de cada local, formada por 4 tubos de polietileno de 63 mm de diámetro, suministrado en rollo, resistencia a la compresión 450 N, resistencia al impacto 20 julios, ejecutada en zanja, con los tubos embebidos en un prisma de hormigón en masa HM-20/B/20/X0 con 6 cm de recubrimiento superior e inferior y 5,5 cm de recubrimiento lateral. Instalación enterrada. Incluso soportes separadores de tubos de PVC colocados cada 100 cm e hilo guía.|
+~C|IND020|m|CONDUCTO PARA LA CAPTACIÓN DEL RADÓN|0|270318|0|
+~X|IND020|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~T|IND020|Conducto para la captación del radón, formado por tubo corrugado de polietileno de alta densidad (PEAD/HDPE) color negro, de 160 mm de diámetro nominal, con perforado total a 360° en el valle del corrugado.
+Incluso replanteo y trazado del conducto, conexionado y comprobación de su correcto funcionamiento. Longitud medida según documentación gráfica de Proyecto.|
+~C|IND030|m|CONDUCTO PARA LA EXTRACCIÓN DEL RADÓN|37.95|270318|0|
+~D|IND030|O01OA030\1\0.297\O01OA060\1\0.297\P21DCL040m\1\1\P21DAG455\1\0.15\%PM2000\1\0.2\|
+~T|IND030|Conducto para la extracción del radón, formado por tubo liso de chapa galvanizada lacada de 0,6 mm de espesor y 160 mm de diámetro nominal, coronado por sombrete aspirador giratorio. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales; replanteo del recorrido del conducto y de la situación de los elementos de sujeción, presentación en seco de tubos y piezas especiales, fijación del material auxiliar para montaje y sujeción a la obra; montaje, conexionado y comprobación de su correcto funcionamiento. Medida la longitud realmente ejecutada según especificaciones de Proyecto.|
+~C|LCY015|u|PUERTA ACRISTALADA DE ENTRADA EDIFICIO ALUMINIO LACADO COLOR RPT 170x250|1266.97|290722|0|
+~D|LCY015|O01OB130\1\0.623\O01OB140\1\0.312\O01OB250\1\0.757\P12PW010\1\6.7\P12A03ccdm\1\1\P14BP210\1\1\P14EA300SG\1\4.25\P14KW050\1\16.8\P01DW090\1\6.38\|
+~X|LCY015|INFORMACION_GENERADOR\0d010106004c4359303135010000000000010000000007006c63795f303135001300000000000000000000000000000000000000000000000000000000000000010000000800000000000000080000000100000002000000000000000000000000000000000000000000000001000000000000000000000052b81e85eb39614\\\|
+~T|LCY015|Suministro y montaje de puerta de dos hojas practicable de aluminio con marco con RPT de 63 mm de sección, conforme a documentación gráfica, de aluminio lacado color de 60 micras a definir por la DF, de 170x250 cm de medidas totales. Con una transmitancia térmica de la carpintería máxima U=3,5 W/m2K. Compuesta por cerco, hojas y herrajes, manilla y herrajes con cerradura de seguridad. Elaborada en taller, totalmente montada y probada por la empresa instaladora mediante las correspondientes pruebas de servicio. Permeabilidad al aire según Norma UNE-EN 12207:2000-CLASE 3; estanqueidad al agua según Norma UNE-EN 12208:2000-CLASE E1200; resistencia al viento según Norma UNE-EN 12210:2000-CLASE C5. Instalada sobre precerco de aluminio. Doble acristalamiento de seguridad laminar 3+3/15/3+3 conjunto formado por vidrio exterior laminar incoloro de 3+3 mm compuesto por dos lunas de vidrio de 3 mm, unidas mediante doble lámina de butiral de polivinilo incoloro, cámara de aire deshidratada con perfil separador de aluminio y doble sellado perimetral de 15 mm, y vidrio interior laminar incoloro de 3+3 mm de espesor compuesto por dos lunas de vidrio de 3 mm, unidas mediante una lámina de butiral de polivinilo incoloro, incluido sellado perimetral de silicona neutra, sellado de juntas ajuste final en obra y limpieza. Perfilería, juntas y herrajes con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011, norma UNE-EN 14351-1.|
+~C|LIM010|u|Puerta seccional automática industrial 4,0x4,5|0|270318|0|
+~X|LIM010|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~T|LIM010|Puerta seccional industrial, de 4,0x4,5 m, formada por panel sándwich, de 45 mm de espesor, de doble chapa de acero cincado con núcleo aislante de espuma de poliuretano, acabado lacado de color RAL 9016 en la cara exterior y de color RAL 9002 en la cara interior, con mirilla central de 610x180 mm, formada por marco de material sintético y acristalamiento de polimetilmetacrilato (PMMA), juntas entre paneles y perimetrales de estanqueidad, guías laterales de acero galvanizado, herrajes de colgar, equipo de motorización, muelles de torsión, cables de suspensión, cuadro de maniobra con pulsador de control de apertura y cierre de la puerta y pulsador de parada de emergencia, sistema antipinzamiento para evitar el atrapamiento de las manos, en ambas caras y sistemas de seguridad en caso de rotura de muelle y de rotura de cable. Según UNE-EN 13241. Incluso limpieza y preparación de la superficie soporte, replante, montaje de la puerta, instalación de los mecanismos, conexionado eléctrico, ajuste y fijación de la puerta. Medida la unidad totalmente ejecutada y puesta en marcha.|
+~C|LIM0101|u|Puerta seccional automática industrial 4,5x5,1|0|270318|0|
+~X|LIM0101|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~T|LIM0101|Puerta seccional industrial, de 4,5x5.1 m, formada por panel sándwich, de 45 mm de espesor, de doble chapa de acero cincado con núcleo aislante de espuma de poliuretano, acabado lacado de color RAL 9016 en la cara exterior y de color RAL 9002 en la cara interior, con mirilla central de 610x180 mm, formada por marco de material sintético y acristalamiento de polimetilmetacrilato (PMMA), juntas entre paneles y perimetrales de estanqueidad, guías laterales de acero galvanizado, herrajes de colgar, equipo de motorización, muelles de torsión, cables de suspensión, cuadro de maniobra con pulsador de control de apertura y cierre de la puerta y pulsador de parada de emergencia, sistema antipinzamiento para evitar el atrapamiento de las manos, en ambas caras y sistemas de seguridad en caso de rotura de muelle y de rotura de cable. Según UNE-EN 13241. Incluso limpieza y preparación de la superficie soporte, replante, montaje de la puerta, instalación de los mecanismos, conexionado eléctrico, ajuste y fijación de la puerta. Medida la unidad totalmente ejecutada y puesta en marcha.|
+~C|LIM0102|Ud|Puerta seccional automática industrial, de paneles sándwich aislantes, de acero.|0|270318|0|
+~X|LIM0102|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~T|LIM0102|Puerta seccional industrial, de 5x5 m, formada por panel sándwich, de 40 mm de espesor, de doble chapa de acero cincado con núcleo aislante de espuma de poliuretano, acabado lacado de color RAL 9016 en la cara exterior y de color RAL 9002 en la cara interior, con mirilla central de 610x180 mm, formada por marco de material sintético y acristalamiento de polimetilmetacrilato (PMMA).
+Incluye: Limpieza y preparación de la superficie soporte. Replanteo. Montaje de la puerta. Instalación de los mecanismos. Conexionado eléctrico. Ajuste y fijación de la puerta. Puesta en marcha.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|M01DS170|u|Bomba impulsión fecales 0,75 kW|405.06|070725|2|
+~A|M01DS170|IMPULSION\BOMBA\FECALES\|
+~C|M01HE010|h|Bomba hormigón estacionaria 10-25 m3/h|29.3|160420|2|
+~A|M01HE010|ESTACIONARIA\HORMIGON\BOMBA\|
+~C|M02GMH010|h|Camión-grúa articulada telescópica 25 t|54.76|070725|2|
+~A|M02GMH010|ARTICULADA\TELESCOPICA\CAMION\|
+~C|M02PAD010|h|Plataforma articulada diesel 10 m|12.62|070725|2|
+~A|M02PAD010|ARTICULADA\PLATAFORMA\DIESEL\|
+~C|M03HH020|h|Hormigonera 200 l gasolina|2.28|070725|2|
+~A|M03HH020|HORMIGONERA\GASOLINA\|
+~C|M03HH065|h|Hormigonera 200 l eléctrica|1.82|070725|2|
+~A|M03HH065|ELECTRICA\HORMIGONERA\|
+~C|M05EC110|h|Miniexcavadora hidráulica cadenas 1,2 t|24.76|070725|2|
+~A|M05EC110|CADENAS\MINIEXCAVADORA\HIDRAULICA\|
+~C|M05EN020|h|Excavadora hidráulica neumáticos 84 CV|35.75|070725|2|
+~A|M05EN020|HIDRAULICA\EXCAVADORA\NEUMATICOS\|
+~C|M05EN030|h|Retroexcavadora hidráulica neumáticos 100 CV|43.1|070725|2|
+~A|M05EN030|RETROEXCAVADORA\NEUMATICOS\HIDRAULICA\|
+~C|M05PN010|h|Pala cargadora neumáticos 85 CV - 1,2 m3|27.29|070725|2|
+~A|M05PN010|NEUMATICOS\CARGADORA\|
+~C|M05RN020|h|Retrocargadora neumáticos 75 CV|23.22|070725|2|
+~A|M05RN020|NEUMATICOS\RETROCARGADORA\|
+~C|M05RN040|h|Mini retrocargadora mixta 3.000 kg|26.39|070725|2|
+~A|M05RN040|RETROCARGADORA\MIXTA\|
+~C|M05RN060|h|Retro-pala con martillo rompedor|35.5|070725|2|
+~A|M05RN060|RETRO\ROMPEDOR\MARTILLO\|
+~C|M07AF030|h|Dumper rígido descarga frontal 2000 kg 4x4|5.13|070725|2|
+~A|M07AF030|FRONTAL\DUMPER\RIGIDO\DESCARGA\|
+~C|M07CB005|h|Camión basculante de 8 t|25.04|070725|2|
+~A|M07CB005|BASCULANTE\CAMION\|
+~C|M07CB010|h|Camión basculante 4x2 de 10 t|26.77|070725|2|
+~A|M07CB010|BASCULANTE\CAMION\|
+~C|M07CB030|h|Camión basculante 6x4 de 20 t|33.41|070725|2|
+~A|M07CB030|BASCULANTE\CAMION\|
+~C|M07CG010|h|Camión con grúa 6 t|50.69|070725|2|
+~T|M07CG010|Camión con grúa de hasta 6 t.|
+~C|M07N080sg|m3|Canon de tierra a vertedero|0.93|070725|2|
+~A|M07N080sg|CANON\TIERRA\VERTEDERO\|
+~C|M07N200|t|Canon escombro sucio a planta RCD|30.68|070725|2|
+~A|M07N200|CANON\SUCIO\PLANTA\ESCOMBRO\|
+~C|M07N300SG|t|Canon de vertido vidrios|4.51|070725|2|
+~A|M07N300SG|CANON\LIMPIAS\VERTIDO\PARCELAS\TIERRAS\MEJORA\|
+~C|M08RB020|h|Bandeja vibrante 300 kg|4.49|070725|2|
+~A|M08RB020|BANDEJA\VIBRANTE\|
+~C|M08RL020|h|Rodillo manual lanza tándem 800 kg|5.14|070725|2|
+~A|M08RL020|MANUAL\RODILLO\TANDEM\LANZA\|
+~C|M11HC160sg|h|Perforadora con corona diamantada y soporte, por vía seca.|25.21|070725|2|
+~C|M11HF020|h|Fratasadora de hormigón helicóptero eléctrica|4.93|070725|2|
+~A|M11HF020|HELICOPTERO\HORMIGON\FRATASADORA\ELECTRICA\|
+~C|M11HM010|h|Proyector de mortero 3 m3/h|10.4|070725|2|
+~A|M11HM010|PROYECTOR\MORTERO\|
+~C|M11HR010|h|Regla vibrante eléctrica 230V a=2000 mm|2.02|070725|2|
+~A|M11HR010|VIBRANTE\REGLA\ELECTRICA\|
+~C|M11HR020|h|Regla vibrante eléctrica 3 m|6.75|070725|2|
+~A|M11HR020|VIBRANTE\REGLA\ELECTRICA\|
+~C|M11HV150|h|Vibrador hormigón 230V Aguja 50 mm|1.34|070725|2|
+~A|M11HV150|HORMIGON\VIBRADOR\AGUJA\|
+~C|M11U080|h|Airless medio|7.35|070725|2|
+~A|M11U080|MEDIO\AIRLESS\|
+~C|M12AA635|m2|Montaje y desm. and. h<8 m. Europeo|5.45|290722|2|
+~C|M12O010|h|Equipo oxicorte|2.41|070725|2|
+~A|M12O010|OXICORTE\EQUIPO\|
+~C|M13O110|u|Servicio entrega y recogida saco 1 m3|26.63|070725|2|
+~A|M13O110|SERVICIO\RECOGIDA\ENTREGA\|
+~C|M13O130|u|Entrega y recogida contenedor 4 m3 d>10 km|37.19|070725|2|
+~A|M13O130|CONTENEDOR\RECOGIDA\ENTREGA\|
+~C|M13O160|u|Entrega y recogida contenedor 8 m3 d<10 km|29.29|070725|2|
+~A|M13O160|RECOGIDA\CONTENEDOR\ENTREGA\|
+~C|M13O250|u|Alquiler contenedor chatarra 16 m3|69.36|070725|2|
+~A|M13O250|CONTENEDOR\CHATARRA\ALQUILER\|
+~C|M13O380|u|Cambio y entrega contenedor 50 km|98.79|070725|2|
+~A|M13O380|CONTENEDOR\CAMBIO\ENTREGA\|
+~C|M13W210|h|Maquinaria de elevación|54.97|070725|2|
+~A|M13W210|ELEVACION\ACH\SAINTGOBAIN\MAQUINARIA\|
+~C|MC00100|h|Compresor dos martillos|8.5|070725|2|
+~T|MC00100|Medidas las horas trabajables|
+~C|MK01300|h|Autovolquete|4.68|070725|2|
+~T|MK01300|Medidas las horas trabajadas|
+~C|O01OA020|h|Capataz|23.75|290722|1|
+~A|O01OA020|CAPATAZ\|
+~C|O01OA030|h|Oficial primera|23.48|290722|1|
+~A|O01OA030|OFICIAL\PRIMERA\|
+~C|O01OA040|h|Oficial segunda|22.69|290722|1|
+~A|O01OA040|SEGUNDA\OFICIAL\|
+~C|O01OA050|h|Ayudante|22.12|290722|1|
+~A|O01OA050|AYUDANTE\|
+~C|O01OA060|h|Peón especializado|22.02|290722|1|
+~A|O01OA060|ESPECIALIZADO\|
+~C|O01OA070|h|Peón ordinario|21.84|290722|1|
+~A|O01OA070|ORDINARIO\|
+~C|O01OA140|h|Cuadrilla F|39.68|290722|0|
+~D|O01OA140|O01OA040\1\0.891\O01OA070\1\0.891\|
+~A|O01OA140|CUADRILLA\|
+~C|O01OB010|h|Oficial 1ª encofrador|23.48|290722|1|
+~A|O01OB010|OFICIAL\ENCOFRADOR\|
+~C|O01OB020|h|Ayudante encofrador|22.12|290722|1|
+~A|O01OB020|ENCOFRADOR\AYUDANTE\|
+~C|O01OB030|h|Oficial 1ª ferralla|23.48|290722|1|
+~A|O01OB030|OFICIAL\FERRALLA\|
+~C|O01OB040|h|Ayudante ferralla|22.12|290722|1|
+~A|O01OB040|AYUDANTE\FERRALLA\|
+~C|O01OB130|h|Oficial 1ª cerrajero|23.48|290722|1|
+~A|O01OB130|OFICIAL\CERRAJERO\|
+~C|O01OB140|h|Ayudante cerrajero|22.12|290722|1|
+~A|O01OB140|AYUDANTE\CERRAJERO\|
+~C|O01OB150|h|Oficial 1ª carpintero|23.48|290722|1|
+~A|O01OB150|OFICIAL\CARPINTERO\|
+~C|O01OB160|h|Ayudante carpintero|22.12|290722|1|
+~A|O01OB160|CARPINTERO\AYUDANTE\|
+~C|O01OB170|h|Oficial 1ª fontanero calefactor|23.48|290722|1|
+~A|O01OB170|CALEFACTOR\OFICIAL\FONTANERO\|
+~C|O01OB180|h|Oficial 2ª fontanero calefactor|22.69|290722|1|
+~A|O01OB180|CALEFACTOR\OFICIAL\FONTANERO\|
+~C|O01OB190|h|Ayudante fontanero|22.12|290722|1|
+~A|O01OB190|FONTANERO\AYUDANTE\|
+~C|O01OB200|h|Oficial 1ª electricista|23.48|290722|1|
+~A|O01OB200|OFICIAL\ELECTRICISTA\|
+~C|O01OB220|h|Ayudante electricista|22.12|041225|1|
+~A|O01OB220|AYUDANTE\ELECTRICISTA\|
+~C|O01OB230|h|Oficial 1ª pintura|23.48|290722|1|
+~A|O01OB230|OFICIAL\PINTURA\|
+~C|O01OB250|h|Oficial 1ª vidriería|23.48|290722|1|
+~A|O01OB250|OFICIAL\VIDRIERIA\|
+~C|P01AA020|m3|Arena de río 0/6 mm|16.02|070725|3|
+~A|P01AA020|ARENA\|
+~C|P01AA030|t|Arena de río 0/6 mm|15.33|070725|3|
+~A|P01AA030|ARENA\|
+~C|P01AG020|t|Garbancillo 4/20 mm|12.81|070725|3|
+~A|P01AG020|GARBANCILLO\|
+~C|P01AG050|m3|Gravilla 20/40 mm|18.15|070725|3|
+~A|P01AG050|GRAVILLA\|
+~C|P01AG125|m3|Gravilla machaqueo 20/40 mm|20.16|070725|3|
+~A|P01AG125|GRAVILLA\MACHAQUEO\|
+~C|P01ARH030|t|Zahorra 0-40 reciclada|9.59|041225|3|
+~A|P01ARH030|ZAHORRA\RECICLADA\|
+~C|P01BT040|ud|Bloque termoarcilla 30x19x14|0.81|290722|3|
+~C|P01BT080|ud|Bloque termoarcilla 30x19x24|1.25|290722|3|
+~C|P01CC020|t|Cemento CEM II/B-P 32,5 N sacos|125.67|070725|3|
+~A|P01CC020|SACOS\CEMENTO\|
+~C|P01CC038|t|Cemento CEM II/B-L 32,5 N sacos|125.67|070725|3|
+~A|P01CC038|CEMENTO\SACOS\|
+~C|P01CC040|kg|Cemento CEM II/A-V 32,5 R sacos|0.12|070725|3|
+~A|P01CC040|SACOS\CEMENTO\|
+~C|P01DW050|m3|Agua|1.08|070725|3|
+~C|P01DW090|u|Pequeño material|1.58|070725|3|
+~A|P01DW090|MATERIAL\PEQUEÑO\|
+~C|P01EM290|m3|Madera pino encofrar 26 mm|246.05|070725|3|
+~A|P01EM290|MADERA\ENCOFRAR\|
+~C|P01EW620|u|Material de ensamble estructural madera|22.6|290722|3|
+~A|P01EW620|MATERIAL\ENSAMBLE\ESTRUCTURAL\MADERA\|
+~C|P01EW630red|m3|Madera laminada en estructura|1614.33|290722|3|
+~A|P01EW630red|MADERA\LAMINADA\ESTRUCTURA\|
+~C|P01FA064|t|Mortero cola gran formato blanco C2 TE S2|480.35|070725|3|
+~A|P01FA064|BLANCO\MORTERO\FORMATO\|
+~C|P01HAV190|m3|Hormigón HA-25/B/20/XC1 central|98|290722|3|
+~A|P01HAV190|HORMIGON\CENTRAL\|
+~C|P01HAV360|m3|Hormigón HA-25/P/20/X0 central|98|290722|3|
+~A|P01HAV360|HORMIGON\CENTRAL\|
+~C|P01HMC030|m3|Hormigón HM-25/P/20/X0 central|98|290722|3|
+~A|P01HMC030|HORMIGON\CENTRAL\|
+~C|P01HMV080|m3|Hormigón HM-20/B/20/X0 central|95|290722|3|
+~A|P01HMV080|HORMIGON\CENTRAL\|
+~C|P01HMV220|m3|Hormigón HM-20/P/20/X0 central|95|290722|3|
+~A|P01HMV220|HORMIGON\CENTRAL\|
+~C|P01HMV250|m3|Hormigón HM-20/P/40/X0 central|95|290722|3|
+~A|P01HMV250|HORMIGON\CENTRAL\|
+~C|P01HW060|m3|Bombeo mortero 40 a 100 m3|10.94|070725|3|
+~A|P01HW060|BOMBEO\MORTERO\|
+~C|P01LG910|u|Rasillón cerámico machihembrado 100x25x4 cm|1.12|070725|3|
+~A|P01LG910|MACHIHEMBRADO\RASILLON\CERAMICO\|
+~C|P01LH130|mu|Ladrillo hueco doble 24x11,5x7 cm|89.76|070725|3|
+~A|P01LH130|DOBLE\HUECO\LADRILLO\|
+~C|P01LT040|mu|Ladrillo perforado tosco 24x11,5x7 cm|107.72|070725|3|
+~A|P01LT040|TOSCO\LADRILLO\PERFORADO\|
+~C|P01MC030|m3|Mortero cemento gris CEM-II/B-M 32,5 M-7,5|78.86|070725|3|
+~A|P01MC030|MORTERO\CEMENTO\|
+~C|P01MC040|m3|Mortero cemento gris CEM-II/B-M 32,5 M-5|66.41|070725|3|
+~A|P01MC040|MORTERO\CEMENTO\|
+~C|P01MC043|m3|Mortero cemento gris CEM-II/B-P 32,5 N M-2,5|55.02|070725|3|
+~A|P01MC043|MORTERO\CEMENTO\|
+~C|P01MS240|t|Mortero revoco ext. hidrófugo blanco(GP-CSIII-W2)|133.58|070725|3|
+~A|P01MS240|REVOCO\BLANCO\MORTERO\HIDROFUGO\|
+~C|P01UA260|u|Masilla poliuretano adhesivo-sellado (cartucho 300 ml)|5.83|070725|3|
+~A|P01UA260|POLIURETANO\ADHESIVO\MASILLA\SELLADO\CARTUCHO\|
+~C|P01UC030|kg|Puntas de acero 20x100 mm cabeza plana|1.67|070725|3|
+~A|P01UC030|ACERO\PUNTAS\PLANA\CABEZA\|
+~C|P02CVC010|u|Codo M-H PVC junta elástica 45º DN 160 mm|11.94|070725|3|
+~A|P02CVC010|ELASTICA\JUNTA\|
+~C|P02CVC300|u|Codo M-H PVC junta pegada 87,5º DN 110 mm gris|3.36|070725|3|
+~A|P02CVC300|JUNTA\PEGADA\|
+~C|P02CVC320|u|Codo M-H PVC junta pegada 87,5º DN 160 mm gris|8.02|070725|3|
+~A|P02CVC320|JUNTA\PEGADA\|
+~C|P02CVC400|u|Codo 87,5º largo PVC DN 110 mm|2.81|070725|3|
+~A|P02CVC400|LARGO\|
+~C|P02CVM005|u|Manguito H-H PVC s/tope junta elástica DN=125 mm|7.08|070725|3|
+~A|P02CVM005|ELASTICA\JUNTA\MANGUITO\|
+~C|P02CVM010|u|Manguito H-H PVC s/tope junta elástica DN=160 mm|10.78|070725|3|
+~A|P02CVM010|ELASTICA\JUNTA\MANGUITO\|
+~C|P02CVM020|u|Manguito H-H PVC s/tope junta elástica DN=200 mm|18.43|070725|3|
+~A|P02CVM020|ELASTICA\JUNTA\MANGUITO\|
+~C|P02CVM030|u|Manguito H-H PVC s/tope junta elástica DN=250 mm|62.95|070725|3|
+~A|P02CVM030|ELASTICA\JUNTA\MANGUITO\|
+~C|P02CVM040|u|Manguito H-H PVC s/tope junta elástica DN=315 mm|100.23|070725|3|
+~A|P02CVM040|ELASTICA\JUNTA\MANGUITO\|
+~C|P02CVW010|kg|Lubricante tubos PVC junta elástica|8.91|070725|3|
+~A|P02CVW010|ELASTICA\TUBOS\JUNTA\LUBRICANTE\|
+~C|P02CVW030|kg|Adhesivo tubos PVC junta pegada|16.64|070725|3|
+~A|P02CVW030|TUBOS\JUNTA\ADHESIVO\PEGADA\|
+~C|P02CVW034|u|Abrazadera metálica tubos PVC 110 mm|1.97|070725|3|
+~A|P02CVW034|TUBOS\ABRAZADERA\METALICA\|
+~C|P02CVW040|u|Abrazadera metálica tubo colgado PVC D=160 mm|2.96|070725|3|
+~A|P02CVW040|ABRAZADERA\METALICA\COLGADO\|
+~C|P02EAT040|u|Tapa cuadrada HA e=6 cm 70x70 cm|22.41|070725|3|
+~A|P02EAT040|CUADRADA\|
+~C|P02EAT060|u|Tapa cuadrada HA e=6 cm 90x90 cm|21.79|070725|3|
+~A|P02EAT060|CUADRADA\|
+~C|P02EPT020|u|Cerco/tapa FD/40Tn junta insonorizada D=60 cm|139.25|070725|3|
+~A|P02EPT020|JUNTA\CERCO\INSONORIZADA\|
+~C|P02EPT070m|u|Cerco/tapa FD/B-125 hormigonable 60x60 cm|117.99|070725|3|
+~A|P02EPT070m|CERCO\HORMIGONABLE\|
+~C|P02EPW020|u|Pates acero galvanizado 30x25 cm|4.43|070725|3|
+~A|P02EPW020|ACERO\PATES\GALVANIZADO\|
+~C|P02RVC060|m|Tubo drenaje PVC corrugado simple SN2 DN=160 mm|5.55|070725|3|
+~A|P02RVC060|SIMPLE\CORRUGADO\DRENAJE\|
+~C|P02TVE005|m|Tubo PVC estructurado junta elástica SN4 D=125 mm|4.8|070725|3|
+~A|P02TVE005|ELASTICA\ESTRUCTURADO\JUNTA\|
+~C|P02TVE010|m|Tubo PVC estructurado junta elástica SN4 D=160 mm|7.38|070725|3|
+~A|P02TVE010|ELASTICA\ESTRUCTURADO\JUNTA\|
+~C|P02TVE015|m|Tubo PVC estructurado junta elástica SN4 D=200 mm|10.64|070725|3|
+~A|P02TVE015|ELASTICA\ESTRUCTURADO\JUNTA\|
+~C|P02TVE020|m|Tubo PVC estructurado junta elástica SN4 D=250 mm|17.69|070725|3|
+~A|P02TVE020|ELASTICA\ESTRUCTURADO\JUNTA\|
+~C|P02TVE025|m|Tubo PVC estructurado junta elástica SN4 D=315 mm|26.91|070725|3|
+~A|P02TVE025|ELASTICA\ESTRUCTURADO\JUNTA\|
+~C|P02TVO450|m|Tubo PVC liso evacuación encolado D=110 mm|2.05|070725|3|
+~A|P02TVO450|ENCOLADO\EVACUACION\|
+~C|P02TVO470|m|Tubo PVC liso evacuación encolado D=160 mm|3.59|070725|3|
+~A|P02TVO470|ENCOLADO\EVACUACION\|
+~C|P03AAA020|kg|Alambre atar 1,30 mm|0.79|070725|3|
+~A|P03AAA020|ALAMBRE\|
+~C|P03ACA080|kg|Acero corrugado B 400 S/SD en barra|0.72|070725|3|
+~A|P03ACA080|ACERO\BARRA\CORRUGADO\|
+~C|P03ACD010|kg|Acero corrugado elab. B 500 SD|0.84|070725|3|
+~A|P03ACD010|ACERO\CORRUGADO\|
+~C|P03ALP010|kg|Acero laminado S 275 JR|0.89|070725|3|
+~A|P03ALP010|LAMINADO\ACERO\|
+~C|P03AMU010|m2|Malla electrosoldada B500 SD/T #150x300x5 mm - 1,541 kg/m2|1.34|070725|3|
+~A|P03AMU010|MALLA\ELECTROSOLDADA\|
+~C|P03AMV020|m2|Malla electrosoldada B500 SD/T #200x200x5 mm - 1,400 kg/m2|1.75|070725|3|
+~A|P03AMV020|MALLA\ELECTROSOLDADA\|
+~C|P03AMV060|m2|Malla electrosoldada B500 SD/T #200x200x12 mm - 8,073 kg/m2|8.24|070725|3|
+~A|P03AMV060|MALLA\ELECTROSOLDADA\|
+~C|P04RR070|kg|Mortero revoco CSIV-W2|0.13|070725|3|
+~A|P04RR070|REVOCO\MORTERO\|
+~C|P04RW020|m2|Malla fibra vidrio 10x10 mm 110 g/m2|0.48|070725|3|
+~A|P04RW020|FIBRA\MALLA\VIDRIO\|
+~C|P04RW230|m|Junquillo PVC|0.29|070725|3|
+~A|P04RW230|JUNQUILLO\|
+~C|P05CGP310m|m|Remate acero prelacado a=50 cm e=0,6 mm|8.37|070725|3|
+~A|P05CGP310m|ACERO\PRELACADO\REMATE\|
+~C|P05WTA110m|m2|Panel sándwich cubierta acero prelacado+PIR+acero prelacado 100 mm|33.58|290722|3|
+~A|P05WTA110m|CUBIERTA\PANEL\SANDWICH\ACERO\PRELACADO\|
+~C|P06BI010|kg|Imprimación asfáltica para láminas bituminosas|1.54|070725|3|
+~A|P06BI010|LAMINAS\IMPRIMACION\ASFALTICA\BITUMINOSAS\|
+~C|P06BSN010|m2|Lámina betún modific. elastómero LBM-30 FV (SBS -20ºC)|3.54|070725|3|
+~A|P06BSN010|LAMINA\ELASTOMERO\MODIFIC\BETUN\|
+~C|P06BSN040|m2|Lámina betún modific. elastómero LBM-40 FP (SBS -20ºC)|4.27|070725|3|
+~A|P06BSN040|LAMINA\ELASTOMERO\MODIFIC\BETUN\|
+~C|P06GL020|m2|Geotextil poliéster no tejido 150 gr/m2|0.6|070725|3|
+~A|P06GL020|TEJIDO\GEOTEXTIL\POLIESTER\|
+~C|P06GL030|m2|Geotextil poliéster no tejido 200 gr/m2|0.72|070725|3|
+~A|P06GL030|TEJIDO\GEOTEXTIL\POLIESTER\|
+~C|P06GP040|m2|Geotextil polipropileno no tejido 125 g/m2|0.83|070725|3|
+~A|P06GP040|TEJIDO\GEOTEXTIL\POLIPROPILENO\|
+~C|P06P020|m2|Lám. Polietileno Galga 600 (Transparente)|0.49|070725|3|
+~A|P06P020|GALGA\TRANSPARENTE\POLIETILENO\|
+~C|P06WC011|u|Cazoleta desagüe sifónico D=110 mm|25.73|070725|3|
+~A|P06WC011|CAZOLETA\DANOSA\DESAGUE\SIFONICO\|
+~C|P06WC091|u|Paragravillas|7.13|290722|3|
+~A|P06WC091|DANOSA\PARAGRAVILLAS\|
+~C|P06WJ301|m|Fondo junta polietileno 30 mm|0.85|070725|3|
+~A|P06WJ301|JUNTA\FOSROC\POLICORD\POLIETILENO\FONDO\|
+~C|P06WJ370|u|Masilla sellado juntas  PU (cartucho 600 ml)|8.52|070725|3|
+~A|P06WJ370|FOSROC\MASILLA\NITOSEAL\SELLADO\CARTUCHO\JUNTAS\|
+~C|P07TX620|m2|Panel XPS liso 60 mm resistencia compresión >300 kPa|5.64|070725|3|
+~A|P07TX620|PANEL\COMPRESION\RESISTENCIA\|
+~C|P07W340|m2|Film PE transparente e=0,2 mm|0.31|070725|3|
+~A|P07W340|TRANSPARENTE\|
+~C|P08H010|kg|Endurec. superf. pavim. hormigón árido cuarzo color natural|0.66|070725|3|
+~A|P08H010|COLOR\NATURAL\SUPERF\HORMIGON\CUARZO\ENDUREC\PAVIM\ARIDO\|
+~C|P08H040|l|Aditivo curado pavim. hormigón / mortero incoloro|3.65|070725|3|
+~A|P08H040|ADITIVO\HORMIGON\INCOLORO\CURADO\MORTERO\PAVIM\|
+~C|P08H050|m|Sellado de juntas 4 mm masilla poliuretano|3.66|070725|3|
+~A|P08H050|POLIURETANO\MASILLA\SELLADO\JUNTAS\|
+~C|P08XW030|u|Junta dilatación 10 cm/16 m2 pavimento|0.53|070725|3|
+~A|P08XW030|DILATACION\JUNTA\PAVIMENTO\|
+~C|P10AH130|u|Albardilla hormigón prefabricado blanco L=50 cm B=25 cm|8.58|070725|3|
+~A|P10AH130|HORMIGON\ALBARDILLA\BLANCO\PREFABRICADO\|
+~C|P10VP610m|m|Vierteaguas pendiente goterón simple hormigón polímero 305 mm e=25 mm|18.81|070725|3|
+~A|P10VP610m|GOTERON\POLIMERO\VIERTEAGUAS\PENDIENTE\HORMIGON\SIMPLE\|
+~C|P12A03ccdm|u|Puerta practicable aluminio lacado RPT 60 mm 170x250 cm|750.31|290722|3|
+~A|P12A03ccdm|PRACTICABLE\BLANCO\LACADO\PUERTA\ALUMINIO\|
+~C|P12A14sg2|u|Ventanal oscilobatiente c/ fijo aluminio lacado color RPT 63 mm 400x75 cm|502|290722|3|
+~A|P12A14sg2|COLOR\VENTANA\LACADO\ALUMINIO\OSCILOBATIENTE\|
+~C|P12A14sg3|u|Ventanal oscilobatiente aluminio lacado color RPT 63 mm 172x75 cm|336.6|290722|3|
+~A|P12A14sg3|COLOR\VENTANA\LACADO\ALUMINIO\OSCILOBATIENTE\|
+~C|P12A31db|u|Ventana aluminio lacado color cerramiento fijo para vidrio doble|115.43|290722|3|
+~A|P12A31db|COLOR\DOBLE\VENTANA\ACRISTALAR\PRACTICABLE\LACADO\CERRAMIENTO\VIDRIO\ALUMINIO\|
+~T|P12A31db|Ventana de aluminio 20% practicable para acristalar doble.|
+~C|P12PW010|m|Premarco aluminio|5.66|290722|3|
+~A|P12PW010|PREMARCO\ALUMINIO\|
+~C|P13BP080|m|Pasamanos tubo D=40 mm|18.79|290722|3|
+~A|P13BP080|PASAMANOS\|
+~C|P13EP020|u|Peldaño chapa acero galvanizado perforado h=28 cm, t=17,5 cm|39.21|290722|3|
+~A|P13EP020|PELDAÑO\CHAPA\ACERO\PERFORADO\GALVANIZADO\|
+~C|P13EP020n|u|Meseta chapa acero galvanizado perforado 110x100 cm, t 17,5 cm|157.09|290722|3|
+~A|P13EP020n|PELDAÑO\CHAPA\ACERO\PERFORADO\GALVANIZADO\|
+~C|P13GS110|u|Puerta seccional industrial 4,00x4,50 m|2200|290722|3|
+~A|P13GS110|SECCIONAL\INDUSTRIAL\PUERTA\|
+~C|P13GS115|u|Puerta seccional industrial 4,50x5,35 m|3431.78|290722|3|
+~A|P13GS115|SECCIONAL\INDUSTRIAL\PUERTA\|
+~C|P13TA030|m|Angular acero 30x30x3 mm|1.84|070725|3|
+~A|P13TA030|ACERO\ANGULAR\|
+~C|P13TP010|kg|Palastro 15 mm|1.08|070725|3|
+~A|P13TP010|PALASTRO\|
+~C|P13VE060|m2|Malla electrosoldada galvanizada gris 50x50x4 mm|3.14|070725|3|
+~A|P13VE060|MALLA\GALVANIZADA\ELECTROSOLDADA\|
+~C|P13WD250|u|Transporte a obra|165.42|290722|3|
+~A|P13WD250|TRANSPORTE\|
+~C|P14BP210|u|Cerradura llave y manivela|35.5|290722|3|
+~A|P14BP210|MANIVELA\CERRADURA\LLAVE\|
+~C|P14EA180|m2|Doble acristalamiento templado laminado 4/15/3+3 mm|103.23|290722|3|
+~A|P14EA180|DOBLE\LAMINADO\TEMPLADO\ACRISTALAMIENTO\|
+~C|P14EA300SG|m2|Doble acristalamiento laminado baja emisividad 3+3/15/3+3|87.97|290722|3|
+~A|P14EA300SG|DOBLE\CONTROL\EMISIVIDAD\ACRISTALAMIENTO\SOLAR\|
+~C|P14KW050|m|Sellado con silicona incolora|1.19|290722|3|
+~C|P14KW060|m|Sellado con silicona neutra|0.9|290722|3|
+~A|P14KW060|NEUTRA\SELLADO\SILICONA\|
+~C|P15FD010|u|Interruptor diferencial 2x25A-30 mA Clase AC|49.37|290722|3|
+~A|P15FD010|CLASE\INTERRUPTOR\DIFERENCIAL\|
+~C|P15FHS020|u|Caja distrib. con puerta superficie 12 elementos|20.52|020116|3|
+~A|P15FHS020|DISTRIB\PUERTA\SUPERFICIE\|
+~C|P15FRB040|u|Interr. magnetotérmico 25A (II) Clase AC - Curva C|18|290722|3|
+~A|P15FRB040|CLASE\INTERR\CURVA\MAGNETOTERMICO\|
+~C|P15FRU020|u|Interr. magnetotérmico 16A (I+N) Clase AC - Curva C|6.92|290722|3|
+~A|P15FRU020|CLASE\INTERR\CURVA\MAGNETOTERMICO\|
+~C|P15GK080|u|Caja registro superficie estanca 105x105 mm|2.48|020116|3|
+~A|P15GK080|ESTANCA\REGISTRO\SUPERFICIE\|
+~C|P15IA090|u|Base de enchufe en superficie IP-55|10.85|020116|3|
+~A|P15IA090|ENCHUFE\SUPERFICIE\|
+~C|P15NCT020|m|Cable Cu 0,6/1kV RZ1-K (AS) B2ca-s1a,d1,a1 - 3x2,5 mm2|1.85|290722|3|
+~A|P15NCT020|CABLE\|
+~C|P15UDT030|m|Tubo PEAD flex. doble pared D=63 mm|2.36|070725|3|
+~A|P15UDT030|DOBLE\PARED\|
+~C|P15UDT050|m|Tubo PEAD flex. doble pared D=90 mm|3.47|070725|3|
+~A|P15UDT050|DOBLE\PARED\|
+~C|P15UEH020|m|Tubo PVC rígido blind. GP-7 enchuf. D=20 mm libre halógenos|3.12|020116|3|
+~A|P15UEH020|RIGIDO\LIBRE\BLIND\ENCHUF\HALOGENOS\|
+~C|P17JL020|m|Bajante prelacada D=100 mm e=0,6 mm|10.2|070725|3|
+~A|P17JL020|BAJANTE\PRELACADA\|
+~C|P17JL360|u|Abrazadera prelacada D=100 mm|1.43|070725|3|
+~A|P17JL360|ABRAZADERA\PRELACADA\|
+~C|P17NL080m|m|Canalón prelacado cuadrado 900x0,8 mm|24.81|070725|3|
+~A|P17NL080m|PRELACADO\CANALON\CUADRADO\|
+~C|P17VC060|m|Tubo PVC serie B junta pegada 110 mm|2.07|070725|3|
+~A|P17VC060|SERIE\JUNTA\PEGADA\|
+~C|P17VPA040|u|Abrazadera tubo PVC 110 mm|2.03|070725|3|
+~A|P17VPA040|ABRAZADERA\|
+~C|P17VPC060|u|Codo M-H 87º PVC serie B junta pegada 110 mm|3.46|070725|3|
+~A|P17VPC060|SERIE\JUNTA\PEGADA\|
+~C|P17VPI060|u|Injerto M-H 45º PVC serie B junta pegada 110 mm|5.86|070725|3|
+~A|P17VPI060|INJERTO\SERIE\JUNTA\PEGADA\|
+~C|P21DAG455|u|Sombrerete Galvan. Lacado Giratorio D=160 mm|51.01|070725|3|
+~A|P21DAG455|GIRATORIO\GALVAN\SOMBRERETE\|
+~L|P21DAG455||TEX\CV81qZEQ54r84YWE6wE7MAy4.rtf\||
+~C|P21DCL040m|m|Tubo liso lacado autoconect. 0,6 mm D=160 mm|10.47|070725|3|
+~A|P21DCL040m|GALVAN\AUTOCONECT\|
+~C|P21DRR010m|u|Rejilla ventilación 200x200 mm|31.42|070725|3|
+~A|P21DRR010m|RETORNO\REJILLA\|
+~C|P23J290|kg|Pintura intumescente monocomponente al agua|7.61|070725|3|
+~A|P23J290|MONOCOMPONENTE\INTUMESCENTE\PINTURA\|
+~C|P25JA100|l|Esmalte laca poliuretano satinada color|10.29|070725|3|
+~A|P25JA100|COLOR\POLIURETANO\ESMALTE\SATINADA\|
+~C|P25OU060|l|Minio de plomo marino|9.02|070725|3|
+~A|P25OU060|PLOMO\MINIO\MARINO\|
+~C|P25OU080|l|Minio electrolítico|6.71|070725|3|
+~A|P25OU080|MINIO\ELECTROLITICO\|
+~C|P25WW220|u|Pequeño material|0.82|070725|3|
+~A|P25WW220|MATERIAL\PEQUEÑO\|
+~C|P26TPA380|m|Tubería polietileno AD PE100 PN16 DN=32 mm|0.65|070725|3|
+~A|P26TPA380|TUBERIA\POLIETILENO\|
+~C|P27TT060|u|Soporte separador 63 mm 4 alojamientos|0.27|070725|3|
+~A|P27TT060|ALOJAMIENTOS\SEPARADOR\SOPORTE\|
+~C|P35BB110|u|Bidón adecuado 200 l|21.23|290722|3|
+~A|P35BB110|BIDON\ADECUADO\|
+~C|P35BP160|u|Tratamiento bidón envases plástico contaminados|64.21|070725|3|
+~A|P35BP160|ENVASES\BIDON\TRATAMIENTO\CONTAMINADOS\PLASTICO\|
+~C|P35BR090SG|t|Recuperación de metales mezclados en obra como residuo valorable|-341.08|070725|3|
+~A|P35BR090SG|RECUPERACION\VALORABLE\FUNDIDO\RESIDUO\LATON\|
+~C|P35BV140|u|Palet zona residuos|6.89|070725|3|
+~A|P35BV140|PALET\RESIDUOS\|
+~C|QTX130|m²|Sistema Integral "ONDULINE" de impermeabilización y aislamiento térmico por el exterior de cubierta inclinada.|0|270318|0|
+~X|QTX130|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~T|QTX130|Sistema Integral "ONDULINE" de impermeabilización y aislamiento térmico por el exterior de cubierta inclinada, sobre soporte discontinuo de madera, compuesto por: AISLAMIENTO TÉRMICO: panel sándwich machihembrado, Ondutherm H16+A100+FAB10 "ONDULINE", compuesto de: cara exterior de tablero de aglomerado hidrófugo de 16 mm de espesor, núcleo aislante de espuma de poliestireno extruido de 100 mm de espesor y cara interior de friso de abeto barnizado, de 10 mm de espesor, de 2500x600 mm, fijado al soporte mediante clavos, Espiral "ONDULINE"; IMPERMEABILIZACIÓN: placa bajo teja, asfáltica DRS, BT-200 "ONDULINE", fijada al soporte con clavos, Espiral "ONDULINE"; COBERTURA: tejas cerámicas curvas, acabado con engobe color rojo, 40,8x15x11,6 cm, fijadas con espuma de poliuretano, Ondufoam "ONDULINE" y ganchos "ONDULINE". Incluso pieza de remate de madera para el cierre y protección de los paneles en aleros y laterales, masilla de poliuretano, Onduflex 300 (300 cm³) "ONDULINE", para sellado de juntas entre paneles y lámina autoadhesiva autoprotegida Ondufilm "ONDULINE", para sellado de juntas entre paneles y entre paneles y encuentros.
+Criterio de valoración económica: El precio no incluye la superficie soporte ni los puntos singulares y las piezas especiales de la cobertura.
+Incluye: Limpieza de la superficie soporte. Replanteo y corte de los paneles. Colocación y fijación del panel sándwich. Colocación y fijación de la placa bajo teja. Sellado de juntas. Fijación de las tejas con espuma.
+Criterio de medición de proyecto: Superficie del faldón medida en verdadera magnitud, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en verdadera magnitud, la superficie realmente ejecutada según especificaciones de Proyecto.|
+~C|QUN040|m²|Tablero de panel sándwich, para formación de faldón en cubierta inclinada.|0|270318|0|
+~X|QUN040|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\|
+~T|QUN040|Tablero de panel sándwich machihembrado en las cuatro caras, Thermochip Plus, TDH 10 - 100 - 19 "THERMOCHIP", compuesto de: cara exterior de tablero de aglomerado hidrófugo de 19 mm de espesor, con lámina impermeabilizante y altamente transpirable, de 0,02 m de espesor de aire equivalente frente a la difusión de vapor de agua, según UNE-EN 1931, permeabilidad al aire 0,02 m³/h·m² a 50 Pa, núcleo aislante de espuma de poliestireno extruido, de 100 mm de espesor y cara interior de friso de DM, de 10 mm de espesor, con rechapado de madera de castaño, acabada con barniz, de 2400x550 mm, transmitancia térmica 0,327 W/(m²K), Euroclase F de reacción al fuego, según UNE-EN 13501-1, fijado mecánicamente sobre soporte discontinuo de madera; para formación de faldón en cubierta inclinada. Incluso tornillos autorroscantes, para fijación a soporte de madera; cinta autoadhesiva para sellado de juntas.
+Incluye: Replanteo. Corte de las piezas. Colocación de los paneles que forman el tablero. Fijación mecánica de las piezas al soporte. Sellado de juntas y uniones.
+Criterio de medición de proyecto: Superficie del faldón medida en verdadera magnitud, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en verdadera magnitud, la superficie realmente ejecutada según especificaciones de Proyecto.|
+~C|U01AM060|m|DESMONTAJE DE CERCA DIÁFANA h<3 m SIN REUTILIZACIÓN|4.12|290722|0|
+~D|U01AM060|O01OA020\1\0.018\O01OA070\1\0.151\M05EN030\1\0.009\|
+~A|U01AM060|DESMONTAJE\MANUAL\VERTEDERO\REUTILIZACION\MATERIALES\MEDICION\ANCLADOS\FORMADA\APILANDO\CONFORME\DIAFANA\HORMIGON\TRANSPORTE\LONGITUD\EJECUTADA\ALTURA\TERRENO\INCLUIDO\ALAMBRADA\CORTE\ORDEN\MENOR\POSTES\CERCA\PREVIO\RECIBIDOS\DIRECTAMENTE\REALMENTE\|
+~T|U01AM060|Desmontaje de cerca ligera de altura menor de 3 m, formada valla/chapa metálica, anclados directamente a elemento resistente o postes recibidos con hormigón, incluso corte manual previo de cerca, apilando los materiales a pie de tajo para transporte a vertedero (no incluido). Medición de longitud realmente ejecutada.|
+~C|U02LZC060|m|CONDUCTO CAPTACIÓN DE RADÓN PVC SN2 DN=160 mm|16.36|290722|0|
+~D|U02LZC060|O01OA030\1\0.036\O01OA060\1\0.098\P01AG125\1\0.287\P02RVC060\1\1\P06GP040\1\2.42\|
+~A|U02LZC060|RELLENA\DOBLE\ESPESOR\MEDIDA\REVESTIDA\ENTERRADA\FILTRANTE\GEOTEXTIL\NOMINAL\PAQUETE\ENCIMA\INCLUIR\EXCAVACION\MAYOR\ESFERICA\COMPACTACION\CIERRE\TAPADO\TUBERIA\INCORPORADO\DIAMETRO\LONGITUD\MECANICOS\COLECTIVA\ZANJAS\EJECUTADA\POSTERIOR\ARENA\COLOCADA\MEDIOS\SOLAPA\PROTECCION\PROPIO\GRAVA\RANURADO\MANGUITO\SIMPLE\CORRUGADO\DRENAJE\RIGIDEZ\NIVELACION\REALMENTE\CIRCULAR\|
+~T|U02LZC060|Captación de radón mediante tubería enterrada de PVC corrugado simple circular ranurado de diámetro nominal 160 mm y rigidez esférica SN2 kN/m2. Colocada en encachado drenante, revestida con geotextil de 125 g/m2, rellena con grava filtrante y cierre de doble solapa del paquete filtrante (realizado con el propio geotextil). Con p.p. de manguitos para conexiones y piezas especiales. Medida la longitud realmente ejecutada.|
+~C|U04VCH025m|m2|PAVIMENTO CONTINUO HORMIGÓN FRATASADO e=20 cm|39.4|290722|0|
+~D|U04VCH025m|O01OA030\1\0.15\O01OA070\1\0.2\P07W340\1\1.05\P03AMV060\1\1.2\P01HAV360\1\0.21\M11HR010\1\0.022\M11HF020\1\0.027\P01CC040\1\0.1\P08XW030\1\1\|
+~A|U04VCH025m|ARMADO\ESPESOR\MECANICO\MALLAZO\ACABADO\REGLAMENTO\DECLARACION\ACERO\CONTINUO\PAVIMENTO\FIRME\REGLEADO\FRATASADO\HORMIGON\VIBRADO\PRESENTE\CURADO\MARCADO\EXTENDIDO\PRECIO\INCLUIDO\COMPONENTES\PRESTACIONES\SUPERFICIAL\PREPARACION\JUNTAS\|
+~T|U04VCH025m|Pavimento continuo de hormigón HA-25/P/20/X0, de 20 cm de espesor, armado con mallazo de acero 20x20x12, acabado superficial fratasado mecánico, sobre firme no incluido en el presente precio, i/preparación de la base, film de polietileno de 0,2 mm , vertido, extendido, vibrado, regleado, fratasado, curado, y p.p. de juntas. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~C|U06TPA300|m|CONDUCTO POLIETILENO PE100 PN16 DN=32 mm|4.38|290722|0|
+~D|U06TPA300|O01OB170\1\0.036\O01OB180\1\0.036\P26TPA380\1\1\P15UDT050\1\0.5\P01AA020\1\0.02\|
+~A|U06TPA300|SUMINISTRADA\POLIETILENO\TUBERIA\ROLLOS\SUPERIOR\UNION\ZANJA\NOMINAL\INCLUIR\RELLENO\ENCIMA\DENSIDAD\LATERAL\CONDUCTO\CONFORME\DIAMETRO\POSTERIOR\MISMA\COLOCADA\MEDIOS\PRESION\ARENA\GENERATRIZ\EXCAVACION\|
+~T|U06TPA300|Tubería de polietileno baja densidad PE100, de 32 mm de diámetro nominal y una presión nominal de 16 bar, conforme UNE-EN 12201, suministrada en rollos, colocada en parejas bajo tubo flexible de doble pared de 90 mm en zanja sobre cama de arena, relleno lateral y superior hasta 10 cm por encima de la generatriz con la misma arena, i/p.p. de elementos de unión y medios auxiliares, sin incluir la excavación ni el relleno posterior de la zanja, colocada s/NTE-IFA-13.|
+~C|U090002|m|TUBO CORRUGADO DOBLE PARED D63 MM|1.66|290722|0|
+~D|U090002|O01OA060\1\0.018\UE04901e\1\1.01\P01AA020\1\0.025\|
+~T|U090002|Tubo de polietileno de alta densidad de doble pared de diám. 63 mm para electricidad, colocado en el fondo de excavación sobre lecho de arena, incluso cinta de señalización de aviso de riesgo eléctrico. Medida la longitud ejecutada.|
+~C|UE04901e|m|Tubo corrugado polietileno doble pared diám. 63 mm|0.85|070725|3|
+~C|WW00300|u|Material complementario o pzas. especiales|0.53|070725|3|
+~C|re150101|kg|Envases de papel y cartón.|0||0|
+~X|re150101|ler\15 01 01\m\1000000\v\1333\|
+~T|re150101|Envases de papel y cartón.|
+~C|re150104|kg|Envases metálicos.|0||0|
+~X|re150104|ler\15 01 04\m\1000000\v\1667\|
+~T|re150104|Envases metálicos.|
+~C|re170201|kg|Madera.|0||0|
+~X|re170201|ler\17 02 01\m\1000000\v\909\|
+~T|re170201|Madera.|
+~C|re170203|kg|Plástico.|0||0|
+~X|re170203|ler\17 02 03\m\1000000\v\1667\|
+~T|re170203|Plástico.|
+~C|re170604|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||0|
+~X|re170604|ler\17 06 04\m\1000000\v\1667\|
+~T|re170604|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|
+~C|ruo170101|kg|Hormigón (hormigones, morteros y prefabricados).|0||0|
+~X|ruo170101|ler\17 01 01\m\1000000\v\667\|
+~T|ruo170101|Hormigón (hormigones, morteros y prefabricados).|
+~C|ruo170102|kg|Ladrillos.|0||0|
+~X|ruo170102|ler\17 01 02\m\1000000\v\800\|
+~T|ruo170102|Ladrillos.|
+~C|ruo170203|kg|Plástico.|0||0|
+~X|ruo170203|ler\17 02 03\m\1000000\v\1667\|
+~T|ruo170203|Plástico.|
+~C|ruo170405|kg|Hierro y acero.|0||0|
+~X|ruo170405|ler\17 04 05\m\1000000\v\476\|
+~T|ruo170405|Hierro y acero.|
+~M|01\U01AM060|1\1\|121.5|\\1\4.6\\\\\1\10.4\\\\\1\22.2\\\\\1\45.7\\\\\1\3.7\\\\\1\20.4\\\\\1\14.5\\\1\\\\\\|
+~M|01\01XFW00001SG|1\2\|5.18|\Cubierta\10\0.72\0.72\\1\\\\\\|
+~M|02\E02CMA050|2\1\|9.36|\Local 5\1\9.65\4.85\0.09\\local 4\1\9.65\4.45\0.12\|
+~M|02\E02SI010SG|2\2\|111.92|\Local 5\1\9.65\8.6\0.34\\local 4\1\9.65\9\0.62\\local 3\1\9.65\13.45\0.23\1\\\\\\|
+~M|02\E02SI010SGZ|2\3\|29.97|\Local 5\1\9.65\8.6\0.1\\local 4\1\9.65\9\0.1\\local 3\1\9.65\13.45\0.1\1\\\\\\|
+~M|02\E04CN060m|2\4\|694.52|\Zona interior locales\4\13.45\9.65\\\\1\18.4\9.53\\1\\\\\\|
+~M|02\E02CMA110|2\5\|17.54|\Local 1\1\18.4\9.53\0.1\|
+~M|03\E05ML020m2red|3\1\|28.76|\Vigas\17\9.75\0.25\0.6\\apoyos extremos\10\9.75\0.2\0.2\1\\\\\\|
+~M|03\E09GSS080m|3\2\|531.38|\\4\9.75\10\\\\1\9.75\14.5\\1\\\\\\|
+~M|03\E09PC210m|3\3\|153.55|\//\5\9.75\\\\/-\8\9.65\\\\\2\13.8\\\1\\\\\\|
+~M|03\E09CGB060m|3\4\|141.98|\\4\5.45\4.5\\\\1\9.75\4.5\\1\\\\\\|
+~M|03\E09AIB070m|3\5\|62.4|\Viseras\4\4\3.9\\1\\\\\\|
+~M|03\E09PS121|3\6\|10|\Cubiertas planas\10\\\\1\\\\\\|
+~M|03\E20WNL050|3\7\|50|\\2\20\\\\\1\10\\\1\\\\\\|
+~M|03\E20WJL020|3\8\|19.5|\\3\6.5\\\1\\\\\\|
+~M|04\U02LZC060|4\1\|153.5|\Local 1\1\13.5\\\\\3\8\\\\local 2-3\2\13\\\\\4\8\\\\local 4-5\2\13\\\\\4\8\\\|
+~M|04\IND030|4\2\|20|\\2\6\\\\\1\8\\\|
+~M|04\E23DRR010|4\3\|2|\\2\\\\|
+~M|04\HPH010|4\4\|8|\\8\\\\|
+~M|05\E06CBAT030|5\1\|1137.65|\lateral/medianeras\7\4.25\\4.3\\\7\4.25\\5.8\\\2\4.25\\3.7\\\2\4.25\\2.7\\\2\4.25\\2.6\\lateral acceso\4\4.25\\7\\\4\4.25\\7.25\\\1\4.25\\4.9\\fachada principal\4\5.25\\7\\\1\10.3\\7\\sobre visera\1\4.05\\2.5\\\4\4.05\\3\\fachada trasera\1\10.3\\6.2\\\4\10\\4.5\\pretil cubierta inclinada\1\10.3\\0.5\\\1\14.5\\0.5\\\5\10.3\\0.9\\\1\4.2\\0.5\1\\\\\\\a deducir\\\\\\P1\-5\1.72\\2.5\\V1\-5\4\\2.1\\V2\-5\4\\0.75\\V3\-5\1.72\\0.75\|
+~M|05\E06CBAT010|5\2\|52.12|\CUBIERTA\\\\\\Pretiles cubierta plana\4\6\\0.4\\\1\10.3\\0.4\\\10\4.5\\0.4\\paso ventilación/instalaciones\40\0.85\\0.6\|
+~M|05\E07LD130|5\3\|31.72|\Pretiles cubierta plana\4\6\\0.4\\\1\10.3\\0.4\\\10\4.5\\0.4\1\\\\\\|
+~M|05\E07WTSG1|5\4\|7.23|\paso ventilación/instalaciones\10\0.85\0.85\\|
+~M|05\E12PVP320m|5\5\|41.75|\V1\5\4\\\\V2\5\4\\\\V3\1\1.75\\\1\\\\\\|
+~M|05\E12PAH120|5\6\|209|\Cubierta\\\\\\//\6\10\\\\\4\6\\\\/-\5\9.7\\\\\2\14.5\\\\\10\4.75\\\1\\\\\\|
+~M|05\E08PNR180m2|5\7\|1194.4|\Facha principal\4\6\\7.4\\\4\5\\7.4\\\4\5\\7.65\\\3\4\\3\\\1\4.4\\3\\\1\0.4\\4.85\\\1\10\\7.4\\a\\\\\\fachada trasera\1\10.3\\6.1\\\2\10.3\\7.4\\\2\10\\7.4\\fachada izq\1\14.25\\7.65\\fahcada der\1\18.8\\7.7\1\Interior pretiles\\\\\\pretiles cubierta plana\4\6\\0.4\\\1\10.3\\0.4\\\10\4.5\\0.4\\paso ventilación/instalaciones\40\0.85\\0.6\\a deducir\\\\\\P1\-5\1.72\\2.5\\V1\-5\4\\2.1\\V2\-5\4\\0.75\|
+~M|05\E10IJ600|5\8\|29.41|\junta local 1-2\1\\\5\\\1\2.9\\\\\1\\\2.4\\\1\0.3\\\\\1\\\0.9\\\1\9.65\\\\\1\\\8.26\|
+~M|06\U04VCH025m|6\1\|593.46|\Almacen 2-5\4\5.45\4.75\\\\4\4\5.05\\\\4\9.75\8.94\\\almacén 1\1\9.75\6.2\\1\\\\\\|
+~M|06\E11HP010m|6\2\|216.17|\Sobre forjado\4\5.45\4.75\\\\1\9.75\4.9\\\\1\9.75\6.65\\1\\\\\\|
+~M|07\E15EE010m1|7\1\|1|\\1\\\\|
+~M|07\E15EE010m2|7\2\|1|\\1\\\\|
+~M|07\E15EE010m4|7\3\|4|\\4\\\\|
+~M|07\E15BC020|7\4\|34.7|\local 1\1\0.25\\\\\1\8.5\\\\local 2-5\4\4.25\\\\\1\8.6\\\\\1\0.35\\\|
+~M|07\E14A41db|7\5\|42|\Escaparates locales\5\4\\2.1\1\\\\\\|
+~M|07\LCY015|7\6\|5|\Acceso a locales\5\\\\1\\\\\\|
+~M|07\E14A24sg2|7\7\|5|\\5\\\\1\\\\\\|
+~M|07\E14A24sg3|7\8\|5|\\5\\\\1\\\\\\|
+~M|07\E15AS030m3|7\9\|4|\\4\\\\|
+~M|07\E15AS030m4|7\10\|1|\\1\\\\|
+~M|08.01\E02CMA050|8\1\1\|34.02|\\1\54\4.2\0.15\|
+~M|08.01\E04ZAM010|8\1\2\|2.7|\zunchos limites/apoyo\1\3\0.3\0.3\\\1\5.6\0.6\0.6\\\1\4.5\0.3\0.3\|
+~M|08.01\E02SI010SG|8\1\3\|33.6|\lateral local 1\1\2\5\1.5\\rellenos frente locales 1-2\1\20\2\0.44\\frante local 3\1\5\1\0.2\|
+~M|08.02\E03ZLR020|8\2\1\|5|\\5\\\\1\\\\\\|
+~M|08.02\E03ALB010|8\2\2\|1|\Sótano local 1\1\\\\1\\\\\\|
+~M|08.02\E03ALS050|8\2\3\|4|\Salida local 2-5\4\\\\1\\\\\\|
+~M|08.02\E03ALA030|8\2\4\|4|\Local 2-5\4\\\\1\\\\\\|
+~M|08.02\E03ALR060|8\2\5\|16|\Local 2-5\16\\\\1\\\\\\|
+~M|08.02\E03ALP020|8\2\6\|4|\Local 2-5\4\\\\1\\\\\\|
+~M|08.02\E03OEP330|8\2\7\|3|\acometida\1\3\\\1\\\\\\|
+~M|08.02\E03OEP320|8\2\8\|49|\Pozo L5-L3-L1\2\24.5\\\1\\\\\\|
+~M|08.02\E03OEP310|8\2\9\|16|\Local 2-5\3\3\\\\\1\5\\\\Local 1\1\2\\\1\\\\\\|
+~M|08.02\E03OEP300|8\2\10\|74|\Local 2-5\4\12.5\\\\\4\2\\\\\4\4\\\1\\\\\\|
+~M|08.02\E03OEP290|8\2\11\|20|\Local 2-5\4\2.5\\\\armarios contadores\2\5\\\1\\\\\\|
+~M|08.02\E03OCP020|8\2\12\|22|\Local 2-5\4\5.5\\\1\\\\\\|
+~M|08.02\E03OCP040|8\2\13\|9.5|\Local 1\1\9.5\\\1\\\\\\|
+~M|08.02\E20WBJ040|8\2\14\|42|\Local 1-5\6\7\\\1\\\\\\|
+~M|08.02\E02ZMA010|8\2\15\|108.27|\arqueta 50x50\4\0.75\0.75\0.5\\arqueta 60x60\4\0.85\0.85\0.55\\\4\0.85\0.85\0.67\\\4\0.85\0.85\0.7\\\4\0.85\0.85\0.74\\\4\0.85\0.85\0.81\\\4\0.85\0.85\0.73\\pozos\1\1.05\1.05\0.94\\\1\1.05\1.05\1.12\\\1\1.05\1.05\1.39\\\1\1.05\1.05\1.04\\\1\1.05\1.05\0.59\\d 125\4\2.05\0.63\0.55\\d 160\4\12.5\0.66\0.68\\\4\2\0.66\0.75\\\4\4\0.66\0.8\\d 200\3\3\0.7\0.84\\\1\5\0.7\0.84\\\1\2\0.7\0.84\\d 250\2\24.5\0.75\1.07\\d 300\1\3\0.8\1.24\1\\\\\\|
+~M|08.02\E02SZ080|8\2\16\|26.66|\d 125\4\2.05\0.63\0.03\\d 160\4\12.5\0.66\0.12\\\4\2\0.66\0.19\\\4\4\0.66\0.24\\d 200\3\3\0.7\0.24\\\1\5\0.7\0.24\\\1\2\0.7\0.24\\d 250\2\24.5\0.75\0.42\\d 300\1\3\0.8\0.37\1\\\\\\|
+~M|08.02\E02PMA210|8\2\17\|2.05|\arqueta de bombeo\1\1.6\1.6\0.8\1\\\\\\|
+~M|08.03\U06TPA300|8\3\1\|44|\\6\2\\\\\4\8\\\|
+~M|08.03\E02ZMA010|8\3\2\|5.5|\acogida tubería suministro agua\6\2\0.25\0.5\\\4\8\0.25\0.5\|
+~M|08.03\E02SZ080|8\3\3\|2.75|\acogida tubería suministro agua\6\2\0.25\0.25\\\4\8\0.25\0.25\|
+~M|08.04\08EPP00010|8\4\1\|11|\\11\\\\|
+~M|08.04\U090002|8\4\2\|70|\\8\8\\\\\2\3\\\|
+~M|08.04\E02ZMA010|8\4\3\|4.38|\acogida tubería electricidad\4\8\0.25\0.5\\\1\3\0.25\0.5\|
+~M|08.04\E02SZ080|8\4\4\|2.19|\acogida tubería electricidad\4\8\0.25\0.25\\\1\3\0.25\0.25\|
+~M|08.05\ILA020|8\5\1\|30|\\5\6\\\|
+~M|08.05\E02ZMA010|8\5\2\|3.75|\acogida tubería telecomunicaciones\5\6\0.5\0.25\|
+~M|08.05\E02SZ080|8\5\3\|1.88|\acogida tubería telecomunicaciones\5\6\0.25\0.25\|
+~M|09\G02C060|9\1\|6.87|\excavaciones\\\\\\\9.36\\\\\\17.54\\\\\\34.02\\\\\\1\\\\\\108.27\\\\\\2.05\\\\\\5.5\\\\\\4.38\\\\\\3.75\\\\\relleno\-111.92\\\\\\-33.6\\\\\\-26.66\\\\\\-2.75\\\\\\-2.19\\\\\\-1.88\\\\|
+~M|09\G03BE040|9\2\|4.6|\Demoliciones\\\\\\Pda. 01.02\0.19\\\\\Pda. 09.01.01\0.125\\\0.08\\Pda. 09.01.02\0.125\\\0.1\\esp 30%\0.3\1.36\\\\Obra nueva\\\\\\según EGR\0.125\31.87\\\|
+~M|09\17RRBN0240Nm|9\3\|0.49|\Segun EGR\1\0.49\\\1\\\\\\|
+~M|09\G03CC100SG|9\4\|2.04|\según EGR\1\2.04\\\1\\\\\\|
+~M|09\G03CC010SG|9\5\|6.19|\según EGR\1\6.19\\\1\\\\\\|
+~M|09\G03CC200SG|9\6\|1.16|\según EGR\1\1.16\\\1\\\\\\|
+~M|09\G03CR100SG|9\7\|1.7|\según EGR\1\1.7\\\1\\\\\\|
+~M|09\G03CR010SG|9\8\|1|\según EGR\1\\\\1\\\\\\|
+~M|09\G05B560|9\9\|1|\según EGR\1\\\\1\\\\\\|

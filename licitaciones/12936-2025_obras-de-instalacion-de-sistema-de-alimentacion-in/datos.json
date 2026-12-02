@@ -1,0 +1,803 @@
+{
+ "expediente": "12936/2025",
+ "organismo": "Junta de Gobierno Local del Ayuntamiento de Alcalá de Guadaíra",
+ "titulo": "obras de instalación de sistema de alimentación ininterrumpida (SAI) en la Casa Consistorial (C-2025/089)",
+ "fecha": "2026-11-30",
+ "importe_anuncio": "199449.23 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FUZ4pfolvR%2Ba7GnFgqdHhnB0rgQ34qaxpBDupe9ySP0KrNCTZki7ONe69XAX%2Bory1Mo04ZrZ6iEcUdtXdm%2BU3yoPBib95l4txzORqJeeWnE//q7NB2iMZvNyf0xrJmjt",
+ "provincia": "Sevilla",
+ "comunidad": "Andalucía",
+ "archivo_origen": "12936_2025_Proyecto_BC3.bc3",
+ "total_bc3": 167604.4,
+ "suma_partidas": 167604.4,
+ "costes_indirectos_pct": 3.0,
+ "capitulos": [
+  {
+   "codigo": "A",
+   "resumen": "Trabajos previos",
+   "importe": 1236.56
+  },
+  {
+   "codigo": "D",
+   "resumen": "Demolición",
+   "importe": 541.68
+  },
+  {
+   "codigo": "F",
+   "resumen": "Particiones",
+   "importe": 4316.97
+  },
+  {
+   "codigo": "R",
+   "resumen": "Revestimiento",
+   "importe": 2394.96
+  },
+  {
+   "codigo": "N",
+   "resumen": "Aislamientos e impermeabilizaciones",
+   "importe": 2488.08
+  },
+  {
+   "codigo": "GE",
+   "resumen": "Grupo electrógeno",
+   "importe": 3969.28
+  },
+  {
+   "codigo": "L",
+   "resumen": "Carpintería",
+   "importe": 1206.58
+  },
+  {
+   "codigo": "IC",
+   "resumen": "Climatización",
+   "importe": 10598.38
+  },
+  {
+   "codigo": "IV",
+   "resumen": "Ventilación",
+   "importe": 1646.31
+  },
+  {
+   "codigo": "IL",
+   "resumen": "Teleco-SAI",
+   "importe": 77475.43
+  },
+  {
+   "codigo": "IE",
+   "resumen": "Electricidad",
+   "importe": 58490.96
+  },
+  {
+   "codigo": "Y",
+   "resumen": "Seguridad y salud",
+   "importe": 636.0
+  },
+  {
+   "codigo": "IO",
+   "resumen": "Contra incendios",
+   "importe": 1521.85
+  },
+  {
+   "codigo": "G",
+   "resumen": "Gestión de residuos",
+   "importe": 481.36
+  },
+  {
+   "codigo": "X",
+   "resumen": "Legalizaciones/documentación",
+   "importe": 600.0
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "Trabajos previos",
+   "codigo": "DIA080",
+   "unidad": "Ud",
+   "resumen": "Desmontaje de armario rack mural, de dimensiones máximas 600x600x500 mm, con medios manuales, y carga manual sobre camión o contenedor.",
+   "cantidad": 1.0,
+   "precio": 7.25,
+   "importe": 7.25,
+   "descripcion": "Desmontaje de armario rack mural, de dimensiones máximas 600x600x500 mm, con medios manuales, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye el desmontaje de los accesorios y de los soportes de fijación. Incluye: Desmontaje del elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Trabajos previos",
+   "codigo": "DIE104b",
+   "unidad": "Ud",
+   "resumen": "Desmontaje de cuadro eléctrico de superficie para dispositivos generales e individuales de mando y protección, con medios manuales y recuperación del material para su posterior ubicación en otro emplazamiento, y carga manual sobre camión o contenedor.",
+   "cantidad": 4.0,
+   "precio": 93.2,
+   "importe": 372.8,
+   "descripcion": "Desmontaje de cuadro eléctrico de superficie para dispositivos generales e individuales de mando y protección, con medios manuales y recuperación del material para su posterior ubicación en otro emplazamiento, y carga manual sobre camión o contenedor. Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Trabajos previos",
+   "codigo": "DIE120",
+   "unidad": "Ud",
+   "resumen": "Desmontaje de baterías para sistema de alimentación ininterrumpida (SAI), de 50 kVA de potencia máxima, con medios manuales, y carga manual sobre camión o contenedor.",
+   "cantidad": 10.0,
+   "precio": 46.89,
+   "importe": 468.9,
+   "descripcion": "Desmontaje de baterías para sistema de alimentación ininterrumpida (SAI), de 50 kVA de potencia máxima, con medios manuales, y carga manual sobre camión o contenedor. Incluye: Desmontaje del elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Trabajos previos",
+   "codigo": "DIE115b",
+   "unidad": "Ud",
+   "resumen": "Desmontaje de sistema de alimentación ininterrumpida (SAI), de 50 kVA de potencia máxima, con medios manuales, con recuperación del material para su posterior ubicación en otro emplazamiento, y carga manual sobre camión o contenedor.",
+   "cantidad": 1.0,
+   "precio": 225.11,
+   "importe": 225.11,
+   "descripcion": "Desmontaje de sistema de alimentación ininterrumpida (SAI), de 50 kVA de potencia máxima, con medios manuales, con recuperación del material para su posterior ubicación en otro emplazamiento, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye el desmontaje de los accesorios y de la bancada metálica de apoyo, pero no incluye el desmontaje de las baterías. Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Trabajos previos",
+   "codigo": "DIE102",
+   "unidad": "m",
+   "resumen": "Retirada de cableado eléctrico fijo en superficie bajo tubo protector, con medios manuales y recuperación del material para su posterior ubicación en otro emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, y carga manual sobre camión o contenedor.",
+   "cantidad": 250.0,
+   "precio": 0.65,
+   "importe": 162.5,
+   "descripcion": "Retirada de cableado eléctrico fijo en superficie bajo tubo protector, con medios manuales y recuperación del material para su posterior ubicación en otro emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, y carga manual sobre camión o contenedor. Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente desmontada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demolición",
+   "codigo": "DPT020",
+   "unidad": "m²",
+   "resumen": "Demolición de partición interior de fábrica revestida, formada por ladrillo hueco triple de 11/12 cm de espesor, con medios manuales, sin afectar a la estabilidad de los elementos constructivos contiguos, y carga manual sobre camión o contenedor.",
+   "cantidad": 48.0,
+   "precio": 8.48,
+   "importe": 407.04,
+   "descripcion": "Demolición de partición interior de fábrica revestida, formada por ladrillo hueco triple de 11/12 cm de espesor, con medios manuales, sin afectar a la estabilidad de los elementos constructivos contiguos, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye el desmontaje previo de las hojas de la carpintería. Incluye: Demolición de la fábrica y sus revestimientos. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demolición",
+   "codigo": "DLP220",
+   "unidad": "Ud",
+   "resumen": "Desmontaje de hoja de puerta interior de carpintería de madera, con medios manuales, y carga manual sobre camión o contenedor.",
+   "cantidad": 2.0,
+   "precio": 4.44,
+   "importe": 8.88,
+   "descripcion": "Desmontaje de hoja de puerta interior de carpintería de madera, con medios manuales, y carga manual sobre camión o contenedor. Incluye: Desmontaje del elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demolición",
+   "codigo": "DLC010",
+   "unidad": "Ud",
+   "resumen": "Desmontaje de hoja de carpintería acristalada de acero de cualquier tipo situada en fachada, entre 3 y 6 m² de superficie, con medios manuales, sin deteriorar los elementos constructivos a los que está sujeta, y carga manual sobre camión o contenedor.",
+   "cantidad": 1.0,
+   "precio": 22.41,
+   "importe": 22.41,
+   "descripcion": "Desmontaje de hoja de carpintería acristalada de acero de cualquier tipo situada en fachada, entre 3 y 6 m² de superficie, con medios manuales, sin deteriorar los elementos constructivos a los que está sujeta, y carga manual sobre camión o contenedor. Incluye: Desmontaje del elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demolición",
+   "codigo": "DRT030",
+   "unidad": "m²",
+   "resumen": "Demolición de falso techo registrable de placas de escayola, situado a una altura menor de 4 m, con medios manuales, sin deteriorar los elementos constructivos a los que se sujeta, y carga manual sobre camión o contenedor.",
+   "cantidad": 15.0,
+   "precio": 6.89,
+   "importe": 103.35,
+   "descripcion": "Demolición de falso techo registrable de placas de escayola, situado a una altura menor de 4 m, con medios manuales, sin deteriorar los elementos constructivos a los que se sujeta, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye la demolición de la estructura metálica de sujeción, de las falsas vigas y de los remates. Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Particiones",
+   "codigo": "FFQ010",
+   "unidad": "m²",
+   "resumen": "Hoja de partición interior, de 11,5 cm de espesor, de fábrica de ladrillo cerámico perforado, para revestir, 24x11,5x10 cm, con juntas horizontales y verticales de 10 mm de espesor, recibida con mortero de cemento industrial, color gris, M-5, suministrado a granel.",
+   "cantidad": 34.2,
+   "precio": 25.15,
+   "importe": 860.13,
+   "descripcion": "Hoja de partición interior, de 11,5 cm de espesor, de fábrica de ladrillo cerámico perforado, para revestir, 24x11,5x10 cm, con juntas horizontales y verticales de 10 mm de espesor, recibida con mortero de cemento industrial, color gris, M-5, suministrado a granel. Incluye: Replanteo y trazado en el forjado de los tabiques a realizar. Marcado en los pilares de los niveles de referencia general de planta y de nivel de pavimento. Colocación y aplomado de miras de referencia. Colocación, aplomado y nivelación de cercos y precercos de puertas y armarios. Tendido de hilos entre miras. Colocación de las piezas por hiladas a nivel. Recibido a la obra de cercos y precercos. Encuentros de la fábrica con fachadas, pilares y tabiques. Encuentro de la fábrica con el forjado superior. Limpieza del paramento. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m². En los huecos que no se deduzcan, están incluidos los trabajos de realizar la superficie interior del hueco. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m². En los huecos que no se deduzcan, están incluidos los trabajos de realizar la superficie interior del hueco."
+  },
+  {
+   "capitulo": "Particiones",
+   "codigo": "FIM010",
+   "unidad": "m²",
+   "resumen": "Partición interior con paneles machihembrados de sectorización acústicos de acero galvanizado con aislamiento incorporado, de 80 mm de espesor y 1150 mm de anchura, formados por cara exterior de chapa microgrecada acabado prelacado, RC3 y RUV2, según UNE-EN 10169, de 0,5 mm de espesor, alma aislante de lana de roca de densidad media 120 kg/m³ y cara interior de chapa nervada acabado prelacado, de 0,5 mm de espesor, con perforaciones de 3 mm de diámetro, conductividad térmica 0,455 W/(mK), Euroclase A2-s1, d0 de reacción al fuego según UNE-EN 13501-1, resistencia al fuego EI 60, según UNE-EN 13501-2, con 36 dB de índice global de reducción acústica, Rw, proporcionando una reducción del nivel global ponderado de presión de ruido aéreo de 35,1 dBA y coeficiente de absorción acústica medio 0,9, según UNE-EN ISO 354. Incluso accesorios de fijación de los paneles y silicona neutra oxímica para sellado de juntas.",
+   "cantidad": 45.425,
+   "precio": 76.1,
+   "importe": 3456.84,
+   "descripcion": "Partición interior con paneles machihembrados de sectorización acústicos de acero galvanizado con aislamiento incorporado, de 80 mm de espesor y 1150 mm de anchura, formados por cara exterior de chapa microgrecada acabado prelacado, RC3 y RUV2, según UNE-EN 10169, de 0,5 mm de espesor, alma aislante de lana de roca de densidad media 120 kg/m³ y cara interior de chapa nervada acabado prelacado, de 0,5 mm de espesor, con perforaciones de 3 mm de diámetro, conductividad térmica 0,455 W/(mK), Euroclase A2-s1, d0 de reacción al fuego según UNE-EN 13501-1, resistencia al fuego EI 60, según UNE-EN 13501-2, con 36 dB de índice global de reducción acústica, Rw, proporcionando una reducción del nivel global ponderado de presión de ruido aéreo de 35,1 dBA y coeficiente de absorción acústica medio 0,9, según UNE-EN ISO 354. Incluso accesorios de fijación de los paneles y silicona neutra oxímica para sellado de juntas. Criterio de valoración económica: El precio no incluye la resolución de encuentros y puntos singulares. Incluye: Replanteo de los paneles. Colocación y fijación de los paneles. Sellado de juntas. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m². Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m²."
+  },
+  {
+   "capitulo": "Revestimiento",
+   "codigo": "RSE005",
+   "unidad": "m²",
+   "resumen": "Suelo técnico registrable, formado por paneles de 600x600 mm, con núcleo de tablero aglomerado de madera de alta densidad, 650 kg/m³, y 30 mm de espesor, con chapa de acero en la cara inferior, con canteado perimetral de PVC de 18 mm, protegiendo el canto vivo del pavimento; apoyados sobre pedestales regulables para alturas de 150 a 245 mm, de acero cincado con cabeza con junta antivibratoria, fijados al soporte con pegamento; fabricado según UNE-EN 12825 con una carga límite de clase 2 mayor de 6 kN, coeficiente de seguridad 2, flecha 2,5 mm (A), tolerancia dimensional clase 2 y protección frente al fuego Euroclase Bfl-s1 de reacción al fuego, según UNE-EN 13501-1 y acabado superior de pavimento vinílico heterogéneo, de 3,2 mm de espesor total, con capa de uso de 1,00 mm de espesor, con tratamiento de protección superficial PUR, color a elegir, suministrado en losetas de 60,96x60,96 cm. Incluso replanteo, fijación de los pedestales a la superficie soporte con pegamento y nivelación de los mismos mediante tuerca. Totalmente montado, con todos los elementos necesarios para su instalación.",
+   "cantidad": 15.0,
+   "precio": 98.59,
+   "importe": 1478.85,
+   "descripcion": "Suelo técnico registrable, formado por paneles de 600x600 mm, con núcleo de tablero aglomerado de madera de alta densidad, 650 kg/m³, y 30 mm de espesor, con chapa de acero en la cara inferior, con canteado perimetral de PVC de 18 mm, protegiendo el canto vivo del pavimento; apoyados sobre pedestales regulables para alturas de 150 a 245 mm, de acero cincado con cabeza con junta antivibratoria, fijados al soporte con pegamento; fabricado según UNE-EN 12825 con una carga límite de clase 2 mayor de 6 kN, coeficiente de seguridad 2, flecha 2,5 mm (A), tolerancia dimensional clase 2 y protección frente al fuego Euroclase Bfl-s1 de reacción al fuego, según UNE-EN 13501-1 y acabado superior de pavimento vinílico heterogéneo, de 3,2 mm de espesor total, con capa de uso de 1,00 mm de espesor, con tratamiento de protección superficial PUR, color a elegir, suministrado en losetas de 60,96x60,96 cm. Incluso replanteo, fijación de los pedestales a la superficie soporte con pegamento y nivelación de los mismos mediante tuerca. Totalmente montado, con todos los elementos necesarios para su instalación. Incluye: Replanteo de los ejes de los pedestales y marcado de niveles. Colocación, nivelación y fijación de los pedestales. Colocación de los paneles. Criterio de medición de proyecto: Superficie útil, medida según documentación gráfica de Proyecto, deduciendo los huecos de superficie mayor de 1 m². No se ha incrementado la medición por roturas y recortes, ya que en la descomposición se ha considerado un 5% más de piezas. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo los huecos de superficie mayor de 1 m²."
+  },
+  {
+   "capitulo": "Revestimiento",
+   "codigo": "RPE005",
+   "unidad": "m²",
+   "resumen": "Formación de revestimiento continuo de mortero de cemento, tipo GP CSII W0, a buena vista, de 15 mm de espesor, aplicado sobre un paramento vertical interior hasta 3 m de altura, acabado superficial rugoso, para servir de base a un posterior revestimiento. Incluso, formación de juntas, rincones, maestras con separación entre ellas no superior a tres metros, aristas, mochetas, jambas, dinteles, remates en los encuentros con paramentos, revestimientos u otros elementos recibidos en su superficie.",
+   "cantidad": 26.88,
+   "precio": 19.59,
+   "importe": 526.58,
+   "descripcion": "Formación de revestimiento continuo de mortero de cemento, tipo GP CSII W0, a buena vista, de 15 mm de espesor, aplicado sobre un paramento vertical interior hasta 3 m de altura, acabado superficial rugoso, para servir de base a un posterior revestimiento. Incluso, formación de juntas, rincones, maestras con separación entre ellas no superior a tres metros, aristas, mochetas, jambas, dinteles, remates en los encuentros con paramentos, revestimientos u otros elementos recibidos en su superficie. Incluye: Despiece de paños de trabajo. Realización de maestras. Aplicación del mortero. Realización de juntas y encuentros. Acabado superficial. Curado del mortero. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin deducir huecos menores de 4 m² y deduciendo, en los huecos de superficie mayor de 4 m², el exceso sobre 4 m². Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo, en los huecos de superficie mayor de 4 m², el exceso sobre 4 m²."
+  },
+  {
+   "capitulo": "Revestimiento",
+   "codigo": "RIP025",
+   "unidad": "m²",
+   "resumen": "Aplicación manual de dos manos de pintura plástica, acabado mate, textura lisa, diluidas con un 15% de agua o sin diluir, (rendimiento: 0,1 l/m² cada mano); previa aplicación de una mano de imprimación acrílica reguladora de la absorción, sobre paramento interior de mortero de cemento, vertical, de hasta 3 m de altura.",
+   "cantidad": 26.88,
+   "precio": 7.88,
+   "importe": 211.81,
+   "descripcion": "Aplicación manual de dos manos de pintura plástica, acabado mate, textura lisa, diluidas con un 15% de agua o sin diluir, (rendimiento: 0,1 l/m² cada mano); previa aplicación de una mano de imprimación acrílica reguladora de la absorción, sobre paramento interior de mortero de cemento, vertical, de hasta 3 m de altura. Criterio de valoración económica: El precio incluye la protección de los elementos del entorno que puedan verse afectados durante los trabajos y la resolución de puntos singulares. Incluye: Preparación del soporte. Aplicación de una mano de fondo. Aplicación de dos manos de acabado. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, con el mismo criterio que el soporte base. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, con el mismo criterio que el soporte base."
+  },
+  {
+   "capitulo": "Revestimiento",
+   "codigo": "RFP010",
+   "unidad": "m²",
+   "resumen": "Aplicación manual de dos manos de pintura plástica, color blanco, acabado mate, textura lisa, la primera mano diluida con un 15 a 20% de agua y la siguiente diluida con un 5 a 10% de agua o sin diluir, (rendimiento: 0,1 l/m² cada mano); previa aplicación de una mano de imprimación acrílica, reguladora de la absorción, sobre paramento exterior de mortero de cemento.",
+   "cantidad": 13.65,
+   "precio": 13.02,
+   "importe": 177.72,
+   "descripcion": "Aplicación manual de dos manos de pintura plástica, color blanco, acabado mate, textura lisa, la primera mano diluida con un 15 a 20% de agua y la siguiente diluida con un 5 a 10% de agua o sin diluir, (rendimiento: 0,1 l/m² cada mano); previa aplicación de una mano de imprimación acrílica, reguladora de la absorción, sobre paramento exterior de mortero de cemento. Criterio de valoración económica: El precio incluye la protección de los elementos del entorno que puedan verse afectados durante los trabajos y la resolución de puntos singulares. Incluye: Preparación, limpieza y lijado previo del soporte. Preparación de la mezcla. Aplicación de una mano de fondo. Aplicación de dos manos de acabado. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, con el mismo criterio que el soporte base. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, con el mismo criterio que el soporte base."
+  },
+  {
+   "capitulo": "Aislamientos e impermeabilizaciones",
+   "codigo": "NLG200",
+   "unidad": "m²",
+   "resumen": "Impermeabilización líquida de cubiertas. Sistema Aquaflex Roof Plus \"MAPEI SPAIN\" formado por dos capas de impermeabilizante líquido elástico monocomponente, Aquaflex Roof Plus \"MAPEI SPAIN\", de color Blanco, con un rendimiento de 2 kg/m², previa aplicación de imprimación bicomponente a base de resina epoxi en dispersión acuosa, Mapecoat I 600 W \"MAPEI SPAIN\", 0,4 kg/m².",
+   "cantidad": 56.0,
+   "precio": 44.43,
+   "importe": 2488.08,
+   "descripcion": "Impermeabilización líquida de cubiertas. Sistema Aquaflex Roof Plus \"MAPEI SPAIN\" formado por dos capas de impermeabilizante líquido elástico monocomponente, Aquaflex Roof Plus \"MAPEI SPAIN\", de color Blanco, con un rendimiento de 2 kg/m², previa aplicación de imprimación bicomponente a base de resina epoxi en dispersión acuosa, Mapecoat I 600 W \"MAPEI SPAIN\", 0,4 kg/m². Incluye: Limpieza de la superficie soporte. Aplicación de la imprimación. Aplicación del impermeabilizante. Criterio de medición de proyecto: Superficie medida en proyección horizontal, según documentación gráfica de Proyecto, desde las caras interiores de los antepechos o petos perimetrales que la limitan. Criterio de medición de obra: Se medirá, en proyección horizontal, la superficie realmente ejecutada según especificaciones de Proyecto, desde las caras interiores de los antepechos o petos perimetrales que la limitan."
+  },
+  {
+   "capitulo": "Grupo electrógeno",
+   "codigo": "IER010b",
+   "unidad": "Ud",
+   "resumen": "Desmontaje, traslado y montaje de grupo electrógeno existente Inmoinsa HWF100-T5. Incluso accesorios necesarios para su correcta instalación. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento.",
+   "cantidad": 1.0,
+   "precio": 838.18,
+   "importe": 838.18,
+   "descripcion": "Desmontaje, traslado y montaje de grupo electrógeno. Incluso accesorios necesarios para su correcta instalación. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento. Incluye: Montaje, fijación y nivelación. Conexionado y puesta en marcha. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Grupo electrógeno",
+   "codigo": "IER010c",
+   "unidad": "Ud",
+   "resumen": "Depósito auxiliar de combustible, de 655 litros de capacidad, con bandeja antigoteo. Incluso accesorios necesarios para su correcta instalación. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento.",
+   "cantidad": 1.0,
+   "precio": 1450.48,
+   "importe": 1450.48,
+   "descripcion": "Depósito auxiliar de combustible, de 655 litros de capacidad, con bandeja antigoteo. Incluso accesorios necesarios para su correcta instalación. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento. Incluye: Montaje, fijación y nivelación. Conexionado y puesta en marcha. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Grupo electrógeno",
+   "codigo": "UVM010b",
+   "unidad": "m",
+   "resumen": "Vallado de parcela formado por muro continuo, de 0,5 m de altura y de 20 cm de espesor de fábrica de bloque CV de hormigón, liso hidrófugo, color gris, 40x20x20 cm, resistencia normalizada R10 (10 N/mm²), con juntas horizontales y verticales de 10 mm de espesor, junta rehundida, recibida con mortero de cemento industrial, color gris, M-5, suministrado en sacos.",
+   "cantidad": 5.0,
+   "precio": 21.6,
+   "importe": 108.0,
+   "descripcion": "Vallado de parcela formado por muro continuo, de 0,5 m de altura y de 20 cm de espesor de fábrica de bloque CV de hormigón, liso hidrófugo, color gris, 40x20x20 cm, resistencia normalizada R10 (10 N/mm²), con juntas horizontales y verticales de 10 mm de espesor, junta rehundida, recibida con mortero de cemento industrial, color gris, M-5, suministrado en sacos. Criterio de valoración económica: El precio no incluye el revestimiento. Incluye: Limpieza y preparación de la superficie de apoyo. Replanteo. Asiento de la primera hilada sobre capa de mortero. Colocación y aplomado de miras de referencia. Tendido de hilos entre miras. Colocación de las piezas por hiladas a nivel. Realización de todos los trabajos necesarios para la resolución de los huecos. Repaso de las juntas y limpieza final del paramento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, deduciendo la longitud de los huecos de puertas y cancelas. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, deduciendo la longitud de los huecos de puertas y cancelas."
+  },
+  {
+   "capitulo": "Grupo electrógeno",
+   "codigo": "UVT030",
+   "unidad": "m",
+   "resumen": "Vallado de parcela formado por paneles de malla electrosoldada con pliegues de refuerzo, de 200x50 mm de paso de malla, reducido a 50x50 mm en las zonas de pliegue, y 5 mm de diámetro, de 2,50x2,00 m, acabado galvanizado y postes de perfil hueco de sección rectangular, de 60x40x2 mm, fijados con tornillos sobre muros de fábrica u hormigón. Incluso bases para el atornillado directo de postes y accesorios para la fijación de los paneles de malla electrosoldada modular a los postes metálicos.",
+   "cantidad": 13.5,
+   "precio": 116.49,
+   "importe": 1572.62,
+   "descripcion": "Vallado de parcela formado por paneles de malla electrosoldada con pliegues de refuerzo, de 200x50 mm de paso de malla, reducido a 50x50 mm en las zonas de pliegue, y 5 mm de diámetro, de 2,50x2,00 m, acabado galvanizado y postes de perfil hueco de sección rectangular, de 60x40x2 mm, fijados con tornillos sobre muros de fábrica u hormigón. Incluso bases para el atornillado directo de postes y accesorios para la fijación de los paneles de malla electrosoldada modular a los postes metálicos. Criterio de valoración económica: El precio no incluye el muro. Incluye: Replanteo. Aplomado y alineación de los postes. Atornillado de los postes al soporte. Colocación de los paneles de malla. Colocación de accesorios. Atirantado de los paneles de malla. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, deduciendo los huecos de longitud mayor de 1 m. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, deduciendo los huecos de longitud mayor de 1 m."
+  },
+  {
+   "capitulo": "Carpintería",
+   "codigo": "LFA010b",
+   "unidad": "Ud",
+   "resumen": "Puerta cortafuegos pivotante homologada, EI2 60-C5, de una hoja de 63 mm de espesor, 830x2362 mm de luz y altura de paso, acabado lacado en color blanco formada por 2 chapas de acero galvanizado de 0,8 mm de espesor, plegadas, ensambladas y montadas, con cámara intermedia de lana de roca de alta densidad y placas de cartón yeso, sobre cerco de acero galvanizado de 1,5 mm de espesor con junta intumescente y garras de anclaje a obra, incluso cierrapuertas para uso moderado. Incluso silicona neutra para el sellado de las juntas perimetrales.",
+   "cantidad": 2.0,
+   "precio": 603.29,
+   "importe": 1206.58,
+   "descripcion": "Puerta cortafuegos pivotante homologada, EI2 60-C5, de una hoja de 63 mm de espesor, 830x2362 mm de luz y altura de paso, acabado lacado en color blanco formada por 2 chapas de acero galvanizado de 0,8 mm de espesor, plegadas, ensambladas y montadas, con cámara intermedia de lana de roca de alta densidad y placas de cartón yeso, sobre cerco de acero galvanizado de 1,5 mm de espesor con junta intumescente y garras de anclaje a obra, incluso cierrapuertas para uso moderado. Incluso silicona neutra para el sellado de las juntas perimetrales. Incluye: Marcado de puntos de fijación y aplomado del cerco. Fijación del cerco al paramento. Sellado de juntas perimetrales. Colocación de la hoja. Colocación de herrajes de cierre y accesorios. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Climatización",
+   "codigo": "ICN020",
+   "unidad": "Ud",
+   "resumen": "Equipo de aire acondicionado, sistema aire-aire split 1x1, gama Sky Air, serie Alpha, modelo ZAAG100B \"DAIKIN\", potencia frigorífica nominal 9,5 kW (temperatura de bulbo seco del aire interior 27°C, temperatura de bulbo húmedo del aire interior 19°C, temperatura de bulbo seco del aire exterior 35°C), potencia calorífica nominal 10,8 kW (temperatura de bulbo seco del aire interior 20°C, temperatura de bulbo seco del aire exterior 7°C, temperatura de bulbo húmedo del aire exterior 6°C), diámetro de conexión de la tubería de líquido 3/8\", diámetro de conexión de la tubería de gas 5/8\", alimentación monofásica (230V/50Hz), SEER 6,42 (clase A++), SCOP 4,01 (clase A+), consumo de energía anual estacional en refrigeración 518 kWh, consumo de energía anual estacional en calefacción 2723 kWh, formado por una unidad interior de pared FAA100B, con ventilador de 3 velocidades, caudal de aire en refrigeración a velocidad alta/media/baja: 26/23/19 m³/min, caudal de aire en calefacción a velocidad alta/media/baja: 26/23/19 m³/min, dimensiones 340x1200x262 mm, peso 17 kg, presión sonora en refrigeración a velocidad alta/media/baja: 49/45/41 dBA, presión sonora en calefacción a velocidad alta/media/baja: 49/45/41 dBA, potencia sonora 65 dBA, con señal de limpieza de filtro y filtro de aire de succión, control remoto multifunción, color blanco, Madoka BRC1H52W, con programación semanal, posibilidad de seleccionar modo estándar o simplificado de hoteles, función marcha/paro, cambio de modo de funcionamiento, limitación de la temperatura de consigna, selección de la velocidad del ventilador y funciones avanzadas a través de App para smartphone con conectividad Bluetooth Low Energy (BLE), y una unidad exterior RZAG100NV1, caudal de aire en refrigeración 67 m³/min, caudal de aire en calefacción 82 m³/min, gas refrigerante R-32, compresor swing, dimensiones 870x1100x460 mm, peso 85 kg, presión sonora en refrigeración 47 dBA, presión sonora en calefacción 50 dBA, potencia sonora 66 dBA, longitud máxima de tubería 85 m, diferencia máxima de altura entre la unidad exterior y la unidad interior 30 m. Incluso elementos antivibratorios y soportes de pared para apoyo de la unidad exterior.",
+   "cantidad": 2.0,
+   "precio": 4991.2,
+   "importe": 9982.4,
+   "descripcion": "Equipo de aire acondicionado, sistema aire-aire split 1x1, gama Sky Air, serie Alpha, modelo ZAAG100B \"DAIKIN\", potencia frigorífica nominal 9,5 kW (temperatura de bulbo seco del aire interior 27°C, temperatura de bulbo húmedo del aire interior 19°C, temperatura de bulbo seco del aire exterior 35°C), potencia calorífica nominal 10,8 kW (temperatura de bulbo seco del aire interior 20°C, temperatura de bulbo seco del aire exterior 7°C, temperatura de bulbo húmedo del aire exterior 6°C), diámetro de conexión de la tubería de líquido 3/8\", diámetro de conexión de la tubería de gas 5/8\", alimentación monofásica (230V/50Hz), SEER 6,42 (clase A++), SCOP 4,01 (clase A+), consumo de energía anual estacional en refrigeración 518 kWh, consumo de energía anual estacional en calefacción 2723 kWh, formado por una unidad interior de pared FAA100B, con ventilador de 3 velocidades, caudal de aire en refrigeración a velocidad alta/media/baja: 26/23/19 m³/min, caudal de aire en calefacción a velocidad alta/media/baja: 26/23/19 m³/min, dimensiones 340x1200x262 mm, peso 17 kg, presión sonora en refrigeración a velocidad alta/media/baja: 49/45/41 dBA, presión sonora en calefacción a velocidad alta/media/baja: 49/45/41 dBA, potencia sonora 65 dBA, con señal de limpieza de filtro y filtro de aire de succión, control remoto multifunción, color blanco, Madoka BRC1H52W, con programación semanal, posibilidad de seleccionar modo estándar o simplificado de hoteles, función marcha/paro, cambio de modo de funcionamiento, limitación de la temperatura de consigna, selección de la velocidad del ventilador y funciones avanzadas a través de App para smartphone con conectividad Bluetooth Low Energy (BLE), y una unidad exterior RZAG100NV1, caudal de aire en refrigeración 67 m³/min, caudal de aire en calefacción 82 m³/min, gas refrigerante R-32, compresor swing, dimensiones 870x1100x460 mm, peso 85 kg, presión sonora en refrigeración 47 dBA, presión sonora en calefacción 50 dBA, potencia sonora 66 dBA, longitud máxima de tubería 85 m, diferencia máxima de altura entre la unidad exterior y la unidad interior 30 m. Incluso elementos antivibratorios y soportes de pared para apoyo de la unidad exterior. Criterio de valoración económica: El precio no incluye la canalización ni el cableado eléctrico de alimentación. Incluye: Replanteo de las unidades. Colocación y fijación de la unidad interior. Colocación y fijación de la unidad exterior. Conexión a las líneas frigoríficas. Conexión a la red eléctrica. Colocación y fijación del tubo entre la unidad interior y el control remoto por cable. Tendido de cables entre la unidad interior y el control remoto por cable. Conexionado de cables entre la unidad interior y el control remoto por cable. Conexión a la red de desagüe. Puesta en marcha. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Climatización",
+   "codigo": "ICN020b",
+   "unidad": "Ud",
+   "resumen": "Control avanzado RTD-10",
+   "cantidad": 1.0,
+   "precio": 615.98,
+   "importe": 615.98,
+   "descripcion": "Control avanzado RTD-10 Incluye: Replanteo de las unidades. Colocación y fijación de la unidad interior. Colocación y fijación de la unidad exterior. Conexión a las líneas frigoríficas. Conexión a la red eléctrica. Colocación y fijación del tubo entre la unidad interior y el control remoto por cable. Tendido de cables entre la unidad interior y el control remoto por cable. Conexionado de cables entre la unidad interior y el control remoto por cable. Conexión a la red de desagüe. Puesta en marcha. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Ventilación",
+   "codigo": "IVM040",
+   "unidad": "Ud",
+   "resumen": "Extractor en linea para conductos SVE-200/L de \"Sodeca\".",
+   "cantidad": 2.0,
+   "precio": 493.74,
+   "importe": 987.48,
+   "descripcion": "Extractor en linea para conductos SVE-200/L de \"Sodeca\".. Incluye: Replanteo. Colocación. Conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Ventilación",
+   "codigo": "ICR075",
+   "unidad": "Ud",
+   "resumen": "Compuerta de sobrepresión para extracción de aire y protección contra la lluvia y la entrada de hojas y pájaros en las instalaciones de ventilación, de 300x215 mm, marco de chapa perfilada de acero galvanizado, lamas de chapa perfilada de aluminio, ejes de las lamas de latón, articulaciones de PVC, juntas de las lamas de espuma de poliéster, con marco de montaje de chapa de acero galvanizado. Incluso accesorios de montaje y elementos de fijación.",
+   "cantidad": 1.0,
+   "precio": 174.26,
+   "importe": 174.26,
+   "descripcion": "Compuerta de sobrepresión para extracción de aire y protección contra la lluvia y la entrada de hojas y pájaros en las instalaciones de ventilación, de 300x215 mm, marco de chapa perfilada de acero galvanizado, lamas de chapa perfilada de aluminio, ejes de las lamas de latón, articulaciones de PVC, juntas de las lamas de espuma de poliéster, con marco de montaje de chapa de acero galvanizado. Incluso accesorios de montaje y elementos de fijación. Incluye: Replanteo. Colocación del marco de montaje. Fijación de la compuerta. Conexión al conducto. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Ventilación",
+   "codigo": "ICR075b",
+   "unidad": "Ud",
+   "resumen": "Compuerta de sobrepresión para aspiración de aire y protección contra la lluvia y la entrada de hojas y pájaros en las instalaciones de ventilación, de 300x215 mm, marco de chapa perfilada de acero galvanizado, lamas de chapa perfilada de aluminio, ejes de las lamas de latón, articulaciones de PVC, juntas de las lamas de espuma de poliéster, con marco de montaje de chapa de acero galvanizado. Incluso accesorios de montaje y elementos de fijación.",
+   "cantidad": 1.0,
+   "precio": 174.26,
+   "importe": 174.26,
+   "descripcion": "Compuerta de sobrepresión para aspiración de aire y protección contra la lluvia y la entrada de hojas y pájaros en las instalaciones de ventilación, de 300x215 mm, marco de chapa perfilada de acero galvanizado, lamas de chapa perfilada de aluminio, ejes de las lamas de latón, articulaciones de PVC, juntas de las lamas de espuma de poliéster, con marco de montaje de chapa de acero galvanizado. Incluso accesorios de montaje y elementos de fijación. Incluye: Replanteo. Colocación del marco de montaje. Fijación de la compuerta. Conexión al conducto. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Ventilación",
+   "codigo": "IVV020",
+   "unidad": "m",
+   "resumen": "Conducto circular de ventilación, formado por tubo de chapa de acero galvanizado de pared simple lisa, autoconectable macho-hembra, de 200 mm de diámetro y 0,6 mm de espesor de chapa, colocado en posición horizontal. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.",
+   "cantidad": 2.0,
+   "precio": 22.52,
+   "importe": 45.04,
+   "descripcion": "Conducto circular de ventilación, formado por tubo de chapa de acero galvanizado de pared simple lisa, autoconectable macho-hembra, de 200 mm de diámetro y 0,6 mm de espesor de chapa, colocado en posición horizontal. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales. Criterio de valoración económica: El precio no incluye las compuertas de regulación, las compuertas cortafuego, las rejillas ni los difusores. Incluye: Replanteo del recorrido del conducto y de la situación de los elementos de sujeción. Presentación de tubos, accesorios y piezas especiales. Fijación del material auxiliar para montaje y sujeción a la obra. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud proyectada, según documentación gráfica de Proyecto, medida entre los ejes de los elementos o de los puntos a conectar, sin descontar las piezas especiales. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Ventilación",
+   "codigo": "IEM142",
+   "unidad": "Ud",
+   "resumen": "Termostato de ambiente, superficie",
+   "cantidad": 1.0,
+   "precio": 265.27,
+   "importe": 265.27,
+   "descripcion": "Termostato de ambiente, superficie Incluye: Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppb",
+   "unidad": "Ud",
+   "resumen": "Suministro e Instalación rack 19\" 800x600 42u con puertas frontal y posterior",
+   "cantidad": 2.0,
+   "precio": 1467.75,
+   "importe": 2935.5,
+   "descripcion": "Suministro e Instalación rack 19\" 800x600 42u con puertas frontal y posterior"
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppc",
+   "unidad": "Ud",
+   "resumen": "Suministro e Instalación Chasis 4 Módulos 10KW HECTRÓNICA ALPINE X MOD",
+   "cantidad": 2.0,
+   "precio": 4051.82,
+   "importe": 8103.64,
+   "descripcion": "Sumninistro e Instalación Chasis 4 Módulos 10KW HECTRÓNICA ALPINE X MOD 40KWALPINE"
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppd",
+   "unidad": "Ud",
+   "resumen": "Suministro e Instalacion Módulo de Potencia HA HECTRÓNICA Alpine X 10 KW",
+   "cantidad": 9.0,
+   "precio": 2758.33,
+   "importe": 24824.97,
+   "descripcion": "Suministro e Instalacion Módulo de Potencia HA HECTRÓNICA Alpine X 10 KW"
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppe",
+   "unidad": "Ud",
+   "resumen": "Suministro e Instalación Armario de Baterias 16 Baterias 7-9Ah 192/96VDC (Torre/Rack) Sin Baterias 438x715x86 2U",
+   "cantidad": 8.0,
+   "precio": 617.37,
+   "importe": 4938.96,
+   "descripcion": "Suministro e Instalación Armario de Baterias 16 Baterias 7-9Ah 192/96VDC (Torre/Rack) Sin Baterias 438x715x86 2U"
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppf",
+   "unidad": "Ud",
+   "resumen": "Suministro e Instalación Bateria 12v/ 9A AGM Especial SAI de \"Heycar\"",
+   "cantidad": 160.0,
+   "precio": 139.66,
+   "importe": 22345.6,
+   "descripcion": "Suministro e Instalación Bateria 12v/ 9A AGM Especial SAI de \"Heycar\""
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppg",
+   "unidad": "Ud",
+   "resumen": "Suministro e Instalación Tarjeta SNMP NetAgent Mini 9 DA807",
+   "cantidad": 2.0,
+   "precio": 379.77,
+   "importe": 759.54,
+   "descripcion": "Suministro e Instalación Tarjeta SNMP NetAgent Mini 9 DA807"
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIpph",
+   "unidad": "Ud",
+   "resumen": "Suministro e Instalación PDU Monitorizada 3x400VAC LOR 16A PDU-PEL- 1640C-42N3 16A por fase",
+   "cantidad": 8.0,
+   "precio": 932.81,
+   "importe": 7462.48,
+   "descripcion": "Suministro e Instalación PDU Monitorizada 3x400VAC LOR 16A PDU-PEL- 1640C-42N3 16A por fase"
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppi",
+   "unidad": "Ud",
+   "resumen": "Suministro e Instalación, Automatic Transer Switch (ATS) LOR 1U, 16A 80V-260V INPUT 2 x IEC320 C20, OUTPUT 20 x IEC320 C13 1 x RJ45 1 x RJ11 LCD",
+   "cantidad": 2.0,
+   "precio": 1084.79,
+   "importe": 2169.58,
+   "descripcion": "Suministro e Instalación, Automatic Transer Switch (ATS) LOR 1U, 16A 80V-260V INPUT 2 x IEC320 C20, OUTPUT 20 x IEC320 C13 1 x RJ45 1 x RJ11 LCD"
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppa",
+   "unidad": "Ud",
+   "resumen": "Switch L2+ de 24 puertos a 2.5G y 4 SFP+ a 10G, con 16 PoE+ y 8 PoE++",
+   "cantidad": 2.0,
+   "precio": 1618.2,
+   "importe": 3236.4,
+   "descripcion": "Switch L2+ de 24 puertos a 2.5G y 4 SFP+ a 10G, con 16 PoE+ y 8 PoE++"
+  },
+  {
+   "capitulo": "Teleco-SAI",
+   "codigo": "ILIppra",
+   "unidad": "Ud",
+   "resumen": "Regleta 19\" 6 enchufes schuko para rack con protección magnetotermica.",
+   "cantidad": 4.0,
+   "precio": 174.69,
+   "importe": 698.76,
+   "descripcion": "Regleta 19\" 6 enchufes schuko para rack con protección magnetotermica."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEH012c",
+   "unidad": "m",
+   "resumen": "Cable unipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 50 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción.",
+   "cantidad": 450.0,
+   "precio": 15.43,
+   "importe": 6943.5,
+   "descripcion": "Cable unipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 50 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción. Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEH012b",
+   "unidad": "m",
+   "resumen": "Cable unipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 25 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción.",
+   "cantidad": 600.0,
+   "precio": 8.8,
+   "importe": 5280.0,
+   "descripcion": "Cable unipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 25 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción. Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEH012h",
+   "unidad": "m",
+   "resumen": "Cable multipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 3G6 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción.",
+   "cantidad": 20.0,
+   "precio": 6.82,
+   "importe": 136.4,
+   "descripcion": "Cable multipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 3G6 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción. Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEH012d",
+   "unidad": "m",
+   "resumen": "Cable multipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 3G2,5 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción.",
+   "cantidad": 100.0,
+   "precio": 2.73,
+   "importe": 273.0,
+   "descripcion": "Cable multipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 3G2,5 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción. Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEH012f",
+   "unidad": "m",
+   "resumen": "Cable multipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 3G4 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción.",
+   "cantidad": 10.0,
+   "precio": 4.13,
+   "importe": 41.3,
+   "descripcion": "Cable multipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 3G4 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción. Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEH012",
+   "unidad": "m",
+   "resumen": "Cable multipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 3G1,5 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción.",
+   "cantidad": 60.0,
+   "precio": 2.12,
+   "importe": 127.2,
+   "descripcion": "Cable multipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 3G1,5 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso accesorios y elementos de sujeción. Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEO030pp",
+   "unidad": "m",
+   "resumen": "Bandeja sin halógenos U48X perforada Unex c/tapa 60x300 mm 2 comp. ref. 66300-48. Sop. H",
+   "cantidad": 82.0,
+   "precio": 129.22,
+   "importe": 10596.04,
+   "descripcion": "Suministro y montaje de bandeja 66 aislante perforada Unex con tapa 60x300 mm en U48X sin halógenos de un compartimento color Ral 7038 ref. 66300-48, o técnicamente equivalente aprobada por la dirección facultativa. Contenido de termoplástico reciclado >40% del peso del producto. Montada sobre soportes horitzontales con parte proporcional de uniones y fijaciones a soportes. Prestaciones según norma EN 61537:2007; Temperatura de transporte, almacenaje, instalación y servicio de -20°C a 90°C. Ensayo de seguridad CTA (Carga Trabajo Admisible) Tipo I plena carga a la máxima temperatura declarada, y sin restricciones en la ubicación de las uniones. Resistencia al impacto de 20J a la mínima temperatura declarada de -20°C. Protección contra impactos mecánicos externos IK10 s/ EN 62262:2002. Retención de la cubierta de acceso al sistema: solo abrible con herramientas s/EN 50085-2-1. Diseñada para ir instalada en interiores y exteriores UV. Resistencia a la corrosión s/EN 61537:2007, agentes químicos ISO/TR 10358 y DIN 8061. Libre de sustancias peligrosas(ROHS II). El fabricante acreditará el cumplimiento de la norma EN 61537 con homologaciones y marcados de calidad emitidos por organismos de normalización y certificación internacionalmente reconocidos Incluye: Replanteo. Colocación y fijación. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEO010b",
+   "unidad": "m",
+   "resumen": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 32 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie.",
+   "cantidad": 10.0,
+   "precio": 13.59,
+   "importe": 135.9,
+   "descripcion": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 32 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEO010c",
+   "unidad": "m",
+   "resumen": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 25 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie.",
+   "cantidad": 30.0,
+   "precio": 10.39,
+   "importe": 311.7,
+   "descripcion": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 25 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEO010",
+   "unidad": "m",
+   "resumen": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 20 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie.",
+   "cantidad": 30.0,
+   "precio": 8.08,
+   "importe": 242.4,
+   "descripcion": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 20 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEX202",
+   "unidad": "Ud",
+   "resumen": "Interruptor automatico ComPacT NSXm160F 36kA AC 4P 160A Micrologic 4.1 ELINK. Totalmente montado, conexionado y probado.",
+   "cantidad": 1.0,
+   "precio": 1993.92,
+   "importe": 1993.92,
+   "descripcion": "Interruptor automatico ComPacT NSXm160B 25kA AC 4P 160A Micrologic 4.1 ELINK. Totalmente montado, conexionado y probado. Incluye: Montaje y conexionado del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEX411",
+   "unidad": "Ud",
+   "resumen": "Cuadro protecciones conmutación. Totalmente montado.",
+   "cantidad": 1.0,
+   "precio": 2873.19,
+   "importe": 2873.19,
+   "descripcion": "Cuadro protecciones. Totalmente montado. Incluye: Colocación y fijación del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEX410",
+   "unidad": "Ud",
+   "resumen": "Cuadro sala SAI. Totalmente montado.",
+   "cantidad": 1.0,
+   "precio": 1560.42,
+   "importe": 1560.42,
+   "descripcion": "Cuadro sala SAI. Totalmente montado. Incluye: Colocación y fijación del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEX410b",
+   "unidad": "Ud",
+   "resumen": "Cuadro SAI-1. Totalmente montado.",
+   "cantidad": 1.0,
+   "precio": 6246.16,
+   "importe": 6246.16,
+   "descripcion": "Cuadro sala SAI. Totalmente montado. Incluye: Colocación y fijación del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEX410c",
+   "unidad": "Ud",
+   "resumen": "Cuadro SAI-2. Totalmente montado.",
+   "cantidad": 1.0,
+   "precio": 6287.66,
+   "importe": 6287.66,
+   "descripcion": "Cuadro sala SAI. Totalmente montado. Incluye: Colocación y fijación del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEX410d",
+   "unidad": "Ud",
+   "resumen": "Cuadro SAI-1 CPD. Totalmente montado.",
+   "cantidad": 1.0,
+   "precio": 5596.44,
+   "importe": 5596.44,
+   "descripcion": "Cuadro sala SAI. Totalmente montado. Incluye: Colocación y fijación del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEX410e",
+   "unidad": "Ud",
+   "resumen": "Cuadro SAI-2 CPD. Totalmente montado.",
+   "cantidad": 1.0,
+   "precio": 6162.93,
+   "importe": 6162.93,
+   "descripcion": "Cuadro sala SAI. Totalmente montado. Incluye: Colocación y fijación del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEH012g",
+   "unidad": "Ud",
+   "resumen": "Instalación de circuitos existentes sala CPD.",
+   "cantidad": 1.0,
+   "precio": 316.02,
+   "importe": 316.02,
+   "descripcion": "Instalación de circuitos existentes sala CPD. Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEH000",
+   "unidad": "Ud",
+   "resumen": "Mano de obra para desmontaje con recuparacion de material y montaje de cuadros, proteccion, circuitos y equipos eléctricos.",
+   "cantidad": 20.0,
+   "precio": 46.61,
+   "importe": 932.2,
+   "descripcion": "Mano de obra para desmontaje con recuparacion de material y montaje de cuadros, proteccion, circuitos y equipos eléctricos."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEM021pp",
+   "unidad": "Ud",
+   "resumen": "Punto de luz sencillo con interruptor. Instalación empotrada.",
+   "cantidad": 2.0,
+   "precio": 27.77,
+   "importe": 55.54,
+   "descripcion": "Punto de luz sencillo con interruptor. Instalación empotrada.da. Incluye: Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "III011",
+   "unidad": "Ud",
+   "resumen": "Luminaria LED twenty3 2315 G4 55/38/ML-8MC ET PC de \"Trilux\" o equivalente. Instalación en la superficie.",
+   "cantidad": 13.0,
+   "precio": 79.19,
+   "importe": 1029.47,
+   "descripcion": "Luminaria LED twenty3 2315 G4 55/38/ML-8MC ET PC de \"Trilux\" o equivalente. Instalación en la superficie. Incluye: Replanteo. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IOA020bd",
+   "unidad": "Ud",
+   "resumen": "Alumbrado de emergencia GS G-210L, 210Lm \"Normalux\". Incluso accesorios y elementos de fijación.",
+   "cantidad": 5.0,
+   "precio": 81.11,
+   "importe": 405.55,
+   "descripcion": "Alumbrado de emergencia GS G-210L, 210Lm \"Normalux\". Incluso accesorios y elementos de fijación. Incluye: Replanteo. Fijación y nivelación. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEM066",
+   "unidad": "Ud",
+   "resumen": "Base de toma de corriente con contacto de tierra (2P+T), estanca, tipo Schuko, con grado de protección IP55, monobloc, gama básica, intensidad asignada 16 A, tensión asignada 250 V, con tapa y caja con tapa, de color gris. Instalación en superficie.",
+   "cantidad": 6.0,
+   "precio": 17.64,
+   "importe": 105.84,
+   "descripcion": "Base de toma de corriente con contacto de tierra (2P+T), estanca, tipo Schuko, con grado de protección IP55, monobloc, gama básica, intensidad asignada 16 A, tensión asignada 250 V, con tapa y caja con tapa, de color gris. Instalación en superficie. Incluye: Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IER020",
+   "unidad": "Ud",
+   "resumen": "Desmontaje, traslado y montaje de cuadro de comutación CC2 160-250A con central CEC7 de \"Himoinsa\". Incluso ccesorios necesarios para su correcta instalación. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento.",
+   "cantidad": 1.0,
+   "precio": 838.18,
+   "importe": 838.18,
+   "descripcion": "Desmontaje, traslado y montaje de cuadro de comutación con central CEC7 de \"Himoinsa\". Incluso ccesorios necesarios para su correcta instalación. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento. Incluye: Montaje, fijación y nivelación. Conexionado y puesta en marcha. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YCX010",
+   "unidad": "Ud",
+   "resumen": "Conjunto de sistemas de protección colectiva.",
+   "cantidad": 2.0,
+   "precio": 109.0,
+   "importe": 218.0,
+   "descripcion": "Conjunto de sistemas de protección colectiva, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo. Incluso mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera, reparación o reposición y transporte hasta el lugar de almacenaje o retirada a contenedor."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YIX010",
+   "unidad": "Ud",
+   "resumen": "Conjunto de equipos de protección individual.",
+   "cantidad": 1.0,
+   "precio": 418.0,
+   "importe": 418.0,
+   "descripcion": "Conjunto de equipos de protección individual, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo."
+  },
+  {
+   "capitulo": "Contra incendios",
+   "codigo": "IOD010",
+   "unidad": "Ud",
+   "resumen": "Sistema de detección y alarma de incendios, convencional, formado por central de detección automática de incendios con una capacidad máxima de 2 zonas de detección, 2 detectores ópticos de humos, pulsador de alarma con señalización luminosa tipo rearmable y tapa de plástico basculante, sirena interior con señal acústica, sirena exterior con señal óptica y acústica y canalización de protección de cableado fija en superficie formada por tubo de PVC rígido, blindado, enchufable, de color gris RAL 7035, con IP44. Incluso cable no propagador de la llama libre de halógenos, elementos de fijación y cuantos accesorios sean necesarios para su correcta instalación.",
+   "cantidad": 1.0,
+   "precio": 1307.0,
+   "importe": 1307.0,
+   "descripcion": "Sistema de detección y alarma de incendios, convencional, formado por central de detección automática de incendios con una capacidad máxima de 2 zonas de detección, 2 detectores ópticos de humos, pulsador de alarma con señalización luminosa tipo rearmable y tapa de plástico basculante, sirena interior con señal acústica, sirena exterior con señal óptica y acústica y canalización de protección de cableado fija en superficie formada por tubo de PVC rígido, blindado, enchufable, de color gris RAL 7035, con IP44. Incluso cable no propagador de la llama libre de halógenos, elementos de fijación y cuantos accesorios sean necesarios para su correcta instalación. Incluye: Replanteo y trazado de tubos. Colocación y fijación de tubos. Tendido de cables. Fijación de detectores y pulsadores en los paramentos. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Contra incendios",
+   "codigo": "IOX110",
+   "unidad": "Ud",
+   "resumen": "Extintor portátil de polvo químico ABC polivalente, con presión incorporada con nitrógeno, con 6 kg de agente extintor, de eficacia 27A-183B, con casco de acero con revestimiento interior resistente a la corrosión y acabado exterior con pintura epoxi color rojo, tubo sonda, válvula de palanca, anilla de seguridad, manómetro, base de plástico y manguera con boquilla difusora. Incluso soporte y accesorios de montaje.",
+   "cantidad": 2.0,
+   "precio": 51.7,
+   "importe": 103.4,
+   "descripcion": "Extintor portátil de polvo químico ABC polivalente, con presión incorporada con nitrógeno, con 6 kg de agente extintor, de eficacia 27A-183B, con casco de acero con revestimiento interior resistente a la corrosión y acabado exterior con pintura epoxi color rojo, tubo sonda, válvula de palanca, anilla de seguridad, manómetro, base de plástico y manguera con boquilla difusora. Incluso soporte y accesorios de montaje. Incluye: Colocación y fijación del soporte. Colocación del extintor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Contra incendios",
+   "codigo": "IOX210",
+   "unidad": "Ud",
+   "resumen": "Extintor portátil de nieve carbónica CO2, con 5 kg de agente extintor, de eficacia 89B, con casco de acero con acabado exterior con pintura epoxi color rojo, válvula de palanca, anilla de seguridad, manguera y trompa difusora. Incluso soporte y accesorios de montaje.",
+   "cantidad": 1.0,
+   "precio": 111.45,
+   "importe": 111.45,
+   "descripcion": "Extintor portátil de nieve carbónica CO2, con 5 kg de agente extintor, de eficacia 89B, con casco de acero con acabado exterior con pintura epoxi color rojo, válvula de palanca, anilla de seguridad, manguera y trompa difusora. Incluso soporte y accesorios de montaje. Incluye: Colocación y fijación del soporte. Colocación del extintor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Gestión de residuos",
+   "codigo": "GRA010c",
+   "unidad": "Ud",
+   "resumen": "Transporte de residuos inertes plásticos con contenedor.",
+   "cantidad": 1.0,
+   "precio": 274.4,
+   "importe": 274.4,
+   "descripcion": "Transporte de residuos inertes plásticos producidos en obras de construcción y/o demolición, con contenedor de 5 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor."
+  },
+  {
+   "capitulo": "Gestión de residuos",
+   "codigo": "GRA010d",
+   "unidad": "Ud",
+   "resumen": "Transporte de residuos inertes papel y cartón con contenedor.",
+   "cantidad": 1.0,
+   "precio": 206.96,
+   "importe": 206.96,
+   "descripcion": "Transporte de residuos inertes de papel y cartón, producidos en obras de construcción y/o demolición, con contenedor de 5 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor."
+  },
+  {
+   "capitulo": "Legalizaciones/documentación",
+   "codigo": "XUX010PP",
+   "unidad": "Ud",
+   "resumen": "Inspección organimos de control",
+   "cantidad": 1.0,
+   "precio": 300.0,
+   "importe": 300.0,
+   "descripcion": "Conjunto de pruebas y ensayos, realizados por un laboratorio acreditado en el área técnica correspondiente, necesarios para el cumplimiento de la normativa vigente."
+  },
+  {
+   "capitulo": "Legalizaciones/documentación",
+   "codigo": "XUX020",
+   "unidad": "Ud",
+   "resumen": "Puesta en servicio deposito de gasoil.",
+   "cantidad": 1.0,
+   "precio": 300.0,
+   "importe": 300.0,
+   "descripcion": "Puesta en servicio deposito de gasoil."
+  }
+ ]
+}

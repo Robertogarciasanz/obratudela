@@ -1,0 +1,223 @@
+{
+ "expediente": "I-2025/30",
+ "organismo": "Presidencia de la Autoridad Portuaria de Las Palmas",
+ "titulo": "Acondicionamiento de acceso a bolardos Duque de Alba",
+ "fecha": "2025-12-30",
+ "importe_anuncio": "329917.51 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=TiQVil3Nqy6W3cm%2B6GSsDjdlLY6qkYAPJ90E2DI4vbAxWIf76FTS1b5EE1mASmrLsHMVDLfAZa/qo1y34DR8rfCdDWeEcGlr2QxgkjpiDOd7QB3HKyQaFUExmUVQCerk",
+ "provincia": "Las Palmas",
+ "comunidad": "Canarias",
+ "archivo_origen": "I-2025_30_I_2025_30_20251110_PRESUPUESTO.bc3",
+ "total_bc3": 277241.6,
+ "suma_partidas": 277241.6,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "C01",
+   "resumen": "MOVIMIENTO DE TIERRAS",
+   "importe": 6944.92
+  },
+  {
+   "codigo": "C02",
+   "resumen": "ESTRUCTURAS",
+   "importe": 235966.56
+  },
+  {
+   "codigo": "C03",
+   "resumen": "PAVIMENTOS",
+   "importe": 7953.0
+  },
+  {
+   "codigo": "C04",
+   "resumen": "ELEMENTOS COMPLEMENTARIOS",
+   "importe": 7264.8
+  },
+  {
+   "codigo": "C05",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 13661.34
+  },
+  {
+   "codigo": "C06",
+   "resumen": "GESTIÓN DE RESIDUOS",
+   "importe": 50.98
+  },
+  {
+   "codigo": "C07",
+   "resumen": "SERVICIOS AFECTADOS E IMPREVISTOS",
+   "importe": 5400.0
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "RETI-ESCOLL",
+   "unidad": "Tn",
+   "resumen": "Retirada de escollera de 1-5 Tn para reubicación",
+   "cantidad": 100.8,
+   "precio": 30.57,
+   "importe": 3081.46,
+   "descripcion": "Retirada de la escollera para ejecución de banqueta del dado de hormigón, acopio y reubicación de la misma en el lugar indicado por la Dirección Facultativa, con medios terrestres o marítimos, se incluye coste de movilización y desmovilizacion de la maquinaria necesaria en las distintas fases de trabajo."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "PN.01",
+   "unidad": "Tn",
+   "resumen": "Escollera de 100-200 Kg en banqueta",
+   "cantidad": 91.2,
+   "precio": 16.4,
+   "importe": 1495.68,
+   "descripcion": "Colocación de escollera de 100-200 Kg.de piedra natural colocada en banqueta de apoyo, incluso suministro, canon de cantera, clasificación, carga de material, colocación por medios mediante terrestres y marítimos, reperfilado de talud y cualquier otra unidad para acabar la unidad."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C01-E-105",
+   "unidad": "Tn",
+   "resumen": "Escollera de 200-1000 Kg de protección.",
+   "cantidad": 114.0,
+   "precio": 20.77,
+   "importe": 2367.78,
+   "descripcion": "Colocación de escollera de 200-1000 Kg. colocada en talud de la rampa, con medios terrestres o marítimos, según perfiles."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "D03B0020",
+   "unidad": "m³",
+   "resumen": "Horm. ciclópeo cimientos con encof.HM-20/B/20/X0",
+   "cantidad": 111.8,
+   "precio": 270.58,
+   "importe": 30250.84,
+   "descripcion": "Hormigón ciclópeo en cimientos con un 60% de hormigón en masa HM-20/B/20/X0 y un 40 % de piedra en rama tamaño máximo 30 cm incluso encofrado y desencofrado, colocación de la piedra, vertido y curado. s/ Código Estructural."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "D03A0010",
+   "unidad": "m²",
+   "resumen": "Hormigón masa limpieza fck 15 N/mm², e=10 cm",
+   "cantidad": 81.9,
+   "precio": 16.27,
+   "importe": 1332.51,
+   "descripcion": "Hormigón en masa de limpieza y nivelación, con hormigón de fck=15 N/mm², de 10 cm de espesor medio, en base de cimentaciones, incluso elaboración, puesta en obra, curado y nivelación de la superficie. Según C.T.E. DB SE y DB SE-C."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "D03EB0040_",
+   "unidad": "m³",
+   "resumen": "Ejecución de bloque vertical HM-30/B/20/XA2, encof. 1 cara.",
+   "cantidad": 510.18,
+   "precio": 400.61,
+   "importe": 204383.21,
+   "descripcion": "Ejecución de bloque de hormigón sumergido en masa,HM-30/B/20/XA2, , incluso elaboración, encofrado a una cara (cuantía = 0,35 m²/m³), desencofrado, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D03A0040",
+   "unidad": "m²",
+   "resumen": "Solera hormigón masa HM-20/B/20/X0, e=20 cm",
+   "cantidad": 132.55,
+   "precio": 60.0,
+   "importe": 7953.0,
+   "descripcion": "Solera de hormigón en masa de 20 cm de espesor, con hormigón de HM-20/B/20/X0, incluso elaboración, vertido con bomba, extendido, vibrado, fratasado a máquina y ruleteado, curado y formación de juntas de dilatación."
+  },
+  {
+   "capitulo": "ELEMENTOS COMPLEMENTARIOS",
+   "codigo": "ARISTÓN",
+   "unidad": "ud",
+   "resumen": "Fabricación y Suministro aristón coronación muelle",
+   "cantidad": 45.0,
+   "precio": 107.27,
+   "importe": 4827.15,
+   "descripcion": "Fabricación y suministro de aristón de coronación de muelles con piezas prefabricadas de hormigón puzolánico de dimensiones 1,00x0,60x0,40 m, según planos de proyecto."
+  },
+  {
+   "capitulo": "ELEMENTOS COMPLEMENTARIOS",
+   "codigo": "C03060",
+   "unidad": "ud",
+   "resumen": "Colocación Aristón coronación muelle",
+   "cantidad": 45.0,
+   "precio": 32.64,
+   "importe": 1468.8,
+   "descripcion": "Colocación de aristón de coronación de muelles con piezas prefabricadas de hormigón puzolánico HM-30/P/40/Qb, según planos, debidamente colocado y rasanteado con mortero de resistencia."
+  },
+  {
+   "capitulo": "ELEMENTOS COMPLEMENTARIOS",
+   "codigo": "D29IA0140",
+   "unidad": "m²",
+   "resumen": "Señaliz. horiz. c/pintura en cualquier color, reflec., Palverol",
+   "cantidad": 45.0,
+   "precio": 21.53,
+   "importe": 968.85,
+   "descripcion": "Señalización horizontal con pintura en cualquier color, reflectante, Palverol señalización tráfico de Palcanarias o equivalente, aplicada con máquina pintabandas, incluso premarcaje."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "SYS",
+   "unidad": "",
+   "resumen": "Seguridad y Salud",
+   "cantidad": 1.0,
+   "precio": 13661.34,
+   "importe": 13661.34,
+   "descripcion": "Partida alzada correspondiente al estudio de Seguridad y salud."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37CA0010",
+   "unidad": "t",
+   "resumen": "Coste vertido de tierras y piedras a instalación de valorización",
+   "cantidad": 0.05,
+   "precio": 12.96,
+   "importe": 0.65,
+   "descripcion": "Entrega de tierras y piedras sin sustancias peligrosas (tasa vertido), con código 170504 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37CB0010",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos de hormigón a instalación de valorización",
+   "cantidad": 0.05,
+   "precio": 12.96,
+   "importe": 0.65,
+   "descripcion": "Coste de entrega de residuos de hormigón (tasa vertido), con código 170101 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37CC0060",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos de madera a instalación de valorización",
+   "cantidad": 0.05,
+   "precio": 129.6,
+   "importe": 6.48,
+   "descripcion": "Coste de entrega de residuos de madera (tasa vertido), con código 170201 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37CC0070",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos de plástico a instalación de valorización",
+   "cantidad": 0.05,
+   "precio": 270.0,
+   "importe": 13.5,
+   "descripcion": "Coste de entrega de residuos de plástico (tasa vertido), con código 170203 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37CC0080",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos de papel y cartón a instalación de valori",
+   "cantidad": 0.05,
+   "precio": 594.0,
+   "importe": 29.7,
+   "descripcion": "Coste de entrega de residuos de papel y cartón (tasa vertido), con código 200101 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "SERVICIOS AFECTADOS E IMPREVISTOS",
+   "codigo": "SERV-AFECT-3",
+   "unidad": "pa",
+   "resumen": "Partida alzada de Servicios afectados",
+   "cantidad": 1.0,
+   "precio": 5400.0,
+   "importe": 5400.0,
+   "descripcion": "PAJ.Partida Alzada a Justificar para la reposición, cambio o sustitución de los servicios afectados en la obra"
+  }
+ ]
+}

@@ -1,0 +1,418 @@
+{
+ "expediente": "43/2026",
+ "organismo": "Pleno del Ayuntamiento Villarramiel (Palencia)",
+ "titulo": "Reforma de pavimentos de la Plaza España y asfaltado de la Calle Isaac Hijosa ( Villarramiel)",
+ "fecha": "2026-11-20",
+ "importe_anuncio": "127502.48 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=w%2B0NLG84R95CparVD7DA%2B0ALLMWXJ9JiME7a8P4d0SLADwDEh8rZk0W0OKCRPsjOtJ6FvuXIhMamLYWeRSWqv1BrX7H%2BRahL4lWTed25q5mHAj0WEJrB5sP7amrh2jBD",
+ "provincia": "Palencia",
+ "comunidad": "Castilla y León",
+ "archivo_origen": "43_2026_20261112_Otros_270_25_OD_reforma_pavim_presupuesto.bc3",
+ "total_bc3": 107144.94,
+ "suma_partidas": 107144.94,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "E01",
+   "resumen": "DEMOLICIONES",
+   "importe": 10309.59
+  },
+  {
+   "codigo": "E02",
+   "resumen": "EXCAVACIONES",
+   "importe": 292.28
+  },
+  {
+   "codigo": "E03",
+   "resumen": "SANEAMIENTO",
+   "importe": 3076.18
+  },
+  {
+   "codigo": "E04",
+   "resumen": "PAVIMENTOS",
+   "importe": 88107.27
+  },
+  {
+   "codigo": "E05",
+   "resumen": "RCD's",
+   "importe": 2007.77
+  },
+  {
+   "codigo": "E06",
+   "resumen": "VARIOS",
+   "importe": 3351.85
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01001",
+   "unidad": "M.",
+   "resumen": "CORTE PAVIMENTO C/DISCO",
+   "cantidad": 1556.3,
+   "precio": 3.09,
+   "importe": 4808.97,
+   "descripcion": "Corte de pavimento o solera de hormigón en masa o aglomerado asfáltico, con cortadora de disco de diamante, en suelo de calles, aceras o calzadas, hasta la profundidad necesaria para una posterior demolición adecuada del pavimento, i/replanteo y medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01030",
+   "unidad": "M2.",
+   "resumen": "DEMOL. PAV. BITUMINOSO",
+   "cantidad": 408.1,
+   "precio": 2.76,
+   "importe": 1126.36,
+   "descripcion": "Demolición de pavimentos bituminosos a base de mezclas bituminosas o riegos asfálticos, hasta 15 cm. de espesor, sobre base de macadam, grava-cemento o similar, ejecutado con pala excavadora, con empleo de martillo compresor si fuese necesario, i/carga en camión para su posterior transporte a centro de gestión de residuos de demolición y medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01115",
+   "unidad": "M2·c",
+   "resumen": "FRESADO. PAV. BITUMINOSO FRESADORA GRAN RENDIMIENTO",
+   "cantidad": 5488.0,
+   "precio": 0.68,
+   "importe": 3731.84,
+   "descripcion": "M2·cm. Fresado superficial de pavimentos bituminosos a base de mezclas bituminosas o riegos asfálticos, realizado a sección completa o semicalzadas, con fresadora autopropulsada de gran rendimiento, para superficie total ejecutada superior a 400 m2, i/retirada de escombros a vertedero o acopio para traslado a centro de tratamiento y medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01005",
+   "unidad": "M.",
+   "resumen": "LEVANTADO BORDILLO",
+   "cantidad": 53.0,
+   "precio": 3.16,
+   "importe": 167.48,
+   "descripcion": "Levantado de bordillo por medios manuales o mecánicos, incluso acopio provisional, carga en camión y medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01010",
+   "unidad": "M2.",
+   "resumen": "DEMOL. ACERA 10 CM.",
+   "cantidad": 69.6,
+   "precio": 3.41,
+   "importe": 237.34,
+   "descripcion": "Demolición de solera o pavimento de hormigón en acera de 10/15 cm. espesor, con martillo compresor, i/carga en camión para su posterior transporte a centro de gestión de residuos de demolición y medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01120",
+   "unidad": "M2.",
+   "resumen": "FRESADO. PAV. HORMIGÓN <100 M2",
+   "cantidad": 48.0,
+   "precio": 4.95,
+   "importe": 237.6,
+   "descripcion": "Fresado superficial de pavimentos de hormigón en zonas de pequeña superficie y bordes de nueva pavimentación, para espesor de ejecución entre 2 y 4 cm., ejecutado con fresadora acoplada a minicargadora, para superficie total ejecutada inferior a 100 m2, i/acopio para traslado a centro de tratamiento y medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01015",
+   "unidad": "M2.",
+   "resumen": "DEMOL. CALZADA HORMIGON 15/25 CM.",
+   "cantidad": 0.0,
+   "precio": 3.92,
+   "importe": 0.0,
+   "descripcion": "Demolición de solera de hormigón en masa de 15/25 cm. de espesor, con martillo compresor, i/carga en camión para su posterior transporte y tratamiento en centro de gestión de residuos de demolición y medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01110",
+   "unidad": "M2.",
+   "resumen": "FRESADO. PAV. BITUMINOSO <100 M2",
+   "cantidad": 0.0,
+   "precio": 4.22,
+   "importe": 0.0,
+   "descripcion": "Fresado superficial de pavimentos bituminosos a base de mezclas bituminosas o riegos asfálticos, en zonas de pequeña superficie y bordes de nueva pavimentación, para espesor de ejecución entre 3 y 5 cm., ejecutado con fresadora acoplada a minicargadora, para superficie total ejecutada inferior a 100 m2, i/retirada de escombros a vertedero o acopio para traslado a centro de tratamiento y medios auxiliares."
+  },
+  {
+   "capitulo": "EXCAVACIONES",
+   "codigo": "D02H005",
+   "unidad": "M3.",
+   "resumen": "EXCAV. ZANJAS Y POZOS, zona urbanizada",
+   "cantidad": 8.4,
+   "precio": 11.58,
+   "importe": 97.27,
+   "descripcion": "Excavación manual o con retroexcavadora, en terreno de consistencia media, en apertura de zanjas y pozos en zonas urbanas o urbanizadas, para renovación de redes de abastecimiento, saneamiento e instalación de canalizaciones de alumbrado, telefonía y otros servicios, incluso agotamiento de agua, catas para localización de canalizaciones existentes, carga y transporte de los productos de la excavación a vertedero o lugar de empleo y m. auxiliares."
+  },
+  {
+   "capitulo": "EXCAVACIONES",
+   "codigo": "D02T010",
+   "unidad": "M3.",
+   "resumen": "RELLENO LOCALIZADO MAT. EXCAVACION",
+   "cantidad": 7.0,
+   "precio": 5.79,
+   "importe": 40.53,
+   "descripcion": "Relleno localizado de zanjas y pozos con productos seleccionados procedentes de la excavación, incluso extendido, humectación, compactación en capas de menos de 20 cm. de espesor, con un grado de compactación del 98 % del Próctor modificado y m. auxiliares."
+  },
+  {
+   "capitulo": "EXCAVACIONES",
+   "codigo": "D02T100",
+   "unidad": "M3.",
+   "resumen": "ZAHORRA ARTIFICIAL 0/20",
+   "cantidad": 5.79,
+   "precio": 26.68,
+   "importe": 154.48,
+   "descripcion": "Zahorra artificial tipo ZA 0/20, colocada en obra en tongadas de menos de 25 cm. de espesor, incluso extendido, riego, compactación hasta el 98 % de la densidad Proctor modificado, formación de rasante y m. auxiliares."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D03AG131",
+   "unidad": "Ml.",
+   "resumen": "TUBERIA PVC CORRUGADA 200 mm. SN-8",
+   "cantidad": 20.0,
+   "precio": 28.36,
+   "importe": 567.2,
+   "descripcion": "Tubería enterrada de saneamiento de PVC CORRUGADA de doble pared, de 200 mm de diámetro nominal, unión por junta elástica, color teja y rigidez SN8 (>=8 kN/m2) según Norma UNE-EN 13476-1:2018, colocada en zanja sobre cama de arena de río de 10 cm. de espesor, relleno lateral y superior hasta 10 cm. por encima de la generatriz con el mismo material, con p. p. de juntas y demás piezas especiales, sin incluir la excavación ni el relleno y compactación de la zanja y con p. p. de medios auxiliares."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D03AG132",
+   "unidad": "Ml.",
+   "resumen": "TUBERIA PVC CORRUGADA 250 mm. SN-8",
+   "cantidad": 15.0,
+   "precio": 40.59,
+   "importe": 608.85,
+   "descripcion": "Tubería enterrada de saneamiento de PVC CORRUGADA de doble pared, de 250 mm de diámetro nominal, unión por junta elástica, color teja y rigidez SN8 (>=8 kN/m2) según Norma UNE-EN 13476-1:2018, colocada en zanja sobre cama de arena de río de 10 cm. de espesor, relleno lateral y superior hasta 10 cm. por encima de la generatriz con el mismo material, con p. p. de juntas y demás piezas especiales, sin incluir la excavación ni el relleno y compactación de la zanja y con p. p. de medios auxiliares."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D03DE005",
+   "unidad": "Ud.",
+   "resumen": "SUMIDERO SIFONICO, incluso tuberia",
+   "cantidad": 5.0,
+   "precio": 325.95,
+   "importe": 1629.75,
+   "descripcion": "Sumidero sifónico para recogida de aguas pluviales, construido a base de solera y alzados de hormigón en masa HM/20 N/mm2., partición interior para la formación de sifón con elemento prefabricado de hormigón, recibido con mortero de cemento, enfoscado y bruñido por el interior con mortero de cemento; rejilla y marco de fundición tipo BENITO Duna D4, categoría de tráfico D-400, totalmente terminado y con p. p. de medios auxiliares, incluidas la excavación y el relleno perimetral posterior y la tubería de conexión a la red general de saneamiento, de PVC teja de 200 mm. de diámetro, hasta una longitud máxima de tubería de 10 m., con una longitud media de abono de 5,00 m."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D03DI030",
+   "unidad": "Ud.",
+   "resumen": "ENTRONQUE SANEAMIENTO D. R. P.",
+   "cantidad": 1.0,
+   "precio": 270.38,
+   "importe": 270.38,
+   "descripcion": "Entronque de tubería de saneamiento proyectada con red general existente, incluso demoliciones y reposiciones de pavimentos, localización de tuberías, excavación, relleno y compactación de zanjas y piezas especiales, totalmente terminado y con p. p. de m. auxiliares."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D03DE080",
+   "unidad": "Ml.",
+   "resumen": "CANALETA SUMIDERO FIBRA VIDRIO, CONTINUA, 160 MM.",
+   "cantidad": 0.0,
+   "precio": 154.3,
+   "importe": 0.0,
+   "descripcion": "Canaleta-sumidero contínua para recogida de aguas pluviales, fabricada en hormigón armado con fibra de vidrio, con pendiente incorporada del 0,6 %, de 160 mm. de anchura y alturas de entre 208 y 214 mm., con rejilla de fundición dúctil de 151 mm. de ancho con bastidor y abertura de ranuras de 14 mm. de 25x60 cm., formación de sifón con fábrica de ladrillo macizo de 1/2 pie de espesor, recibido con mortero de cemento; enfoscado y bruñido por el interior, incluso tubería de conexión a la red general de saneamiento, de PVC color teja de 200 mm. de diámetro, incluidas la excavación y el relleno perimetral posterior, totalmente conexionada, rematada y en servicio."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PA020",
+   "unidad": "M2.",
+   "resumen": "PREPARACION ACERAS",
+   "cantidad": 39.6,
+   "precio": 2.52,
+   "importe": 99.79,
+   "descripcion": "Preparación, rasanteo y reperfilado en cualquier clase de terreno, en formación de plataforma para el establecimiento de aceras, incluso excavación o relleno, compactación y transporte a vertedero o lugar de empleo de productos sobrantes o aporte de préstamos."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PB010",
+   "unidad": "Ml.",
+   "resumen": "BORDILLO HORMIGON 12x15x25",
+   "cantidad": 53.0,
+   "precio": 15.73,
+   "importe": 833.69,
+   "descripcion": "Bordillo prefabricado de hormigón bicapa, de 12-15x25 cm. y 100 cm. de longitud, colocado sobre cimiento de hormigón HM/20 de 10 cm. de espesor, según sección representada en planos, incluso replanteo, excavación o relleno, cortes, rejuntado con mortero de cemento, limpieza y medios auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP301",
+   "unidad": "M2.",
+   "resumen": "ACERA DE BALDOSA GRANITO 20x20x4 cm.",
+   "cantidad": 39.6,
+   "precio": 48.64,
+   "importe": 1926.14,
+   "descripcion": "Pavimento de baldosa hidráulica de cemento, con textura pétrea imitación granito, color a definir en obra, de 20x20x4 cm., colocado sobre solera de hormigón HM/20/P/20 de 10 cm. de espesor, asentado con mortero de cemento 1/6, incluso p.p. de juntas de dilatación, rasanteo, cortes, enlechado o extendido de arena caliza, limpieza y m. auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PA010",
+   "unidad": "M2.",
+   "resumen": "PREPARACION CALZADAS",
+   "cantidad": 118.1,
+   "precio": 2.99,
+   "importe": 353.12,
+   "descripcion": "Preparación, rasanteo y reperfilado en cualquier clase de terreno, en formación de plataforma para el establecimiento de calzadas, incluso excavación o relleno, compactación y transporte a vertedero o lugar de empleo de productos sobrantes o aporte de préstamos."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP120",
+   "unidad": "M2.",
+   "resumen": "CALZADA HORMIGÓN HM/20 SEMIPULIDO",
+   "cantidad": 53.1,
+   "precio": 28.61,
+   "importe": 1519.19,
+   "descripcion": "Pavimento de calzada de hormigón HM/20/B/30/XM1, de 20 N/mm2. de resistencia mínima a compresión, de 20 cm. de espesor, con acabado fratasado o semipulido mediante fratasadora rotativa, incluso extendido, encofrado de bordes, regleado, vibrado, adición superficial de cemento y cuarzo, curado, acabado de superficie, corte de juntas en una profundidad mínima de 6 cm. y m. auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PB040",
+   "unidad": "Ml.",
+   "resumen": "BORDILLO HORMIGÓN SIN BISEL 100x20x25 cm",
+   "cantidad": 690.0,
+   "precio": 35.46,
+   "importe": 24467.4,
+   "descripcion": "Bordillo de hormigón bicapa travertino de alta resistencia tipo graniBlock+ de PVT o similar, fabricados con áridos silicios, graníticos o basálticos, de 20x25 cm. y 100 cm. de longitud, sin bisel, colocado sobre cimiento de hormigón HM/20 de 10 cm. de espesor, según sección representada en planos, incluso replanteo, excavación o relleno, cortes, rejuntado con mortero de cemento, limpieza y medios auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP4063",
+   "unidad": "M2.",
+   "resumen": "PAVIMENTO ADOQUIN ENVEJECIDO 8 cm. sin solera",
+   "cantidad": 1287.4,
+   "precio": 39.64,
+   "importe": 51032.54,
+   "descripcion": "Pavimento de adoquin prefabricado de hormigón vibroprensado monocapa envejecido, acabado en cuarzo, tipo Románico, Bergerac o similar, color a definir en obra, de 8 cm. de espesor, colocado sobre asiento de mortero semiseco de 4 cm. de espesor medio, incluso colocación, recebado con arena caliza, compactación, barrido, limpieza y m. auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP406",
+   "unidad": "M2.",
+   "resumen": "PAVIMENTO ADOQUIN ENVEJECIDO 8 cm. CALZADAS",
+   "cantidad": 59.56,
+   "precio": 60.84,
+   "importe": 3623.63,
+   "descripcion": "Pavimento de adoquin prefabricado de hormigón vibroprensado monocapa envejecido, acabado en cuarzo, tipo Románico, Bergerac o similar, color a definir en obra, de 8 cm. de espesor, colocado sobre solera de hormigón HM/20 de 15 cm. de espesor y capa intermedia de asiento de mortero semiseco de 4 cm. de espesor medio, incluso colocación, recebado con arena caliza, compactación, barrido, limpieza y m. auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP70055",
+   "unidad": "Ud.",
+   "resumen": "SUPLEMENTO CASQUILLO ALOJAMIENTO TALANQUERAS e:2,5 mm",
+   "cantidad": 62.0,
+   "precio": 49.47,
+   "importe": 3067.14,
+   "descripcion": "Picado manual del pavimento existente hasta descubrir el casquillo metálico, suministro y colocación de suplemento de perfil tubular cuadrado de acero S275JR, de las mismas dimensiones que el casquillo existente, 80 mm de longitud y 2,5 mm de espesor, soldado perimetralmente al mismo para adaptar su altura a la nueva rasante del pavimento, incluyendo limpieza, soldaduras, protección anticorrosiva, reposición del entorno del casquillo, comprobación de su correcto funcionamiento y cuantos materiales, medios auxiliares y operaciones sean necesarios para dejar la unidad completamente terminada."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP7005",
+   "unidad": "Ud.",
+   "resumen": "CASQUILLO BASE TALANQUERAS 200x200x300 mm e:2,5 mm",
+   "cantidad": 1.0,
+   "precio": 82.14,
+   "importe": 82.14,
+   "descripcion": "Casquillo metálico para base encaje de talanqueras de medidas 200x200 mm de sección y 300 mm. altura, realizada con chapa plegada de 2,5 mm de espesor, galvanizadas, con refuerzos y patillas de agarre, empotradas en el pavimento, enrasadas, colocadas incluso demolición de pavimento, excavación, replanteo y banda perimetral de hormigón de 10 cm de espesor, i. m. auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP700",
+   "unidad": "Ud.",
+   "resumen": "PUESTA A COTA TAPA",
+   "cantidad": 13.0,
+   "precio": 56.07,
+   "importe": 728.91,
+   "descripcion": "Puesta a cota de marcos y tapas de pozo de registro, arquetas, rejillas o similares, totalmente rematadas interior y exteriormente, con materiales similares a los del pavimento existente, incluso m. auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP140",
+   "unidad": "M3.",
+   "resumen": "HORMIGÓN HM/20 calzadas o aceras",
+   "cantidad": 2.8,
+   "precio": 133.42,
+   "importe": 373.58,
+   "descripcion": "Pavimento de hormigón HM/20/P/30/XM1, de 20 N/mm2. de resistencia mínima a compresión, empleado en base de calzadas o aceras, con espesores según secciones tipo de planos, incluso extendido, encofrado de bordes, regleado, vibrado, curado, acabado de superficie y p. p. de juntas y m. auxiliares."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D09PP4065",
+   "unidad": "M2.",
+   "resumen": "LOSA MODULAR HORMIGÓN 40.40.8 cm. CALZADAS EN TIRAS 40 cm",
+   "cantidad": 0.0,
+   "precio": 88.04,
+   "importe": 0.0,
+   "descripcion": "Losas modulares de hormigón de alta resistencia graniBlock+ de PVT o similar, fabricadas con áridos silicios, graníticos o basálticos, color a definir en obra, de dimensiones 40x40x8 cm. de espesor, colocado en tiras de 40 cm. de anchura, sobre solera de hormigón HM/20 de 15 cm. de espesor y asentadas con mortero de cemento 1/6, incluso p.p. de juntas de dilatación, rasanteo, cortes, enlechado o extendido de arena caliza, limpieza y m. auxiliares. ."
+  },
+  {
+   "capitulo": "RCD's",
+   "codigo": "D48010",
+   "unidad": "Tm.",
+   "resumen": "TRANSPORTE Y CANON HORMIGON DEMOLIDO LER 17 01 01",
+   "cantidad": 35.24,
+   "precio": 10.3,
+   "importe": 362.97,
+   "descripcion": "Gestión en Planta de Tratamiento de residuos de demolición de hormigones generados en la obra, código LER 17 01 01, incluyendo transporte a centro de tratamiento (45 Km. de recorrido viaje ida), gestión, clasificación, tratamiento, y almacenaje, con emisión de certificado."
+  },
+  {
+   "capitulo": "RCD's",
+   "codigo": "D48030",
+   "unidad": "Tm.",
+   "resumen": "TRANSPORTE Y CANON MAT. BITUMINOSOS SIN ALQUITRAN",
+   "cantidad": 133.96,
+   "precio": 12.12,
+   "importe": 1623.6,
+   "descripcion": "Gestión en Planta de Tratamiento de residuos de materiales bituminosos generados en la obra, código LER 17 03 02, distintos a los especificados en el código LER 17 03 01 (es decir, que no contengan alquitrán de hulla), incluyendo transporte a centro de tratamiento (45 Km. de recorrido viaje ida), gestión, clasificación, tratamiento, y almacenaje, con emisión de certificado."
+  },
+  {
+   "capitulo": "RCD's",
+   "codigo": "D48020",
+   "unidad": "Tm.",
+   "resumen": "TRANSPORTE Y CANON TIERRAS LIMPIAS LER 17 05 04",
+   "cantidad": 2.66,
+   "precio": 7.97,
+   "importe": 21.2,
+   "descripcion": "Gestión en Planta de Tratamiento de residuos de tierras limpias y piedras generados en la obra, código LER 17 05 04, que no contengan sustancias peligrosas y cuando no sea posible el depósito de las tierras en vertedero, incluyendo transporte a centro de tratamiento (45 Km. de recorrido viaje ida), gestión, clasificación, tratamiento, y almacenaje, con emisión de certificado."
+  },
+  {
+   "capitulo": "VARIOS",
+   "codigo": "D50A010",
+   "unidad": "PA.",
+   "resumen": "PARTIDA ALZADA LIMPIEZA Y SEÑALIZACION",
+   "cantidad": 1.0,
+   "precio": 300.0,
+   "importe": 300.0,
+   "descripcion": "PA. de abono íntegro para limpieza, señalización, balizamiento y medidas de Seguridad y Salud según Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "VARIOS",
+   "codigo": "D45A020",
+   "unidad": "Ud.",
+   "resumen": "CARTEL DE OBRAS REUTILIZADO",
+   "cantidad": 1.0,
+   "precio": 173.38,
+   "importe": 173.38,
+   "descripcion": "Cartel anunciador de obras de dimensiones 2,00x1,50 m., según anejo y planos, reutilizado de otras obras con nueva rotulación, incluso excavación, postes de sustentación, hormigonado del cimiento, colocación y retirada del mismo cuando lo determine la Dirección de Obra."
+  },
+  {
+   "capitulo": "VARIOS",
+   "codigo": "D60B070",
+   "unidad": "Ud",
+   "resumen": "EXTRACCIÓN TESTIGO",
+   "cantidad": 4.0,
+   "precio": 67.91,
+   "importe": 271.64,
+   "descripcion": "Extracción de probeta testigo de diámetro 100 mm y determinación de la densidad y espesor (mínimo 5 testigos por desplazamiento) en mezclas bituminosas según norma UNE EN 12697-27:2001."
+  },
+  {
+   "capitulo": "VARIOS",
+   "codigo": "D60F100",
+   "unidad": "KM.",
+   "resumen": "DESPLAZAMIENTO DE EQUIPOS",
+   "cantidad": 70.0,
+   "precio": 0.8,
+   "importe": 56.0,
+   "descripcion": "Km. Desplazamiento de operario y equipos con vehículo para realización de tomas de muestras, ensayos y/o pruebas en toda a provincia de Palencia. Los Km se contabilizan desde Valladolid, solamente trayecto de ida."
+  },
+  {
+   "capitulo": "VARIOS",
+   "codigo": "D50A020",
+   "unidad": "PA.",
+   "resumen": "PARTIZA ALZADA IMPREVISTOS",
+   "cantidad": 1.0,
+   "precio": 2550.83,
+   "importe": 2550.83,
+   "descripcion": "PA. A justificar, para imprevistos y reposición de servicios afectados."
+  }
+ ]
+}

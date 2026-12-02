@@ -1,0 +1,1086 @@
+~V|RIB Spain|FIEBDC-3/2024\21102026|Presto 26.01||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\2\3\2\2\2\2\EUR\|4\13\6\0\0|3\2\\3\3\\2\2\2\2\2\2\2\2\EUR\|
+~C|%0700|%|Medios auxiliares|7|211025|0|
+~C|%MA3|%|Medios auxiliares|3|021122|0|
+~C|'2ÉÓ¼-ÿèô---fÖß-º-ıS000#|||0|080626|0|
+~T|'2ÉÓ¼-ÿèô---fÖß-º-ıS000#|~Zæ1ÿ®öm¸QRÑ›Úòä´œÕ7a‡¨ã6/·PTÜg›x^ÏÖ©çéQö©.)M¶D›µ	,•TIı¥7„<‘|
+~E|001|||C\\\\\\\\\\|\\\|
+~E|002|||C\\\\\\\\\\|\\\|
+~C|01#||DEMOLICIONES|109097.57|300621|0|
+~D|01#|DEMPAVMEC\1\1629\DEMPAVMAN\1\26\DEMAGLOASF\1\2911\DEMCIMHORM\1\9.75\DESMELEMURB\1\45\DESMSEÑTR\1\9\DEMARQ\1\133\DEMTUB\1\502\DSMQSQ\1\6\DES.01\1\15\DES.02\1\15\DES.03\1\43\CORTE\1\59\DES.04\1\86.5\DEM.01\1\154.73\REU.01\1\11\|
+~C|02#||MOVIMIENTO DE TIERRAS|34598.67|021122|0|
+~D|02#|EXCCAJACERAS\1\1675.91\EXC.MA\1\10\DESBRO.01\1\371\DESBRO.02\1\58.5\DESMONT\1\184\|
+~C|03#||PAVIMENTACIÓN|384884.85|060218|0|
+~D|03#|PAVZ032ACR\1\1459.6\SOLHM10\1\1996\P00HB0021\1\110\BORDEC20\1\955.94\DFBNDFNDN\1\22\DFBNDFNDNRT\1\40\CAPRODACS16\1\2645.8\CAPBASACB22\1\2888\RIEGIMPC50\1\2888\RIEGADHC60\1\2888\PAV.03\1\72\PAV.01\1\341\PAV.02\1\1361\PAVDR.01\1\31\DFDBDB\1\6.2\RSEST\1\68.95\ZDFDDBB\1\43\RECTAP60X60\1\12\3.1\1\1\|
+~C|04#||RED DE DRENAJE|263034.89|221015|0|
+~D|04#|1228.95\1\2185.04\RELLZNJTRRSEL\1\781.01\RELLZNJARN\1\416.08\TUB315PVCR\1\100\TUB630PVCR\1\59\TUB800PVCR\1\334\TUB200PVCRAC\1\383\POZO.1.7\1\23\HBC1B001e\1\730\IMBHORM7540\1\39\HORMRELL\1\58.89\ARQREG40\1\32\CONXRDEXISA\1\2\|
+~C|05#||RED DE SANEAMIENTO|124596.61|250520|0|
+~D|05#|1228.95\1\1093.32\RELLZNJTRRSEL\1\551.84\RELLZNJARN\1\276.44\TUB315PVCR\1\480\TUB200PVCRAC\1\233\POZO.1.7\1\22\HBC1B001e\1\794\CONXRDEXISA\1\1\HORMRELL\1\1.2\ARQREG40\1\38\|
+~C|06#||RED DE ALUMBRADO|162200.41|080502|0|
+~D|06#|OCAP\1\1\INSTLALPUB\1\1\LUMICOL\1\1\06.4\1\1\DOCYTRAMAP\1\1\|
+~C|06.4#||TELEGESTION|6381.43|021122|0|
+~D|06.4#|06.4.1\1\1\06.4.2\1\1\06.4.3\1\36\06.4.4\1\1\|
+~C|06.4.1|ud|Equipo de control de cuadro HELIOS PREMIUM CI E-SIM o equivalente|1278.33|021122|0|
+~D|06.4.1|HL-10008\1\1\MO00TC03\1\2\mo059\1\2\%MA3\1\0.03\|
+~T|06.4.1|Equipo de telegestión de cuadro tipo HELIOS PREMIUM CI E-SIM, o equivalente plenamente compatible e integrable en la plataforma municipal HELIOS ControlWEB, formado por analizador de red trifásico de medida real en cuatro cuadrantes con tres transformadores de corriente de núcleo abierto, centralita de control con reloj en tiempo real y astronómico, hasta 7 salidas de actuación, 5 entradas de 230 V para detección de disparo de protecciones y 4 entradas digitales, comunicaciones integradas mediante E-SIM y fuente de alimentación industrial, montado en carril DIN en el cuadro de mando. Incluso conexionado, configuración y pruebas. Totalmente instalado y en funcionamiento.|
+~C|06.4.2|ud|Servidor intermedio HELIOS WITECH-PRO o equivalente|312.14|021122|0|
+~D|06.4.2|HLWP-2202\1\1\MO00TC03\1\1\mo059\1\1\%MA3\1\0.03\|
+~T|06.4.2|Servidor intermedio de comunicaciones tipo HELIOS WITECH-PRO, o equivalente compatible, con módulo radio de banda libre 868 MHz para enlace con los nodos de luminaria, módem de operador y puerto Ethernet para comunicación con la plataforma en la nube, fuente de alimentación y antena dipolo, instalado en el cuadro de mando. Incluso conexionado, configuración y pruebas. Tarjeta SIM de datos no incluida.|
+~C|06.4.3|ud|Nodo de control de luminaria punto a punto HELIOS Zhaga o equivalente|115.7|021122|0|
+~D|06.4.3|HLZH-0001\1\1\MO00TC03\1\0.25\mo059\1\0.25\%MA3\1\0.03\|
+~T|06.4.3|Nodo de control de luminaria punto a punto tipo HELIOS NCLZ WITECH-PRO, o equivalente compatible, de radiofrecuencia en banda libre 868 MHz, con conector Zhaga (Book 18) de 4 pines, alimentación a 24 V desde la fuente auxiliar del driver, interfaz DALI-2 hacia el driver, reloj en tiempo real y astronómico con batería de larga duración (> 10 años), hasta 16 programaciones horarias y detección de fallos, grado de protección IP66, montado sobre el conector Zhaga superior de la luminaria. Incluso configuración y georreferenciación en la plataforma municipal. Totalmente instalado y en funcionamiento.|
+~C|06.4.4|ud|Puesta en servicio y alta en la plataforma de telegestión municipal|380.25|021122|0|
+~D|06.4.4|HLT-0001\1\1\HL-4011\1\1\MO00TC03\1\4\%MA3\1\0.03\|
+~T|06.4.4|Puesta en servicio del sistema de telegestión: alta, georreferenciación y parametrización de los 36 puntos de luz y del cuadro de mando en la plataforma municipal HELIOS ControlWEB, programación de los perfiles de regulación conforme al Decreto 37/2025 y a las indicaciones del Servicio Eléctrico Municipal, pruebas de comunicación, transmisión de datos y servicio de alojamiento en la nube durante el primer año.|
+~C|07#||INSTALACIONES DE BAJA TENSIÓN|105748.36|121017|0|
+~D|07#|OCBT\1\1\DOCYTRAMBT\1\1\|
+~C|08#||INSTALACIONES DE MEDIA TENSIÓN|31185.71|121017|0|
+~D|08#|OBCMT\1\1\DOCYTRAMMT\1\1\|
+~C|09#||INSTALACIONES DE TELECOMUNICACIONES|100557.28|121017|0|
+~D|09#|OCMBT\1\1\DOCYTRAMBT\1\1\|
+~C|10#||MOBILIARIO URBANO|15179.26|300621|0|
+~D|10#|PAPEMOR\1\4\BANPUS02\1\8\BAN.01\1\3\BARAN.01\1\18\|
+~C|11#||SEÑALIZACIÓN|146821.25|080502|0|
+~D|11#|11.02\1\1\11.01.\1\1\|
+~C|11.01.#||SEÑALIZACIÓN VERTICAL|144781.83|080502|0|
+~D|11.01.#|SC90\1\18\SCU90\1\24\SCUG\1\2\CAM.01\1\3\SERV.01\1\1\SEM\1\1\|
+~C|11.02#||SEÑALIZACIÓN HORIZONTAL|2039.42|170412|0|
+~D|11.02#|MVL-15\1\151\MVL-10A\1\465\MVFYS\1\135\|
+~C|12#||DESARENADOR Y SEPARADOR DE GRASAS|9469.26|021122|0|
+~D|12#|DEPLUV\1\24.17\PAVZ032ACR\1\24.17\14.00\1\10.63\14.02\1\493\14.03\1\5.17\TAMA60X60\1\2\REJINOXAISI\1\3.02\PLETI\1\3.32\ENCO\1\44.72\|
+~C|1228.95|m³|Excavación en zanjas y pozos|21.82|021122|0|
+~D|1228.95|PEON\1\0.14\CAMBASC\1\0.05\RETRXVHIDRPQ\1\0.18\BNDVIBR\1\0.24\%MA3\1\0.03\|
+~T|1228.95|Excavación en zanjas y pozos con medios mecánicos en todo tipo de terreno, profundidad y forma de realizarse, incluye parte proporcional de excavación manual en zonas de difícil acceso y martillo rompedor para roca marés, salvando servicios existentes. Incluye catas, demoliciones, entibaciones y achiques, refinos y compactación de la rasante, carga y transporte de los productos sobrantes a vertedero, acopio, almacén municipal y/o lugar de empleo. Incluso cualquier canon de vertido en restauración de canteras o gestor de tierras. incluso taponado de acometidas, bombeo y by pass de caudales existentes.
+	|
+~C|13#||CERRAMIENTOS|15189.52|021122|0|
+~D|13#|ENFMURBAR\1\27\PINMURBAR\1\27\MURBLOHO\1\1\|
+~C|13.00|m³|Excavación en zanjas y pozos|21.82|021122|0|
+~D|13.00|PEON\1\0.14\CAMBASC\1\0.05\RETRXVHIDRPQ\1\0.18\BNDVIBR\1\0.24\%MA3\1\0.03\|
+~T|13.00|Excavación en zanja para cimentación de muro de cerramiento, realizada con medios mecánicos y parte proporcional de medios manuales en zonas de difícil acceso o proximidad a servicios existentes, hasta alcanzar las dimensiones y cota definidas en proyecto. Incluye catas, demoliciones, replanteo, refinos y nivelación del fondo de excavación, carga y transporte de los productos sobrantes a vertedero autorizado, almacén municipal y/o lugar de empleo, canon de vertido en restauración de canteras o gestor de tierras, medios auxiliares y demás operaciones necesarias para su completa ejecución.|
+~C|13.01|ml|Cimentación de hormigón|67.16|021122|0|
+~D|13.01|mt10hmf011ib\1\0.075\SBSB\1\10.6\HOHA25\1\0.375\WEGWGWE\1\0.2\MO00TC03\1\0.2\mo059\1\0.2\CAMGRRUA6T\1\0.01\%MA3\1\0.03\|
+~T|13.01|Cimentación de hormigón armado para muro de cerramiento, ejecutada sobre capa de hormigón de limpieza, formada por hormigón HA-25/B/20/XC2 y armadura de acero corrugado B500S. Incluye suministro, corte, doblado, montaje y colocación de armaduras, separadores, vertido, vibrado, nivelación, curado del hormigón, medios auxiliares y demás operaciones necesarias para su completa ejecución. .|
+~C|13.02|ml|Muro de bloques|95.09|021122|0|
+~D|13.02|BLOQHO40\1\30\ACCORMU\1\10.9\WEGWGWE\1\0.15\MO00TC03\1\0.5\mo059\1\0.8\CAMGRRUA6T\1\0.1\%MA3\1\0.03\|
+~T|13.02|Ejecución de muro de cerramiento de fábrica de bloque de hormigón de 40×20×25 cm, recibido con mortero, con armadura de acero corrugado B500S dispuesta horizontal y verticalmente según planos y relleno de las celdas correspondientes con hormigón o mortero de relleno. Incluye suministro y colocación de bloques, formación de encuentros, esquinas y remates, armaduras, relleno de celdas, cortes, aplomado, nivelación, rejuntado, medios auxiliares y demás operaciones necesarias para dejar el muro completamente terminado.|
+~C|13.03|m|Albardilla prefabricada de hormigón|28.97|021122|0|
+~D|13.03|ALBHO\1\1.1\mt08aaa010a\1\0.006\mt28mif010e\1\0.007\mt09mcr235\1\0.011\mt28pcs010a\1\0.375\MO00TC03\1\0.45\PEON\1\0.3\%MA3\1\0.03\|
+~T|13.03|Suministro y colocación de albardilla prefabricada de hormigón sobre coronación de muro de cerramiento, de dimensiones adecuadas al espesor del muro, recibida con mortero de cemento o adhesivo apropiado, con formación de juntas y disposición de goterón cuando corresponda. Incluye replanteo, cortes, piezas especiales, nivelación, rejuntado, limpieza, medios auxiliares y demás operaciones necesarias para su completa colocación y acabado.|
+~C|13.04|m²|Enfoscado de cemento sobre paramento exterior|19.31|021122|0|
+~D|13.04|MO00TC03\1\0.45\PEON\1\0.3\mt28mif010e\1\0.031\mt08aaa010a\1\0.005\%MA3\1\0.03\|
+~T|13.04|Enfoscado de cemento, a buena vista, aplicado sobre un paramento vertical exterior, de 15mm de espesor, acabado superficial rugoso, con mortero de cemento, tipo GP CSIII W1, previa colocación de malla antiálcalis en cambios de material y en los frentes de forjado.|
+~C|13.05|m²|Pintura plástica sobre paramento exterior|12.74|021122|0|
+~D|13.05|MO00TC03\1\0.16\PEON\1\0.2\mt27pfs100cf\1\0.1\mt27pii020kI\1\0.22\%MA3\1\0.03\|
+~T|13.05|Aplicación manual de dos manos de pintura plástica, color blanco, acabado mate, textura lisa, la primera mano diluida con un 15 a 20% de agua y la siguiente diluida con un 5 a 10% de agua o sin diluir, (rendimiento: 0,1 l/m² cada mano); previa aplicación de una mano de imprimación acrílica, reguladora de la absorción, sobre paramento exterior de mortero de cemento.|
+~C|14#||JARDINERIA Y RIEGO|17842.98|250520|0|
+~D|14#|ESPVEG\1\1\REDRIE\1\1\ELEJARD\1\1\|
+~C|14.00|m³|Hormigón armado HA-30/20/B/ XS2|179.26|021122|0|
+~D|14.00|MO00TC03\1\0.2\mo059\1\0.1\HA30B20XS2\1\1\SDVBB\1\0.1\%MA3\1\0.03\|
+~T|14.00|Hormigón armado HA-30/20/B/ XS2 . I/p.p. de medios auxiliares, incluso vibrad y curado, incluidas vertido directo y colocación definitiva con grúa autopropulsada. Totalmente terminado.|
+~C|14.02|kg|Acero corrugado B500S/SD en barra|2.49|021122|0|
+~D|14.02|MO00TC03\1\0.005\mo059\1\0.005\CAMGRRUA6T\1\0.01\WEGWGWE\1\0.15\SBSB\1\1\%MA3\1\0.03\|
+~T|14.02|Acero corrugado B 500 S ó B 500 SD conforme a UNE 36068:2011, suministrado en barras, y colocado en obra sin elaborar o armar. Totalmente montado; i/p.p. de
+ despuntes y alambre de atado. Conforme a CE y CTE-SE-A. Barras de acero con marcado CE y DdP (Declaración de prestaciones) según Reglamento Europeo (UE) 305/2011.|
+~C|14.03|m²|Hormigón de limpieza|13.03|021122|0|
+~D|14.03|MO00TC03\1\0.1\mo059\1\0.1\mt10hmf011ib\1\0.105\%MA3\1\0.03\|
+~T|14.03|Capa de hormigón de limpieza y nivelado de fondos de cimentación, de 10 cm de espesor, de hormigón HL-150/B/20, fabricado en central y vertido desde camión, en el fondo de la excavación previamente realizada.|
+~C|15#||VARIOS|17868.31|250520|0|
+~D|15#|15.1\1\1\15.2\1\1\15.3\1\1\|
+~C|15.1#||Serivicios afectados Agua potable|10144.53|300621|0|
+~D|15.1#|montsuperf\1\100\PFB3-DVXLt\1\100\1228.95\1\60\RELLZNJTRRSEL\1\63\RELLZNJARN\1\12\|
+~C|15.2#||Servicios Afectados Red de Electricidad|6961.78|250520|0|
+~D|15.2#|1228.95\1\62.2\TUB-100 BT\1\100\HORMRELL\1\11.6\RELLZNJTRRSEL\1\40\SGBGSBSB\1\4\SGBGSBSB2\1\2\|
+~C|15.3#||Catas para localización de servicios|762|021122|0|
+~D|15.3#|EXCCAT\1\10\|
+~C|16#||GESTIÓN DE RESIDUOS|52584.51|080626|0|
+~D|16#|GRCDPRV\1\1\|
+~T|16#|Canon de gestión de RCD por gestor autorizado en planta de tratamiento y valorización calculada según anejo, a justificar mediante medida real de albaranes de entrada a planta por tonelada realmente depositada.|
+~C|17#||SEGURIDAD Y SALUD|20734.85|080626|0|
+~D|17#|ESTSS\1\1\|
+~C|19.7|kW|9.04|19.7|080626|0|
+~C|201201|Ud|PICA DE 2m|19.1|230804|3|
+~T|201201|Pica de 2m|
+~C|201204|Ud|GRAPA DE UNION|2.4|080502|3|
+~T|201204|Grapa de union|
+~C|3.1#||Pasos Peatonales sobreelevados|9549.32|021122|0|
+~D|3.1#|CAPBASACB22\1\242.43\CAPRODACS16\1\242.43\RIEGADHC60\1\242.43\|
+~C|A%AUX001|%|Gastos auxiliares sobre la mano de obra|1.5|300621|0|
+~T|A%AUX001|Gastos auxiliares sobre la mano de obra|
+~C|AAVAV|m|Cable unipolar de 6mm2. 1000V|1.08|111125|3|
+~C|ACB22S|t|Aglomerado AC22 base B50/70 S, árido calizo (s20)|85.92|080626|3|
+~C|ACCORMU|kg|Acero corrugado B500S/SD en barra muro|1.4|080626|3|
+~T|ACCORMU|Acero corrugado B 500 S ó B 500 SD conforme a UNE 36068:2011, suministrado en barras, y colocado en obra sin elaborar o armar. Totalmente montado; i/p.p. de
+ despuntes y alambre de atado. Conforme a CE y CTE-SE-A. Barras de acero con marcado CE y DdP (Declaración de prestaciones) según Reglamento Europeo (UE) 305/2011.|
+~C|ACMUC|m3|Alcochado much|30.13|021023|3|
+~C|ACOM 6MM2|ud|Acometida a caja de conexión y protección|62.25|111125|0|
+~D|ACOM 6MM2|SDFBBEDNEN\1\1\|
+~T|ACOM 6MM2|Acometida a Caja de conexión y protección con conductor multipolar de Cu , 0,6/1kV RZ-K con aislamiento XLPE y cubierta de PVC, Clase dCPR Eca.Baja emisión de halógenos y no propagador de la llama, según norma UNE 21123-2, de 2x6+TTmm2 (3G6),con longitud de 4 m, bajo tubo de PVC rigido curvable de 50 mm, según norma UNE 61386-22, protegiendose la subida con tubo acero inoxidable DN63, hasta una altura de al menos 2,5m.|
+~C|ACS16S|t|Aglomerado AC16 Surf B50/70 S, árido calizo (s12)|88.79|080626|3|
+~C|ADO.UNI|m²|Adoquín UNI 40x13x12cm|37.26|080626|3|
+~C|AFVAEGV12|m²|Baldosa con acanaladuras 20x20 cm|22.75|101125|3|
+~C|ALBHO|m|Albardilla prefabricada de hormigón|6.44|080626|3|
+~C|ANCLMET|ud|Anclaje metalico|1.47|080626|3|
+~C|ANHA120H0.5|ud|Anillo prefabricado de HA de pozo de 120cm h=0.5m|120|101125|3|
+~T|ANHA120H0.5|Anillo prefabricado de hormigón armado para formación de pozo de registro, de 120 cm de diámetro nominal (interior), 50 cm de altura útil y 16 cm de espesor, clase N (Normal), carga de rotura 90 kN/m², de 1600 kg, con junta de caucho EPDM, de deslizamiento y compresión, para unión con otros módulos, resistencia a compresión mayor de 30 N/mm², según UNE-EN 1917.|
+~C|AQ D TE|ud|ARQUETA DFII con marco y tapa TELEFONICA HOMOLOGADA D400|1330|080626|3|
+~C|AQ H TE|ud|ARQUETA HFII con marco y tapa TELEFONICA HOMOLOGADA D400|911|080626|3|
+~C|AQ M TE|ud|ARQUETA MF con  marco y tapaTELEFONICA HOMOLOGADA D400|246.8|080626|3|
+~C|AR. D TE|ud|Arqueta tipo D|1429.36|021122|0|
+~D|AR. D TE|MO00TC03\1\0.8\PEON\1\0.8\HM20OP\1\0.1\AQ D TE\1\1\CAMGRRUA6T\1\0.22\%MA3\1\0.03\|
+~T|AR. D TE|Suministro y colocación de arqueta tipo D homologada por TELEFÓNICA, prefabricada de hormigón armado y ejecutada conforme al Código Estructural, provista de marco y tapa de hormigón armado clase D400, según UNE-EN 124, aptos para zonas sometidas a tráfico rodado. Incluye base de asiento de hormigón HM-20 de 10 cm de espesor, nivelación, recibido y sellado perimetral con mortero de cemento, colocación del marco y la tapa, ajuste a la rasante definitiva y limpieza final. Comprende todos los materiales, medios auxiliares, mano de obra, transporte, carga y descarga necesarios para su correcta ejecución, totalmente terminada.|
+~C|AR. H TE|ud|Arqueta tipo H|992.2|021122|0|
+~D|AR. H TE|MO00TC03\1\0.8\PEON\1\0.8\HM20OP\1\0.1\AQ H TE\1\1\CAMGRRUA6T\1\0.11\%MA3\1\0.03\|
+~T|AR. H TE|Suministro y colocación de arqueta tipo H homologada por TELEFÓNICA, prefabricada de hormigón armado y ejecutada conforme al Código Estructural, provista de marco y tapa de hormigón armado clase D400, según UNE-EN 124, aptos para zonas sometidas a tráfico rodado. Incluye base de asiento de hormigón HM-20 de 10 cm de espesor, nivelación, recibido y sellado perimetral con mortero de cemento, colocación del marco y la tapa, ajuste a la rasante definitiva y limpieza final. Comprende todos los materiales, medios auxiliares, mano de obra, transporte, carga y descarga necesarios para su correcta ejecución, totalmente terminada.|
+~C|AR. M TE|ud|Arqueta tipo M|312.58|021122|0|
+~D|AR. M TE|MO00TC03\1\0.8\PEON\1\0.8\HM20OP\1\0.09\AQ M TE\1\1\CAMGRRUA6T\1\0.22\%MA3\1\0.03\|
+~T|AR. M TE|Suministro y colocación de arqueta tipo M homologada por TELEFÓNICA, prefabricada de hormigón armado y ejecutada conforme al Código Estructural, provista de marco y tapa de hormigón armado clase D400, según UNE-EN 124, aptos para zonas sometidas a tráfico rodado. Incluye base de asiento de hormigón HM-20 de 10 cm de espesor, nivelación, recibido y sellado perimetral con mortero de cemento, colocación del marco y la tapa, ajuste a la rasante definitiva y limpieza final. Comprende todos los materiales, medios auxiliares, mano de obra, transporte, carga y descarga necesarios para su correcta ejecución, totalmente terminada.|
+~C|AR05|t|Arena 0/5|10.91|300124|3|
+~C|ARB1|ud|Suministro y plantación de árbol Koelreuteria paniculata|329.49|021122|0|
+~D|ARB1|MO00TC03\1\0.25\PEON\1\1.5\CAMGRRUA6T\1\0.25\RETRXVHIDRPQ\1\0.25\DUMPAUT\1\0.25\CELTAUST\1\1\TIERRAVEG\1\1\KTTUT2\1\1\mt08aaa010a\1\0.06\ACMUC\1\0.1\%MA3\1\0.03\|
+~T|ARB1|Suministro y plantación de árbol Koelreuteria paniculata, de 20 cm de perímetro de tronco (medido a 1,00 m de altura) y altura mínima de cruz 2,30 m, suministrado en contenedor o cepellón. Plantación en hoyo de 1,00 × 1,20 × 1,00 m abierto en cualquier tipo de terreno por medios manuales y/o mecánicos, incluyendo replanteo, presentación, gestión de tierras (retirada a acopio y extendido según calidad), relleno y apisonado del fondo para evitar asientos, relleno lateral y apisonado moderado con tierra de cabeza seleccionada mezclada con tierra vegetal limpia y cribada, formación de alcorque, primer riego, colocación de tutor y capa de mulching orgánico. La unidad se medirá completamente ejecutada, cumpliendo lo dispuesto en el Reglamento Técnico de Parques y Jardines (poda de formación mínima y protección del tronco donde proceda).|
+~C|ARCOM|t|arena comun|36|140921|3|
+~T|ARCOM|Arena común.|
+~C|ARM CLASE II|ud|Armario aislante clase II para 120 elementos|424.9|240426|3|
+~C|ARM.01|ud|Armario de acometida para regulador semafórico|113.62|021122|0|
+~D|ARM.01|mt35amc945ja\1\1\MO00TC03\1\0.23\%MA3\1\0.03\|
+~T|ARM.01|Suministro e instalación de armario de acometida y protección específico para el regulador semafórico, formado por caja de superficie de poliéster reforzado, grado de protección mínimo IP54/IK10. Equipado con interruptor general magnetotérmico bipolar 10 A curva C, interruptor diferencial 2P 25 A — 30 mA alta sensibilidad, protecciones magnetotérmicas 1P+N 6 A independientes por cada cabeza semafórica, borneros para conexión de espiras de detección, puesta a tierra, rotulación y espacio de reserva. Incluye colocación junto a cuadros de alimentación, conexionado, pruebas, puesta en servicio y documentación técnica. Totalmente montado y funcionando.|
+~C|ARQ40x40|ud|Arqueta de alumbrado 40x40x100cm|204.12|211025|0|
+~D|ARQ40x40|MO00TC03\1\1.7\MO00TC06\1\1.4\HM20OP\1\0.15\P01LT040\1\59\CM1A02A080\1\0.05\CM1P04RR070\1\0.05\MYT40D400\1\1\%0700\1\0.07\|
+~T|ARQ40x40|Suministro y ejecución de arqueta registrable para red de alumbrado público, de 40×40 cm de luz interior y 1,00 m de profundidad, construida in situ con fábrica de ladrillo cerámico macizo de 1/2 pie recibida con mortero M-5, sobre solera de hormigón HM-20/B/20/X0 de 10 cm (pendiente interior hacia salida). Enfoscado y bruñido interior con mortero M-15 hidrófugo, aristas a media caña, pasamuros estancos para conducción eléctrica (Ø90 mm). Marco y tapa de fundición dúctil para alumbrado D400 (si está en calzada), con inscripción “ALUMBRADO” y asiento nivelado. Incluye morteros de asiento y sellado, limpieza final y medios auxiliares, quedando la unidad completamente terminada y operativa.|
+~C|ARQ40x401|ud|Arqueta de alumbrado 40x40x100cm|230.97|211025|0|
+~D|ARQ40x401|MO00TC03\1\2.3\MO00TC06\1\1.9\HM20OP\1\0.15\P01LT040\1\59\CM1A02A080\1\0.05\CM1P04RR070\1\0.05\MYT40D400\1\1\%0700\1\0.07\|
+~T|ARQ40x401|Suministro y ejecución de arqueta registrable para red de baja tensión, de 40×40 cm de luz interior y 1,00 m de profundidad, construida in situ con fábrica de ladrillo cerámico macizo de 1/2 pie recibida con mortero M-5, sobre solera de hormigón HM-20/B/20/X0 de 10 cm (pendiente interior hacia salida). Enfoscado y bruñido interior con mortero M-15 hidrófugo, aristas a media caña, pasamuros estancos para conducción eléctrica (Ø90 mm). Incluidos trabajos de acometida, contador en fachada con demolición y reposición de fachada igual a la existente. Marco y tapa de fundición dúctil para alumbrado D400 (si está en calzada) y asiento nivelado. Incluye morteros de asiento y sellado, limpieza final y medios auxiliares, quedando la unidad completamente terminada y operativa.|
+~C|ARQ40x40SEM|ud|Arqueta de semaforizacion 40x40x100cm|204.12|211025|0|
+~D|ARQ40x40SEM|MO00TC03\1\1.7\MO00TC06\1\1.4\HM20OP\1\0.15\P01LT040\1\59\CM1A02A080\1\0.05\CM1P04RR070\1\0.05\MYT40D400\1\1\%0700\1\0.07\|
+~T|ARQ40x40SEM|Suministro y ejecución de arqueta registrable para red de semaforización/videovigilancia, de 40×40 cm de luz interior y 1,00 m de profundidad, construida in situ con fábrica de ladrillo cerámico macizo de 1/2 pie recibida con mortero M-5, sobre solera de hormigón HM-20/B/20/X0 de 10 cm (pendiente interior hacia salida). Enfoscado y bruñido interior con mortero M-15 hidrófugo, aristas a media caña, pasamuros estancos para conducción eléctrica (Ø90 mm). Marco y tapa de fundición dúctil para alumbrado D400 (si está en calzada), con inscripción “SEMAFORIZACION” y asiento nivelado. Incluye morteros de asiento y sellado, limpieza final y medios auxiliares, quedando la unidad completamente terminada y operativa.|
+~C|ARQREG40|ud|Arqueta de registro de 40x40cm|329.64|021122|0|
+~D|ARQREG40|MO00TC03\1\1.8\PEON\1\1.5\CAMBASC\1\0.25\COMP2MART\1\0.5\mt10hmf010rRb\1\0.19\MORTM5\1\0.12\MT00FUMT00C02\1\1\LADMAZ\1\110\PATPROP\1\8\%MA3\1\0.03\|
+~T|ARQREG40|Arqueta de acometida, registrable, enterrada, construida con fábrica de ladrillo cerámico macizo de ½ pie, recibido con mortero de cemento, industrial, M-5, de dimensiones interiores 40x40 cm de altura variable. Incluye excavación, rellenos, conexión de tubos, rejuntado con mortero de cemento, enfoscado y enlucido, limpieza, transporte de material sobrante a lugar de empleo o vertedero, suministro y colocación de  marco y tapa de fundición dúctil clase B-125, incluso relleno y fijación del pavimento en la tapa, según UNE-EN  y remate embaldosado existente.|
+~C|ARQREG60|ud|Arqueta de registro de 60x60cm|428.41|021122|0|
+~D|ARQREG60|MO00TC03\1\1.8\PEON\1\1.6\CAMBASC\1\0.25\COMP2MART\1\0.5\mt10hmf010rRb\1\0.22\MORTM5\1\0.15\MYT601\1\1\LADH6\1\130\%MA3\1\0.03\|
+~T|ARQREG60|Arqueta de paso, registrable, enterrada, construida con fábrica de ladrillo H-6 macizo, recibido con mortero de cemento, industrial, M-5, de dimensiones interiores 60x60 cm de altura variable. Incluye excavación, rellenos, conexión de tubos, rejuntado con mortero de cemento, enfoscado y enlucido, limpieza, transporte de material sobrante a lugar de empleo o vertedero, suministro y colocación de  marco y tapa y cerco de fundición dúctil clase D400, incluso relleno y fijación del pavimento en la tapa, según UNE-EN  y remate embaldosado existente.|
+~E|Almerøa|||C\\\\\\\\\\|\\\|
+~C|B06E-11CQe|m3|Hormigón HA-25/P/20/I,>= 275kg/m3 cemento|73.03|300621|3|
+~T|B06E-11CQe|Hormigón HA-30/P/20/XC4 de consistencia plástica, tamaño máximo del árido 20 mm, con >= 275 kg/m3 de cemento, apto para clase de exposición XC4|
+~C|B06E-12C5e|m3|Hormigón HM-20/P/20/X0>= 200kg/m3 cemento|104.88|300124|3|
+~T|B06E-12C5e|Hormigón HM-20/P/20/X0 de consistencia plástica, tamaño máximo del árido 20 mm, con >= 200 kg/m3 de cemento, apto para clase de exposición X0|
+~C|BAN.01|ud|BANCO WPC|1171.69|270624|0|
+~D|BAN.01|MO00TC03\1\1\PEON\1\1.5\RMCRESP\1\2\CM1P29BM200\1\1\CM1P01DW090\1\3\|
+~T|BAN.01|Banco de madera sintética (WPC) modelo Málaga recto de 1,8m de longitud con estructura de acero decapado y galvanizado, respaldo y reposabrazos, anclado al suelo mediante pernos. Incluye todos los elementos necesarios para la instalación. Completamente montado e instalado. Según lo definido en planos. Inlcuye porte y acopio en obra.|
+~C|BANPUS02|ud|Banco_Hormiplast 60x60x46|780.99|300621|0|
+~D|BANPUS02|MO00TC03\1\1\PEON\1\1.5\MATAUXBNC\1\1\%MA3\1\0.03\C152-003A\1\0.5\BCEQUISOT02\1\1\|
+~T|BANPUS02|Suministro e instalación de banco modular modelo HORMIPLAST, de Equisost o similar, fabricado con tapones de botellas recicladas y hormigón estructural de alta durabilidad, de dimensiones 60x60x46 cm, acabado liso antideslizante, color gris natural. Elemento de mobiliario urbano sostenible y 100 % reciclable, con cuerpo macizo de hormigón-polímero reforzado con plástico reciclado postconsumo, resistente a la intemperie, a los rayos UV y a ambientes marinos. Incluye suministro, transporte, colocación sobre base nivelada de mortero o solera de hormigón HM-20, alineación, sellado perimetral y limpieza final, quedando el banco perfectamente instalado y estable. Medición por unidad completamente terminada y enrasada con el pavimento.|
+~C|BARAN.01|m|Barandilla de acero|131.07|270624|0|
+~D|BARAN.01|PBENVVBA2101\1\1\CM1P01DW090\1\3\HM20OP\1\0.027\ANCLMET\1\2\PEON\1\0.36\MO00TC03\1\0.56\MARTNE\1\0.05\COMP2MART\1\0.075\|
+~T|BARAN.01|Barandilla metálica en plano inclinado, de 110 cm de altura, formada por: bastidor compuesto de barandal superior e inferior de cuadradillo de perfil macizo de acero laminado en caliente de 12x12 mm y montantes de cuadradillo de perfil macizo de acero laminado en caliente de 12x12 mm con una separación de 120 cm entre sí; entrepaño para relleno de los huecos del bastidor compuesto de barrotes verticales de cuadradillo de perfil macizo de acero laminado en caliente de 12x12 mm con una separación de 10 cm y doble pasamanos continuo de sección circular Ø40 mm, situado a 1,00 m y 0,725 m sobre el plano inclinado de la rampa, separado un mínimo de 4 cm de cualquier elemento, fijada lateralmente al muro mediante placas de anclaje de acero con cartelas de rigidización y anclaje químico con varilla roscada y pintura en polvo de poliéster color grafito. Totalmente instalada, aplomada, comprobada y terminada.|
+~C|BARANT|m2|Barrera antirraíz|20.38|270923|3|
+~C|BARANTRZ|ml|Barrera antirraíces|40.57|021122|0|
+~D|BARANTRZ|MO00TC03\1\0.25\PEON\1\0.5\BARANT\1\1.1\%MA3\1\0.03\|
+~T|BARANTRZ|Suministro e instalación de un sistema guía antirraíces REROOT 1000 o similar, compuesto por paneles plásticos de polietileno de alta densidad hasta 1.30 metros de profundidad, con costillas que guían las raíces hacia abajo para alcanzar más profunidad. Instalado de acuerdo a las instrucciones del fabricante. Incluso p.p. de solapes y uniones, remate contra servicios existentes, etc.|
+~C|BARRAUT|h|Barrera autopropulsada|12.28|290923|2|
+~C|BAS4M|ud|Basamento para columna de 4 metros|145.42|291123|0|
+~D|BAS4M|MO00TC03\1\1\mo059\1\1.25\SDVBB\1\0.05\HA30B20XS2\1\0.14\ENCFMET\1\1\SBSB\1\18\%0700\1\0.07\|
+~T|BAS4M|Ejecución de unidad de basamento de hormigón armado HA-30/B/20/XS2, de dimensiones 1.000 × 500 × 500 mm, destinado al apoyo de columna metálica de 7 m de altura. Incluso regularización del fondo, colocación de plantilla y pernos de anclaje según plantilla de la columna, recibido, nivelación y aplomado, vertido, vibrado y curado del hormigón, pequeño material, medios auxiliares y limpieza final. Totalmente ejecutado y preparado para el montaje de la columna.|
+~C|BASEHA120|ud|Base prefabricada de HA de pozo de 120cm h=0.80m|196|101125|3|
+~T|BASEHA120|Base prefabricada de hormigón armado para formación de pozo de registro, de 120 cm de diámetro nominal (interior), 80 cm de altura útil y 16 cm de espesor, clase N (Normal), carga de rotura 90 kN/m², de 1953 kg, con junta de caucho EPDM, de deslizamiento y compresión, para unión con otros módulos, para conexión con colector de hasta 400 mm de diámetro, resistencia a compresión mayor de 30 N/mm², según UNE-EN 1917.|
+~C|BBC1B000eH|m|Banda plást. señaliz. 15 cm galga = 300 anch. impre 1 cara con 1|0.21|250520|3|
+~T|BBC1B000eH|Cinta de señalización de polietileno, de 150 mm de anchura, color amarillo, con la inscripción "¡ATENCIÓN! DEBAJO HAY CABLES ELÉCTRICOS" y triángulo de riesgo eléctrico.|
+~C|BCEQUISOT02|ud|Banco_Hormiplast 60x60x46|678.12|191125|3|
+~C|BFB2-0A83|u|Deriv.polietileno inyec.,dens.media,DN 63mm,SDR 11,DN ramal=63mm|5.63|300621|3|
+~T|BFB2-0A83|Derivación de polietileno inyectada, de densidad media de 63 mm de DN, serie SDR 11, según UNE-EN 1555-3 con ramal a 90° de 63 mm de DN, para soldar|
+~C|BFB3-095V|m|Tubo FD 100,DN=100mm,PN=16bar|32|280124|3|
+~T|BFB3-095V|Tubo de fundición dúctil FD 100, de 100 mm de diámetro nominal, de 16 bar de presión nominal, serie SDR 11, según la norma UNE-EN 12201-2, soldado|
+~C|BFB3-096T|m|Tubo PE 100,DN=32mm,PN=10bar,serie SDR 17,UNE-EN 12201-2|0.95|300621|3|
+~T|BFB3-096T|Tubo de polietileno de designación PE 100, de 32 mm de diámetro nominal, de 10 bar de presión nominal, serie SDR 17, según la norma UNE-EN 12201-2|
+~C|BFB3-0994|m|Tubo PE 100,DN=50mm,PN=16bar,serie SDR 11,UNE-EN 12201-2|2.84|300621|3|
+~T|BFB3-0994|Tubo de polietileno de designación PE 100, de 50 mm de diámetro nominal, de 16 bar de presión nominal, serie SDR 11, según la norma UNE-EN 12201-2|
+~C|BLAKLIGT|ud|BACK LIGHT|25.5|080626|3|
+~C|BLOQHO40|ud|Bloque de hormigón 40x20x25 cm 2.30 alt|1.41|080626|3|
+~C|BNDVIBR|h|Bandeja vibrante|8.25|260923|2|
+~C|BOMACHI|ud|Electrobomba sumergible, para achique de aguas limpias|850.69|241125|3|
+~T|BOMACHI|Electrobomba sumergible, para achique de aguas limpias o ligeramente cargadas, construida en acero inoxidable, con una potencia de 0,55 kW y salida de impulsión roscada de 1 1/2", para una altura máxima de inmersión de 10 m, temperatura máxima del líquido conducido 35°C según UNE-EN 60335-2-41 para uso doméstico y 50°C para otras aplicaciones y tamaño máximo de paso de sólidos 10 mm, con cuerpo de impulsión, filtro, impulsor, carcasa y tapa de motor de acero inoxidable AISI 304, eje motor de acero inoxidable AISI 303, cierre mecánico con doble retén en cámara de aceite, parte superior de carbón/cerámica/NBR y parte inferior de SiC/SiC/NBR, motor asíncrono de 2 polos, aislamiento clase F, para alimentación monofásica a 230 V y 50 Hz de frecuencia, condensador y protección termoamperimétrica de rearme automático incorporados, protección IP68, con regulador de nivel incorporado y cable eléctrico de conexión de 5 metros con enchufe tipo shuko.|
+~C|BORDC525|ud|Bordillo 20x100x10 cm|32|080824|3|
+~C|BORDEC20|ml|Bordillo de granito 20x100x10 cm|53.19|021122|0|
+~D|BORDEC20|MO00TC03\1\0.1\PEON\1\0.25\CAMBASC\1\0.1\BORDC525\1\1\MORTM5\1\0.03\HM20OP\1\0.03\%MA3\1\0.03\LECM\1\0.001\|
+~T|BORDEC20|Suministro y colocación de bordillo de granito gris sin bisel de 20x100x10 cm canto vivo recibido con mortero. Incluye excavación, alineación, rasanteo, cortes de disco, formación de vados, asentado sobre base de hormigón HM-20/P/20 de 10 cm de espesor y refuerzo de 10 cm de anchura en calzada y trasdós, rejuntado de anchura máxima 5 mm con lechada de cemento CEM II/B-P 32,5 N ½ sellado con mortero impermeabilizante, sobre capa de mortero de 4cm de espesor (5cm máximo por regularización de pendientes) M-10 (1:4), retirada y vertido de productos sobrantes a vertedero. Incluye el porte y acopio en obra.|
+~C|C05000015|h|Compactador vibrante manual|22.4|060218|0|
+~C|C152-003A|h|Camión grúa 3t|54.87|300621|2|
+~T|C152-003A|Camión grúa de 3 t|
+~C|CAB.ESP|ml|Cable de enlace trenzado y apantallado 2x1,5 mm² Cu, cubierta PVC/LSZH, 0,6/1 kV|1.65|080626|3|
+~C|CAB6|m|Cable RV-K 0,6/1 kV 3G6 mm² Cu|3.2|080626|3|
+~C|CABALI|ml|Cable RV-K 0,6/1 kV 3G2,5 mm² Cu|1.31|080626|3|
+~C|CABKE|Ud|CONDUCTOR CU DESNUDO 35 MM|5.41|101125|3|
+~C|CABLE|ml|Cable unipolar RZ1-K|2.49|261125|3|
+~C|CABMSEM|ml|Cable RV-K 0,6/1 kV 7G1,5 mm² Cu|2.1|080626|3|
+~C|CAJA CONEX|ud|Caja de conexión y protección mediante fusibles|15.15|111125|0|
+~D|CAJA CONEX|SDSVBS\1\1\|
+~T|CAJA CONEX|Caja de conexión, derivación y protección mediante fusibles de la marca CLAVED, modelo 1469 MC o equivalente, Diseñada y adaptada para ser utilizada en columnas o báculos de alumbrado público. Admite cartuchos fusibles cilíndricos de tamaño 10x38, según UNE21103 alojados en la tapa permitiendo el corte del circuito protegido al ser retirada de ésta. Los bornes de conexión están estañados de forma que admiten tanto cables de cobre como de aluminio, de las siguientes características
+
+- Envolvente fabricada en poliéster prensado en caliente, reforzado con fibra de vidrio, color gris RAL 7035.
+- Protección contra polvo y agua IP44 y contra impactos IK08.
+- Doble aislamiento.
+- Auto extinguible a 960º.
+- Clase 105ºC.
+- Resistente a las principales agresiones químicas, ambientales y a la acción de los UV.
+- Bornes fabricados en latón estañado.
+- Capacidad bornes de salida 6 mm2.
+- Cierre de la tapa mediante tornillo de latón.
+- Conos de entrada y salida en la parte inferior.
+- Envolvente Dimensiones|
+~C|CAM.01|ud|Cámara de videovigilancia panorámica 360° sobre columna de 4 m|3961.64|021122|0|
+~D|CAM.01|MO00TC03\1\2\OF2A\1\2.2\TORNYE\1\1\CAMVIG\1\1\COLTRON\1\1\%MA3\1\0.03\|
+~T|CAM.01|Suministro e instalación de cámara de videovigilancia para exterior, marca AVIGILON, modelo ALTA H5A-MH 4K o equivalente, con resolución 4K y visión panorámica de 360°, instalada sobre columna troncocónica de 4 m de altura y Ø60 mm en extremo, fabricada en chapa de acero al carbono, provista de placa de asiento con refuerzo anular y cartelas. Incluye cámara, columna, soportes y elementos de fijación, cimentación de hormigón, pernos de anclaje, caja de conexiones, cableado de alimentación y comunicaciones, canalización interior de la columna, conexionado, configuración, programación, integración en el sistema de videovigilancia, pequeño material, medios auxiliares, pruebas de funcionamiento y puesta en servicio. Totalmente instalada, configurada y funcionando|
+~C|CAMBASC|h|Camión basculante|55|271125|2|
+~C|CAMCIST|h|Camión cisterna equipado para riego, 8m3 de capacidad|96.3|080626|2|
+~C|CAMGRRUA6T|h|Camión grúa 6 t|49.36|250923|2|
+~C|CAMVIG|ud|Camara de vigilancia AVIGILON ALTA H5A-MH 4K|3250|080626|3|
+~C|CANA.90mm|ml|Canalización de PE corrugado de 90 mm|7.88|250520|0|
+~D|CANA.90mm|MO00TC03\1\0.04\PEON\1\0.05\RGWRGWE\1\1\BBC1B000eH\1\1\%MA3\1\0.03\|
+~T|CANA.90mm|Tubo curvable, suministrado en rollo, de polietileno de doble pared (interior lisa y exterior corrugada), de color naranja, de 90 mm de diámetro nominal, para canalización enterrada, resistencia a la compresión 250 N, con grado de protección IP549 según UNE 20324, con hilo guía incorporado. Según UNE-EN 61386-1, UNE-EN 61386-22 y UNE-EN 50086-2-4.|
+~C|CAPBASACB22|m²|Capa base, aglomerado ACBase 22S, 10 cm|23.37|021122|0|
+~D|CAPBASACB22|MO00TC03\1\0.005\PEON\1\0.023\CARGRUED\1\0.005\CAMBASC\1\0.01\EXTAGL\1\0.003\COMPMONV\1\0.003\ACB22S\1\0.24\%MA3\1\0.03\|
+~T|CAPBASACB22|Capa base de 10 cm de espesor de mezcla bituminosa continua en caliente AC base 22s,  de composición semidensa, con árido calizo de 22 mm de tamaño máximo y betún asfáltico de penetración 50/70, extendido y compactado en caliente.|
+~C|CAPRODACS16|m²|Capa de rodadura, aglomerado ACSurf 16 S, 5 cm|13.6|021122|0|
+~D|CAPRODACS16|MO00TC03\1\0.003\PEON\1\0.01\CARGRUED\1\0.005\CAMBASC\1\0.01\EXTAGL\1\0.001\COMPMONV\1\0.015\ACS16S\1\0.123\%MA3\1\0.03\|
+~T|CAPRODACS16|Capa de rodadura de 5 cm de espesor de mezcla bituminosa continua en caliente AC16 surf, de composición semidensa, con árido calizo de 16 mm de tamaño máximo y betún asfáltico de penetración 50/70, extendido y compactado en caliente.|
+~C|CARGRUED|h|Cargadoras sobre ruedas de 125kW|81.93|290923|2|
+~C|CELTAUST|ud|Melia azadarach|189|280725|3|
+~C|CEM1|kg|Cemento Portland CEM II/B-L 32,5 R, color gris, en sacos|0.1|280124|3|
+~T|CEM1|Cemento Portland CEM II/B-L 32,5 R, color gris, en sacos, según UNE-EN 197-1.|
+~C|CERT.SEM|ud|Ensayos y certificados de conformidad UNE-EN 12675:2018, UNE-EN 50556:2019 y UNE-EN 12368:2015 (regulador y cabezas)|460|080626|3|
+~C|CM1A02A080|m³|MORTERO CEMENTO M-5 C/HORMIGONERA|94.8|241025|3|
+~C|CM1M07CB020|h|Camión basculante 4x4 de 14 t|39.95|270624|2|
+~C|CM1M08CA110|h|Cisterna agua s/camión 10.000 l|34.58|270624|2|
+~C|CM1M08RN040|h|Rodillo compactador mixto 14 t  a=214 cm|41.34|270624|2|
+~C|CM1P01DW090|ud|Pequeño material|1.67|270624|3|
+~C|CM1P02EPW010|ud|Pates acero galvanizado|14|191125|3|
+~C|CM1P04RR070|m³|Mortero industrial para albañilería, de cemento, color gris, con aditivo hidrófugo, categoría M-15|1.68|241025|3|
+~C|CM1P29BM200|u|Banco málaga recto WPC|980|080626|3|
+~C|COLTRON|ud|COLUMNA DE 4 M TRONCOCONCA DE DIAMETRO 60MM|450|080626|3|
+~C|COM.IP|ud|Módulo de comunicaciones IP (router industrial 4G/Ethernet, fuente y antena) e integración del protocolo con la central municipa|920|080626|3|
+~C|COMP2MART|h|Compresor diesel dos martillos|12|080626|2|
+~C|COMPMONV|h|Compactador monocilíndrico vibrante autopropulsado, de 129 kW, d|62.2|270923|2|
+~C|COND1.5|m|Conductor unipolar Cu 1,5 mm² con aislamiento XLPE/silicona apto para espiras enterradas|0.9|080626|3|
+~C|CONOHA120H60|ud|Cono asimétrico prefabricado de HA de pozo de 120cm h=0.6m|133|101125|3|
+~T|CONOHA120H60|Cono asimétrico prefabricado de hormigón armado para formación de pozo de registro, de 120 a 60 cm de diámetro nominal (interior), 60 cm de altura útil y 16 cm de espesor, clase N (Normal), carga de rotura 90 kN/m², de 1000 kg, con junta de caucho EPDM, de deslizamiento y compresión, para unión con otros módulos, según UNE-EN 1917.|
+~C|CONTAC 25A-IV|ud|Contactor 25A-IV|75|111125|3|
+~C|CONXRDEXISA|ud|Conexión a red existente|150.49|021122|0|
+~D|CONXRDEXISA|MO00TC03\1\2\PEON\1\2\COMP2MART\1\0.5\MORTM5\1\0.5\%MA3\1\0.03\|
+~T|CONXRDEXISA|Conexión a red existente en pozo de registro o encauzamiento, incluye las demoliciones parciales necesarias y remates de juntas y encuentros, totalmente terminada.|
+~C|CORTE|ml|Corte de pavimento de cualquier tipo|4.88|021122|0|
+~D|CORTE|PEON\1\0.07\COMP2MART\1\0.02\MARTNE\1\0.04\CORTPAV\1\0.062\%MA3\1\0.03\|
+~T|CORTE|Corte de pavimento de cualquier tipo, mediante máquina cortadora de pavimento, y carga manual sobre camión o contenedor.|
+~C|CORTPAV|h|Cortadora pavimento|42.15|080626|2|
+~C|CPM|Ud|Caja de protección y medida|366|261125|3|
+~C|CPM-MF4|ud|Caja de Protección y Medida para suministros individuales|400.76|021122|0|
+~D|CPM-MF4|CPM\1\1\MO00TC03\1\1\%MA3\1\0.03\|
+~T|CPM-MF4|Protección y medida de suministros eléctricos individuales.
+• Instalación en fachada o muros de cierre, en nicho con puerta metálica.
+• Envolvente de poliéster reforzado con fibra de vidrio tipo PLT-1 con una mirilla.
+• Grados de protección IP43 e IK10.
+• Panel troquelado para un contador trifásico.
+• Placa de protección contra contactos directos, precintable y aislante, de policarbonato transparente.
+• 3 bases seccionables en carga tamaño BUC-00 160 A.
+• Neutro amovible con borne a puesta a tierra de 50 mm2.
+• 1 cono pasacables C-64 y 1 cono C-90.
+• Se suministra cableada con conductor de 16 mm2.
+Totalmente instalada según normas compañía suministradora Código TAM 910011|
+~C|CUADMAN|ud|Cuadro de mando y protección de alumbrado público con salida permanente 24 h|3722.68|021122|0|
+~D|CUADMAN|ARM CLASE II\1\1\MAGNET 25A-IV\1\1\PROT PERMAN\1\1\PROT TRANSIT\1\1\MAGNET20A-IV\1\1\RELOJ ASTRON\1\1\MAGNET 10A-I\1\1\INTERRUP 10A\1\1\MAGNET16A-IV\1\2\DIFEREN AUTO\1\2\CONTAC 25A-IV\1\2\MAGNET 16A-I\1\6\INTMAG16A\1\1\INTDIF25A\1\1\INTAU6A\1\1\MO00TC03\1\4\MO00TC06\1\2\%MA3\1\0.03\|
+~T|CUADMAN|Cuadro de mando y protección de alumbrado público, en armario aislante clase II para 120 elementos alojado en hornacina de fábrica (o en el monolito normalizado por el Servicio Eléctrico Municipal), equipado con: interruptor general magnetotérmico 4x25 A con bobina de protección contra sobretensiones permanentes; protección contra sobretensiones transitorias clase 1+2; reloj astronómico con magnetotérmico 1x10 A e interruptor manual 1x10 A; dos circuitos de alumbrado, cada uno con magnetotérmico 4x16 A, relé diferencial autorrearmable 4x25 A 30 mA, contactor 4x25 A y tres magnetotérmicos 1x16 A; salida permanente (24 h) para el cuadro de protección de semáforos y videovigilancia, derivada aguas arriba del reloj y de los contactores, con magnetotérmico 2x16 A y diferencial 2x25 A 30 mA superinmunizado con reconectador automático; salida de reserva con magnetotérmico 4x20 A; magnetotérmico 2x6 A para alimentación de los equipos de telegestión; embarrados, bornas, cableado interior, rotulación y puesta a tierra. Equipos de telegestión (SIS.01 y SIS.02) no incluidos. Totalmente instalado, conexionado y probado.|
+~C|DEM.01|m²|Demolición de hoja exterior de fachada, de fábrica revestida|11.71|021122|0|
+~D|DEM.01|MO00TC03\1\0.15\PEON\1\0.18\MARTNE\1\0.18\RETRXVHIDRPQ\1\0.033\%MA3\1\0.03\|
+~T|DEM.01|Demolición de hoja exterior en cerramiento de fachada, de fábrica revestida, formada por ladrillo macizo 11/12 cm de espesor o  bloque de hormigón de 25 cm de espesor, con medios manuales y mecanicos, sin afectar a la estabilidad de los elementos constructivos contiguos, y carga manual sobre camión o contenedor.|
+~C|DEMAGLOASF|m²|Demolición paquete de firme de aglomerado asfáltico|18.43|021122|0|
+~D|DEMAGLOASF|MO00TC03\1\0.001\PEON\1\0.002\COMP2MART\1\0.15\PALCARG\1\0.05\RETRXVHIDRPQ\1\0.04\CAMBASC\1\0.15\CORTPAV\1\0.05\%MA3\1\0.03\|
+~T|DEMAGLOASF|Demolición de paquete de firme de aglomerado asfáltico sobre base granular de cualquier espesor con medios mecánicos, sin deteriorar elementos constructivos contiguos, incluso parte proporcional de excavación manual junto a registros y zonas de difícil acceso. Incluye toda la demolición de capas y excavación necesarias para llegar a una profundidad de 35 cm. Incluye recorte previo de pavimento, retirada y limpieza de marcos y tapas existentes para su posterior colocación, rasanteo, refino, compactación y limpieza de la superficie resultante, carga y transporte de residuos a vertedero y/o Almacén Municipal. Incluso nivelado y rasanteo del fondo de excavación.|
+~C|DEMARQ|ud|Demolición arqueta de cualquier tamaño|37.62|021122|0|
+~D|DEMARQ|MO00TC03\1\0.25\PEON\1\0.5\COMP2MART\1\0.15\MARTNE\1\0.5\CAMBASC\1\0.25\%MA3\1\0.03\|
+~T|DEMARQ|Demolición de arqueta de cualquier tamaño y profundidad, incluso parte proporcional de excavación manual junto a registros y zonas de difícil accesso. Incluye carga y transporte de residuos a vertedero y/o Almacén Municipal|
+~C|DEMCIMHORM|m³|Demolición de cimentación de hormigón con medios mecánicos|26.49|021122|0|
+~D|DEMCIMHORM|MO00TC03\1\0.25\PEON\1\0.5\COMP2MART\1\0.5\CAMBASC\1\0.05\%MA3\1\0.03\|
+~T|DEMCIMHORM|Demolición de cimentación de hormigón con medios mecánicos, sin deteriorar elementos constructivos contiguos, incluso parte proporcional de excavación manual en zonas de difícil acceso. Incluye carga y transporte de residuos a vertedero y/o Almacén Municipal.|
+~C|DEMPAVMAN|m²|Demolición de sección de firme con medios manuales|73.27|021122|0|
+~D|DEMPAVMAN|MO00TC03\1\1\PEON\1\1.5\COMP2MART\1\0.58\DUMPAUT\1\0.5\%MA3\1\0.03\|
+~T|DEMPAVMAN|Demolición de pavimento peatonal existente incluyendo solera de hormigón, mediante medios manuales, sin afectar ni deteriorar los elementos constructivos contiguos. Incluye el levantado y limpieza de marcos y tapas existentes para su posterior recolocación, el nivelado y rasanteo del fondo de excavación, la limpieza de la superficie para recibir nuevo firme, y la carga, transporte y gestión de los residuos en vertedero autorizado o almacén municipal. Comprende todos los medios auxiliares, maquinaria, mano de obra, transporte, y control de espesores, dejando la superficie regular y apta para la nueva capa de pavimento.|
+~C|DEMPAVMEC|m²|Demolición de sección de firme con medios mecánicos|12.42|021122|0|
+~D|DEMPAVMEC|MO00TC03\1\0.05\PEON\1\0.05\RETRXVHIDRPQ\1\0.033\PALCARG\1\0.07\CAMBASC\1\0.05\SWVWSV\1\0.017\%MA3\1\0.03\|
+~T|DEMPAVMEC|Demolición de pavimento peatonal existente incluyendo solera de hormigón y bordillos, mediante medios mecánicos, sin afectar ni deteriorar los elementos constructivos contiguos. Incluye el levantado y limpieza de marcos y tapas existentes para su posterior recolocación, el nivelado y rasanteo del fondo de excavación, la limpieza de la superficie para recibir nuevo firme, y la carga, transporte y gestión de los residuos en vertedero autorizado o almacén municipal. Comprende todos los medios auxiliares, maquinaria, mano de obra, transporte, y control de espesores, dejando la superficie regular y apta para la nueva capa de pavimento.|
+~C|DEMTUB|ml|Demolición de tubería de saneamiento|25.67|300621|0|
+~D|DEMTUB|MO00TC03\1\0.1\mo059\1\0.25\RETRXVHIDPRQ\1\0.15\CAMBASC\1\0.15\A%AUX001\1\0\MAT-01\1\0.3\|
+~T|DEMTUB|Demolición y retirada de tuberías existentes de abastecimiento y saneamiento, de PVC, PE u hormigón, de diámetro máximo 600 mm, así como demolición de pozos de registro, arquetas y elementos auxiliares asociados a la red, mediante medios mecánicos y manuales. Incluso excavación necesaria para descubrir las conducciones y elementos enterrados, corte y desmontaje de tuberías, demolición de fábrica u hormigón de pozos y arquetas, carga, transporte y entrega de los residuos a planta de valorización o gestor autorizado, relleno posterior de huecos y zanjas con material adecuado, compactación por tongadas, medios auxiliares y limpieza final. Totalmente ejecutado conforme a planos de proyecto e indicaciones de la dirección facultativa.|
+~C|DEPLUV|m³|Excavacion de deposito|21.62|021122|0|
+~D|DEPLUV|PEON\1\0.25\PALCARG\1\0.05\CAMBASC\1\0.05\RETRXVHIDRPQ\1\0.05\BNDVIBR\1\0.24\BOMACHI\1\0.005\%MA3\1\0.03\|
+~T|DEPLUV|Excavación con medios mecánicos en todo tipo de terreno, profundidad y forma de realizarse, incluye parte proporcional de excavación manual en zonas de difícil acceso y martillo rompedor para roca, salvando servicios existentes. Incluye catas, demoliciones, entibaciones y achiques, refinos y compactación de la rasante, carga y transporte de los productos sobrantes a vertedero, acopio, y/o lugar de empleo. Incluso canon de vertido en restauración de canteras o gestor de tierras.|
+~C|DER.ACOM|ud|Derechos de acometida, extensión, acceso, enganche y verificación|282.09|021122|0|
+~D|DER.ACOM|DER.EXT\1\6.928\19.7\1\6.928\DER.ENG\1\1\DERVER\1\1\%MA3\1\0.03\|
+~T|DER.ACOM|Abono a la empresa distribuidora de los derechos regulados de acometida para el nuevo suministro trifásico en baja tensión del cuadro de alumbrado público, semaforización y videovigilancia, con una potencia solicitada de 6,928 kW: derechos de extensión, derechos de acceso, derechos de enganche y derechos de verificación, según la Orden ITC/3519/2009. Los trabajos de conexión que, en su caso, deba ejecutar la distribuidora se abonarán según su pliego de condiciones técnicas y presupuesto aceptado.|
+~C|DER.ENG|ud|Derechos de enganche|9.04|080626|0|
+~C|DER.EXT|kW|Derechos de extensión en baja tensión|17.37|080626|0|
+~C|DERIVAC INDIV|m|Derivación Individual trifásica|17.36|021122|0|
+~D|DERIVAC INDIV|CABLE\1\5\TUBO\1\1\MO00TC03\1\0.056\MO00TC06\1\0.06\%MA3\1\0.03\|
+~T|DERIVAC INDIV|Derivación individual trifásica empotrada, formada por cables unipolares con conductores de cobre, RZ1-K (AS) Cca-s1b,d1,a1 5G10 mm², siendo su tensión asignada de 0,6/1 kV, bajo tubo protector flexible, corrugado, de PVC, de 50 mm de diámetro.|
+~C|DERVER|ud|Derechos de verificación|8.01|080626|0|
+~C|DES.01|ml|Retirada de cerramiento de setos árboreos|52.02|021122|0|
+~D|DES.01|MO00TC03\1\0.3\PEON\1\0.4\SWVWSV\1\0.15\MOTOSIE\1\0.15\MQ00CMCE016\1\0.15\PALCARG\1\0.08\CAMBASC\1\0.1\CORTPAV\1\0.1\%MA3\1\0.03\|
+~T|DES.01|Tala y retirada de seto arbóreo de gran porte, mediante medios manuales y mecánicos, incluyendo poda previa, corte y troceado con motosierra, apeo controlado de ramas y troncos, carga mediante camión grúa, arranque de cepas y raíces principales con miniexcavadora, transporte a gestor autorizado o zona de acopio designada, limpieza y acondicionamiento final de la zona de actuación. Totalmente terminado.|
+~C|DES.02|ml|Demolición de cerramiento de terraza cubierta|59.72|021122|0|
+~D|DES.02|MO00TC03\1\0.3\PEON\1\0.5\CORTPAV\1\0.15\MARTNE\1\0.15\COMP2MART\1\0.15\RETRXVHIDRPQ\1\0.25\PALCARG\1\0.1\CAMBASC\1\0.12\%MA3\1\0.03\|
+~T|DES.02|Demolición de cerramiento frontal de terraza cubierta existente, compuesto por murete revestido de piedra decorativa, carpinterías metálicas, acristalamientos y elementos auxiliares asociados, incluyendo corte previo de pavimentos y revestimientos mediante cortadora de disco, desmontaje de cerramientos verticales, retirada de vidrios, demolición de muretes y revestimientos con medios manuales y mecánicos, utilización de compresor diésel y martillo neumático, desconexión y retirada de anclajes, carga mecánica de materiales sobre camión, transporte a gestor autorizado, medios auxiliares, señalización y limpieza final de la zona de actuación. Totalmente terminado|
+~C|DES.03|m²|Desmontaje de terraza cubierta|76|021122|0|
+~D|DES.03|MO00TC03\1\0.5\PEON\1\1\CORTPAV\1\0.15\COMP2MART\1\0.15\MARTNE\1\0.15\RETRXVHIDRPQ\1\0.25\PALCARG\1\0.1\CAMBASC\1\0.12\%MA3\1\0.03\|
+~T|DES.03|Desmontaje y demolición de terraza cubierta existente, de cualquier tipología constructiva, incluyendo estructura, cubierta, cerramientos, muretes, pavimentos, revestimientos, carpinterías, acristalamientos, anclajes y elementos auxiliares, madera, hormigón, fábrica, metal, vidrio u otros, mediante medios manuales y mecánicos, incluso cortes previos, demolición puntual, apeos provisionales si fueran necesarios, carga sobre camión, transporte a gestor autorizado, señalización, protección de elementos colindantes y limpieza final de la zona de actuación. Totalmente terminado.|
+~C|DES.04|ml|Desmontaje de barandilla o malla  metálica|9.88|021122|0|
+~D|DES.04|PEON\1\0.2\COMP2MART\1\0.15\MARTNE\1\0.15\CORTPAV\1\0.05\%MA3\1\0.03\|
+~T|DES.04|Desmontaje de barandilla o malla metálica en vallado de parcela, con una altura menor de 2 m, con medios manuales, y carga manual sobre camión o contenedor.|
+~C|DESBRO.01|m²|Desbroce y limpieza del terreno|2.3|021122|0|
+~D|DESBRO.01|PEON\1\0.018\PALCARG\1\0.025\SWVWSV\1\0.01\%MA3\1\0.03\|
+~T|DESBRO.01|Desbroce y limpieza del terreno de topografía plana, con medios mecánicos. Comprende los trabajos necesarios para retirar de las zonas previstas para la edificación o urbanización: pequeñas plantas, maleza, broza, maderas caídas, escombros, basuras o cualquier otro material existente, hasta una profundidad no menor que el espesor de la capa de tierra vegetal, considerando como mínima 25 cm; y carga a camión.|
+~C|DESBRO.02|m³|Relleno para base de pavimento con suelo seleccionado|33.33|021122|0|
+~D|DESBRO.02|PEON\1\0.1\SWVWSV\1\0.15\BNDVIBR\1\0.1\CAMCIST\1\0.08\SUELSEL\1\1.15\%MA3\1\0.03\|
+~T|DESBRO.02|Base de pavimento realizada mediante relleno a cielo abierto, con suelo seleccionado, y compactación en tongadas sucesivas de 30 cm de espesor máximo con bandeja vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 98% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501.|
+~C|DESMELEMURB|ud|Desmontaje de elementos urbanos|32.96|021122|0|
+~D|DESMELEMURB|MO00TC03\1\0.2\PEON\1\0.3\COMP2MART\1\0.25\CAMBASC\1\0.15\CORTPAV\1\0.2\MORTM5\1\0.01\%MA3\1\0.03\|
+~T|DESMELEMURB|Desmontaje de elementos urbanos (pilón, bolardo, protección metálica, aparca bicicletas, bancos, papeleras, postes informativos, buzones de correos, etc.) con transporte a zona de acopio en almacén municipal para su posterior recolocación o transporte a vertedero. Incluye el  relleno de hueco con mortero de cemento M5.|
+~C|DESMONT|m³|Desmonte en tierra con empleo de medios mecánicos.|4.47|021122|0|
+~D|DESMONT|PEON\1\0.01\PALCARG\1\0.05\SWVWSV\1\0.03\%MA3\1\0.03\|
+~T|DESMONT|Desmonte en tierra, para dar al terreno la rasante de explanación prevista, con empleo de medios mecánicos, y carga a camión.|
+~C|DESMSEÑTR|ud|Desmontaje señal de tráfico|12.8|021122|0|
+~D|DESMSEÑTR|MO00TC03\1\0.1\PEON\1\0.2\COMP2MART\1\0.2\CAMBASC\1\0.05\MORTM5\1\0.005\%MA3\1\0.03\|
+~T|DESMSEÑTR|Retirada de señal vertical de hasta 90 cm de lado o diámetro, incluso poste con recuperación de ambos elementos, con transporte a zona de acopio en almacén municipal para su posterior recolocación o transporte a vertedero.|
+~C|DET.4C|ud|Tarjeta/módulo detector de espiras de 4 canales, compatible con el regulador (protocolo M o V)|650|080626|3|
+~C|DFBNDFNDN|m²|Baldosa podotáctil con acanaladuras|48.69|021122|0|
+~D|DFBNDFNDN|MO00TC03\1\0.35\OF2A\1\0.3\MT18BHI010AA_\1\0.5\AFVAEGV12\1\1\mt28mcm070k1\1\0.2\%MA3\1\0.03\|
+~T|DFBNDFNDN|Suministro y colocación de pavimento podo táctil de acanaladuras longitudinales de 20×20×7,5 cm con acanaladuras en relieve tipo Panot tactile crossing o similar, con resistencia a la abrasión conforme a UNE-EN 1339, clase I . La colocación se realizará sobre lecho de mortero M-5 (2 cm), con juntas de 3–5 mm selladas con lechada de cemento, perfectamente niveladas y alineadas con el pavimento adyacente..|
+~C|DFBNDFNDNRT|m²|Baldosa podotáctil con botones|43.8|021122|0|
+~D|DFBNDFNDNRT|MO00TC03\1\0.35\OF2A\1\0.3\MT18BHI010AA_\1\0.5\SVSV\1\1\mt28mcm070k1\1\0.2\%MA3\1\0.03\|
+~T|DFBNDFNDNRT|Suministro y colocación de pavimento podo táctil de acanaladuras longitudinales de 20×20×7,5 cm con botones en relieve tipo Panot tactile warning o similar, con resistencia a la abrasión conforme a UNE-EN 1339, clase I . La colocación se realizará sobre lecho de mortero M-5 (2 cm), con juntas de 3–5 mm selladas con lechada de cemento, perfectamente niveladas y alineadas con el pavimento adyacente.|
+~C|DFDBDB|m³|Subbase de grava machacada 4/20 mm|28.02|290623|0|
+~D|DFDBDB|MO00TC06\1\0.1\OF2A\1\0.1\mq01pan010a\1\0.05\mq02rod010d\1\0.11\mt01are010a\1\1\%0700\1\0.07\|
+~T|DFDBDB|Ejecución de subbase de grava machacada 4/20 mm para pavimento drenante, con un espesor total de 20 cm, extendida en tongadas de 10 cm, humedecida si es necesario y compactada mecánicamente hasta alcanzar una densidad seca no inferior al 95 % del Proctor Modificado, conforme a las prescripciones del PG-3. Incluye el suministro del material, transporte, extendido, nivelación, humectación, compactación con rodillo vibrante o bandeja mecánica, control de densidad y medidas de seguridad necesarias para la correcta ejecución de los trabajos.|
+~C|DIF25A|ud|Diferencial 2P, 25 A, 30 mA, clase A;|205.1|080626|3|
+~C|DIFEREN AUTO|ud|Rele diferencial autorearmable 25A-IV/30 mA|419.12|101125|3|
+~C|DOC Y TRAM|u|DOCUMENTACIONES Y TRAMITACIONES|350|121017|0|
+~T|DOC Y TRAM|Redacción de planos AS BUILT según necesidades de compañia suministradora, elaboración de reportaje fotográfico de ejecución de obra y documentación necesaria para la tramitación, incluyendo la tramitación de la documentación en la Dirección General de Industria, incluyendo tasas, y entrega de copia de planos en papel y en formato digital (dwg).|
+~C|DOCYTRAMAP#||DOCUMENTOS Y TRAMITACIONES|692.73|090718|0|
+~D|DOCYTRAMAP#|TRAMPROY\1\1\INSOCA\1\1\DER.ACOM\1\1\|
+~C|DOCYTRAMBT#||DOCUMENTACIONES Y TRAMITACIONES|364|121017|0|
+~D|DOCYTRAMBT#|DOC Y TRAM\1\1\|
+~C|DOCYTRAMMT#||DOCUMENTACIONES Y TRAMITACIONES|364|121017|0|
+~D|DOCYTRAMMT#|DOC Y TRAM\1\1\|
+~C|DSMQSQ|ud|Desmontaje quiosco,farolas y semáforos|41.23|250923|0|
+~D|DSMQSQ|MO00TC03\1\0.4\MO00TC06\1\0.4\COMP2MART\1\0.15\CAMGRRUA6T\1\0.4\MORTM5\1\0.015\|
+~T|DSMQSQ|Desmontaje completo de farola existente, semáforo y quiosco incluyendo luminaria, brazo, báculo, base de anclaje, caja de conexión, cableado hasta arqueta, y elementos de fijación. Comprende desconexión eléctrica, desmontaje manual o mecánico, retirada y carga para transporte, gestión de residuos y acopio de elementos aprovechables. Incluye medios auxiliares, herramientas, mano de obra y medidas de seguridad necesarias para su correcta ejecución conforme al R.E.B.T. e instrucciones de la Dirección Facultativa.|
+~C|DUMPAUT|h|Dumper autocargable|15|021023|2|
+~C|EDBBNERBN|ud|Tapa D400|160|080626|3|
+~C|EDBBNERBN2|ud|Tapa D400 A2|320|080626|3|
+~C|ELAUX200|ud|Elementos auxiliares (codos,tes, reducciones etc.)|44.35|260124|3|
+~C|ELAUX315|ud|Elementos auxiliares (codo, tés, reducciones,etc) 315|73.16|270923|3|
+~C|ELAUX500|ud|Elementos auxiliares (codo, tes, reducciones, clips,etc)|178.99|111023|3|
+~C|ELEJARD#||Elementos de jardinería|4315.61|021122|0|
+~D|ELEJARD#|TIERVG\1\11.38\ZDFDDBB\1\52\BARANTRZ\1\52\GEEOTX250\1\44\|
+~C|ELMAUXPEAD16|ud|Elementos auxiliares PEAD dn 16|0.97|021023|3|
+~C|ELMAUXPEAD25|ud|Elementos auxiliares PEAD dn 32|1.22|101023|3|
+~C|EMBITC50IMP|kg|Emulsión bituminosa catiónica C50BF4 IMP|1.56|290923|3|
+~C|EMBITC60ADH|kg|Emulsión bituminosa catiónica C60B3 ADG|0.78|290923|3|
+~C|EMP.ESP|ud|Kit de empalme estanco en arqueta (gel/resina) para unión espira–cable de enlace|25|080626|3|
+~C|ENCFMET|ud|Panel metálico modular|32|080626|3|
+~C|ENCO|m²|Sistema de encofrado|23.61|021122|0|
+~D|ENCO|PANEL\1\0.007\SOPOR\1\0.007\MT00ENAG001\1\0.03\PASM\1\0.4\WEGWGWE\1\0.15\MO00TC03\1\0.4\mo059\1\0.4\CAMGRRUA6T\1\0.01\%MA3\1\0.03\|
+~T|ENCO|Sistema de encofrado para zunchos, riostras, zapatas y muros de hormigón, realizado con paneles metálicos modulares, amortizables en 100 usos, incluye montaje, desmontaje, elementos de sustentación, fijación y acodalamientos necesarios para su estabilidad y líquido desencofrante para evitar la adherencia del hormigón al encofrado.|
+~C|ENFMURBAR|m²|Enfoscado de cemento sobre paramento exterior|19.31|021122|0|
+~D|ENFMURBAR|MO00TC03\1\0.45\PEON\1\0.3\mt28mif010e\1\0.031\mt08aaa010a\1\0.005\%MA3\1\0.03\|
+~T|ENFMURBAR|Enfoscado de cemento, a buena vista, aplicado sobre un paramento vertical exterior, de 15mm de espesor, acabado superficial rugoso, con mortero de cemento, tipo GP CSIII W1, previa colocación de malla antiálcalis en cambios de material y en los frentes de forjado.|
+~C|ESGWGWEGV|m|Cable uniolar de 16 mm2 verde y amarillo para T.T.|3.51|111125|3|
+~C|ESP.01|ud|Espira de detección de tráfico (bucle inductivo)|330.51|021122|0|
+~D|ESP.01|COND1.5\1\40\SEL.ESP\1\5\EMP.ESP\1\1\MO00TC03\1\3\mo059\1\3\CORTPAV\1\1.5\%MA3\1\0.03\|
+~T|ESP.01|Suministro e instalación de espira de detección de tráfico mediante bucle inductivo, destinada a la detección de presencia y/o cola de vehículos en accesos a regulación semafórica, de geometría rectangular, con 2,00 m de longitud en el sentido de la marcha y anchura igual a la del carril menos 1,00 m, situada según planos de proyecto. Formada por 3 a 4 vueltas de conductor unipolar de cobre de 1,5 mm², con aislamiento apto para instalación enterrada, alojado en roza ejecutada sobre la capa de rodadura definitiva mediante corte con disco, de 6 a 8 mm de anchura y 50 mm de profundidad, con cortes a 45° en las esquinas y salida hasta el bordillo. Incluso replanteo, corte y fresado del pavimento, limpieza y secado de la roza, tendido y fijación del conductor, formación de cola trenzada con un mínimo de 20 vueltas/m hasta la arqueta de registro, sellado de la roza mediante resina epoxi o mástico bituminoso en caliente, empalme estanco con el cable de enlace, medición de inductancia y resistencia de aislamiento, pruebas de funcionamiento y puesta en servicio. Arqueta de registro, cable de enlace y canal o detector de bucle no incluidos. Totalmente terminada y probada.|
+~C|ESP.02|ml|Cable de enlace de espira trenzado y apantallado 2x1,5 mm²|3.18|021122|0|
+~D|ESP.02|MO00TC03\1\0.03\mo059\1\0.03\CAB.ESP\1\1.05\%MA3\1\0.03\|
+~T|ESP.02|Cable de enlace entre espira y regulador, trenzado y apantallado, de 2x1,5 mm² Cu, 0,6/1 kV, tendido en canalización existente, con pantalla conectada a tierra en el extremo del regulador, sin empalmes intermedios. Incluso etiquetado, conexionado al detector y pruebas.|
+~C|ESP.03|ud|Módulo detector de espiras de 4 canales|716.42|021122|0|
+~D|ESP.03|DET.4C\1\1\MO00TC03\1\1\mo059\1\1\%MA3\1\0.03\|
+~T|ESP.03|Módulo detector de espiras de 4 canales, integrado en el regulador y compatible con su protocolo (M o V), con ajuste automático de sintonía, sensibilidad regulable, salida por canal de presencia y ocupación, y diagnóstico de fallo de espira transmisible a la central. Incluso montaje, conexionado, ajuste y pruebas. (Suprimir si el texto de REG.01 ya lo incluye.)|
+~C|ESPVEG#||Especies vegetales|4454.71|021122|0|
+~D|ESPVEG#|ARB1\1\13\|
+~C|ESTSS|ud|Seguridad y Salud|19937.36|080626|0|
+~D|ESTSS|RHEHER\1\1\|
+~T|ESTSS|Presupuesto desglosado en el Estudio de Seguridad y Salud (Presupuesto ESS).|
+~C|EXC.MA|m³|Excavación manual en proximidad de servicios y en mina en cruces|74.97|021122|0|
+~D|EXC.MA|MO00TC03\1\0.1\PEON\1\2.5\HERRM\1\2.5\%MA3\1\0.03\|
+~T|EXC.MA|Excavación manual en zanjas o catas en zonas próximas a servicios existentes (redes de abastecimiento, saneamiento, electricidad, telecomunicaciones, gas u otros), así como ejecución de excavaciones en mina en cruces de instalaciones para permitir el paso de nuevas canalizaciones sin afectar a las infraestructuras existentes. Incluye excavación con medios manuales, perfilado de la excavación, protección de servicios existentes, retirada y acopio del material excavado, carga sobre contenedor o camión, señalización de la zona de trabajo, medios auxiliares y mano de obra necesaria. Totalmente terminado.|
+~C|EXCCAJACERAS|m³|Excavación en caja de aceras y calzada|17.24|021122|0|
+~D|EXCCAJACERAS|PEON\1\0.25\PALCARG\1\0.05\CAMBASC\1\0.05\BNDVIBR\1\0.24\RETRXVHIDRPQ\1\0.05\%MA3\1\0.03\|
+~T|EXCCAJACERAS|Excavación en caja para construcción de nuevo pavimento de acera y/o calzada con medios mecánicos o manuales, hasta la profundidad necesaria para la realización de la base de zahorra artificial, sin deteriorar elementos constructivos contiguos. Incluye p.p. de excavación manual junto a registros, en zonas de difícil acceso y salvando servicios existentes. Incluye recorte previo y nivelación y compactación del terreno natural subyacente. Incluso cualquier canon de vertido en restauración de canteras o gestor de tierras.|
+~C|EXCCAT|ud|Excavación para localización de servicios|73.27|021122|0|
+~D|EXCCAT|MO00TC03\1\1\PEON\1\1.5\COMP2MART\1\0.58\DUMPAUT\1\0.5\%MA3\1\0.03\|
+~T|EXCCAT|Ejecución de catas de localización y reconocimiento de servicios existentes, mediante excavación manual, realizada con especial precaución en las proximidades de redes e instalaciones enterradas, con objeto de determinar su posición exacta, trazado, profundidad y características, y comprobar su posible afección por las obras proyectadas. Incluye replanteo previo, excavación, medios auxiliares, señalización y protección de la zona de trabajo, limpieza y retirada de productos sobrantes, identificación y toma de datos del servicio localizado, relleno posterior de la cata con material adecuado, compactación y reposición provisional de la superficie afectada, totalmente terminada. Comprende todos los medios auxiliares, maquinaria, mano de obra y transporte.|
+~C|EXTAGL|h|Extendedora aglomerado|98|290923|2|
+~C|FILT.DN30|ud|Filtro en "y" dn30mm|240.7|021122|0|
+~D|FILT.DN30|MO00TC03\1\0.25\PEON\1\0.25\FILTYDN30\1\1\MATFLT\1\1\%MA3\1\0.03\|
+~T|FILT.DN30|Suministro e instalación de filtro en Y con malla de acero inox, dn 30mm, pn 10. Incluye todos los elementos auxiliares necesarios. Totalmente instalado.|
+~C|FILTYDN30|ud|Filtro en y dn 30|206.58|300126|3|
+~C|GEEOTX250|m2|Geotextil no tejido 250g/m2|2.37|021122|0|
+~D|GEEOTX250|MO00TC03\1\0.005\PEON\1\0.01\GTXNT250\1\1.1\%MA3\1\0.03\|
+~T|GEEOTX250|Suministro y colocación sobre el terreno de geotextil no tejido compuesto por fibras de propileno unidas por agujeteado, con una resistencia la tracción longitudinal de 12,73 kN/m,. una resistencia a la tracción transversal de 14,69 kN/m, una apertura de cono al ensayo de perforación dinámica según UNE-EN ISO 13433 inferior a 19 mm, resistencia CBR a punzonamiento 1,88 kN y una masa superficial de 250gr/m2. Incluso p.p. de cortes, fijaciones al terrenm resolución de solapes y uniones.|
+~C|GRCDPRV|ud|Canon de gestión de RCDs en planta autorizada|50562.03|080626|0|
+~D|GRCDPRV|GWERGBB\1\1\|
+~T|GRCDPRV|Canon de gestión de RCD por gestor autorizado en planta de tratamiento y valorización calculada según anejo, a justificar mediante medida real de albaranes de entrada a planta por tonelada realmente depositada.|
+~C|GTXNT250|m2|Geotextil no tejido 250 gr/m2|1.78|191023|3|
+~C|GWERGBB||Gestión de residuos|50562.03|080626|0|
+~C|HA30B20XS2|m³|Hormigón HA-30/B/20/XS2|155.67|291123|3|
+~C|HBC1B001e|m|Banda plástica señalizadora 15 cm impresa 1 cara con hilo de cob|0.38|250520|0|
+~D|HBC1B001e|PEON\1\0.007\BBC1B000eH\1\1\%MA3\1\0.03\|
+~T|HBC1B001e|Suministro a lugar de montaje e instalación de banda plástica señalizadora de 15 cm de ancho impresa a una cara con hil de cobre. Banda señalizadora de  Polietileno de baja densidad, 100% reciclable, color azul impresa a una cara con el texto de ATENCIÓN TUBERÍA AGUA con logo peligro con un pictograma de un grifo en el interior, o de color naranja con el texto ATENCIÓN AGUA NO POTABLE, de 0,15 m de anchura, galga = 300, con inserción de un hilo de cobre de Ø = 0,5 mm esmaltado, de densidad = 919, temperatura fusión = 114 ºC, temperatura vicat = 98 ºC, resistencia a la ruptura long/transv. =  20/18 MPA, resistencia a la tracción (dm/dt) = 43/37 MPA y de alargamiento en el punto de ruptura =  100/190 MPa. Para diámetros  superiores a 400 mm se dispondrán de dos bandas paralelas. La banda señalizadora debe instalarse sobre la primera tongada compactada de 0,30 m de zahorra, colocada encima de la capa de 0,10 m de gravilla nº1 de machaqueo  que protege la generatriz superior de la tubería, con la incripción hacia arriba. Incluido p.p. gestion de residuos y limpieza. Totalmente instalada.|
+~C|HERRM|h|Herramienta manual y pequeño utillaje|5.8|110326|2|
+~C|HL-10008|ud|Centralita HELIOS ECI + analizador Premium + 3 transformadores + fuente de alimentación|1150|080626|3|
+~C|HL-4011|ud|Servicio de alojamiento en la nube LITE (anual, hasta 1000 nodos)|252.81|080626|3|
+~C|HLT-0001|ud|Paquete prepago 1 año de transmisión de datos control de cuadro HELIOS|24|080626|3|
+~C|HLWP-2202|ud|Servidor intermedio HELIOS WITECH-PRO (fuente, antena dipolo, módem)|257.5|080626|3|
+~C|HLZH-0001|ud|Nodo de control de luminaria HELIOS NCLZ WITECH-PRO Zhaga (RF 868 MHz, DALI-2)|100.94|080626|3|
+~C|HM15OP|m³|Hormigón  HL-150/B/20, fabricado en central|89.67|080626|3|
+~C|HM20OP|m³|Hormigón  HM-20/B/20/X0, fabricado en central|104.88|271125|3|
+~C|HOHA25|m³|Hormigón HA-25/B/20/XC2|92.2|080626|3|
+~C|HORMI.01|h|Hormigonera estándar 160 litros|26.84|020226|2|
+~C|HORMRELL|m³|Relleno de zanjas y pozos con hormigón HM-20/B/20/I, para protección de conducciones|121.53|021122|0|
+~D|HORMRELL|MO00TC03\1\0.05\PEON\1\0.3\HM20OP\1\1.05\%MA3\1\0.03\|
+~T|HORMRELL|Suministro, vertido, vibrado y curado de hormigón tipo HM-20/B/20/X0, para protección de conducciones.|
+~C|HORNACINA|ud|hornacina de 184x120x60cm|510.83|021122|0|
+~D|HORNACINA|MO00TC03\1\5\PEON\1\5\CAMBASC\1\0.1\HORMI.01\1\0.17\MORTM5\1\0.15\LADH6\1\210\HM20OP\1\0.01\ENCFMET\1\1\SBSB\1\2\%MA3\1\0.03\|
+~T|HORNACINA|Hornacina de 184x120x60 cm, de fábrica de ladrillo cerámico hueco triple, para revestir, H6, con juntas de 10 mm de espesor, recibida con mortero de cemento industrial, color gris, M-5, suministrado a granel, para alojamiento de instalaciones (marcos y puertas no incluidos en este precio).Incluso basamento de 190x700x25 cm, realizado con Hormigón HM-20/B/20/X0, fabricado en central.|
+~C|IMBHORM7540|ud|Imbornal de hormigón con marco y reja 75x40 duna de Benito|298.67|221015|0|
+~D|IMBHORM7540|MO00TC03\1\1\PEON\1\1\COMP2MART\1\0.75\CAMBASC\1\0.1\TUB200\1\1\MORTM5\1\0.03\HM20OP\1\0.287\MCTAP7540\1\1\%MA3\1\0.03\T-BZ-50\1\1\|
+~T|IMBHORM7540|Imbornal de hormigón HM-20 de 10 cm de espesor en fondo y laterales, de sección normalizada hasta 75x50 cm y altura variable. Incluye excavación, relleno, conexión de tubos, rejuntado con mortero de cemento, limpieza, transporte de material sobrante a lugar de empleo o vertedero. Incluye suministro y colocación de marco y reja de fundición D400, con barrotes oblicuos de 75x40 cm, modelo duna de Benito o similar.|
+~C|INSOCA|ud|Inspección por OCA de la instalación|300|090718|0|
+~T|INSOCA|Partida alzada a justificar de inspección por parte de OCA, la OCA se realizará para cumplimiento del RBT y el cumplimiento del RD 1890/2008 de eficiencia energética  incluyendo pago de la OCA hasta  recogida de informe favorable.|
+~C|INSTLALPUB#||INSTALACIÓN ELÉCTRICA Y CUADRO DE MANDO|29739.7|080502|0|
+~D|INSTLALPUB#|UNIP-6MM2\1\3985.5\UNIP-16MM2-TT\1\1297.28\TT CON PICA\1\14\CAJA CONEX\1\36\ACOM 6MM2\1\36\DERIVAC INDIV\1\5\CPM-MF4\1\1\CUADMAN\1\1\|
+~C|INTAU6A|ud|Interruptor automático magnetotérmico 2P 6 A, 10 kA, curva C|6|080626|3|
+~C|INTDIF25A|ud|Interruptor diferencial 2P 25 A 30 mA superinmunizado con reconectador automático|320|080626|3|
+~C|INTERRUP 10A|ud|Interruptor 10A-1|60.95|261125|3|
+~C|INTGEN16A|ud|Interruptor general automático (IGA), de 2 módulos, tetrapolar (2P), con 10 kA de poder de corte, de 16 A de intensidad nominal,|120|080626|3|
+~C|INTMAG16A|ud|Interruptor automático magnetotérmico 2P 16 A, 10 kA, curva C|18|080626|3|
+~C|IUP110|ud|Cuadro de protección para semáforos y cámaras de videovigilancia|2494.06|021122|0|
+~D|IUP110|MO00TC03\1\1.6\mo059\1\1.21\mt35cgm100l\1\1\mt35cgm021bbbab\1\2\mt35cgm029ag\1\1\mt35cgm080a\1\1\mt35cgm090a\1\1\mt35cgm070a\1\1\mt35cgm021bbeah\1\1\mt35cgm031ag\1\2\INTGEN16A\1\1\PRTOSOBRE\1\1\MAGNET 10A-I\1\3\DIF25A\1\3\%MA3\1\0.03\|
+~T|IUP110|Suministro e instalación de cuadro eléctrico de baja tensión para alimentación y protección de semáforos, cámaras de videovigilancia, equipos de comunicaciones y servicios auxiliares, formado por armario exterior de poliéster reforzado, con grado de protección mínimo IP66 e IK10. Equipado con interruptor general, protecciones magnetotérmicas y diferenciales independientes, protección contra sobretensiones, borneros, embarrados, cableado interior, puesta a tierra, rotulación y espacio de reserva. Incluye colocación junto a los cuadros existentes, conexionado, pruebas, puesta en servicio, documentación técnica, legalización y tramitación ante el organismo competente. Totalmente montado y funcionando.|
+~C|KTTUT2|ud|Kit tutor 2|30.13|021023|3|
+~C|LADH6|ud|Ladrillo H6|0.99|080626|3|
+~C|LADMAZ|ud|ladrillo cerámico macizo de ½ pie|0.65|080626|3|
+~C|LAMINA|m²|Lamina acero INOX AISI-316L e 1,5mm|120|251125|3|
+~C|LECM|m³|Lechada de cemento CEM II/B-P 32,5 N 1/2.|134|080824|3|
+~C|LIMP30|ud|Válvula limitadora de presión dn32mm|121.89|021122|0|
+~D|LIMP30|MO00TC03\1\0.25\PEON\1\0.25\VALVLIM30\1\1\MATVALV\1\1\%MA3\1\0.03\|
+~T|LIMP30|Suministro e instalación de válvula limitadora de presión de 30mm(1¼”). Incluye todos los elementos auxiliares necesarios. Totalmente instalado.|
+~C|LP950030|m²|Losa Pavinature color Versalles de Pavigesa de 30x20x8 cm sin bisel|22.85|180625|3|
+~C|LP9560308|m²|Pavinature color Versalles de Pavigesa con tamaño 60x40x8cm|26.11|080626|3|
+~C|LUMICOL#||ILUMINACIÓN|74905.04|021122|0|
+~D|LUMICOL#|PTOLUZ41W\1\27\PTOLUZ51WBL\1\2\PTOLUZ41W-1\1\2\PTOLUZ13W\1\1\PTOLUZ20W\1\1\PTOLUZ31W\1\3\|
+~C|LUZ13W|ud|Punto de lux de 1x13W a 4,70 m de altura|1636.25|080626|3|
+~C|LUZ20W|ud|Punto de lux de 1x20W a 4,70 m de altura|1636.25|080626|3|
+~C|LUZ31W|ud|Punto de lux de 1x31W a 4,70 m de altura|1636.25|080626|3|
+~C|LUZ47W|ud|Punto de lux de 1x41W a 4,70 m de altura|1749.3|080626|3|
+~C|LUZ52W|ud|Punto de lux de 1x51W a 4,70 m de altura|1774.8|080626|3|
+~C|MACH2040|t|Machaquilla 20/40|6.8|210426|3|
+~C|MAGNET 10A-I|ud|Magnetotérmico 10A-I|70.84|261125|3|
+~C|MAGNET 16A-I|ud|Magnetotérmico 16A-I Curva C|17.18|101125|3|
+~C|MAGNET 25A-IV|ud|Magnetotérmico 25A-IV|178.25|261125|3|
+~C|MAGNET16A-IV|ud|Magnetotérmico 16A-IV Curva C|90.63|101125|3|
+~C|MAGNET20A-IV|ud|Magnetotérmico 20A-IV Curva C|135|080626|3|
+~C|MALLELE|m²|Malla electrosoldada ME 20x20 Ø 8-8 B 500 T 6x2,20 UNE-EN 10080.|6.85|101125|3|
+~C|MAPVC200|ud|Material auxiliar (tes, codos, etc.)|5.78|051023|3|
+~C|MAQAUTPINT|h|Máquina autopropulsada pintura|45.68|080626|2|
+~C|MARTNE|h|Martillo neumático|8|080626|2|
+~C|MAT-01|u|Fungibles|5.5|241023|3|
+~C|MATAUX|ud|Material auxiliar|3.5|280923|3|
+~C|MATAUXBNC|ud|Material auxiliar bancos|16.55|061023|3|
+~C|MATFLT|ud|Material auxiliar filtros|15.74|051023|3|
+~C|MATVALV|ud|Material auxiliar válvulas|18.97|051023|3|
+~C|MCTAP7540|ud|Marco y reja para imbornal Benito Duna  D400|124.3|241125|3|
+~C|MO00TC02|h|Capataz|26.54|080626|1|
+~T|MO00TC02|Capataz|
+~C|MO00TC03|h|Oficial primera|23.09|080626|1|
+~T|MO00TC03|Oficial primera|
+~C|MO00TC06|h|Peón especializado|22.46|080626|1|
+~T|MO00TC06|Peón especializado|
+~C|MODHA120|ud|Módulo de ajuste prefabricado de HA, de 60 cm|26.18|101125|3|
+~T|MODHA120|Módulo de ajuste prefabricado de hormigón, de 60 cm de diámetro nominal (interior), 10 cm de altura útil y 10 cm de espesor, de 68,7 kg, con junta de caucho EPDM, de deslizamiento y compresión, para unión con otros módulos, según UNE-EN 1917.|
+~C|MORTM5|m³|Mortero industrial para albañilería, de cemento, color gris, categoría M-5 (resistencia a compresión 5 N/mm²)|98.29|191125|3|
+~C|MOTOSIE|h|Motosierra (combustible y desgaste)|25|080626|2|
+~C|MQ00CMBA012|h|Camión basculante de 12 Tn|51.6|041224|2|
+~T|MQ00CMBA012|Camión basculante de 12 Tn.|
+~C|MQ00CMCE016|h|Camión con cesta elevadora de brazo articulado de 16 m de altura|65|080626|2|
+~T|MQ00CMCE016|Camión con cesta elevadora de brazo articulado de 16 m de altura máxima y 260 Kg de carga.|
+~C|MQ00MMCO001|h|Compresor diesel con dos martillos|12.2|041224|2|
+~T|MQ00MMCO001|Compresor diesel dos martillos|
+~C|MQ00MMMA001|h|Maquinaria auxiliar|0.12|041224|2|
+~T|MQ00MMMA001|Maquinaria auxiliar|
+~C|MT00AE004E|kg|Acero inoxidable AISI 316, en perfiles comerciales|13.43|041224|3|
+~T|MT00AE004E|Acero inoxidable austenítico con molibdeno de designación AISI 316, en perfiles comerciales, tipo redondo, cuadrado, rectangular, pletinas, trabajado en taller y puesto en obra.|
+~C|MT00ENAG001|l|Agente desmoldeante, a base de aceites especiales, emulsionable|1.8|041224|3|
+~T|MT00ENAG001|Agente desmoldeante, a base de aceites especiales, emulsionable en agua, para encofrados metálicos, fenólicos o de madera.|
+~C|MT00FUMT00C02|ud|Marco y tapa de fundición de 40x40, C-250|71.84|041224|3|
+~T|MT00FUMT00C02|Marco y tapa de fundición de dimensiones 40x40 cm, abertura libre 30x30 cm, clase de carga C-250, según UNE-EN 124.|
+~C|MT00H020|m³|Hormigón HM-20, cualquier consistencia, diámetro máximo de árido|148.56|041224|3|
+~A|MT00H020|consistencia pla\hm-20\|
+~T|MT00H020|colsx0_plain_pard_uc1{_header_pard_fi0_li0_ri0_ql_sb0_sa0_sl0_f0_fs22_b0_i0_ulnone_strike0_cf0}{_footer_pard_fi0_li0_ri0_ql_sb0_sa0_sl0_f0_fs22_b0_i0_ulnone_strike0_cf0}{_plain_pard_uc1_pard_fi0_li0_ri0_ql_sb0_sa0_sl0_f0_fs22_b0_i0_ulnone_strike0_cf0 Marco y tapa de fundici_u243?n de dimensiones 60x60 cm, abertura libre 50x50 cm, clase de carga C-250, seg_u250?n UNE-EN 124.}_sect}}{_rtf_ansi_deftab720_paperw12240_paperh15840_margl1800_margt1440_margr1800_margb1440_gutter0{_fonttbl{_f0_fcharset1_fswiss_fprq2Arial Narrow;}}{_colortbl_red0_green0_blue0;_red255_green255_blue255;}{_sectd_cols1_colsx0_plain_par|
+~C|MT00M002A|m³|Mortero de cemento Portland M-5 con 250kg/m3|122.23|041224|3|
+~T|MT00M002A|Mortero de cemento Portland y arena de resistencia a compresión mínima de 5 N/mm2 elaborado con un contenido mínimo de cemento de 250 kg/m3.|
+~C|MT00PHBL003|m|Bordillo de granito bicapa remontable tipo C7, 50x22x20|13.5|080626|3|
+~T|MT00PHBL003|Bordillo de hormigón vibrocomprimido, bicapa, remontable tipo C7, de 50x22x20 cm, , espesor doble capa >= 4mm; clase de resistencia a flexión T (resistencia característica 5 Mpa); clase de resistencia al desgaste por abrasión H (huella <= 23mm), según UNE-EN 1340 y UNE 127340.|
+~C|MT09060005|kg|Microesferas de vidrio|1.83|080626|3|
+~A|MT09060005|vidrio\|
+~T|MT09060005|Microesferas de vidrio|
+~C|MT18BHI010AA_|kg|Lechada de cemento gris para rejuntado|15.5|191025|3|
+~C|MURBLOHO#|ml|Muro Cerramiento bloque hormigón|14289.61|021122|0|
+~D|MURBLOHO#|13.01\1\48.03\13.02\1\48.03\13.03\1\48.03\13.04\1\120.08\13.05\1\120.08\13.00\1\32.42\|
+~C|MVFYS|m²|Marcado de flechas e inscripciones en viales|8.82|170412|0|
+~D|MVFYS|MO00TC03\1\0.034\PEON\1\0.067\MAQAUTPINT\1\0.002\Q100003A01\1\0.001\Q040105A01\1\0.001\PINTACRCIUD\1\0.285\MT09060005\1\0.323\%MA3\1\0.03\|
+~T|MVFYS|Aplicación mecánica con máquina autopropulsada de pintura para exterior, a base de resinas acrílicas, color blanco, acabado satinado, textura lisa, para marcado de flechas e inscripciones en viales. Incluso microesferas de vidrio, para conseguir efecto retrorreflectante en seco.|
+~C|MVL-10A|m|Marca vial longitudinal color amarillo de 10cm|1.18|170412|0|
+~D|MVL-10A|PEON\1\0.004\MO00TC03\1\0.008\MAQAUTPINT\1\0.002\PINTACRCIUD\1\0.029\MT09060005\1\0.072\Q100003A01\1\0.001\Q040105A01\1\0.001\%MA3\1\0.03\|
+~T|MVL-10A|Ejecución de línea continua amarilla mediante pintura acrílica para señalización vial, color amarillo tráfico (RAL 1023), aplicada a pistola en dos capas sobre calzada limpia, seca y libre de polvo o grasa, con espesor seco mínimo 0,5 mm y adherencia conforme a UNE 135200. Incluye limpieza previa del pavimento, encintado, aplicación de pintura, secado, retirada de cintas y repaso, así como medios auxiliares, control de ejecución y señalización provisional.|
+~C|MVL-15|m|Marca vial longitudinal de 15cm|1.46|170412|0|
+~D|MVL-15|MO00TC03\1\0.008\PEON\1\0.004\MAQAUTPINT\1\0.002\Q100003A01\1\0.001\Q040105A01\1\0.001\PINTACRCIUD\1\0.043\MT09060005\1\0.072\%MA3\1\0.03\|
+~T|MVL-15|Aplicación mecánica con máquina autopropulsada de pintura para exterior, a base de resinas acrílicas, color blanco, acabado satinado, textura lisa, para marca vial longitudinal continua, de 15 cm de anchura, para bordes de calzada y delimitación de zonas o plazas de aparcamiento. Incluso microesferas de vidrio, para conseguir efecto retrorreflectante en seco.|
+~C|MYT40D400|ud|Marco y Tapa D400 40x40cm|60|080626|3|
+~C|MYT601|ud|Marco y tapa de fundición, 60x60 cm, para arqueta registrable, clase D400 según UNE-EN 124.|149.87|080626|3|
+~C|OBCMT#||OBRA CIVL PARA LA BAJA TENSIÓN|30821.71|250520|0|
+~D|OBCMT#|1228.95\1\273.75\TUB-200\1\930\HORMRELL\1\41.85\RELLZNJTRRSEL\1\186\SGBGSBSB\1\15\|
+~C|OCAP#||OBRA CIVIL PARA  ALUMBRADO PÚBLICO|50481.51|250520|0|
+~D|OCAP#|1228.95\1\435.83\RELLZNJTRRSEL\1\325.54\RELLZNJARN\1\102.32\RELLZNJHRM\1\5.31\ARQ40x40\1\46\CANA.90mm\1\1936.56\HORNACINA\1\1\BAS4M\1\36\PUERTA METAL\1\2\|
+~C|OCBT#||OBRA CIVL PARA LA BAJA TENSIÓN|105384.36|250520|0|
+~D|OCBT#|1228.95\1\977.75\TUB-160 BT\1\4220\TUB-100 BT\1\156\HORMRELL\1\182.15\RELLZNJTRRSEL\1\712.4\SGBGSBSB\1\16\SGBGSBSB2\1\5\ARQ40x401\1\30\|
+~C|OCMBT#||OBRA CIVIL PARA REDES DE TF|100193.28|021122|0|
+~D|OCMBT#|1228.95\1\195.13\HORMRELL\1\2.33\RELLZNJTRRSEL\1\89.58\TUB-110 TL\1\2146\TRITUB-40TL\1\417\TUB-63 TL\1\88\AR. M TE\1\2\AR. H TE\1\24\AR. D TE\1\1\|
+~C|OF2A|h|Oficial de segunda|22.76|080626|1|
+~C|P00HB0021|m|Bordillo remontable de granito bicapa tipo C7, 50x22x20|40.14|021122|0|
+~D|P00HB0021|MO00TC02\1\0.025\MO00TC03\1\0.3\MO00TC06\1\0.36\MQ00MMCO001\1\0.05\MQ00MMMA001\1\0.1\MQ00CMBA012\1\0.01\MT00PHBL003\1\1\MT00H020\1\0.05\MT00M002A\1\0.01\%MA3\1\0.03\|
+~T|P00HB0021|Suministro y colocación de bordillo remontable de granito vibrocomprimido, bicapa, tipo C7, de 50x22x20 cm, espesor doble capa >= 4mm; clase de resistencia a flexión T (resistencia característica 5 Mpa); clase de resistencia al desgaste por abrasión H (huella <= 23mm), según UNE-EN 1340 y UNE 127340, incluye recorte previo de pavimento, excavación, alineación, rasanteo, cortes de disco, formación de vados, asentado sobre base de hormigón HM-20/P/20 de 10 cm de espesor y refuerzo de 10 cm de anchura en calzada y trasdós, rejuntado de anchura máxima 5 mm con mortero de cemento M-5, retirada y vertido de productos sobrantes a vertedero.|
+~C|P01LT040|ud|Ladrillo macizo tosco 24x 11,5x 5 cm|0.67|080626|3|
+~C|PALCARG|h|Pala cargadora|54.25|191125|2|
+~C|PANEL|m2|Paneles metálicos modulares|215|080626|3|
+~C|PAPEESCO|ud|Papelera Morella_ESCOFET gris|561|120925|3|
+~C|PAPEMOR|ud|Papelera morella escofet gris|618.31|021122|0|
+~D|PAPEMOR|MO00TC03\1\0.5\PEON\1\0.5\MATAUXBNC\1\1\PAPEESCO\1\1\%MA3\1\0.03\|
+~T|PAPEMOR|Suministro e instalación de papelera urbana modelo MORELLA de ESCOFET o similar, fabricada en una única chapa de acero zincado de 4 mm de espesor, mecanizada, soldada y soportada por perfil en T de 30 mm, con acabado superficial gris y pintado al horno gris plata texturizado. La papelera se presenta como un cilindro suspendido por su generatriz, de diseño robusto y contemporáneo, con aro superior de acero inoxidable articulado que actúa como soporte y fijación de la bolsa interior de recogida. Incluye cubeta interior extraíble para el vaciado. Fijación anclada sobre pavimento mediante dos tornillos ocultos M16×140 mm con sistema antivandálico. Comprende suministro, transporte, anclaje, nivelación, sellado y limpieza final, dejando la unidad completamente instalada y funcional.|
+~C|PASM|ud|Pasamuro PVC para paso de tensores del encofrado|1.35|080626|3|
+~C|PATPROP|ud|Pates de polipropileno|6|080626|3|
+~C|PAV.01|m²|Pavinature color Versalles de Pavigesa con tamaño 60x40x8cm|44.18|021122|0|
+~D|PAV.01|MO00TC03\1\0.15\PEON\1\0.4\LP9560308\1\1.05\MORTM5\1\0.03\CEM1\1\1\%MA3\1\0.03\|
+~T|PAV.01|Pavimento pavinature color Versalles de Pavigesa con tamaño 60x40x8cm o similar aparejado según planos, Incluye excavación, alineación, rasanteo, cortes de  disco, formación de vados, asentado sobre base de hormigón HM-20/P/20 de 10 cm de espesor y refuerzo de 10 cm de anchura en calzada y trasdós, rejuntado de anchura máxima 5 mm  con lechada de cemento CEM II/B-P 32,5 N ½ sellado con mortero impermeabilizante, sobre capa de mortero de 3cm de espesor (5cm máximo por regularización de pendientes) M-10 (1:4), y limpieza posterior de baldosas. Incluso recrecido, nivelación y rasanteo de tapas y registros de diferentes servicios de dimensiones inferiores a 0,60x0,60 m/ud. Incluye el porte y acopio en obra.|
+~C|PAV.02|m²|Pavinature color Versalles de Pavigesa con tamaño 30x20x8cm|39.47|021122|0|
+~D|PAV.02|MO00TC03\1\0.15\PEON\1\0.4\LP950030\1\1\MORTM5\1\0.03\CEM1\1\1\%MA3\1\0.03\|
+~T|PAV.02|Pavimento pavinature color Versalles de Pavigesa con tamaño 30x20x8cm o similar aparejado según planos, Incluye excavación, alineación, rasanteo, cortes de  disco, formación de vados, asentado sobre base de hormigón HM-20/P/20 de 10 cm de espesor y refuerzo de 10 cm de anchura en calzada y trasdós, rejuntado de anchura máxima 5 mm  con lechada de cemento CEM II/B-P 32,5 N ½ sellado con mortero impermeabilizante, sobre capa de mortero de 3cm de espesor (5cm máximo por regularización de pendientes) M-10 (1:4), y limpieza posterior de baldosas. Incluso recrecido, nivelación y rasanteo de tapas y registros de diferentes servicios de dimensiones inferiores a 0,60x0,60 m/ud. Incluye el porte y acopio en obra.|
+~C|PAV.03|m²|Adoquín Uni de 24x13x12cm color Versalles|54.31|021122|0|
+~D|PAV.03|MO00TC03\1\0.15\PEON\1\0.4\ADO.UNI\1\1\MORTM5\1\0.03\CEM1\1\1\%MA3\1\0.03\|
+~T|PAV.03|Suministro y colocación de pavimento de adoquín prefabricado de hormigón modelo Uni o equivalente, de dimensiones 24×13×12 cm, color Versalles, colocado sobre lecho de asiento de mortero de cemento de 3 cm de espesor, dispuesto sobre base de hormigón, incluyendo replanteo, cortes, ajustes, colocación manual, vibrado, relleno y sellado de juntas con arena fina, humectación, remates contra bordillos, tapas y encuentros con otros pavimentos, medios auxiliares y limpieza final. Totalmente terminado.|
+~C|PAVDR.01|m²|Pavidraining color cobre, con tamaño de 20x10x8cm con bisel|52.77|060218|0|
+~D|PAVDR.01|mo059\1\0.276\MO00TC03\1\0.7\PAVDRE01\1\1\U04AA001\1\0.03\AR05\1\0.25\C05000015\1\0.05\|
+~T|PAVDR.01|Suministro y colocación Pavimento de adoquín DRENANTE (PAVIDRAINING) vibro prensado 20x10x8cm de hormigón bicapa, sin bisel. Color COBRE, o similar., alta resistencia a la erosión, textura lisa, hidrófuga en masa e impermeabilizada con sellado de poros de superficie mediante calor. Separador oculto, distribución de separadores ídem a los especificados en ficha técnica. 
+Características físico-mecánicas: 
+
+- Carga de rotura T >= 3,6 Mpa
+- Carga rotura por Unidad de Longitud (F) >= 250 N/mm²
+- Resistencia al desgaste por abrasión Clase 4 Marcado I 
+- Resistencia al deslizamiento/resbalamiento Clase 3 según CTE. Valor declarado medio 75,0 - USRV
+- Absorción de agua Clase 2 Marcado B 
+- Resistencia climática Clase 2 Marcado B. Absorción de agua % en masa <= 6%
+- Drenaje con una capacidad de 60-150 l/s-ha
+Asentados sobre cama de arena lavada o arrocillo (gravilla tipo garbancillo) de 4 cms. de espesor, limpia de arcillas, de granulometría 0-5mm. Colocación manual. Juntas entre piezas según separadores integrados, sellado de juntas con arena silícea lavada de granulometría 0-1 mm., la cantidad aproximada empleada será 7.0 kg/m2. Se considerarán que las juntas entre dichos formatos estarán al 100% llenas cuando la arena llegue a cubrir el 95% del espesor de la pieza. Incluso compactado con bandeja vibradora de goma.
+Siguendo especificaciones según UNE-EN-1338:2004/AC:2006|
+~C|PAVDRE01|m²|Pavidraining color cobre, con tamaño de 20x10x8cm con bisel|25.96|080626|3|
+~C|PAVZ032ACR|m³|Base de zahorra artificial 0/32 acera|43.62|021122|0|
+~D|PAVZ032ACR|MO00TC03\1\0.01\PEON\1\0.2\PALCARG\1\0.05\BNDVIBR\1\0.05\CAMCIST\1\0.05\ZAHART\1\2.2\%MA3\1\0.03\|
+~T|PAVZ032ACR|Base de pavimento formada por zahorra artificial 0/32, compactada con medios mecánicos en tongadas de 20cm de espesor, hasta alcanzar una densidad seca no inferior al 98% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501.|
+~C|PBENVVBA2101|m|Barandilla métalica de 110cm altura|98|080626|3|
+~C|PC60|ud|Placa circular de 60 cm de diámetro|98.69|131223|3|
+~C|PCTEX|ud|Placa rectangular con texto a definir segun planos|128|300124|3|
+~C|PCU60|ud|Placa cuadrada 60 cm de lado|72.35|131223|3|
+~C|PEON|h|Peón|22.39|080626|1|
+~T|PEON|Peón|
+~C|PFB3-DVXLt|m|Tubo FD 100,DN=100mm,PN=16bar, incluye accesorios|59.87|021122|0|
+~D|PFB3-DVXLt|mo059\1\0.45\MO00TC03\1\0.45\BFB3-095V\1.02\1.05\%MA3\1\0.03\CAMGRRUA6T\1\0.07\|
+~T|PFB3-DVXLt|Tubo de fundición dúctil para unión por enchufe y campana, con junta elastomérica estándar, de 100 mm de diámetro nominal , PN16 de 16 bar de presión nominal, colocado sobre lecho de arena. El precio comprende el suministro de los tubos en obra, la colocación en la zanja, las pruebas, así como todas las piezas especiales de cualquier tipo, tales como uniones y acoplamientos, juntas mecánicas, uniones universales, bridas, tornillería, codos, piezas reductoras, piezas TE, piezas de derivación prefabricadas, tapones de cierre, y cualquier tipo de accesorio. Todos los costes se consideran repercutidos en el precio del metro de tubería.|
+~C|PG62|ml|Poste aluminio diam 60x4.5mm|100.3|070224|3|
+~C|PINMURBAR|m²|Pintura plástica sobre paramento exterior|12.74|021122|0|
+~D|PINMURBAR|MO00TC03\1\0.16\PEON\1\0.2\mt27pfs100cf\1\0.1\mt27pii020kI\1\0.22\%MA3\1\0.03\|
+~T|PINMURBAR|Aplicación manual de dos manos de pintura plástica, color blanco, acabado mate, textura lisa, la primera mano diluida con un 15 a 20% de agua y la siguiente diluida con un 5 a 10% de agua o sin diluir, (rendimiento: 0,1 l/m² cada mano); previa aplicación de una mano de imprimación acrílica, reguladora de la absorción, sobre paramento exterior de mortero de cemento.|
+~C|PINTACRCIUD|l|Pintura acrílica ciudad|19.27|080626|3|
+~C|PLETI|m²|Deflector de acero INOX AISI-316L|170.99|021122|0|
+~D|PLETI|MO00TC03\1\0.5\MO00TC06\1\1\LAMINA\1\1.1\%MA3\1\0.03\|
+~T|PLETI|Suministro e instalaciójn de lamina INOX AISI 316L de 1,5mm. Completamente instalada, dentro de deposito de aguas pluviales empotrada en paredes de la estructura|
+~C|PORETA|kg|Polímero retenedor de agua|36.25|210426|3|
+~C|POS|ud|Poste de acero galvanizado de 2,50 m, con placa de anclaje y acabado para exterior.|218|080626|3|
+~C|POST|ud|Poste aluminio diám. 60x4,5 mm|300|080626|3|
+~C|POZO.1.7|ud|Pozo de registro prefabricado de hormigón armado DN=1.2m y h=2.8m|1350.7|250923|0|
+~D|POZO.1.7|MO00TC03\1\4.6\MO00TC06\1\12.6\HA30B20XS2\1\0.283\mt10hmf010rRb\1\0.495\MALLELE\1\3.768\BASEHA120\1\1\ANHA120H0.5\1\1\CONOHA120H60\1\1\mt46phb110b\1\2\MODHA120\1\2\mt46thb110b\1\0.098\mt46tpr010q\1\1\PATPROP\1\8\CAMGRRUA6T\1\0.7\|
+~T|POZO.1.7|Pozo de registro de elementos prefabricados de hormigón armado, de 1,2 m de diámetro interior y hasta 2,8 m de altura útil interior, sobre solera de 20 cm de espesor de hormigón armado HA-30/B/20/XC4+XA2 ligeramente armada con malla electrosoldada, con cierre de tapa circular con bloqueo y marco de fundición clase D-400 según UNE-EN 124, instalado en calzadas de calles, incluyendo las peatonales, o zonas de aparcamiento para todo tipo de vehículos.incluso taponado de acometidas, bombeo y by pass de caudales existentes.|
+~C|PRGELC|ud|Programador eléctrico|160|071125|3|
+~C|PRGRRIEG2|ud|Programador riego|258.49|021122|0|
+~D|PRGRRIEG2|MO00TC03\1\2\PEON\1\2\PRGELC\1\1\%MA3\1\0.03\|
+~T|PRGRRIEG2|Suministro y colocación de programador de riego a pilas con Bluetooth modelo TBOS-BT, de dos estaciones, apto para control de electroválvula de 9 V, con grados de protección IP68, temporizador diario y semanal, regulación de tiempo y frecuencia de riego. Incluye batería, conexiones estancas, accesorios de montaje, configuración inicial y comprobación de funcionamiento.|
+~C|PROT PERMAN|ud|Protección sobretensiones permanentes|121.65|261125|3|
+~C|PROT TRANSIT|ud|Protección sobretensiones transitorias 1+2|515|261125|3|
+~C|PROYECTO##\0||Cañada de los Cardos FASE 1|1611594.29|080502|0|
+~D|PROYECTO##|01\1\1\02\1\1\03\1\1\04\1\1\05\1\1\06\1\1\07\1\1\08\1\1\09\1\1\10\1\1\11\1\1\12\1\1\13\1\1\14\1\1\15\1\1\16\1\1\17\1\1\|
+~C|PRTOSOBRE|ud|Protector contra sobretensiones transitorias tipo 2, 1P+N, 20 kA, Up 1,5 kV, con desconexión de final de vida integrad|212.49|080626|3|
+~C|PTOLUZ13W|ud|Punto de lux de 1x13W a 4,70 m de altura|1897.48|021122|0|
+~D|PTOLUZ13W|MO00TC03\1\2\PEON\1\2\MQ00CMCE016\1\1\TORNYE\1\1\LUZ13W\1\1\%MA3\1\0.03\|
+~T|PTOLUZ13W|Punto de luz formado por Columna Simon de 4m de altura, troncocónica, final punta 76mm terminado con manguito de 60mm, fabricada en chapa de acero galvanizada con portezuela de inspección en la base, puerta enrasada, incluso pernos de anclaje y placa de asiento, pintada en color GYDECO. Acabado pintado mediante proceso de 7 etapas, proceso certificado QUALISTEELCOAT, consiguiendo una durabilidad alta en ambiente C5M según la norma ISO 12944-2. Protección Acidless en la base hasta la altura de la puerta, mediante poliamoda termoplástica sintética aplicado en proceso de 5 etapas, cumpliendo los ensayos ISO 2409, ISO9227, ISO 2812, ISO 4628, ISO 527, ISO 2813, color personalizable. Marcado CE. + Luminara Simon MERAK LED, tamaño S_13W200 WDL_RA_ de fundición inyectada de aluminio.Fijación post-top mediante dos brazos en forma de Y, fabricados en una única pieza de inyeccion y con posibilidad de paso de cableado en ambos brazos. Adaptación a fijaciones de Ø34 mm a Ø76 mm en función del adaptador.Cubierta plana, con sistema de refrigeración interno de los LEDs en forma de panal, sin aletas visibles. Acceso al grupo electro-óptico y mantenimiento por la parte superior con apertura mediante dos palancas, sin herramientas. El grupo electro-óptico es extraíble y actualizable en una sola pieza, con seccionador para su desconexión automática y sistema de alineación de tres guías para evitar montajes incorrectos, facilitando así las labores de mantenimiento y reposición. Difusor de vidrio templado transparente plano de 6 mm de espesor para facilitar su limpieza y evitar la radiación UV en las ópticas. .Con válvula depresora para mantener constante la presión y evitar la entrada de humedad.IP66 IK09 Reflector tronco piramidal anti deslumbramiento, matizado con recuperación de flujo.Posibilidad de montaje de hasta nueve ópticas tipo multi-array, para garantizar la homogeneidad de la fotometría. Posibilidad de cuatro temperaturas de color en luz blanca, así como APC (Amber Phosphor Converted) para zonas especialmente protegidas. Vida útil de los LED L90 B10 100.000 horas. Los grupos lumínicos Istanium LED pueden ser sustituidos y actualizados aunque la luminaria esté instalada, permitiendo extender su vida útil. Con sistema de protección PLED para la protección de los LED's.Formato LED de 35x35 para garantizar un mejor control lumínico y optimizar los resultados fotométricos. Índice espectral G de los LEDs dentro de los parámetros recomendados por el grupo de trabajo impulsado por el CEI y la Consejería de Andalucía.Porcentaje de Flujo luminoso hacia el Hemisferio Superior (FHS inst.) igual a 0%. Protección eléctrica luminaria Clase 1. Protección adicional contra sobretensiones 10KV certificada. Regulación mediante Curva Programada a medida del Ayuntamiento de Torremolinos. Conector Zhaga Superior. Acabado Pintado Frente Marítimo para entornos corrosivos con una durabilidad alta en un ambiente C5M, color Simon  GYDECO. Dimensiones 425x730x425 mm. Máx. 11,2 kg Mín. 8,2 kg Luminaria Certificada ENEC, ENEC+ y Zhaga D4i. Certificados empresa ISO 14001, ISO 45001, ISO 50001.|
+~C|PTOLUZ20W|ud|Punto de lux de 1x20W a 4,70 m de altura|1897.48|021122|0|
+~D|PTOLUZ20W|MO00TC03\1\2\PEON\1\2\MQ00CMCE016\1\1\TORNYE\1\1\LUZ20W\1\1\%MA3\1\0.03\|
+~T|PTOLUZ20W|Punto de luz formado por Columna Simon de 4m de altura, troncocónica, final punta 76mm terminado con manguito de 60mm, fabricada en chapa de acero galvanizada con portezuela de inspección en la base, puerta enrasada, incluso pernos de anclaje y placa de asiento, pintada en color GYDECO. Acabado pintado mediante proceso de 7 etapas, proceso certificado QUALISTEELCOAT, consiguiendo una durabilidad alta en ambiente C5M según la norma ISO 12944-2. Protección Acidless en la base hasta la altura de la puerta, mediante poliamoda termoplástica sintética aplicado en proceso de 5 etapas, cumpliendo los ensayos ISO 2409, ISO9227, ISO 2812, ISO 4628, ISO 527, ISO 2813, color personalizable. Marcado CE. + Luminaria Simon MERAK LED, tamaño S_20W300 WDL_RA_ de fundición inyectada de aluminio.Fijación post-top mediante dos brazos en forma de Y, fabricados en una única pieza de inyeccion y con posibilidad de paso de cableado en ambos brazos. Adaptación a fijaciones de Ø34 mm a Ø76 mm en función del adaptador.Cubierta plana, con sistema de refrigeración interno de los LEDs en forma de panal, sin aletas visibles. Acceso al grupo electro-óptico y mantenimiento por la parte superior con apertura mediante dos palancas, sin herramientas. El grupo electro-óptico es extraíble y actualizable en una sola pieza, con seccionador para su desconexión automática y sistema de alineación de tres guías para evitar montajes incorrectos, facilitando así las labores de mantenimiento y reposición. Difusor de vidrio templado transparente plano de 6 mm de espesor para facilitar su limpieza y evitar la radiación UV en las ópticas. .Con válvula depresora para mantener constante la presión y evitar la entrada de humedad.IP66 IK09 Reflector tronco piramidal anti deslumbramiento, matizado con recuperación de flujo.Posibilidad de montaje de hasta nueve ópticas tipo multi-array, para garantizar la homogeneidad de la fotometría. Posibilidad de cuatro temperaturas de color en luz blanca, así como APC (Amber Phosphor Converted) para zonas especialmente protegidas. Vida útil de los LED L90 B10 100.000 horas. Los grupos lumínicos Istanium LED pueden ser sustituidos y actualizados aunque la luminaria esté instalada, permitiendo extender su vida útil. Con sistema de protección PLED para la protección de los LED's.Formato LED de 35x35 para garantizar un mejor control lumínico y optimizar los resultados fotométricos. Índice espectral G de los LEDs dentro de los parámetros recomendados por el grupo de trabajo impulsado por el CEI y la Consejería de Andalucía.Porcentaje de Flujo luminoso hacia el Hemisferio Superior (FHS inst.) igual a 0%. Protección eléctrica luminaria Clase 1. Protección adicional contra sobretensiones 10KV certificada. Regulación mediante Curva Programada a medida del Ayuntamiento de Torremolinos. Conector Zhaga Superior. Acabado Pintado Frente Marítimo para entornos corrosivos con una durabilidad alta en un ambiente C5M, color Simon GYDECO. Dimensiones 425x730x425 mm. Máx. 11,2 kg Mín. 8,2 kg Luminaria Certificada ENEC, ENEC+ y Zhaga D4i. Certificados empresa ISO 14001, ISO 45001, ISO 50001.|
+~C|PTOLUZ31W|ud|Punto de lux de 1x31W a 4,70 m de altura|1897.48|021122|0|
+~D|PTOLUZ31W|MO00TC03\1\2\PEON\1\2\MQ00CMCE016\1\1\TORNYE\1\1\LUZ31W\1\1\%MA3\1\0.03\|
+~T|PTOLUZ31W|Punto de luz formado por Columna Simon de 4m de altura, troncocónica, final punta 76mm terminado con manguito de 60mm, fabricada en chapa de acero galvanizada con portezuela de inspección en la base, puerta enrasada, incluso pernos de anclaje y placa de asiento, pintada en color GYDECO. Acabado pintado mediante proceso de 7 etapas, proceso certificado QUALISTEELCOAT, consiguiendo una durabilidad alta en ambiente C5M según la norma ISO 12944-2. Protección Acidless en la base hasta la altura de la puerta, mediante poliamoda termoplástica sintética aplicado en proceso de 5 etapas, cumpliendo los ensayos ISO 2409, ISO9227, ISO 2812, ISO 4628, ISO 527, ISO 2813, color personalizable. Marcado CE. + Luminara Simon MERAK LED, tamaño S_31W450 WDL_RA_ de fundición inyectada de aluminio.Fijación post-top mediante dos brazos en forma de Y, fabricados en una única pieza de inyeccion y con posibilidad de paso de cableado en ambos brazos. Adaptación a fijaciones de Ø34 mm a Ø76 mm en función del adaptador.Cubierta plana, con sistema de refrigeración interno de los LEDs en forma de panal, sin aletas visibles. Acceso al grupo electro-óptico y mantenimiento por la parte superior con apertura mediante dos palancas, sin herramientas. El grupo electro-óptico es extraíble y actualizable en una sola pieza, con seccionador para su desconexión automática y sistema de alineación de tres guías para evitar montajes incorrectos, facilitando así las labores de mantenimiento y reposición. Difusor de vidrio templado transparente plano de 6 mm de espesor para facilitar su limpieza y evitar la radiación UV en las ópticas. .Con válvula depresora para mantener constante la presión y evitar la entrada de humedad.IP66 IK09 Reflector tronco piramidal anti deslumbramiento, matizado con recuperación de flujo.Posibilidad de montaje de hasta nueve ópticas tipo multi-array, para garantizar la homogeneidad de la fotometría. Posibilidad de cuatro temperaturas de color en luz blanca, así como APC (Amber Phosphor Converted) para zonas especialmente protegidas. Vida útil de los LED L90 B10 100.000 horas. Los grupos lumínicos Istanium LED pueden ser sustituidos y actualizados aunque la luminaria esté instalada, permitiendo extender su vida útil. Con sistema de protección PLED para la protección de los LED's.Formato LED de 35x35 para garantizar un mejor control lumínico y optimizar los resultados fotométricos. Índice espectral G de los LEDs dentro de los parámetros recomendados por el grupo de trabajo impulsado por el CEI y la Consejería de Andalucía.Porcentaje de Flujo luminoso hacia el Hemisferio Superior (FHS inst.) igual a 0%. Protección eléctrica luminaria Clase 1. Protección adicional contra sobretensiones 10KV certificada. Regulación mediante Curva Programada a medida del Ayuntamiento de Torremolinos. Conector Zhaga Superior. Acabado Pintado Frente Marítimo para entornos corrosivos con una durabilidad alta en un ambiente C5M, color Simon GYDECO. Dimensiones 425x730x425 mm. Máx. 11,2 kg Mín. 8,2 kg Luminaria Certificada ENEC, ENEC+ y Zhaga D4i. Certificados empresa ISO 14001, ISO 45001, ISO 50001.|
+~C|PTOLUZ41W|ud|Punto de lux de 1x41W a 4,70 m de altura|2013.92|021122|0|
+~D|PTOLUZ41W|MO00TC03\1\2\PEON\1\2\MQ00CMCE016\1\1\TORNYE\1\1\LUZ47W\1\1\%MA3\1\0.03\|
+~T|PTOLUZ41W|Punto de luz formado por Columna Simon de 4m de altura, troncocónica, final punta 76mm terminado con manguito de 60mm, fabricada en chapa de acero galvanizada con portezuela de inspección en la base, puerta enrasada, incluso pernos de anclaje y placa de asiento, pintada en color GYDECO. Acabado pintado mediante proceso de 7 etapas, proceso certificado QUALISTEELCOAT, consiguiendo una durabilidad alta en ambiente C5M según la norma ISO 12944-2. Protección Acidless en la base hasta la altura de la puerta, mediante poliamoda termoplástica sintética aplicado en proceso de 5 etapas, cumpliendo los ensayos ISO 2409, ISO9227, ISO 2812, ISO 4628, ISO 527, ISO 2813, color personalizable. Marcado CE. + Luminaria Simon MERAK LED, tamaño S_41W400 WDL_RL_ de fundición inyectada de aluminio.Fijación post-top mediante dos brazos en forma de Y, fabricados en una única pieza de inyeccion y con posibilidad de paso de cableado en ambos brazos. Adaptación a fijaciones de Ø34 mm a Ø76 mm en función del adaptador.Cubierta plana, con sistema de refrigeración interno de los LEDs en forma de panal, sin aletas visibles. Acceso al grupo electro-óptico y mantenimiento por la parte superior con apertura mediante dos palancas, sin herramientas. El grupo electro-óptico es extraíble y actualizable en una sola pieza, con seccionador para su desconexión automática y sistema de alineación de tres guías para evitar montajes incorrectos, facilitando así las labores de mantenimiento y reposición. Difusor de vidrio templado transparente plano de 6 mm de espesor para facilitar su limpieza y evitar la radiación UV en las ópticas. .Con válvula depresora para mantener constante la presión y evitar la entrada de humedad.IP66 IK09 Reflector tronco piramidal anti deslumbramiento, matizado con recuperación de flujo.Posibilidad de montaje de hasta nueve ópticas tipo multi-array, para garantizar la homogeneidad de la fotometría. Posibilidad de cuatro temperaturas de color en luz blanca, así como APC (Amber Phosphor Converted) para zonas especialmente protegidas. Vida útil de los LED L90 B10 100.000 horas. Los grupos lumínicos Istanium LED pueden ser sustituidos y actualizados aunque la luminaria esté instalada, permitiendo extender su vida útil. Con sistema de protección PLED para la protección de los LED's.Formato LED de 35x35 para garantizar un mejor control lumínico y optimizar los resultados fotométricos. Índice espectral G de los LEDs dentro de los parámetros recomendados por el grupo de trabajo impulsado por el CEI y la Consejería de Andalucía.Porcentaje de Flujo luminoso hacia el Hemisferio Superior (FHS inst.) igual a 0%. Protección eléctrica luminaria Clase 1. Protección adicional contra sobretensiones 10KV certificada. Regulación mediante Curva Programada a medida del Ayuntamiento de Torremolinos. Conector Zhaga Superior. Acabado Pintado Frente Marítimo para entornos corrosivos con una durabilidad alta en un ambiente C5M, color Simon GYDECO. Dimensiones 425x730x425 mm. Máx. 11,2 kg Mín. 8,2 kg Luminaria Certificada ENEC, ENEC+ y Zhaga D4i. Certificados empresa ISO 14001, ISO 45001, ISO 50001.|
+~C|PTOLUZ41W-1|ud|Punto de lux de 1x41W a 4,70 m de altura|2013.92|021122|0|
+~D|PTOLUZ41W-1|MO00TC03\1\2\PEON\1\2\MQ00CMCE016\1\1\TORNYE\1\1\LUZ47W\1\1\%MA3\1\0.03\|
+~T|PTOLUZ41W-1|Punto de luz formado por Columna Simon de 4m de altura, troncocónica, final punta 76mm terminado con manguito de 60mm, fabricada en chapa de acero galvanizada con portezuela de inspección en la base, puerta enrasada, incluso pernos de anclaje y placa de asiento, pintada en color GYDECO. Acabado pintado mediante proceso de 7 etapas, proceso certificado QUALISTEELCOAT, consiguiendo una durabilidad alta en ambiente C5M según la norma ISO 12944-2. Protección Acidless en la base hasta la altura de la puerta, mediante poliamoda termoplástica sintética aplicado en proceso de 5 etapas, cumpliendo los ensayos ISO 2409, ISO9227, ISO 2812, ISO 4628, ISO 527, ISO 2813, color personalizable. Marcado CE. + Luminaria Simon MERAK LED, tamaño S_41W400 WDL_RA_ de fundición inyectada de aluminio.Fijación post-top mediante dos brazos en forma de Y, fabricados en una única pieza de inyeccion y con posibilidad de paso de cableado en ambos brazos. Adaptación a fijaciones de Ø34 mm a Ø76 mm en función del adaptador.Cubierta plana, con sistema de refrigeración interno de los LEDs en forma de panal, sin aletas visibles. Acceso al grupo electro-óptico y mantenimiento por la parte superior con apertura mediante dos palancas, sin herramientas. El grupo electro-óptico es extraíble y actualizable en una sola pieza, con seccionador para su desconexión automática y sistema de alineación de tres guías para evitar montajes incorrectos, facilitando así las labores de mantenimiento y reposición. Difusor de vidrio templado transparente plano de 6 mm de espesor para facilitar su limpieza y evitar la radiación UV en las ópticas. .Con válvula depresora para mantener constante la presión y evitar la entrada de humedad.IP66 IK09 Reflector tronco piramidal anti deslumbramiento, matizado con recuperación de flujo.Posibilidad de montaje de hasta nueve ópticas tipo multi-array, para garantizar la homogeneidad de la fotometría. Posibilidad de cuatro temperaturas de color en luz blanca, así como APC (Amber Phosphor Converted) para zonas especialmente protegidas. Vida útil de los LED L90 B10 100.000 horas. Los grupos lumínicos Istanium LED pueden ser sustituidos y actualizados aunque la luminaria esté instalada, permitiendo extender su vida útil. Con sistema de protección PLED para la protección de los LED's.Formato LED de 35x35 para garantizar un mejor control lumínico y optimizar los resultados fotométricos. Índice espectral G de los LEDs dentro de los parámetros recomendados por el grupo de trabajo impulsado por el CEI y la Consejería de Andalucía.Porcentaje de Flujo luminoso hacia el Hemisferio Superior (FHS inst.) igual a 0%. Protección eléctrica luminaria Clase 1. Protección adicional contra sobretensiones 10KV certificada. Regulación mediante Curva Programada a medida del Ayuntamiento de Torremolinos. Conector Zhaga Superior. Acabado Pintado Frente Marítimo para entornos corrosivos con una durabilidad alta en un ambiente C5M, color Simon GYDECO. Dimensiones 425x730x425 mm. Máx. 11,2 kg Mín. 8,2 kg Luminaria Certificada ENEC, ENEC+ y Zhaga D4i. Certificados empresa ISO 14001, ISO 45001, ISO 50001.|
+~C|PTOLUZ51WBL|ud|Punto de lux de 1x51W a 4,70 m de altura con BlackLight|2066.45|021122|0|
+~D|PTOLUZ51WBL|MO00TC03\1\2\PEON\1\2\MQ00CMCE016\1\1\TORNYE\1\1\BLAKLIGT\1\1\LUZ52W\1\1\%MA3\1\0.03\|
+~T|PTOLUZ51WBL|Columna Simon de 4m de altura, troncocónica, final punta 76mm terminado con manguito de 60mm, fabricada en chapa de acero galvanizada con portezuela de inspección en la base, puerta enrasada, incluso pernos de anclaje y placa de asiento, pintada en color GYDECO. Acabado pintado mediante proceso de 7 etapas, proceso certificado QUALISTEELCOAT, consiguiendo una durabilidad alta en ambiente C5M según la norma ISO 12944-2. Protección Acidless en la base hasta la altura de la puerta, mediante poliamoda termoplástica sintética aplicado en proceso de 5 etapas, cumpliendo los ensayos ISO 2409, ISO9227, ISO 2812, ISO 4628, ISO 527, ISO 2813, color personalizable. Marcado CE. + Luminaria Simon MERAK LED, tamaño S_51W500 WDL_RLB de fundición inyectada de aluminio.Fijación post-top mediante dos brazos en forma de Y, fabricados en una única pieza de inyeccion y con posibilidad de paso de cableado en ambos brazos. Adaptación a fijaciones de Ø34 mm a Ø76 mm en función del adaptador.Cubierta plana, con sistema de refrigeración interno de los LEDs en forma de panal, sin aletas visibles. Acceso al grupo electro-óptico y mantenimiento por la parte superior con apertura mediante dos palancas, sin herramientas. El grupo electro-óptico es extraíble y actualizable en una sola pieza, con seccionador para su desconexión automática y sistema de alineación de tres guías para evitar montajes incorrectos, facilitando así las labores de mantenimiento y reposición. Difusor de vidrio templado transparente plano de 6 mm de espesor para facilitar su limpieza y evitar la radiación UV en las ópticas. .Con válvula depresora para mantener constante la presión y
+evitar la entrada de humedad.IP66 IK09 Reflector tronco piramidal anti deslumbramiento, matizado con recuperación de flujo.Posibilidad de montaje de hasta nueve ópticas tipo multi-array, para garantizar la homogeneidad de la fotometría. Posibilidad de cuatro temperaturas de color en luz blanca, así como APC (Amber Phosphor Converted) para zonas especialmente protegidas. Vida útil de los LED L90 B10 100.000 horas. Los grupos lumínicos Istanium LED pueden ser sustituidos y actualizados aunque la luminaria esté instalada, permitiendo extender su vida útil. Con sistema de protección PLED para la protección de los LED's.Formato LED de 35x35 para garantizar un mejor control lumínico y optimizar los resultados fotométricos. Índice espectral G de los LEDs dentro de los parámetros recomendados por el grupo de trabajo impulsado por el CEI y la Consejería de Andalucía.Porcentaje de Flujo luminoso hacia el Hemisferio Superior (FHS inst.) igual a 0%. Protección eléctrica luminaria Clase 1. Protección adicional contra sobretensiones 10KV certificada. Regulación mediante Curva Programada a medida del Ayuntamiento de Torremolinos. Conector Zhaga Superior. Accesorio Back Light para 36 LEDs que genera visera de control de flujo posterior para reducir luz intrusa en fachadas. Ref. ZA_L________SHAD__9_SHADES_2X2_CLU_BLACK. Acabado Pintado Frente Marítimo para entornos corrosivos con una durabilidad alta en un ambiente C5M, color Simon GYDECO. Dimensiones 425x730x425 mm. Máx. 11,2 kg Mín. 8,2 kg Luminaria Certificada ENEC, ENEC+ y Zhaga D4i. Certificados empresa ISO 14001, ISO 45001, ISO 50001.|
+~C|PUERTA METAL|ud|Puerta metálica para cierre de nicho|205|080626|3|
+~T|PUERTA METAL|Puerta  metálica CAHORS de 1200x1000 mm, modelo PPN8070 (Ref. .931290), o equivalente, fabricada en chapa de acero galvanizado con rejillas de ventilación. Cerradura metálica accionada por cabeza triangular de un punto o de 3 puntos con maneta, según modelos. Posibilidad de suministrar otros tipos de cierre, p. ej. JIS. Grado de protección contra impactos IK 10 según UNE-EN 62262. Triángulo de peligro eléctrico estampado en la puerta. Bisagras amovibles para extraer la puerta. Acabado galvanizado o pintado color gris RAL-7035 mate. Totalmente instalada.|
+~C|Q040105A01|h|Minicargadoras. De 43 kW de potencia (60 l/m)|34.74|170412|2|
+~T|Q040105A01|Minicargadoras. De 43 kW de potencia (60 l/m)|
+~C|Q100003A01|h|Barredora y aspirador de polvo. Remolcada sin aspiración de polvo, de 60 kW|67.98|080626|2|
+~T|Q100003A01|Barredora y aspirador de polvo. Remolcada sin aspiración de polvo, de 60 kW|
+~C|RECTAP60X60|ud|Recrecido/rebaje de tapas mayores 60x60|27.03|021122|0|
+~D|RECTAP60X60|MO00TC03\1\0.5\PEON\1\0.5\COMP2MART\1\0.25\MORTM5\1\0.005\%MA3\1\0.03\|
+~T|RECTAP60X60|Recrecido o rebaje, nivelación y rasanteo de tapas de pozos de registro, rejillas, tapas de registro de acometidas u otros servicios a nuevo nivel de pavimento.|
+~C|REDRIE#||Red de riego|9072.66|250520|0|
+~D|REDRIE#|TUBPEAD256\1\394\TUBPE16\1\10\TUB-100 BT1\1\394\TUB200PVCRAC\1\6\HORMRELL\1\0.45\VALVCORTE50\1\3\TUBPE16 ARBOL\1\13\ARQREG60\1\1\ARQREG40\1\1\PRGRRIEG2\1\1\FILT.DN30\1\1\LIMP30\1\1\|
+~C|REERHEH|ud|Arqueta tipo A2|180|080626|3|
+~C|REG.01|ud|Regulador semafórico microprocesado con enclavamiento|4900|080626|0|
+~T|REG.01|Suministro e instalación de regulador/controlador de ciclos semafórico microprocesado, dimensionado para hasta 4 grupos semafóricos, protocolo de comunicaciones "M" o "V", con comunicaciones vía IP y centralizable, enclavamiento hardware y software entre fases (impide verde simultáneo), entradas digitales para conexión de espiras/detectores de presencia en cada acceso, grado de protección IP54, con certificado de ensayos de conformidad UNE-EN 12675 (requisitos de seguridad funcional) y UNE-EN 50556 (métodos de ensayo electrotécnicos y físicos). Incluye programación de fases y tiempos, configuración del modo de fallo en intermitente ámbar de seguridad ante conflicto o pérdida de enclavamiento, conexionado, pruebas de funcionamiento y puesta en servicio. Totalmente instalado, configurado y funcionando.|
+~C|REG.02|ml|Línea de alimentación del regulador RV-K 0,6/1 kV 3G2,5 mm²|2.82|021122|0|
+~D|REG.02|CABALI\1\1.05\MO00TC03\1\0.03\mo059\1\0.03\%MA3\1\0.03\|
+~T|REG.02|Línea de alimentación del regulador desde el cuadro de protección de semáforos y videovigilancia, con cable RV-K 0,6/1 kV de 3G2,5 mm² Cu, tendido en canalización existente. Incluso conexionado y pruebas.|
+~C|REGVIB|h|Regla vibrante de 3 m|4.66|280923|2|
+~C|REJINOXAISI|m²|Rejilla INOX AISI 314|35.03|021122|0|
+~D|REJINOXAISI|MO00TC03\1\0.5\MO00TC06\1\1\MT00AE004E\1\0\%MA3\1\0.03\|
+~T|REJINOXAISI|Suministro e instalaciójn de rejilla INOX AISI 314. Completamente instalada, dentro de deposito de aguas pluviales empotrada en paredes de la estructura|
+~C|RELLZNJARN|m³|Relleno de zanjas y pozos con arena|44.41|021122|0|
+~D|RELLZNJARN|MO00TC03\1\0.05\PEON\1\0.5\CAMBASC\1\0.01\PALCARG\1\0.01\BNDVIBR\1\0.05\CAMCIST\1\0.1\AR05\1\1.8\%MA3\1\0.03\|
+~T|RELLZNJARN|Relleno de zanjas con arena, compactada en tongadas sucesivas de 20 cm de espesor máximo con medios mecánicos, hasta alcanzar una densidad seca no inferior al 98-100% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501.|
+~C|RELLZNJHRM|m³|Relleno de zanjas y pozos con Hormigón  HL-150/B/20|105.08|021122|0|
+~D|RELLZNJHRM|MO00TC03\1\0.05\PEON\1\0.3\HM15OP\1\1.05\%MA3\1\0.03\|
+~T|RELLZNJHRM|Relleno de zanjas con hormigón no estructural HM-20/B/20/X0  de 20 cm de espesor máximo, con medios mecánicos.|
+~C|RELLZNJTRRSEL|m³|Relleno de zanjas y pozos con zahorra artificial|9.57|021122|0|
+~D|RELLZNJTRRSEL|MO00TC03\1\0.05\PEON\1\0.005\CAMBASC\1\0.01\PALCARG\1\0.01\BNDVIBR\1\0.05\%MA3\1\0.03\TRRSLC\1\1\|
+~T|RELLZNJTRRSEL|Relleno de zanjas con suelo seleccionado, y compactación en tongadas sucesivas de 25 cm de espesor máximo con medios mecánicos, hasta alcanzar una densidad seca no inferior al 98-100% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501. El precio no incluye la realización del ensayo Proctor Modificado.|
+~C|RELOJ ASTRON|ud|Reloj Astronomico|353.8|261125|3|
+~C|RETRXVHIDPRQ|h|Retroexcavadora s/neumáticos 8 a 10t|52.25|241023|2|
+~T|RETRXVHIDPRQ|Retroexcavadora sobre neumáticos de 8 a 10 t|
+~C|RETRXVHIDRPQ|h|Retroexcavadora hidráulica pequeña con martillo|74|191125|2|
+~C|REU.01|ud|Reubicación y trasplante de palmera existente|109.77|021122|0|
+~D|REU.01|MO00TC03\1\1.2\PEON\1\2\SWVWSV\1\0.2\CAMGRRUA6T\1\0.5\%MA3\1\0.03\|
+~T|REU.01|Trasplante de palmera existente, incluyendo poda y atado de hojas, excavación manual y mecánica alrededor del ejemplar, formación y protección del cepellón, corte de raíces, extracción mediante medios mecánicos, izado, carga, desplazamiento dentro de la obra y replanteo en su nueva ubicación. Incluye apertura del hoyo de plantación, preparación y mejora del terreno, colocación y aplomado de la palmera, relleno con tierra vegetal, compactación, formación de alcorque, entutorado o arriostramiento, tratamiento fitosanitario preventivo, riego de plantación, retirada de tierras sobrantes y limpieza final. Totalmente replantada y terminada, incluso medios auxiliares, maquinaria y mano de obra necesarios.|
+~C|RGWRGWE|m|TUBO CORRUGADO DE 90 mm|5.4|080626|3|
+~T|RGWRGWE|Tubo de polipropileno  corrugado de 110 mm|
+~C|RHEHER|ud|Seguridad y salud|19937.36|080626|0|
+~C|RIEGADHC60|m²|Riego de adherencia C60B3ADH|0.91|021122|0|
+~D|RIEGADHC60|MO00TC03\1\0.002\PEON\1\0.005\CAMCIST\1\0.003\BARRAUT\1\0.003\EMBITC60ADH\1\0.5\%MA3\1\0.03\|
+~T|RIEGADHC60|Riego de adherencia con 0,5 kg/m² de emulsión bituminosa catiónica C60B3 ADH, con un 60% de betún asfáltico como ligante, con barrido previo de la calzada y retirada de restos.|
+~C|RIEGIMPC50|m²|Riego de imprimación C50BF4IMP|1.31|021122|0|
+~D|RIEGIMPC50|MO00TC03\1\0.002\PEON\1\0.005\CAMCIST\1\0.003\BARRAUT\1\0.003\EMBITC50IMP\1\0.5\%MA3\1\0.03\|
+~T|RIEGIMPC50|Riego de imprimación con 1 kg/m² de emulsión bituminosa catiónica C60BF4 IMP, con un 60% de betún asfáltico como ligante, con barrido previo de la calzada y retirada de restos.|
+~C|RMCRESP|ud|Respaldo  y reposabrazos|65|260226|3|
+~C|RSEST|m³|Relleno suelo estructural|30.99|270624|0|
+~D|RSEST|MO00TC03\1\0.075\PEON\1\0.4\CM1M08RN040\1\0.018\CM1M08CA110\1\0.018\CM1M07CB020\1\0.018\TIVEG\1\0.2\MACH2040\1\1.76\PORETA\1\0.04\|
+~T|RSEST|Suministro, extendido en tongadas de 30 cm de espesor, humectación y compactación hasta el 98% del Próctor Modificado, salvando los servicios existentes, de suelo estructural, compuesto por:
+- 20% de tierra vegetal de textura francoarenosa
+- 80% de grava (20-40 cm) de aristas vivas de origen calcáreo
+- Polímero retenedor de agua, tipo hidrogel o estabilizador de suelo que mantenga la estructura estable
+Incluye ensayos previos para la determinación de la composición de la mezcla.|
+~C|SBNDFN|ud|Arqueta A1|146|080626|3|
+~C|SBSB|kg|Acero B500S|1.4|051125|3|
+~C|SC90|ud|Señal circular/octogonal de 60 cm de diámetro|382.35|021122|0|
+~D|SC90|MO00TC03\1\0.2\OF2A\1\1\PC60\1\1\PG62\1\2.2\MATAUX\1\1\HM20OP\1\0.2\%MA3\1\0.03\|
+~T|SC90|Señal circular/octogonal de 60 cm de diámetro, retrorreflectante, colocada sobre poste de aluminio para empotrar, altura 2.2m, tubo de Ø60x4.5mm, fijado a tierra mediante hormigonado/tornillería y elementos de fijación y transporte a lugar de empleo.|
+~C|SCU90|ud|Señal cuadrada de 60 cm de lado|368.61|021122|0|
+~D|SCU90|MO00TC03\1\0.2\OF2A\1\1\PCU60\1\1\PG62\1\2.2\MATAUX\1\1\HM20OP\1\0.324\%MA3\1\0.03\|
+~T|SCU90|Señal cuadrada de 60 cm de lado, retrorreflectante, colocada sobre poste de aluminio para empotrar, altura 2.2m, tubo de Ø60x4.5mm, fijado a tierra mediante hormigonado/tornillería y elementos de fijación y transporte a lugar de empleo.|
+~C|SCUG|ud|Señal rectangular con texto|425.93|021122|0|
+~D|SCUG|MO00TC03\1\0.2\OF2A\1\1\MATAUX\1\1\PCTEX\1\1\PG62\1\2.2\HM20OP\1\0.324\%MA3\1\0.03\|
+~T|SCUG|Señal rectangular de tamaño variable con texto según planos, montado sobre poste poste de aluminio para empotrar, altura 2.2m, tubo de Ø60x4.5mm.|
+~C|SDFBBEDNEN|ud|Acometida a caja de conexión y protección|62.25|111125|0|
+~C|SDSVBS|ud|Caja de conexión y protección mediante fusibles|15.15|111125|3|
+~C|SDVBB|h|Camión bomba|115|051125|2|
+~C|SEFGWGWERG|m|Pletina 150mm y 6mm espesor|15|271125|3|
+~C|SEL.ESP|kg|Sellante para espiras (resina epoxi bicomponente o mástico bituminoso en caliente)|12|080626|3|
+~C|SEM#||Semáforos|49346.68|080502|0|
+~D|SEM#|IUP110\1\1\ARM.01\1\1\CANA.90mm\1\1860\1228.95\1\204.19\RELLZNJTRRSEL\1\151.32\RELLZNJHRM\1\7.28\RELLZNJARN\1\41.95\ARQ40x40SEM\1\26\SEM.00\1\2\SEM.01\1\368\SEM.02\1\11\SEM.03\1\2\ESP.01\1\4\ESP.02\1\772\ESP.03\1\1\REG.01\1\1\REG.02\1\11\SEM.COM\1\1\SEM-PS\1\1\UNIP-16MM2-TT\1\220\TT CON PICA\1\3\|
+~C|SEM-PS|ud|Programación, ensayos y puesta en servicio de la regulación semafórica|756.6|021122|0|
+~D|SEM-PS|CERT.SEM\1\1\MO00TC03\1\8\mo059\1\4\%MA3\1\0.03\|
+~T|SEM-PS|Programación del regulador, ajuste de la sintonía de las espiras, pruebas de enclavamiento y de seguridad funcional, aportación de los certificados de conformidad UNE-EN 12675:2018, UNE-EN 50556:2019 y UNE-EN 12368:2015, y periodo de observación y ajuste de tiempos con la Unidad de Tráfico.|
+~C|SEM.00|ud|Semáforo LED rojo-ámbar-verde de 3 aspectos Ø200 mm|725.36|021122|0|
+~D|SEM.00|MO00TC03\1\2\OF2A\1\2.2\sema.01\1\1\POS\1\1\TORNYE\1\1\HM20OP\1\0.324\%MA3\1\0.03\|
+~T|SEM.00|Suministro e instalación de semáforo vehicular LED de tres aspectos, rojo, ámbar y verde, modelo METROLIGHT ML-200 CLASIC o equivalente, con ópticas de Ø200 mm, cuerpo de policarbonato de alta resistencia, módulos luminosos LED, viseras, soportes orientables y grado de protección IP65, montado sobre poste de acero galvanizado de 2,50 m de altura libre, acabado RAL 7011. Incluye poste, placa de anclaje, elementos de fijación, montaje, conexionado eléctrico, pequeño material, regulación, pruebas de funcionamiento y puesta en servicio. Totalmente instalado y funcionando.|
+~C|SEM.01|ml|Cable de mando de semáforos RV-K 0,6/1 kV 7G1,5 mm²|3.68|021122|0|
+~D|SEM.01|CABMSEM\1\1.05\MO00TC03\1\0.03\mo059\1\0.03\%MA3\1\0.03\|
+~T|SEM.01|Cable de mando de cabeza semafórica RV-K 0,6/1 kV de 7G1,5 mm² Cu (rojo, ámbar, verde, neutro, tierra y 2 de reserva), desde el regulador hasta la cabeza semafórica, tendido en canalización existente y por el interior de la columna. Incluso conexionado, etiquetado y pruebas.|
+~C|SEM.02|ml|Línea RV-K 0,6/1 kV 3G6 mm² de salida 24 h a cuadro de semáforos y videovigilancia|4.86|021122|0|
+~D|SEM.02|CAB6\1\1.05\MO00TC03\1\0.03\mo059\1\0.03\%MA3\1\0.03\|
+~T|SEM.02|Línea de alimentación desde la salida permanente del cuadro de alumbrado público al cuadro de protección de semáforos y videovigilancia, con cable RV-K 0,6/1 kV de 3G6 mm² Cu, tendido en tubo. Incluso conexionado y pruebas.|
+~C|SEM.03|ud|Señal P-3 "Semáforos" triangular de 70 cm sobre poste|420.52|021122|0|
+~D|SEM.03|SEÑSEM\1\1\POST\1\1\HM20OP\1\0.1\MO00TC03\1\0.5\mo059\1\0.5\%MA3\1\0.03\|
+~T|SEM.03|Señal de peligro P-3 «Semáforos», triangular de 70 cm de lado, retrorreflectante nivel RA2, sobre poste de aluminio de 60 mm de diámetro y 3,0 m, con cimentación de hormigón HM-20. Incluso excavación, montaje y aplomado. Totalmente colocada. (Suprimir si ya está medida en el capítulo 11.01.)|
+~C|SEM.COM|ud|Comunicaciones IP y centralización del regulador|1018.95|021122|0|
+~D|SEM.COM|MO00TC03\1\3\COM.IP\1\1\%MA3\1\0.03\|
+~T|SEM.COM|Equipamiento de comunicaciones del regulador para su centralización vía IP con la central de tráfico municipal: router industrial 4G/Ethernet, fuente de alimentación y antena, configuración del protocolo (M o V), alta del cruce en la central y pruebas de telemando y recepción de alarmas, según el informe de la Unidad de Tráfico de 15/09/2026. Tarjeta SIM y cuotas de datos no incluidas. (Suprimir si el texto de REG.01 ya lo incluye.)|
+~C|SERV.01|ud|Servidor AVIGILON|63299|080626|3|
+~T|SERV.01|Suministro e instalación de sistema de grabación y comunicaciones para red de videovigilancia, formado por grabador de vídeo en red NVR AVIGILON serie AINVR2-STD-FORM-D, o equivalente. Incluso armario de comunicaciones tipo rack, de dimensiones adecuadas para alojar el grabador y los equipos de comunicaciones previstos, con puerta, cerradura, elementos de soporte y fijación, bandejas, organizadores de cableado, regleta de alimentación, puesta a tierra, ventilación y cuantos accesorios sean necesarios para una correcta instalación y mantenimiento de los equipos. Incluso router industrial 5G TELTONIKA (Modelo EYSA_ Torremolinos) , con conectividad móvil 5G SA/NSA, compatibilidad con redes 4G. Totalmente instalado, configurado y en funcionamiento, conforme a documentación de los fabricantes, planos de proyecto e indicaciones de la dirección facultativa.|
+~C|SEÑSEM|ud|Señal triangular de 70 cm de lado, chapa de acero, retrorreflectante nivel RA2, con abrazaderas|75|080626|3|
+~C|SGBGSBSB|ud|Arqueta prefabricada tipo A1|408.08|300621|0|
+~D|SGBGSBSB|MO00TC03\1\1\MO00TC06\1\3\SBNDFN\1\1\B06E-11CQe\1\0.06\%MA3\1\0.03\EDBBNERBN\1\1\|
+~T|SGBGSBSB|Arqueta prefabricada de hormigón en masa tipo A1, dimensiones interiores típicas 60×60×60 cm, fondo de hormigón HM-20 (10 cm), rejuntado y nivelación, tapa y marco de fundición dúctil clase D400 (UNE-EN 124), recibidos y anclados, conexión de canalizaciones y limpieza.|
+~C|SGBGSBSB2|ud|Arqueta prefabricada tipo A2|600.84|300621|0|
+~D|SGBGSBSB2|MO00TC03\1\1\MO00TC06\1\3\B06E-11CQe\1\0.03\REERHEH\1\1\%MA3\1\0.03\EDBBNERBN2\1\1\|
+~T|SGBGSBSB2|Arqueta prefabricada de hormigón en masa tipo A2, dimensiones interiores típicas 80×80×80 cm, fondo HM-20 (10 cm), tapa y marco D400, conexión de canalizaciones, remates y limpieza.|
+~C|SOLHM10|m²|Solera de hormigón HM-20 de 10 cm de espesor|25.61|021122|0|
+~D|SOLHM10|MO00TC03\1\0.15\PEON\1\0.15\REGVIB\1\0.15\HM20OP\1\0.1\MALLELE\1\1\%MA3\1\0.03\|
+~T|SOLHM10|Solera de hormigón  HM-20/B/20/X0 de 10 cm de espesor, incluye vertido, extendido y vibrado de hormigón, encofrado y desencofrado, corte de juntas de retracción y juntas de dilatación, con acabado maestreado. Incluso malla electrosoldada 20x20 Ø 8-8 B 500 T 6x2,20.|
+~C|SOPOR|ud|Estructura soporte de sistema de encofrado vertical|258|080626|3|
+~C|SUELSEL|m³|Material seleccionado de aportación, para formación de terraplenes, según el art. 330.3.3.1 del PG-3.|12.64|080626|0|
+~C|SVSV||Baldosa con botones|18|101125|3|
+~C|SWVWSV|h|Miniretrocargadora|47|061125|2|
+~C|T-BZ-50|Ud|Bordillo imbornal, fundición dúctil Benito, 500 mm|56.28|221015|3|
+~C|T01125|M3|Hormigón HM-20/P/20 de central|84|141111|3|
+~A|T01125|consistencia pla\hm-20\|
+~T|T01125|Hormigón HM-20/P/20 de central, consistencia plástica.|
+~C|TAMA1X1|ud|Tapa y marco de FD de 1x1m C250|189|271125|3|
+~C|TAMA60X60|ud|tapas y pates de deposito|1299.33|191125|0|
+~D|TAMA60X60|MO00TC03\1\0.6\mo059\1\0.6\TAMA1X1\1\1\TAPMAR70D400\1\3\CM1P02EPW010\1\12\|
+~T|TAMA60X60|suministro y colocación de marcos y tapas de acero y pates para el deposito.|
+~C|TAPMAR70D400|ud|Marco y tapa de fundición de 70x70, D-400|305|080626|3|
+~T|TAPMAR70D400|Marco y tapa de fundición de dimensiones 70x70 cm, abertura libre 60x60 cm, clase de carga D-400, según UNE-EN 124.|
+~C|TBPVC200|ml|Tubo pvc 200|28.71|051023|3|
+~C|TIERRAVEG|m3|Tierra vegetal cribada y abonada|23.7|270923|3|
+~C|TIERVG|m³|Tierra vegetal|41.79|021122|0|
+~D|TIERVG|MO00TC03\1\0.25\PEON\1\0.25\CAMBASC\1\0.1\TIERRAVEG\1\1\%MA3\1\0.03\|
+~T|TIERVG|Suministro y extendido de tierra vegetal cribada y abonada.Cumpliendo todos los requisitos y condiciones del Reglamento Técnico de Parques y Jardines.|
+~C|TIVEG|m3|Tierra vegetal cribada y abonada|24|210426|3|
+~C|TORNYE|ud|Tornillería, Pernos, arandelas y elementos de fijación|50|080626|3|
+~C|TRAMPROY|ud|Tramitación del Proyecto y boletines de instalador en la DGI|84|090718|0|
+~T|TRAMPROY|Partida alzada a justificar de tramitación, incluyendo el pago de tasas, del Proyecto, boletines de instalación y OCA en la Dirección General de Industria.|
+~C|TRITUB-40-I|m|TRITUBO DE 40mm|6.76|080626|3|
+~C|TRITUB-40TL|m|Suministro y colocación de tritubo de Ø40mm|24.13|021122|0|
+~D|TRITUB-40TL|MO00TC03\1\0.336\PEON\1\0.336\TRITUB-40-I\1\1.05\B06E-12C5e\1\0.01\%MA3\1\0.03\|
+~T|TRITUB-40TL|Canalización subterránea de telecomunicaciones de tritubo de polietileno de alta densidad (PEAD/HDPE), de 3x40 mm de diámetro, embebido en un prisma de hormigón en masa HM-20/B/20/X0.|
+~C|TRRSLC|m3|Zahorra artificial|6.73|051023|3|
+~C|TT CON PICA|ud|Toma de tierra con pica|54.73|080502|0|
+~D|TT CON PICA|MO00TC03\1\0.25\mo059\1\0.5\201201\1\1\201204\1\1\CABKE\1\3\|
+~T|TT CON PICA|Unidad de toma de tierra con pica de 2m y 14mm de diametro de acero cobrizado, hincada en el terreno en el interior de una arqueta, con conductor de enlace de Cu desnudo de 35 mm2 de seccion y grapa para conexión del electrodo a la línea de enlace y aditivos para disminuir la resistividad del terreno|
+~C|TUB 110-R|m|Tubo rígido de PVC-U, de 110 mm de diámetro|6|080626|3|
+~C|TUB 63-R|m|Tubo rígido de PVC-U, de 63 mm de diámetro|3.24|080626|3|
+~C|TUB-100 BT|m|Suministro y colocación de Tubo PE 110mm SN8|7.11|250520|0|
+~D|TUB-100 BT|MO00TC03\1\0.05\PEON\1\0.015\TUBCORR110\1\1\BBC1B000eH\1\1\%MA3\1\0.03\|
+~T|TUB-100 BT|Ejecución de canalización eléctrica de baja tensión con dos tubos de polietileno corrugado de doble pared Ø110 mm (SN8), a lo largo de la traza proyectada y conforme a las prescripciones de la Dirección de Obra. Incluye la colocación, alineación, acoplamiento y fijación de los tubos en el fondo de la zanja previamente ejecutada, introducción de cuerda guía, colocación de cinta de señalización eléctrica, ensayos de paso, limpieza final y control de pendientes y continuidad, sin incluir excavación ni relleno. Se realizará con materiales normalizados conforme a UNE 53367 y UNE-EN 61386-24, adecuados para canalizaciones eléctricas subterráneas.|
+~C|TUB-100 BT1|m|Suministro y colocación de Tubo PE 110mm SN8|7.11|250520|0|
+~D|TUB-100 BT1|MO00TC03\1\0.05\PEON\1\0.015\TUBCORR110\1\1\BBC1B000eH\1\1\%MA3\1\0.03\|
+~T|TUB-100 BT1|Ejecución de canalización eléctrica de baja tensión con dos tubos de polietileno corrugado de doble pared Ø110 mm (SN8), a lo largo de la traza proyectada y conforme a las prescripciones de la Dirección de Obra. Incluye la colocación, alineación, acoplamiento y fijación de los tubos en el fondo de la zanja previamente ejecutada, introducción de cuerda guía, colocación de cinta de señalización eléctrica, ensayos de paso, limpieza final y control de pendientes y continuidad, sin incluir excavación ni relleno. Se realizará con materiales normalizados conforme a UNE 53367 y UNE-EN 61386-24, adecuados para canalizaciones eléctricas subterráneas.|
+~C|TUB-110 TL|m|Suministro y colocación de tubo de PVC Ø110mm liso|24.86|021122|0|
+~D|TUB-110 TL|MO00TC03\1\0.28\PEON\1\0.28\TUB 110-R\1\1.05\B06E-12C5e\1\0.041\WRGGW\1\1\%MA3\1\0.03\|
+~T|TUB-110 TL|Canalización subterránea de telecomunicaciones formada por tubo rígido de PVC-U, de 110 mm de diámetro, embebido en un prisma de hormigón en masa HM-20/B/20/X0.|
+~C|TUB-160 BT|m|Suministro y colocación de Tubo PE 160mm SN8|7.93|250520|0|
+~D|TUB-160 BT|MO00TC03\1\0.05\PEON\1\0.015\TUBCORR160\1\1\BBC1B000eH\1\1\%MA3\1\0.03\|
+~T|TUB-160 BT|Ejecución de canalización eléctrica de baja tensión con dos tubos de polietileno corrugado de doble pared Ø160 mm (SN8), a lo largo de la traza proyectada y conforme a las prescripciones de la Dirección de Obra. Incluye la colocación, alineación, acoplamiento y fijación de los tubos en el fondo de la zanja previamente ejecutada, introducción de cuerda guía, colocación de cinta de señalización eléctrica, ensayos de paso, limpieza final y control de pendientes y continuidad, sin incluir excavación ni relleno. Se realizará con materiales normalizados conforme a UNE 53367 y UNE-EN 61386-24, adecuados para canalizaciones eléctricas subterráneas.|
+~C|TUB-200|ml|Suministro y colocación de Tubo PE 200mm|11.48|250520|0|
+~D|TUB-200|MO00TC03\1\0.05\PEON\1\0.015\TUBCORR200\1\1\BBC1B000eH\1\1\%MA3\1\0.03\|
+~T|TUB-200|Ejecución de canalización de media tensión mediante dos tubos de polietileno de doble pared, DN 200 mm, para canalización enterrada, con resistencia a compresión 450 N y resistencia a impacto 40 J, grado de protección IP549 según UNE 20324, con hilo guía incorporado, conformes a UNE-EN 61386-1, UNE-EN 61386-22 y UNE-EN 50086-2-4. Incluye colocación y alineación en zanja previamente ejecutada, acoplamientos/manguitos, hilo guía (si no viniera integrado), cinta de señalización eléctrica, separadores entre tubos, pruebas de paso, limpieza y control de continuidad y pendientes.|
+~C|TUB-63 TL|m|Suministro y colocación de tubo de PVC Ø63mm liso|18.98|021122|0|
+~D|TUB-63 TL|MO00TC03\1\0.224\PEON\1\0.25\TUB 63-R\1\1.05\B06E-12C5e\1\0.033\WRGGW\1\1\%MA3\1\0.03\|
+~T|TUB-63 TL|Canalización subterránea de telecomunicaciones formada por tubo rígido de PVC-U, de 63 mm de diámetro, embebido en un prisma de hormigón en masa HM-20/B/20/X0.|
+~C|TUB200|ml|Tubería diámetro 200mm pvc|18|191125|3|
+~C|TUB200PVCRAC|ml|Tubería PVC corrugada, junta elástica, SN8 DN=200mm|34.91|021122|0|
+~D|TUB200PVCRAC|MO00TC03\1\0.1\PEON\1\0.1\CAMGRRUA6T\1\0.05\TUB200\1\1\ELAUX200\1\0.2\%MA3\1\0.03\|
+~T|TUB200PVCRAC|Suministro y colocación de tubería de PVC  corrugada doble pared teja SN8 , sistema de unión  por embocadura integrada (copa) provista de una junta elástica de doble anclaje, presión nominal de 8 atm, diámetro nominal 200 mm, según UNE-EN 13476  Incluye p.p. de juntas, piezas especiales, codos, tés. Incluye conexión a pozo de registro o tipo clip. incluso taponado de acometidas, bombeo y by pass de caudales existentes.|
+~C|TUB315|ml|Tubería diámetro 315 PVC|40|191125|3|
+~C|TUB315PVCR|ml|Tubería PVC corrugada, junta elástica, SN8 DN=315mm|57.12|021122|0|
+~D|TUB315PVCR|MO00TC03\1\0.1\PEON\1\0.15\CAMGRRUA6T\1\0.05\TUB315\1\1\ELAUX315\1\0.1\%MA3\1\0.03\|
+~T|TUB315PVCR|Suministro y colocación de tubería de PVC corrugada doble pared teja SN8, sistema de unión por embocadura integrada (copa) provista de una junta elástica de doble anclaje, presión nominal de 8 atm, diámetro nominal 315 mm, diámetro interno 290mm. según UNE-EN 13476 Incluye p.p. de juntas, piezas especiales, codos, tés. Incluye cualquier tipo de conexión (clips, etc.).incluso taponado de acometidas, bombeo y by pass de caudales existentes.|
+~C|TUB630|ml|Tubería PVC DN630|181|191125|3|
+~C|TUB630PVCR|ml|Tubería PVC corrugada, junta elástica SN8 DN=630mm|209.55|021122|0|
+~D|TUB630PVCR|MO00TC03\1\0.1\PEON\1\0.1\TUB630\1\1\ELAUX500\1\0.1\%MA3\1\0.03\|
+~T|TUB630PVCR|Suministro y colocación de tubería de PVC  corrugada doble pared color teja SN8 , sistema de unión  por embocadura integrada (copa) provista de una junta elástica de doble anclaje, presión nominal de 8 atm, diámetro nominal 630 mm,diámetro interno590mm. según UNE-EN 13476  Incluye p.p. de juntas, piezas especiales, codos, tés. Incluye cualquier tipo de conexión (clips,etc.)|
+~C|TUB800|ml|Tubería PVC DN800|230|121225|3|
+~C|TUB800PVCR|ml|Tubería PVC corrugada, junta elástica SN8 DN=800mm|260.02|021122|0|
+~D|TUB800PVCR|MO00TC03\1\0.1\PEON\1\0.1\TUB800\1\1\ELAUX500\1\0.1\%MA3\1\0.03\|
+~T|TUB800PVCR|Suministro y colocación de tubería de PVC  corrugada doble pared color teja SN8 , sistema de unión  por embocadura integrada (copa) provista de una junta elástica de doble anclaje, presión nominal de 8 atm, diámetro nominal 800 mm,diámetro interno775mm. según UNE-EN 13476  Incluye p.p. de juntas, piezas especiales, codos, tés. Incluye cualquier tipo de conexión (clips,etc.)|
+~C|TUBCORR110|ml|Tubo de polietileno corrugado 110mm|5.2|080626|3|
+~C|TUBCORR160|ml|Tubo de polietileno corrugado 160mm|6|080626|3|
+~C|TUBCORR200|ml|Tubo de polietileno corrugado 200mm|9.45|080626|3|
+~C|TUBO|ml|Tubo curvable de 50 mm|1.76|261125|3|
+~C|TUBPE16|ml|Tubería AD PE-50 dn=16mm, 6 atm|9.58|021122|0|
+~D|TUBPE16|MO00TC03\1\0.15\PEON\1\0.15\TUBPEAD16\1\1.1\ELMAUXPEAD16\1\1\%MA3\1\0.03\|
+~T|TUBPE16|Suministro e instalación de polietileno de 16 mm con goteros integrados, autorregulados y autolimpiantes, termosoldados en el interior de la pared a una equidistancia de 0,30 metros, para un caudal de 2,4 l/h a una presión de 0,4-0,5 atm. Incluye parte proporcinal de accesorios y piezas especiales (filtros, tes, reductores, ventosas, etc., medida la longitud en funcionamiento.|
+~C|TUBPE16 ARBOL|m|Anillo de riego por goteo para arbolado|10.08|021122|0|
+~D|TUBPE16 ARBOL|MO00TC03\1\0.15\PEON\1\0.15\TUBPEAD16\1\1.1\ELMAUXPEAD16\1\1.5\%MA3\1\0.03\|
+~T|TUBPE16 ARBOL|Suministro y colocación de anillo de riego por goteo para árbol, formado por tubería de polietileno de baja densidad (PEBD) Ø16 mm, dispuesta en forma circular de 1 m de diámetro, con 8 goteros autocompensantes de 2 l/h colocados equidistantes, conectados a la red principal mediante derivación y válvula de control. Incluye accesorios de conexión, fijaciones, pruebas de estanqueidad y riego inicial de comprobación.|
+~C|TUBPEAD16|ml|Tubería PEAD dn 16|1.37|021023|3|
+~C|TUBPEAD25|ml|Tubería PEAD dn 32|1.47|101023|3|
+~C|TUBPEAD256|ml|Tubería AD PE-50 d=32mm 6 atm|9.95|021122|0|
+~D|TUBPEAD256|MO00TC03\1\0.15\PEON\1\0.15\TUBPEAD25\1\1.1\ELMAUXPEAD25\1\1\%MA3\1\0.03\|
+~T|TUBPEAD256|Suminsitro e instalación de tubería de polietileno de alta densidad PE-50 en red de riego, de diámetro exterior 32 mm y presión nominal 6 atm, suministrada en rollos, incluso piezas especiales y elementos de unión, colocada en el interior de zonas verdes, medida la longitud completamente instalada en obra.|
+~C|TUBPVC200|ml|Tubo pvc dn200|37.86|021122|0|
+~D|TUBPVC200|MO00TC03\1\0.05\PEON\1\0.05\TBPVC200\1\1\MAPVC200\1\1\%MA3\1\0.03\|
+~T|TUBPVC200|Suministro e instalación de canalización de tubo de PVC,, de 200 mm de diámetro y 3,9 mm de espesor. Instalación fija en superficie. Incluso accesorios y piezas especiales|
+~C|U04AA001|m³|Gravalla (2-6mm)|20|061125|3|
+~C|UNIP-16MM2-TT|m|Cable unipolar de 16 mm2 verde y amarillo para T.T.|5.78|111125|0|
+~D|UNIP-16MM2-TT|ESGWGWEGV\1\1\MO00TC03\1\0.05\PEON\1\0.05\|
+~T|UNIP-16MM2-TT|Conductor aislado de tierra de alumbrado público formado por cable unipolar H07Z1-K (AS), reacción al fuego clase B2ca-s1a,d1,a1, con conductor multifilar de cobre clase 5 (-K) de 16 mm² de sección, con aislamiento de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1).|
+~C|UNIP-6MM2|m|Cable unipolar de 6mm2. 1000V|3.35|111125|0|
+~D|UNIP-6MM2|AAVAV\1\1\MO00TC03\1\0.05\PEON\1\0.05\|
+~T|UNIP-6MM2|Cable unipolar de Cu flexible de 6mm2 y tensión nominal 0,6/1 kV. Aislamiento de XLPE y cubierta de PVC.Clase dCPR Eca.Baja emisión de halógenos y no propagador de la llama. Diseñado s/UNE 21123-2.|
+~C|VALVCORTE50|ud|Válvula de corte DN32|44.3|021122|0|
+~D|VALVCORTE50|MO00TC03\1\0.25\PEON\1\0.25\VALVCRT50\1\1\MATAUX\1\1\%MA3\1\0.03\|
+~T|VALVCORTE50|Suministro e instalación de válvula de esfera para roscar de 2".Incluye todos los elementos auxiliares necesarios. Totalmente instalado.|
+~C|VALVCRT50|ud|Válvula corte dn50|28.14|051023|3|
+~C|VALVLIM30|ud|Válvula limitadora dn30|88|300126|3|
+~C|WEGWGWE|ud|Pequeño material|2|051125|3|
+~C|WRGGW|ml|Separadores|0.8|080626|3|
+~C|ZAHART|t|Zahorra artificial|13.5|080626|3|
+~C|ZDFDDBB|ml|Pletina de acero corten e=6mm|28.09|300124|0|
+~D|ZDFDDBB|MO00TC03\1\0.33\SEFGWGWERG\1\1.05\B06E-12C5e\1\0.045\|
+~T|ZDFDDBB|Borde metálico de pletinas de acero corten de 150 mm de altura y 6,0 mm de espesor, unidas entre sí mediante elementos metálicos de anclaje soldados a las pletinas, colocado sobre base de hormigón HM-20/B/20/X0, para delimitar espacios y separar materiales de pavimentación.|
+~C|mo059|h|Ayudante|22.46|080626|1|
+~C|montsuperf|m|Montaje de red provisional de agua potable|13.23|300621|0|
+~D|montsuperf|MO00TC03\1\0.2\mo059\1\0.2\BFB3-0994\1\1\BFB3-096T\1\0.35\BFB2-0A83\1\0.1\%MA3\1\0.03\|
+~T|montsuperf|ml. de montaje y desmontaje de red provisional para abastecimiento de agua potable a los abonados afectados por la sustitución de la red de agua potable, incluyendo la instalación de una red de polietileno PE50, instalación de derivaciones PE 32 de aproximadamente 4 metros de longitud preparadas para conexión a acometida existente de abonado, y colocación de válvulas de corte en los extremos de la red.|
+~C|mq01pan010a|h|Pala cargadora sobre neumáticos de 120 kW/1,9 m³.|54.25|290623|2|
+~C|mq02rod010d|h|Bandeja vibrante de guiado manual, de 300 kg, anchura de trabajo|8.65|290623|2|
+~C|mt01are010a|m³|Grava de cantera, de 4 a 20 mm de diámetro.|18|061125|3|
+~C|mt08aaa010a|m³|Agua|1.65|080626|3|
+~C|mt09mcr235|kg|Mortero de juntas para prefabricados de hormigón|2.47|080626|3|
+~C|mt10hmf010rRb|m³|Hormigón HM-30/B/20/X0+XA2, fabricado en central, con cemento SR|115.86|141025|3|
+~C|mt10hmf011ib|m³|Hormigón de limpieza HL-150/B/12, fabricado en central.|77|051125|3|
+~C|mt27pfs100cf|l|Imprimación acrílica, reguladora de la absorción a base de copolímeros acrílicos, color blanco, con un contenido de sustancias o|9.37|080626|3|
+~C|mt27pii020kI|l|Pintura para exterior, a base de polímeros acrílicos en emulsión acuosa, color blanco, acabado mate, textura lisa, impermeabiliz|14.82|080626|3|
+~C|mt28mcm070k1|l|Imprimación bituminosa para soporte|9.28|290623|3|
+~C|mt28mif010e|t|Mortero industrial para revoco y enlucido de uso corriente, de cemento, tipo GP CSIII W1, suministrado en sacos, según UNE-EN 99|52.67|080626|3|
+~C|mt28pcs010a|l|Protector hidrófugo|9.4|080626|3|
+~C|mt35amc945ja|ud|Armario abonado metalico|105|080626|3|
+~C|mt35cgm021bbbab|ud|Interruptor automático magnetotérmico, de 2 módulos, bipolar (2P), con 6 kA de poder de corte, de 10 A de intensidad nominal, cu|14.65|080626|3|
+~C|mt35cgm021bbeah|ud|Interruptor automático magnetotérmico, de 4 módulos, tetrapolar (4P), con 6 kA de poder de corte, de 25 A de intensidad nominal,|82.69|080626|3|
+~C|mt35cgm029ag|ud|Interruptor diferencial instantáneo, 2P/25A/300mA, de 2 módulos, incluso accesorios de montaje. Según UNE-EN 61008-1.|100|080626|3|
+~C|mt35cgm031ag|ud|Interruptor diferencial instantáneo, 4P/25A/300mA, de 4 módulos, incluso accesorios de montaje. Según UNE-EN 61008-1.|1.86|080626|3|
+~C|mt35cgm070a|ud|Contactor de maniobra, de 40 A de intensidad nominal, tetrapolar (4P), de 4 módulos, incluso accesorios de montaje. Según IEC 60|64.24|080626|3|
+~C|mt35cgm080a|ud|Interruptor crepuscular con célula fotoeléctrica, incluso accesorios de montaje|179|080626|3|
+~C|mt35cgm090a|ud|Interruptor horario programable.|150.64|080626|3|
+~C|mt35cgm100l|ud|Caja de superficie con puerta opaca, de 800x250x1000 mm, fabricada en poliéster, con grado de protección IP66, color gris RAL 70|587.4|080626|3|
+~C|mt46phb110b|ud|Junta de caucho EPDM, de deslizamiento y compresión, tipo arpón,|50|080626|3|
+~C|mt46thb110b|kg|Lubricante para unión con junta elástica, en pozos de registro p|3.81|141025|3|
+~C|mt46tpr010q|ud|Tapa circular marco de fund D400|150|101125|3|
+~T|mt46tpr010q|Tapa circular con bloqueo mediante tres pestañas y marco de fundición dúctil de 785 mm de diámetro exterior y 100 mm de altura, paso libre de 600 mm, para pozo, clase D-400 según UNE-EN 124. Tapa revestida con pintura bituminosa y marco provisto de junta de insonorización de polietileno y dispositivo antirrobo.
+
+ 	 	|
+~C|sema.01|1|Semáforo LED rojo, ámbar y verde|306|080626|3|
+~C|±Å-9Eø4w––›-’ãæ‰¶“jĞ000|||0|080626|0|
+~M|01\DEMPAVMEC|1\1\|1629|\acerado\1\511\\\\Pavimento de hormigón\1\1118\\\1\\\\\\|
+~M|01\DEMPAVMAN|1\2\|26|\Inicio y final ámbito de actuación(5%)\1\26\\\1\\\\\\|
+~M|01\DEMAGLOASF|1\3\|2911|\pavimento asfaltico fase 1\1\2911\\\1\\\\\\|
+~M|01\DEMCIMHORM|1\4\|9.75|\farolas\6\1\0.5\0.5\\señales de trafico\8\1\0.5\0.5\\postes\25\1\0.5\0.5\1\\\\\\|
+~M|01\DESMELEMURB|1\5\|45|\contenedores de basura\12\\\\\farolas\5\\\\\postes\25\\\\\seto árboreo\3\\\\1\\\\\\|
+~M|01\DESMSEÑTR|1\6\|9|\señales verticales\9\\\\1\\\\\\|
+~M|01\DEMARQ|1\7\|133|\telefonica\4\\\\\endesa\31\\\\\abastecimiento\37\\\\\alumbrado\6\\\\\arqueta sin indentificar\29\\\\\pozos de registro\26\\\\1\\\\\\|
+~M|01\DEMTUB|1\8\|502|\colectores\1\468\\\\Pozos existentes\34\\\\1\\\\\\|
+~M|01\DSMQSQ|1\9\|6|\farolas\6\\\\1\\\\\\|
+~M|01\DES.01|1\10\|15|\cerramiento con setos árboreos\1\15\\\1\\\\\\|
+~M|01\DES.02|1\11\|15|\cerramiento\1\15\\\1\\\\\\|
+~M|01\DES.03|1\12\|43|\terraza con cubierta\1\43\\\1\\\\\\|
+~M|01\CORTE|1\13\|59|\límites de ámbito\1\59\\\1\\\\\\|
+~M|01\DES.04|1\14\|86.5|\barandilla rampa\1\18.5\\\\barandilla esquina\1\9\\\\malla metálica\1\29\\\\malla sobre muro\1\30\\\1\\\\\\|
+~M|01\DEM.01|1\15\|154.73|\muro de bloque\1\14.2\\3\\muro de ladrillo\1\44.85\\2.5\1\\\\\\|
+~M|01\REU.01|1\16\|11|\\11\\\\1\\\\\\|
+~M|02\EXCCAJACERAS|2\1\|1675.91|\calzada MBC\1\2888\\0.35\\acera\\\\\\Pavinature color Versalles 60x40x8cm\1\1702\\0.35\\gasolinera adoq 40x13x12cm\1\72\\0.4\\suelo estructural\1\31\\0.31\\Pavidraining color cobre\1\31\\1\1\\\\\\|
+~M|02\EXC.MA|2\2\|10|\cruces\1\10\\\1\\\\\\|
+~M|02\DESBRO.01|2\3\|371|\fase 1\1\293\\\\Zonas de relleno\1\78\\\1\\\\\\|
+~M|02\DESBRO.02|2\4\|58.5|\Zonas de relleno\1\78\\0.75\1\\\\\\|
+~M|02\DESMONT|2\5\|184|\desmonte\1\92\\2\1\\\\\\|
+~M|03\PAVZ032ACR|3\1\|1459.6|\calzada MBC\1\2888\\0.35\\Podo tactil\1\62\\\\Pavinature color Versalles 60x40x8cm\1\1702\\0.2\\gasolinera adoq40x13x12cm\1\72\\0.2\\pasillo de drenaje pluvial\1\160\\0.2\1\\\\\\|
+~M|03\SOLHM10|3\2\|1996|\Podo tactil\1\62\\\\Pavinature color Versalles 60x40x8cm\1\1702\\\\gasolinera adoq 40x13x12cm\1\72\\\\pasillo de drenaje pluvial\1\160\\\1\\\\\\|
+~M|03\P00HB0021|3\3\|110|\Accesos\\110\\\1\\\\\\|
+~M|03\BORDEC20|3\4\|955.94|\Bordillo\\955.94\\\1\\\\\\|
+~M|03\DFBNDFNDN|3\5\|22|\acera\1\22\\\1\\\\\\|
+~M|03\DFBNDFNDNRT|3\6\|40|\acera\1\40\\\1\\\\\\|
+~M|03\CAPRODACS16|3\7\|2645.8|\calzada MBC\1\2888\\\\Pasos sobrelevados\-1\242.2\\\1\\\\\\|
+~M|03\CAPBASACB22|3\8\|2888|\calzada MBC\1\2888\\\1\\\\\\|
+~M|03\RIEGIMPC50|3\9\|2888|\calzada MBC\1\2888\\\1\\\\\\|
+~M|03\RIEGADHC60|3\10\|2888|\calzada MBC\1\2888\\\1\\\\\\|
+~M|03\PAV.03|3\11\|72|\gasolinera\1\72\\\1\\\\\\|
+~M|03\PAV.01|3\12\|341|\color Versalles 60x40x8cm (20%)\1\341\\\1\\\\\\|
+~M|03\PAV.02|3\13\|1361|\color Versalles 30x20x8cm\1\1702\\\\color Versalles 60x40x8cm (20%)\-1\341\\\1\\\\\\|
+~M|03\PAVDR.01|3\14\|31|\Pavidraining color cobre\1\31\\\1\\\\\\|
+~M|03\DFDBDB|3\15\|6.2|\Pavidraining color cobre\1\31\\0.2\1\\\\\\|
+~M|03\RSEST|3\16\|68.95|\Pavidraining color cobre\1\31\\1\\relleno en cuneta\1\25.3\\1.5\1\\\\\\|
+~M|03\ZDFDDBB|3\17\|43|\pavimento drenante\1\43\\\1\\\\\\|
+~M|03\RECTAP60X60|3\18\|12|\Pluviales\2\\\\\Saneamiento\2\\\\\Arquetas:\\\\\\telefonica\1\\\\\endesa\5\\\\\arqueta sin indentificar\2\\\\1\\\\\\|
+~M|3.1\CAPBASACB22|3\19\1\|242.43|\Paso sobreelevado Ancho 6\3\6\6\\\Paso sobreelevado Ancho 6.1\2\6\6.1\\\Paso sobreelevado inicial\\61.23\\\1\\\\\\|
+~M|3.1\CAPRODACS16|3\19\2\|242.43|\Paso sobreelevado Ancho 6\3\6\6\\\Paso sobreelevado Ancho 6.1\2\6\6.1\\\Paso sobreelevado inicial\\61.23\\\1\\\\\\|
+~M|3.1\RIEGADHC60|3\19\3\|242.43|\Paso sobreelevado Ancho 6\3\6\6\\\Paso sobreelevado Ancho 6.1\2\6\6.1\\\Paso sobreelevado inicial\\61.23\\\1\\\\\\|
+~M|04\1228.95|4\1\|2185.04|\principal\1\350.8\2\2.4\\secundario\1\95.98\1.1\1.7\\acometidas\1\383\0.7\1.2\1\\\\\\|
+~M|04\RELLZNJTRRSEL|4\2\|781.01|\principal\1\350.8\1.9\0.9\\secundario\1\95.98\1.1\0.7\\acometidas\1\383\0.7\0.4\1\\\\\\|
+~M|04\RELLZNJARN|4\3\|416.08|\principal\1\350.8\1.9\0.4\\secundario\1\95.98\1.1\0.4\\acometidas\1\383\0.7\0.4\1\\\\\\|
+~M|04\TUB315PVCR|4\4\|100|\Secundario\1\100\\\1\\\\\\|
+~M|04\TUB630PVCR|4\5\|59|\principal\1\59\\\1\\\\\\|
+~M|04\TUB800PVCR|4\6\|334|\Ramales\\\\\\principal\1\334\\\1\\\\\\|
+~M|04\TUB200PVCRAC|4\7\|383|\Acometida de drenaje pvc\1\182\\\\Acometida imbornal\1\201\\\1\\\\\\|
+~M|04\POZO.1.7|4\8\|23|\Ramales\\\\\\principal\19\\\\\secundario\4\\\\1\\\\\\|
+~M|04\HBC1B001e|4\9\|730|\Ramales\\\\\\principal\1\393\\\\secundario\1\100\\\\acometidas\1\237\\\1\\\\\\|
+~M|04\IMBHORM7540|4\10\|39|\Ramales\\\\\\principal\1\31\\\\secundario\1\8\\\1\\\\\\|
+~M|04\HORMRELL|4\11\|58.89|\tramos con profundidad menor a 1 m\1\64\1.3\0.15\\principal\1\238\1.3\0.15\1\\\\\\|
+~M|04\ARQREG40|4\12\|32|\acometidas\32\\\\1\\\\\\|
+~M|04\CONXRDEXISA|4\13\|2|\Ramales\\\\\\principal\1\\\\\secundario\1\\\\1\\\\\\|
+~M|05\1228.95|5\1\|1093.32|\principal\1\480\1.1\1.7\\acometidas\1\233\0.7\1.2\1\\\\\\|
+~M|05\RELLZNJTRRSEL|5\2\|551.84|\principal\1\480\1.1\0.7\\acometidas\1\233\0.7\0.4\\Relleno colector existente\\468\0.5\0.5\1\\\\\\|
+~M|05\RELLZNJARN|5\3\|276.44|\principal\1\480\1.1\0.4\\acometidas\1\233\0.7\0.4\1\\\\\\|
+~M|05\TUB315PVCR|5\4\|480|\principal\1\480\\\1\\\\\\|
+~M|05\TUB200PVCRAC|5\5\|233|\acometidas\1\233\\\1\\\\\\|
+~M|05\POZO.1.7|5\6\|22|\principal\22\\\\1\\\\\\|
+~M|05\HBC1B001e|5\7\|794|\colector\1\520\\\\acometidas\1\274\\\1\\\\\\|
+~M|05\CONXRDEXISA|5\8\|1|\principal\1\\\\1\\\\\\|
+~M|05\HORMRELL|5\9\|1.2|\tramos con profundidad menor a 1 m\1\10\0.8\0.15\1\\\\\\|
+~M|05\ARQREG40|5\10\|38|\acometidas\38\\\\1\\\\\\|
+~M|OCAP\1228.95|6\1\1\|435.83|\Alumbrado acera Fase 1\1\915.19\0.5\0.8\\Alumbrado calzada fase 1\1\53.09\0.5\1\\Excavacion Alumbrado acometidas\36\3\0.5\0.8\1\\\\\\|
+~M|OCAP\RELLZNJTRRSEL|6\1\2\|325.54|\Alumbrado acera Fase 1\1\915.19\0.5\0.6\\Alumbrado calzada fase 1\1\53.09\0.5\0.7\\Excavacion Alumbrado acometidas\36\3\0.5\0.6\1\\\\\\|
+~M|OCAP\RELLZNJARN|6\1\3\|102.32|\Alumbrado acera Fase 1\1\915.19\0.5\0.2\\Excavacion Alumbrado acometidas\36\3\0.5\0.2\1\\\\\\|
+~M|OCAP\RELLZNJHRM|6\1\4\|5.31|\Alumbrado calzada fase 1\1\53.09\0.5\0.2\1\\\\\\|
+~M|OCAP\ARQ40x40|6\1\5\|46|\Arquetas alumbrado fase 1\46\\\\1\\\\\\|
+~M|OCAP\CANA.90mm|6\1\6\|1936.56|\Alumbrado acera Fase 1\2\915.19\\\\Alumbrado calzada fase 1\2\53.09\\\1\\\\\\|
+~M|OCAP\HORNACINA|6\1\7\|1|\Alumbrado\1\\\\1\\\\\\|
+~M|OCAP\BAS4M|6\1\8\|36|\cimentación\36\\\\1\\\\\\|
+~M|INSTLALPUB\UNIP-6MM2|6\2\1\|3985.5|\Circuito alumbrado\1\3553.5\\\\Canalizacion Alumbrado acometidas\1\432\\\1\\\\\\|
+~M|INSTLALPUB\UNIP-16MM2-TT|6\2\2\|1297.28|\Canalizacion alumbrado\1\915.19\\\\Canalizacion Alumbrado cruce\1\53.09\\\\Canalizacion Alumbrado acometidas\36\3\\\\Espiras\1\221\\\1\\\\\\|
+~M|INSTLALPUB\TT CON PICA|6\2\3\|14|\Toma a tierra\11\\\\\Toma a tierra Espiras\3\\\\1\\\\\\|
+~M|INSTLALPUB\CAJA CONEX|6\2\4\|36|\Fachadas\36\\\\1\\\\\\|
+~M|INSTLALPUB\ACOM 6MM2|6\2\5\|36|\Fachadas\36\\\\1\\\\\\|
+~M|INSTLALPUB\DERIVAC INDIV|6\2\6\|5|\Derivacion individual\1\5\\\1\\\\\\|
+~M|INSTLALPUB\CPM-MF4|6\2\7\|1|\\1\\\\1\\\\\\|
+~M|INSTLALPUB\CUADMAN|6\2\8\|1|\\1\\\\1\\\\\\|
+~M|LUMICOL\PTOLUZ41W|6\3\1\|27|\Luz 41W Fase 1\27\\\\1\\\\\\|
+~M|LUMICOL\PTOLUZ51WBL|6\3\2\|2|\Con Black Light\2\\\\1\\\\\\|
+~M|LUMICOL\PTOLUZ41W-1|6\3\3\|2|\Luz 41W-1 Fase 1\2\\\\1\\\\\\|
+~M|LUMICOL\PTOLUZ13W|6\3\4\|1|\Luz 13W Fase 1\1\\\\1\\\\\\|
+~M|LUMICOL\PTOLUZ20W|6\3\5\|1|\Luz 20W Fase 1\1\\\\1\\\\\\|
+~M|LUMICOL\PTOLUZ31W|6\3\6\|3|\Luz 13W Fase 1\3\\\\1\\\\\\|
+~M|06.4\06.4.1|6\4\1\|1|\Equipo\1\\\\1\\\\\\|
+~M|06.4\06.4.2|6\4\2\|1|\Servidor\1\\\\1\\\\\\|
+~M|06.4\06.4.3|6\4\3\|36|\Nodos\36\\\\1\\\\\\|
+~M|06.4\06.4.4|6\4\4\|1|\Puesta de servicio\1\\\\1\\\\\\|
+~M|DOCYTRAMAP\TRAMPROY|6\5\1\|1|\\1\\\\1\\\\\\|
+~M|DOCYTRAMAP\INSOCA|6\5\2\|1|\\1\\\\1\\\\\\|
+~M|DOCYTRAMAP\DER.ACOM|6\5\3\|1|\Derecho\1\\\\1\\\\\\|
+~M|OCBT\1228.95|7\1\1\|977.75|\cañada canalización 2 tubos\1\1182\0.5\1.1\\cañada canalización 4 tubos\1\464\0.5\1.1\\acometidas\1\135\0.35\1\\arquetas\21\1\1\1.2\1\\\\\\|
+~M|OCBT\TUB-160 BT|7\1\2\|4220|\cañada canalización 2 tubos\2\1182\\\\cañada canalización 4 tubos\4\464\\\1\\\\\\|
+~M|OCBT\TUB-100 BT|7\1\3\|156|\acometidas\1\156\\\1\\\\\\|
+~M|OCBT\HORMRELL|7\1\4\|182.15|\cañada canalización 2 tubos\130.02\\\\\cañada canalización 4 tubos\32.48\\\\\acometidas 1tubo\17.55\\\\\arquetas\21\1\1\0.1\1\\\\\\|
+~M|OCBT\RELLZNJTRRSEL|7\1\5\|712.4|\cañada canalización 2 tubos\1\1182\0.5\0.8\\cañada canalización 4 tubos\1\464\0.5\0.8\\acometidas 1tubo\1\135\0.5\0.8\1\\\\\\|
+~M|OCBT\SGBGSBSB|7\1\6\|16|\fase 1\16\\\\1\\\\\\|
+~M|OCBT\SGBGSBSB2|7\1\7\|5|\fase 1\5\\\\1\\\\\\|
+~M|OCBT\ARQ40x401|7\1\8\|30|\Arquetas Baja tensión\30\\\\1\\\\\\|
+~M|DOCYTRAMBT\DOC Y TRAM|7\2\1\|1|\\1\\\\1\\\\\\|
+~M|OBCMT\1228.95|8\1\1\|273.75|\cañada fase 1\1\465\0.5\1.1\\arquetas\15\1\1\1.2\1\\\\\\|
+~M|OBCMT\TUB-200|8\1\2\|930|\canalización de 2 tubos\2\465\\\1\\\\\\|
+~M|OBCMT\HORMRELL|8\1\3\|41.85|\cruces en calzada\41.85\\\\1\\\\\\|
+~M|OBCMT\RELLZNJTRRSEL|8\1\4\|186|\cañada fase 1\1\465\0.5\0.8\1\\\\\\|
+~M|OBCMT\SGBGSBSB|8\1\5\|15|\cañada\15\\\\1\\\\\\|
+~M|DOCYTRAMMT\DOC Y TRAM|8\2\1\|1|\\1\\\\1\\\\\\|
+~M|OCMBT\1228.95|9\1\1\|195.13|\canalizacion principal\1\417\0.45\0.65\\canalizacion secundaria\1\191\0.45\0.5\\acometidas\1\44\0.25\0.45\\ARQUETAS\\\\\\M\2\0.3\0.3\0.5\\H\24\1\1.1\0.9\\D\1\1.2\1\1.15\1\\\\\\|
+~M|OCMBT\HORMRELL|9\1\2\|2.33|\cruces cañada\1\31\0.5\0.15\1\\\\\\|
+~M|OCMBT\RELLZNJTRRSEL|9\1\3\|89.58|\cruces cañada\1\31\0.45\0.3\\canalizacion principal\1\417\0.45\0.3\\canalizacion secundaria\1\191\0.45\0.3\\acometidas\1\44\0.25\0.3\1\\\\\\|
+~M|OCMBT\TUB-110 TL|9\1\4\|2146|\canalizacion principal\4\417\\\\canalizacion secundaria\2\191\\\\cruces cañada\\\\\\principal\4\16\\\\secundario\2\16\\\1\\\\\\|
+~M|OCMBT\TRITUB-40TL|9\1\5\|417|\canalizacion principal\1\417\\\1\\\\\\|
+~M|OCMBT\TUB-63 TL|9\1\6\|88|\acometidas\2\44\\\1\\\\\\|
+~M|OCMBT\AR. M TE|9\1\7\|2|\\2\\\\1\\\\\\|
+~M|OCMBT\AR. H TE|9\1\8\|24|\\24\\\\1\\\\\\|
+~M|OCMBT\AR. D TE|9\1\9\|1|\Arqueta tipo D\1\\\\1\\\\\\|
+~M|DOCYTRAMBT\DOC Y TRAM|9\2\1\|1|\\1\\\\1\\\\\\|
+~M|10\PAPEMOR|10\1\|4|\\4\\\\1\\\\\\|
+~M|10\BANPUS02|10\2\|8|\fase3\8\\\\1\\\\\\|
+~M|10\BAN.01|10\3\|3|\\3\\\\1\\\\\\|
+~M|10\BARAN.01|10\4\|18|\Barandilla\\18\\\1\\\\\\|
+~M|11.02\MVL-15|11\1\1\|151|\\1\151\\\1\\\\\\|
+~M|11.02\MVL-10A|11\1\2\|465|\\1\465\\\1\\\\\\|
+~M|11.02\MVFYS|11\1\3\|135|\flechas\1\7\\\\paso peatonal y linea de alto\1\117\\\\triangulo marca vial\1\11\\\1\\\\\\|
+~M|11.01.\SC90|11\2\1\|18|\cañada\18\\\\1\\\\\\|
+~M|11.01.\SCU90|11\2\2\|24|\2xcalle\2\12\\\1\\\\\\|
+~M|11.01.\SCUG|11\2\3\|2|\fase 1\2\\\\1\\\\\\|
+~M|11.01.\CAM.01|11\2\4\|3|\\3\\\\1\\\\\\|
+~M|11.01.\SERV.01|11\2\5\|1|\Servidor\1\\\\1\\\\\\|
+~M|SEM\IUP110|11\2\6\1\|1|\\1\\\\1\\\\\\|
+~M|SEM\ARM.01|11\2\6\2\|1|\Armario\1\\\\1\\\\\\|
+~M|SEM\CANA.90mm|11\2\6\3\|1860|\Canalización Semaforo\4\465\\\1\\\\\\|
+~M|SEM\1228.95|11\2\6\4\|204.19|\Señalizacion acera\1\419.51\0.5\0.8\\Señalizacion calzada\1\45.49\0.8\1\1\\\\\\|
+~M|SEM\RELLZNJTRRSEL|11\2\6\5\|151.32|\Señalizacion calzada\1\45.49\0.8\0.7\\Señalizacion acera\1\419.51\0.5\0.6\1\\\\\\|
+~M|SEM\RELLZNJHRM|11\2\6\6\|7.28|\Señalizacion calzada\1\45.49\0.8\0.2\1\\\\\\|
+~M|SEM\RELLZNJARN|11\2\6\7\|41.95|\Señalizacion acera\1\419.51\0.5\0.2\1\\\\\\|
+~M|SEM\ARQ40x40SEM|11\2\6\8\|26|\Espiras\4\\\\\Semaforizacion fase 1\22\\\\1\\\\\\|
+~M|SEM\SEM.00|11\2\6\9\|2|\Semaforos\2\\\\1\\\\\\|
+~M|SEM\SEM.01|11\2\6\10\|368|\Cable semaforos\1\368\\\1\\\\\\|
+~M|SEM\SEM.02|11\2\6\11\|11|\Linea alimentacion regulador\11\\\\1\\\\\\|
+~M|SEM\SEM.03|11\2\6\12\|2|\Señal semaforo\2\\\\1\\\\\\|
+~M|SEM\ESP.01|11\2\6\13\|4|\Espiras\4\\\\1\\\\\\|
+~M|SEM\ESP.02|11\2\6\14\|772|\Cable\1\772\\\1\\\\\\|
+~M|SEM\ESP.03|11\2\6\15\|1|\Modulo espira\1\\\\1\\\\\\|
+~M|SEM\REG.01|11\2\6\16\|1||
+~M|SEM\REG.02|11\2\6\17\|11|\Linea alimentacion regulador\11\\\\1\\\\\\|
+~M|SEM\SEM.COM|11\2\6\18\|1|\Comunicaion\1\\\\1\\\\\\|
+~M|SEM\SEM-PS|11\2\6\19\|1|\programacion\1\\\\1\\\\\\|
+~M|SEM\UNIP-16MM2-TT|11\2\6\20\|220|\Espiras\1\220\\\1\\\\\\|
+~M|SEM\TT CON PICA|11\2\6\21\|3|\Toma a tierra Espiras\3\\\\1\\\\\\|
+~M|12\DEPLUV|12\1\|24.17|\Desarenador\1\3.06\3.95\2\1\\\\\\|
+~M|12\PAVZ032ACR|12\2\|24.17|\Desarenador\1\3.06\3.95\2\1\\\\\\|
+~M|12\14.00|12\3\|10.63|\Desarenador\1\10.63\\\1\\\\\\|
+~M|12\14.02|12\4\|493|\Desarenador\\493\\\1\\\\\\|
+~M|12\14.03|12\5\|5.17|\Desarenador\1\5.17\\\1\\\\\\|
+~M|12\TAMA60X60|12\6\|2|\desarenador\2\\\\1\\\\\\|
+~M|12\REJINOXAISI|12\7\|3.02|\Mallazo de acero\1\2.01\1.5\\1\\\\\\|
+~M|12\PLETI|12\8\|3.32|\Deflector\1\2.21\1.5\\1\\\\\\|
+~M|12\ENCO|12\9\|44.72|\Muros Frontal\2\4\3.06\\\Muros\2\2\3.06\\\Tapa\1\4\2\\1\\\\\\|
+~M|13\ENFMURBAR|13\1\|27|\Muro barandilla\27\\\\1\\\\\\|
+~M|13\PINMURBAR|13\2\|27|\Muro barandilla\27\\\\1\\\\\\|
+~M|MURBLOHO\13.01|13\3\1\|48.03|\Tramo 1\\10.18\\\\Tramo 2\\7.12\\\\Tramo 3\\29.95\\\\Tramo 4\\0.78\\\1\\\\\\|
+~M|MURBLOHO\13.02|13\3\2\|48.03|\Tramo 1\\10.18\\\\Tramo 2\\7.12\\\\Tramo 3\\29.95\\\\Tramo 4\\0.78\\\1\\\\\\|
+~M|MURBLOHO\13.03|13\3\3\|48.03|\Tramo 1\\10.18\\\\Tramo 2\\7.12\\\\Tramo 3\\29.95\\\\Tramo 4\\0.78\\\1\\\\\\|
+~M|MURBLOHO\13.04|13\3\4\|120.08|\cerramiento muro ho.\\48.03\\2.5\1\\\\\\|
+~M|MURBLOHO\13.05|13\3\5\|120.08|\cerramiento muro ho.\\48.03\\2.5\1\\\\\\|
+~M|MURBLOHO\13.00|13\3\6\|32.42|\Muro bloq\\48.03\0.75\0.9\1\\\\\\|
+~M|ESPVEG\ARB1|14\1\1\|13|\\13\\\\1\\\\\\|
+~M|REDRIE\TUBPEAD256|14\2\1\|394|\\1\394\\\1\\\\\\|
+~M|REDRIE\TUBPE16|14\2\2\|10|\conexión con aros\\10\\\1\\\\\\|
+~M|REDRIE\TUB-100 BT1|14\2\3\|394|\Tub 32 mm\1\394\\\1\\\\\\|
+~M|REDRIE\TUB200PVCRAC|14\2\4\|6|\fase 3\\6\\\1\\\\\\|
+~M|REDRIE\HORMRELL|14\2\5\|0.45|\cruce\1\10\0.3\0.15\1\\\\\\|
+~M|REDRIE\VALVCORTE50|14\2\6\|3|\Red\3\\\\1\\\\\\|
+~M|REDRIE\TUBPE16 ARBOL|14\2\7\|13|\\13\\\\1\\\\\\|
+~M|REDRIE\ARQREG60|14\2\8\|1|\Programador\1\\\\1\\\\\\|
+~M|REDRIE\ARQREG40|14\2\9\|1|\Red riego\1\\\\1\\\\\\|
+~M|REDRIE\PRGRRIEG2|14\2\10\|1|\Inicio de red\1\\\\1\\\\\\|
+~M|REDRIE\FILT.DN30|14\2\11\|1|\Red riego\1\\\\1\\\\\\|
+~M|REDRIE\LIMP30|14\2\12\|1|\Red riego\1\\\\1\\\\\\|
+~M|ELEJARD\TIERVG|14\3\1\|11.38|\Árbol\10\1\1\1\\palmera reubicadas\11\0.5\0.5\0.5\1\\\\\\|
+~M|ELEJARD\ZDFDDBB|14\3\2\|52|\alcorque\13\4\\\1\\\\\\|
+~M|ELEJARD\BARANTRZ|14\3\3\|52|\árboles\13\4\\\1\\\\\\|
+~M|ELEJARD\GEEOTX250|14\3\4\|44|\Pavimento Draining\\31\\\\Alcorques\\13\\\1\\\\\\|
+~M|15.1\montsuperf|15\1\1\|100|\ámbito\1\100\\\1\\\\\\|
+~M|15.1\PFB3-DVXLt|15\1\2\|100|\Tuberias 100\1\100\\\1\\\\\\|
+~M|15.1\1228.95|15\1\3\|60|\Tuberias 100mm\1\100\0.6\1\1\\\\\\|
+~M|15.1\RELLZNJTRRSEL|15\1\4\|63|\excavación\1\100\0.6\1\\tuberia\1\100\0.03\\1\\\\\\|
+~M|15.1\RELLZNJARN|15\1\5\|12|\arena\1\100\0.6\0.2\1\\\\\\|
+~M|15.2\1228.95|15\2\1\|62.2|\cañada canalización 2 tubos\1\100\0.5\1.1\\arquetas\6\1\1\1.2\1\\\\\\|
+~M|15.2\TUB-100 BT|15\2\2\|100|\acometidas\1\100\\\1\\\\\\|
+~M|15.2\HORMRELL|15\2\3\|11.6|\cañada canalización 2 tubos\11\\\\\arquetas\6\1\1\0.1\1\\\\\\|
+~M|15.2\RELLZNJTRRSEL|15\2\4\|40|\cañada canalización 4 tubos\1\100\0.5\0.8\1\\\\\\|
+~M|15.2\SGBGSBSB|15\2\5\|4|\Red Provicional\4\\\\1\\\\\\|
+~M|15.2\SGBGSBSB2|15\2\6\|2|\Red Provisional\2\\\\1\\\\\\|
+~M|15.3\EXCCAT|15\3\1\|10|\Inicio y final ámbito de actuación(5%)\10\\\\1\\\\\\|
+~M|16\GRCDPRV|16\1\|1|\\1\\\\1\\\\\\|
+~M|GRCDPRV\GWERGBB|16\1\1\|1|\Cañada de los Cardos\1\\\\1\\\\\\|
+~M|17\ESTSS|17\1\|1||
+~M|ESTSS\RHEHER|17\1\1\|1|\fase3\1\\\\1\\\\\\|

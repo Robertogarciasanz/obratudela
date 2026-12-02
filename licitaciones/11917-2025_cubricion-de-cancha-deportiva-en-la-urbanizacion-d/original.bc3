@@ -1,0 +1,358 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%0.01|%|Medios auxiliares|1|280814|0|
+~C|%0.02|%|Herramientas y pequeño material|2|230419|0|
+~C|%0.03|%|Costes indirectos|3|071014|0|
+~C|%03.02|%|Herramientas y pequeño material|3|200802|0|
+~C|%0300|%|Medios auxiliares|3|060180|0|
+~C|%CI 0.03|%|Costes indirectos..(s/total)|3|050312|0|
+~C|A02.0010|m³|Hormigón de limpieza HL-150/B/20|105.96|180605|3|
+~D|A02.0010|OF2.02\1\0.35\OF3.02\1\0.35\M01.0015\1\0.23\M02.1262\1\1.32\M006\1\0.2\MAQ.0102\1\0.35\%0.01\1\0.01\|
+~C|A03AH250|m³|Hormigón para armar HA-25/B/20/IIIa+Qa|177.23|300614|3|
+~D|A03AH250|OF2.02\1\1.05\OF3.02\1\1.05\M01.0015\1\0.38\M02.1262\1\1.32\E01E0010\1\0.2\QAD0010\1\0.22\QAH0025\1\0.38\%0.01\1\0.01\|
+~C|A04A0010|kg|Acero corrugado B 500 S, elaborado.|2.15|300614|3|
+~D|A04A0010|OF2.02\1\0.008\E01AA0010\1\1.05\E09A0010\1\0.02\%0.01\1\0.01\|
+~C|A04A130|m³|Hormigón en masa fck=20 N/mm² transportado|130.52|300614|3|
+~D|A04A130|OF3.02\1\0.68\M01.0015\1\0.274\M01.2055\1\0.64\M01.2011\1\1.28\M01.1000\1\0.2\QAD0010\1\0.5\%0.01\1\0.01\|
+~C|A05A0020|m²|Encofrado y desencofrado de zapatas.|22.91|300614|3|
+~D|A05A0020|OF2.02\1\0.601\OF3.02\1\0.601\E01IB0010\1\0.003\E01IA0110\1\0.001\E01MA0020\1\0.02\%0.01\1\0.01\|
+~C|A05AA0020|m²|Encofrado y desencofrado de zapatas.|24.41|300614|3|
+~D|A05AA0020|OF4.01\1\0.665\OF3.02\1\0.665\E01IB0010\1\0.003\E01IA0110\1\0.001\E01MA0020\1\0.02\|
+~C|CAP 01#||TRABAJOS PREVIOS Y DEMOLICIONES|2095.8|060180|0|
+~D|CAP 01#|SC 01.01\1\1\SC 01.02\1\1\|
+~C|CAP 02#||MOVIMIENTO DE TIERRAS|3839.81|280814|0|
+~D|CAP 02#|D02.0015\1\185.31\D02DM222\1\18.54\|
+~C|CAP 03#||CIMENTACION Y ESTRUCTURAS|159610.61|060180|0|
+~D|CAP 03#|SC 03.01\1\1\SC 03.02\1\1\|
+~C|CAP 04#||DRENAJE E ILUMINACIÓN|14762.97|180605|0|
+~D|CAP 04#|SC 04.01\1\1\SC 04.02\1\1\|
+~C|CAP 05#||INSTALACION FOTOVOLTAICA|96030.63|140625|0|
+~D|CAP 05#|D22ES041\1\1\|
+~C|CAP 06#||REPOSICIONES|44818.47|180605|0|
+~D|CAP 06#|SC 05.01\1\1\SC 05.02\1\1\|
+~C|CAP 07#||ENSAYOS Y CONTROL DE CALIDAD|212.22|280814|0|
+~D|CAP 07#|D60.2115\1\2\|
+~C|CAP 08#||SEGURIDAD Y SALUD|2257.13|010101|0|
+~D|CAP 08#|S1\1\1\S2\1\1\S3\1\1\|
+~C|CAP 09#||GESTION DE RESIDUOS|3975.59|071014|0|
+~D|CAP 09#|D02E0020\1\250.17\D02E0042\1\68.39\R.S.Petreos\1\68.67\|
+~C|CUB CANTINA##||Cubrición de la cancha de deporte en la Urbanización Benahoare|327603.23|060180|0|
+~D|CUB CANTINA##|CAP 01\1\1\CAP 02\1\1\CAP 03\1\1\CAP 04\1\1\CAP 05\1\1\CAP 06\1\1\CAP 07\1\1\CAP 08\1\1\CAP 09\1\1\|
+~C|D01E0021|ml|Corte pavimento asfaltico u hormigon con máquina cortadora|3.45|060180|0|
+~D|D01E0021|OF3.02\1\0.11\QBC0011\1\0.15\%0300\1\0.03\%CI 0.03\1\0.03\|
+~C|D01E0110|m³|Demolición de elementos macizos de hormigón en masa o ciclópeo|27.18|050312|0|
+~D|D01E0110|OF3.02\1\0.42\Q02.1261\1\0.42\QAB0030\1\0.4\%CI 0.03\1\0.03\|
+~C|D01EI011|ud|Desmontaje parcial pavimento de juego|202.02|071014|0|
+~D|D01EI011|OF2.02\1\3.6\OF3.02\1\7.55\%0.02\1\0.02\%0.03\1\0.03\|
+~C|D01FF118|ud|Desmontaje cerramiento de malla perimetral|147.85|071014|0|
+~D|D01FF118|OF3.02\1\2.55\QAC.0022\1\2\%0.02\1\0.02\%0.03\1\0.03\|
+~C|D02.0015|m³|Excavación en zanja, pozos o cimientos|16.6|071014|0|
+~D|D02.0015|OF3.02\1\0.03\Q02.1111\1\0.14\QAB0030\1\0.25\%0.03\1\0.03\|
+~C|D02.3055|m²|Demolición de pavimento de solera de hormigón|6.74|200802|0|
+~D|D02.3055|OF3.02\1\0.025\Q02.1115\1\0.025\Q02.1101\1\0.06\QAB0030\1\0.06\%03.02\1\0.03\|
+~C|D02DM222|m³|Excavación manual en zanjas|41.19|280814|0|
+~D|D02DM222|OF3.02\1\1.75\QAB0030\1\0.25\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D02E0020|Tn|Carga mecánica, transporte tierras vertedero, camión.|7.14|071014|0|
+~D|D02E0020|QAB0030\1\0.05\Q02.1111\1\0.062\Q05.3330\1\1\%0.03\1\0.03\|
+~C|D02E0042|Tn|Carga mec. c/transporte restos hormigon|21.44|071014|0|
+~D|D02E0042|QAB0030\1\0.06\M10.2220\1\1\%0.03\1\0.03\|
+~C|D06LE066|ud|Adecuación de cuadro general y acometidas a subcuadros|566.5|071014|0|
+~D|D06LE066|E06LE066\1\1\%0.03\1\0.03\|
+~C|D08.1110|ml|Bajante de evacuación de pluviales CPVC 80 mm|33.92|160713|0|
+~D|D08.1110|OF2.02\1\0.45\OF3.02\1\0.45\E28EBB0010\1\1\Q02.1160\1\0.12\%0.03\1\0.03\|
+~C|D08.2110|ml|Canalización enterrada pluviales PVC-U SN-8 DN-160|33.33|071014|0|
+~D|D08.2110|OF2.02\1\0.12\OF3.02\1\0.12\M01.2055\1\0.14\E28EC0160\1\1.05\%0.03\1\0.03\|
+~C|D08AR040|ud|Arqueta registro pluviales 40x40x50 cm|117.12|180605|0|
+~D|D08AR040|OF2.02\1\1.22\OF3.02\1\1.22\A02.0010\1\0.12\E28BAA0050\1\1\Q02.1261\1\0.08\%0.03\1\0.03\|
+~C|D12DR214|ml|Canalón rectangular recogida pluviales D=1200mm|59.13|280814|0|
+~D|D12DR214|OF2.02\1\0.89\OF3.02\1\0.89\E22PT133\1\1.05\E22DR110\1\0.22\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D16ES116|ud|Caseta de instalaciones|3968|221025|0|
+~D|D16ES116|E16ES116\1\1\|
+~C|D18.1055|kg|Acero en redondos B 500S elaborado en estructuras|2.4|300614|0|
+~D|D18.1055|OF2.02\1\0.005\OF3.02\1\0.005\A04A0010\1\1\%0.03\1\0.03\|
+~C|D18.1188|m²|Hormigón de limpieza y nivelación|17.88|180605|0|
+~D|D18.1188|OF2.02\1\0.13\OF3.02\1\0.11\A02.0010\1\0.1\QAC.0022\1\0.05\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D18.2022|m²|Encofrado y desencofrado de zapatas de cimentación|37.55|300614|0|
+~D|D18.2022|OF2.02\1\0.255\OF3.02\1\0.248\QAC.0022\1\0.092\A05A0020\1\1\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D18.2336|m²|Cubierta simple chapa acero grecada galvanizada e=1 mm|30.36|060180|0|
+~D|D18.2336|OF2.02\1\0.11\OF3.02\1\0.11\E08AE001\1\1.2\QAC.0022\1\0.092\%0300\1\0.03\%0.03\1\0.03\|
+~C|D18.3012|m³|Hormigón para armar en zapatas de cimentación HA-25/B/20/IIIa+Qa|229.46|300614|0|
+~D|D18.3012|OF2.02\1\0.6\OF3.02\1\0.6\A03AH250\1\1.05\QBA0010\1\0.02\QAC.0022\1\0.28\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D18.7042|ud|Placa de anclaje circular acero ø 440-240 mm e=30 mm acero S275|300.44|071014|0|
+~D|D18.7042|OF2.02\1\0.66\OF3.02\1\0.66\MIE088\1\1\%0.02\1\0.02\%0.03\1\0.03\|
+~C|D18.8022|kg|Acero laminado en caliente S 275 JR en estructuras|3.85|071014|0|
+~D|D18.8022|OF2.02\1\0.028\OF3.02\1\0.028\E30TE505\1\1.02\E32.2117\1\0.042\E32.2008\1\0.004\QAC.0022\1\0.004\%0.02\1\0.02\%0.03\1\0.03\|
+~C|D21.0018|ud|Pintado de líneas de juego cancha multideporte|718.08|071014|0|
+~D|D21.0018|OF2.02\1\14\OF3.02\1\14\MIE015\1\10\MIE016\1\20\%0.03\1\0.03\|
+~C|D21.0022|m²|Tratamiento acabado superficial con resinas|26.75|071014|0|
+~D|D21.0022|OF2.02\1\0.48\OF3.02\1\0.48\MIE010\1\1.16\MIE011\1\0.62\%0.02\1\0.02\%0.03\1\0.03\|
+~C|D22.0157|m³|Hormigón en rellenos y soleras e=variable HM-20/B/20/I|203.41|300614|0|
+~D|D22.0157|OF2.02\1\0.6\OF3.02\1\0.6\A04A130\1\1.05\E01E0010\1\0.04\A05AA0020\1\1.35\QAA0021\1\0.11\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D22.RE118|ud|Reposición de servicios afectados|680.13|221025|0|
+~D|D22.RE118|E04.0060\1\1\|
+~C|D22ES041|ud|Instalacion fotovoltaica sobre cubierta|96030.63|140625|0|
+~D|D22ES041|E22ES041\1\1\|
+~C|D23EC020|m³|Hormigón en masa en rellenos de cimentacion|125.92|180605|0|
+~D|D23EC020|OF2.02\1\0.22\OF3.02\1\0.22\A02.0010\1\1.05\QBF0010\1\0.28\%0.03\1\0.03\|
+~C|D29.3455|m²|Solera fratasada de hormigón e=12 cm HM-20/P/20/X0|40.14|300614|0|
+~D|D29.3455|OF2.02\1\0.5\OF3.02\1\0.5\A04A130\1\0.14\QBF0010\1\0.28\%0.03\1\0.03\|
+~C|D30MA022|m²|Repercusión uso diario andamio tubular de marco|1.28|071014|0|
+~D|D30MA022|OF2.02\1\0.02\OF3.02\1\0.02\E31CAA0010\1\1\%0.03\1\0.03\|
+~C|D30SSP06.2|us|sistema de sujeción operario en altura|845.79|280814|0|
+~D|D30SSP06.2|OF2.02\1\8\OF3.02\1\8\E02.0016\1\30\E02SE511\1\4\E02SE400\1\3\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D31.0016|ud|Par de guantes latex anticorte|4.04|260124|0|
+~C|D31.1010|ud|Gafa antipolvo, de acetato, con ventilación indirecta|2.79|240504|0|
+~C|D31.1035|ml|Linea de anclaje horizontal protección operarios|10.03|280814|0|
+~D|D31.1035|OF2.02\1\0.11\OF3.02\1\0.11\E31.2112\1\1.05\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D31.1180|ud|Casco de seguridad|3.36|211009|0|
+~C|D31.1250|ud|Tapones protectores auditivos con cordón|3.3|150317|0|
+~C|D31.1500|ud|Bota lona y serraje, con puntera y plantilla metálica|18.41|260124|0|
+~C|D31.1741|ud|Chaleco reflectante|7.25|240706|0|
+~C|D31.2236|ud|Equipo de arnés simple de seguridad anticaídas.|98.83|280814|0|
+~D|D31.2236|mt50epd020b\1\1\%0.01\1\0.01\%0.03\1\0.03\|
+~C|D31.31010|ud|Cono balizamiento reflectante d=70|6.9|150317|0|
+~C|D31.Q033|ud|Equipo prot trabajos en altura|0|280814|0|
+~D|D31.Q033|%0.01\1\0.01\%0.03\1\0.03\|
+~C|D44LM005|ud|Certificado final/boletín de instalación|1000|231223|0|
+~D|D44LM005|E44LM005\1\1\|
+~C|D44LM025|ud|Columna troncocónica galvanizada H=7-8 m p/ 4 proyectores|787.97|080512|0|
+~D|D44LM025|OF2.02\1\2.22\OF3.02\1\2.22\MIE054\1\1\MIE055\1\1\MIE057\1\1\MIE058\1\1\MIE059\1\1\QAC0030\1\2.5\%0.02\1\0.02\%0.03\1\0.03\|
+~C|D44LM400|ud|Foco Proyector LED 150 W 20600 lm IP 65|614.46|071014|0|
+~D|D44LM400|OF2.02\1\0.48\OF3.02\1\0.48\E44LM206\1\1\%0.02\1\0.02\%0.03\1\0.03\|
+~C|D60.2115|ud|Ensayo de control de soldaduras|106.11|280814|0|
+~D|D60.2115|D60.6118\1\1\%0.01\1\0.01\%0.02\1\0.02\|
+~C|D60.6118|ud|Ensayo liq penetreantes|103|210421|3|
+~C|E01.0005|m3.|Excavación manual de tierras|33.22|171003|3|
+~C|E01.0030|m3.|Hormigón en masa HM-20|36.25|171003|3|
+~C|E01.2000|Ud.|lampara autonoma|30|261107|3|
+~C|E01.2010|kg|Clavos 2"|0.67|010101|3|
+~C|E01.2012|Ud.|Soporte pie derecho metálico|14.04|270105|3|
+~C|E01AA0010|kg|Acero corrugado B 500 S varios diámetros|1.88|220524|3|
+~C|E01E0010|m³|Agua|1.13|300614|3|
+~C|E01IA0110|m³|Madera pino insigne|502.11|190421|3|
+~C|E01IB0010|m³|Madera pino gallego en tablas|445.36|190421|3|
+~C|E01MA0020|kg|Clavos 2"|0.76|300614|3|
+~C|E02.0016|ml|cable acero inox. 10 mm|4.42|200424|3|
+~C|E02SE400|ud|regulador energía X-50|70.14|040324|3|
+~C|E02SE511|ud|Anclajes, tacos y tornillería M-12|48.22|040324|3|
+~C|E04.0060|ud|sin descomposición|680.13|221025|0|
+~C|E05.02|ml|Malla Polietileno Color Naranja|0.6|150317|3|
+~C|E06LE066|ud|sin descomposición|550|100524|0|
+~C|E08AE001|m²|Chapa grecada galvanizada doble lacado e=1.0mm|16.94|060824|3|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|0.78|300614|3|
+~C|E16ES116|us|sin descomposición|3968|221025|0|
+~C|E22DR110|ml|Bajante de PVC para exteriores ø110mm|22.06|130821|3|
+~C|E22ES041|ud|sin descomposición|96030.63|140625|0|
+~C|E22PT133|ml|Canal metalico rectangular pluviales D=1200|20.15|220524|3|
+~C|E28BAA0050|ud|registro peatonal 30x30 cm FD clase B-125|58.01|300317|3|
+~C|E28EBB0010|m|Tub. PVC-U saneam. D 110 mm unión encol. SN-4, TERRAIN|12.91|200522|3|
+~C|E28EC0160|ml|Tubería saneam. PEAD SN8 D 160 mm, Condusan|22.58|060824|3|
+~C|E30TE505|kg|Acero estructural perfil laminado CHS, SHS, RHS,..|1.62|221025|3|
+~C|E31.2112|ml|cable de acero 10 mm|5.55|100720|3|
+~C|E31CAA0010|m²|Alquiler diario andamio tubular de marco|0.55|190922|3|
+~C|E32.2008|L|Imprimación sintética|10.95|271022|3|
+~C|E32.2117|L|Oxipro Forja-Jotun corrosión|19.56|271022|3|
+~C|E44LM005||sin descomposición|1000|231223|0|
+~C|E44LM206|ud|Proyector LED 400 W 40.000 Lm IP65|568.24|231223|3|
+~C|M006|m³|Agua|1.1|180605|3|
+~C|M01.0008|kg|Acero corrugado B 400 S varios diámetros|0.81|100415|3|
+~C|M01.0015|t|Cemento puzolánico, CEM IV/B (P) 42,5 N, ensacado.|208|220524|3|
+~C|M01.1000|m³|Agua|1.13|300614|3|
+~C|M01.2011|t|Arido machaqueo 4-20 mm|9.48|300614|3|
+~C|M01.2055|m³|Arena seca|32.11|071223|3|
+~C|M02.1262|m³|Arido machaqueo para hormigones transp.<10km|23.26|190421|3|
+~C|M10.2220|ud|Canon de planta por Tn de recogida|18.5|060824|3|
+~C|MAQ.0102|h|Autohormigonera 3,5 m3 c/conductor|40.05|180308|2|
+~C|MIE010|kg|Imprimacion Mapecoat Tns RP base color blanco|4.42|110524|3|
+~C|MIE011|kg|Resina acrilica con cuarzo Mapecoat Tns color|5.98|110524|3|
+~C|MIE015|kg|Pintura acrílica al agua 1,3 g/cm3|14.74|240419|3|
+~C|MIE016|u|Rollo de cinta adhesiva.|3.24|240419|3|
+~C|MIE054|ud|Columna de acero galvannizado AM-10 de 7-8 m de altura|365|100524|3|
+~C|MIE055|ud|Juego de pernos para anclaje de cimentación|36|240419|3|
+~C|MIE057|u|Cruceta de acero galvanizado 1m soporte proyectores|93|240419|3|
+~C|MIE058|u|Caja Claved 1469 Derivación y protección 2 fusibles|26.22|100524|3|
+~C|MIE059|u|Pica TT C/ accesorios conexión de 1.5m y cable AV 1x16 mm2|32|100524|3|
+~C|MIE088|ud|Placa anclaje 440x240x30 mm+anclajes 6xø20x1000 mm|263.11|221025|3|
+~C|OF2.02|h|Oficial de 1ª por oficios|17.53|220524|1|
+~C|OF3.02|h|Peón ordinario|17.11|220524|1|
+~C|OF4.01|h|Oficial primera|16.8|230823|1|
+~C|Q02.1101|h|Pala cargadora|40.12|061223|2|
+~C|Q02.1111|h|Retroexcavadora con cazo|42.6|081223|2|
+~C|Q02.1115|h|Retroexcavadora 2 m3 con martillo.|55|160920|2|
+~C|Q02.1160|h|cilindro apisonador vibrante|36.88|160713|2|
+~C|Q02.1261|h|Compresor de 6 m3|8.96|151221|2|
+~C|Q05.3330|Tn|Acopio en vertedero acondicionado|2.36|210421|0|
+~C|QAA0021|h|Retro-pala excavadora media|42.55|011222|2|
+~C|QAB0030|h|Camión volquete 2 ejes > 15 t|38.6|190421|2|
+~C|QAC.0022|h|Camión grúa de 40 Tn|48.55|100524|2|
+~C|QAC0030|h|Camión grúa 32 t, pluma 34 m|48.36|080512|2|
+~C|QAD0010|h|Central de hormigonado|55.4|190421|2|
+~C|QAH0025|h|Camión transporte hormigón|44.55|220524|2|
+~C|QBA0010|h|Vibrador eléctrico|4.86|300614|2|
+~C|QBC0011|h|Máquina cortajuntas|9.12|190421|2|
+~C|QBF0010|h|Maquina fratasadora|12.02|081223|2|
+~C|R.S.LM0010|Tn|Residuos Sólidos Pétreos|10.22|060824|3|
+~C|R.S.Petreos|Tn|Residuos Solidos no peligrosos (17.04.05)|10.53|071014|0|
+~D|R.S.Petreos|R.S.LM0010\1\1\%0.03\1\0.03\|
+~C|S1#||PROTECCIONES INDIVIDUALES|509.29|240504|0|
+~D|S1#|D31.1180\1\5\D31.1741\1\5\D31.1010\1\4\D31.1250\1\4\D31.0016\1\10\D31.1500\1\5\D31.2236\1\1\D31.1035\1\20\D31.Q033\1\2\|
+~C|S2#||PROTECCIONES COLECTIVAS|1613.79|280814|0|
+~D|S2#|D30MA022\1\600\D30SSP06.2\1\1\|
+~C|S3#||SEÑALIZACIÓN Y BALIZAMIENTO|134.05|010101|0|
+~D|S3#|D31.31010\1\12\SSD03_06\1\0.4\SSD03_09\1\0.4\SSD05_02\1\15\|
+~C|SC 01.01#||TRABAJOS PREVIOS|808.72|060180|0|
+~D|SC 01.01#|D01EI011\1\1\D01E0021\1\133\D01FF118\1\1\|
+~C|SC 01.02#||DEMOLICIONES|1287.08|200802|0|
+~D|SC 01.02#|D01E0110\1\30.67\D02.3055\1\67.28\|
+~C|SC 03.01#||CIMENTACION|29109.38|180605|0|
+~D|SC 03.01#|D18.1188\1\59.28\D18.3012\1\59.28\D18.1055\1\2827.66\D18.2022\1\108\D18.7042\1\12\D22.0157\1\0\|
+~C|SC 03.02#||ESTRUCTURA|130501.23|060180|0|
+~D|SC 03.02#|D18.8022\1\27586.76\D18.2336\1\669.44\D16ES116\1\1\|
+~C|SC 04.01#||DRENAJE|5128.91|180605|0|
+~D|SC 04.01#|D12DR214\1\66\D08.2110\1\14.5\D08.1110\1\15\D08AR040\1\2\|
+~C|SC 04.02#||ILUMINACIÓN|9634.06|080512|0|
+~D|SC 04.02#|D06LE066\1\1\D44LM025\1\4\D44LM400\1\8\D44LM005\1\1\|
+~C|SC 05.01#||PAVIMENTOS|31451.9|300614|0|
+~D|SC 05.01#|D29.3455\1\67.28\D21.0022\1\1047.97\D21.0018\1\1\|
+~C|SC 05.02#||VARIOS|13366.57|180605|0|
+~D|SC 05.02#|D23EC020\1\100.75\D22.RE118\1\1\|
+~C|SSD03_06|ud|Señal "equipo de primeros auxilios"|46.41|261107|0|
+~D|SSD03_06|OF3.02\1\0.88\E01.2000\1\1\%0.03\1\0.03\|
+~C|SSD03_09|ud|Señal metálica triangular "peligro obras"|18.73|010101|0|
+~D|SSD03_09|OF3.02\1\0\E01.2010\1\1\E01.2012\1\1\E01.0005\1\0.05\E01.0030\1\0.05\%0.03\1\0.03\|
+~C|SSD05_02|ml|Malla Polietileno Color Naranja|1.68|100415|0|
+~D|SSD05_02|OF3.02\1\0.01\E05.02\1\1\M01.0008\1\1.12\|
+~C|mt50epd020b|Ud|Equipo de arnés de seguridad anticaídas con un elemento de amarr|95|210421|3|
+~T|%0.01|Medios auxiliares|
+~T|%03.02|Ud. Seguridad y Salud en obra, según Anejo Estudio Básico de Seguridad y Salud.
+|
+~T|A02.0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~T|A04A0010|Acero corrugado B 500 S, elaborado y colocado, con parte proporcional de despuntes.|
+~T|A05A0020|Encofrado y desencofrado de zapatas. (8 puestas).|
+~T|A05AA0020|Encofrado y desencofrado de zapatas. (8 puestas).|
+~T|D01E0021|Corte longitudinal de pavimento asfáltico o de hormigón con máquina cortadora de disco en zanjas sobre terreno o pavimento (doble línea), incluso marcaje previo y alineación y medios auxiliares.|
+~T|D01E0110|Demolición de elementos macizos de hormigón en masa o ciclópeo, por medios manuales y martillo rompedor, incluso corte previo, demolición superficial, excavación precisa y acodado de la excavación, con acopio de escombros junto al lugar de carga.|
+~T|D01EI011|Arranque y retirada de pavimento de juego formado por cesped artificial en ambos laterales de la cancha (a=3m), por medios manuales, incluso cortes necesarios, con p.p. de retirada de arena de lastre y caucho|
+~T|D01FF118|P.A. Desmontaje de cerramiento de malla existente, de cualquier altura y naturaleza, por medios manuales, incluso p.p. herrajes y soportes, con p.p. de aprovechamiento, acopio en obra hasta su posterior instalación (incluida).|
+~T|D02.0015|Excavación en zanja, pozos o cimientos en todo tipo de terreno, incluso seleccion del material para reutilización, carga del sobrante sobre camion, sin transporte, refino y compactación del fondo de la excavación.|
+~T|D02.3055|Demolición y levantado de pavimento de hormigón en masa o pavimento hidraulico de loseta, con medios mecánicos y ayuda manual, hasta una profundidad de 20 cm, incluso carga de escombros sobre camión, sin transporte.|
+~T|D02DM222|Excavación manual en terreno compacto, hasta una profundidad de 2,00 m, con extracción de tierras y carga sobre camión o contenedor, sin transporte, en terrenos de dificil acceso, incluso acodado y nivelado de la excavación.|
+~T|D02E0020|Carga mecánica y transporte de residuo con codificacion 17.05.04  a vertedero, con camión de 18 Tn, con un recorrido máximo de 10 Km.|
+~T|D02E0042|Carga mecánica y transporte de sustancias procedentes de ejecución de hormigón de recubrimientos con codificación LER 17.01.01 (Hormigón), transporte a vertedero autorizado.|
+~T|D06LE066|P.A. Adecuación eléctrica del cuadro general y acometidas a subcuadros, mediante la reposición de elementos del mismo con adecuación de Potencias y adaptación a normativa actual, mejora de las condiciones del cableado entre cuadro general y subcuadros, todo s/ITC-BT-09|
+~T|D08.1110|Bajante exterior de tubería termoplástica de CPVC, DN-80 mm, e=3,2 mm, reacción al fuego B-s1,d0 resistente a la exposición prolongada a los rayos UV, incluso p.p. de piezas especiales, abrazaderas de fijación a la estructura. Instalada según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~T|D08.2110|Tubería para enterrar de polietileno de alta densidad, SN-8 (rigidez anular nominal 8 kN/m²), según UNE-EN 13476, Condusan de Tuyper o equivalente, de D 160 mm, compuesta de dos capas: una exterior en color negro y corrugada y una interior lisa y en color blanco, con junta elástica, enterrada en zanja, con p.p. de pequeño material, incluso solera de arena de 10 cm de espesor, nivelación del tubo, conexión y recibido con arquetas o rejillas, sin incluir excavación ni relleno de zanja. Totalmente instalada y probada.|
+~T|D08AR040|Arqueta de registro pluviales de 40x40x50 cm de dimensiones interiores, constituída por paredes y solera de hormigón en masa de fck=15 N/mm² de 12 cm de espesor, con aristas y rincones a media caña, y registro peatonal B-125 s/UNE EN 124, de fundición dúctil, EJ-Norinco o equivalente, incluso excavación y relleno manual, con carga y transporte de tierras sobrantes, sin transporte, encofrado y desencofrado, acometida y remate de tubos, según C.T.E. DB HS-5.|
+~T|D12DR214|Canalón rectangular colgado de recogida de pluviales, conformado con chapa de acero lacada de 1 mm, doblemente lacada RAL 8004 Terracota, tapado en los extremos, de 1200 mm de desarrollo, con hueco inferior de salida y p.p. de bajante de PVC exterior ø 110 mm , incluso abrazaderas de colgar y fijación mecánica. Totalmente instalado según instrucciones de la D.F.|
+~T|D16ES116|Edificio de instalaciones fotovoltaicas para albergar equipo de inversores, equipos de medida y protección de 3,00x2,00x2,20 m.|
+~T|D18.1055|Acero en redondos B 500 S elaborado en estructuras de hormigón, incluso corte, solapes, doblado, atado y colocado en obra mediante el empleo de medios auxiliares. Totalmente colocado.|
+~T|D18.1188|Capa de hormigón de limpieza y nivelación en base de cimentación compuesto por hormigón en masa HL-150/B/20 de 10 cm de espesor mínimo, elaborado en obra, incluso elaboración en obra, vertido por medios manuales, nivelación, vibrado y curado.|
+~T|D18.2022|Encofrado y desencofrado en paramentos verticales de cimentación y losas con tablones de madera, incluso preparación del soporte, p.p. de alineaciones y replantesos, entongado del material desencofrado, limpieza, fijaciones, cortes y remates, s/EHE-08.
+|
+~T|D18.2336|Cubierta de chapa grecada simple de acero con tratamiento galvanizado y lacado en ambas caras, e=1 mm, tipo 30/206 (cresta/seno), de medidas hasta 6-10 m de largo y 1,30 de ancho, colocadas sobre correas mediante atornillado con tornillo autoperforante de seguridad DIN 7331 38x6.3 mm con arandela de estanqueidad EPDM, incluso medios auxiliares necesarios, apeos, solapes y remates. Totalmente colocada.|
+~T|D18.3012|Hormigón para armar en zapatas de cimentación con HA-25/B/20/IIIa+Qa elaborado en central, incluso transporte, separadores, nivelación, vertido con grúa y cubilote, vibrado y curado s/EHE-08.
+
+|
+~T|D18.7042|Placa de anclaje circular de acero galvanizado S275, diámetro exterior 440 mm, diámetro interior 240 mm, espesor 30 mm  reforzada con 6 rigidizadores verticales, laterales dos a dos, fijados a placa, y 6 pernos de anclaje M20x1000, de 1000mm de longitud y 20mm de diámetro con doble tuerca M20 y arandela de presión, realizada en taller, incluso p.p. de soldadura galvanizada al arco, herrajes y bastones de anclaje, colocación sobre zapata, incluso orientación y nivelación, totalmente terminada. |
+~T|D18.8022|Acero laminado en estructuras con tipología de pórtico conformados para elementos espaciales con acero S 275 JR en perfiles laminados UNE-EN 10034 tipo con tratamiento galvanizado por inmersión en caliente, colocados en formación de pilares, vigas de pórtico y correas para una altura máxima de 8 m, incluso p.p. de nudos, despuntes, soldaduras, protección anticorrosión mediante aplicación de Oxipro de Jotun, o equivalente, acabado mate, para ambientes extremos, aplicado a dos manos, con imprimación previa compatible, totalmente montado, según planos de Proyecto y normativa CTE DB SE, EAE y EC-3. |
+~T|D21.0018|Marcado y señalización de pista de mulideporte (futbol sala, baloncesto, balonmano), para ua área de dimensiones de 46,00x25,00 m, sobre pavimento de resinas sintéticas, con líneas de 8 cm de ancho, continuas o discontinuas, en color a elegir, mediante aplicación de pintura acrílica mate vía agua, color a elegir, densidad 1,3 g/m³, viscosidad > 20 poises, según normas federativas.
+|
+~T|D21.0022|Acabado superficial de pavimento para pista polideportiva, sistema MAPECOAT TNS Color o similar, de 2 a 3 mm de espesor total aproximado, obtenido mediante la aplicación base de una capa de imprimación MAPECOAT TNS RP (rendimiento aproximado de 0,8-1 kg/m²), aplicada con rastrillo de goma, sobre superficie soporte de hormigón (no incluido), aplicación posterior de capa de acabado a dos manos Mapecoat TNS color (rendimiento 0,2-0,3 kg/m²). Totalmente acabado, incluso preparación y limpieza del soporte.|
+~T|D22.0157|Hormigón en relleno y protección de zanja, realizado con hormigón en masa HM-20/B/20/I de fck=20 MPa, elaborado en obra con áridos de cantera procedentes de machaqueo de T.máx=20 mm y cemento puzolánico CEM IVA-P 42.5 R, incluso vertido, encofrado y desencofrado, extendido, nivelación en la superficie, vibrado y curado, .|
+~T|D22.RE118|P.A. en reposición de servicios afectados por las excavaciones y demoliciones en instalaciones de servicios, que comprende corte del servicio afectado, reparación y reposición de cualquier servicio, incluso demolición y excavación precisa, cierre de zanja y reposición de pavimentos y elementos afectados, disposición del servicio, en su caso. Totalmente finalizado.|
+~T|D22ES041|Instalación fotovoltaica sobre cubierta inclinada, según características y contenido del Proyecto Técnico de instalación Fotovoltaica de 72 KWP en modalidad de autoconsumo con excedentes acogida a compensación simplificada, redactado por el Ingeniero Técnico Industrial D. Victor M. Cabrera Afonso, colegiado 1.567 del C.O.I.T.I. S/C de Tenerife.|
+~T|D23EC020|Hormigón en masa en rellenos en rellenos de cimentación, realizado con Hormigón HL-150, extendido y nivelado con el resto de pavimento, puesta en obra, vibrado y curado del hormigón.|
+~T|D29.3455|Solera de hormigón de 12 cm de espesor, en protección de zanja, realizada con hormigón en masa HM-20/P/20/X0, sobre firme con tráfico de categoría C4 (áreas peatonales, calles residenciales) y categoría de explanada E1 (5 <= CBR < 10), compuesto por solera de hormigón para pavimentos tipo HF-4,0 (4 MPa), incluso vertido con canaleta, vibrado, extendido, nivelación y fratasado a maquina, preparado oara recibir acabados.|
+~T|D30MA022|Repercusión de coste diario de uso andamio tubular de marco, de acero galvanizado en caliente, con doble barandilla quitamiedo de seguridad, rodapié perimetral, plataforma de acero y escaleras de servicio, incluso montaje y desmontaje, p.p. de arriostramiento a fachadas, según RD 2177/2004.|
+~T|D30SSP06.2|Sistema de sujeción de seguridad de operarios en altura mediante linea de vida formada por cable de acero inoxidable de 10 mm, sujeto mediante sistema de postes y placa fijado a elementos de forjado estables con sistema regulador de energía, para un peso máximo de 150 kg, incluso cuerda de seguridad y arnés de sujeción, anclajes con taco metálico M-12, incluso preparación de los soportes, y test de comprobación, aplicado en obra por equipo especializado y certificado. Repercutido para un área a cubrir de 450 m².|
+~T|D31.0016|Par de guantes de latex rugoso anticorte, homologado CE.|
+~T|D31.1010|Gafa antipolvo, de acetato, con ventilación indirecta, homologada CE, s/normativa vigente.|
+~T|D31.1035|Línea de anclaje horizontal, formado por asidero de redondo de acero para sujeción de cable de acero, sin amortiguador de caídas, para una linea de protección de hasta 60m de longitud, con cable flexible de acero galvanizado, de 10 mm de diámetro, tensores, conjunto de un sujetacables y un terminal manual. Incluso fijaciones para la sujeción de los componentes de la línea de anclaje al soporte.|
+~T|D31.1180|Casco de seguridad CE, homologado, CE s/normativa vigente, incluso sujección de barbilla|
+~T|D31.1250|Tapones protectores auditivos con cordón, (par) homologados CE s/normativa vigente.|
+~T|D31.1500|Bota lona y serraje, con puntera y plantilla metálicas incorporada, (par) homologada CE s/normativa vigente.|
+~T|D31.1741|Chaleco reflectante CE s/normativa vigente.|
+~T|D31.2236|Suministro de equipo de arnés simple de seguridad anticaídas con un elemento de amarre incorporado consistente en una eslinga de cuerda de 1 m con mosquetón en el extremo, en bolsa de transporte (amortizable en 4 usos), según R.D. 773/97. Homologado y marcado con certificado CE.|
+~T|D31.31010|Cono de balizamiento reflectante irrompible de 70 cm. de diámetro, (amortizable en cinco usos). s/ R.D. 485/97.|
+~T|D31.Q033|Equipo diario de protección para trabajos an grandes alturas, con sistema de cabina de operario dirigida y operada por camión-grúa, incluso elementos de anclaje de operario a medios de izado, adecuación de accesos y preparación de equipos.|
+~T|D44LM005|Certificado final por técnico competente para inspección OCA y boletín de instalador para toda la instalación eléctrica desde cuadro hasta el punto de luz, tramitación en Industria s/ ITC-BT-04.|
+~T|D44LM025|Suministro e instalación de Columna de acero troncocónica de 7-8 metros de altura para soporte de al menos 4 proyectores de luz, formada por chapa de acero galvanizado en caliente S-355 JR e=5 mm para ambiente marino UNE EN ISO 1461, provisto de cruceta para albergar 4 proyectores para distribución frontal, anclada a cimentación mediante placa y pernos de acero S-355 JR M16x500 mm., incluso p.p. de pica de tierra TT con accesorios conexión y cable AV 1x16 mm², fijación a base de cimentación, medios auxiliares de izado. Totalmente instalada s/ITC-BT-09 y nivelada.|
+~T|D44LM400|Proyector de luz LED 150 W 20.600 lm IP65 GEWISS GWF1100RC840 ELIA FL L3 840 ASYM ON/OFF o similar, orientable 220-240V AC, acoplado a cruceta, provisto de lámpara LED 840/20600 (factor de corrección 1). Totalmente instalado, conectado y debidamente orientado incluyendo pruebas lumínicas en base a normativa vigente. s/ITC-BT-09|
+~T|D60.2115|Ensayo de control de soldaduras mediante el procedimiento de "Líquidos Penetrantes" y visual, incluso limpieza y preparación del objeto, aplicación de sustancia y agente revelador, realizado por Laboratorio homologado e informe final UNE-EN 571-1:1997 y UNE 14612:1980.|
+~T|E01.2010|Clavos 2"|
+~T|E01AA0010|Acero corrugado B 500 S, UNE 36068, varios diámetros|
+~T|E01E0010|Agua|
+~T|E01IA0110|Madera pino insigne|
+~T|E01IB0010|Madera pino gallego en tablas|
+~T|E01MA0020|Clavos 2"|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~T|E28BAA0050|Tapa cuadrada y marco monobloque con garganta hidráulica anti-olores de fundición dúctil, 4 patines de goma clipados sobre la tapa impidiendo el contacto metal/metal entre tapa y marco y anti-ruido, clase B-125, con medidas exteriores de marco 400x400x40 mm y hueco libre de 300x300 mm, certificado AENOR, peso del conjunto tapa y marco de 12 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref QUATTRO 400, de EJ-NORINCO|
+~T|E28EBB0010|Tubería PVC-U saneamiento D 110 mm unión encolado, e=3,2 mm, UNE EN 1401-1, serie SN-4, TERRAIN|
+~T|E31CAA0010|Alquiler diario de andamio tubular de marco.|
+~T|M006|Agua|
+~T|M01.0008|Acero corrugado B 400 S, UNE 36068, varios diámetros|
+~T|M01.0015|Cemento puzolánico, CEM IV/B (P) 32,5 N, UNE-EN 197-1, tipo IV/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y resistencia inicial normal, ensacado.|
+~T|M01.1000|Agua|
+~T|M01.2011|Arido machaqueo 4-16 mm|
+~T|M01.2055|Arena seca|
+~T|OF4.01|Oficial primera|
+~T|QAA0021|Retroexcavadora M. F. con cazo.|
+~T|QAB0030|Camión volquete 2 ejes > 15 t|
+~T|QAC0030|Camión grúa de 32 t, pluma de 34 m|
+~T|QAD0010|Hormigonera portátil 250 l|
+~T|QBA0010|Vibrador eléctrico|
+~T|QBC0011|Martillo eléctrico manual picador.|
+~T|QBF0010|Fratasadora|
+~T|R.S.LM0010|Selección a pie de obra y trasporte a vertedero o lugar de reciclaje de escombros de tipo pétreo (arena, grava y áridos, hormigón, ladrillos, azulejos, otros cerámicos, piedra, etc similares, incluso todos los medios auxiliares para su selección, sus diversos contenedores de almacenaje a pie de obra y sus correspondientes transportes a vertedero o centro de reciclaje.|
+~T|R.S.Petreos|Selección a pie de obra y trasporte a vertedero o lugar de reciclaje de residuos sólidos No peligrosos (17 04 05 metales-hierros y aceros), incluso todos los medios auxiliares para su selección y separación, sus diversos contenedores de almacenaje a pie de obra y sus correspondientes transportes a vertedero o centro de reciclaje.|
+~T|SSD03_06|Señal "equipo de primeros auxilios", fabricada en material plástico adhesivo s/R.D. 485/1997, incluso suministro, colocación, cambios de ubicación y retirada.|
+~T|SSD03_09|Señal metálica triangular "peligro obras", incluso suministro, colocación, cambios de ubicación y retirada.|
+~T|SSD05_02|Malla de Polietileno de alta densidad, con tratamiento para protección ultravioleta color naranja de 1 m de altura, incluido montaje en obra mediante redondo anclado a terreno.|
+~M|SC 01.01#\D01EI011|1\1\1\|1|\\1\\\\|
+~M|SC 01.01#\D01E0021|1\1\2\|133|\zapatas\12\9\\\\drenaje cubierta\1\25\\\|
+~M|SC 01.01#\D01FF118|1\1\3\|1|\\1\\\\|
+~M|SC 01.02#\D01E0110|1\2\1\|30.67|3\(b+c)/2\\\\\3\(b+c)/2\1\1.07\1.08\7.36\3\(b+c)/2\1\1.08\1.03\6\3\(b+c)/2\1\1.03\0.82\6\3\(b+c)/2\1\0.82\0.48\6\3\(b+c)/2\1\0.48\1.28\7.93\|
+~M|SC 01.02#\D02.3055|1\2\2\|67.28|\***zapatas cimentacion***\\\\\\\12\2.6\1.9\\\drenaje cubierta\1\20\0.4\\|
+~M|CAP 02#\D02.0015|2\1\|185.31|\***cimentación***\\\\\\Sup lateral x L\\\\\\Portico 1\1\3\9.92\\\Portico 2\1\3\9.85\\\Portico 3\1\3\9.8\\\Portico 4\1\3\9.9\\\Portico 5\1\3\9.99\\\Portico 6\1\3\9.81\\\drenaje subt. (LxS)\1\30\0.25\\|
+~M|CAP 02#\D02DM222|2\2\|18.54|\***cimentación***\\\\\\Sup lateral x L\\\\\\Portico 1\0.1\3\9.92\\\Portico 2\0.1\3\9.85\\\Portico 3\0.1\3\9.8\\\Portico 4\0.1\3\9.9\\\Portico 5\0.1\3\9.99\\\Portico 6\0.1\3\9.81\\\drenaje subt. (LxS)\0.1\30\0.25\\|
+~M|SC 03.01#\D18.1188|3\1\1\|59.28|\***cimentacion cubierta***\\\\\\\12\2.6\1.9\\|
+~M|SC 03.01#\D18.3012|3\1\2\|59.28|\\12\2.6\1.9\1\|
+~M|SC 03.01#\D18.1055|3\1\3\|2827.66|\***cimentacion cubierta***\\\\\\s/cuantía 47,70 kg/m³\\\\\3\47.7\12\2.6\1.9\1\|
+~M|SC 03.01#\D18.2022|3\1\4\|108|\***cimentacion cubierta***\\\\\\\24\2.6\\1\\\24\\1.9\1\|
+~M|SC 03.01#\D18.7042|3\1\5\|12|\\12\\\\|
+~M|SC 03.02#\D18.8022|3\2\1\|27586.76|\***s/ med. planos***\\\\\\Nº x L x p(kg/m)\\\\\\Pilares SHSCF 244,5x8\\\\\\Linea norte\6\7.41\46.7\\\linea Sur\6\8.55\46.7\\\Vigas SHS140x8\6\18.7\33.28\\\\12\9.4\33.28\\\vigas celosía SHS120x8\12\18.85\28.8\\\\6\1.9\28.8\\\Correas RHS 140x80x6\7\32.35\19.47\\\\7\32.1\19.47\\|
+~M|SC 03.02#\D18.2336|3\2\2\|669.44|\s/med sup planos (S)\1.1\32.2\18.9\\|
+~M|SC 03.02#\D16ES116|3\2\3\|1|\\1\\\\|
+~M|SC 04.01#\D12DR214|4\1\1\|66|\\2\33\\\|
+~M|SC 04.01#\D08.2110|4\1\2\|14.5|\recogida canalón\1\14.5\\\|
+~M|SC 04.01#\D08.1110|4\1\3\|15|\\2\7.5\\\|
+~M|SC 04.01#\D08AR040|4\1\4\|2|\\2\\\\|
+~M|SC 04.02#\D06LE066|4\2\1\|1|\\1\\\\|
+~M|SC 04.02#\D44LM025|4\2\2\|4|\\4\\\\|
+~M|SC 04.02#\D44LM400|4\2\3\|8|\\8\\\\|
+~M|SC 04.02#\D44LM005|4\2\4\|1|\\1\\\\|
+~M|CAP 05#\D22ES041|5\1\|1|\\1\\\\|
+~M|SC 05.01#\D29.3455|6\1\1\|67.28|\afección cimentación\12\2.6\1.9\\\drenaje cubierta\1\20\0.4\\|
+~M|SC 05.01#\D21.0022|6\1\2\|1047.97|\s/med sup en planos (S)\1\\1047.97\\|
+~M|SC 05.01#\D21.0018|6\1\3\|1|\\1\\\\|
+~M|SC 05.02#\D23EC020|6\2\1\|100.75|\***cimentación***\\\\\\Sup lateral x L\\\\\\Portico 1\1\2.7\9.92\\\Portico 2\1\2.7\9.85\\\Portico 3\1\2.7\9.8\\\Portico 4\1\2.7\9.9\\\Portico 5\1\2.7\9.99\\\Portico 6\1\2.7\9.81\\\a deducir\-12\2.6\1.9\1\|
+~M|SC 05.02#\D22.RE118|6\2\2\|1|\\1\\\\|
+~M|CAP 07#\D60.2115|7\1\|2|\\2\\\\|
+~M|S1#\D31.1180|8\1\1\|5|\\5\\\\|
+~M|S1#\D31.1741|8\1\2\|5|\\5\\\\|
+~M|S1#\D31.1010|8\1\3\|4|\\4\\\\|
+~M|S1#\D31.1250|8\1\4\|4|\\4\\\\|
+~M|S1#\D31.0016|8\1\5\|10|\\10\\\\|
+~M|S1#\D31.1500|8\1\6\|5|\\5\\\\|
+~M|S1#\D31.2236|8\1\7\|1|\\1\\\\|
+~M|S1#\D31.1035|8\1\8\|20|\\1\20\\\|
+~M|S1#\D31.Q033|8\1\9\|2|\estimación\2\\\\|
+~M|S2#\D30MA022|8\2\1\|600|\estimacion\1\30\20\\|
+~M|S2#\D30SSP06.2|8\2\2\|1|\\1\\\\|
+~M|S3#\D31.31010|8\3\1\|12|\\12\\\\|
+~M|S3#\SSD03_06|8\3\2\|0.4|\amortizacion\2\0.2\\\|
+~M|S3#\SSD03_09|8\3\3\|0.4|\amortizacion\2\0.2\\\|
+~M|S3#\SSD05_02|8\3\4\|15|\\1\15\\\|
+~M|CAP 09#\D02E0020|9\1\|250.17|\desmontes y excavaciones\\\\\\En dif exc. codigo 17.05.04\1.35\185.31\\\|
+~M|CAP 09#\D02E0042|9\2\|68.39|\domoliciones\1.55\44.12\\\|
+~M|CAP 09#\R.S.Petreos|9\3\|68.67|\codigo 17.04.05\\\\\\estruct. met (0.2%)\0.002\27267.33\\\\estruct. cim (0.5%)\0.005\2827.66\\\|

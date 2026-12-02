@@ -1,0 +1,394 @@
+~V|RIB Spain|FIEBDC-3/2020\22102025|Presto 25.00||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\2\2\2\2\2\2\EUR\|0\13\6\0\7|3\2\\3\2\\2\2\2\2\2\2\2\2\EUR\|
+~X||H2O\Consumo de agua\m3\GWP-total_A1\Potencial de calentamiento global\kg CO2 eq.\mp\Materia prima\%\eCO2\Emisión de CO2\kg\GWP-total_B5\Potencial de calentamiento global\kg CO2 eq.\ce\Coste energético\MJ\GWP-total_D\Potencial de calentamiento global\kg CO2 eq.\GWP-total_C2\Potencial de calentamiento global total\kg CO2eq\GWP-total_B4\Potencial de calentamiento global\kg CO2 eq.\ce\Coste energético\MJ\GWP-total_C\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A2\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B7\Potencial de calentamiento global\kg CO2 eq.\pre\Contenido reciclado preconsumo\%\post\Contenido reciclado postconsumo\%\GWP-total_B\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A3\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A5\Potencial de calentamiento global total\kg CO2eq\GWP-total_A4\Potencial de calentamiento global total\kg CO2eq\GWP-total_B3\Potencial de calentamiento global\kg CO2 eq.\GWP-total_C1\Potencial de calentamiento global total\kg CO2eq\GWP-total_A\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B1\Potencial de calentamiento global\kg CO2 eq.\GWP-total_B6\Potencial de calentamiento global\kg CO2 eq.\eCO2\Emisión de CO2\kg CO2eq\GWP-total_A1-A3\Potencial de calentamiento global\kg CO2eq\GWP-total_C4\Potencial de calentamiento global total\kg CO2eq\GWP-total_C3\Potencial de calentamiento global total\kg CO2eq\GWP-total_B2\Potencial de calentamiento global\kg CO2 eq.\GWP-total_A0\Potencial de calentamiento global\kg CO2 eq.\ler\Lista Europea de Residuos\\m\Masa\kg\v\Volumen\m3\|
+~C|%0200|%|Costes Directos Complementarios|2|110625|0|
+~X|%0200|H2O\0\ce\0\eCO2\0\m\0\v\0\eCO2\0\ce\0\|
+~C|%CI|%|Costes Indirectos|8|020625|0|
+~X|%CI|ce\0\eCO2\0\GWP-total_A\0\GWP-total_A0\0\GWP-total_A1\0\GWP-total_A1-A3\0\GWP-total_A2\0\GWP-total_A3\0\GWP-total_A4\0\GWP-total_A5\0\GWP-total_B\0\GWP-total_B1\0\GWP-total_B2\0\GWP-total_B3\0\GWP-total_B4\0\GWP-total_B5\0\GWP-total_B6\0\GWP-total_B7\0\GWP-total_C\0\GWP-total_C1\0\GWP-total_C2\0\GWP-total_C3\0\GWP-total_C4\0\GWP-total_D\0\H2O\0\ce\0\eCO2\0\m\0\v\0\|
+~C|06.01|ud|Estudio SYS Según Anejo Nº3|5929.72|020625|0|
+~C|A02A0030|m³|Mortero 1:5 de cemento|131.67|030712|0|
+~D|A02A0030|M01A0030\1\2.4\E01BA0040\1\0.3\E01CA0020\1\1.1\E01E0010\1\0.25\QAD0010\1\0.5\|
+~T|A02A0030|Mortero 1:5 de cemento y arena, M-7,5, confeccionado con hormigonera, s/RC-16
+.|
+~C|A02A0120|m³|Mortero industrial M 2,5|332.3|280410|0|
+~D|A02A0120|M01A0030\1\2.4\E01FG0090\1\1700\E01E0010\1\0.24\QAD0010\1\0.5\|
+~T|A02A0120|Mortero industrial seco M 2,5 (UNE-EN 998-2), confeccionado con hormigonera, s/RC-16.|
+~C|A02D0030|m³|Mortero bastardo 1:2:10, cemento, cal y arena fina|160.05|030712|0|
+~D|A02D0030|M01A0030\1\2.4\E01BA0040\1\0.2\E01CA0050\1\0.75\E01BB0010\1\207\E01E0010\1\0.17\QAD0010\1\0.8\|
+~T|A02D0030|Mortero bastardo 1:2:10 de cemento, cal y arena fina, M 1, confeccionado con hormigonera, s/RC-16.|
+~C|A03A0010|m³|Hormigón en masa de fck= 10 N/mm²|114.58|030712|0|
+~D|A03A0010|M01A0030\1\2\E01BA0040\1\0.23\E01CA0010\1\0.6\E01CB0090\1\1.2\E01E0010\1\0.2\QAD0010\1\0.5\|
+~T|A03A0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~C|A04A0040|kg|Acero corrugado B 500 SD, elaborado y colocado.|1.89|140507|0|
+~D|A04A0040|M01A0010\1\0.02\M01A0030\1\0.02\E01AA0220\1\1.05\E09A0010\1\0.02\|
+~T|A04A0040|Acero corrugado B 500 SD, elaborado y colocado, con parte proporcional de despuntes.|
+~C|A06B0010|m³|Excavación en zanjas y pozos.|13.01|040425|0|
+~D|A06B0010|M01A0030\1\0.1\QAA0020\1\0.3\|
+~T|A06B0010|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~C|A06C0020|m³|Relleno de zanjas compactado con productos procedentes de las mismas.|6.86|040425|0|
+~D|A06C0020|M01A0030\1\0.32\E01E0010\1\0.2\QAA0020\1\0.02\QBD0020\1\0.05\|
+~T|A06C0020|Relleno de zanjas compactado por capas de 30 cm de espesor al proctor modificado del 95 %, con productos procedentes de las mismas, incluso riego, aportación de finos y material de préstamos si fuera necesario|
+~C|BT PANTALANES##|||129673.63|140507|0|
+~D|BT PANTALANES##|CAPÍTULO 01\1\1\CAPÍTULO 02\1\1\CAPÍTULO 03\1\1\CAPÍTULO 04\1\1\CAPÍTULO 05\1\1\CAPÍTULO 06\1\1\CAPÍTULO 07\1\1\|
+~C|CAPÍTULO 01#||PANTALÁN R|18393.99|140507|0|
+~D|CAPÍTULO 01#|N_MC34125044003\1\1\N_D01G1000\1\1\D01B0030\1\1.8\D07AA0010\1\0.16\D07L0030\1\0.16\D07JA0050\1\0\D07N0010\1\1.8\D28BB0140\1\0.16\N_D26AA0005\1\0\N_Z01ABDB0100\1\170\N_Z01ABDB0600\1\85\N_Z01ABDB0700\1\85\D02C0010\1\3.6\D02D0060\1\2.4\D29JAB0010\1\5\D29JAB0030\1\5\D29JAA0200\1\10\|
+~C|CAPÍTULO 02#||PANTALÁN S|35637.87|140507|0|
+~D|CAPÍTULO 02#|N_MC34125044004\1\1\N_D01G1100\1\1\D01B0030\1\1.8\D07AA0010\1\0.26\D07L0030\1\0.26\D28BB0140\1\0.26\D07N0010\1\1.8\N_Z01ABDB0100\1\190\N_Z01ABDB0600\1\285\N_Z01ABDB0700\1\145\D02C0010\1\3.6\D02D0060\1\2.4\D29JAB0010\1\15\D29JAB0030\1\5\D29JAA0200\1\10\|
+~C|CAPÍTULO 03#||PANTALÁN T|35281.04|140507|0|
+~D|CAPÍTULO 03#|N_MC34125044000\1\1\N_D01G1100\1\1\D01B0030\1\1.8\D07AA0010\1\0.26\D07L0030\1\0.26\D28BB0140\1\0.26\D07N0010\1\1.8\N_Z01ABDB0100\1\240\N_Z01ABDB0600\1\480\D02C0010\1\3.6\D02D0060\1\2.4\D29JAB0010\1\20\D29JAA0200\1\10\|
+~C|CAPÍTULO 04#||PANTALÁN Z|19199.9|140507|0|
+~D|CAPÍTULO 04#|N_MC34125044001\1\1\N_D01G1000\1\1\D01B0030\1\0.2\D07AA0010\1\0.26\D07L0030\1\0.26\D28BB0140\1\0.26\D07N0010\1\0.2\N_Z01ABDB0100\1\170\N_Z01ABDB0600\1\170\D02C0010\1\3.6\D02D0060\1\2.4\D29JAB0010\1\10\D29JAA0200\1\10\|
+~C|CAPÍTULO 05#||PANTALÁN DIQUE ESTE|13268.97|140507|0|
+~D|CAPÍTULO 05#|N_MC34125044002\1\1\N_D01G1000\1\1\D01B0030\1\0.64\D07AA0010\1\0.26\D07L0030\1\0.26\D28BB0140\1\0.26\D07JA0050\1\0\N_D26AA0005\1\0\D07N0010\1\0.64\|
+~C|CAPÍTULO 06#||SEGURIDAD Y SALUD|5929.72|020625|0|
+~D|CAPÍTULO 06#|06.01\1\1\|
+~C|CAPÍTULO 07#||GESTIÓN DE RESIDUOS|1962.14|261110|0|
+~D|CAPÍTULO 07#|GRNO.2b\1\0.3\GRNT.2aa\1\0.86\GRNT.2ba\1\0.25\GRNT.2da\1\0.01\GRNT.2ha\1\1.87\GRNT.2ja\1\0.17\GRPO.3eb\1\1\MMRB.2b\1\1\GRTT.3b\1\39.99\GRNT.5ac\1\6\GRNT.5bc\1\3\GRPT.1ab\1\2\GRTD.1a\1\39.99\GRND.2a\1\0.25\GRND.8a\1\1.87\GRND10b\1\0.17\GRPD.1ge\1\1\GRND11a\1\1\|
+~C|D01B0030|m²|Demolición tabique bloque horm. 15 a 25 cm|10.8|090424|0|
+~D|D01B0030|M01A0030\1\0.5\QBC0010\1\0.3\%CI\1\0.08\|
+~T|D01B0030|Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra.|
+~C|D02C0010|m³|Excav. en zanjas, pozos cualquier terreno, medios mecánicos|18.29|040425|0|
+~D|D02C0010|M01A0030\1\0.1\QAA0020\1\0.3\QAB0030\1\0.1\%CI\1\0.08\|
+~T|D02C0010|Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado.|
+~C|D02D0060|m³|Relleno de zanjas material excavación.|7.42|040425|0|
+~D|D02D0060|A06C0020\1\1\%CI\1\0.08\|
+~T|D02D0060|Relleno de zanjas con materiales seleccionados de préstamos o procedentes de la excavación, incluso extendido, regado y compactado por capas de 30 cm, al proctor modificado del 95 %|
+~C|D07AA0010|m²|Fábrica bl.hueco sencillo 25x25x50 cm|46.52|140507|0|
+~D|D07AA0010|M01A0010\1\0.5\M01A0030\1\0.5\E10AB0010\1\8.4\A02A0120\1\0.03\E10CB0010\1\0.5\A04A0040\1\0.15\E31CD0030\1\0\%CI\1\0.08\|
+~T|D07AA0010|Fábrica de bloques huecos de hormigón vibrado de 25 cm de espesor (25x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso aplomado, replanteo, nivelado, humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo de esquinas y cruces con acero B 500 SD.|
+~C|D07JA0050|ud|Recibido precerco exterior 2 a 4 m²|47.96|030712|0|
+~D|D07JA0050|M01A0010\1\1.1\M01A0030\1\1.1\A02A0030\1\0.02\E01MA0010\1\0.1\E18JA0305\1\0.54\%CI\1\0.08\|
+~T|D07JA0050|Recibido de precercos exteriores de 2 a 4 m², con mortero de cemento 1:5, incluso anclajes, cajeado de la fábrica y aplomado.|
+~C|D07L0030|m²|Enfosc maestread fratasado vert exter.acabd mort 1:5|28.04|030712|0|
+~D|D07L0030|M01A0010\1\0.62\M01A0030\1\0.62\A02A0030\1\0.02\A02D0030\1\0.01\E37KB0030\1\0.2\E01E0010\1\0.01\%CI\1\0.08\|
+~T|D07L0030|Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte.|
+~C|D07N0010|m²|Limpieza recepcion final obras c/ DESMOR|2.46|110314|0|
+~D|D07N0010|M01A0030\1\0.12\E01NB0010\1\0.2\E01E0010\1\0\%CI\1\0.08\|
+~T|D07N0010|Limpieza para la recepción final de obras, en viviendas, locales.... Con DESMOR de Grupopuma o equivalente, comprendiendo lavado de pavimentos, rodapiés, alicatados, sanitarios, carpintería, cristalería... Y en general todo aquello que lo precise, desprendiendo las manchas de mortero, yeso, pintura... Incluso barrido y retirada de escombros a pie de carga.|
+~C|D28BB0140|m²|Revestim de fachadas a base de resina de Pliolite, TEXLITE, REVETÓN|13.14|150416|0|
+~D|D28BB0140|M01A0010\1\0.15\M01B0100\1\0.15\E35KG0260\1\0.3\%CI\1\0.08\|
+~T|D28BB0140|Revestimiento para exteriores a base de resinas de pliolite, de acabado liso mate, transpirable e impermeable de baja tensión superficial lista al uso, TEXLITE de Revetón o equivalente, con ref. de la carta de colores para Fachadas Revetón, aplicado en dos o tres manos a un consumo total aproximado de 0,25 a 0,3 l/m² según ficha técnica del producto sobre paramentos a base mortero hidráulico de cemento u hormigón o soporte pintado, incluso limpieza y preparación del soporte.|
+~C|D29JAA0200|m|Canalización con 1 tubo de PVC D 40 mm|12.85|030712|0|
+~D|D29JAA0200|M01A0010\1\0.1\M01A0030\1\0.1\E22CAE0070\1\1\E22CAF0010\1\1\A03A0010\1\0.02\E22CAF0020\1\1\%CI\1\0.08\|
+~T|D29JAA0200|Canalización eléctrica formada por 1 tubo de PVC D 40 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización.|
+~C|D29JAB0010|m|Canalización con 1 tubo de PE D 63 mm, Tuyper|17.02|030712|0|
+~D|D29JAB0010|M01A0010\1\0.1\M01A0030\1\0.1\E22CAC0010\1\1\E22CAF0010\1\1\E22CAF0020\1\1\A06B0010\1\0.28\A03A0010\1\0.04\A06C0020\1\0.22\%CI\1\0.08\|
+~T|D29JAB0010|Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 63 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada.|
+~C|D29JAB0030|m|Canalización con 1 tubo de PE D 110 mm, Tuyper|20.9|030712|0|
+~D|D29JAB0030|M01A0010\1\0.1\M01A0030\1\0.1\E22CAC0040\1\1\E22CAF0010\1\1\E22CAF0020\1\1\A06B0010\1\0.3\A03A0010\1\0.05\A06C0020\1\0.23\%CI\1\0.08\|
+~T|D29JAB0030|Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 110 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada.|
+~C|E01AA0220|kg|Acero corrugado B 500 SD (precio medio)|1.11|140507|3|
+~T|E01AA0220|Acero corrugado B 500 SD, UNE 36065 (precio medio)|
+~C|E01BA0040|t|Cemento puzolánico, CEM VI/B (P) 32,5 R, granel|177.71|030712|3|
+~T|E01BA0040|Cemento puzolánico, CEM VI/B (P) 32,5 R, UNE-EN 197-1, tipo VI/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01BB0010|kg|Cal hidratada|0.29|040425|3|
+~T|E01BB0010|Cal hidratada, con marcado CE s/UNE-EN 459-1.|
+~C|E01CA0010|t|Arena seca|21.23|040425|3|
+~T|E01CA0010|Arena seca|
+~C|E01CA0020|m³|Arena seca|31.85|040425|3|
+~T|E01CA0020|Arena seca|
+~C|E01CA0050|m³|Arena fina de picón.|25.95|040425|3|
+~T|E01CA0050|Arena fina de picón.|
+~C|E01CB0090|t|Arido machaqueo 16-32 mm|20.3|040425|3|
+~T|E01CB0090|Arido machaqueo 16-32 mm|
+~C|E01E0010|m³|Agua|2.33|040425|3|
+~T|E01E0010|Agua|
+~C|E01FG0090|kg|Mortero seco M 2,5 p/albañilería|0.17|280410|3|
+~T|E01FG0090|Mortero industrial seco M 2,5 (UNE-EN 998-2) p/albañilería, conductividad térmica 0,52-0,65 W/mK, reacción al fuego Clase A1, con marcado CE|
+~C|E01MA0010|kg|Clavos 3"|2.82|040425|3|
+~T|E01MA0010|Clavos 3"|
+~C|E01NB0010|l|Desincrustante de cemento, DESMOR|1.58|110314|3|
+~T|E01NB0010|Desincrustador de cemento, residuos de cola, yeso, pintura y estucados de cemento, para la limpieza de revestimientos y pavimentos de cerámica, DESMOR de GrupoPuma|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|2|040425|3|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~C|E10AB0010|ud|Bloque de hormigón de áridos de picón 25x25x50 cm, CE cat. I / II|1.86|040425|3|
+~T|E10AB0010|Bloque de hormigón de áridos de picón 25x25x50 cm, con marcado CE, categoría I / II s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|E10CB0010|m|Fleje metálico perforado.|0.37|040425|3|
+~T|E10CB0010|Fleje metálico perforado.|
+~C|E18JA0305|l|Masilla poliuretano, PUMALASTIC-PU|7.6|240414|3|
+~T|E18JA0305|Masilla monocomponente en base poliuretano para sellar y pegar, de 600 ml, PUMALASTIC-PU, Grupopuma|
+~C|E22CAC0010|m|Tubería PE (rojo) doble pared DN 63 mm, p/canal. eléctr.|1.9|040425|3|
+~T|E22CAC0010|Tubo corrugado de doble pared, lisa interior y corrugado exterior, de polietileno de alta densidad, D=63 mm, para conducción de cables en instalaciones eléctricas enterradas, resistencia a la compresión Tipo 450N, resistencia al impacto Normal, s/UNE-EN 61386-24.|
+~C|E22CAC0040|m|Tubería PE (rojo) doble pared DN 110 mm, p/canal. eléctr.|4.06|040425|3|
+~T|E22CAC0040|Tubo corrugado de doble pared, lisa interior y corrugado exterior, de polietileno de alta densidad, D=110 mm, para conducción de cables en instalaciones eléctricas enterradas, resistencia a la compresión Tipo 450N, resistencia al impacto Normal, s/UNE-EN 61386-24.|
+~C|E22CAE0070|m|Tubo PVC rígido D 40 mm, Tuperplas|5.49|040425|3|
+~T|E22CAE0070|Tubo PVC rígido D 40 mm, p/inst. eléctricas, (s/norma UNE-EN 61386-1, UNE-EN 61386-21), categoría 4321, Tuperplas|
+~C|E22CAF0010|m|Alambre guía 2 mm galvanizado|0.25|040425|3|
+~T|E22CAF0010|Alambre guía 2 mm galvanizado|
+~C|E22CAF0020|m|Cinta señalizadora línea eléctrica|0.46|040425|3|
+~T|E22CAF0020|Cinta señalizadora línea eléctrica|
+~C|E31CD0030|ud|Andamio para interiores verticales.|27.05|040425|3|
+~T|E31CD0030|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|E35KG0260|l|Revestimiento de fachadas a base de resina de Pliolite, TEXLITE|23.5|150416|3|
+~T|E35KG0260|Revestimiento de fachadas de mortero acrílico a base de resina de Pliolite, acabado liso mate, rendimiento 4-6 m²/l en dos capas, (BLANCO/BASE BL), TEXLITE de REVETÓN.|
+~C|E37KB0030|m²|Malla fibra vidrio impregnada PVC, 10x10 mm (precio medio)|3.03|040425|3|
+~T|E37KB0030|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general (precio medio)|
+~E|ENT0001||Promotor ENT0001|C\\\\\\\\\\|\\\|
+~E|ENT0002||Usuario ENT0002|C\\\\\\\\\\|\\\|
+~E|ENT0003||Otro agente de la edificación ENT0003|C\\\\\\\\\\|\\\|
+~E|ENT0004||Constructor ENT0004|C\\\\\\\\\\|\\\|
+~E|ENT0005||Proyectista ENT0005|C\\\\\\\\\\|\\\|
+~E|ENT0006||Director de la obra ENT0006|C\\\\\\\\\\|\\\|
+~E|ENT0007||Director de ejecución de la obra ENT0007|C\\\\\\\\\\|\\\|
+~E|ENT0008||Jefe de obra ENT0008|C\\\\\\\\\\|\\\|
+~E|ENT0009||Gestor de residuos ENT0009|C\\\\\\\\\\|\\\|
+~E|ENT0010||Entidad de control ENT0010|C\\\\\\\\\\|\\\|
+~C|GRND.2a|t|Depósito RCDs materiales cerámicos limpios LER 17 01 03|6|110625|0|
+~T|GRND.2a|Depósito de residuos compuestos por tejas y materiales cerámicos exentos de hierro, madera o cualquier material no pétreo, con una densidad mayor de 1.2 t/m3, en instalación autorizada para la valorización y/o eliminación de RCDs con código 17 01 03 de la Lista Europea de Residuos (LER) vigente.|
+~C|GRND.8a|t|Depósito de mezclas bituminosas|10|110625|0|
+~T|GRND.8a|Depósito de residuos compuestos por mezclas bituminosas (distintas de las especificadas en el código 17 03 01*), con una densidad aproximada de 0.8 t/m3, en instalación autorizada para la valorización y/o eliminación de RCDs con código 17 03 02 de la Lista Europea de Residuos (LER) vigente.|
+~C|GRND10b|t|Depósito RCDs mezclados LER 17 09 04|22|110625|0|
+~T|GRND10b|Depósito de residuos mezclados de construcción y demolición (distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03) con entre el 50% y 70% de material no reciclable con una densidad de entre 0.50 y 0.8 t/m3, en instalación autorizada para la valorización y/o eliminación de RCDs con código 17 09 04 de la Lista Europea de Residuos (LER) vigente.|
+~C|GRND11a|t|Depósito de mezcla residuos municipales|9|110625|0|
+~T|GRND11a|Depósito de mezcla de residuos municipales (basura), con una densidad aproximada de 0.8 t/m3, en instalación autorizada para la valorización y/o eliminación de residuos con código 20 03 01 de la Lista Europea de Residuos (LER) vigente.|
+~C|GRNO.2b|t|Clasificación mecánica RCDs en obra|7.63|261110|0|
+~D|GRNO.2b|M01A0030\1\0.2\N_QAB0065\1\0.2\QAA0100\1\0.03\%0200\1\0.02\|
+~T|GRNO.2b|Recogida y clasificación selectiva por fracciones de residuos no peligrosos en la zona de almacenamiento de residuos de la obra (excepto tierras y piedras de excavación) realizados mediante medios mecánicos, sin incluir la carga en contenedor o camión.|
+~C|GRNT.1aa|m3|Carga mec RCDs hormigón 17 01 01|0.45|040425|0|
+~D|GRNT.1aa|QAA0070\1\0.01\%0200\1\0\|
+~T|GRNT.1aa|Carga de RCDs compuestos por hormigón (LER 17 01 01) de una densidad aproximada de 1.5 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.1ba|m3|Carga mec RCDs tejas y materiales cerámicos 17 01 03|0.45|040425|0|
+~D|GRNT.1ba|QAA0070\1\0.01\%0200\1\0\|
+~T|GRNT.1ba|Carga de RCDs compuestos por tejas y materiales cerámicos (LER 17 01 03) de una densidad aproximada de 0.9 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.1da|m3|Carga mec RCDs madera 17 02 01|0.45|040425|0|
+~D|GRNT.1da|QAA0070\1\0.01\%0200\1\0\|
+~T|GRNT.1da|Carga de RCDs compuestos por madera (LER 17 02 01) de una densidad aproximada de 0.5 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.1ha|m3|Carga mec RCDs mezclas bituminosas 17 03 02|0.45|040425|0|
+~D|GRNT.1ha|QAA0070\1\0.01\%0200\1\0\|
+~T|GRNT.1ha|Carga de RCDs compuestos por mezclas bituminosas (LER 17 03 02) de una densidad aproximada de 0.8 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.1ja|m3|Carga mec RCDs residuos mezclados 17 09 04|0.45|040425|0|
+~D|GRNT.1ja|QAA0070\1\0.01\%0200\1\0\|
+~T|GRNT.1ja|Carga de RCDs compuestos por residuos mezclados (LER 17 09 04) de una densidad aproximada de 1 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.2aa|t|Carga mec RCDs hormigón 17 01 01|0.3|040425|0|
+~D|GRNT.2aa|GRNT.1aa\1\0.67\|
+~T|GRNT.2aa|Carga de RCDs compuestos por hormigón (LER 17 01 01) de una densidad aproximada de 1.5 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.2ba|t|Carga mec RCDs tejas y materiales cerámicos 17 01 03|0.5|040425|0|
+~D|GRNT.2ba|GRNT.1ba\1\1.11\|
+~T|GRNT.2ba|Carga de RCDs compuestos por tejas y materiales cerámicos (LER 17 01 03) de una densidad aproximada de 0.9 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.2da|t|Carga mec RCDs madera 17 02 01|0.9|040425|0|
+~D|GRNT.2da|GRNT.1da\1\2\|
+~T|GRNT.2da|Carga de RCDs compuestos por madera (LER 17 02 01) de una densidad aproximada de 0.5 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.2ha|t|Carga mec RCDs mezclas bituminosas 17 03 02|0.56|040425|0|
+~D|GRNT.2ha|GRNT.1ha\1\1.25\|
+~T|GRNT.2ha|Carga de RCDs compuestos por mezclas bituminosas (LER 17 03 02) de una densidad aproximada de 0.8 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.2ja|t|Carga mec RCDs residuos mezclados 17 09 04|0.45|040425|0|
+~D|GRNT.2ja|GRNT.1ja\1\1\|
+~T|GRNT.2ja|Carga de RCDs compuestos por residuos mezclados (LER 17 09 04) de una densidad aproximada de 1 t/m3 en camión o contenedor realizada mediante medios mecánicos.|
+~C|GRNT.5ac|u|Transporte contenedor RCDs 4 m3 30 km.|63.5|110625|0|
+~T|GRNT.5ac|Entregaen obra, recogida y transporte de contenedor de RCDs de 4 m3 de capacidad a instalación de valorización y/o eliminación considerando una distancia de transporte de 30 km, realizado por transportista autorizado.|
+~C|GRNT.5bc|u|Transporte contenedor RCDs 6 m3 30 km.|83.5|110625|0|
+~T|GRNT.5bc|Entregaen obra, recogida y transporte de contenedor de RCDs de 6 m3 de capacidad a instalación de valorización y/o eliminación considerando una distancia de transporte de 30 km, realizado por transportista autorizado.|
+~C|GRPD.1ge|u|Depósito RP LER 17 09 03* contenedor 1000 l|475|110625|0|
+~T|GRPD.1ge|Depósito de contenedor de 1000 litros de residuos peligrosos con código 17 09 03* de la Lista Europea de Residuos (LER) según Decisión 2014/955/UE compuestos por otros residuos de construcción y demolición que contienen sustancias peligrosas, en instalación autorizada para la valorización y/o eliminación de residuos peligrosos de construcción y demolición, según la normativa vigente.|
+~C|GRPO.3eb|u|Suministro y llenado contenedor RP 1000 l|285.62|040425|0|
+~D|GRPO.3eb|M01A0030\1\2\MMRB.2b\1\1\%0200\1\0.02\|
+~T|GRPO.3eb|Suministro, etiquetado y llenado de contenedor de 1000 litros de capacidad con residuos peligrosos de construcción y demolición.|
+~C|GRPT.1ab|u|Transporte RP camión 8 bidones/ó 2 cont 1m3 30km|46.14|040425|0|
+~D|GRPT.1ab|%0200\1\0\QAC0010\1\1.2\|
+~T|GRPT.1ab|Carga y transporte de hasta 8 bidones de 200 litros paletizados -ó 2 contenedores de 1 m3- con residuos de construcción y demolición peligrosos en camión grúa de 3.5 t realizado por transportista autorizado a instalación de valorización y/o eliminación considerando una distancia de 30 km, los tiempos de carga y espera y los trámites documentales, todo ello según la normativa vigente.|
+~C|GRTD.1a|t|Depósito de RCDs material de excavación|2.5|110625|0|
+~T|GRTD.1a|Depósito de tierras y piedras (distintas de las especificadas en el código 17 05 03) procedentes de la excavación con una densidad aproximada de 1.80 t/m3 y un coeficiente de esponjamiento de 1.40, en instalación autorizada para la valorización y/o eliminación de RCDs con código 17 05 04 de la Lista Europea de Residuos (LER) vigente.|
+~C|GRTT.3b|t|Transporte tierras/desbroce camión 15 t 30 km|2.35|040425|0|
+~D|GRTT.3b|QAC0010\1\0.06\%0200\1\0.02\|
+~T|GRTT.3b|Transporte de tierras y piedras o material de desbroce en camión de 15 t realizado por transportista autorizado a instalación de valorización y/o eliminación considerando una distancia de 30 km y los tiempos de carga y espera.|
+~C|H01A0030|h|Oficial primera electricista|17.66|110320|1|
+~T|H01A0030|Oficial primera electricista|
+~C|H01A0040|h|Ayudante electricista|16.74|110320|1|
+~T|H01A0040|Ayudante electricista|
+~C|LVS04225|UN|Lote de 12 realces +carril para NSXm|91.24|220925|3|
+~C|M01A0010|h|Oficial primera|17.53|040425|1|
+~T|M01A0010|Oficial primera|
+~C|M01A0030|h|Peón|16.5|040425|1|
+~T|M01A0030|Peón|
+~C|M01B0100|h|Ayudante pintor|16.64|040425|1|
+~T|M01B0100|Ayudante pintor|
+~C|M01B0140|h|Oficial carpintero|17.53|040425|1|
+~T|M01B0140|Oficial carpintero|
+~C|M01B0150|h|Ayudante carpintero|16.64|040425|1|
+~T|M01B0150|Ayudante carpintero|
+~C|MMRB.2b|u|Contenedor residuos peligros 1000 l|247.02|110625|0|
+~T|MMRB.2b|Contenedor de 1000 litros de capacidad para almacenar residuos peligros de construcción y demolición en obra.|
+~C|N_16332|UN|Lim.Sobret. PRD1 25r 3P+N tipo 1+2 25kA|1012.44|190925|3|
+~C|N_A9A26500|UN|Bobina disparo iMSU EN50550 sobret.perm.|67.25|190925|3|
+~C|N_A9A26976|UN|Cubrebornes precintable 36mm Acti9 2uds.|23.32|190925|3|
+~C|N_A9F79210|UN|Int.MagTer. iC60N 2P 10A C 6000A 10kA|34.54|190925|3|
+~C|N_A9F79216|UN|Int.MagTer. iC60N 2P 16A C 6000A 10kA|35.16|190925|3|
+~C|N_A9R81240|UN|Int. Diferencial iID 2P 40A 30mA AC|103.01|190925|3|
+~C|N_C11E44V100L|UN|NSXm100E 16kA AC 4P 100A 4.1 ELINK|1121.2|190925|3|
+~C|N_C12E44V160L|UN|NSXm160E 16kA AC 4P 160A 4.1 ELINK|1443.37|220925|3|
+~C|N_C12E4TM160L|UN|NSXm160E 16kA AC 4P4R 160A TMD ELINK|653.94|190925|3|
+~C|N_C25N42D250|UN|NSX250N 50kA AC 4P4R 250A 2.2|1889.82|190925|3|
+~C|N_C40N42D400|UN|NSX400N 50kA AC 4P4R 400A 2.3|2698.77|190925|3|
+~C|N_CCT15225|UN|Int. crepuscular astronomico IC Astro 1C|224.01|190925|3|
+~C|N_D01G1000|ud|Desmontaje cuadro eléctrico <=200 kW|246.14|040425|0|
+~D|N_D01G1000|M01A0010\1\5\M01A0030\1\8.5\%CI\1\0.08\|
+~T|N_D01G1000|Desmontaje de cuadro eléctrico hasta 200 kW de potencia, incluyendo: Una vez se acepte el demsontaje por el Director de obra o propiedad se realizarán los siguientes pasos. 1. Seguridad previa al desmontaje con desconexón total asegurando el corte de suministro eléctrico general al cuadro (alimentación al cuadro), verificación de ausencia de tensión, protección personal y cualificación del personal. Identificar todos los circuitos. 2. Preparación técnica. Identificar circuitos comprobando qué alimentan y etiquetarlos junto con las protecciones y bornes. Comprobación de cargas confirmando que no quedan receptores o equipos conectados. Descargas de condensadores si procede. 3. Operaciones de desmontaje. Retirar los conductores teniendo en cuenta si hubiera posibilidad de reutilizarlos, extraer protecciones y desatornillado del cuadro. 4. Gestión de residuos y materiales. Clasificar los residuos producidos y retirarlos donde procedan con almacenaje temporal en caso necesario según marca la normativa correspondiente. Se incluye posible cuadro temporal para conexionado hasta reposición de nuevo cuadro. Se incluye herramientas y todo lo necesario para su correcto desmontaje total.|
+~C|N_D01G1100|ud|Desmontaje cuadro eléctrico >200 kW|320.75|040425|0|
+~D|N_D01G1100|M01A0010\1\8\M01A0030\1\9.5\%CI\1\0.08\|
+~T|N_D01G1100|Desmontaje de cuadro eléctrico a partir de 200 kW de potencia, incluyendo: Una vez se acepte el desmontaje por el Director de obra o propiedad se realizarán los siguientes pasos. 1. Seguridad previa al desmontaje con desconexón total asegurando el corte de suministro eléctrico general al cuadro (alimentación al cuadro), verificación de ausencia de tensión, protección personal y cualificación del personal. Identificar todos los circuitos. 2. Preparación técnica. Identificar circuitos comprobando qué alimentan y etiquetarlos junto con las protecciones y bornes. Comprobación de cargas confirmando que no quedan receptores o equipos conectados. Descargas de condensadores si procede. 3. Operaciones de desmontaje. Retirar los conductores teniendo en cuenta si hubiera posibilidad de reutilizarlos, extraer protecciones y desatornillado del cuadro. 4. Gestión de residuos y materiales. Clasificar los residuos producidos y retirarlos donde procedan con almacenaje temporal en caso necesario según marca la normativa correspondiente. Se incluye posible cuadro temporal para conexionado hasta reposición de nuevo cuadro. Se incluye herramientas y todo lo necesario para su correcto desmontaje total.|
+~C|N_D26AA0005|m2|Puerta doble hoja PRFV opaca, antivandálica, para hornacina exterior marina|181.75|040425|0|
+~D|N_D26AA0005|M01B0140\1\0.02\M01B0150\1\0.02\M01A0010\1\0.15\N_E05DAAA0005\1\1\%CI\1\0.08\|
+~T|N_D26AA0005|Suministro y colocación de puerta exterior opaca de dos hojas para hornacina de bloques en entorno marino, fabricada en poliéster reforzado con fibra de vidrio (PRFV), color blanco o gris claro, con acabado liso, sin acristalamiento, con grado de protección mínimo IP65, resistente a ambiente salino, radiación UV y choques mecánicos, equipada con cerradura encastrada antivandálica (tipo triangular o bombín de seguridad), bisagras invisibles o interiores en acero inoxidable AISI 316, junta de estanqueidad perimetral en EPDM, marco estructural embutido o fijado con anclajes inoxidables.
+Dimensiones totales aproximadas: hasta 2000×2000 mm. Incluye transporte, fijación con anclajes inox A4 o taco químico, ajuste de hojas, limpieza final y prueba de cierre. Totalmente montado.|
+~C|N_E05DAAA0005|m2|Puerta doble hoja PRFV opaca antivandálica para hornacina exterior|165|170525|3|
+~C|N_LGY416048|UN|Repartidor Linergy DS 4P 160A 4x12 conex|70.11|190925|3|
+~C|N_LV426864|UN|Bobina MX cableada 208-277V CA/CC NSXm &|140.57|190925|3|
+~C|N_LV426913|UN|1 cubrebornes largos 4P para NSXm & PP-B|31.99|190925|3|
+~C|N_LV429375|UN|accesorios de precintado NS80-NSX630 INV|28.17|190925|3|
+~C|N_LV429387|UN|Bobina MX 220-240V 50/60Hz 208-277V 60Hz|108.04|190925|3|
+~C|N_LV429518|UN|Cubrebornes largos 4P NSX100-250 INV/INS|24.34|190925|3|
+~C|N_LV432594|UN|Cubrebornes largos 4P NSX400/630 INV/INS|51.43|190925|3|
+~C|N_LVS03001|UN|Carril modular G,ancho 600mm|22.52|220925|3|
+~C|N_LVS03002|UN|Carril modular G,regulable en prof.600mm|36.07|220925|3|
+~C|N_LVS03004|UN|Carril modular G,fondo cofret 600mm|16.68|190925|3|
+~C|N_LVS03040|UN|Placa sop.G NSX-CVS250 Vert.Fijo.Maneta|59.26|190925|3|
+~C|N_LVS03073|UN|Placa sop.G NSX-INS-CVS630 Vert.Fijo.Man|93.64|190925|3|
+~C|N_LVS03205|UN|Tapa G/P Acti9, 5 Modulos, alto 250mm|34.76|190925|3|
+~C|N_LVS04053|UN|Linergy BS Escalonado 250A,4 Polos|420.47|190925|3|
+~C|N_LVS04054|UN|Linergy BS Escalonado 400A,4 Polos|477.37|190925|3|
+~C|N_LVS04200|UN|Linergy TB Colector PE ancho 450mm|59.53|190925|3|
+~C|N_LVS04225|UN|Lote de 12 realces +carril para NSXm|91.24|190925|3|
+~C|N_LVS04226|UN|Carril modular G/P,longitud 1,6m|68.99|190925|3|
+~C|N_LVS08868|UN|4 Soportes G fijacion cables ancho 300mm|57.29|190925|3|
+~C|N_MC34125044000|UN|C-Pantalán T  (Muelle Deportivo)|15259.46|110320|0|
+~D|N_MC34125044000|H01A0030\1\30\H01A0040\1\35\N_NSYTRV22\1\18\N_LVS04054\1\1\N_CCT15225\1\1\N_A9F79216\1\2\N_A9R81240\1\4\N_LV426913\1\4\N_C11E44V100L\1\4\N_A9A26500\1\3\N_16332\1\1\N_A9A26976\1\9\N_A9F79210\1\7\N_LV429375\1\1\N_LV429387\1\1\N_C40N42D400\1\1\N_NSYTRV62\1\8\N_LVS03073\1\1\N_LV432594\1\1\N_LVS04200\1\2\N_LVS03004\1\5\N_NSYPLA12103G\1\1\N_NSYPMB1210\1\1\N_NSYPAPLA125G\1\2\N_NSYCR55WU2\1\1\N_NSYCCOTHC\1\1\%CI\1\0.08\|
+~T|N_MC34125044000| Cuadro de la gama THALASSA de Schneider Electric modelo PLA con las siguientes caracterøsticas:                                                                                                              Fabricado en poliÚster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65  (versi¾n cerrada) e IK10.   Armario de tipo ensamblado para instalaci¾n mural o sobre z¾calo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte  inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos.  La puerta es reversible y de apertura 120Q o 180Q seg·n la versi¾n del armario. M·ltiples opciones de accesorios de instalaci¾n; placa montaje trasera, variada gama de sistemas de cierre, z¾calos y pies de suelo, fijaci¾n a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc.|
+~C|N_MC34125044001|UN|C-Pantalán Z  (Muelle Deportivo)|11371.95|110320|0|
+~D|N_MC34125044001|H01A0030\1\30\H01A0040\1\35\N_C25N42D250\1\1\N_LV429375\1\1\N_C11E44V100L\1\3\N_LV426913\1\3\N_A9R81240\1\3\N_A9F79210\1\4\N_A9A26976\1\6\N_A9F79216\1\2\N_CCT15225\1\1\N_NSYTRV62\1\6\N_NSYTRV22\1\12\N_LVS03040\1\1\N_LVS04225\1\1\N_LVS04053\1\1\N_LVS04200\1\2\N_LV429518\1\1\N_LVS03004\1\5\N_NSYPLA12103G\1\1\N_NSYPMB1210\1\1\N_NSYPAPLA125G\1\2\N_NSYCR55WU2\1\1\N_NSYCCOTHC\1\1\%CI\1\0.08\|
+~T|N_MC34125044001| Cuadro de la gama THALASSA de Schneider Electric modelo PLA con las siguientes caracterøsticas:                                                                                                              Fabricado en poliÚster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65  (versi¾n cerrada) e IK10.   Armario de tipo ensamblado para instalaci¾n mural o sobre z¾calo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte  inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos.  La puerta es reversible y de apertura 120Q o 180Q seg·n la versi¾n del armario. M·ltiples opciones de accesorios de instalaci¾n; placa montaje trasera, variada gama de sistemas de cierre, z¾calos y pies de suelo, fijaci¾n a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc.|
+~C|N_MC34125044002|UN|C-Pantalán Dique Este  (Muelle Deportivo)|12991.54|110320|0|
+~D|N_MC34125044002|H01A0030\1\30\H01A0040\1\35\N_LVS08868\1\2\N_LVS04200\1\2\N_NSYTRV22\1\20\N_NSYTRV62\1\12\N_LVS04053\1\1\N_LVS03001\1\1\N_LVS03002\1\4\N_LV429518\1\1\N_LVS03040\1\1\N_LV426913\1\3\LVS04225\1\3\N_C12E44V160L\1\3\N_LV429375\1\1\N_C25N42D250\1\1\N_NSYPLA12103G\1\1\N_NSYPMB1210\1\1\N_NSYPAPLA125G\1\2\N_NSYCR55WU2\1\1\N_NSYCCOTHC\1\1\N_16332\1\1\%CI\1\0.08\|
+~T|N_MC34125044002| Cuadro de la gama THALASSA de Schneider Electric modelo PLA con las siguientes caracterøsticas:                                                                                                              Fabricado en poliÚster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65  (versi¾n cerrada) e IK10.   Armario de tipo ensamblado para instalaci¾n mural o sobre z¾calo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte  inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos.  La puerta es reversible y de apertura 120Q o 180Q seg·n la versi¾n del armario. M·ltiples opciones de accesorios de instalaci¾n; placa montaje trasera, variada gama de sistemas de cierre, z¾calos y pies de suelo, fijaci¾n a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc.|
+~C|N_MC34125044003||C-Pantalán R  (Muelle Deportivo)|9153.8|110320|0|
+~D|N_MC34125044003|H01A0030\1\30\H01A0040\1\35\N_C12E4TM160L\1\1\N_LV426913\1\3\N_LV426864\1\1\N_16332\1\1\N_A9A26500\1\3\N_A9R81240\1\3\N_A9F79216\1\3\N_A9A26976\1\7\N_A9F79210\1\4\N_CCT15225\1\1\N_LGY416048\1\1\N_NSYTRV22\1\14\N_NSYTRV62\1\6\N_LVS03004\1\5\N_LVS04200\1\1\N_C11E44V100L\1\2\N_LVS04225\1\1\N_LVS04226\1\1\N_NSYPLA1253G\1\1\N_NSYPMB125\1\1\N_NSYPAPLA125G\1\1\N_NSYCR55WU2\1\1\N_NSYCCOTHC\1\1\%CI\1\0.08\|
+~T|N_MC34125044003|Cuadro de la gama THALASSA de Schneider Electric modelo PLA o similar con las siguientes características: Fabricado en poliéster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65  (versión cerrada) e IK10.   Armario de tipo ensamblado para instalación mural o sobre zócalo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte  inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos.  La puerta es reversible y de apertura 120Q o 180Q según la versión del armario. Múltiples opciones de accesorios de instalación; placa montaje trasera, variada gama de sistemas de cierre, zócalos y pies de suelo, fijación a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc. Según esquema unifilar del proyecto y fichas técnicas.Totalmente montado, probado y funcionando.|
+~C|N_MC34125044004|UN|C-Pantalán S  (Muelle Deportivo)|15352.09|110320|0|
+~D|N_MC34125044004|H01A0030\1\30\H01A0040\1\35\N_NSYTRV22\1\16\N_LVS04054\1\1\N_CCT15225\1\1\N_A9F79216\1\1\N_A9R81240\1\3\N_LV426913\1\4\N_C11E44V100L\1\4\N_A9A26500\1\3\N_16332\1\1\N_A9A26976\1\8\N_A9F79210\1\7\N_LV429375\1\1\N_LV429387\1\1\N_C40N42D400\1\1\N_LVS08868\1\2\N_LVS04200\1\2\N_LV432594\1\1\N_LVS03073\1\1\N_LVS03205\1\4\N_NSYTRV62\1\6\N_LVS03004\1\5\N_NSYPLA12103G\1\1\N_NSYPMB1210\1\1\N_NSYPAPLA125G\1\2\N_NSYCR55WU2\1\1\N_NSYCCOTHC\1\1\%CI\1\0.08\|
+~T|N_MC34125044004| Cuadro de la gama THALASSA de Schneider Electric modelo PLA con las siguientes caracterøsticas:                                                                                                              Fabricado en poliÚster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65  (versi¾n cerrada) e IK10.   Armario de tipo ensamblado para instalaci¾n mural o sobre z¾calo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte  inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos.  La puerta es reversible y de apertura 120Q o 180Q seg·n la versi¾n del armario. M·ltiples opciones de accesorios de instalaci¾n; placa montaje trasera, variada gama de sistemas de cierre, z¾calos y pies de suelo, fijaci¾n a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc.|
+~C|N_NSYCCOTHC|UN|Termostato|17.81|190925|3|
+~C|N_NSYCR55WU2|UN|Resist. Cal. Alum. 55W, 110-250V|82|190925|3|
+~C|N_NSYPAPLA125G|UN|Puerta interior para PLA1250x500 7035|280.9|190925|3|
+~C|N_NSYPLA12103G|UN|Arm pol PLA 1250x1000x320 Cerrado 7035|1360.22|190925|3|
+~C|N_NSYPLA1253G|UN|Arm pol PLA 1250x500x320 Cerrado 7035|1108.23|190925|3|
+~C|N_NSYPMB1210|UN|Placa montaje baquelita /PLA1210|308.43|190925|3|
+~C|N_NSYPMB125|UN|Placa montaje baquelita /PLA125|181.44|190925|3|
+~C|N_NSYTRV22|UN|Linergy TR- Tornillo, 2pts, 2,5mm“, gris|1.28|190925|3|
+~C|N_NSYTRV62|UN|Linergy TR- Tornillo, 2pts, 6mm“, gris|1.91|190925|3|
+~C|N_QAB0065|h|Dumper hidr crg frtl 3000kg|12.32|110625|2|
+~T|N_QAB0065|Dumper hidráulico carga frontal, con descarga de la tolva controlada mediante mecanismo hidráulico de 3000 kilogramos de capacidad, incluso seguro.|
+~C|N_V01IBB0100|m|Conductor unipolar de cobre 2x2,5+T mm², H07RN-F/DN-F, CPR Eca|3.81|020625|3|
+~T|N_V01IBB0100|Conductor unipolar de cobre de 50 mm², aislamiento de polietileno reticulado XLPE, cubierta de PVC, CPR Eca, 0,6/1 kV, para instalaciones enterradas.|
+~C|N_V01IBB0300|m|Conductor unipolar de cobre 1x16mm², H07RN-F/DN-F, CPR Eca|8.91|020625|3|
+~T|N_V01IBB0300|Conductor unipolar de cobre de 50 mm², aislamiento de polietileno reticulado XLPE, cubierta de PVC, CPR Eca, 0,6/1 kV, para instalaciones enterradas.|
+~C|N_V01IBB0600|m|Conductor unipolar de cobre 4x16+T mm², H07RN-F/DN-F, CPR Eca|33.91|020625|3|
+~T|N_V01IBB0600|Conductor unipolar de cobre de 50 mm², aislamiento de polietileno reticulado XLPE, cubierta de PVC, CPR Eca, 0,6/1 kV, para instalaciones enterradas.|
+~C|N_V01IBB0700|m|Conductor unipolar de cobre 4x1x25mm², H07RN-F/DN-F, CPR Eca|10.01|020625|3|
+~T|N_V01IBB0700|Conductor unipolar de cobre de 50 mm², aislamiento de polietileno reticulado XLPE, cubierta de PVC, CPR Eca, 0,6/1 kV, para instalaciones enterradas.|
+~C|N_Z01ABDB0100|m|Conductor de B.T. 2x2,5 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca|4.81|110320|0|
+~D|N_Z01ABDB0100|H01A0030\1\0.02\H01A0040\1\0.02\N_V01IBB0100\1\1\%CI\1\0.08\|
+~T|N_Z01ABDB0100|Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 2x2,5+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando.|
+~C|N_Z01ABDB0600|m|Conductor de B.T. 4x16 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca|37.39|110320|0|
+~D|N_Z01ABDB0600|H01A0030\1\0.02\H01A0040\1\0.02\N_V01IBB0600\1\1\%CI\1\0.08\|
+~T|N_Z01ABDB0600|Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 4x16+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando.|
+~C|N_Z01ABDB0700|m|Conductor de B.T. 4x25 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca|53.63|110320|0|
+~D|N_Z01ABDB0700|H01A0030\1\0.02\H01A0040\1\0.02\N_V01IBB0700\1\4\N_V01IBB0300\1\1\%CI\1\0.08\|
+~T|N_Z01ABDB0700|Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 4x25+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando.|
+~C|QAA0020|h|Retroexcavadora 72 kW|37.87|040425|2|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 96 kW|44.83|040425|2|
+~T|QAA0070|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~C|QAA0100|h|Excavadora sobre neumáticos, 105 kW|57.81|261110|2|
+~T|QAA0100|Excavadoras sobre neumáticos, 105 kW, peso en orden de trabajo 15410 kg|
+~C|QAB0030|h|Camión basculante 15 t|39.15|040425|2|
+~T|QAB0030|Camión basculante 15 t|
+~C|QAC0010|h|Camión grúa 20 t|38.45|040425|2|
+~T|QAC0010|Camión grúa de 20 t, pluma de 23 m|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.28|040425|2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|QBC0010|h|Martillo eléctrico manual picador.|5.84|090424|2|
+~T|QBC0010|Martillo eléctrico manual picador.|
+~C|QBD0020|h|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|6.96|040425|2|
+~T|QBD0020|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|
+~M|CAPÍTULO 01\N_MC34125044003|1\1\|1||
+~M|CAPÍTULO 01\N_D01G1000|1\2\|1|\Pantalán R\1\\\\1\\\\\\|
+~M|CAPÍTULO 01\D01B0030|1\3\|1.8|\Pantalán R\1\1.2\1.5\\1\\\\\\|
+~M|CAPÍTULO 01\D07AA0010|1\4\|0.16|\Zócalo\2\0.32\0.1\\\\2\0.5\0.1\\1\\\\\\|
+~M|CAPÍTULO 01\D07L0030|1\5\|0.16|\Zócalo\2\0.32\0.1\\\\2\0.5\0.1\\1\\\\\\|
+~M|CAPÍTULO 01\D07N0010|1\7\|1.8|\Pantalán R\1\1.2\1.5\\1\\\\\\|
+~M|CAPÍTULO 01\D28BB0140|1\8\|0.16|\Zócalo\2\0.32\0.1\\\\2\0.5\0.1\\1\\\\\\|
+~M|CAPÍTULO 01\N_Z01ABDB0100|1\10\|170|\Al1\1\85\\\\Al2\1\85\\\1\\\\\\|
+~M|CAPÍTULO 01\N_Z01ABDB0600|1\11\|85|\1D\1\85\\\1\\\\\\|
+~M|CAPÍTULO 01\N_Z01ABDB0700|1\12\|85|\1I\1\85\\\1\\\\\\|
+~M|CAPÍTULO 01\D02C0010|1\13\|3.6|\Posible nueva canalización\5\0.6\1.2\\1\\\\\\|
+~M|CAPÍTULO 01\D02D0060|1\14\|2.4|\Posible nueva canalización\5\0.6\0.8\\1\\\\\\|
+~M|CAPÍTULO 01\D29JAB0010|1\15\|5|\1D\1\5\\\1\\\\\\|
+~M|CAPÍTULO 01\D29JAB0030|1\16\|5|\1I\1\5\\\1\\\\\\|
+~M|CAPÍTULO 01\D29JAA0200|1\17\|10|\Al1\1\5\\\\Al2\1\5\\\1\\\\\\|
+~M|CAPÍTULO 02\N_MC34125044004|2\1\|1||
+~M|CAPÍTULO 02\N_D01G1100|2\2\|1|\Pantalán S\1\\\\1\\\\\\|
+~M|CAPÍTULO 02\D01B0030|2\3\|1.8|\Pantalán S\1\1.2\1.5\\1\\\\\\|
+~M|CAPÍTULO 02\D07AA0010|2\4\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 02\D07L0030|2\5\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 02\D28BB0140|2\6\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 02\D07N0010|2\7\|1.8|\Pantalán S\1\1.2\1.5\\1\\\\\\|
+~M|CAPÍTULO 02\N_Z01ABDB0100|2\8\|190|\Al1\1\95\\\\Al2\1\95\\\1\\\\\\|
+~M|CAPÍTULO 02\N_Z01ABDB0600|2\9\|285|\1D\1\95\\\\2D\1\95\\\\1I\1\95\\\1\\\\\\|
+~M|CAPÍTULO 02\N_Z01ABDB0700|2\10\|145|\2I\1\145\\\1\\\\\\|
+~M|CAPÍTULO 02\D02C0010|2\11\|3.6|\Posible nueva canalización\5\0.6\1.2\\1\\\\\\|
+~M|CAPÍTULO 02\D02D0060|2\12\|2.4|\Posible nueva canalización\5\0.6\0.8\\1\\\\\\|
+~M|CAPÍTULO 02\D29JAB0010|2\13\|15|\1D\1\5\\\\2D\1\5\\\\1I\1\5\\\1\\\\\\|
+~M|CAPÍTULO 02\D29JAB0030|2\14\|5|\2I\1\5\\\1\\\\\\|
+~M|CAPÍTULO 02\D29JAA0200|2\15\|10|\Al1\1\5\\\\Al2\1\5\\\1\\\\\\|
+~M|CAPÍTULO 03\N_MC34125044000|3\1\|1||
+~M|CAPÍTULO 03\N_D01G1100|3\2\|1|\Pantalán T\1\\\\1\\\\\\|
+~M|CAPÍTULO 03\D01B0030|3\3\|1.8|\Pantalán T\1\1.2\1.5\\1\\\\\\|
+~M|CAPÍTULO 03\D07AA0010|3\4\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 03\D07L0030|3\5\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 03\D28BB0140|3\6\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 03\D07N0010|3\7\|1.8|\Pantalán T\1\1.2\1.5\\1\\\\\\|
+~M|CAPÍTULO 03\N_Z01ABDB0100|3\8\|240|\Al1\1\120\\\\Al2\1\120\\\1\\\\\\|
+~M|CAPÍTULO 03\N_Z01ABDB0600|3\9\|480|\1D\1\120\\\\2D\1\120\\\\1I\1\120\\\\2I\1\120\\\1\\\\\\|
+~M|CAPÍTULO 03\D02C0010|3\10\|3.6|\Posible nueva canalización\5\0.6\1.2\\1\\\\\\|
+~M|CAPÍTULO 03\D02D0060|3\11\|2.4|\Posible nueva canalización\5\0.6\0.8\\1\\\\\\|
+~M|CAPÍTULO 03\D29JAB0010|3\12\|20|\1D\1\5\\\\2D\1\5\\\\1I\1\5\\\\2I\1\5\\\1\\\\\\|
+~M|CAPÍTULO 03\D29JAA0200|3\13\|10|\Al1\1\5\\\\Al2\1\5\\\1\\\\\\|
+~M|CAPÍTULO 04\N_MC34125044001|4\1\|1||
+~M|CAPÍTULO 04\N_D01G1000|4\2\|1|\Pantalán Z\1\\\\1\\\\\\|
+~M|CAPÍTULO 04\D01B0030|4\3\|0.2|\Pantalán Z\1\0.2\1\\1\\\\\\|
+~M|CAPÍTULO 04\D07AA0010|4\4\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 04\D07L0030|4\5\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 04\D28BB0140|4\6\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 04\D07N0010|4\7\|0.2|\Pantalán Z\1\0.2\1\\1\\\\\\|
+~M|CAPÍTULO 04\N_Z01ABDB0100|4\8\|170|\Al1\1\85\\\\Al2\1\85\\\1\\\\\\|
+~M|CAPÍTULO 04\N_Z01ABDB0600|4\9\|170|\1D\1\85\\\\1I\1\85\\\1\\\\\\|
+~M|CAPÍTULO 04\D02C0010|4\10\|3.6|\Posible nueva canalización\5\0.6\1.2\\1\\\\\\|
+~M|CAPÍTULO 04\D02D0060|4\11\|2.4|\Posible nueva canalización\5\0.6\0.8\\1\\\\\\|
+~M|CAPÍTULO 04\D29JAB0010|4\12\|10|\1D\1\5\\\\2D\1\5\\\1\\\\\\|
+~M|CAPÍTULO 04\D29JAA0200|4\13\|10|\Al1\1\5\\\\Al2\1\5\\\1\\\\\\|
+~M|CAPÍTULO 05\N_MC34125044002|5\1\|1||
+~M|CAPÍTULO 05\N_D01G1000|5\2\|1|\Pantalán Dique Este\1\\\\1\\\\\\|
+~M|CAPÍTULO 05\D01B0030|5\3\|0.64|\Pantalán Dique Este\1\0.4\1\\\\1\0.4\0.6\\1\\\\\\|
+~M|CAPÍTULO 05\D07AA0010|5\4\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 05\D07L0030|5\5\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 05\D28BB0140|5\6\|0.26|\Zócalo\2\0.32\0.1\\\\2\1\0.1\\1\\\\\\|
+~M|CAPÍTULO 05\D07N0010|5\9\|0.64|\Pantalán Dique Este\1\0.4\1\\\\1\0.4\0.6\\1\\\\\\|
+~M|CAPÍTULO 06\06.01|6\1\|1||
+~M|CAPÍTULO 07\GRNO.2b|7\1\|0.3||
+~M|CAPÍTULO 07\GRNT.2aa|7\2\|0.86||
+~M|CAPÍTULO 07\GRNT.2ba|7\3\|0.25||
+~M|CAPÍTULO 07\GRNT.2da|7\4\|0.01||
+~M|CAPÍTULO 07\GRNT.2ha|7\5\|1.87||
+~M|CAPÍTULO 07\GRNT.2ja|7\6\|0.17||
+~M|CAPÍTULO 07\GRPO.3eb|7\7\|1||
+~M|CAPÍTULO 07\MMRB.2b|7\8\|1||
+~M|CAPÍTULO 07\GRTT.3b|7\9\|39.99||
+~M|CAPÍTULO 07\GRNT.5ac|7\10\|6||
+~M|CAPÍTULO 07\GRNT.5bc|7\11\|3||
+~M|CAPÍTULO 07\GRPT.1ab|7\12\|2||
+~M|CAPÍTULO 07\GRTD.1a|7\13\|39.99||
+~M|CAPÍTULO 07\GRND.2a|7\14\|0.25||
+~M|CAPÍTULO 07\GRND.8a|7\15\|1.87||
+~M|CAPÍTULO 07\GRND10b|7\16\|0.17||
+~M|CAPÍTULO 07\GRPD.1ge|7\17\|1||
+~M|CAPÍTULO 07\GRND11a|7\18\|1||

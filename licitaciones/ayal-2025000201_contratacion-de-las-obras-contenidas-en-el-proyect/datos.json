@@ -1,0 +1,1008 @@
+{
+ "expediente": "AYAL-2025000201",
+ "organismo": "Junta de Gobierno del Ayuntamiento de Almería",
+ "titulo": "Contratación de las obras contenidas en el proyecto de Mejora de la eficiencia energética e introducción de energías renovables de los edificios municipales en la urbanización EL TOYO vinculados al destino turístico Cabo de Gata Paraíso del Turismo Activo",
+ "fecha": "2025-12-30",
+ "importe_anuncio": "479387.14 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Tzl5MAAEzJQte9J9dO0l3u762RJSoHne01XvA3rQjZqflLGgOofB%2BFkEqpJpTZ%2B6RYVz49PkydtIw0CPQ4dxS%2BgzrDwUYfKXX0UH6%2BRTvS97QB3HKyQaFUExmUVQCerk",
+ "provincia": "Almería",
+ "comunidad": "Andalucía",
+ "archivo_origen": "AYAL-2025000201_TOYOOrev2.bc3",
+ "total_bc3": 402846.34,
+ "suma_partidas": 402846.34,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "01",
+   "resumen": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "importe": 94190.74
+  },
+  {
+   "codigo": "02",
+   "resumen": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "importe": 235347.67
+  },
+  {
+   "codigo": "03",
+   "resumen": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "importe": 66036.58
+  },
+  {
+   "codigo": "04",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 5116.23
+  },
+  {
+   "codigo": "05",
+   "resumen": "GESTION RCD",
+   "importe": 1452.69
+  },
+  {
+   "codigo": "06",
+   "resumen": "CARTEL DE OBRA",
+   "importe": 702.43
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "TOROIDE",
+   "unidad": "",
+   "resumen": "TRANSFORMADOR TOROIDAL NUCLEO ABIERTO TA80P 100/5",
+   "cantidad": 3.0,
+   "precio": 152.17,
+   "importe": 456.51,
+   "descripcion": ""
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "SMART",
+   "unidad": "",
+   "resumen": "FRONIUS SMART METER TS 5KA-3 o similar.",
+   "cantidad": 1.0,
+   "precio": 156.3,
+   "importe": 156.3,
+   "descripcion": "Fronius Smart Meter TS 5kA-3 fases(43,0001,0046), o similar."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "INVERSOR",
+   "unidad": "",
+   "resumen": "INVERSOR DE RED FRONIUS VERTO 30KW, O SIMILAR",
+   "cantidad": 2.0,
+   "precio": 2452.24,
+   "importe": 4904.48,
+   "descripcion": "Potencia 29 990 AC 29 990 W DC 45 000 W Eficiencia 97,8% Fase Trifásico MPPT 4 Display No Conector DC MC4 Optimizadores no Protección IP IP66 Baterías compatibles no Dimensiones 86,5 x 57,4 x 27,8 cm Peso 41,75kg"
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "ESTRU 4",
+   "unidad": "",
+   "resumen": "lastre bordillo",
+   "cantidad": 312.0,
+   "precio": 5.06,
+   "importe": 1578.72,
+   "descripcion": ""
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "BATERI",
+   "unidad": "",
+   "resumen": "SONNENBATERIA TRIFASICA 11 kWH, O SIMILAR",
+   "cantidad": 6.0,
+   "precio": 8401.43,
+   "importe": 50408.58,
+   "descripcion": "Módulo batería BYD Premium HVS 2,56 kWh - 102,4 V TRIFASICA"
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "091MF0020A",
+   "unidad": "",
+   "resumen": "Jinko Solar Tiger neo JKM480N-60HL4-V), o similar",
+   "cantidad": 126.0,
+   "precio": 128.93,
+   "importe": 16245.18,
+   "descripcion": "Módulo solar fotovoltaico de células de silicio monocristalino, potencia máxima (Wp) 480 W, tensión en circuito abierto (Voc) 42.7 V, modelo JINKO Solar 480W TIGER NEO 60HL4 Monocristalino , o similar, dimensiones 1903x1134x30 mm, peso 24,2 kg, con caja de conexiones con diodos, cables y conectores. Incluso accesorios de montaje y material de conexionado eléctrico. El precio no incluye la estructura soporte."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "091EST001A",
+   "unidad": "",
+   "resumen": "ESTRUCTURA 1 MODULO",
+   "cantidad": 126.0,
+   "precio": 66.24,
+   "importe": 8346.24,
+   "descripcion": "Estructura soporte para módulo solar fotovoltaico, de acero galvanizado, sobre cubierta plana. Incluso accesorios de montaje y elementos de fijación.Inclinación 15º ."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "091CO0002A",
+   "unidad": "",
+   "resumen": "SONEN POWER METER O SIMILAR",
+   "cantidad": 1.0,
+   "precio": 242.54,
+   "importe": 242.54,
+   "descripcion": "sonen power meter medidor de potencia solar wm271-eu-c-3ph, o similar, totalmente instalado."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EWW00020E",
+   "unidad": "u",
+   "resumen": "CAJA SUPERFICIE MODULAR IP65 2X18 MODULOS",
+   "cantidad": 1.0,
+   "precio": 60.82,
+   "importe": 60.82,
+   "descripcion": "Caja para cuadro auxiliar, superficie con capacidad 23x182 módulos, IP65, incluso ayudas de albañilería; construido según REBT. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EWW00019E",
+   "unidad": "u",
+   "resumen": "CAJA SUPERFICIE MODULAR IP65 3X12 MODULOS",
+   "cantidad": 1.0,
+   "precio": 70.68,
+   "importe": 70.68,
+   "descripcion": "Caja para cuadro auxiliar, superficie con capacidad 3x12 módulos, IP65, incluso ayudas de albañilería; construido según REBT. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EPP00105A",
+   "unidad": "m",
+   "resumen": "CIRCUITO TIERRA 1x6 mm2 H07V-K VERDEAMARILLO",
+   "cantidad": 200.0,
+   "precio": 1.76,
+   "importe": 352.0,
+   "descripcion": "Línea de puesta a tierra instalada con conductor de H07V-K de 6 mm2 de sección nominal, para puesta a tierra de inversores; construida según REBT. Medida longitud ejecutada. Incluyendo material auxiliar para su correcta instalación."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EIM00319A",
+   "unidad": "u",
+   "resumen": "SECCIONADOR CORTE EN CARGA 160A IV",
+   "cantidad": 1.0,
+   "precio": 323.32,
+   "importe": 323.32,
+   "descripcion": "seccionador corte en carga, tetrapolar (4P), intensidad nominal 160 A, poder de corte 15 kA a 400 V, , construido según REBT y normas de la compañía suministradora. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EIM00307A",
+   "unidad": "u",
+   "resumen": "INTERRUPTOR AUTOMÁTICO MAGNETOTÉRMICO TETRAPOLAR DE 63 A",
+   "cantidad": 2.0,
+   "precio": 73.75,
+   "importe": 147.5,
+   "descripcion": "Interruptor automático magnetotérmico tetrapolar de 63A de intensidad nominal, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EID00029A",
+   "unidad": "u",
+   "resumen": "INTERRUPTOR DIFERENCIAL TIPO A IIII, INT. N. 100 A SENS. 0,30 A",
+   "cantidad": 1.0,
+   "precio": 354.01,
+   "importe": 354.01,
+   "descripcion": "Interruptor diferencial tipo A inmunizado, IIII de 100 A de intensidad nominal y 0,30 A de sensibilidad,de Shneider o eqiovalente, para montar en carril DIN, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EID00029",
+   "unidad": "u",
+   "resumen": "INTERRUPTOR DIFERENCIAL TIPO A IIII, INT. N. 63 A SENS. 0,30 A",
+   "cantidad": 2.0,
+   "precio": 143.91,
+   "importe": 287.82,
+   "descripcion": "Interruptor diferencial tipo A inmunizado, IIII de 63 A de intensidad nominal y 0,30 A de sensibilidad, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EFP001100",
+   "unidad": "Ud",
+   "resumen": "PROTECTOR CONTRA SOBRETENSIONES 63A 15KA",
+   "cantidad": 3.0,
+   "precio": 154.53,
+   "importe": 463.59,
+   "descripcion": ""
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EFP00001",
+   "unidad": "Ud",
+   "resumen": "FUSIBLE AEREO MC4 15A",
+   "cantidad": 12.0,
+   "precio": 12.55,
+   "importe": 150.6,
+   "descripcion": "Fusible Aéreo MC4 15 A . Totalmente instalado"
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EFCC00002A",
+   "unidad": "m",
+   "resumen": "CABLE SOLAR H1Z2Z2-K 0.6/1KV 6mm2 Cu NEGRO",
+   "cantidad": 550.0,
+   "precio": 1.44,
+   "importe": 792.0,
+   "descripcion": "Cable EXZHELLENT Class Solar H1Z2Z2-K 1,8 kV DC - 0,6/1 kV AC de 6 mm2 de sección de cobre en color negro para polo positivo. No propagación de la llama según UNE-EN 60332-1 e IEC 60332-1. Totalmente instalado, conectado incluyendo material auxiliar y conexiones MC4, instalado según REBT. ."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08EFCC00001A",
+   "unidad": "m",
+   "resumen": "CABLE SOLAR H1Z2Z2-K 0.6/1KV 6mm2 Cu ROJO",
+   "cantidad": 550.0,
+   "precio": 1.44,
+   "importe": 792.0,
+   "descripcion": "Cable EXZHELLENT Class Solar H1Z2Z2-K 1,8 kV DC - 0,6/1 kV AC de 6 mm2 de sección de cobre en color Rojo para polo positivo. No propagación de la llama según UNE-EN 60332-1 e IEC 60332-1. Totalmente instalado, conectado incluyendo material auxiliar y conexiones MC4, instalado según REBT. ."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08ECW003A",
+   "unidad": "M",
+   "resumen": "BANDEJA REJIBAND 60X100 EXTERIOR CON TAPA",
+   "cantidad": 230.0,
+   "precio": 9.33,
+   "importe": 2145.9,
+   "descripcion": "Bandeja de chapa perforada y reforzada de acero de 60, mm de altura, 100 mm ancho con acabado en galvanizado sendzimir o galvanizado caliente, con borde de seguridad. Rejiband o similar, con tapa para exterior para soporte y conducción de cables eléctricos en cargas medias y ligeras ,incluso pp de soportes y accesorios, en montaje en pared o techo"
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08ECW0011A",
+   "unidad": "M",
+   "resumen": "TUBO CORRUGADO Ø36MM",
+   "cantidad": 50.0,
+   "precio": 3.19,
+   "importe": 159.5,
+   "descripcion": "tubo corrugado Ø36mm para soporte y conducción de cables eléctricos en cargas medias y ligeras ,incluso pp de soportes y accesorios, en montaje en pared o techo"
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08ECW0010A",
+   "unidad": "M",
+   "resumen": "TUBO CORRUGADO Ø21MM",
+   "cantidad": 200.0,
+   "precio": 2.41,
+   "importe": 482.0,
+   "descripcion": "tubo corrugado Ø21mm para soporte y conducción de cables eléctricos en cargas medias y ligeras ,incluso pp de soportes y accesorios, en montaje en pared o techo"
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08ECC00256A",
+   "unidad": "m",
+   "resumen": "CIRCUITO 4x50 mm2 +1x25mm2 RZ1-K(AS) SUPERFICIE",
+   "cantidad": 115.0,
+   "precio": 33.86,
+   "importe": 3893.9,
+   "descripcion": "Circuito tetrapolar, instalado con cable de cobre de cuatro conductores de 50 mm2 y uno de 25mm2 de sección nomina RZ1-K(AS) baja emision de humos y gases, instalado bajo tubo, canaleta o patinillo en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08ECC00250A",
+   "unidad": "m",
+   "resumen": "CIRCUITO 4x6+1x6 mm2 RZ1-K(AS SUPERFICIE",
+   "cantidad": 15.0,
+   "precio": 9.83,
+   "importe": 147.45,
+   "descripcion": "Circuito trifasico, instalado con cable de cobre de cuatro conductores de 6 mm2 y uno de 6 mm2 TT, sección nomina RZ1-K(AS) baja emision de humos y gases, instalado bajo tubo, canaleta o patinillo en montaje superficial,, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08ECC00247A",
+   "unidad": "m",
+   "resumen": "CIRCUITO 4x16+1x16 mm2 RZ1-K(AS SUPERFICIE",
+   "cantidad": 15.0,
+   "precio": 15.84,
+   "importe": 237.6,
+   "descripcion": "Circuito trifasico, instalado con cable de cobre de cuatro conductores de 16 mm2 y uno de 16 mm2 TT, sección nomina RZ1-K(AS) baja emision de humos y gases, instalado bajo tubo, canaleta o patinillo en montaje superficial,, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08ECC00229",
+   "unidad": "m",
+   "resumen": "CIRCUITO TRIFÁSICO 4x25+1x16 mm2 SUPERFICIE",
+   "cantidad": 50.0,
+   "precio": 17.37,
+   "importe": 868.5,
+   "descripcion": "Circuito trifasico, instalado con cable de cobre de cuatro conductores de 25 mm2 y uno de 16 mm2, de sección nominal, aislado con tubo de PVC rígido de 29 mm de diámetro y 1,25 mm pared, en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado."
+  },
+  {
+   "capitulo": "INSTALACION FOTOVOLTAICA ACTUACION TIPO A",
+   "codigo": "08ECC00200A",
+   "unidad": "m",
+   "resumen": "CIRCUITO COMUNICACION EIB 2X2x0.8MM2",
+   "cantidad": 100.0,
+   "precio": 1.23,
+   "importe": 123.0,
+   "descripcion": "Circuito comunicacion cable EIB 2x2x0.8mm2t ,, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. medida longitud ejecutadao."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00240A",
+   "unidad": "u",
+   "resumen": "LUMINARIA CIRCULAR DOWNLIGTH DN142B 20S/840 WIA-E UGR19",
+   "cantidad": 339.0,
+   "precio": 105.84,
+   "importe": 35879.76,
+   "descripcion": "Luminaria circular fija de techo tipo Downlight,PHILIPS CoreLine Downlight gen5, o equiivalente. 20.4 W, D200 mm, 2250 lm, 4000 K, Interruptor , Interact Ready, UGR19, Reflector facetado, IP20/54 con telegestion,incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00241A",
+   "unidad": "u",
+   "resumen": "LUMINARIA SUPERFICIE TCKTS 20S/840 WIA PCC",
+   "cantidad": 74.0,
+   "precio": 246.91,
+   "importe": 18271.34,
+   "descripcion": "Luminaria circular fija de techo tipo, SUPERFICIE TCKTS 20S/840 WIA PCC.o equiivalente. 16.5.4 W, D218 mm, 2279 lm, 4000 K, Interruptor , montaje superficie en exterior con telegestion, incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00242A",
+   "unidad": "u",
+   "resumen": "LUMINARIA BAÑO PARED WALKBY Plus WW-8W-IN220/240V-50/60Hz",
+   "cantidad": 32.0,
+   "precio": 256.77,
+   "importe": 8216.64,
+   "descripcion": "Luminaria baño pared ,PHILIPS WALKBY Plus WW-8W-IN220/240V-50/60Hzexterior o similar , adaptacion mediante filtro Clearstar o similar para obtener Tº color <2700 ºK incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00244A",
+   "unidad": "u",
+   "resumen": "LUMINARIA LINEA WT120C G2 LED27S/840 PSU L1200",
+   "cantidad": 45.0,
+   "precio": 78.42,
+   "importe": 3528.9,
+   "descripcion": "Luminaria en linea PHILIPS WT120C G2 LED27S/840 PSU L1200 CoreLine Estanca.o equiivalente. G2, 20.50 W, L1200 mm,2700 lm, 4000 K, Interruptor , Interact Ready, Haz ancho, Esmerilado, IP65, IK08 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00245A",
+   "unidad": "u",
+   "resumen": "LUMINARIA LINEA WT120C G2 LED40S/840 WIA L1200",
+   "cantidad": 79.0,
+   "precio": 145.5,
+   "importe": 11494.5,
+   "descripcion": "Luminaria en linea PHILIPS WT120C G2 LED40S/840 WIA L1200 CoreLine Estanca .o equiivalente. G2, 30 W, L1200 mm, 4000 lm, 4000 K, Interruptor , Interact Ready, Haz ancho, Esmerilado, IP65, IK08 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00246A",
+   "unidad": "u",
+   "resumen": "LUMINARIA LINEA WT120C G2 LED40S/840 PSU L1200",
+   "cantidad": 3.0,
+   "precio": 80.4,
+   "importe": 241.2,
+   "descripcion": "Luminaria en linea PHILIPS WT120C G2 LED40S/840 PSU L1200 Coreline Panel gen6, .o equiivalente.26 W, 600x600 mm, VPC, 3600 lm, 4000 K, Interruptor , Interact Ready incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00247A",
+   "unidad": "u",
+   "resumen": "PROYECTOR BY122X G5 LED200S/840 SIA WB H4",
+   "cantidad": 88.0,
+   "precio": 469.96,
+   "importe": 41356.48,
+   "descripcion": "PROYECTOR PHILIPS BY122X G5 LED200S/840 SIA WB H4 CoreLine Highbay Gen5,.o equiivalente. 133 W, 20000 lm, 4000 K, Interruptor , Interact Ready, Haz ancho, H4, IP65, IK05 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00248A",
+   "unidad": "u",
+   "resumen": "PROYECTOR BVP LED 550 4S/840 PSM (A35/A557A65)",
+   "cantidad": 36.0,
+   "precio": 1492.02,
+   "importe": 53712.72,
+   "descripcion": "PROYECTOR PHILIPS BVP LED 550 4S/840 PSM (A35/A557A65) GentleSpace gen4, High efficiency,.o equiivalente. 338 W, SMT, 55000 lm, 4000 K, Interruptor , Interact Ready, Simétrica, H4, IP65, IK03 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00249A",
+   "unidad": "u",
+   "resumen": "PROYECTOR BVP125 LED73-4S/740 OFA52",
+   "cantidad": 18.0,
+   "precio": 278.67,
+   "importe": 5016.06,
+   "descripcion": "PROYECTOR PHILIPS BVP125 LED73-4S/740 OFA52 43 W, SMT, 6278 lm, 4000 K, .o equiivalente. Interruptor , Interact Ready, Asimétrica, H4, IP66, IK03 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00250A",
+   "unidad": "u",
+   "resumen": "PROYECTOR BVP657 LED750-4S/740 PSM A35-NB MSP CM4",
+   "cantidad": 2.0,
+   "precio": 1600.14,
+   "importe": 3200.28,
+   "descripcion": "PROYECTOR PHILIPS BVP657 LED750-4S/740 S ALU PSU ClearFlood Large, .o equiivalente. 475 W, 75000 lm, 4000 K, CRI70, Simétrica, IP66 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "01IEW0000A",
+   "unidad": "u",
+   "resumen": "DESMONTADO DE LUMINARIA SUSPENDIDA",
+   "cantidad": 24.0,
+   "precio": 4.49,
+   "importe": 107.76,
+   "descripcion": "Desmontaje de luminaria interior situada a menos de 3 m de altura, suspendida con medios manuales, sin deteriorar los elementos constructivos a los que pueda estar sujeta, tapado de huecos en caso de no ser reemplazada por otra luminaria, y carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "01IEW0001A",
+   "unidad": "u",
+   "resumen": "DESMONTADO DE LUMINARIA EN PARED O TECHO BAJA ALTURA",
+   "cantidad": 265.0,
+   "precio": 3.64,
+   "importe": 964.6,
+   "descripcion": "Desmontaje de luminaria interior o exterior situada en pared o techo a menos de 3.5 m de altura, con medios manuales, sin deteriorar los elementos constructivos a los que pueda estar sujeta, limpieza de pared en la posicion de la luminaria y retirada de elementos de sujeccion.Tapado de huecos en caso de no ser reemplazada por otra luminaria. Carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "01IEW0002A",
+   "unidad": "u",
+   "resumen": "DESMONTADO DE LUMINARIA PROYECTOR EN ALTURA.",
+   "cantidad": 99.0,
+   "precio": 6.59,
+   "importe": 652.41,
+   "descripcion": "Desmontaje de luminaria interior o exterior situada a mas de 3 m de altura, con medios manuales, con medidas de seguridad adecuadas, sin deteriorar los elementos constructivos a los que pueda estar sujeta, limpieza de pared en la posicion de la luminaria y retirada de elementos de sujeccion. Tapado de huecos en caso de no ser reemplazada por otra luminaria.Carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "01IEW0003A",
+   "unidad": "u",
+   "resumen": "DESMONTADO DE LUMINARIA PROYECTOR EN ALTURA CON PLATAFORMA",
+   "cantidad": 70.0,
+   "precio": 11.83,
+   "importe": 828.1,
+   "descripcion": "Desmontaje de luminaria interior o exterior situada a mas de 3 m de altura, con medios mecanicos, plataforma elevadora o con medidas de seguridad adecuadas, sin deteriorar los elementos constructivos a los que pueda estar sujeta, limpieza de pared en la posicion de la luminaria y retirada de elementos de sujeccion.Tapado de huecos en caso de no ser reemplazada por otra luminaria. Carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "01IEW0004A",
+   "unidad": "u",
+   "resumen": "DESMONTADO DE LUMINARIA EN FALSO TECHO",
+   "cantidad": 488.0,
+   "precio": 4.9,
+   "importe": 2391.2,
+   "descripcion": "Desmontaje de luminaria interior situada a menos de 3.5 m de altura, en falso techo con medios manuales, sin deteriorar los elementos constructivos a los que pueda estar sujeta,Tapado de huecos en caso de no ser reemplazada por otra luminaria. y carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00239A",
+   "unidad": "u",
+   "resumen": "LUMINARIA CIRCULAR DOWNLIGTH DN142B 10S/PSD WR IP54",
+   "cantidad": 136.0,
+   "precio": 104.86,
+   "importe": 14260.96,
+   "descripcion": "Luminaria circular fija de techo tipo Downlight,PHILIPS CoreLine Downlight DN142B 10S/PSD WR IP54 gen5, .o equiivalente. 9.84 W, D150 mm, 1200 lm, 4000 K, Interruptor , Interact Ready, UGR19, Reflector facetado, IP20/54 con telegestion,regulacion intensidad segun luz diurna, incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00238A",
+   "unidad": "u",
+   "resumen": "LUMINARIA CIRCULAR DOWNLIGTH DN142B 20S/840 PSU WR IP54",
+   "cantidad": 30.0,
+   "precio": 78.92,
+   "importe": 2367.6,
+   "descripcion": "Luminaria circular fija de techo tipo Downlight,PHILIPS CoreLine Downlight gen PSU WR IP54, .o equiivalente.19.2.4 W, D200 mm, 2350 lm, 4000 K, Interruptor , Interact Ready, UGR19, Reflector facetado, IP20/54 con telegestion,incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00237A",
+   "unidad": "u",
+   "resumen": "LUMINARIA CIRCULAR DOWNLIGTH DN142B10S/PSU WR IP54",
+   "cantidad": 10.0,
+   "precio": 78.72,
+   "importe": 787.2,
+   "descripcion": "Luminaria circular fija de techo tipo Downlight,PHILIPS CoreLine Downlight gen DN142B10S/PSU.o equiivalente. WR IP54, 9.8 W, D150 mm, 1200 lm, 4000 K, Interruptor , Interact Ready, UGR19, Reflector facetado, IP20/54 con telegestion,incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00236A",
+   "unidad": "u",
+   "resumen": "PANEL CORELINE RC132V G6 36S/840 WIA W60L60 OC",
+   "cantidad": 8.0,
+   "precio": 111.96,
+   "importe": 895.68,
+   "descripcion": "Luminariat,PHILIPS PANEL CORELINE RC132V G6 36S/840 WIA W60L60 OC,.o equiivalente. 26 W, 600X600 mm, 3600 lm, 4000 K, Interruptor , Interact Ready, UGR19, con telegestion,incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00235A",
+   "unidad": "u",
+   "resumen": "LUMINARIA CORELINE RS150B LED12-WB-840 SPOT",
+   "cantidad": 19.0,
+   "precio": 38.97,
+   "importe": 740.43,
+   "descripcion": "Luminaria circular fija de techo tipo Downlight,PHILIPS CORELINE RS150B LED12-WB-840 SPOT gen5, .o equiivalente. 12.34 W, D78 mm, 1320 lm, 4000 K,recessed spot gen 2 UGR19, Reflector facetado, IP20/54 con telegestion,, incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00234A",
+   "unidad": "u",
+   "resumen": "LUMINARIA CORELINE BN126C LED22S/840 PSU L600",
+   "cantidad": 27.0,
+   "precio": 42.91,
+   "importe": 1158.57,
+   "descripcion": "Luminaria CORELINE BN126C LED22S/840 PSU L600, 17 W, L600 mm, 2200 lm, 4000 K,,.o equiivalente. IP20/ incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Instalación empotrada. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00251A",
+   "unidad": "u",
+   "resumen": "PROYECTOR BVP440 LED1460-4S/740 PSM DW ALU MSP CM5",
+   "cantidad": 8.0,
+   "precio": 2023.72,
+   "importe": 16189.76,
+   "descripcion": "PROYECTOR PHILIPS PROYECTOR BVP440 LED1460-4S/740 PSM DW ALU MSP CM5 8735 W, 14600 lm, 4000 K, CRI70, .o equiivalente.Simétrica, IP66 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,. Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00252A",
+   "unidad": "u",
+   "resumen": "PROYECTOR BVP656 LED600-4S/740 PSM A35-NB MSP CM4",
+   "cantidad": 8.0,
+   "precio": 891.33,
+   "importe": 7130.64,
+   "descripcion": "PROYECTOR PHILIPS PROYECTOR BVP656 LED600-4S/740 PSM A35-NB MSP CM4 340 W, 60000 lm, 4000 K, CRI70, IP66 .o equiivalente.incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08WII00253A",
+   "unidad": "u",
+   "resumen": "PROYECTOR BVP130 LED300-4S/740 OFA52 ALU CM4 D28 C",
+   "cantidad": 4.0,
+   "precio": 608.22,
+   "importe": 2432.88,
+   "descripcion": "PROYECTOR PHILIPS ROYECTOR BVP130 LED300-4S/740 OFA52 ALU CM4 D28 C 209.9 W, 35500 lm, 4000 K, CRI70, IP66 adaptacion mediante filtro Clearstar o similar para obtener Tº color <2700 ºK .o equiivalente. incluso desmontado de la existente y trasporte a almacenes Ayuntamiento, Medida al unidad instalada y regulada con telegestion."
+  },
+  {
+   "capitulo": "INSTALACION ILUMINACION ACTUACION TIPO B",
+   "codigo": "08ECC00126",
+   "unidad": "m",
+   "resumen": "CIRCUITO MONOFÁSICO 3x1,5 mm2 SUPERFICIE",
+   "cantidad": 600.0,
+   "precio": 5.87,
+   "importe": 3522.0,
+   "descripcion": "Circuito monofásico,instalado con cable de cobre de tres conductores de 1,5 mm2 de sección nominal, aislado con tubo de PVC rígido de 13 mm de diámetro y 1 mm de pared, en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00406A",
+   "unidad": "u",
+   "resumen": "INTERRUPTOR INALAMBRICO INTERACT",
+   "cantidad": 13.0,
+   "precio": 118.03,
+   "importe": 1534.39,
+   "descripcion": "interruptor inalambrico INTERACT Philips modelo UID8480/10 ZGP Switch Dim 4B. .o equiivalente. Instalado y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00408A",
+   "unidad": "u",
+   "resumen": "CONTROLADOR LED XITANIUM SR BRIDGE",
+   "cantidad": 9.0,
+   "precio": 177.86,
+   "importe": 1600.74,
+   "descripcion": "Controlado led PhilipsCONTROLADOR LED XITANIUM SR BRIDGE con fuente alimentacion DALI 2.0..o equiivalente. Instalado y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00409A",
+   "unidad": "u",
+   "resumen": "LCN1840/05 INTERACT GATEWAY",
+   "cantidad": 8.0,
+   "precio": 433.54,
+   "importe": 3468.32,
+   "descripcion": "Controlador led Philips LCN1840/05 INTERACT GATEWAY wireless,.o equiivalente. Instalado en sistema de telegestion y regulado, instalado a una distancia maxima de 15,m de la primera luminaria para una zona de 200 luminarias controladas por sistema INTERACT, incluso cable de conexion a internet rj45 cat 6,a toma rj45 existente. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00410A",
+   "unidad": "u",
+   "resumen": "SC200B/02 SR SENSOR WH",
+   "cantidad": 57.0,
+   "precio": 168.77,
+   "importe": 9619.89,
+   "descripcion": "sensor led Philips SC200B/02 SR SENSOR WH wireless .o equiivalente., Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00411A",
+   "unidad": "u",
+   "resumen": "SA0500/05",
+   "cantidad": 57.0,
+   "precio": 32.7,
+   "importe": 1863.9,
+   "descripcion": "sensor led Philips SA0500/05 wireless,.o equiivalente. Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00412A",
+   "unidad": "u",
+   "resumen": "DALI EXTENDER",
+   "cantidad": 57.0,
+   "precio": 67.72,
+   "importe": 3860.04,
+   "descripcion": "Elemento control sistema DALI Philips DALI EXTENDER .o equiivalente. Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00413A",
+   "unidad": "u",
+   "resumen": "OCC 0101A/02 DL BP SENSOR WH",
+   "cantidad": 37.0,
+   "precio": 151.02,
+   "importe": 5587.74,
+   "descripcion": "sensor led Philips OCC 0101A/02 DL BP SENSOR WH wireless,.o equiivalente. Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00414A",
+   "unidad": "u",
+   "resumen": "OCC 0100A/02 DL BP SENSOR WH",
+   "cantidad": 13.0,
+   "precio": 124.39,
+   "importe": 1617.07,
+   "descripcion": "sensor led Philips OCC 0100A/02 DL BP SENSOR WH wireless, .o equiivalente. Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00415A",
+   "unidad": "u",
+   "resumen": "SENSOR MOVIMIENTO LRM1070/00 DET ST",
+   "cantidad": 41.0,
+   "precio": 80.14,
+   "importe": 3285.74,
+   "descripcion": "sensor Philips SENSOR MOVIMIENTO LRM1070/00 DET ST wireless, .o equiivalente. Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00416A",
+   "unidad": "u",
+   "resumen": "SENSOR MOVIMIENTO LRM1080/00 DET ST IR",
+   "cantidad": 26.0,
+   "precio": 102.24,
+   "importe": 2658.24,
+   "descripcion": "sensor PhilipsSENSOR MOVIMIENTO LRM1080/00 DET ST IR wireless, .o equiivalente. Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00417A",
+   "unidad": "u",
+   "resumen": "SENSOR MOVIMIENTO LRH1070/00 SURFACE BOX",
+   "cantidad": 65.0,
+   "precio": 14.63,
+   "importe": 950.95,
+   "descripcion": "sensor superficie PhilipsSENSOR MOVIMIENTO LRH1070/00 SURFACE BOX wireless, .o equiivalente. Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00418A",
+   "unidad": "u",
+   "resumen": "SENSOR LCN3120/05 OCC-DL SENSOR IA CM IP65 WH",
+   "cantidad": 10.0,
+   "precio": 96.13,
+   "importe": 961.3,
+   "descripcion": "sensor Philips LCN3120/05 OCC-DL SENSOR IA CM IP65 WH wireless, .o equiivalente. Instalado en sistema de telegestion y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00419A",
+   "unidad": "u",
+   "resumen": "MODULO CONTROL ILUMINACION DACM-DYNET",
+   "cantidad": 6.0,
+   "precio": 80.54,
+   "importe": 483.24,
+   "descripcion": "MODULO CONTROL ILUMINACION DACM-DYNET , .o equiivalente. Instalado en sistema de telegestion pistas deportivas y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00420A",
+   "unidad": "u",
+   "resumen": "DYSPLAY CONTROL ILUMINACION PADPE-WW-X",
+   "cantidad": 6.0,
+   "precio": 226.53,
+   "importe": 1359.18,
+   "descripcion": "DYSPLAY CONTROL ILUMINACION PADPE-WW-X , .o equiivalente. Instalado en sistema de telegestion pistas deportivas y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00421A",
+   "unidad": "u",
+   "resumen": "INTERACT SPORT CONTROL CPU LFC7731/00",
+   "cantidad": 4.0,
+   "precio": 370.44,
+   "importe": 1481.76,
+   "descripcion": "componente interact sport INTERACT SPORT CONTROL CPU LFC7731/00, .o equiivalente. Instalado en sistema de telegestion pistas deportivas y regulado. ,"
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00422A",
+   "unidad": "u",
+   "resumen": "INTERACT SPORT CONTROL LFC7590",
+   "cantidad": 4.0,
+   "precio": 44.61,
+   "importe": 178.44,
+   "descripcion": "componente interact sport INTERACT SPORT CONTROL LFC7590 .o equiivalente.proteccion sobretensiones Instalado en cuadro de mando y proteccion existente de pistas deportivas. Regulado y probado."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00423A",
+   "unidad": "u",
+   "resumen": "INTERACT SPORT CONTROL LCA7588/00 2J6A41BGF GSM",
+   "cantidad": 4.0,
+   "precio": 46.02,
+   "importe": 184.08,
+   "descripcion": "componente interact sportINTERACT SPORT CONTROL LCA7588/00 2J6A41BGF GSM antena 1.5 m .o equiivalente.Instalado en cuadro de mando y proteccion existente de pistas deportivas. Regulado y probado."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00424A",
+   "unidad": "u",
+   "resumen": "INTERACT SPORT BASE LOGIC TRANSMISOR LFC7710",
+   "cantidad": 8.0,
+   "precio": 275.85,
+   "importe": 2206.8,
+   "descripcion": "componente interact sportINTERACT SPORT BASE LOGIC TRANSMISOR LFC7710 .o equiivalente.Instalado en cuadro de mando y proteccion existente de pistas deportivas. Regulado y probado."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00425A",
+   "unidad": "u",
+   "resumen": "INTERACT SPORT LCU7725/00 CODED MAIS TRASNFORMER",
+   "cantidad": 8.0,
+   "precio": 306.43,
+   "importe": 2451.44,
+   "descripcion": "componente interact sportINTERACT SPORT LCU7725/00 CODED MAIS TRASNFORMER.o equiivalente. Instalado en cuadro de mando y proteccion existente de pistas deportivas. Regulado y probado."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00426A",
+   "unidad": "u",
+   "resumen": "SUPRESOR DE ARCO MONTAJE EN CARRIL DIN",
+   "cantidad": 9.0,
+   "precio": 36.72,
+   "importe": 330.48,
+   "descripcion": "Instalado en cuadro de mando y proteccion existente de pistas deportivas."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00450A",
+   "unidad": "u",
+   "resumen": "PUESTA EN MARCHA Y FORMACION TELEGESTION PISTAS DEPORTIVAS",
+   "cantidad": 1.0,
+   "precio": 3135.75,
+   "importe": 3135.75,
+   "descripcion": "Puesta en marcha y formacion de personal para manipulacion del sistema de telegestion en pìstas deportivas exteriores e interiores."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00451A",
+   "unidad": "u",
+   "resumen": "PUESTA EN MARCHA Y FORMACION TELEGESTION ILUMINACION INTERIOR",
+   "cantidad": 1.0,
+   "precio": 11497.72,
+   "importe": 11497.72,
+   "descripcion": "Puesta en marcha y formacion de personal para manipulacion del sistema de telegestion en interiores."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00452A",
+   "unidad": "u",
+   "resumen": "PC COMPATIBLE 64 BITS",
+   "cantidad": 1.0,
+   "precio": 838.47,
+   "importe": 838.47,
+   "descripcion": "PC compatible con las siguientes caracteriticas: Sistema operativo de 64bits: Windows 7 SP1/Windows 8/Windows 2008 R2 Server o Procesador Intel Xeon at 3.33GHz o 16Gb de RAM o Disco duro con 50GB libres para el programa o Tarjeta de Ethernet o 1 Puerto USB libre."
+  },
+  {
+   "capitulo": "TELEGESTION Y CONTROL ACTUACION TIPO C",
+   "codigo": "08EIM00453A",
+   "unidad": "u",
+   "resumen": "LICENCIAS USO SOFWARE TELEGESTIION PISTAS 10 AÑOS VALIDEZ",
+   "cantidad": 1.0,
+   "precio": 4880.9,
+   "importe": 4880.9,
+   "descripcion": "licencia de uso para sofwarte de telegestion en alumbrado , para 40 unidades de IAS REC tablet service y 10 unidades de IAS rec sheduling aplication License."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INDIVIDUALES",
+   "codigo": "19SIC90001",
+   "unidad": "u",
+   "resumen": "CASCO SEG. CONTRA IMPACTOS POLIETILENO ALTA",
+   "cantidad": 3.0,
+   "precio": 0.84,
+   "importe": 2.52,
+   "descripcion": "Casco de seguridad contra impactos polietileno alta densidad según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INDIVIDUALES",
+   "codigo": "19SIC20003",
+   "unidad": "u",
+   "resumen": "GAFAS MONTURA POLICARBONATO PROTECCIONES LATERALES",
+   "cantidad": 3.0,
+   "precio": 8.02,
+   "importe": 24.06,
+   "descripcion": "Gafas de montura de policarbonato, con protecciones laterales integradas, de polcarbonato anti-rayado para trabajos con riesgos de impactos en ojos, según R.D.1407/1992. Medida la unidad en obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INDIVIDUALES",
+   "codigo": "19SIT90008",
+   "unidad": "u",
+   "resumen": "CHALECO REFLECTANTE POLIÉSTER, SEGURIDAD VIAL",
+   "cantidad": 3.0,
+   "precio": 1.36,
+   "importe": 4.08,
+   "descripcion": "Chaleco reflectante confeccionado con tejido fluorescente y tiras de tela reflectante 100% poliéster, para seguridad vial en general según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INDIVIDUALES",
+   "codigo": "19SIM90001",
+   "unidad": "u",
+   "resumen": "PAR GUANTES RIESGOS MECÁNICOS MÍN. PIEL FLOR CERDO",
+   "cantidad": 3.0,
+   "precio": 1.11,
+   "importe": 3.33,
+   "descripcion": "Par de guantes de protección para riesgos mecánicos mínimos, fabricado en piel de flor de cerdo, según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INDIVIDUALES",
+   "codigo": "19SIP90001",
+   "unidad": "u",
+   "resumen": "PAR ZAPATOS SEGURIDAD PIEL AFELPADA, PLANTILLA Y PUNTERA MET.",
+   "cantidad": 3.0,
+   "precio": 10.18,
+   "importe": 30.54,
+   "descripcion": "Par de zapatos de seguridad contra riesgos mecánicos, fabricados en piel afelpada, plantilla y puntera metálica, piso antideslizante según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INDIVIDUALES",
+   "codigo": "19SIT90002",
+   "unidad": "u",
+   "resumen": "ARNÉS ANTICAÍDAS DE POLIÉSTER",
+   "cantidad": 2.0,
+   "precio": 11.34,
+   "importe": 22.68,
+   "descripcion": "Arnés anticaídas de poliéster, anillas de acero, cuerda de longitud y mosquetón de acero, con hombreras y perneras regulables según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > COLECTIVAS",
+   "codigo": "19SSA00041",
+   "unidad": "m",
+   "resumen": "CORDÓN DE BALIZAMIENTO REFLECTANTE",
+   "cantidad": 30.0,
+   "precio": 3.76,
+   "importe": 112.8,
+   "descripcion": "Cordón de balizamiento reflectante, sobre soporte de acero de diámetro 10 mm, incluso colocación de acuerdo con las especificaciones y modelos del R.D. 485/97. Medida la longitud ejecutada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > COLECTIVAS",
+   "codigo": "19SSS90211",
+   "unidad": "u",
+   "resumen": "SEÑAL PVC. \"ADVERTENCIA\" 30 cm SOPORTE MET.",
+   "cantidad": 2.0,
+   "precio": 5.55,
+   "importe": 11.1,
+   "descripcion": "Señal de seguridad PVC 2 mm tipo advertencia de 30 cm, con soporte metálico de 50 mm de diámetro, incluso colocación y p.p. de desmontaje de acuerdo con R.D. 485/97. Medida la cantidad ejecutada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > COLECTIVAS",
+   "codigo": "19SSS90101",
+   "unidad": "u",
+   "resumen": "SEÑAL METÁLICA \"OBLIG. PROH.\" 42 cm, CON SOPORTE METÁLICO",
+   "cantidad": 20.0,
+   "precio": 10.93,
+   "importe": 218.6,
+   "descripcion": "Señal de seguridad metálica tipo obligación o prohibición de 42 cm, con soporte metálico de 50 mm de diám., incluso colocación, de acuerdo R.D. 485/97 y p.p. de desmontaje. Medida la cantidad ejecutada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > COLECTIVAS",
+   "codigo": "19SSA00051F",
+   "unidad": "m",
+   "resumen": "VALLA OBRA CON TRIPODE",
+   "cantidad": 7.0,
+   "precio": 4.33,
+   "importe": 30.31,
+   "descripcion": "Ud. Valla de obra de 800x200 mm. de una banda con trípode, terminación en pintura normal dos co- lores rojo y blanco, incluso colocación y desmontado. (20 usos) Valla tripod"
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > COLECTIVAS",
+   "codigo": "LINEA1",
+   "unidad": "m",
+   "resumen": "Linea de vida en cubierta plana",
+   "cantidad": 160.0,
+   "precio": 13.93,
+   "importe": 2228.8,
+   "descripcion": "instalacion de linea de vida permanente de anclaje permanente de cable de acero, con amortiguador caida, incluso anclajes , certificada y montada sobre cubierta plana."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > COLECTIVAS",
+   "codigo": "ESCAL1",
+   "unidad": "u",
+   "resumen": "ESCALERA SEGURIDAD CON JAULA 4,5M",
+   "cantidad": 2.0,
+   "precio": 1054.36,
+   "importe": 2108.72,
+   "descripcion": "Escalera vertical de seguridad con jaula de protección altura a salvar 4.5 m modelo SVS2 o equivalente, ancho 60 cm jaula de 69x69x69 cm en acero galvanizado, altura de barandilla 112 mm, altura libre hasta jaula 220/300 mm, incluso anclajes a muro de fabrica u hormigon. Montadao en obra incluso ayudas albañileria"
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > GENERALES",
+   "codigo": "19SIT90002A",
+   "unidad": "u",
+   "resumen": "BOTIQUIN DE OBRA",
+   "cantidad": 1.0,
+   "precio": 55.87,
+   "importe": 55.87,
+   "descripcion": "Arnés anticaídas de poliéster, anillas de acero, cuerda de longitud y mosquetón de acero, con hombreras y perneras regulables según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > GENERALES",
+   "codigo": "08PIE00023",
+   "unidad": "u",
+   "resumen": "EXTINTOR MÓVIL, DE POLVO ABC, 6 kg",
+   "cantidad": 2.0,
+   "precio": 34.13,
+   "importe": 68.26,
+   "descripcion": "Extintor móvil, de polvo ABC, con 6 kg de capacidad eficacia 13-A, 89-B, formado por recipiente de chapa de acero electrosoldada, con presión incorporada, homologado por el M.I., según rgto. de recipientes a presión, válvula de descarga, de asiento con palanca para interrupción, manómetro, herrajes de cuelgue, placa de timbre, incluso pequeño material, montaje y ayudas de albañilería; instalado según CTE y RIPCI. Medida la cantidad ejecutada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > REUNION Y MANO OBRA SEGURIDAD",
+   "codigo": "F641001",
+   "unidad": "",
+   "resumen": "REUNION CORRDINACION S.Y.S",
+   "cantidad": 2.0,
+   "precio": 84.81,
+   "importe": 169.62,
+   "descripcion": "REUNIÓN DE COORDINACIÓN EN MATERIA DE SEGURIDAD Y SALUD ENTRE EL TÉCNICO DE PREVENCIÓN DE LA CONTRATA DESIGNADO PARA LA OBRA, JEFE DE OBRA, DIRECTOR DE OBRA Y EL COORDINADOR DE SEGURIDAD Y SALUD EN EJECUCIÓN"
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > REUNION Y MANO OBRA SEGURIDAD",
+   "codigo": "F641002",
+   "unidad": "",
+   "resumen": "HORA EQUIPO SEGURIDAD Y SALUD",
+   "cantidad": 1.0,
+   "precio": 24.94,
+   "importe": 24.94,
+   "descripcion": "HORA DE EQUIPO DE SEGURIDAD Y SALUD EN OBRA, COMPUESTO POR DOS TRABAJA- DORES CON CATEGORÍA DE PEÓN Y AYUDANTE ESPECIALIZADO EN SEGURI- DAD Y SALUD DEDICADO A LA INSTALACIÓN, MANTENIMIENTO, REPOSICIÓN Y CONSERVACIÓN DE LAS MEDIDAS RECOGIDAS EN EL PLAN O ESTUDIO DE SE- GURIDAD Y SALUD DE LA OBRA, ASÍ COMO LA REGULACIÓN DEL TRÁFICO Y CUANTAS TAREAS RELACIONADAS CON LA SEGURIDAD Y SALUD SE CONSIDE- REN OPORTUNAS"
+  },
+  {
+   "capitulo": "GESTION RCD",
+   "codigo": "F70111",
+   "unidad": "U",
+   "resumen": "CARGA Y TRASPORTE RCDs INERTES CONTENEDOR 7M3",
+   "cantidad": 7.0,
+   "precio": 149.66,
+   "importe": 1047.62,
+   "descripcion": "Transporte de residuos inertes de materiales de construccion e instalaciones de alumbrado y electricidad,producidos en obras de construcción y/o demolición, con contenedor de 7 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor."
+  },
+  {
+   "capitulo": "GESTION RCD",
+   "codigo": "F70112",
+   "unidad": "u",
+   "resumen": "CANON VERTIDO RCD CAT III SEPARADO Y LIMPIO",
+   "cantidad": 7.0,
+   "precio": 47.89,
+   "importe": 335.23,
+   "descripcion": "Canon de vertido por entrega de contenedor de 7 m³ con residuos inertes, producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos"
+  },
+  {
+   "capitulo": "GESTION RCD",
+   "codigo": "F70113",
+   "unidad": "U",
+   "resumen": "CONTENEDOR EN OBRA",
+   "cantidad": 2.0,
+   "precio": 34.92,
+   "importe": 69.84,
+   "descripcion": ""
+  },
+  {
+   "capitulo": "CARTEL DE OBRA",
+   "codigo": "6.1",
+   "unidad": "UD",
+   "resumen": "CARTEL DE OBRA 3.60X2,40M",
+   "cantidad": 1.0,
+   "precio": 702.43,
+   "importe": 702.43,
+   "descripcion": "CARTEL DE OBRA DE 3.60X2.40 CON TIPOGRAFIA DEL PROYECTO ”obras de mejora de la eficiencia energética e introducción de energías renovables en los edificios municipales en la Urbanización “EL TOYO” vinculados al destino turístico cabo de gata paraíso de turismo activo. Enmarcado en el plan de recuperación transformación y resiliencia. Financiado por la unión europea. NEXTGENERATIONEU\" indicando presupuesto de adjudicacion, empresa adjudicataria y plazo de ejecucion. montado sobre estructura provisional durante periodo de ejecucion de la obra."
+  }
+ ]
+}

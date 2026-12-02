@@ -1,0 +1,332 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%%CI|%|Costos Indirectos|3|080326|0|
+~C|%0200|%|Costes directos complementarios|2|170326|0|
+~C|01IFV001|u|MODULO SOLAR FOTOVOLTAICO MONOCRISTALINO 590W|249.18|080326|0|
+~D|01IFV001|TO09005\1\0.8\TA00600\1\0.8\MT35SOL010\1\1\WW00300\1\4\%%CI\1\0.03\|
+~C|01IFV002|u|ESTRUCT. COPLANAR SOPORTE MÓD.FOTOVOLTAICO|162.56|080326|0|
+~D|01IFV002|TO09005\1\0.25\TA00600\1\0.25\mt35sol010\1\1\WW00300\1\4\%%CI\1\0.03\|
+~C|01IFV003|u|BASE HORMIGÓN PREFABRICADO|5.57|080326|0|
+~D|01IFV003|TO09005\1\0.05\TA00600\1\0.05\mt18jbg010aa-\1\1\WW00300\1\1\%%CI\1\0.03\|
+~C|01IFV004|u|INVERSOR TRIFÁSICO 100KW|6194.32|080326|0|
+~D|01IFV004|TO09005\1\6\TA00600\1\6\WW9105\1\1\WW00300\1\10\%%CI\1\0.03\|
+~C|01IFV005|m|CABLE H1Z2Z2-K 1'0/1'0 kV (1'8 kVdc máx),1x6 mm2 Cu, ECA|5.5|080326|0|
+~D|01IFV005|TO01800\1\0.02\TA00500\1\0.02\mt35cun090fn-\1\2\WW00400\1\1\%%CI\1\0.03\|
+~C|01IFV006|m|CIRCUITO EQUIPOTENCIAL TT MÓDULOS|6.69|080326|0|
+~D|01IFV006|TO01800\1\0.02\TA00500\1\0.02\WW9106\1\1\WW00400\1\1\%%CI\1\0.03\|
+~C|01IFV007|m|CIRCUITO EQUIPOTENCIAL TT BANDEJAS|6.69|080326|0|
+~D|01IFV007|TO01800\1\0.02\TA00500\1\0.02\WW9107\1\1\WW00400\1\1\%%CI\1\0.03\|
+~C|01IFV008|m|BANDEJA AISLANTE INTEMPERIE 60x75mm, SOP. CABLES|30.26|080326|0|
+~D|01IFV008|TO01800\1\0.267\TA00500\1\0.133\mt35une001a\1\1\mt35une006a\1\0.667\mt35une015ba\1\0.667\%%CI\1\0.03\|
+~C|01IFV009|u|CUADRO DE MANDO INSTALACIÓN|5465.98|080326|0|
+~D|01IFV009|TO01800\1\3\TA00500\1\1.2\WW9108\1\1\SOBRTT001\1\13\IE05293R\1\13\%%CI\1\0.03\|
+~C|01IFV010|u|CUADRO DE SECCIONAMIENTO INSTALACIÓN DC|4199.87|080326|0|
+~D|01IFV010|TO01800\1\1.5\TA00500\1\0.6\WW9109\1\1\IE10800D\1\1\IE13935B\1\1\WW00400\1\20\WW00300\1\40\%%CI\1\0.03\|
+~C|01IFV011|u|MEDIDOR INTELIGENTE MONOF. INST. FOTOVOLTAICA|202.19|080326|0|
+~D|01IFV011|TO01800\1\0.2\TA00500\1\0.2\WW9110\1\1\WW00400\1\2\%%CI\1\0.03\|
+~C|01IFV012|u|SISTEMA SMART ENERGY MANAGER MONITORIZACIÓN|1697.56|080326|0|
+~D|01IFV012|TO01800\1\6\TA00500\1\6\WW9111\1\1\WW00400\1\2\%%CI\1\0.03\|
+~C|01IFV013|m|CANALIZACION ENTERRADA CON DOBLE TUBO POLIETILENO D PARED|18.66|051222|0|
+~D|01IFV013|ATC00100\1\0.034\TO01800\1\0.034\CH04120\1\0.081\AA00300\1\0.12\UE04700\1\2.02\WW00300\1\0.5\WW00400\1\0.5\%%CI\1\0.03\|
+~C|01IFV014|m|BANDEJA DE REJILLA 200x100 mm|25.82|051222|0|
+~D|01IFV014|TP00100\1\0.4\IE13900\1\1.01\WW00400\1\1\WW00300\1\3\%%CI\1\0.03\|
+~C|01IFV015|m|CIRCUITO 4(1x10)+10 mm² RZ1-K(AS)|14.76|080326|0|
+~D|01IFV015|TO01800\1\0.08\TA00500\1\0.08\P15GW010-as\1\5\WW00300\1\1\%%CI\1\0.03\|
+~C|01IFV016|m|CIRCUITO 4(1x150)+70 mm² RZ1-K(AS)|172.49|051222|0|
+~D|01IFV016|TO01800\1\0.08\TA00500\1\0.08\MG80000\1\0.05\MW00320\1\0.05\P15GW070-as\1\1\P11GW035-as\1\4\WW00300\1\1\%%CI\1\0.03\|
+~C|02IFV001|m3|GESTION DE RESIDUOS|18.46|051222|0|
+~D|02IFV001|TP00200\1\0.05\ME00300\1\0.04\MK00100\1\0.18\EH00012\1\1\%%CI\1\0.03\|
+~C|09.01#||PROTECCIONES INDIVIDUALES|218.47|291024|0|
+~D|09.01#|09.01.01\1\2.66\09.01.02\1\2.66\09.01.03\1\1.33\09.01.04\1\5.32\09.01.05\1\2.66\09.01.06\1\5.32\09.01.07\1\0.76\09.01.08\1\2.66\09.01.09\1\2.66\|
+~C|09.01.01|Ud|CASCO SEGURIDAD CONTRA IMPACTOS DE POLIETILENO ALTA DENSIDAD|3.38|291024|0|
+~D|09.01.01|SS00100\1\1\%%CI\1\0.03\|
+~C|09.01.02|Ud|PAR BOTAS SEGURIDAD PIEL GRABADA, PLANTILLA Y PUNTERA METALICA|31.58|291024|0|
+~D|09.01.02|SS00101\1\1\%%CI\1\0.03\|
+~C|09.01.03|Ud|GAFAS CON MONTURA ACETATO, PATILLAS ADAPTABLES|2.77|291024|0|
+~D|09.01.03|SS00102\1\1\%%CI\1\0.03\|
+~C|09.01.04|Ud|PAR DE GUANTES RIESGOS MECÁNICOS DE PIEL FLOR CERDO|3.16|291024|0|
+~D|09.01.04|SS00103\1\1\%%CI\1\0.03\|
+~C|09.01.05|Ud|PAR DE TAPONES ANTIRRUIDO ESPUMA DE POLIURETANO|0.33|291024|0|
+~D|09.01.05|SS00104\1\1\%%CI\1\0.03\|
+~C|09.01.06|Ud|MASCARILLA AUTO FILTRANTE DE CELULOSA fpp1|2.77|291024|0|
+~D|09.01.06|SS00105\1\1\%%CI\1\0.03\|
+~C|09.01.07|Ud|ARNÉS ANTICAIDAS DE POLIESTER|67.23|291024|0|
+~D|09.01.07|SS00106\1\0.1\SS00107\1\0.1\SS00108\1\1\SS00109\1\1\%%CI\1\0.03\|
+~C|09.01.08|Ud|CHALECO REFLECTANTE POLESTER, SEGURIDAD VIAL|4.98|291024|0|
+~D|09.01.08|SS00110\1\1\%%CI\1\0.03\|
+~C|09.01.09|Ud|TRAJE DE PROTECCIÓN CONTRA LLUVIA DE POLIESTER|9.41|291024|0|
+~D|09.01.09|SS00111\1\1\%%CI\1\0.03\|
+~C|09.02#||PROTECCIONES COLECTIVAS|958.37|291024|0|
+~D|09.02#|09.02.01\1\23.75\09.02.02\1\0.19\09.02.03\1\3.8\09.02.04\1\1.33\09.02.05\1\19\09.02.06\1\38\|
+~C|09.02.01|m2|CERRAMIENTO PROVISIONAL OBRA, MALLA GALVANIZADA C/SOPORTE PREFAB|14.1|080326|0|
+~D|09.02.01|SS00112\1\0.06\SS00113\1\0.08\SS00114\1\0.096\SS00115\1\2\SS00116\1\0.192\TO00100\1\0.1\TP00200\1\0.3\%%CI\1\0.03\|
+~C|09.02.02|Ud|EXTINTOR MANUAL POLVO SECO A.B.C. DE 6 Kg.|11.2|080326|0|
+~D|09.02.02|SS00116\1\1\TP00200\1\0.45\%%CI\1\0.03\|
+~C|09.02.03|Ud|ALQUILER DE PLATAFORMA ELEVADORA|135.57|080326|0|
+~D|09.02.03|mq07ple010bg\1\1\%0200\1\0.02\%%CI\1\0.03\|
+~C|09.02.04|Ud|TAPA DE MADERA PARA PROTECCIÓN DE ARQUETA ABIERTA|13.13|080326|0|
+~D|09.02.04|mt50spa050g\1\0.012\mt50spa101\1\0.103\TP00120\1\0.33\%0200\1\0.02\%%CI\1\0.03\|
+~C|09.02.05|m|VALLADO PERIMETRAL DE DELIMITACIÓN DE EXCAVACIONES ABIERTAS|3.31|080326|0|
+~D|09.02.05|mt50vbe010pk\1\0.02\TP00120\1\0.1\%0200\1\0.02\%%CI\1\0.03\|
+~C|09.02.06|m|CINTA BALIZAMIENTO BICOLOR 8 cm|0.68|291024|0|
+~D|09.02.06|TP00200\1\0.03\P31SB010\1\1.1\%%CI\1\0.03\|
+~A|09.02.06|plástico\colocación\material\color\baliza\cinta\desmontable\|
+~C|09.03#||LOCALES Y SERVICIOS|233.62|291024|0|
+~D|09.03#|09.03.01\1\0.38\09.03.02\1\0.38\09.03.03\1\0.38\09.03.04\1\0.19\09.03.05\1\0.19\|
+~C|09.03.01|Ud|ALQUILER DE CASETA PREFABRICADA PARA OFICINA.|199.46|291024|0|
+~D|09.03.01|SS00128\1\1\%%CI\1\0.03\|
+~C|09.03.02|Ud|ALQUILER DE CASETA PREFABRICADA PARA ALMACÉN|138.52|291024|0|
+~D|09.03.02|SS00129\1\1\%%CI\1\0.03\|
+~C|09.03.03|Ud|ALQUILER DE CASETA PREFABRICADA PARA VESTUARIOS|188.38|291024|0|
+~D|09.03.03|SS00130\1\1\%%CI\1\0.03\|
+~C|09.03.04|Ud|BOTIQUIN DE URGENCIA|142.77|291024|0|
+~D|09.03.04|SS00131\1\1\TP00200\1\0.2\%%CI\1\0.03\|
+~C|09.03.05|Ud|REPOSICIÓN MATERIAL DEL BOTIQUÍN|34.08|080326|0|
+~D|09.03.05|SS00132\1\1\SS00133\1\1\SS00134\1\1\SS00135\1\1\SS00136\1\1\SS00137\1\1\SS00138\1\1\SS00139\1\1\SS00140\1\1\%%CI\1\0.03\|
+~C|AA00300|m3|ARENA GRUESA|13.9|051222|3|
+~C|ALBER1FASE L2##||MEJORA DEL ALBERGUE PROVINCIAL DE CERRO MURIANO (1ª FASE) LOTE 2|146480.12|051222|0|
+~D|ALBER1FASE L2##|CAP.01\1\1\CAP.02\1\1\CAP.03\1\1\|
+~C|ATC00100|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 1ª Y PEÓN ESP.|42.9|210326|1|
+~D|ATC00100|TO00100\1\1\TP00100\1\1\|
+~C|CAP.01#||INSTALACIÓN FOTOVOLTAICA|144039.41|051222|0|
+~D|CAP.01#|01IFV001\1\190\01IFV002\1\190\01IFV003\1\760\01IFV004\1\1\01IFV005\1\818.3\01IFV006\1\306\01IFV007\1\30\01IFV008\1\110.6\01IFV009\1\1\01IFV010\1\1\01IFV011\1\1\01IFV012\1\1\01IFV013\1\141.4\01IFV014\1\33\01IFV015\1\10\01IFV016\1\174.4\|
+~C|CAP.02#||GESTION DE RESIDUOS|1030.25|051222|0|
+~D|CAP.02#|02IFV001\1\55.81\|
+~C|CAP.03#||SEGURIDAD Y SALUD|1410.46|291024|0|
+~D|CAP.03#|09.01\1\1\09.02\1\1\09.03\1\1\|
+~C|CH04120|m3|HORMIGÓN HM-20/P/40/X0, SUMINISTRADO|100.38|210326|3|
+~C|EH00012|m3|Carga, transporte y canon gestión de resíduos en vertedero|8.61|210326|0|
+~C|IE05293R|u|CARTUCHO FUSIBLE 16 A INTENSIDAD|18.86|210326|3|
+~C|IE10800D|u|INTERRUPTOR MAGNETOTÉRMICO IV, DE 160 A|1111|210326|3|
+~C|IE13900|m|BANDEJA DE REJILLA 200X100 mm|14.32|051222|3|
+~C|IE13935B|u|INTERRUPTOR DIFERENCIAL TETRAPOLAR (IV). INT. N. 160 A SEN. 0,03|2537.66|210326|3|
+~C|ME00300|h|PALA CARGADORA|35.54|051222|2|
+~C|MG80000|h|GRÚA TELESCÓPICA S/CAMIÓN 20 t|74.49|051222|2|
+~C|MK00100|h|CAMIÓN BASCULANTE|38.12|051222|2|
+~C|MT35SOL010|u|Moódulo solar fotovoltaico silicio monocristalino 590Wp|205|080326|3|
+~C|MW00320|h|CAMION CON CESTA ELEVADORA BRAZO ARTICULADO|55.5|030326|2|
+~C|P11GW035-as|m|Conductor Rz1-K 0,6/1Kv 1x150 (Cu)|35.1|080326|3|
+~C|P15GW010-as|m|Conductor Rz1-K 0,6/1Kv 1x10 (Cu)|2.05|210326|3|
+~C|P15GW070-as|m|Conductor Rz1-K 0,6/1Kv 1x70 (Cu)|16.48|080326|3|
+~C|P31SB010|m|Cinta balizamiento bicolor 8 cm|0.04|291024|3|
+~A|P31SB010|baliza\color\cinta\|
+~C|SOBRTT001|u|Sobretensiones fotovol TII 1000vdc|354.25|210326|3|
+~C|SS00100|Ud|Casco contra golpes.|3.28|291024|3|
+~C|SS00101|Ud|Par de zapatos de seguridad, con puntera resistente.|30.66|291024|3|
+~C|SS00102|Ud|Gafas de protección con montura universal.|2.69|291024|3|
+~C|SS00103|Ud|Par de guantes contra riesgos mecánicos.|3.07|291024|3|
+~C|SS00104|Ud|Juego de tapones desechables, moldeables, con atenuación acústic|0.32|291024|3|
+~C|SS00105|Ud|Mascarilla autofiltrante contra partículas, FFP1, con válvula de|2.69|291024|3|
+~C|SS00106|Ud|Conector básico (clase B).|23.36|170326|3|
+~C|SS00107|Ud|Cuerda de fibra como elemento de amarre, de longitud fija.|80.69|291024|3|
+~C|SS00108|Ud|Absorbedor de energía..|17.21|291024|3|
+~C|SS00109|Ud|Arnés de asiento.|37.65|291024|3|
+~C|SS00110|Ud|Mono de alta visibilidad, de material reflectante.|4.84|291024|3|
+~C|SS00111|Ud|Traje de protección para trabajos expuestos a la lluvia.|9.14|291024|3|
+~C|SS00112|Ud|Valla trasladable de 3,50x2,00m, malla electrosoldada de 200x100|47.64|170326|3|
+~C|SS00113|Ud|Base prefabricada de hormigón, de 65x24x12 cm, con 8 orificios.|7.43|170326|3|
+~C|SS00114|m|Pletina de acero laminado UNE-EN 10025 S275JR, de 20x4 mm.|1.7|170326|3|
+~C|SS00115|m²|Lona polietileno alta densidad, con tratamiento ultravioleta, co|0.68|170326|3|
+~C|SS00116|Ud|Anclaje mecánico c/taco expansión acero galvan., tuerca y arande|1.58|170326|3|
+~C|SS00128|Ud|Mes alquiler caseta pref. oficina de obra, de 6,00x2,33x2,30 m (|193.65|291024|3|
+~C|SS00129|Ud|Mes alquiler caseta prefabricada almacén, de 3,43x2,33x2,30m (8,|134.48|291024|3|
+~C|SS00130|Ud|Mes alquiler caseta prefabricada vestuarios, de 6,00x2,33x2,30 (|182.89|291024|3|
+~C|SS00131|Ud|Botiquín urgencias equipado c/desinfectantes, antisépticos, gasa|134.48|291024|3|
+~C|SS00132|Ud|Bolsa para hielo, de 250cm³, para reposición de botiquín de urge|4.72|170326|3|
+~C|SS00133|Ud|Apósitos adhesivos, caja de 120 udes., para reposición botiquín|8.52|170326|3|
+~C|SS00134|Ud|Algodón hidrófilo, paquete de 100 g, para reposición de botiquín|1.4|170326|3|
+~C|SS00135|Ud|Esparadrapo, rollo de 5cm ancho y 5m longitud, para reposición d|5.81|170326|3|
+~C|SS00136|Ud|Analgésico (ácido acetilsalicílico), caja de 20 comp., reposició|1.94|170326|3|
+~C|SS00137|Ud|Analgésico (paracetamol), caja de 20 comp. reposición botiquín u|2.17|170326|3|
+~C|SS00138|Ud|Botella agua oxigenada, de 250cm³, para reposición botiquín de u|2.64|170326|3|
+~C|SS00139|Ud|Botella alcohol de 96°, de 250cm³, para reposición de botiquín d|2.09|170326|3|
+~C|SS00140|Ud|Frasco tintura de yodo, de 100cm³, para reposición de botiquín d|3.8|170326|3|
+~C|TA00500|h|AYUDANTE 1ª ELECTRICISTA|20.75|260326|1|
+~C|TA00600|h|Ayudante Instalador de captadores solares|20.75|260326|1|
+~C|TO00100|h|OF. 1ª ALBAÑILERÍA|22.15|210326|1|
+~C|TO01800|h|OF. 1ª ELECTRICISTA|22.15|210326|1|
+~C|TO09005|h|Oficial 1ª Instalador de captadores solares|22.15|210326|1|
+~C|TP00100|h|PEÓN ESPECIAL|20.75|260326|1|
+~C|TP00120|h|Peón Seguridad y Salud.|20.65|260326|1|
+~C|TP00200|h|Peón Ordinario|20.65|260326|1|
+~C|UE04700|m|TUBERÍA POLIETILENO DOBLE PARED DIÁM. 63 mm PARA COND. CABLES|2.77|070326|3|
+~C|WW00300|u|MATERIAL COMPLEMENTARIO O PZAS. ESPECIALES|0.65|210326|3|
+~C|WW00400|u|PEQUEÑO MATERIAL|0.36|210326|3|
+~C|WW9105|u|Inversor trifásico 100kW|5750|080326|3|
+~C|WW9106|m|Circuito equipotencial TT módulos|5.27|080326|0|
+~C|WW9107|m|Circuito equipotencial 16mm2 07HZ1-K (AS)|5.27|080326|3|
+~C|WW9108|u|Cuadro de mando instalación fotovoltaica|365|210326|3|
+~C|WW9109|u|Cadro de mando instalación fotovoltaica DC según proyecto|350|080326|3|
+~C|WW9110|u|Meter monofásico trifásico para instalación fotovoltaica 100kW|187|080326|3|
+~C|WW9111|u|Smart Energy Manager|1390|080326|3|
+~C|mq07ple010bg|Ud|Alquiler diario de cesta elevadora de brazo articulado, motor di|129.04|210326|2|
+~C|mt18jbg010aa-|u|Bloque de hormigón prefabricado 50x20x14cm|2.61|080326|3|
+~C|mt35cun090fn-|m|Cable H1Z2Z2-K 1'0/1'0 kV (1'8/1'8 kVdc máx.),1x6mm2 Cu|2.06|080326|3|
+~C|mt35sol010|u|Estruc.soporte mód.solar fotovoltaico, aluminio, cubierta plan|144.5|080326|3|
+~C|mt35une001a|m|Bandeja perforada PVC, color RAL 7035, de 60x75mm|11.87|080326|3|
+~C|mt35une006a|u|Pieza unión tramos bandeja PVC, color RAL 7035, de 60mm|4.17|080326|3|
+~C|mt35une015ba|u|Soporte horiz. termoplástico libre halógenos, color RAL 7035|9.09|080326|3|
+~C|mt50spa050g|m³|Tabloncillo de madera de pino, dimensiones 15x5,2 cm.|457.02|210326|3|
+~C|mt50spa101|kg|Clavos de acero.|2.01|210326|3|
+~C|mt50vbe010pk|Ud|Valla peatonal de hierro, de 1,10x2,50 m, color amarillo, con ba|54.22|210326|3|
+~T|01IFV001|Suministro y montaje de módulo solar fotovoltaico de células de silicio monocristalino, potencia máxima (Wp) 590 W con tolerancia de +5%, de eficiencia entre el 22% al 25% definida en proyecto específico, clase de protección II, vidrio exterior templado AR Coating Glass, bajo en hierro, de dimensiones y características eléctricas según proyecto específico de la instalación fotovoltaica, dotado de toma de tierra, grado de protección IP65, conexión mediante multicontacto, barrera atornillable, incluso accesorios y parte proporcional de pequeño material para amarre a estructura (no incluida). Completamente instalado y funcionando. Se medirán el númerod e unidades intsladas según especificaciones de proyecto.|
+~T|01IFV002|Estructura soporte para módulo solar fotovoltaico, de acero galvanizado, sobre bloques prefabricados de hormigón, (4 por panel no incluidos en el precio) sobre cubierta plana. Incluso accesorios de montaje, elementos de fijación, replanteo, montaje y fijación. Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto
+|
+~T|01IFV003|Base de hormigón prefabricado 50x20x14 de 25 kg/ud colocados sobre cubierta para anclaje de estructura soporte de paneles fotovoltaicos, incluido talado en cada base para taco SX de 10mm para fijación del soporte. Totalmente montado. Medida la ud colocada|
+~T|01IFV004|Suministro e instalación de inversor fotovoltaico para autoconsumo, trifásico, multi-strings y multi MPPT. Con potencia nominal de salida de 100kW. Permitirá una conexión directa con la red de BT, garantizando la separación galkvánica entre la red de distribución y el equipo de corriente continua.  Modelo y características electricas según proyecto específico, totalmente instalado, montado y puesto en funcionamiento |
+~T|01IFV005|Suministro e instalación de cable eléctrico unipolar, resistente a la intemperie, específico Para instalaciones fotovoltaicas. Designación genérica: H1Z2Z2-K, de 1x6 mm² De sección; Con conductor Flexible clase 5, formado Por hilos De cobre recocido estañado; aislamiento y cubierta a base de compuesto reticulado libre de halógenos, con reacción al fuego clase Eca; tensión de aislamiento asignada de 1 kV (tanto entre conductores como entre conductor y tierra), y tensión de trabajo máxima en corriente continua de 1’8 kV (tanto entre conductores como entre conductor y tierra). Otras características: no propagación de la llama; baja opacidad de humos; máxima resistencia al agua, resistencia al frío, resistencia a los rayos ultravioleta, resistencia a los golpes, resistencia a los agentes químicos, resistencia al ozono y resistencia al calor húmedo. Con una vida estimada de 30 años según IEC 60216. Tendido sobre bandeja o bajo tubo o canal protector. Incluso parte proporcional de piezas de conexión y fijación. Totalmente montado, conexionado en sus extremos, probado y certificado 
+|
+~T|01IFV006|Suministro y montaje de circuito equipotencial de puesta a tierra para módulos fotovoltaicos compuesto por conductor de cobre de 6mm2 07HZ1-K (AS). 
+|
+~T|01IFV007|Suministro y montaje de puesta a tierra para bandejas de rejilla metálica, estructura y módulos fotovoltaicos compuesto por conductor de cobre de 16mm2 07HZ1-K (AS) 
+|
+~T|01IFV008|Suministro e instalación de bandeja perforada, de material aislante (clase II), para soporte y conducción de cables según la norma UNE-EN 61537. De color gris. Dimensiones: 60x75 mm. No propagadora de la llama. Estable frente a los rayos UV y con garantía de buen comportamiento a la intemperie y frente a la acción de los agentes químicos. Resistencia mínima al impacto 5 julios. Incluso ayudas de albañilería y parte proporcional de uniones, soportes (horizontales, verticales, de tejado), otras piezas especiales, material complementario, etc. Con marcado N de AENOR. Completamente instalada y certificada 
+|
+~T|01IFV009|Suministro y montaje de cuadro de mando y protección para instalación fotovoltaica de corriente continua incluyendo protectores de sobretensión transitorias de CC y magnetotérmicos 2/16A CC por cada String (12 ud). Totalmente instalado, rotulado e incluso pequeño material auxiliar 
+|
+~T|01IFV010|Suministro e instalación de cuadro de Seccionamiento DC, según esquema unifilar del proyecto específico de la instalación
+|
+~T|01IFV011|Suministro e instalación de medidor inteligente trifásico de medida indirecta para instalaciones fotovoltaicas de autoconsumo con monitorización de del consumo general de la instalación, producción solar, demanda de instalación y posibilidad de programación para hacer inyección cero. Puerto RS485 para comunicación con el inversor y resto de equipos. Incluido transformadores CT 250A/50mA y cableado de conexión. Totalmente instalado medida la unidad colocada y puesta en funcionamiento 
+|
+~T|01IFV012|Suministro e instalación de dispositivo SMART ENERGY MANAGER, para monitorización de la planta fotovoltaica, control del autoconsumo y limitación de la exportación de energía del sistema fotovoltaico, con función a prueba de fallos para garantizar la seguridad y fiabilidad del sistema incluso formación al personal designado por la Diputación.
+|
+~T|01IFV013|Canalizacion enterrada para alojamiento de linea eléctrica existente, mediante doble tubo protector de polietileno de doble pared, de 90 mm de diámetro, resistencia a compresión mayor de 250 N, suministrado en rollo, colocado sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 10 cm por encima de la generatriz superior de la tubería, sin incluir la excavación ni el posterior relleno principal de las zanjas. Construida según REBT. Totalmente montada, conexionada y probada.
+|
+~T|01IFV014|Bandeja de rejilla de dimensiones 200x100 mm, electrocincada Clase 3 según UNE-EN 61537 para ambientes interiores sin contaminantes, fijada a forjado mediante sistema de cuelgue de longitud variable y soporte en omega. Incluso p.p. de piezas especiales y conexiones. Construido según REBT. Medida la longitud ejecutada|
+~T|01IFV015|Circuito eléctrico para conexión de cuadro fotovoltaica a inversor, en el interior de bandeja (no incluida) y conductores de cobre unipolares aislados para una tensión nominal de RZ1-K(AS) 06/1KV y sección 4(1x10)+10 mm² para pública concurrencia, en sistema trifásico, (activo, neutro y protección), incluído p./p. de cajas de registro y regletas de conexión. 
+|
+~T|01IFV016|Circuito eléctrico para conexión de cuadro fotovoltaica y cuadro general del complejo, en el interior de bandeja (no incluida) o tubo enterrado (no incluido) y conductores de cobre unipolares aislados para una tensión nominal de RZ1-K(AS) 06/1KV y sección 4(1x150)+70 mm² para pública concurrencia, en sistema trifásico, (activo, neutro y protección), incluído p./p. de cajas de registro y regletas de conexión. 
+|
+~T|02IFV001|Gestión de residuos contemplando las medidas necesarias para reutilización, separación, almacenamiento o eliminación de residuos procedentes de la obra segun R.D. 105/2008, incluyendo: realización de un Plan de Gestión de residuos en la obra e inventario de residuos peligrosos generados, retirada de residuos mixtos (hormigón, cerámica, morteros, yesos, plásticos, maderas, metales, etc...) procedentes de la demolición y de la ejecución de la obra y transporte a planta de valorización situada a una distancia máxima de 20 Km, con p.p. de medios auxiliares y carga, transporte a planta o vertedero homologado, descarga y canon gestión y vertido. Medido el volumen esponjado de la unidad ejecutada una vez finalizada la obra.|
+~T|09.01.01|Casco de seguridad contra impactos polietileno alta densidad según R.D. 776/97 y marcado CE. según R.D 1407/92. Se aumenta el Nº de unidades ya que la rotación de operarios de las diferentes subcontratas en Obras similares nos demuetra que el Nº de trabajadores que en algún momento trabajarán en la Obra serán 250 aproximadamente. FCC Construcción, suministra este EPI a cada trabajador que en algún momento intervenga en la Obra. Medida la unidad en Obra|
+~T|09.01.02|Par de botas de seguridad contra riesgos mecánicos, fabricados en piel gravada, plantilla y puntera metálica, piso anitdeslizante, según R.D. 773/97 y marcado CE según R.D 1407/91. Se aumenta el Nº de Unidades ya que el Nº de Operarios derivado del Plan de Seguridad ha sido superior al Nº de Operarios medio establecido en el Estudio. Medida la unidad en Obra.|
+~T|09.01.03|Gafas de montura de acetato, patillas adaptables, visores de vidrio neutro, tratados, templados e inastillables, para trabajos con riesgos de impactos en ojos segun R.D. 773/97 y marcado CE según R.D 1407/91. Se aumenta el Nº de Unidades ya que el Nº de Operarios derivado del Plan de Seguridad ha sido superior al Nº de Operarios medio establecido en el Estudio. Medida la unidad en Obra.|
+~T|09.01.04|Par de guantes de protección para riesgos mecánicos mínimos, fabricado en piel de flor de cerdo, según R.D. 773/97 y marcado CE según R.D 1407/91. Se aumenta el Nº de Unidades ya que el Nº de Operarios derivado del Plan de Seguridad ha sido superior al Nº de Operarios medio establecido en el Estudio. Medida la unidad en Obra.|
+~T|09.01.05|Par de tapones antirruido desechable fabricado espuma de poliuretano, según R.D. 773/97 y marcado CE según R.D 1407/91. Se aumenta el Nº de Unidades ya que el Nº de Operarios derivado del Plan de Seguridad ha sido superior al Nº de Operarios medio establecido en el Estudio. Medida la unidad en Obra.|
+~T|09.01.06|Mascarilla auto filtrante de celulosa para trabajo con polvo y humos, según R.D. 773/97 y marcado CE según R.D 1407/91. Se aumenta el Nº de Unidades ya que el Nº de Operarios derivado del Plan de Seguridad ha sido superior al Nº de Operarios medio establecido en el Estudio. Medida la unidad en Obra.|
+~T|09.01.07|Arnés anticaidas de poliester, anillas de acero, cuerda de longitud y mosquetón de acero, con hombreras y perneras regulables, según R.D. 773/97 y marcado CE según R.D 1407/91. Se aumenta el Nº de Unidades ya que el Nº de Operarios derivado del Plan de Seguridad ha sido superior al Nº de Operarios medio establecido en el Estudio. Medida la unidad en Obra.|
+~T|09.01.08|Chaleco reflectante confeccionado con tejido fluorescente y tiras de tela reflectante 100% poliester, para seguridad vial en general, según R.D. 773/97 y marcado CE según R.D 1407/91. Se aumenta el Nº de unidades ya que la rotación de operarios de las diferentes subcontratas en Obras similares nos demuetra que el Nº de trabajadores que en algún momento trabajarán en la Obra serán 250 aproximadamente. FCC Construcción, suministra este EPI a cada trabajador que en algún momento intervenga en la Obra. Medida la unidad en Obra.|
+~T|09.01.09|Traje de protección contra la lluvia confeccionado en PVC. y soporte de poliester según R.D. 773/97 y marcado CE según R.D 1407/91. Se aumenta el Nº de Unidades ya que el Nº de Operarios derivado del Plan de Seguridad ha sido superior al Nº de Operarios medio establecido en el Estudio. Medida la unidad en Obra.|
+~T|09.02.01|Cerramiento provisional de Obra, realizado con postes cada 3.50 m. de perfiles galvanizados, paños de malla galvanizada de redondo Ø 6 fijada a postes de tubular metálico, igualmente galvanizado, y p.p. de cimentación mediante pies de apoyo de piezas de hormigón prefabricado, acareo del material y ayudas de albañilería para el montaje. Medida la superficie ejecutada.|
+~T|09.02.02|De extintor manual de polvo seco polivalente o ABC de 6 Kg. colocado sobre soporte fijado al paramento vertical, incluido p.p. de pequeño material y desmontaje, según R.D. 1627/97. Valorada en función del número óptimo de utlizaciones. Medida la unidad instalada.|
+~T|09.02.03|Alquiler diario de cesta elevadora de brazo articulado, motor diésel, de 16 m de altura máxima de trabajo.
+Criterio de valoración económica: El precio incluye el mantenimiento y el seguro de responsabilidad civil.
+Incluye: Revisión periódica para garantizar su estabilidad y condiciones de seguridad.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Amortización en forma de alquiler diario, según condiciones definidas en el contrato suscrito con la empresa suministradora.|
+~T|09.02.04|Protección de hueco horizontal de una arqueta de 50x50 cm de sección, durante su proceso de construcción hasta que se coloque su tapa definitiva, realizada mediante tabloncillos de madera de pino de 15x5,2 cm, colocados uno junto a otro hasta cubrir la totalidad del hueco, reforzados en su parte inferior por tres tabloncillos en sentido contrario, fijados con clavos de acero, con rebaje en su refuerzo para alojarla en el hueco de la planta de la arqueta de modo que impida su movimiento horizontal, preparada para soportar una carga puntual de 3 kN. Amortizable en 4 usos.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~T|09.02.05|Delimitación de la zona de excavaciones abiertas mediante vallado perimetral formado por vallas peatonales de hierro, de 1,10x2,50 m, color amarillo, con barrotes verticales montados sobre bastidor de tubo, con dos pies metálicos, amortizables en 20 usos.
+Criterio de medición de proyecto: Longitud medida según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá la longitud realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~T|09.02.06|Cinta de balizamiento bicolor rojo/blanco de material plástico, incluso colocación y desmontaje, s/R.D. 485/97.|
+~T|09.03.01|Mes de alquiler de caseta prefabricada para despacho de oficina en obra, de dimensiones 6,00x2,33x2,30 m (14,00 m²), compuesta por: estructura metálica, cerramiento de chapa con terminación de pintura prelacada, cubierta de chapa, aislamiento interior, instalación de electricidad, tubos fluorescentes y punto de luz exterior, ventanas de aluminio con luna y rejas, puerta de entrada de chapa, suelo de aglomerado revestido con PVC continuo y poliestireno con apoyo en base de chapa y revestimiento de tablero en paredes.
+Criterio de valoración económica: El precio incluye la limpieza y el mantenimiento de la caseta durante el periodo de alquiler.
+Incluye: Montaje, instalación y comprobación.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Amortización en forma de alquiler mensual, según condiciones definidas en el contrato suscrito con la empresa suministradora.|
+~T|09.03.02|Mes de alquiler de caseta prefabricada para almacenamiento en obra de los materiales, la pequeña maquinaria y las herramientas, de dimensiones 3,43x2,05x2,30 m (7,00 m²), compuesta por: estructura metálica, cerramiento de chapa con terminación de pintura prelacada, cubierta de chapa, instalación de electricidad, tubos fluorescentes y punto de luz exterior, ventanas de aluminio con luna y rejas, puerta de entrada de chapa y suelo de aglomerado hidrófugo.
+Criterio de valoración económica: El precio incluye la limpieza y el mantenimiento de la caseta durante el periodo de alquiler.
+Incluye: Montaje, instalación y comprobación.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Amortización en forma de alquiler mensual, según condiciones definidas en el contrato suscrito con la empresa suministradora.|
+~T|09.03.03|Mes de alquiler de caseta prefabricada para vestuarios en obra, de dimensiones 6,00x2,33x2,30 m (14,00 m²), compuesta por: estructura metálica, cerramiento de chapa con terminación de pintura prelacada, cubierta de chapa, aislamiento interior, instalación de electricidad, tubos fluorescentes y punto de luz exterior, ventanas de aluminio con luna y rejas, puerta de entrada de chapa, suelo de aglomerado revestido con PVC continuo y poliestireno con apoyo en base de chapa y revestimiento de tablero en paredes.
+Criterio de valoración económica: El precio incluye la limpieza y el mantenimiento de la caseta durante el periodo de alquiler.
+Incluye: Montaje, instalación y comprobación.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Amortización en forma de alquiler mensual, según condiciones definidas en el contrato suscrito con la empresa suministradora.|
+~T|09.03.04|Botiquín de urgencia para caseta de obra, provisto de desinfectantes y antisépticos autorizados, gasas estériles, algodón hidrófilo, venda, esparadrapo, apósitos adhesivos, un par de tijeras, pinzas, guantes desechables, bolsa de goma para agua y hielo, antiespasmódicos, analgésicos, tónicos cardíacos de urgencia, un torniquete, un termómetro clínico y jeringuillas desechables, fijado al paramento con tornillos y tacos.
+Incluye: Replanteo en el paramento. Colocación y fijación mediante tornillos.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~T|09.03.05|Bolsa de hielo, caja de apósitos, paquete de algodón, rollo de esparadrapo, caja de analgésico de ácido acetilsalicílico, caja de analgésico de paracetamol, botella de agua oxigenada, botella de alcohol de 96°, frasco de tintura de yodo para el botiquín de urgencia colocado en la caseta de obra, durante el transcurso de la obra.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~T|AA00300|Medido el volumen aparente útil descargado|
+~T|ATC00100|Cuadrilla albañilería, formada por oficial 1ª y peón especial.|
+~T|CH04120|Medido el volumen fresco útil descargado|
+~T|IE05293R|Medida la cantidad útil descargada|
+~T|IE10800D|Medida la cantidad útil descargada|
+~T|IE13900|Medida la longitud útil descargada|
+~T|IE13935B|Medida la cantidad útil descargada|
+~T|ME00300|Medidas las horas trabajadas|
+~T|MG80000|Medidas las horas trabajadas|
+~T|MK00100|Medidas las horas trabajadas|
+~T|MW00320|Medidas las horas trabajadas|
+~T|SS00100|Casco contra golpes, EPI de categoría II, según EN 812, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00101|Par de zapatos de seguridad, con puntera resistente a un impacto de hasta 200 J y a una compresión de hasta 15 kN, con resistencia al deslizamiento, EPI de categoría II, según UNE-EN ISO 20344 y UNE-EN ISO 20345, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00102|Gafas de protección con montura universal, EPI de categoría II, según UNE-EN 166, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00103|Par de guantes contra riesgos mecánicos, EPI de categoría II, según UNE-EN 420 y UNE-EN 388, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00104|Juego de tapones desechables, moldeables, con atenuación acústica de 31 dB, EPI de categoría II, según UNE-EN 352-2 y UNE-EN 458, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00105|Mascarilla autofiltrante contra partículas, FFP1, con válvula de exhalación, EPI de categoría III, según UNE-EN 149, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00106|Conector básico (clase B), EPI de categoría III, según UNE-EN 362, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00107|Cuerda de fibra como elemento de amarre, de longitud fija, EPI de categoría III, según UNE-EN 354, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00108|Absorbedor de energía, EPI de categoría III, según UNE-EN 355, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00109|Arnés de asiento, EPI de categoría III, según UNE-EN 813, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00110|Mono de alta visibilidad, de material reflectante, EPI de categoría II, según UNE-EN 471 y UNE-EN 340, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00111|Mono de protección para trabajos expuestos a la lluvia, EPI de categoría I, según UNE-EN 343 y UNE-EN 340, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|SS00112|Valla trasladable de 3,50x2,00 m, formada por panel de malla electrosoldada con pliegues de refuerzo, de 200x100 mm de paso de malla, con alambres horizontales de 5 mm de diámetro y verticales de 4 mm de diámetro, soldados en los extremos a postes verticales de 40 mm de diámetro, acabado galvanizado, para delimitación provisional de zona de obras, incluso argollas para unión de postes.|
+~T|SS00113|Base prefabricada de hormigón, de 65x24x12 cm, con 8 orificios, reforzada con varillas de acero, para soporte de valla trasladable.|
+~T|SS00114|Pletina de acero laminado UNE-EN 10025 S275JR, en perfil plano laminado en caliente, de 20x4 mm, para aplicaciones estructurales.|
+~T|SS00115|Lona de polietileno de alta densidad, con tratamiento ultravioleta, color verde, 60% de porcentaje de cortaviento, con orificios cada 20 cm en todo el perímetro.|
+~T|SS00116|Anclaje mecánico con taco de expansión de acero galvanizado, tuerca y arandela.|
+~T|SS00128|Mes de alquiler de caseta prefabricada para despacho de oficina en obra, de 6,00x2,33x2,30 m (14,00 m²), compuesta por: estructura metálica mediante perfiles conformados en frío; cerramiento de chapa nervada y galvanizada con terminación de pintura prelacada; cubierta de chapa galvanizada ondulada reforzada con perfil de acero; aislamiento interior con lana de vidrio combinada con poliestireno expandido; instalación de electricidad y fuerza con toma exterior a 230 V; tubos fluorescentes y punto de luz exterior; ventanas correderas de aluminio anodizado, con luna de 6 mm y rejas; puerta de entrada de chapa galvanizada de 1 mm con cerradura; suelo de aglomerado revestido con PVC continuo de 2 mm y poliestireno de 50 mm con apoyo en base de chapa galvanizada de sección trapezoidal y revestimiento de tablero melaminado en paredes.|
+~T|SS00129|Mes de alquiler de caseta prefabricada para almacenamiento en obra de materiales, pequeña maquinaria y herramientas, de 3,43x2,05x2,30 m (7,00 m²), compuesta por: estructura metálica mediante perfiles conformados en frío; cerramiento de chapa nervada y galvanizada con terminación de pintura prelacada; cubierta de chapa galvanizada ondulada reforzada con perfil de acero; instalación de electricidad y fuerza con toma exterior a 230 V; tubos fluorescentes y punto de luz exterior; ventanas correderas de aluminio anodizado, con luna de 6 mm y rejas; puerta de entrada de chapa galvanizada de 1 mm con cerradura; suelo de aglomerado hidrófugo de 19 mm.|
+~T|SS00130|Mes de alquiler de caseta prefabricada para vestuarios en obra, de 6,00x2,33x2,30 (14,00) m², compuesta por: estructura metálica mediante perfiles conformados en frío; cerramiento de chapa nervada y galvanizada con terminación de pintura prelacada; cubierta de chapa galvanizada ondulada reforzada con perfil de acero; aislamiento interior con lana de vidrio combinada con poliestireno expandido; instalación de electricidad y fuerza con toma exterior a 230 V; tubos fluorescentes y punto de luz exterior; ventanas correderas de aluminio anodizado, con luna de 6 mm y rejas; puerta de entrada de chapa galvanizada de 1 mm con cerradura; suelo de aglomerado revestido con PVC continuo de 2 mm y poliestireno de 50 mm con apoyo en base de chapa galvanizada de sección trapezoidal y revestimiento de tablero melaminado en paredes. Según R.D. 1627/1997.|
+~T|SS00131|Botiquín de urgencia provisto de desinfectantes y antisépticos autorizados, gasas estériles, algodón hidrófilo, venda, esparadrapo, apósitos adhesivos, un par de tijeras, pinzas, guantes desechables, bolsa de goma para agua y hielo, antiespasmódicos, analgésicos, tónicos cardíacos de urgencia, un torniquete, un termómetro clínico y jeringuillas desechables, con tornillos y tacos para fijar al paramento.|
+~T|SS00132|Bolsa para hielo, de 250 cm³, para reposición de botiquín de urgencia.|
+~T|SS00133|Apósitos adhesivos, en caja de 120 unidades, para reposición de botiquín de urgencia.|
+~T|SS00134|Algodón hidrófilo, en paquete de 100 g, para reposición de botiquín de urgencia.|
+~T|SS00135|Esparadrapo, en rollo de 5 cm de ancho y 5 m de longitud, para reposición de botiquín de urgencia.|
+~T|SS00136|Analgésico de ácido acetilsalicílico, en caja de 20 comprimidos, para reposición de botiquín de urgencia.|
+~T|SS00137|Analgésico de paracetamol, en caja de 20 comprimidos, para reposición de botiquín de urgencia.|
+~T|SS00138|Botella de agua oxigenada, de 250 cm³, para reposición de botiquín de urgencia.|
+~T|SS00139|Botella de alcohol de 96°, de 250 cm³, para reposición de botiquín de urgencia.|
+~T|SS00140|Frasco de tintura de yodo, de 100 cm³, para reposición de botiquín de urgencia.|
+~T|TO00100|Medidas las horas trabajadas|
+~T|TO01800|Medidas las horas trabajadas|
+~T|TP00100|Medidas las horas trabajadas|
+~T|TP00120|Peón Seguridad y Salud.|
+~T|UE04700|Medida la longitud útil descargada|
+~T|mq07ple010bg|Alquiler diario de cesta elevadora de brazo articulado, motor diésel, de 16 m de altura máxima de trabajo, incluso mantenimiento y seguro de responsabilidad civil.|
+~T|mt50spa050g|Tabloncillo de madera de pino, dimensiones 15x5,2 cm.|
+~T|mt50spa101|Clavos de acero.|
+~T|mt50vbe010pk|Valla peatonal de hierro, de 1,10x2,50 m, color amarillo, con barrotes verticales montados sobre bastidor de tubo, con dos pies metálicos, incluso placa para publicidad.|
+~M|CAP.01#\01IFV001|1\1\|190|\String 1\15\\\\\String 2\15\\\\\String 3\15\\\\\String 4\15\\\\\String 5\15\\\\\String 6\15\\\\\String 7\15\\\\\String 8\15\\\\\String 9\15\\\\\String 10\15\\\\\String 11\15\\\\\String 12\15\\\\\String 13\10\\\\|
+~M|CAP.01#\01IFV002|1\2\|190|\\190\\\\|
+~M|CAP.01#\01IFV003|1\3\|760|\\4\190\\\|
+~M|CAP.01#\01IFV004|1\4\|1|\\1\\\\|
+~M|CAP.01#\01IFV005|1\5\|818.3|\String 1\1\50.3\\\\String 2\1\50.3\\\\String 3\1\56.75\\\\String 4\1\63.3\\\\String 5\1\70\\\\String 6\1\77\\\\String 7\1\50.3\\\\String 8\1\50.3\\\\String 9\1\56.75\\\\String 10\1\63.3\\\\String 11\1\70\\\\String 12\1\77\\\\String 13\1\83\\\|
+~M|CAP.01#\01IFV006|1\6\|306|\\19\13\\\\\1\38\\\\\1\21\\\|
+~M|CAP.01#\01IFV007|1\7\|30|\\1\30\\\|
+~M|CAP.01#\01IFV008|1\8\|110.6|\\1\46\\\\\19\3.4\\\|
+~M|CAP.01#\01IFV009|1\9\|1|\\1\\\\|
+~M|CAP.01#\01IFV010|1\10\|1|\\1\\\\|
+~M|CAP.01#\01IFV011|1\11\|1|\\1\\\\|
+~M|CAP.01#\01IFV012|1\12\|1|\\1\\\\|
+~M|CAP.01#\01IFV013|1\13\|141.4|\Red Fotovoltaica.\1\115\\\\\1\26.4\\\|
+~M|CAP.01#\01IFV014|1\14\|33|\Red Alojada en Fabrica\\\\\\Edif Dormit\1\15\\\\Edif Serv. Generales\1\18\\\|
+~M|CAP.01#\01IFV015|1\15\|10|\#\10\\\\|
+~M|CAP.01#\01IFV016|1\16\|174.4|\Red Enterrada\1\115\\\\\1\26.4\\\\Red Alojada en Fabrica\\\\\\Edif Dormit\1\15\\\\Edif Serv. Generales\1\18\\\|
+~M|CAP.02#\02IFV001|2\1\|55.81|\Residuos generados por obra nueva\1\42.93\\\\Esponjamiento (30%)\1\42.93\0.3\1\|
+~M|09.01#\09.01.01|3\1\1\|2.66|3\0.19\14\\\\|
+~M|09.01#\09.01.02|3\1\2\|2.66|3\0.19\1\14\\\|
+~M|09.01#\09.01.03|3\1\3\|1.33|3\0.19\7\\\\|
+~M|09.01#\09.01.04|3\1\4\|5.32|3\0.19\28\\\\|
+~M|09.01#\09.01.05|3\1\5\|2.66|3\0.19\14\\\\|
+~M|09.01#\09.01.06|3\1\6\|5.32|3\0.19\2\14\\\|
+~M|09.01#\09.01.07|3\1\7\|0.76|3\0.19\4\\\\|
+~M|09.01#\09.01.08|3\1\8\|2.66|3\0.19\1\14\\\|
+~M|09.01#\09.01.09|3\1\9\|2.66|3\0.19\14\\\\|
+~M|09.02#\09.02.01|3\2\1\|23.75|3\0.19\125\\\\|
+~M|09.02#\09.02.02|3\2\2\|0.19|3\0.19\1\\\\|
+~M|09.02#\09.02.03|3\2\3\|3.8|3\0.19\20\\\\|
+~M|09.02#\09.02.04|3\2\4\|1.33|3\0.19\7\\\\|
+~M|09.02#\09.02.05|3\2\5\|19|3\0.19\100\\\\|
+~M|09.02#\09.02.06|3\2\6\|38|3\0.19\200\\\\|
+~M|09.03#\09.03.01|3\3\1\|0.38|3\0.19\2\\\\|
+~M|09.03#\09.03.02|3\3\2\|0.38|3\0.19\2\\\\|
+~M|09.03#\09.03.03|3\3\3\|0.38|3\0.19\2\\\\|
+~M|09.03#\09.03.04|3\3\4\|0.19|3\0.19\1\\\\|
+~M|09.03#\09.03.05|3\3\5\|0.19|3\0.19\1\\\\|

@@ -1,0 +1,1595 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\2\3\3\2\3\2\2\EUR\|3\16\6\\7|3\2\\3\3\\2\2\2\-9\2\3\3\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|PPTO_OCT2022_IES_CESAR_MANRIQUE_##||IES Cesar Manrique|299972.1|140507|0|
+~D|PPTO_OCT2022_IES_CESAR_MANRIQUE_##
+|cap01#\\1
+\cap02#\\1
+\cap03#\\1
+\cap04#\\1
+\cap05#\\1
+\cap06#\\1
+\cap07#\\1
+\cap08#\\1
+\cap09#\\1
+\cap10#\\1
+\cap11#\\1
+\cap12#\\1
+\|
+~C|cap01#||Actuaciones Previas y Demoliciones|3801.41|111018|0|
+~T|cap01#|Actuaciones Previas y Desmontajes|
+~D|cap01#
+|DUV060\\4
+\DUV020\\2
+\YCR026\\1
+\DMX020\\176.542
+\|
+~C|DUV060|m|Levantado de reja electrosoldada en vallado de parcela, con una|21.11|111018|0|
+~T|DUV060|Levantado de reja electrosoldada en vallado de parcela, con una altura menor de 2 m, con medios manuales y equipo de oxicorte, recuperación del material para su posterior ubicación en otro emplazamiento, y carga manual sobre camión o contenedor.|
+~D|DUV060
+|mq08sol010\\0.111
+\mo019\\0.111
+\mo018\\0.389
+\mo059\\0.194
+\mo112\\0.167
+\mo113\\0.333
+\%0200\\0.02
+\|
+~C|mq08sol010|h|Equipo de oxicorte, con acetileno como combustible y oxígeno com|7.14|230420|2|
+~C|mo019|h|Oficial 1ª soldador.|15.54|111018|1|
+~C|mo018|h|Oficial 1ª cerrajero.|17.54|270420|1|
+~C|mo059|h|Ayudante cerrajero.|16.51|270420|1|
+~C|mo112|h|Peón especializado construcción.|16.52|230420|1|
+~C|mo113|h|Peón ordinario construcción.|16.26|230420|1|
+~C|%0200|%|Medios auxiliares|0|251022|%|
+~C|DUV020|m³|Demolición de muro de fábrica revestida de bloque de hormigón hu|83.59|230420|0|
+~T|DUV020|Demolición de muro de fábrica revestida de bloque de hormigón hueco, en vallado de parcela, con medios manuales, y carga manual de escombros sobre camión o contenedor.|
+~D|DUV020
+|mo112\\2.5
+\mo113\\2.5
+\%0200\\0.02
+\|
+~C|YCR026|Ud|Puerta para acceso de vehículos de chapa de acero galvanizado, d|458.43|270420|0|
+~T|YCR026|Puerta para acceso de vehículos de chapa de acero galvanizado, de dos hojas, de 4,0x2,0 m, con lengüetas para candado y herrajes de cierre al suelo, colocada en vallado provisional de solar, sujeta mediante postes del mismo material, anclados al terreno con dados de hormigón HM-20/P/20/I, amortizable en 2 usos.|
+~D|YCR026
+|mt50spv011h\\0.5
+\mt10hmf010Mp\\0.25
+\mo119\\0.541
+\mo120\\0.541
+\%0200\\0.02
+\|
+~C|mt50spv011h|Ud|Puerta para acceso de vehículos de chapa de acero galvanizado, d|819.98|270420|3|
+~C|mt10hmf010Mp|m³|Hormigón HM-20/P/20/I, fabricado en central.|85.16|270420|3|
+~C|mo119|h|Oficial 1ª Seguridad y Salud.|17.3|270420|1|
+~C|mo120|h|Peón Seguridad y Salud.|16.26|270420|1|
+~C|DMX020|m²|Demolición de pavimento exterior de hormigón en masa, mediante r|16.88|230420|0|
+~T|DMX020|Demolición de pavimento exterior de hormigón en masa, mediante retroexcavadora con martillo rompedor, y carga mecánica sobre camión o contenedor.|
+~D|DMX020
+|mq01exn050c\\0.174
+\mq01ret010\\0.058
+\mo112\\0.2
+\%0200\\0.02
+\|
+~C|mq01exn050c|h|Retroexcavadora sobre neumáticos, de 85 kW, con martillo rompedo|62.94|230420|2|
+~C|mq01ret010|h|Miniretrocargadora sobre neumáticos de 15 kW.|39.65|230420|2|
+~C|cap02#||Movimientos de Tierras|10333.7|230420|0|
+~T|cap02#|Movimientos de Tierras|
+~D|cap02#
+|ADE010\\45.893
+\ADE010b\\129.984
+\ADE010c\\28.9
+\ADR010\\29.07
+\|
+~C|ADE010|m³|Excavación de zanjas para cimentaciones hasta una profundidad de|42.78|230420|0|
+~T|ADE010|Excavación de zanjas para cimentaciones hasta una profundidad de 2 m, en cualquier tipo de terreno, con medios mecánicos, y carga a camión.|
+~D|ADE010
+|mq01ret020b\\0.174
+\mq01exn050c\\0.348
+\mo113\\0.854
+\%0200\\0.02
+\|
+~C|mq01ret020b|h|Retrocargadora sobre neumáticos, de 70 kW.|35.36|230420|2|
+~C|ADE010b|m³|Excavación de pozos para cimentaciones hasta una profundidad de|46.57|230420|0|
+~T|ADE010b|Excavación de pozos para cimentaciones hasta una profundidad de 2 m, en cualquier tipo de terreno, con medios mecánicos, y carga a camión.|
+~D|ADE010b
+|mq01ret020b\\0.203
+\mq01exn050c\\0.376
+\mo113\\0.911
+\%0200\\0.02
+\|
+~C|ADE010c|m³|Excavación de zanjas para instalaciones hasta una profundidad de|55.61|230420|0|
+~T|ADE010c|Excavación de zanjas para instalaciones hasta una profundidad de 2 m, en cualquier tipo de terreno, con medios mecánicos, y carga a camión.|
+~D|ADE010c
+|mq01ret020b\\0.261
+\mq01exn050c\\0.521
+\mo113\\0.769
+\%0200\\0.02
+\|
+~C|ADR010|m³|Relleno envolvente de las instalaciones en zanjas, con tierra se|14.06|230420|0|
+~T|ADR010|Relleno envolvente de las instalaciones en zanjas, con tierra seleccionada procedente de la propia excavación y compactación en tongadas sucesivas de 20 cm de espesor máximo con bandeja vibrante de guiado manual.|
+~D|ADR010
+|mt01var010\\1.1
+\mq04dua020b\\0.117
+\mq02rod010d\\0.175
+\mq02cia020j\\0.012
+\mq04cab010c\\0.2
+\mo113\\0.2
+\%0200\\0.02
+\|
+~C|mt01var010|m|Cinta plastificada.|0.14|230420|3|
+~C|mq04dua020b|h|Dumper de descarga frontal de 2 t de carga útil.|8.98|230420|2|
+~C|mq02rod010d|h|Bandeja vibrante de guiado manual, de 300 kg, anchura de trabajo|6.19|230420|2|
+~C|mq02cia020j|h|Camión cisterna de 8 m³ de capacidad.|38.81|230420|2|
+~C|mq04cab010c|h|Camión basculante de 12 t de carga, de 162 kW.|38.89|230420|2|
+~C|cap03#||Cimentaciones|49151.51|140507|0|
+~T|cap03#|Cimentaciones|
+~D|cap03#
+|D03B0010\\66.776
+\D03A0010\\144.122
+\CAV020\\112.392
+\CSZ020\\75.272
+\NIM010\\187.664
+\D03CA0070\\43.19
+\D03D0030\\22.478
+\IEP010\\1
+\IEP021\\1
+\ADR010b\\8.1
+\|
+~C|D03B0010|m³|Horm. ciclópeo cimientos sin encof.HM-20/B/20/I.|91.19|280309|0|
+~T|D03B0010|Hormigón ciclópeo en cimientos con un 60% de hormigón en masa HM-20/B/20/I y un 40 % de piedra en rama tamaño máximo 30 cm, incluso vertido y curado. s/ Código Estructural.|
+~D|D03B0010
+|M01A0010\\0.5
+\M01A0030\\0.6
+\E01HCA0010\\0.62
+\E01CC0020\\0.4
+\E01E0010\\0.045
+\|
+~C|M01A0010|h|Oficial primera|16.08|241022|1|
+~T|M01A0010|Oficial primera|
+~C|M01A0030|h|Peón|15.13|241022|1|
+~T|M01A0030|Peón|
+~C|E01HCA0010|m³|Horm prep HM-20/B/20/X0|102.1|280309|3|
+~T|E01HCA0010|Hormigón preparado HM-20/B/20/X0|
+~C|E01CC0020|m³|Piedra en rama tamaño maximo 30 cm|26.7|241022|3|
+~T|E01CC0020|Piedra en rama tamaño maximo 30 cm|
+~C|E01E0010|m³|Agua|2.11|241022|3|
+~T|E01E0010|Agua|
+~C|D03A0010|m²|Hormigón masa limpieza fck 15 N/mm², e=10 cm|12.98|030712|0|
+~T|D03A0010|Hormigón en masa de limpieza y nivelación, con hormigón de fck=15 N/mm², de 10 cm de espesor medio, en base de cimentaciones, incluso elaboración, puesta en obra, curado y nivelación de la superficie. Según C.T.E. DB SE y DB SE-C.|
+~D|D03A0010
+|M01A0030\\0.16
+\A03A0030\\0.1
+\E01E0010\\0.015
+\|
+~C|A03A0030|m³|Hormigón en masa de fck= 15 N/mm²|105.26|030712|0|
+~T|A03A0030|Hormigón en masa de fck= 15 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~D|A03A0030
+|M01A0030\\2
+\E01BA0040\\0.27
+\E01CA0010\\0.62
+\E01CB0070\\1.25
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01BA0040|t|Cemento portland, CEM II/B-P 32,5 R, granel|154.25|030712|3|
+~T|E01BA0040|Cemento portland, CEM II/B-P 32,5 R, UNE-EN 197-1, tipo II/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CA0010|t|Arena seca|18|241022|3|
+~T|E01CA0010|Arena seca|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|15|241022|3|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.04|241022|2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|CAV020|m²|Encofrado perdido de fábrica de 12 cm de espesor, realizada con|25.15|230420|0|
+~T|CAV020|Encofrado perdido de fábrica de 12 cm de espesor, realizada con bloque hueco sencillo de hormigón vibrado, gris, de 12x25x50 cm, para revestir, y recibida con mortero de cemento, industrial, M-5, para viga de atado.|
+~D|CAV020
+|mt02bhv010l\\8
+\mt08aaa010a\\0.006
+\mt09mif010ca\\0.017
+\mq06hor010\\0.006
+\mo020\\0.6
+\mo113\\0.4
+\%0200\\0.02
+\|
+~C|mt02bhv010l|Ud|Bloque hueco de hormigón vibrado sencillo, gris, 12x25x50 cm, in|0.9|230420|3|
+~C|mt08aaa010a|m³|Agua.|1.45|230420|3|
+~C|mt09mif010ca|t|Mortero industrial para albañilería, de cemento, color gris, cat|32.66|230420|3|
+~C|mq06hor010|h|Hormigonera.|1.63|230420|2|
+~C|mo020|h|Oficial 1ª construcción.|17.3|230420|1|
+~C|CSZ020|m²|Encofrado perdido de fábrica de 12 cm de espesor, realizada con|25.15|230420|0|
+~T|CSZ020|Encofrado perdido de fábrica de 12 cm de espesor, realizada con bloque hueco sencillo de hormigón vibrado, gris, de 12x25x50 cm, para revestir, y recibida con mortero de cemento, industrial, M-5, para zapata de cimentación.|
+~D|CSZ020
+|mt02bhv010l\\8
+\mt08aaa010a\\0.006
+\mt09mif010ca\\0.017
+\mq06hor010\\0.006
+\mo020\\0.6
+\mo113\\0.4
+\%0200\\0.02
+\|
+~C|NIM010|m²|Impermeabilización de encofrado de fábrica de bloques de hormigó|29.63|230420|0|
+~T|NIM010|Impermeabilización de encofrado de fábrica de bloques de hormigón en contacto con la cimentación, por su cara interior, con emulsión bituminosa aniónica monocomponente, a base de betunes y resinas, aplicada en dos manos, (rendimiento: 1,2 kg/m² cada mano); sobre una capa de regularización de mortero de cemento, industrial, con aditivo hidrófugo, M-7,5, de 2 cm de espesor, acabado fratasado.|
+~D|NIM010
+|mt08aaa010a\\0.007
+\mt09mif010ja\\0.038
+\mt14ieb010a\\2.4
+\mo032\\0.112
+\mo070\\0.112
+\mo020\\0.758
+\mo113\\0.379
+\%0200\\0.02
+\|
+~C|mt09mif010ja|t|Mortero industrial para albañilería, de cemento, color gris, con|37.63|230420|3|
+~C|mt14ieb010a|kg|Emulsión bituminosa aniónica monocomponente, a base de betunes y|1.9|230420|3|
+~C|mo032|h|Oficial 1ª aplicador de productos impermeabilizantes.|17.3|230420|1|
+~C|mo070|h|Ayudante aplicador de productos impermeabilizantes.|16.45|230420|1|
+~C|D03CA0070|m³|Horm.armado zapatas aisladas HA-30/B/20/XC3, B500SD|347.48|140507|0|
+~T|D03CA0070|Hormigón armado en zapatas aisladas, HA-30/B/20/XC3, armado con 70 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 3 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03CA0070
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HCC0050\\1.02
+\A04A0040\\70
+\A05AA0020\\3
+\QBA0010\\0.3
+\E01E0010\\0.045
+\E13DA0150\\9
+\|
+~C|E01HCC0050|m³|Horm prep HA-30/B/20/XC3|112.84|280309|3|
+~T|E01HCC0050|Hormigón preparado HA-30/B/20/XC3|
+~C|A04A0040|kg|Acero corrugado B 500 SD, elaborado y colocado.|2.1|140507|0|
+~T|A04A0040|Acero corrugado B 500 SD, elaborado y colocado, con parte proporcional de despuntes.|
+~D|A04A0040
+|M01A0010\\0.02
+\M01A0030\\0.02
+\E01AA0220\\1.05
+\E09A0010\\0.02
+\|
+~C|E01AA0220|kg|Acero corrugado B 500 SD (precio medio)|1.37|140507|3|
+~T|E01AA0220|Acero corrugado B 500 SD, UNE 36065 (precio medio)|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|2.1|241022|3|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~C|A05AA0020|m²|Encofrado y desencofrado de zapatas.|22.23|241022|0|
+~T|A05AA0020|Encofrado y desencofrado de zapatas. (8 puestas).|
+~D|A05AA0020
+|M01A0010\\0.665
+\M01A0030\\0.665
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350|241022|3|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~C|E01IA0110|m³|Madera pino gallego|375|241022|3|
+~T|E01IA0110|Madera pino gallego|
+~C|E01MA0020|kg|Clavos 2"|2.5|241022|3|
+~T|E01MA0020|Clavos 2"|
+~C|QBA0010|h|Vibrador eléctrico|7.26|241022|2|
+~T|QBA0010|Vibrador eléctrico|
+~C|E13DA0150|ud|Separ hormigón r 40-50 mm uso universal|0.09|241022|3|
+~T|E13DA0150|Separador de hormigón, r 40-50 mm, de uso universal.|
+~C|D03D0030|m³|Horm.armado vigas riostras HA-30/B/20/XC3, B500SD|571.86|140507|0|
+~T|D03D0030|Hormigón armado en vigas riostras de cimentación, HA-30/B/20/XC3, armado con 160 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 6 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03D0030
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HCC0050\\1.02
+\A04A0040\\160
+\A05AA0030\\6
+\QBA0010\\0.4
+\E01E0010\\0.09
+\E13DA0040\\16
+\|
+~C|A05AA0030|m²|Encofrado y desencofrado en vigas riostras.|16.77|241022|0|
+~T|A05AA0030|Encofrado y desencofrado en vigas riostras (8 puestas)|
+~D|A05AA0030
+|M01A0010\\0.49
+\M01A0030\\0.49
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E13DA0040|ud|Separ. plást. arm. horiz. D=12-20 r 40 mm|0.09|241022|3|
+~T|E13DA0040|Separador plástico arm. horizontal, D=12-20, recub. 40 mm|
+~C|IEP010|Ud|Red de toma de tierra para estructura metálica del edificio con|731.11|230420|0|
+~T|IEP010|Red de toma de tierra para estructura metálica del edificio con 171 m de conductor de cobre desnudo de 35 mm².|
+~D|IEP010
+|mt35ttc010b\\171
+\mt35tts010d\\12
+\mt35www020\\1
+\mo003\\5
+\mo102\\5
+\%0200\\0.02
+\|
+~C|mt35ttc010b|m|Conductor de cobre desnudo, de 35 mm².|2.71|230420|3|
+~C|mt35tts010d|Ud|Soldadura aluminotérmica del cable conductor a cara del pilar me|6.75|230420|3|
+~C|mt35www020|Ud|Material auxiliar para instalaciones de toma de tierra.|1.11|230420|3|
+~C|mo003|h|Oficial 1ª electricista.|17.82|230420|1|
+~C|mo102|h|Ayudante electricista.|16.43|230420|1|
+~C|IEP021|Ud|Toma de tierra con dos picas de acero cobreado de 2 m de longitu|179.93|230420|0|
+~T|IEP021|Toma de tierra con dos picas de acero cobreado de 2 m de longitud cada una.|
+~D|IEP021
+|mt35tte010b\\2
+\mt35ttc010b\\2.5
+\mt35tta040\\2
+\mt35tta010\\1
+\mt35tta030\\1
+\mt35tta060\\0.666
+\mt35www020\\1
+\mo003\\0.4
+\mo102\\0.4
+\mo113\\0.009
+\%0200\\0.02
+\|
+~C|mt35tte010b|Ud|Electrodo para red de toma de tierra cobreado con 300 µm, fabric|17.36|230420|3|
+~C|mt35tta040|Ud|Grapa abarcón para conexión de pica.|0.96|230420|3|
+~C|mt35tta010|Ud|Arqueta de polipropileno para toma de tierra, de 300x300 mm, con|71.39|230420|3|
+~C|mt35tta030|Ud|Puente para comprobación de puesta a tierra de la instalación el|44.38|230420|3|
+~C|mt35tta060|Ud|Saco de 5 kg de sales minerales para la mejora de la conductivid|3.38|230420|3|
+~C|ADR010b|m³|Relleno principal de zanjas para instalaciones, con hormigón no|87.29|230420|0|
+~T|ADR010b|Relleno principal de zanjas para instalaciones, con hormigón no estructural HNE-15/B/20, fabricado en central y vertido desde camión.|
+~D|ADR010b
+|mt10hmf011xb\\1
+\mo020\\0.088
+\mo113\\0.17
+\%0200\\0.02
+\|
+~C|mt10hmf011xb|m³|Hormigón no estructural HNE-15/B/20, fabricado en central.|81.3|230420|3|
+~C|cap04#||Saneamiento|9616.96|230420|0|
+~T|cap04#|Saneamiento|
+~D|cap04#
+|ASA010b\\3
+\ASA010c\\2
+\ASA010\\2
+\ASB020\\1
+\ASC010\\11
+\ASC010b\\93
+\UAI010\\40
+\|
+~C|ASA010b|Ud|Arqueta de paso, registrable, enterrada, construida con fábrica|204.82|230420|0|
+~T|ASA010b|Arqueta de paso, registrable, enterrada, construida con fábrica de bloque de hormigón vibrado, de 12 cm de espesor, recibido con mortero de cemento, industrial, M-5, de dimensiones interiores 65x65x50 cm, sobre solera de hormigón en masa HM-30/B/20/I+Qb de 15 cm de espesor, formación de pendiente mínima del 2%, con el mismo tipo de hormigón, enfoscada y bruñida interiormente con mortero de cemento, industrial, con aditivo hidrófugo, M-15 formando aristas y esquinas a media caña, cerrada superiormente con tapa prefabricada de hormigón armado con cierre hermético al paso de los olores mefíticos; previa excavación con medios mecánicos y posterior relleno del trasdós con material granular. Incluso mortero para sellado de juntas y colector de conexión de PVC, de tres entradas y una salida, con tapa de registro, para encuentros.|
+~D|ASA010b
+|mt10hmf010kn\\0.232
+\mt02bhv010l\\13
+\mt08aaa010a\\0.015
+\mt09mif010ca\\0.022
+\mt11var130\\1
+\mt09mif010la\\0.049
+\mt11var100\\1
+\mt11arf010e\\1
+\mt01art020b\\0.312
+\mq01ret020b\\0.144
+\mo020\\2.5
+\mo113\\2
+\%0200\\0.02
+\|
+~C|mt10hmf010kn|m³|Hormigón HM-30/B/20/I+Qb, fabricado en central, con cemento SR.|125.22|230420|3|
+~C|mt11var130|Ud|Colector de conexión de PVC, con tres entradas y una salida, con|36.18|230420|3|
+~C|mt09mif010la|t|Mortero industrial para albañilería, de cemento, color gris, con|40.31|230420|3|
+~C|mt11var100|Ud|Conjunto de elementos necesarios para garantizar el cierre hermé|7.96|230420|3|
+~C|mt11arf010e|Ud|Tapa de hormigón armado prefabricada, 85x85x5 cm.|31.01|230420|3|
+~C|mt01art020b|m³|Tierra seleccionada de la propia excavación.|4.23|230420|3|
+~C|ASA010c|Ud|Arqueta de paso, registrable, enterrada, construida con fábrica|208.81|230420|0|
+~T|ASA010c|Arqueta de paso, registrable, enterrada, construida con fábrica de bloque de hormigón vibrado, de 12 cm de espesor, recibido con mortero de cemento, industrial, M-5, de dimensiones interiores 65x65x80 cm, sobre solera de hormigón en masa HM-30/B/20/I+Qb de 15 cm de espesor, formación de pendiente mínima del 2%, con el mismo tipo de hormigón, enfoscada y bruñida interiormente con mortero de cemento, industrial, con aditivo hidrófugo, M-15 formando aristas y esquinas a media caña, cerrada superiormente con tapa prefabricada de hormigón armado con cierre hermético al paso de los olores mefíticos; previa excavación con medios mecánicos y posterior relleno del trasdós con material granular. Incluso mortero para sellado de juntas y colector de conexión de PVC, de tres entradas y una salida, con tapa de registro, para encuentros.|
+~D|ASA010c
+|mt10hmf010kn\\0.232
+\mt02bhv010l\\26
+\mt08aaa010a\\0.021
+\mt09mif010ca\\0.045
+\mt11var130\\1
+\mt09mif010la\\0.071
+\mt11var100\\1
+\mt11arf010e\\1
+\mt01art020b\\0.499
+\mq01ret020b\\0.21
+\mo020\\2
+\mo113\\1.76
+\%0200\\0.02
+\|
+~C|ASA010|Ud|Arqueta de paso, registrable, enterrada, construida con fábrica|413.44|230420|0|
+~T|ASA010|Arqueta de paso, registrable, enterrada, construida con fábrica de bloque de hormigón vibrado, de 12 cm de espesor, recibido con mortero de cemento, industrial, M-5, de dimensiones interiores 115x115x110 cm, sobre solera de hormigón en masa HM-30/B/20/I+Qb de 15 cm de espesor, formación de pendiente mínima del 2%, con el mismo tipo de hormigón, enfoscada y bruñida interiormente con mortero de cemento, industrial, con aditivo hidrófugo, M-15 formando aristas y esquinas a media caña, cerrada superiormente con tapa prefabricada de hormigón armado con cierre hermético al paso de los olores mefíticos; previa excavación con medios mecánicos y posterior relleno del trasdós con material granular. Incluso mortero para sellado de juntas y colector de conexión de PVC, de tres entradas y una salida, con tapa de registro, para encuentros.|
+~D|ASA010
+|mt10hmf010kn\\0.448
+\mt02bhv010l\\53
+\mt08aaa010a\\0.049
+\mt09mif010ca\\0.091
+\mt11var130\\1
+\mt09mif010la\\0.18
+\mt11var100\\1
+\mt11arf010h\\1
+\mt01art020b\\1.016
+\mq01ret020b\\0.558
+\mo020\\2.35
+\mo113\\2.763
+\%0200\\0.02
+\|
+~C|mt11arf010h|Ud|Tapa de hormigón armado prefabricada, 150x150x15 cm.|137.47|270420|3|
+~C|ASB020|Ud|Conexión de la nueva instalación a la red general de saneamiento|187.89|230420|0|
+~T|ASB020|Conexión de la nueva instalación a la red general de saneamiento del Edificio. Incluso junta flexible para el empalme de la acometida y mortero de cemento para repaso y bruñido en el interior del pozo.|
+~D|ASB020
+|mt08aaa010a\\0.022
+\mt09mif010ca\\0.122
+\mt11var200\\1
+\mq05pdm110\\1.135
+\mq05mai030\\2.27
+\mo020\\3.389
+\mo112\\5.451
+\%0200\\0.02
+\|
+~C|mt11var200|Ud|Material para ejecución de junta flexible en el empalme de la ac|14.95|230420|3|
+~C|mq05pdm110|h|Compresor portátil diesel media presión 10 m³/min.|6.7|230420|2|
+~C|mq05mai030|h|Martillo neumático.|3.95|230420|2|
+~C|ASC010|m|Colector enterrado de red horizontal de saneamiento, con arqueta|19.01|230420|0|
+~T|ASC010|Colector enterrado de red horizontal de saneamiento, con arquetas, con una pendiente mínima del 2%, para la evacuación de aguas residuales y/o pluviales, formado por tubo de PVC liso, serie SN-4, rigidez anular nominal 4 kN/m², de 125 mm de diámetro exterior, pegado mediante adhesivo, colocado sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 30 cm por encima de la generatriz superior de la tubería. Incluso líquido limpiador y adhesivo para tubos y accesorios de PVC.|
+~D|ASC010
+|mt01avc020\\0.313
+\mt11tpb030b\\1.05
+\mt11var009\\0.049
+\mt11var010\\0.025
+\mq04dua020b\\0.03
+\mq02rop020\\0.221
+\mq02cia020j\\0.003
+\mo020\\0.098
+\mo113\\0.172
+\mo008\\0.106
+\mo107\\0.053
+\%0200\\0.02
+\|
+~C|mt01avc020|m³|Arena para relleno.|15.01|230420|3|
+~C|mt11tpb030b|m|Tubo de PVC liso, para saneamiento enterrado sin presión, serie|4.07|180820|3|
+~C|mt11var009|l|Líquido limpiador para pegado mediante adhesivo de tubos y acces|15.18|230420|3|
+~C|mt11var010|l|Adhesivo para tubos y accesorios de PVC.|21.04|230420|3|
+~C|mq02rop020|h|Pisón vibrante de guiado manual, de 80 kg, con placa de 30x30 cm|3.39|230420|2|
+~C|mo008|h|Oficial 1ª fontanero.|17.82|230420|1|
+~C|mo107|h|Ayudante fontanero.|16.43|230420|1|
+~C|ASC010b|m|Colector enterrado de red horizontal de saneamiento, con arqueta|24.03|230420|0|
+~T|ASC010b|Colector enterrado de red horizontal de saneamiento, con arquetas, con una pendiente mínima del 2%, para la evacuación de aguas residuales y/o pluviales, formado por tubo de PVC liso, serie SN-4, rigidez anular nominal 4 kN/m², de 160 mm de diámetro exterior, pegado mediante adhesivo, colocado sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 30 cm por encima de la generatriz superior de la tubería. Incluso líquido limpiador y adhesivo para tubos y accesorios de PVC.|
+~D|ASC010b
+|mt01avc020\\0.346
+\mt11tpb030c\\1.05
+\mt11var009\\0.063
+\mt11var010\\0.031
+\mq04dua020b\\0.033
+\mq02rop020\\0.247
+\mq02cia020j\\0.003
+\mo020\\0.125
+\mo113\\0.192
+\mo008\\0.136
+\mo107\\0.068
+\%0200\\0.02
+\|
+~C|mt11tpb030c|m|Tubo de PVC liso, para saneamiento enterrado sin presión, serie|6.36|230420|3|
+~C|UAI010|m|Sumidero longitudinal de fábrica, de 200 mm de anchura interior|121.16|230420|0|
+~T|UAI010|Sumidero longitudinal de fábrica, de 200 mm de anchura interior y 400 mm de altura, con rejilla de acero galvanizado, clase A-15 según UNE-EN 124 y UNE-EN 1433; previa excavación con medios manuales y posterior relleno del trasdós con hormigón.|
+~D|UAI010
+|mt10hmf010Mm\\0.189
+\mt04lma010b\\74
+\mt08aaa010a\\0.015
+\mt09mif010ca\\0.052
+\mt09mif010la\\0.03
+\mt11rej020a\\2
+\mt11var120b\\0.2
+\mo041\\2
+\mo087\\1.2
+\%0200\\0.02
+\|
+~C|mt10hmf010Mm|m³|Hormigón HM-20/B/20/I, fabricado en central.|90.08|270420|3|
+~C|mt04lma010b|Ud|Ladrillo cerámico macizo de elaboración mecánica para revestir,|0.22|180820|3|
+~C|mt11rej020a|Ud|Marco y rejilla de acero galvanizado, de 200 mm de anchura y 500|9.97|180820|3|
+~C|mt11var120b|Ud|Sifón en línea de PVC, color gris, registrable, con unión macho/|41.3|180820|3|
+~C|mo041|h|Oficial 1ª construcción de obra civil.|17.3|230420|1|
+~C|mo087|h|Ayudante construcción de obra civil.|16.45|230420|1|
+~C|cap05#||Estructura Metálica|126920.53|230420|0|
+~T|cap05#|Estructura Metálica|
+~D|cap05#
+|EAS006\\12
+\EAM010\\27133.02
+\|
+~C|EAS006|Ud|Placa de anclaje de acero UNE-EN 10025 S275JR en perfil plano, c|170.6|251022|0|
+~T|EAS006|Placa de anclaje de acero UNE-EN 10025 S275JR en perfil plano, con taladro central, de 400x400 mm y espesor 15 mm, y montaje sobre 4 pernos de acero corrugado UNE-EN 10080 B 500 S de 25 mm de diámetro y 80 cm de longitud total, embutidos en el hormigón fresco, y atornillados con arandelas, tuerca y contratuerca una vez endurecido el hormigón del cimiento. Incluso mortero autonivelante expansivo para relleno del espacio resultante entre el hormigón endurecido y la placa y protección anticorrosiva aplicada a las tuercas y extremos de los pernos.|
+~C|EAM010|kg|Estructura metálica para nave industrial, en acero S275JR, según|4.47|230420|0|
+~T|EAM010|Estructura metálica para nave industrial, en acero S275JR, según normativa SE-A, SE-AE, Eurocódigos estructurales, con marcado CE, incluida mano de imprimación antioxidante base ignífuga, consistente en:
+.- 6 pórticos de inercia variable en perfil doble T, conformados en chapa armadamediante soldadura automática con arco sumergido. Las uniones y empalmes se realizarán con tornillos de alta resistencia.
+.- 12 anclajes para pórticos
+.- Correas de cubierta en perfil tipo ZPF atornilladas sobre ejiones (galvanizadas)
+.- Atados
+.- Arriostramiento general en cubierta y elementos de arriostramiento vertical.
+Características principales:
+.- Pendiente: aprox 15%
+.- Luz:20,00 m.(exteriores de pilar)
+.- Longitud: 38,75 m (ejes de pilar)
+.- Modulación: 7,75 m.
+.- Altura: 7.20 m libre interior
+.- Superficie cubierta: 775 m2
+Criterios de cálculo según DBSE-AE, Acción del viento, coeficiente de exposición Tabla 3.4, grado de aspereza IV|
+~D|EAM010
+|mt07ala010deb\\1.05
+\mq08sol010\\0.011
+\mq08sol020\\0.017
+\mq07ple010bg\\0.011
+\mq07gte010a\\0.01
+\mo047\\0.025
+\mo094\\0.025
+\E35LAD0160\\0.015
+\%0200\\0.02
+\|
+~C|mt07ala010deb|kg|Acero laminado UNE-EN 10025 S275JR, en perfiles laminados en cal|1.98|251022|3|
+~C|mq08sol020|h|Equipo y elementos auxiliares para soldadura eléctrica.|3.1|230420|2|
+~C|mq07ple010bg|Ud|Alquiler diario de cesta elevadora de brazo articulado, motor di|52|061022|2|
+~C|mq07gte010a|h|Grúa autopropulsada de brazo telescópico con una capacidad de el|47.44|230420|2|
+~C|mo047|h|Oficial 1ª montador de estructura metálica.|18.07|230420|1|
+~C|mo094|h|Ayudante montador de estructura metálica.|17.19|230420|1|
+~C|E35LAD0160|l|Imprim. antioxidante fosfocromatante, PALVEROL METAL PRIMER|16.72|241022|3|
+~T|E35LAD0160|Imprimación fosfocromatante, para superficies férricas y no férricas (galvanizado, acero inox), color gris, acabado semi-mate, con un rendimiento teórico por mano de 14-16 m²/l, PALVEROL METAL PRIMER, de Palcanarias|
+~C|cap06#||Cubiertas|33572.92|230420|0|
+~T|cap06#|Cubiertas|
+~D|cap06#
+|QUM010\\720
+\QUM012\\20
+\QUM011\\39
+\QUM011b\\40
+\QUM011c\\78
+\ISB011\\48
+\|
+~C|QUM010|m²|Cobertura de chapa perfilada de acero galvanizado prelacado, de|35.07|230420|0|
+~T|QUM010|Cobertura de chapa perfilada de acero galvanizado prelacado, de 0,6 mm de espesor, con nervios de entre 40 y 50 mm de altura de cresta, a una separación de entre 250 y 270 mm, colocada con un solape de la chapa superior de 250 mm y un solape lateral de un trapecio y fijada mecánicamente sobre entramado ligero metálico, en cubierta inclinada, con una pendiente mayor del 5%. Incluso accesorios de fijación de las chapas.|
+~D|QUM010
+|mt13ccp010a\\1.06
+\mt13ccp030\\1
+\mo051\\0.5
+\mo098\\0.5
+\%0200\\0.02
+\|
+~C|mt13ccp010a|m²|Chapa perfilada de acero galvanizado prelacado, de 0,6 mm de esp|15.36|201022|3|
+~C|mt13ccp030|Ud|Kit de accesorios de fijación, para chapas perfiladas, en cubier|0.96|230420|3|
+~C|mo051|h|Oficial 1ª montador de cerramientos industriales.|17.82|230420|1|
+~C|mo098|h|Ayudante montador de cerramientos industriales.|16.45|230420|1|
+~C|QUM012|Ud|Placa translúcida trapezoidal de policarbonato, formada por resi|49.65|230420|0|
+~T|QUM012|Placa translúcida trapezoidal de policarbonato, formada por resina termoplástica de policarbonato con película protectora frente a los rayos UV, de 3000 mm de longitud, 1110 mm de anchura y 1 mm de espesor, con una transmisión de luminosidad del 88%, para cubierta inclinada, con una pendiente mayor del 10%. Incluso accesorios de fijación a las chapas.|
+~D|QUM012
+|mt13lpo150b\\1
+\mo051\\0.5
+\mo098\\0.5
+\%0200\\0.02
+\|
+~C|mt13lpo150b|Ud|Placa translúcida trapezoidal de policarbonato, formada por resi|31.54|201022|3|
+~C|QUM011|m|Cumbrera para cubierta inclinada con una pendiente mayor del 10%|31.2|230420|0|
+~T|QUM011|Cumbrera para cubierta inclinada con una pendiente mayor del 10%, con chapa plegada de acero galvanizado prelacado, de 0,8 mm de espesor, 40 cm de desarrollo y 3 pliegues, con junta de estanqueidad. Incluso accesorios de fijación de las piezas a las placas.|
+~D|QUM011
+|mt12www030fbn\\1.07
+\mt13ccg030d\\6
+\mt13ccg040\\1
+\mo051\\0.4
+\mo098\\0.139
+\%0200\\0.02
+\|
+~C|mt12www030fbn|m|Chapa plegada de acero galvanizado prelacado, de 0,8 mm de espes|15.48|201022|3|
+~C|mt13ccg030d|Ud|Tornillo autorroscante de 6,5x130 mm de acero galvanizado, con a|0.34|230420|3|
+~C|mt13ccg040|m|Junta de estanqueidad para chapas perfiladas de acero.|2.57|230420|3|
+~C|QUM011b|m|Borde perimetral para cubierta inclinada con una pendiente mayor|30.79|230420|0|
+~T|QUM011b|Borde perimetral para cubierta inclinada con una pendiente mayor del 10%, con chapa plegada de acero galvanizado, de 0,8 mm de espesor, 30 cm de desarrollo y 3 pliegues, con junta de estanqueidad. Incluso accesorios de fijación de las piezas a las placas y masilla de base neutra monocomponente, para sellado de juntas.|
+~D|QUM011b
+|mt12www030mbj\\1.07
+\mt13ccg030d\\6
+\mt21vva011\\0.025
+\mt13ccg040\\1
+\mo051\\0.333
+\mo098\\0.167
+\%0200\\0.02
+\|
+~C|mt12www030mbj|m|Chapa plegada de acero galvanizado, de 0,8 mm de espesor, 30 cm|15.48|201022|3|
+~C|mt21vva011|l|Masilla de base neutra monocomponente, para sellado de juntas; p|13.63|230420|3|
+~C|QUM011c|m|Canalón interior para cubierta inclinada con una pendiente mayor|37.78|230420|0|
+~T|QUM011c|Canalón interior para cubierta inclinada con una pendiente mayor del 10%, con chapa plegada de acero galvanizado prelacado, de 1,0 mm de espesor, 100 cm de desarrollo y 4 pliegues. Incluso accesorios de fijación de las piezas a las placas y masilla de base neutra monocomponente, para sellado de juntas.|
+~D|QUM011c
+|mt12www030dcM\\1.07
+\mt13ccg030d\\8
+\mt21vva011\\0.025
+\mo051\\0.4
+\mo098\\0.3
+\%0200\\0.02
+\|
+~C|mt12www030dcM|m|Chapa plegada de acero galvanizado prelacado, de 1 mm de espesor|20.48|201022|3|
+~C|ISB011|m|Bajante exterior de la red de evacuación de aguas pluviales, for|19.96|230420|0|
+~T|ISB011|Bajante exterior de la red de evacuación de aguas pluviales, formada por tubo de PVC, serie B, de 125 mm de diámetro y 3,2 mm de espesor; unión pegada con adhesivo. Incluso líquido limpiador, adhesivo para tubos y accesorios de PVC, material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.|
+~D|ISB011
+|mt36tit400h\\1
+\mt36tit010he\\1
+\mt11var009\\0.023
+\mt11var010\\0.012
+\mo008\\0.2
+\mo107\\0.08
+\%0200\\0.02
+\|
+~C|mt36tit400h|Ud|Material auxiliar para montaje y sujeción a la obra de las tuber|1.56|270420|3|
+~C|mt36tit010he|m|Tubo de PVC, serie B, de 125 mm de diámetro y 3,2 mm de espesor,|12.54|270420|3|
+~C|cap07#||Albañilería|1172.09|230420|0|
+~T|cap07#|Albañilería|
+~D|cap07#
+|FFX020\\8
+\EHV020\\0.2
+\RPE010\\17
+\RBE030\\17
+\UVT020\\4
+\|
+~C|FFX020|m²|Cerramiento exterior acceso vehiculos pesados, de 20 cm de espes|38.88|230420|0|
+~T|FFX020|Cerramiento exterior acceso vehiculos pesados, de 20 cm de espesor de fábrica, de bloque 2CV hueco de hormigón vibrado sencillo, liso, gris, 20x25x50 cm, con juntas horizontales y verticales de 10 mm de espesor, junta enrasada, recibida con mortero de cemento confeccionado en obra, con 300 kg/m³ de cemento, color gris, dosificación 1:5, suministrado en sacos, colocadas con mortero de alta adherencia.|
+~D|FFX020
+|mt03bhv010af\\8.4
+\mt08aaa010a\\0.004
+\mt01arg005a\\0.002
+\mt08cem011a\\0.302
+\mt07aaa025a50\\1
+\mt07aco010c\\2.5
+\mq06hor010\\0.006
+\mo021\\0.758
+\mo114\\0.387
+\%0300\\0.03
+\|
+~C|mt03bhv010af|Ud|Bloque 2CV hueco de hormigón vibrado sencillo, liso, gris, 20x25|1.3|270420|3|
+~C|mt01arg005a|t|Arena de cantera, para mortero preparado en obra.|17.36|270420|3|
+~C|mt08cem011a|kg|Cemento Portland CEM II/B-L 32,5 R, color gris, en sacos, según|0.1|270420|3|
+~C|mt07aaa025a50|Ud|Repercusión, por m² de hoja exterior de fábrica, de elementos de|5|270420|3|
+~C|mt07aco010c|kg|Ferralla elaborada en taller industrial con acero en barras corr|0.94|230420|3|
+~C|mo021|h|Oficial 1ª construcción en trabajos de albañilería.|17.3|270420|1|
+~C|mo114|h|Peón ordinario construcción en trabajos de albañilería.|16.26|270420|1|
+~C|%0300|%|Medios auxiliares|0|160922|%|
+~C|EHV020|m³|Zuncho de apoyo de forjado de hormigón armado, realizado con hor|556.47|230420|0|
+~T|EHV020|Zuncho de coronación cerramiento de hormigón armado, realizado con hormigón HA-25/B/20/IIa fabricado en central, y vertido con cubilote, y acero UNE-EN 10080 B 500 S, con una cuantía aproximada de 105 kg/m³; montaje y desmontaje del sistema de encofrado continuo con puntales, sopandas metálicas y superficie encofrante de madera tratada reforzada con varillas y perfiles. Incluso alambre de atar y separadores.|
+~D|EHV020
+|mt08eva020\\6.5
+\mt07aco020c\\20
+\mt07aco010g\\110.25
+\mt08var050\\1.155
+\mt10haf010nga\\1.05
+\mo044\\2.824
+\mo091\\2.824
+\mo043\\1.251
+\mo090\\1.355
+\mo045\\0.402
+\mo092\\1.619
+\%0200\\0.02
+\|
+~C|mt08eva020|m²|Sistema de encofrado recuperable para la ejecución de zunchos de|31.21|270420|3|
+~C|mt07aco020c|Ud|Separador homologado para vigas.|0.09|270420|3|
+~C|mt07aco010g|kg|Acero en barras corrugadas, UNE-EN 10080 B 500 S, suministrado e|0.71|270420|3|
+~C|mt08var050|kg|Alambre galvanizado para atar, de 1,30 mm de diámetro.|1.06|230420|3|
+~C|mt10haf010nga|m³|Hormigón HA-25/B/20/IIa, fabricado en central.|76.98|270420|3|
+~C|mo044|h|Oficial 1ª encofrador.|18.07|270420|1|
+~C|mo091|h|Ayudante encofrador.|17.19|270420|1|
+~C|mo043|h|Oficial 1ª ferrallista.|18.07|230420|1|
+~C|mo090|h|Ayudante ferrallista.|17.19|230420|1|
+~C|mo045|h|Oficial 1ª estructurista, en trabajos de puesta en obra del horm|18.07|230420|1|
+~C|mo092|h|Ayudante estructurista, en trabajos de puesta en obra del hormig|17.19|230420|1|
+~C|RPE010|m²|Enfoscado de cemento, maestreado, aplicado sobre un paramento ve|18.41|230420|0|
+~T|RPE010|Enfoscado de cemento, maestreado, aplicado sobre un paramento vertical exterior, acabado superficial rugoso, con mortero de cemento, tipo GP CSIII W1, previa colocación de malla antiálcalis en cambios de material y en los frentes de forjado.|
+~D|RPE010
+|mt08aaa010a\\0.005
+\mt09mif020e\\0.028
+\mt09var030a\\0.21
+\mo020\\0.58
+\mo113\\0.4
+\%0200\\0.02
+\|
+~C|mt09mif020e|t|Mortero industrial para revoco y enlucido de uso corriente, de c|42.54|270420|3|
+~C|mt09var030a|m²|Malla de fibra de vidrio tejida, con impregnación de PVC, de 10x|1.5|270420|3|
+~C|RBE030|m²|Capa de terminación de mortero de cemento, tipo GP CSIII W2, seg|17.42|270420|0|
+~T|RBE030|Capa de terminación de mortero de cemento, tipo GP CSIII W2, según UNE-EN 998-1, color blanco, de 5 mm de espesor, con acabado liso, aplicado manualmente, sobre capa base de mortero, en paramento exterior, vertical.|
+~D|RBE030
+|mt28esc070d\\8.5
+\mt27wav020a\\1
+\mo039\\0.597
+\mo111\\0.305
+\%0400\\0.04
+\|
+~C|mt28esc070d|kg|Mortero de cemento, tipo GP CSIII W2, según UNE-EN 998-1, para u|0.14|270420|3|
+~C|mt27wav020a|m|Cinta adhesiva de pintor, de 25 cm de anchura.|0.1|270420|3|
+~C|mo039|h|Oficial 1ª revocador.|17.3|270420|1|
+~C|mo111|h|Peón especializado revocador.|16.81|270420|1|
+~C|%0400|%|Medios auxiliares|0|160922|%|
+~C|UVT020|m|Vallado de parcela formado por panel de malla electrosoldada, de|26.64|230420|0|
+~T|UVT020|Vallado de parcela formado por panel de malla electrosoldada, de 100x50 mm de paso de malla y 4 mm de diámetro, acabado galvanizado, con bastidor de perfil hueco de acero galvanizado de sección 20x20x1,5 mm y postes de perfil hueco de acero galvanizado, de sección cuadrada 40x40x1,5 mm, separados 2 m entre sí y empotrados en dados de hormigón o muretes de fábrica u hormigón.|
+~D|UVT020
+|mt52vse010g\\1
+\mt52vpm020a\\0.55
+\mt52vpm010a\\3
+\mt10hmf010Mm\\0.015
+\mo087\\0.109
+\mo018\\0.328
+\mo059\\0.328
+\%0300\\0.03
+\|
+~C|mt52vse010g|m²|Panel de malla electrosoldada, de 100x50 mm de paso de malla y 4|4.91|270420|3|
+~C|mt52vpm020a|Ud|Poste de perfil hueco de acero galvanizado, de sección cuadrada|3.4|270420|3|
+~C|mt52vpm010a|m|Perfil hueco de acero galvanizado, de sección cuadrada 20x20x1,5|1.59|270420|3|
+~C|cap08#||Pavimentos y Pinturas|47347.33|130616|0|
+~T|cap08#|Pavimentos y Pinturas|
+~D|cap08#
+|UXF010\\1562
+\UXF040\\1562
+\UDR020b\\1
+\UDR020c\\1
+\UDR020\\1
+\p01\\12
+\RFP010\\338
+\RNE010\\331.62
+\|
+~C|UXF010|m²|Capa de 8 cm de espesor de mezcla bituminosa continua en calient|10.39|230420|0|
+~T|UXF010|Capa de 8 cm de espesor de mezcla bituminosa continua en caliente AC16 surf D, para capa de rodadura, de composición densa, con árido granítico de 16 mm de tamaño máximo y betún asfáltico de penetración.|
+~D|UXF010
+|mt47aag020aa\\0.184
+\mq11ext030\\0.002
+\mq02ron010a\\0.003
+\mq11com010\\0.002
+\mo041\\0.004
+\mo087\\0.018
+\%0200\\0.02
+\|
+~C|mt47aag020aa|t|Mezcla bituminosa continua en caliente AC16 surf D, para capa de|51.65|230420|3|
+~C|mq11ext030|h|Extendedora asfáltica de cadenas, de 81 kW.|77.79|230420|2|
+~C|mq02ron010a|h|Rodillo vibrante tándem autopropulsado, de 24,8 kW, de 2450 kg,|16.05|230420|2|
+~C|mq11com010|h|Compactador de neumáticos autopropulsado, de 12/22 t.|56.35|230420|2|
+~C|UXF040|m²|Tratamiento superficial de pavimentos bituminosos con dos manos,|10.94|230420|0|
+~T|UXF040|Tratamiento superficial de pavimentos bituminosos con dos manos, 3 kg/m² cada mano, de una primera mano de lechada bituminosa homogénea (slurry), color negro, formada por áridos y cargas minerales, ligados con emulsión asfáltica y una segunda mano de lechada bituminosa homogénea (slurry), color verde, formada por áridos y cargas minerales, ligados con emulsión a base de resinas sintéticas.|
+~D|UXF040
+|mt47aag040a\\3
+\mt47aag040c\\3
+\mo041\\0.109
+\mo087\\0.109
+\%0200\\0.02
+\|
+~C|mt47aag040a|kg|Lechada bituminosa homogénea (slurry), color negro, formada por|0.73|230420|3|
+~C|mt47aag040c|kg|Lechada bituminosa homogénea (slurry), color verde, formada por|1.62|230420|3|
+~C|UDR020b|Ud|Marcado y señalización de pista de baloncesto con pintura acríli|514.93|130616|0|
+~T|UDR020b|Marcado y señalización de pista de baloncesto con pintura acrílica mate vía agua.|
+~D|UDR020b
+|mt47adc130\\10
+\mt47mpi030\\20
+\mo038\\10.3
+\mo076\\10.3
+\%0200\\0.02
+\|
+~C|mt47adc130|kg|Pintura acrílica mate vía agua, color a elegir, densidad 1,3 g/m|10.92|130616|3|
+~C|mt47mpi030|Ud|Rollo de cinta adhesiva.|2.4|130616|3|
+~C|mo038|h|Oficial 1ª pintor.|17.3|230420|1|
+~C|mo076|h|Ayudante pintor.|16.45|230420|1|
+~C|UDR020c|Ud|Marcado y señalización de pista de fútbol sala con pintura acríl|514.93|130616|0|
+~T|UDR020c|Marcado y señalización de pista de fútbol sala con pintura acrílica mate vía agua.|
+~D|UDR020c
+|mt47adc130\\10
+\mt47mpi030\\20
+\mo038\\10.3
+\mo076\\10.3
+\%0200\\0.02
+\|
+~C|UDR020|Ud|Marcado y señalización de pista de voleibol con pintura acrílica|364.55|130616|0|
+~T|UDR020|Marcado y señalización de pista de voleibol con pintura acrílica mate vía agua.|
+~D|UDR020
+|mt47adc130\\10
+\mt47mpi030\\20
+\mo038\\5.932
+\mo076\\5.932
+\%0200\\0.02
+\|
+~C|p01|Ud|Protección de pilares. Colocación de protección de pilares acolc|62.41|120517|0|
+~T|p01|Colocación de protección de pilares acolchada sencilla en esquinas hasta 2 mts de altura|
+~C|RFP010|m²|Aplicación manual de dos manos de pintura plástica color blanco,|10.37|230420|0|
+~T|RFP010|Aplicación manual de dos manos de pintura plástica color blanco, acabado semisatinado, textura lisa, la primera mano diluida con un 15 a 20% de agua y la siguiente diluida con un 5 a 10% de agua o sin diluir, (rendimiento: 0,09 l/m² cada mano); previa aplicación de una mano de imprimación acrílica reguladora de la absorción, sobre paramento exterior de mortero.|
+~D|RFP010
+|mt27pfs010b\\0.058
+\mt27pii020cE\\0.18
+\mo038\\0.3
+\mo076\\0.137
+\%0200\\0.02
+\|
+~C|mt27pfs010b|l|Imprimación acrílica, reguladora de la absorción, permeable al v|9.53|230420|3|
+~C|mt27pii020cE|l|Pintura para exteriores, a base de polímeros acrílicos en emulsi|12.11|230420|3|
+~C|RNE010|m²|Aplicación manual de dos manos de esmalte sintético de secado rá|21.12|230420|0|
+~T|RNE010|Aplicación manual de dos manos de esmalte sintético de secado rápido, a base de resinas alquídicas, color a elegir, acabado brillante, (rendimiento: 0,077 l/m² cada mano); previa aplicación de una mano de imprimación sintética antioxidante de secado rápido, a base de resinas alquídicas, color gris, acabado mate (rendimiento: 0,125 l/m²), sobre cercha de perfiles laminados de acero.|
+~D|RNE010
+|mt27pmr010a\\0.125
+\mt27eer030d\\0.154
+\mq07ple010bg\\0.011
+\mo038\\0.899
+\mo076\\0.153
+\%0200\\0.02
+\|
+~C|mt27pmr010a|l|Imprimación sintética antioxidante de secado rápido, color gris,|2.52|210720|3|
+~C|mt27eer030d|l|Esmalte sintético de secado rápido, para exterior, color a elegi|11.38|210720|3|
+~C|cap09#||Instalaciones|126.29|230420|0|
+~T|cap09#|Instalaciones|
+~D|cap09#
+|IOS010\\1
+\IOX010\\1
+\IOS020\\1
+\|
+~C|IOS010|Ud|Placa de señalización de equipos contra incendios, de poliestire|12.16|230420|0|
+~T|IOS010|Placa de señalización de equipos contra incendios, de poliestireno fotoluminiscente, de 420x420 mm. Incluso elementos de fijación.|
+~D|IOS010
+|mt41sny020h\\1
+\mo113\\0.3
+\%0200\\0.02
+\|
+~C|mt41sny020h|Ud|Placa de señalización de equipos contra incendios, de poliestire|7.04|190820|3|
+~C|IOX010|Ud|Extintor portátil de polvo químico ABC polivalente antibrasa, co|98.3|230420|0|
+~T|IOX010|Extintor portátil de polvo químico ABC polivalente antibrasa, con presión incorporada, de eficacia 21A-144B-C, con 6 kg de agente extintor, con manómetro y manguera con boquilla difusora, alojado en armario metálico con puerta ciega, de 700x280x210 mm. Incluso accesorios de montaje.|
+~D|IOX010
+|mt41ixi010a\\1
+\mt41ixw010a\\1
+\mo113\\0.202
+\%0200\\0.02
+\|
+~C|mt41ixi010a|Ud|Extintor portátil de polvo químico ABC polivalente antibrasa, co|41.83|160922|3|
+~C|mt41ixw010a|Ud|Armario metálico con puerta ciega, de 700x280x210 mm, para extin|51.26|190820|3|
+~C|IOS020|Ud|Placa de señalización de medios de evacuación, de poliestireno f|12.16|230420|0|
+~T|IOS020|Placa de señalización de medios de evacuación, de poliestireno fotoluminiscente, de 420x420 mm. Incluso elementos de fijación.|
+~D|IOS020
+|mt41sny020t\\1
+\mo113\\0.3
+\%0200\\0.02
+\|
+~C|mt41sny020t|Ud|Placa de señalización de medios de evacuación, de poliestireno f|7.04|190820|3|
+~C|cap10#||Gestion de Residuos|4341.4|230420|0|
+~T|cap10#|Gestion de Residuos|
+~D|cap10#
+|GCA010\\32.469
+\GTA020\\255.443
+\GTB020\\255.443
+\GRA010\\5
+\GRA010b\\1
+\GRA010c\\1
+\GRA010d\\1
+\GRA010e\\1
+\GEA010\\1
+\GEB010\\1
+\GEC010\\1
+\GRA010f\\1
+\|
+~C|GCA010|m³|Clasificación y depósito en contenedor de los residuos de constr|15|280420|0|
+~T|GCA010|Clasificación y depósito en contenedor de los residuos de construcción y/o demolición, separándolos en las siguientes fracciones: hormigón, cerámicos, metales, maderas, vidrios, plásticos, papeles o cartones y residuos peligrosos; dentro de la obra en la que se produzcan, con medios manuales.|
+~C|GTA020|m³|Transporte de tierras con camión de los productos procedentes de|5.93|280420|0|
+~T|GTA020|Transporte de tierras con camión de los productos procedentes de la excavación de cualquier tipo de terreno a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a una distancia no limitada.|
+~D|GTA020
+|mq04cab010e\\0.142
+\%0200\\0.02
+\|
+~C|mq04cab010e|h|Camión basculante de 20 t de carga, de 213 kW.|40.89|280420|2|
+~C|GTB020|m³|Canon de vertido por entrega de tierras procedentes de la excava|2.31|280420|0|
+~T|GTB020|Canon de vertido por entrega de tierras procedentes de la excavación, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.|
+~D|GTB020
+|mq04res035a\\1.165
+\%0200\\0.02
+\|
+~C|mq04res035a|m³|Canon de vertido por entrega de tierras procedentes de la excava|1.94|280420|2|
+~C|GRA010|Ud|Transporte de residuos inertes de hormigones, morteros y prefabr|156.71|280420|0|
+~T|GRA010|Transporte de residuos inertes de hormigones, morteros y prefabricados producidos en obras de construcción y/o demolición, con contenedor de 7 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.|
+~D|GRA010
+|mq04res010boa\\1.165
+\%0200\\0.02
+\|
+~C|mq04res010boa|Ud|Carga y cambio de contenedor de 7 m³, para recogida de residuos|131.88|280420|2|
+~C|GRA010b|Ud|Transporte de residuos inertes de madera producidos en obras de|103.62|280420|0|
+~T|GRA010b|Transporte de residuos inertes de madera producidos en obras de construcción y/o demolición, con contenedor de 1,5 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.|
+~D|GRA010b
+|mq04res010eca\\1.165
+\%0200\\0.02
+\|
+~C|mq04res010eca|Ud|Carga y cambio de contenedor de 1,5 m³, para recogida de residuo|87.2|280420|2|
+~C|GRA010c|Ud|Transporte de residuos inertes plásticos producidos en obras de|138.14|280420|0|
+~T|GRA010c|Transporte de residuos inertes plásticos producidos en obras de construcción y/o demolición, con contenedor de 1,5 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.|
+~D|GRA010c
+|mq04res010gca\\1.165
+\%0200\\0.02
+\|
+~C|mq04res010gca|Ud|Carga y cambio de contenedor de 1,5 m³, para recogida de residuo|116.25|280420|2|
+~C|GRA010d|Ud|Transporte de residuos inertes de papel y cartón, producidos en|103.62|280420|0|
+~T|GRA010d|Transporte de residuos inertes de papel y cartón, producidos en obras de construcción y/o demolición, con contenedor de 1,5 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.|
+~D|GRA010d
+|mq04res010hca\\1.165
+\%0200\\0.02
+\|
+~C|mq04res010hca|Ud|Carga y cambio de contenedor de 1,5 m³, para recogida de residuo|87.2|280420|2|
+~C|GRA010e|Ud|Transporte de residuos inertes metálicos producidos en obras de|120.89|180820|0|
+~T|GRA010e|Transporte de residuos inertes metálicos producidos en obras de construcción y/o demolición, con contenedor de 2,5 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.|
+~D|GRA010e
+|mq04res010iea\\1.165
+\%0200\\0.02
+\|
+~C|mq04res010iea|Ud|Carga y cambio de contenedor de 2,5 m³, para recogida de residuo|101.73|180820|2|
+~C|GEA010|Ud|Bidón de 60 litros de capacidad para residuos peligrosos procede|41.3|230420|0|
+~T|GEA010|Bidón de 60 litros de capacidad para residuos peligrosos procedentes de la construcción o demolición, apto para almacenar residuos de pintura y barniz que contienen disolventes orgánicos u otras sustancias peligrosas.|
+~D|GEA010
+|mt08grg010a\\1
+\mo113\\0.117
+\%0200\\0.02
+\|
+~C|mt08grg010a|Ud|Bidón de 60 litros de capacidad, apto para almacenar residuos pe|38.59|280420|3|
+~C|GEB010|Ud|Transporte de bidón de 60 litros de capacidad con residuos pelig|31.89|280420|0|
+~T|GEB010|Transporte de bidón de 60 litros de capacidad con residuos peligrosos procedentes de la construcción o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, considerando la carga y descarga de los bidones.|
+~D|GEB010
+|mt08grg020a\\1
+\%0200\\0.02
+\|
+~C|mt08grg020a|Ud|Transporte de bidón de 60 litros de capacidad, apto para almacen|31.26|280420|3|
+~C|GEC010|Ud|Canon de vertido por entrega a gestor autorizado de residuos pel|70.94|280420|0|
+~T|GEC010|Canon de vertido por entrega a gestor autorizado de residuos peligrosos, de bidón de 60 litros de capacidad con residuos de pintura y barniz que contienen disolventes orgánicos u otras sustancias peligrosas procedentes de la construcción o demolición.|
+~D|GEC010
+|mt08grg030ga\\1
+\%0200\\0.02
+\|
+~C|mt08grg030ga|Ud|Canon de vertido por entrega a gestor autorizado de residuos pel|69.55|280420|3|
+~C|GRA010f|Ud|Transporte de residuos inertes "asfaltos" producidos en obras de|228.42|180820|0|
+~T|GRA010f|Transporte  de residuos inertes "asfaltos" producidos en obras de construcción y/o demolición, con contenedor de 4,2 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.|
+~D|GRA010f
+|mq04res010dif\\1.165
+\%0200\\0.02
+\|
+~C|mq04res010dif|Ud|Carga y cambio de contenedor de 4,2 m³, para recogida de mezcla|192.22|180820|2|
+~C|cap11#||Plan de Control de Calidad|960.47|040716|0|
+~T|cap11#|Plan de Control de Calidad|
+~D|cap11#
+|XEH016b\\1
+\XEB020b\\1
+\XRQ010b\\2
+\|
+~C|XEH016b|Ud|Ensayo sobre una muestra de hormigón con determinación de: consi|98.21|040716|0|
+~T|XEH016b|Ensayo sobre una muestra de hormigón con determinación de: consistencia del hormigón fresco mediante el método de asentamiento del cono de Abrams y resistencia característica a compresión del hormigón endurecido con fabricación de cinco probetas, curado, refrentado y rotura a compresión.|
+~D|XEH016b
+|mt49hob025d\\1
+\%0200\\0.02
+\|
+~C|mt49hob025d|Ud|Ensayo para determinar la consistencia del hormigón fresco media|96.28|040716|3|
+~C|XEB020b|Ud|Ensayo sobre una muestra de barras corrugadas de acero de cada d|53.93|040716|0|
+~T|XEB020b|Ensayo sobre una muestra de barras corrugadas de acero de cada diámetro, con determinación de características mecánicas.|
+~D|XEB020b
+|mt49arb050\\1
+\%0200\\0.02
+\|
+~C|mt49arb050|Ud|Ensayo para determinar las siguientes características mecánicas:|52.87|040716|3|
+~C|XRQ010b|Ud|Prueba de servicio para comprobar la estanqueidad de una cubiert|390.17|040716|0|
+~T|XRQ010b|Prueba de servicio para comprobar la estanqueidad de una cubierta inclinada mediante riego.|
+~D|XRQ010b
+|mt49prs010Do\\1
+\%0200\\0.02
+\|
+~C|mt49prs010Do|Ud|Prueba de servicio para comprobar la estanqueidad de una cubiert|382.52|040716|3|
+~C|cap12#||Seguridad y Salud|12627.49|010716|0|
+~T|cap12#|Seguridad y Salud|
+~D|cap12#
+|YC#\\1
+\YF#\\1
+\YI#\\1
+\YM#\\1
+\YP#\\1
+\YS#\\1
+\|
+~C|YC#||Sistemas de protección colectiva|6237.13|010716|0|
+~D|YC#
+|YCS020\\1
+\YCS030\\1
+\YCU010\\2
+\YCR030\\80
+\YCG010\\440
+\|
+~C|YCS020|Ud|Cuadro eléctrico provisional de obra para una potencia máxima de|290.79|270420|0|
+~T|YCS020|Cuadro eléctrico provisional de obra para una potencia máxima de 5 kW, compuesto por armario de distribución con dispositivo de emergencia, tomas y los interruptores automáticos magnetotérmicos y diferenciales necesarios, amortizable en 4 usos.|
+~D|YCS020
+|mt50spe020a\\0.25
+\mo119\\1.118
+\mo120\\1.118
+\%0200\\0.02
+\|
+~C|mt50spe020a|Ud|Cuadro eléctrico provisional de obra para una potencia máxima de|990.26|160922|3|
+~C|YCS030|Ud|Toma de tierra independiente para instalación provisional de obr|149.63|230420|0|
+~T|YCS030|Toma de tierra independiente para instalación provisional de obra, compuesta por pica de acero cobreado de 2 m de longitud, hincada en el terreno, conectada a puente para comprobación, dentro de una arqueta de registro de polipropileno de 30x30 cm, previa excavación con medios mecánicos y posterior relleno del trasdós con material granular. Incluso grapa abarcón para la conexión del electrodo con la línea de enlace y aditivos para disminuir la resistividad del terreno.|
+~D|YCS030
+|mt35tte010b\\1
+\mt35ttc010b\\0.25
+\mt35tta040\\1
+\mt35tta010\\1
+\mt35tta030\\1
+\mt35tta060\\0.333
+\mt35www020\\1
+\mq01ret020b\\0.003
+\mo119\\0.279
+\mo120\\0.292
+\%0200\\0.02
+\|
+~C|YCU010|Ud|Extintor portátil de polvo químico ABC polivalente antibrasa, co|16.07|270420|0|
+~T|YCU010|Extintor portátil de polvo químico ABC polivalente antibrasa, con presión incorporada, de eficacia 21A-144B-C, con 6 kg de agente extintor, con manómetro y manguera con boquilla difusora, amortizable en 3 usos.|
+~D|YCU010
+|mt41ixi010a\\0.333
+\mo120\\0.112
+\%0200\\0.02
+\|
+~C|YCR030|m|Vallado provisional de solar compuesto por vallas trasladables d|10.73|010716|0|
+~T|YCR030|Vallado provisional de solar compuesto por vallas trasladables de 3,50x2,00 m, formadas por panel de malla electrosoldada con pliegues de refuerzo, de 200x100 mm de paso de malla, con alambres horizontales de 5 mm de diámetro y verticales de 4 mm, soldados en los extremos a postes verticales de 40 mm de diámetro, acabado galvanizado, amortizables en 5 usos y bases prefabricadas de hormigón, de 65x24x12 cm, con 8 orificios, para soporte de los postes, amortizables en 5 usos, fijadas al pavimento con pletinas de 20x4 mm y tacos de expansión de acero. Malla de ocultación de polietileno de alta densidad, color verde, colocada sobre las vallas.|
+~D|YCR030
+|mt50spv020\\0.06
+\mt50spv025\\0.08
+\mt07ala111ba\\0.096
+\mt50spr050\\2
+\mt26aaa023a\\0.192
+\mo119\\0.108
+\mo120\\0.325
+\%0200\\0.02
+\|
+~C|mt50spv020|Ud|Valla trasladable de 3,50x2,00 m, formada por panel de malla ele|29.66|280420|3|
+~C|mt50spv025|Ud|Base prefabricada de hormigón, de 65x24x12 cm, con 8 orificios,|4.63|280420|3|
+~C|mt07ala111ba|m|Pletina de acero laminado UNE-EN 10025 S275JR, en perfil plano l|0.76|280420|3|
+~C|mt50spr050|m²|Malla tupida de polietileno de alta densidad, con tratamiento ul|0.44|010716|3|
+~C|mt26aaa023a|Ud|Anclaje mecánico con taco de expansión de acero galvanizado, tue|1.42|280420|3|
+~C|YCG010|m²|Sistema S de red de seguridad desplazable, colocada horizontalme|10.74|111018|0|
+~T|YCG010|Sistema S de red de seguridad desplazable, colocada horizontalmente, formado por: red de seguridad UNE-EN 1263-1 S A2 M100 D M, de poliamida de alta tenacidad, anudada, de color blanco, para cubrir huecos horizontales de superficie comprendida entre 250 y 500 m². Incluso cuerda de unión de polipropileno, para unir las redes y elementos para el desplazamiento y tensado de las redes.|
+~D|YCG010
+|mt50sph010aa\\0.726
+\mt50spr170b\\1.339
+\mt50spr100c\\0.111
+\mt50spr095\\0.085
+\mt50spr096\\0.085
+\mq07ple010ff\\0.011
+\mq07ple020ff\\0.001
+\mo119\\0.168
+\mo120\\0.168
+\%0200\\0.02
+\|
+~C|mt50sph010aa|m²|Red de seguridad UNE-EN 1263-1 S A2 M100 D M, de poliamida de al|1.73|111018|3|
+~C|mt50spr170b|m|Cuerda de unión UNE-EN 1263-1 O de polipropileno de alta tenacid|0.13|111018|3|
+~C|mt50spr100c|m|Cable de acero de 10 mm de diámetro.|1.82|111018|3|
+~C|mt50spr095|Ud|Polea de acero, con carga de rotura superior a 20 kN.|8.84|111018|3|
+~C|mt50spr096|Ud|Mosquetón de acero galvanizado, con tuerca de seguridad y carga|13.85|111018|3|
+~C|mq07ple010ff|Ud|Alquiler diario de plataforma elevadora de tijera, motor diesel,|110.9|111018|2|
+~C|mq07ple020ff|Ud|Transporte a obra y retirada de plataforma elevadora de tijera,|110.35|111018|2|
+~C|YF#||Formación|796.84|160922|0|
+~D|YF#
+|YFF010\\4
+\YFF020\\4
+\|
+~C|YFF010|Ud|Reunión del Comité de Seguridad y Salud en el Trabajo.|112.95|160922|0|
+~T|YFF010|Reunión del Comité de Seguridad y Salud en el Trabajo.|
+~D|YFF010
+|mt50mas010\\1
+\%0200\\0.02
+\|
+~C|mt50mas010|Ud|Coste de la reunión del Comité de Seguridad y Salud en el Trabaj|110.74|160922|3|
+~C|YFF020|Ud|Hora de charla para formación de Seguridad y Salud en el Trabajo|80.46|160922|0|
+~T|YFF020|Hora de charla para formación de Seguridad y Salud en el Trabajo.|
+~D|YFF020
+|mt50mas020\\1
+\%0200\\0.02
+\|
+~C|mt50mas020|Ud|Coste de la hora de charla para formación de Seguridad y Salud e|78.88|160922|3|
+~C|YI#||Equipos de protección individual|1013.84|010716|0|
+~D|YI#
+|YIC010\\6
+\YIJ010b\\6
+\YIM010\\12
+\YIO020\\18
+\YIP010b\\6
+\YIU030\\6
+\YIU050\\6
+\YID020\\6
+\YIJ010\\6
+\YIM020\\2
+\YIU010\\2
+\YIV010\\2
+\YIV020\\48
+\|
+~C|YIC010|Ud|Casco de protección, destinado a proteger al usuario contra la c|3.48|280420|0|
+~T|YIC010|Casco de protección, destinado a proteger al usuario contra la caída de objetos y las consecuentes lesiones cerebrales y fracturas de cráneo, contra deformación lateral, amortizable en 10 usos.|
+~D|YIC010
+|mt50epc020dj\\0.1
+\%0200\\0.02
+\|
+~C|mt50epc020dj|Ud|Casco de protección, contra deformación lateral, EPI de categorí|34.09|280420|3|
+~C|YIJ010b|Ud|Gafas de protección con montura integral, con resistencia a impa|2.09|160922|0|
+~T|YIJ010b|Gafas de protección con montura integral, con resistencia a impactos de partículas a gran velocidad y media energía, a temperaturas extremas, con ocular único sobre una montura flexible y cinta elástica, amortizable en 5 usos.|
+~D|YIJ010b
+|mt50epj010mfe\\0.2
+\%0200\\0.02
+\|
+~C|mt50epj010mfe|Ud|Gafas de protección con montura integral, resistentes a impactos|10.23|160922|3|
+~C|YIM010|Ud|Par de guantes contra riesgos mecánicos, de algodón con refuerzo|3.41|160922|0|
+~T|YIM010|Par de guantes contra riesgos mecánicos, de algodón con refuerzo de serraje vacuno en la palma, resistente a la abrasión, al corte por cuchilla, al rasgado y a la perforación, amortizable en 4 usos.|
+~D|YIM010
+|mt50epm010cd\\0.25
+\%0200\\0.02
+\|
+~C|mt50epm010cd|Ud|Par de guantes contra riesgos mecánicos, EPI de categoría II, se|13.36|160922|3|
+~C|YIO020|Ud|Juego de tapones reutilizables, con arnés, unidos por un element|4.27|280420|0|
+~T|YIO020|Juego de tapones reutilizables, con arnés, unidos por un elemento de conexión semirrígido para que se mantengan en su posición adecuada a pesar del movimiento, de espuma de poliuretano antialérgica, con atenuación acústica de 31 dB, amortizable en 2 usos.|
+~D|YIO020
+|mt50epo020hb\\0.5
+\%0200\\0.02
+\|
+~C|mt50epo020hb|Ud|Juego de tapones reutilizables, con arnés, con atenuación acústi|8.37|280420|3|
+~C|YIP010b|Ud|Par de botas bajas de trabajo, sin puntera resistente a impactos|17.32|160922|0|
+~T|YIP010b|Par de botas bajas de trabajo, sin puntera resistente a impactos, la zona del tacón cerrada, con resistencia al deslizamiento y a la perforación, con código de designación OB, amortizable en 2 usos.|
+~D|YIP010b
+|mt50epp010Nnb\\0.5
+\%0200\\0.02
+\|
+~C|mt50epp010Nnb|Ud|Par de botas bajas de trabajo, sin puntera resistente a impactos|33.95|160922|3|
+~C|YIU030|Ud|Chaleco de alta visibilidad, de material reflectante, encargado|4.67|160922|0|
+~T|YIU030|Chaleco de alta visibilidad, de material reflectante, encargado de aumentar la visibilidad del usuario cuando la única luz existente proviene de los faros de vehículos, amortizable en 5 usos.|
+~D|YIU030
+|mt50epu030hce\\0.2
+\%0200\\0.02
+\|
+~C|mt50epu030hce|Ud|Chaleco de alta visibilidad, de material reflectante, EPI de cat|22.89|160922|3|
+~C|YIU050|Ud|Faja de protección lumbar con amplio soporte abdominal y sujeció|4.86|160922|0|
+~T|YIU050|Faja de protección lumbar con amplio soporte abdominal y sujeción regulable mediante velcro, amortizable en 4 usos.|
+~D|YIU050
+|mt50epu050d\\0.25
+\%0200\\0.02
+\|
+~C|mt50epu050d|Ud|Faja de protección lumbar con amplio soporte abdominal y sujeció|19.05|160922|3|
+~C|YID020|Ud|Sistema de sujeción y retención compuesto por un conector básico|66.84|010716|0|
+~T|YID020|Sistema de sujeción y retención compuesto por un conector básico (clase B) que permite ensamblar el sistema con un dispositivo de anclaje, amortizable en 4 usos; una cuerda de fibra de longitud fija como elemento de amarre, amortizable en 4 usos; un absorbedor de energía encargado de disipar la energía cinética desarrollada durante una caída desde una altura determinada, amortizable en 4 usos y un arnés de asiento constituido por bandas, herrajes y hebillas que, formando un cinturón con un punto de enganche bajo, unido a sendos soportes que rodean a cada pierna, permiten sostener el cuerpo de una persona consciente en posición sentada, amortizable en 4 usos.|
+~D|YID020
+|mt50epd010d\\0.25
+\mt50epd012ad\\0.25
+\mt50epd013d\\0.25
+\mt50epd015d\\0.25
+\%0200\\0.02
+\|
+~C|mt50epd010d|Ud|Conector básico (clase B), EPI de categoría III, según UNE-EN 36|15.07|010716|3|
+~C|mt50epd012ad|Ud|Cuerda de fibra como elemento de amarre, de longitud fija, EPI d|63.81|010716|3|
+~C|mt50epd013d|Ud|Absorbedor de energía, EPI de categoría III, según UNE-EN 355, c|91.06|010716|3|
+~C|mt50epd015d|Ud|Arnés de asiento, EPI de categoría III, según UNE-EN 813, cumpli|92.15|010716|3|
+~C|YIJ010|Ud|Pantalla de protección facial, con resistencia a impactos de par|3.94|280420|0|
+~T|YIJ010|Pantalla de protección facial, con resistencia a impactos de partículas a gran velocidad y media energía, a temperaturas extremas, con visor de pantalla unido a un protector frontal con banda de cabeza ajustable, amortizable en 5 usos.|
+~D|YIJ010
+|mt50epj010mie\\0.2
+\%0200\\0.02
+\|
+~C|mt50epj010mie|Ud|Pantalla de protección facial, EPI de categoría II, según UNE-EN|19.31|280420|3|
+~C|YIM020|Ud|Par de manoplas para soldadores, de serraje vacuno, amortizable|1.58|280420|0|
+~T|YIM020|Par de manoplas para soldadores, de serraje vacuno, amortizable en 4 usos.|
+~D|YIM020
+|mt50epm060cd\\0.25
+\%0200\\0.02
+\|
+~C|mt50epm060cd|Ud|Par de manoplas para soldadores EPI de categoría II, según UNE-E|6.19|280420|3|
+~C|YIU010|Ud|Mono de protección para trabajos de soldeo, con propagación limi|26.9|280420|0|
+~T|YIU010|Mono de protección para trabajos de soldeo, con propagación limitada de la llama y resistencia a la electricidad, sometidos a una temperatura ambiente hasta 100°C, amortizable en 3 usos.|
+~D|YIU010
+|mt50epu010ac\\0.33
+\%0200\\0.02
+\|
+~C|mt50epu010ac|Ud|Mono de protección para trabajos de soldeo, sometidos a una temp|79.91|280420|3|
+~C|YIV010|Ud|Equipo de protección respiratoria (EPR), filtrante no asistido,|5.69|280420|0|
+~T|YIV010|Equipo de protección respiratoria (EPR), filtrante no asistido, compuesto por una mascarilla, de cuarto de máscara, que cubre la nariz y la boca, garantizando un ajuste hermético a la cara del trabajador frente a la atmósfera ambiente, amortizable en 3 usos y un filtro contra partículas, de eficacia media (P2), amortizable en 3 usos.|
+~D|YIV010
+|mt50epv010tc\\0.33
+\mt50epv011bG\\0.33
+\%0200\\0.02
+\|
+~C|mt50epv010tc|Ud|Mascarilla, de cuarto de máscara, EPI de categoría III, según UN|14.04|280420|3|
+~C|mt50epv011bG|Ud|Filtro contra partículas, de eficacia media (P2), EPI de categor|2.87|280420|3|
+~C|YIV020|Ud|Mascarilla autofiltrante contra partículas, fabricada totalmente|3.73|280420|0|
+~T|YIV020|Mascarilla autofiltrante contra partículas, fabricada totalmente de material filtrante, que cubre la nariz, la boca y la barbilla, garantizando un ajuste hermético a la cara del trabajador frente a la atmósfera ambiente, FFP2, con válvula de exhalación, amortizable en 1 uso.|
+~D|YIV020
+|mt50epv020ca\\1
+\%0200\\0.02
+\|
+~C|mt50epv020ca|Ud|Mascarilla autofiltrante contra partículas, FFP2, con válvula de|3.66|280420|3|
+~C|YM#||Medicina preventiva y primeros auxilios|104.65|270420|0|
+~D|YM#
+|YMM010\\1
+\|
+~C|YMM010|Ud|Botiquín de urgencia para caseta de obra, provisto de desinfecta|101.6|270420|0|
+~T|YMM010|Botiquín de urgencia para caseta de obra, provisto de desinfectantes y antisépticos autorizados, gasas estériles, algodón hidrófilo, venda, esparadrapo, apósitos adhesivos, un par de tijeras, pinzas, guantes desechables, bolsa de goma para agua y hielo, antiespasmódicos, analgésicos, tónicos cardíacos de urgencia, un torniquete, un termómetro clínico y jeringuillas desechables, fijado al paramento con tornillos y tacos.|
+~D|YMM010
+|mt50eca010\\1
+\mo120\\0.212
+\%0200\\0.02
+\|
+~C|mt50eca010|Ud|Botiquín de urgencia provisto de desinfectantes y antisépticos a|96.16|160922|3|
+~C|YP#||Instalaciones provisionales de higiene y bienestar|4098.72|270420|0|
+~D|YP#
+|YPC005\\5
+\YPL010\\32
+\YPC030\\5
+\YPC050\\5
+\YPC060\\6
+\|
+~C|YPC005|Ud|Mes de alquiler de aseo portátil de polietileno, de 1,20x1,20x2,|125.95|280420|0|
+~T|YPC005|Mes de alquiler de aseo portátil de polietileno, de 1,20x1,20x2,35 m, color gris, sin conexiones, con inodoro químico anaerobio con sistema de descarga de bomba de pie, espejo, puerta con cerradura y techo translúcido para entrada de luz exterior.|
+~D|YPC005
+|mt50cas005a\\1
+\%0200\\0.02
+\|
+~C|mt50cas005a|Ud|Mes de alquiler de aseo portátil de polietileno, de 1,20x1,20x2,|123.48|280420|3|
+~C|YPL010|Ud|Hora de limpieza y desinfección de caseta o local provisional en|17.62|270420|0|
+~T|YPL010|Hora de limpieza y desinfección de caseta o local provisional en obra.|
+~D|YPL010
+|mo120\\1.062
+\%0200\\0.02
+\|
+~C|YPC030|Ud|Mes de alquiler de caseta prefabricada para comedor en obra, de|180.38|280420|0|
+~T|YPC030|Mes de alquiler de caseta prefabricada para comedor en obra, de dimensiones 7,87x2,33x2,30 m (18,40 m²), compuesta por: estructura metálica, cerramiento de chapa con terminación de pintura prelacada, cubierta de chapa, aislamiento interior, instalación de electricidad, tubos fluorescentes y punto de luz exterior, ventanas de aluminio con luna y rejas, puerta de entrada de chapa, suelo de aglomerado revestido con PVC continuo y poliestireno con apoyo en base de chapa y revestimiento de tablero en paredes.|
+~D|YPC030
+|mt50cas040\\1
+\%0200\\0.02
+\|
+~C|mt50cas040|Ud|Mes de alquiler de caseta prefabricada para comedor en obra, de|176.84|280420|3|
+~C|YPC050|Ud|Mes de alquiler de caseta prefabricada para despacho de oficina|121.24|280420|0|
+~T|YPC050|Mes de alquiler de caseta prefabricada para despacho de oficina en obra, de dimensiones 4,78x2,42x2,30 m (10,55 m²), compuesta por: estructura metálica, cerramiento de chapa con terminación de pintura prelacada, cubierta de chapa, aislamiento interior, instalación de electricidad, tubos fluorescentes y punto de luz exterior, ventanas de aluminio con luna y rejas, puerta de entrada de chapa, suelo de aglomerado revestido con PVC continuo y poliestireno con apoyo en base de chapa y revestimiento de tablero en paredes.|
+~D|YPC050
+|mt50cas030b\\1
+\%0200\\0.02
+\|
+~C|mt50cas030b|Ud|Mes de alquiler de caseta prefabricada para despacho de oficina|118.86|280420|3|
+~C|YPC060|Ud|Transporte de caseta prefabricada de obra, hasta una distancia m|212.93|270420|0|
+~T|YPC060|Transporte de caseta prefabricada de obra, hasta una distancia máxima de 200 km.|
+~D|YPC060
+|mt50cas060\\1
+\mo120\\0.903
+\%0200\\0.02
+\|
+~C|mt50cas060|Ud|Transporte de caseta prefabricada de obra, entrega y recogida.|194.07|160922|3|
+~C|YS#||Señalización provisional de obras|376.31|270420|0|
+~D|YS#
+|YSS020\\1
+\YSS030\\1
+\YSS031\\1
+\YSS032\\1
+\YSS033\\1
+\YSS034\\1
+\YSM005\\50
+\YSM010\\37
+\|
+~C|YSS020|Ud|Cartel general indicativo de riesgos, de PVC serigrafiado, de 99|7.42|270420|0|
+~T|YSS020|Cartel general indicativo de riesgos, de PVC serigrafiado, de 990x670 mm, amortizable en 3 usos, fijado con tornillos.|
+~D|YSS020
+|mt50les020a\\0.333
+\mt12psg081a\\6
+\mt12psg110a\\6
+\mo120\\0.216
+\%0200\\0.02
+\|
+~C|mt50les020a|Ud|Cartel general indicativo de riesgos, de PVC serigrafiado, de 99|10.75|160922|3|
+~C|mt12psg081a|Ud|Tornillo autoperforante 3,5x9,5 mm.|0.01|280420|3|
+~C|mt12psg110a|Ud|Taco para tornillo.|0.02|280420|3|
+~C|YSS030|Ud|Señal de advertencia, de PVC serigrafiado, de 297x210 mm, con pi|3.85|270420|0|
+~T|YSS030|Señal de advertencia, de PVC serigrafiado, de 297x210 mm, con pictograma negro de forma triangular sobre fondo amarillo, amortizable en 3 usos, fijada con tornillos.|
+~D|YSS030
+|mt50les030fa\\0.333
+\mt12psg081a\\4
+\mt12psg110a\\4
+\mo120\\0.162
+\%0200\\0.02
+\|
+~C|mt50les030fa|Ud|Señal de advertencia, de PVC serigrafiado, de 297x210 mm, con pi|3.05|160922|3|
+~C|YSS031|Ud|Señal de prohibición, de PVC serigrafiado, de 297x210 mm, con pi|3.85|270420|0|
+~T|YSS031|Señal de prohibición, de PVC serigrafiado, de 297x210 mm, con pictograma negro de forma circular sobre fondo blanco, amortizable en 3 usos, fijada con tornillos.|
+~D|YSS031
+|mt50les030nb\\0.333
+\mt12psg081a\\4
+\mt12psg110a\\4
+\mo120\\0.162
+\%0200\\0.02
+\|
+~C|mt50les030nb|Ud|Señal de prohibición, de PVC serigrafiado, de 297x210 mm, con pi|3.05|160922|3|
+~C|YSS032|Ud|Señal de obligación, de PVC serigrafiado, de 297x210 mm, con pic|3.85|270420|0|
+~T|YSS032|Señal de obligación, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma circular sobre fondo azul, amortizable en 3 usos, fijada con bridas.|
+~D|YSS032
+|mt50les030vb\\0.333
+\mt50spr046\\4
+\mo120\\0.162
+\%0200\\0.02
+\|
+~C|mt50les030vb|Ud|Señal de obligación, de PVC serigrafiado, de 297x210 mm, con pic|3.05|160922|3|
+~C|mt50spr046|Ud|Brida de nylon, de 4,8x200 mm.|0.03|160922|3|
+~C|YSS033|Ud|Señal de extinción, de PVC serigrafiado, de 297x210 mm, con pict|4.21|270420|0|
+~T|YSS033|Señal de extinción, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma rectangular sobre fondo rojo, amortizable en 3 usos, fijada con tornillos.|
+~D|YSS033
+|mt50les030Dc\\0.333
+\mt12psg081a\\4
+\mt12psg110a\\4
+\mo120\\0.162
+\%0200\\0.02
+\|
+~C|mt50les030Dc|Ud|Señal de extinción, de PVC serigrafiado, de 297x210 mm, con pict|4.15|160922|3|
+~C|YSS034|Ud|Señal de evacuación, salvamento y socorro, de PVC serigrafiado,|4.21|270420|0|
+~T|YSS034|Señal de evacuación, salvamento y socorro, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma rectangular sobre fondo verde, amortizable en 3 usos, fijada con tornillos.|
+~D|YSS034
+|mt50les030Lc\\0.333
+\mt12psg081a\\4
+\mt12psg110a\\4
+\mo120\\0.162
+\%0200\\0.02
+\|
+~C|mt50les030Lc|Ud|Señal de evacuación, salvamento y socorro, de PVC serigrafiado,|4.15|160922|3|
+~C|YSM005|m|Cinta de señalización, de material plástico, de 8 cm de anchura,|2.56|270420|0|
+~T|YSM005|Cinta de señalización, de material plástico, de 8 cm de anchura, impresa por ambas caras en franjas de color amarillo y negro, sujeta a soportes de barra corrugada de acero B 500 S de 1,2 m de longitud y 16 mm de diámetro, hincados en el terreno cada 3,00 m, utilizada como señalización y delimitación de zonas de trabajo con maquinaria en funcionamiento. Amortizables los soportes en 3 usos y los tapones protectores en 3 usos.|
+~D|YSM005
+|mt50bal010n\\1
+\mt07aco010g\\0.31
+\mt50spr045\\0.163
+\mo120\\0.134
+\%0200\\0.02
+\|
+~C|mt50bal010n|m|Cinta de señalización, de material plástico, de 8 cm de anchura,|0.1|160922|3|
+~C|mt50spr045|Ud|Tapón protector tipo seta, de color rojo, para protección de los|0.08|160922|3|
+~C|YSM010|m|Malla de señalización de polietileno de alta densidad (200 g/m²)|5.67|270420|0|
+~T|YSM010|Malla de señalización de polietileno de alta densidad (200 g/m²), color naranja, de 1,20 m de altura, sujeta mediante bridas de nylon a soportes de barra corrugada de acero B 500 S de 1,75 m de longitud y 20 mm de diámetro, hincados en el terreno cada 1,00 m, utilizada como señalización y delimitación de los bordes de la excavación. Amortizable la malla en 1 uso, los soportes en 3 usos y los tapones protectores en 3 usos.|
+~D|YSM010
+|mt50spr040b\\1
+\mt07aco010g\\1.815
+\mt50spr046\\3.78
+\mt50spr045\\0.42
+\mo120\\0.224
+\%0200\\0.02
+\|
+~C|mt50spr040b|m|Malla de señalización de polietileno de alta densidad (200 g/m²)|0.49|160922|3|
+~M|cap01#\DUV060|1\1\|4|
+\Acceso maquinaria pesada\1\4.00\\\|
+~M|cap01#\DUV020|1\2\|2|
+\Acceso maquinaria pesada\1\4.00\0.25\2.00\|
+~M|cap01#\YCR026|1\3\|1|
+\\1\\\\|
+~M|cap01#\DMX020|1\4\|176.542|
+\Z1\4\2.45\1.80\\
+\Z2\8\3.35\2.30\\
+\VR\6\5.75\0.70\\
+\\4\6.00\0.70\\
+\\2\17.58\0.70\\
+\Instalación de saneamianto\\\\\
+\\2\2.50\0.30\\
+\\4\1.50\0.30\\
+\\2\32.50\0.40\\
+\\4\1.50\0.40\\|
+~M|cap02#\ADE010|2\1\|45.893|
+\VR\6\5.75\0.70\0.70\
+\\4\6.00\0.70\0.70\
+\\2\17.58\0.70\0.70\|
+~M|cap02#\ADE010b|2\2\|129.984|
+\Z1\4\2.35\1.80\0.80\
+\Z2\8\3.35\2.30\0.80\
+\Cimentación puerta acceso de vehículos\2\0.60\0.60\0.50\
+\Pozos Cimentación\2\2.35\1.80\1.70\
+\\4\3.35\2.30\1.70\|
+~M|cap02#\ADE010c|2\3\|28.9|
+\Colectores a pie de bajantes-arquetas. Diametro 125 mm\2\2.50\0.30\0.50\
+\\4\1.50\0.30\0.65\
+\Colectores. Diametro 160 mm.\2\32.50\0.40\0.95\
+\\4\1.50\0.40\0.95\|
+~M|cap02#\ADR010|2\4\|29.07|
+\Colectores a pie de bajantes-arquetas. Diametro 125 mm\2\2.50\0.30\0.30\
+\\4\1.50\0.30\0.40\
+\Colectores. Diametro 160 mm.\2\32.50\0.40\0.75\
+\\4\1.50\0.40\0.75\
+\\1\22.00\0.40\0.75\|
+~M|cap03#\D03B0010|3\1\|66.776|
+\Pozos Cimentación\2\2.35\1.80\1.70\
+\\4\3.35\2.30\1.70\|
+~M|cap03#\D03A0010|3\2\|144.122|
+\Z1\4\2.35\1.80\\
+\Z2\8\3.35\2.30\\
+\VR\6\5.75\0.70\\
+\\4\6.00\0.70\\
+\\2\17.58\0.70\\|
+~M|cap03#\CAV020|3\3\|112.392|
+\VR\12\5.75\\0.60\
+\\8\6.00\\0.60\
+\\4\17.58\\0.60\|
+~M|cap03#\CSZ020|3\4\|75.272|
+\Z1\8\1.62\\0.70\
+\\8\2.27\\0.70\
+\Z2\16\3.17\\0.70\
+\\16\2.12\\0.70\
+\Deducir VR\-24\\0.40\0.60\|
+~M|cap03#\NIM010|3\5\|187.664|
+\VR\12\5.75\\0.60\
+\\8\6.00\\0.60\
+\\4\17.58\\0.60\
+\Z1\8\1.62\\0.70\
+\\8\2.27\\0.70\
+\Z2\16\3.17\\0.70\
+\\16\2.12\\0.70\
+\Deducir VR\-24\\0.40\0.60\|
+~M|cap03#\D03CA0070|3\6\|43.19|
+\Z1\4\2.15\1.50\0.70\
+\Z2\8\3.05\2.00\0.70\|
+~M|cap03#\D03D0030|3\7\|22.478|
+\VR\6\5.75\0.40\0.60\
+\\4\6.00\0.40\0.60\
+\\2\17.58\0.40\0.60\|
+~M|cap03#\IEP010|3\8\|1|
+\\1\\\\|
+~M|cap03#\IEP021|3\9\|1|
+\\1\\\\|
+~M|cap03#\ADR010b|3\10\|8.1|
+\Colectores a pie de bajantes-arquetas. Diametro 125 mm\2\2.50\0.30\0.20\
+\\4\1.50\0.30\0.20\
+\Colectores. Dametro 160 mm.\2\32.50\0.40\0.20\
+\\4\1.50\0.40\0.20\
+\\1\22.00\0.40\0.20\|
+~M|cap04#\ASA010b|4\1\|3|
+\\3\\\\|
+~M|cap04#\ASA010c|4\2\|2|
+\\2\\\\|
+~M|cap04#\ASA010|4\3\|2|
+\\2\\\\|
+~M|cap04#\ASB020|4\4\|1|
+\\1\\\\|
+~M|cap04#\ASC010|4\5\|11|
+\Colectores a pie de bajantes-arquetas\2\2.50\\\
+\\4\1.50\\\|
+~M|cap04#\ASC010b|4\6\|93|
+\Colectores enterrados\2\32.50\\\
+\\4\1.50\\\
+\\1\22.00\\\|
+~M|cap04#\UAI010|4\7\|40|
+\\40\\\\|
+~M|cap05#\EAS006|5\1\|12|
+\\12\\\\|
+~M|cap05#\EAM010|5\2\|27133.02|
+\Pórticos (Armados)\1\18821.46\\\
+\\1\1456.44\\\
+\\1\1298.90\\\
+\\1\1298.90\\\
+\\1\1298.90\\\
+\\1\1456.44\\\
+\Arriostrados\\\\\
+\Cubierta L60.5\1\690.92\\\
+\Fachada L60.5\1\811.06\\\|
+~M|cap06#\QUM010|6\1\|720|
+\\1\39.00\20.00\\
+\Deducir chapa policarbonato\-10\6.00\1.00\\|
+~M|cap06#\QUM012|6\2\|20|
+\\20\\\\|
+~M|cap06#\QUM011|6\3\|39|
+\\1\39.00\\\|
+~M|cap06#\QUM011b|6\4\|40|
+\\4\10.00\\\|
+~M|cap06#\QUM011c|6\5\|78|
+\\2\39.00\\\|
+~M|cap06#\ISB011|6\6\|48|
+\\6\8.00\\\|
+~M|cap07#\FFX020|7\1\|8|
+\Acceso vehículos pesados\1\4.00\\2.00\|
+~M|cap07#\EHV020|7\2\|0.2|
+\Coronación cerramiento acceso vehículos exteriores\1\4.00\0.20\0.25\|
+~M|cap07#\RPE010|7\3\|17|
+\Cerramiento Acceso Vehículos\2\4.00\\2.00\
+\\1\4.00\0.25\\|
+~M|cap07#\RBE030|7\4\|17|
+\Cerramiento Acceso Vehículos\2\4.00\\2.00\
+\\1\4.00\0.25\\|
+~M|cap07#\UVT020|7\5\|4|
+\\1\4.00\\\|
+~M|cap08#\UXF010|8\1\|1562|
+\\1\71.00\22.00\\|
+~M|cap08#\UXF040|8\2\|1562|
+\\1\71.00\22.00\\|
+~M|cap08#\UDR020b|8\3\|1|
+\\1\\\\|
+~M|cap08#\UDR020c|8\4\|1|
+\\1\\\\|
+~M|cap08#\UDR020|8\5\|1|
+\\1\\\\|
+~M|cap08#\p01|8\6\|12|
+\\12\\\\|
+~M|cap08#\RFP010|8\7\|338|
+\Cerramiento cancha\1\85.00\\2.00\
+\\1\25.00\\2.00\
+\\1\4.00\\2.00\
+\\1\85.00\\1.00\
+\\1\25.00\\1.00\|
+~M|cap08#\RNE010|8\8\|331.62|
+\Pórticos\6\55.27\\\|
+~M|cap09#\IOS010|9\1\|1|
+\\1\\\\|
+~M|cap09#\IOX010|9\2\|1|
+\\1\\\\|
+~M|cap09#\IOS020|9\3\|1|
+\\1\\\\|
+~M|cap10#\GCA010|10\1\|32.469|
+\RCD II naturaleza no pétrea\\\\\
+\Mezclas bituminosas\3.664\\\\
+\Madera\0.11\\\\
+\Metales incluidas sus aleaciones\1.852\\\\
+\Papel y Cartón\0.139\\\\
+\Plástico\0.095\\\\
+\RCD de natraleza pétrea\\\\\
+\Hormigón, arena, grava\26.543\\\\
+\RCD potencialmente peligrosos\0.066\\\\|
+~M|cap10#\GTA020|10\2\|255.443|
+\RCD Nivel I\255.443\\\\|
+~M|cap10#\GTB020|10\3\|255.443|
+\RCD Nivel I\255.443\\\\|
+~M|cap10#\GRA010|10\4\|5|
+\RCD naturalez pétrea (32.847 m³)\5\\\\|
+~M|cap10#\GRA010b|10\5\|1|
+\\1\\\\|
+~M|cap10#\GRA010c|10\6\|1|
+\\1\\\\|
+~M|cap10#\GRA010d|10\7\|1|
+\\1\\\\|
+~M|cap10#\GRA010e|10\8\|1|
+\\1\\\\|
+~M|cap10#\GEA010|10\9\|1|
+\\1\\\\|
+~M|cap10#\GEB010|10\10\|1|
+\\1\\\\|
+~M|cap10#\GEC010|10\11\|1|
+\\1\\\\|
+~M|cap10#\GRA010f|10\12\|1|
+\Mezclas bituminosas (3.667 m³)\1\\\\|
+~M|cap11#\XEH016b|11\1\|1|
+\\1\\\\|
+~M|cap11#\XEB020b|11\2\|1|
+\\1\\\\|
+~M|cap11#\XRQ010b|11\3\|2|
+\\2\\\\|
+~M|YC#\YCS020|12\1\1\|1|
+\\1\\\\|
+~M|YC#\YCS030|12\1\2\|1|
+\\1\\\\|
+~M|YC#\YCU010|12\1\3\|2|
+\Casetas\2\\\\|
+~M|YC#\YCR030|12\1\4\|80|
+\\1\80.00\\\|
+~M|YC#\YCG010|12\1\5\|440|
+\Cada 3 Porticos\1\20.00\22.00\\|
+~M|YF#\YFF010|12\2\1\|4|
+\\4\\\\|
+~M|YF#\YFF020|12\2\2\|4|
+\\4\\\\|
+~M|YI#\YIC010|12\3\1\|6|
+\\6\\\\|
+~M|YI#\YIJ010b|12\3\2\|6|
+\\6\\\\|
+~M|YI#\YIM010|12\3\3\|12|
+\\12\\\\|
+~M|YI#\YIO020|12\3\4\|18|
+\\18\\\\|
+~M|YI#\YIP010b|12\3\5\|6|
+\\6\\\\|
+~M|YI#\YIU030|12\3\6\|6|
+\\6\\\\|
+~M|YI#\YIU050|12\3\7\|6|
+\\6\\\\|
+~M|YI#\YID020|12\3\8\|6|
+\\6\\\\|
+~M|YI#\YIJ010|12\3\9\|6|
+\\6\\\\|
+~M|YI#\YIM020|12\3\10\|2|
+\\2\\\\|
+~M|YI#\YIU010|12\3\11\|2|
+\\2\\\\|
+~M|YI#\YIV010|12\3\12\|2|
+\\2\\\\|
+~M|YI#\YIV020|12\3\13\|48|
+\\48\\\\|
+~M|YM#\YMM010|12\4\1\|1|
+\\1\\\\|
+~M|YP#\YPC005|12\5\1\|5|
+\\5\\\\|
+~M|YP#\YPL010|12\5\2\|32|
+\\32\\\\|
+~M|YP#\YPC030|12\5\3\|5|
+\\5\\\\|
+~M|YP#\YPC050|12\5\4\|5|
+\\5\\\\|
+~M|YP#\YPC060|12\5\5\|6|
+\\6\\\\|
+~M|YS#\YSS020|12\6\1\|1|
+\\1\\\\|
+~M|YS#\YSS030|12\6\2\|1|
+\\1\\\\|
+~M|YS#\YSS031|12\6\3\|1|
+\\1\\\\|
+~M|YS#\YSS032|12\6\4\|1|
+\\1\\\\|
+~M|YS#\YSS033|12\6\5\|1|
+\\1\\\\|
+~M|YS#\YSS034|12\6\6\|1|
+\\1\\\\|
+~M|YS#\YSM005|12\6\7\|50|
+\\1\50.00\\\|
+~M|YS#\YSM010|12\6\8\|37|
+\\2\8.00\\\
+\\1\21.00\\\|

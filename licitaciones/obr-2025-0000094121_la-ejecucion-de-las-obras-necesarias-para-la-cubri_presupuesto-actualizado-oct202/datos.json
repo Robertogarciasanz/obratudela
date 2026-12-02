@@ -1,0 +1,224 @@
+{
+ "expediente": "OBR/2025/0000094121",
+ "organismo": "Consejería de Educación, Formación Profesional, Actividad Física y Deportes de Canarias",
+ "titulo": "PRESUPUESTO ACTUALIZADO OCT2022 CEIP LUIS CORTI REV2 · La ejecución de las obras necesarias para la cubrición de 7 canchas",
+ "fecha": "2025-12-30",
+ "importe_anuncio": "3625486.77 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=QnXHOKrbjA9JCFLUCA0JJBbRIF/JkLqxFVD/HB/MGxNnFyp/7bjVi/oJTrg90cCjaC5Ghb%2BarA6FLO%2BuGw3hvbv/CucC7NUPGC8H8sCY%2Bpu1aXEvq3KHa/AEHgtDrQw0&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
+ "provincia": "",
+ "comunidad": "",
+ "parte": "PRESUPUESTO ACTUALIZADO OCT2022 CEIP LUIS CORTI REV2",
+ "archivo_origen": "OBR_2025_0000094121_PRESUPUESTO_ACTUALIZADO_OCT2022_CEIP_LUIS_CORTI_REV2.bc3",
+ "total_bc3": 427947.76,
+ "suma_partidas": 427947.76,
+ "costes_indirectos_pct": 3.0,
+ "capitulos": [
+  {
+   "codigo": "01",
+   "resumen": "MOVIMIENTO DE TIERRAS",
+   "importe": 6538.9
+  },
+  {
+   "codigo": "021",
+   "resumen": "CIMENTACION",
+   "importe": 40264.35
+  },
+  {
+   "codigo": "03",
+   "resumen": "SANEAMIENTO",
+   "importe": 11739.24
+  },
+  {
+   "codigo": "04",
+   "resumen": "ESTRUCTURA METÁLICA",
+   "importe": 312975.44
+  },
+  {
+   "codigo": "05",
+   "resumen": "CUBIERTA",
+   "importe": 56429.83
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C01A",
+   "unidad": "M3",
+   "resumen": "Excavación en zanjas y pozos hasta 0,4 m",
+   "cantidad": 70.62,
+   "precio": 13.6,
+   "importe": 960.43,
+   "descripcion": "M3. excavación en zanjas, pozos o cimientos, terreno blando. El Perfil del terreno será definido por el Estudio Geotécnico que se realice en la parcela y, en función de este, se verá alterado o no el tipo de excavación que ha sido presupuestada en su importe. Se consideran 10 cm mas a cada lado para el encofrado y 10 cm en fondo para hormigón de limpieza"
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C01B",
+   "unidad": "M3",
+   "resumen": "Excavación en zanjas y pozos hasta 6 m",
+   "cantidad": 209.0,
+   "precio": 18.54,
+   "importe": 3874.86,
+   "descripcion": "Excavación y retirada de material en profundidad hasta 5 metros con retroexcavadora"
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "RELLTRRPRP",
+   "unidad": "M3",
+   "resumen": "Relleno y apisonado de zanjas con tierras propias",
+   "cantidad": 159.5,
+   "precio": 7.42,
+   "importe": 1183.49,
+   "descripcion": "Relleno y compactado mecanico con tierras propias de la excavación, en tongadas de 25 cm. como maximo, con una compactacion maxima del 95% PN."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "VVB",
+   "unidad": "M3",
+   "resumen": "Transporte material a vertedero",
+   "cantidad": 120.12,
+   "precio": 4.33,
+   "importe": 520.12,
+   "descripcion": "Retirada y Transporte de material sobrante de excavaciones a vertedero autorizado."
+  },
+  {
+   "capitulo": "CIMENTACION",
+   "codigo": "D03A0010",
+   "unidad": "m²",
+   "resumen": "Hormigón masa limpieza fck 15 N/mm², e=10 cm",
+   "cantidad": 251.24,
+   "precio": 13.37,
+   "importe": 3359.08,
+   "descripcion": "Hormigón en masa de limpieza y nivelación, con hormigón de fck=15 N/mm², de 10 cm de espesor medio, en base de cimentaciones, incluso elaboración, puesta en obra, curado y nivelación de la superficie. Según C.T.E. DB SE y DB SE-C."
+  },
+  {
+   "capitulo": "CIMENTACION",
+   "codigo": "D03CB0030",
+   "unidad": "m³",
+   "resumen": "Horm.armado zapatas continuas HA-30/B/20/XC3, B500SD",
+   "cantidad": 35.0,
+   "precio": 360.16,
+   "importe": 12605.6,
+   "descripcion": "Hormigón armado en zapatas contínuas, HA-30/B/20/XC3, armado con 71 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 3 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C."
+  },
+  {
+   "capitulo": "CIMENTACION",
+   "codigo": "D05AA0030",
+   "unidad": "m³",
+   "resumen": "Horm. arm pilares, HA-30/F/20/XC4, 170kg/m³ B500SD",
+   "cantidad": 2.94,
+   "precio": 763.01,
+   "importe": 2243.25,
+   "descripcion": "Hormigón armado en pilares, HA-30/F/20/XC4, armado con 150 kg/m³ de acero B 500 SD, incluso elaboración, colocación de las armaduras, separadores, encofrado, desencofrado, vertido, vibrado y curado, s/Código Estructural y C.T.E. DB SE."
+  },
+  {
+   "capitulo": "CIMENTACION",
+   "codigo": "D03EB0030",
+   "unidad": "m³",
+   "resumen": "Horm.armado muros HA-30/B/20/XC3, B500SD, encof. 2 caras.",
+   "cantidad": 7.52,
+   "precio": 663.5,
+   "importe": 4989.52,
+   "descripcion": "Hormigón armado en muros de contención, HA-30/B/20/XC3, armado con 175 kg/m³ de acero B 500 SD, incluso elaboración, encofrado a dos caras (cuantía = 7 m²/m³), desencofrado, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C."
+  },
+  {
+   "capitulo": "CIMENTACION",
+   "codigo": "D03D0030",
+   "unidad": "m³",
+   "resumen": "Horm.armado vigas riostras HA-30/B/20/XC3, B500SD",
+   "cantidad": 39.39,
+   "precio": 433.28,
+   "importe": 17066.9,
+   "descripcion": "Hormigón armado en vigas riostras de cimentación, HA-30/B/20/XC3, armado con 88 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 6 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D04AB0490",
+   "unidad": "m",
+   "resumen": "Tub. saneam. exter. PVC-U, D315 e=7,7 Terrain s/excav.s/relleno",
+   "cantidad": 88.0,
+   "precio": 85.76,
+   "importe": 7546.88,
+   "descripcion": "Tubería de saneamiento SN-4, de PVC-U, UNE-EN 1401-1, Terrain o similar, de D 315 mm y 7,7 mm de espesor, con junta elástica, enterrada en zanja, con p.p. de piezas especiales, incluso solera de arena de 15 cm de espesor sin incluir excavación ni relleno posterior de la zanja. Totalmente instalada y probada, según C.T.E. DB HS-5."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D04BA0080",
+   "unidad": "ud",
+   "resumen": "Arqueta 60x60x60 horm. fck 15 N/mm² tapa fund. dúctil",
+   "cantidad": 4.0,
+   "precio": 230.5,
+   "importe": 922.0,
+   "descripcion": "Arqueta de registro de 60x60x60 cm de dimensiones interiores, constituída por paredes de hormigón en masa de fck=15 N/mm² de 12 cm de espesor, solera de hormigón de fck=10 N/mm² de 10 cm de espesor, con aristas y rincones a media caña, y registro peatonal B-125 s/UNE EN 124, de fundición dúctil, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos, según C.T.E. DB HS-5."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D14FHA0350",
+   "unidad": "m",
+   "resumen": "Bajante visto o colgado PVC-U 200 serie B Terrain.",
+   "cantidad": 38.0,
+   "precio": 66.84,
+   "importe": 2539.92,
+   "descripcion": "Bajante visto o colector suspendido de tubería de PVC-U, clase B, UNE-EN 1329-1, Terrain o similar, D 200 mm, e=3,9 mm, anclado a fábrica o estructura con abrazaderas isofónicas, incluso p.p. de piezas especiales y pequeño material. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5."
+  },
+  {
+   "capitulo": "SANEAMIENTO",
+   "codigo": "D03AG006",
+   "unidad": "m",
+   "resumen": "TUBERÍA PVC 200 mm COLGADA",
+   "cantidad": 18.0,
+   "precio": 40.58,
+   "importe": 730.44,
+   "descripcion": "m. Tubería de PVC Adequa evacuación compacta, de 200 mm de diámetro y 3,9 mm de espesor, unión por adhesivo, color gris, colocada en bajantes y red de saneamiento horizontal colgada, con una pendiente mínima del 1 %, i/ p.p. de piezas especiales según UNE EN 1329 y CTE/DB-HS 5."
+  },
+  {
+   "capitulo": "ESTRUCTURA METÁLICA",
+   "codigo": "EAM010",
+   "unidad": "kg",
+   "resumen": "Estructura metálica para nave industrial, en acero S275JR, según",
+   "cantidad": 68038.14,
+   "precio": 4.6,
+   "importe": 312975.44,
+   "descripcion": "Kg Estructura metálica para nave industrial, en acero S275JR, según normativa SE-A, SE-AE, Eurocódigos estructurales, con marcado CE, incluida mano de imprimación antioxidante base ignífuga, consistente en: .- 4 pórticos de inercia variable en perfil doble T, conformados en chapa armada mediante soldadura automática con arco sumergido. Las uniones y empalmes se realizarán con tornillos de alta resistencia. .- 1 pórtico hastial en perfiles laminados, pilares en serie HEA y dintel en serie IPE. Las uniones y empalmes se realizarán con tornillos de alta resistencia. .- 15 anclajes para pórticos .- Correas de cubierta en perfil tipo ZPF atornilladas sobre ejiones (galvanizadas), solapando formando vigas continuas. .- Atados longitudinales. .- Arriostramiento general en cubierta y elementos de arriostramiento vertical mediante pórticos de frenado y cruces de San Andrés superiores. Características principales: .- Pendiente: aprox 10% .- Luz:42,00 m.(exteriores de pilar) / 36,69 m (hastial grada) .- Longitud: 22,995 m (ejes de pilar) / 7,754 m (hastial grada) .- Modulación: 7,665 m. .- Altura: 7.50 m libre interior .- Superficie cubierta: 1250,35 m2 Criterios de cálculo según DBSE-AE, Acción del viento, coeficiente de exposición Tabla 3.4, grado de aspereza IV Completamente montada en obra, incluyendo todas las medidas de seguridad obligatorias."
+  },
+  {
+   "capitulo": "CUBIERTA",
+   "codigo": "CHSICUBHDX",
+   "unidad": "m2",
+   "resumen": "Chapa Simple de cubierta de acero 0,6 mm HDX",
+   "cantidad": 1126.0,
+   "precio": 35.6,
+   "importe": 40085.6,
+   "descripcion": "Cubierta Chapa de acero galvanizado y prelacado, grecada, de 0,6 mm. de espesor, acabado Granite HDX, color blanco, colocado sobre soporte, incluso p.p. de fijaciones ocultas y tornillos autorroscantes, perfil de drenaje, juntas, tapajuntas, y montaje (para una pendiente mínima de 5%). (incluido solapes) Totalmente terminado."
+  },
+  {
+   "capitulo": "CUBIERTA",
+   "codigo": "LUCPOLIC1MM",
+   "unidad": "m2",
+   "resumen": "Lucernario Policarbonato compacto 1 mm",
+   "cantidad": 126.8,
+   "precio": 48.39,
+   "importe": 6135.85,
+   "descripcion": "traslúcido, realizado con chapa traslucida de policarbonato compacto de 1 mm., incluso p.p. de fijaciones y tornillería autoroscante. Totalmente terminado. Porcentaje aproximado 10%"
+  },
+  {
+   "capitulo": "CUBIERTA",
+   "codigo": "CANSIMP2MM",
+   "unidad": "m",
+   "resumen": "Canalon Simple acero galvanizado 2 mm",
+   "cantidad": 61.8,
+   "precio": 72.43,
+   "importe": 4476.17,
+   "descripcion": "Canalón simple para recogida de aguas pluviales, conformado por chapa exterior en acero galvanizado de espesor 2 mm, revestido con pintiura anticorrosiva tipo VENALUM o similar. Desarrollo aproximado 1000 mm, p.p. tapas laterales, boquillas de conexión a bajantes, solapes soldados. Totalmente instalado."
+  },
+  {
+   "capitulo": "CUBIERTA",
+   "codigo": "REMCH06MM",
+   "unidad": "m",
+   "resumen": "Remate en chapa de acero prelacado HDX de 0,6 mm",
+   "cantidad": 170.5,
+   "precio": 33.62,
+   "importe": 5732.21,
+   "descripcion": "Remate en chapa de acero prelacado HDX de 0,6 mm de espesor, sujeto mediante tornillería autotaladrante, p.p. accesorios de fijación, sellado, cortes, Desarrollo medio 700 mm.Totalmente instalado."
+  }
+ ]
+}

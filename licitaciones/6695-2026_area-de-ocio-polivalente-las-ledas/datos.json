@@ -1,0 +1,753 @@
+{
+ "expediente": "6695/2026",
+ "organismo": "Alcaldía del Ayuntamiento de Breña Baja",
+ "titulo": "Área de Ocio Polivalente Las Ledas",
+ "fecha": "2026-11-27",
+ "importe_anuncio": "233473.35 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Amt9l5sbmudNpn7W%2BmdiX/8PKmE%2BupmmGaEC0aFHiBkBlgbCELG4Rj2Q96MIxaKMzQp/t/cpwQzGUKICDm8XWm4CxImtAVzDv168zEtnbKj3GVhXrFFqN7yFncy7YfRK",
+ "provincia": "Santa Cruz de Tenerife",
+ "comunidad": "Canarias",
+ "archivo_origen": "6695_2026_AREA_OCIO_POLIVALENTE.bc3",
+ "total_bc3": 196196.09,
+ "suma_partidas": 196196.09,
+ "costes_indirectos_pct": 3.0,
+ "capitulos": [
+  {
+   "codigo": "01",
+   "resumen": "DEMOLICIONES",
+   "importe": 1859.81
+  },
+  {
+   "codigo": "02",
+   "resumen": "MOVIMIENTO DE TIERRAS",
+   "importe": 5033.64
+  },
+  {
+   "codigo": "03",
+   "resumen": "ÁREA DE OCIO",
+   "importe": 55933.98
+  },
+  {
+   "codigo": "04",
+   "resumen": "INSTALACIONES",
+   "importe": 17334.69
+  },
+  {
+   "codigo": "05",
+   "resumen": "PAVIMENTOS",
+   "importe": 51320.12
+  },
+  {
+   "codigo": "06",
+   "resumen": "ACTUACIONES COMPLEMENTARIAS",
+   "importe": 54940.52
+  },
+  {
+   "codigo": "07",
+   "resumen": "CONTROL DE CALIDAD",
+   "importe": 800.0
+  },
+  {
+   "codigo": "08",
+   "resumen": "SEGURIDAD Y SALUD OBRA",
+   "importe": 6655.44
+  },
+  {
+   "codigo": "09",
+   "resumen": "GESTIÓN DE RESIDUOS",
+   "importe": 2317.89
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D02A0010",
+   "unidad": "m²",
+   "resumen": "Desbroce y limpieza medios mecánicos.",
+   "cantidad": 681.0,
+   "precio": 1.81,
+   "importe": 1232.61,
+   "descripcion": "Desbroce y limpieza de terrenos con medios mecánicos, con carga sobre camión, sin transporte. La medición se hará sobre perfil."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01B0050",
+   "unidad": "m³",
+   "resumen": "Demolición fábrica de mampostería en muros.",
+   "cantidad": 20.0,
+   "precio": 6.36,
+   "importe": 127.2,
+   "descripcion": "Demolición fábrica de mamposteria ejecutada en seco en muros, realizada por medios mecánicos, incluso acopio de material a pie de carga y p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "0101",
+   "unidad": "ud",
+   "resumen": "Desmontaje elementos en zona de obra",
+   "cantidad": 1.0,
+   "precio": 500.0,
+   "importe": 500.0,
+   "descripcion": "Desmontaje de varias canalizaciones de riego en zona de dominio público, así como equipamiento previo en zona de afección: alumbrado público, telecominicaciones, accesos fincas, señales, vallado, etc."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "D02B0030",
+   "unidad": "m³",
+   "resumen": "Excav. mecánica a cielo abierto terreno duro.",
+   "cantidad": 38.5,
+   "precio": 6.4,
+   "importe": 246.4,
+   "descripcion": "Excavación mecánica a cielo abierto en terreno duro con carga sobre camión, sin transporte. La medición se hará sobre perfil."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "D02C0010",
+   "unidad": "m³",
+   "resumen": "Excav. en zanjas, pozos cualquier terreno, medios mecánicos",
+   "cantidad": 53.2,
+   "precio": 17.13,
+   "importe": 911.32,
+   "descripcion": "Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "D29AB0030",
+   "unidad": "m³",
+   "resumen": "Relleno procedentes excav.",
+   "cantidad": 35.84,
+   "precio": 20.36,
+   "importe": 729.7,
+   "descripcion": "Relleno con materiales seleccionados de préstamos o procedentes de la excavación, incluso extendido, regado y compactado por capas de 30 cm, al proctor modificado del 95 %"
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "D02D0100",
+   "unidad": "m²",
+   "resumen": "Compactado superficial tierras apisonadora manual",
+   "cantidad": 681.0,
+   "precio": 4.62,
+   "importe": 3146.22,
+   "descripcion": "Compactado superficial de tierras con apisonadora mecánica manual para posterior ejecución de la solera."
+  },
+  {
+   "capitulo": "ÁREA DE OCIO",
+   "codigo": "D03A0070",
+   "unidad": "m²",
+   "resumen": "Solera arm. c/malla 15x30x0,5, 10cm piedra, 15cm horm. HM-20/B/20/I",
+   "cantidad": 681.0,
+   "precio": 61.12,
+   "importe": 41622.72,
+   "descripcion": "Solera ligera, para sobrecarga estática no mayor de 10 kN/m², formada por capa de piedra en rama de 10 cm de espesor sobre terreno previamente compactado, terminado con solera de hormigón en masa HM-20/B/20/I, de 10 cm de espesor, armada con malla electrosoldada # 15x30 cm D 5mm, incluso vertido, extendido, colocación de la piedra, curado y formación de juntas de dilatación. S/NTE-RSS."
+  },
+  {
+   "capitulo": "ÁREA DE OCIO",
+   "codigo": "D03B0010",
+   "unidad": "m³",
+   "resumen": "Horm. ciclópeo cimientos sin encof.HM-20/B/20/X0",
+   "cantidad": 11.25,
+   "precio": 146.11,
+   "importe": 1643.74,
+   "descripcion": "Hormigón ciclópeo en cimientos con un 60% de hormigón en masa HM-20/B/20/X0 y un 40 % de piedra en rama tamaño máximo 30 cm, incluso vertido y curado. s/ Código Estructural."
+  },
+  {
+   "capitulo": "ÁREA DE OCIO",
+   "codigo": "D07BA0010",
+   "unidad": "m³",
+   "resumen": "Mampost. ordinaria con mortero una cara vista e=0,70-1,00 m.",
+   "cantidad": 45.0,
+   "precio": 191.15,
+   "importe": 8601.75,
+   "descripcion": "Mampostería ordinaria a una cara vista de piedra basáltica en fábrica de e=0,70-1,00 m, colocada con mortero 1:6, incluso rejuntado y limpieza de la misma."
+  },
+  {
+   "capitulo": "ÁREA DE OCIO",
+   "codigo": "D29GFA0040",
+   "unidad": "m",
+   "resumen": "Bordillo de hormigón de fck=30 N/mm², de 100x30x15-18 cm",
+   "cantidad": 80.0,
+   "precio": 35.5,
+   "importe": 2840.0,
+   "descripcion": "Bordillo de hormigón de fck=30 N/mm², de 100x30x15-18 cm, colocado con mortero de cemento 1:5, incluso base y recalce de hormigón y rejuntado."
+  },
+  {
+   "capitulo": "ÁREA DE OCIO",
+   "codigo": "D03EB0010",
+   "unidad": "m³",
+   "resumen": "Muro de hormigón armado, encof. 2 caras.",
+   "cantidad": 3.143,
+   "precio": 390.0,
+   "importe": 1225.77,
+   "descripcion": "Muro de hormigón armado 2C, de hasta 3 m de altura, espesor 30 cm, superficie plana, realizado con hormigón HA-25/F/20/XC2 fabricado en central, y vertido con cubilote, y acero UNE-EN 10080 B 500 S, con una cuantía aproximada de 50 kg/m³, ejecutado en condiciones complejas; montaje y desmontaje de sistema de encofrado con acabado tipo industrial para revestir, realizado con paneles metálicos modulares, amortizables en 150 usos. Incluso alambre de atar, separadores, pasamuros para paso de los tensores y líquido desencofrante, para evitar la adherencia del hormigón al encofrado."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "lum122",
+   "unidad": "ud",
+   "resumen": "Sumistro e intalación de Farola",
+   "cantidad": 5.0,
+   "precio": 2300.02,
+   "importe": 11500.1,
+   "descripcion": "Sumistro e intalación de Farola, modelo Rama Led \"SANTA & COLE\", de 4700 mm de altura, compuesta por columna cilíndrica de acero galvanizado pintado y 1 luminaria rectangular de aluminio anodizado, de 25 W de potencia máxima, de 1163x200x98 mm, con 24 led de 1 W. o equivalente, con lámpara módulo/placa de ledes de 32-64 ledes, u otra combinación, “CLEARSTAR ÁMBAR 4000S” (ÁMBAR IAC) según certificado IAC C23011LED, con placa homologada por el IAC ÁMBAR IAC."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29JAB0030",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PE D 110 mm, Tuyper",
+   "cantidad": 80.0,
+   "precio": 21.88,
+   "importe": 1750.4,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 110 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "AR9JCA0030",
+   "unidad": "ud",
+   "resumen": "Arqueta registro inst. eléctr., de polipropileno, de 50x50cm",
+   "cantidad": 2.0,
+   "precio": 103.04,
+   "importe": 206.08,
+   "descripcion": "Arqueta prefabricada de registro de instalaciones eléctricas de 50x50cm y 50 cm de profundidad, Gewiss o equivalente, de polipropileno de una sola pieza, con marco en la parte superior y tapa de polipropileno reforzado de 50x50cm cm, i/p.p. de material auxiliar, excavación, relleno y compactado de tierra, transporte del sobrante y acometida y remate de tubos."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29JCA0030",
+   "unidad": "ud",
+   "resumen": "Arqueta registro inst. eléctr., de polipropileno, de 40x40x40 cm",
+   "cantidad": 5.0,
+   "precio": 103.04,
+   "importe": 515.2,
+   "descripcion": "Arqueta prefabricada de registro de instalaciones eléctricas de 40x40 y 40 cm de profundidad, Gewiss o equivalente, de polipropileno de una sola pieza, con marco en la parte superior y tapa de polipropileno reforzado de 40x40 cm, i/p.p. de material auxiliar, excavación, relleno y compactado de tierra, transporte del sobrante y acometida y remate de tubos."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D04CB0010",
+   "unidad": "ud",
+   "resumen": "Registro pozo absorbente horm fck 17,5 i/tapa fund dúct D600mm",
+   "cantidad": 1.0,
+   "precio": 443.0,
+   "importe": 443.0,
+   "descripcion": "Registro de pozo absorbente totalmente terminado, incluyendo losa de cierre de hormigón de fck=17,5 N/mm² armado con acero B 500 SD, de 15 cm de espesor, con registro reforzado D 400, s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, de D=600 mm, y codo de entrada de PVC, sin incluir la excavación del pozo, según C.T.E. DB HS-5."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29DCA0010",
+   "unidad": "ud",
+   "resumen": "Sumidero aguas pluviales horm., 0,50x0,30x0,60 m, reja fund. dúctil C 250",
+   "cantidad": 1.0,
+   "precio": 323.44,
+   "importe": 323.44,
+   "descripcion": "Sumidero de recogida de aguas pluviales, en calzadas, de dimensiones interiores 0,50x0,30x0,60 m, ejecutado con paredes y solera de hormigón en masa de fck=15 N/mm² de 15 cm de espesor, con marco y reja reforzada, C 250, s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, de 600x350 mm, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos y recubrimiento de hormigón en los 4 últimos metros del tubo, s/ordenanzas municipales."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29JAB0020",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PE D 90 mm, Tuyper",
+   "cantidad": 30.0,
+   "precio": 21.03,
+   "importe": 630.9,
+   "descripcion": "Canalización formada por 1 tubo de polietileno (rojo), de doble pared, D 90 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29CAA0020",
+   "unidad": "m",
+   "resumen": "Tub. riego PE-40, BD, DN-32 mm, 10 atm., Tuplen, i/excav. y relleno",
+   "cantidad": 77.0,
+   "precio": 13.23,
+   "importe": 1018.71,
+   "descripcion": "Tubería de polietileno de baja densidad PE-40, PN-10, Tuplen o equivalente, de D=32 mm, en red de riego, colocada en fondo de zanja, incluso p.p. de juntas, piezas especiales, nivelación del tubo, excavación con extracción de tierras al borde, posterior relleno con arena volcánica y compactación de la zanja, carga y transporte de tierras a vertedero. Instalada y probada."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "ARKB0010",
+   "unidad": "ud",
+   "resumen": "Arqueta para abastecimiento D-400, 600x600 mm",
+   "cantidad": 1.0,
+   "precio": 337.14,
+   "importe": 337.14,
+   "descripcion": "Arqueta para abastecimiento D-400, 600x600 mm, de dimensiones interiores 0,60x0,60 m, con paredes y solera de hormigón en masa HM-20, de 10 cm de espesor, con tapa y cerco de fundición dúctil en grafito esferoidal, según ISO 1083 (Tipo 500-7) y norma EN 1563, incluso desagüe, regletas y soporte de poleas, totalmente terminada."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29CB0010",
+   "unidad": "ud",
+   "resumen": "Boca de riego enterrada, fund. dúctil, DN 40 mm, 10/16 atm, mod. BV-05-63, BELGICAST",
+   "cantidad": 3.0,
+   "precio": 196.92,
+   "importe": 590.76,
+   "descripcion": "Boca de riego enterrada, DN 40 mm, PN 10/16 atm, modelo BV-05-63 de BELGICAST o equivalente, formada por arqueta, cuerpo y tapa de fundición dúctil, resistente al paso de vehículos pesados según EN 124 Clase B125, con entrada brida DN 40 mm y con rosca interior de 1 1/2\" BSP. Salida racor BARCELONA aluminio de 40 mm para conexión a manguera, juntas y tornillos, incluso conexión a red de riego. Instalada y probada, s/ordenanzas municipales."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29CAB0020",
+   "unidad": "m",
+   "resumen": "Tubería PE BD, DN-20 mm, p/microirrigación, i/goteros c/50 cm",
+   "cantidad": 6.0,
+   "precio": 3.16,
+   "importe": 18.96,
+   "descripcion": "Tubería de polietileno de baja densidad de D=20 mm, Tuplen o equivalente, para microirrigación (riego por goteo), incluso acople de goteros de 4 l/h cada 50 cm, p.p. de accesorios, colocada."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D29FB0010",
+   "unidad": "m³",
+   "resumen": "Sub-base granular de picón",
+   "cantidad": 17.55,
+   "precio": 38.2,
+   "importe": 670.41,
+   "descripcion": "Sub-base granular de picón compactado, extendido con motoniveladora, regado, y apisonado con rulo compactador."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D29FC0020",
+   "unidad": "m²",
+   "resumen": "Riego de imprimación realizado con emulsión C60BF4 IMP (ECI)",
+   "cantidad": 636.0,
+   "precio": 2.37,
+   "importe": 1507.32,
+   "descripcion": "Riego de imprimación realizado con emulsión bituminosa C60BF4 IMP (antigua ECI), (1,2 kg/m²), incluso aportación de arena, (3 Tn por Tn de riego), extendido."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D29FD0030",
+   "unidad": "t",
+   "resumen": "Mezcla asfáltica en caliente AC 16 surf D (antiguo D-12)",
+   "cantidad": 76.32,
+   "precio": 152.72,
+   "importe": 11655.59,
+   "descripcion": "Mezcla asfáltica en caliente tipo hormigón bituminoso, densa, AC 16 surf D (antiguo D-12), con marcado CE según UNE-EN 13108-1, en capa de rodadura, extendida y compactada, incluso fabricación y transporte de planta a tajo. Densidad media = 2,40 t/m³"
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D11BA0010",
+   "unidad": "m²",
+   "resumen": "Pavim baldosa de hormigón 33X33 cm",
+   "cantidad": 534.0,
+   "precio": 54.8,
+   "importe": 29263.2,
+   "descripcion": "Pavimento de baldosas de hormigón de 33X33 cm, recibido con mortero 1:6 de cemento y arena, incluso atezado de hormigón aligerado de 10 cm de espesor, rejuntado y limpieza."
+  },
+  {
+   "capitulo": "PAVIMENTOS",
+   "codigo": "D29GA0010",
+   "unidad": "m²",
+   "resumen": "Pavimento continuo absorbedor de impactos, de gránulos de caucho",
+   "cantidad": 110.0,
+   "precio": 74.76,
+   "importe": 8223.6,
+   "descripcion": "Pavimento continuo absorbedor de impactos, para una altura máxima de caída de 1,0 m, en áreas de juegos infantiles, realizado \"in situ\", de 30 mm de espesor total, formado por una capa inferior de gránulos de caucho reciclado SBR de color negro de 20 mm de espesor y una capa superior de gránulos de caucho EPDM de 10 mm de espesor, color a elegir de la carta RAL."
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "MARQ02",
+   "unidad": "ud",
+   "resumen": "Pérgola",
+   "cantidad": 2.0,
+   "precio": 12300.0,
+   "importe": 24600.0,
+   "descripcion": "Pérgola"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31AF0010",
+   "unidad": "ud",
+   "resumen": "Mobiliario canino, PUERTA VIADUCTO, SALUDES PLAY",
+   "cantidad": 1.0,
+   "precio": 873.6,
+   "importe": 873.6,
+   "descripcion": "Mobiliario canino, PUERTA VIADUCTO de SALUDES PLAY o equivalente, fijado a suelo con hormigón en masa HM-20, incluso excavación y tornillería necesaria, instalado"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31AF0030",
+   "unidad": "ud",
+   "resumen": "Mobiliario canino, ANILLO, SALUDES PLAY",
+   "cantidad": 1.0,
+   "precio": 923.68,
+   "importe": 923.68,
+   "descripcion": "Mobiliario canino, ANILLO de SALUDES PLAY o equivalente, fijado a suelo con hormigón en masa HM-20, incluso excavación y tornillería necesaria, instalado"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31AF0050",
+   "unidad": "ud",
+   "resumen": "Mobiliario canino, VALLA, SALUDES PLAY",
+   "cantidad": 1.0,
+   "precio": 864.77,
+   "importe": 864.77,
+   "descripcion": "Mobiliario canino, VALLA de SALUDES PLAY o equivalente, fijado a suelo con hormigón en masa HM-20, incluso excavación y tornillería necesaria, instalado"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31BC0010",
+   "unidad": "ud",
+   "resumen": "Columpio madera, (2 asientos planos), >3 años, SALUDES PLAY",
+   "cantidad": 1.0,
+   "precio": 1913.47,
+   "importe": 1913.47,
+   "descripcion": "Columpio madera, con 2 asientos planos, para edad recomendada >3 años, de SALUDES PLAY o equivalente, fijado a suelo con 4 dados de hormigón de 50x50x50 cm, incluso excavación y tornillería necesaria, instalado"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31BD0010",
+   "unidad": "ud",
+   "resumen": "Tobogán madera pequeño, >1 año, SALUDES PLAY",
+   "cantidad": 1.0,
+   "precio": 2074.15,
+   "importe": 2074.15,
+   "descripcion": "Tobogán madera pequeño, para edad recomendada >1 año, mod.- TOBOGÁN MADERA PEQUEÑO de SALUDES PLAY o equivalente, fijado a suelo con 4 dados de hormigón de 50x50x50 cm, incluso excavación y tornillería necesaria, instalado"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31BG0010",
+   "unidad": "ud",
+   "resumen": "Juego, TREN, >3 años, p/suelo, SALUDES PLAY",
+   "cantidad": 1.0,
+   "precio": 5800.03,
+   "importe": 5800.03,
+   "descripcion": "Juego de tren, para edad recomendada >3 años, mod.- TREN de SALUDES PLAY o equivalente, fijado a suelo con dados de hormigón de 40x40x40 cm, incluso excavación y tornillería necesaria, instalado"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31C0010",
+   "unidad": "ud",
+   "resumen": "Mesa ping pong exterior antivandálica",
+   "cantidad": 1.0,
+   "precio": 850.0,
+   "importe": 850.0,
+   "descripcion": "Mesa ping pong exterior antivandálica"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31ABA0110",
+   "unidad": "ud",
+   "resumen": "Papelera, acero inox, satinada, CAPIMORA",
+   "cantidad": 3.0,
+   "precio": 173.28,
+   "importe": 519.84,
+   "descripcion": "Papelera, boca superior chapa de acero inox AISI 304, acabado satinado, ref.- 4215094, de CAPIMORA o equivalente, instalada"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D31AAB0050",
+   "unidad": "ud",
+   "resumen": "Banco 1,8 m, con tablones anchos, pies de fundición",
+   "cantidad": 5.0,
+   "precio": 386.77,
+   "importe": 1933.85,
+   "descripcion": "Banco de medidas totales (1800x701x838 mm)(lxaxh), de exterior con pies fundición dúctil con acabado de pintura Oxirón forja, con asiento y respaldo realizado con listones de madera de guinea, acabado color barniz, bancada y pies unidos mediante tornillos de acero inoxidable. Colocado. No incluye transporte."
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "BIO01",
+   "unidad": "Ud",
+   "resumen": "Juegos biosaludables",
+   "cantidad": 1.0,
+   "precio": 3090.0,
+   "importe": 3090.0,
+   "descripcion": "Juegos biosaludables"
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D29GG0010",
+   "unidad": "ud",
+   "resumen": "Alcorque 1,10x1,10 m c/bordillo horm. y rejilla electrof. galv.",
+   "cantidad": 3.0,
+   "precio": 242.45,
+   "importe": 727.35,
+   "descripcion": "Alcorque de dimensiones exteriores 1,10x1,10 m, realizado con bordillo de hormigón de 100x25x10 cm, colocado con mortero 1:5, rejuntado, incluso base y recalce de hormigón, rejilla electrofundida galvanizada de 30x30 mm, pletina de 30x2 mm, aporte de picón de relleno y tierra vegetal."
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D25JA0020",
+   "unidad": "m",
+   "resumen": "Vallado metál. galv. + plastif. h=1,362 m, Decofor Plano, BETAFENCE",
+   "cantidad": 68.0,
+   "precio": 146.39,
+   "importe": 9954.52,
+   "descripcion": "Vallado modelo DECOFOR PLANO de BETAFENCE o equivalente, de 1,362 m de altura formado por paneles de malla electrosoldada de cuadrícula 200x65 mm, diámetro del alambre horizontal 2x8 mm, diámetro del alambre vertical 6 mm, diseño en recto con motivo decorativo en la parte superior, fabricados con alambre galvanizado y plastificado con un espesor mínimo de 100 micras de poliéster, y postes Decofor empotrados de sección cuadrada de 60x60 mm y espesor 1,5 mm, provistos de tapón con bola metálica decorativa, galvanizados interior y exteriormente (275g/m², 2 caras combinadas) y plastificados, en color verde RAL 6005, blanco RAL 9010 ó negro RAL 9005; montaje mediante abrazaderas metálicas de fijación y tornillos de seguridad, con resistencia a la corrosión de 1000 horas de niebla salina probada según norma UNE-EN-10245-1, incluso p.p. de accesorios, recibido y colocación."
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D29IB0020",
+   "unidad": "ud",
+   "resumen": "Señal vert. tráfico, chapa acero, e=1,8 mm, triang. 70 cm, no reflexiva",
+   "cantidad": 1.0,
+   "precio": 55.92,
+   "importe": 55.92,
+   "descripcion": "Señal vertical de tráfico de chapa de acero de 1,8 mm de espesor, triangular de 70 cm de lado, según norma de M.O.P.U., no reflexiva, incluso herrajes para fijación."
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D29IB0030",
+   "unidad": "ud",
+   "resumen": "Señal vert. tráfico, chapa acero, e=1,8 mm, cuadrada 60 cm, no reflexiva",
+   "cantidad": 1.0,
+   "precio": 62.93,
+   "importe": 62.93,
+   "descripcion": "Señal vertical de tráfico de chapa de acero de 1,8 mm de espesor, cuadrada de 60 cm de lado, según norma de M.O.P.U., no reflexiva, incluso herrajes para fijación."
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D29IA0010",
+   "unidad": "m",
+   "resumen": "Señaliz. horiz. c/raya blanca o amari. a=0,10 m, no reflec., Palverol de Palcanarias",
+   "cantidad": 146.7,
+   "precio": 1.13,
+   "importe": 165.77,
+   "descripcion": "Señalización horizontal con raya blanca o amarilla de 0,10 m de ancho, no reflectante, Palverol señalización tráfico de Palcanarias o equivalente, aplicada con máquina pintabandas, incluso premarcaje."
+  },
+  {
+   "capitulo": "ACTUACIONES COMPLEMENTARIAS",
+   "codigo": "D29IA0130",
+   "unidad": "m²",
+   "resumen": "Señaliz. horiz. c/pintura en cualquier color, no reflec., Palverol de Palcanarias",
+   "cantidad": 36.0,
+   "precio": 14.74,
+   "importe": 530.64,
+   "descripcion": "Señalización horizontal con pintura en cualquier color, no reflectante, Palverol señalización tráfico de Palcanarias o equivalente, aplicada con máquina pintabandas, incluso premarcaje."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "D33A0010",
+   "unidad": "ud",
+   "resumen": "Apertura y descripción de muestra de suelo inalterada",
+   "cantidad": 0.0,
+   "precio": 12.36,
+   "importe": 0.0,
+   "descripcion": "Apertura y descripción de muestra de suelo inalterada."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "D33A0040",
+   "unidad": "ud",
+   "resumen": "Análisis granulométrico de un suelo por tamizado",
+   "cantidad": 0.0,
+   "precio": 60.0,
+   "importe": 0.0,
+   "descripcion": "Ensayo para análisis granulométrico de un suelo por tamizado, según UNE 103101."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "D33A0180",
+   "unidad": "ud",
+   "resumen": "Ensayo de carga con placa en carretera",
+   "cantidad": 0.0,
+   "precio": 109.0,
+   "importe": 0.0,
+   "descripcion": "Ensayo de carga con placa en carretera, tanto en infraestructura como en superestructura, según NLT 357/98."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "D33A0190",
+   "unidad": "ud",
+   "resumen": "Ensayo de carga con placa en un terreno.",
+   "cantidad": 0.0,
+   "precio": 456.0,
+   "importe": 0.0,
+   "descripcion": "Ensayo de carga con placa en un terreno, determinando sus asientos o deformaciones y la capacidad portante. Incluye cada unidad de ensayo y el cambio entre puntos del terreno. La tensión máxima de carga en el terreno es de 12 kg/cm²."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "ENS01",
+   "unidad": "Ud",
+   "resumen": "Ensayos según indicaciones de la Dirección Facultativa",
+   "cantidad": 1.0,
+   "precio": 800.0,
+   "importe": 800.0,
+   "descripcion": "Ensayos según indicaciones de la Dirección Facultativa"
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32AA0020",
+   "unidad": "ud",
+   "resumen": "Mascarilla FFP2 autofiltrante, Würth",
+   "cantidad": 5.0,
+   "precio": 6.96,
+   "importe": 34.8,
+   "descripcion": "Mascarilla FFP2 autofiltrante, Würth o equivalente, protección contra partículas sólidas y líquidas de mediana toxicidad, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32AA0030",
+   "unidad": "ud",
+   "resumen": "Tapones antirruidos , Würth",
+   "cantidad": 5.0,
+   "precio": 0.69,
+   "importe": 3.45,
+   "descripcion": "Tapones antirruidos, Würth o equivalente, valor medio de protección 36dB, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32AA0040",
+   "unidad": "ud",
+   "resumen": "Casco seguridad SH 4, Würth",
+   "cantidad": 5.0,
+   "precio": 10.17,
+   "importe": 50.85,
+   "descripcion": "Casco seguridad SH 4, Würth o equivalente, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32AB0010",
+   "unidad": "ud",
+   "resumen": "Guantes protección nitrilo amarillo, Würth",
+   "cantidad": 5.0,
+   "precio": 3.5,
+   "importe": 17.5,
+   "descripcion": "Guantes protección amarillo, Würth o equivalente, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32AC0010",
+   "unidad": "ud",
+   "resumen": "Botas Hercules S3, Würth",
+   "cantidad": 5.0,
+   "precio": 36.98,
+   "importe": 184.9,
+   "descripcion": "Botas Hercules S3 (par), Würth o equivalente, con puntera y plantilla metálica, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32AD0010",
+   "unidad": "ud",
+   "resumen": "Cinturón portaherramientas",
+   "cantidad": 5.0,
+   "precio": 25.97,
+   "importe": 129.85,
+   "descripcion": "Cinturón portaherramientas CE s/normativa vigente."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32BB0010",
+   "unidad": "m",
+   "resumen": "Valla cerram obras malla electros de acero galv h=2 m",
+   "cantidad": 90.0,
+   "precio": 20.67,
+   "importe": 1860.3,
+   "descripcion": "Valla para cerramiento de obras y cerramientos provisionales, de h=2 m, realizado con paneles de malla electrosoldada de acero galvanizado de 3,5x2 m y postes de tubo de ø=40 mm unidos a la malla mediante soldadura, y bases de hormigón armado, i/accesorios de fijación, totalmente montada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32CA0030",
+   "unidad": "ud",
+   "resumen": "Cartel indicativo de riesgo de PVC, con soporte metálico",
+   "cantidad": 5.0,
+   "precio": 53.68,
+   "importe": 268.4,
+   "descripcion": "Cartel indicativo de riesgo, con soporte metálico de 1,3 m de altura, (amortización = 100 %) incluso colocación, apertura de pozo, hormigón de fijación, y desmontado."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32CB0010",
+   "unidad": "m",
+   "resumen": "Cinta de balizamiento bicolor",
+   "cantidad": 90.0,
+   "precio": 0.93,
+   "importe": 83.7,
+   "descripcion": "Cinta de balizamiento, bicolor (rojo y blanco), (amortización = 100 %), incluso colocación y desmontaje."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32CC0010",
+   "unidad": "ud",
+   "resumen": "Chaleco reflectante",
+   "cantidad": 5.0,
+   "precio": 6.17,
+   "importe": 30.85,
+   "descripcion": "Chaleco reflectante CE s/normativa vigente."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32DA0020",
+   "unidad": "ud",
+   "resumen": "Caseta prefabricada para vestuario, comedor o almacén de obra",
+   "cantidad": 1.0,
+   "precio": 3451.24,
+   "importe": 3451.24,
+   "descripcion": "Caseta prefabricada para vestuario, comedor o almacén de obra, de 6,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de chapa greca de 23 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, y 1 ud de puerta de perfilería soldada de apertura exterior con cerradura."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32DA0030",
+   "unidad": "ud",
+   "resumen": "Transporte a obra, descarga y recogida caseta provisional obra.",
+   "cantidad": 2.0,
+   "precio": 244.11,
+   "importe": 488.22,
+   "descripcion": "Transporte a obra, descarga y posterior recogida de caseta provisional de obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32E0010",
+   "unidad": "ud",
+   "resumen": "Botiquín metálico tipo maletín, con contenido sanitario",
+   "cantidad": 1.0,
+   "precio": 51.38,
+   "importe": 51.38,
+   "descripcion": "Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32AE0150",
+   "unidad": "ud",
+   "resumen": "Línea de vida movil 20 m, Würth",
+   "cantidad": 0.0,
+   "precio": 325.48,
+   "importe": 0.0,
+   "descripcion": "Línea de vida movil, distancia máxima de trabajo de 20 m, Würth o equivalente, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32BC0010",
+   "unidad": "m",
+   "resumen": "Marquesina protec. realiz. c/soportes de tubo y tablones madera",
+   "cantidad": 0.0,
+   "precio": 70.78,
+   "importe": 0.0,
+   "descripcion": "Marquesina de protección realizada con soportes de tubo metálico de 3x3 anclados a forjado y plataforma realizada con tablones de madera de 250 x 25 mm, incluso colocación y desmontaje."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32BA0010",
+   "unidad": "m²",
+   "resumen": "Red de seguridad vertical en perímetro de forjado, Würth",
+   "cantidad": 0.0,
+   "precio": 4.48,
+   "importe": 0.0,
+   "descripcion": "Red de seguridad vertical en perímetro de forjado, Würth o equivalente, de malla de polipropileno # 100 mm, con D de cuerda de malla 4,5 mm y cuerda perimetral D 12 mm, (amortización = 30%) incluso colocación y desmontado."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD OBRA",
+   "codigo": "D32AE0100",
+   "unidad": "ud",
+   "resumen": "Anticaída c/absorbedor, pinza y mosq., Würth",
+   "cantidad": 0.0,
+   "precio": 118.08,
+   "importe": 0.0,
+   "descripcion": "Anticaída con absorbedor de energia con pinza y mosquetón, Würth o equivalente, especial para trabajos en andamios, con marcado CE."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37B0060",
+   "unidad": "m³",
+   "resumen": "Transporte residuos a instalac. autorizada 20 km.",
+   "cantidad": 89.376,
+   "precio": 13.06,
+   "importe": 1167.25,
+   "descripcion": "Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión de 15 t, con un recorrido hasta 20 km."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37CA0010",
+   "unidad": "t",
+   "resumen": "Coste vertido de tierras y piedras a instalación de valorización",
+   "cantidad": 223.425,
+   "precio": 5.15,
+   "importe": 1150.64,
+   "descripcion": "Entrega de tierras y piedras sin sustancias peligrosas (tasa vertido), con código 170504 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011."
+  }
+ ]
+}

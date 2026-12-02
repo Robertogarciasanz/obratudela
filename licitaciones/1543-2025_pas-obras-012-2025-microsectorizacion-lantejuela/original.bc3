@@ -1,0 +1,518 @@
+~V|RIB Spain|FIEBDC-3/2016|Presto 21.01||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\2\3\2\2\2\2\EUR\|0\13\6\0\21|3\2\\3\3\\2\2\2\2\2\2\2\2\EUR\|
+~X||ce\Coste energético\MJ\m\Masa del elemento\kg\v\Volumen\m3\ler\Código ler de la lista europea de residuos\\eCO2\Emisión de CO2\kg\|
+~C|%2.5CI|%|Costes indirectos 2,5%|2.5|010911|0|
+~C|%4.0GG|%|Gastos generales 4,0%|4|010911|0|
+~C|%CDC101000|%|Tornilleria y Juntas|10|230221|0|
+~C|%CI%|%|Costes Indirectos|6|021220|0|
+~C|%PRC10|%|Costes Indirectos (6%)|6|021220|0|
+~T|%PRC10|Señal direccional tipo CN-06 "Palo de seguimiento" formada por un poste de madera de pino tratada en autoclave para clase de uso IV (según norma UNE-EN 335) de sección circular de Ø 120 mm y 1500 mm de altura, al que irá clavado con clavos de acero galvanizado una placa corporativa de CN de aluminio serigrafiada, de diámetro interior 120 mm y 100 mm de altura. Incluye montaje, transporte, adecuación posterior del terreno, colocación y anclaje mediante puntas de acero en zapata de hormigón de 40x40x40 cm, situada 5 cm sobre el terreno. Según Manual de Señalización de Caminos Naturales.|
+~C|0##||MICROSECTORIZACIÓN LANTEJUELA (SEVILLA)|72903.13|050203|0|
+~D|0##|L1\1\1\L2\1\1\|
+~G|0##|5Ef3$NA3i84T2IiBbT2Xd8mU.png\|
+~E|000|||C\\\\\\\\\\|\\\|
+~E|001|||C\\\\\\\\\\|\\\|
+~E|002|||C\\\\\\\\\\|\\\|
+~E|003|||C\\\\\\\\\\|\\\|
+~E|004|||C\\\\\\\\\\|\\\|
+~E|005|||C\\\\\\\\\\|\\\|
+~C|ACT1010100|ud|Pistón automático 100x100|3700.4|271023|3|
+~C|ACT1010160|ud|Pistón automático 100x160|4110.51|271023|3|
+~C|ACT1010250|ud|Pistón automático 100x250|4203.6|271023|3|
+~C|ACT101050|ud|Pistón automático 50x100|3048.79|271023|3|
+~C|DTL10002|ud|Data logger 4 - 6 señales digitales + 1 entrada presión|1390.22|021220|0|
+~D|DTL10002|MT.DTL10002\1\1\O01OB170\1\0.5\%CI%\1\0.06\|
+~T|DTL10002|Suministro e instalación Data logger 4 - 6 señales digitales + 1 entrada presión, Sofrel o similar.|
+~C|DTL10003|ud|Incluir señal sector en SCADA|120|130223|0|
+~T|DTL10003|Incluir señal de microsector sector en SCADA|
+~C|E02EA030|m3|EXC.ZANJA A MANO <3m.|69.67|021220|0|
+~D|E02EA030|O01OA070\1\3\%CI%\1\0.06\|
+~T|E02EA030|Excavación en zanjas, hasta 3 m. de profundidad, en terrenos de consistencia media, por medios manuales, con extracción de tierras a los bordes, sin carga ni transporte al vertedero y con p.p. de medios auxiliares.|
+~C|EME160|ud|Manguito electrosoldable PE100 RC SDR11 PFA/PN16 Diám 160 mm|27.91|021220|0|
+~D|EME160|O01OB170\1\0.1\O01OB180\1\0.1\MAT.EME160\1\1\%CI%\1\0.06\|
+~T|EME160|Suministro e instalación de manguito electrosoldable para tubería de polietileno PE100 RC SDR11 PFA/PN16 de DN160|
+~C|EME50|ud|Manguito electrosoldable PE100 RC SDR11 PFA/PN16 Diám 50 mm|10.15|021220|0|
+~D|EME50|O01OB170\1\0.1\O01OB180\1\0.1\MAT.EME50\1\1\%CI%\1\0.06\|
+~T|EME50|Suministro e instalación de manguito electrosoldable para tubería de polietileno PE100 RC SDR11 PFA/PN16 de DN50|
+~C|EME63|ud|Manguito electrosoldable PE100 RC SDR11 PFA/PN16 Diám 63 mm|10.15|021220|0|
+~D|EME63|O01OB170\1\0.1\O01OB180\1\0.1\MAT.EME50\1\1\%CI%\1\0.06\|
+~T|EME63|Suministro e instalación de manguito electrosoldable para tubería de polietileno PE100 RC SDR11 PFA/PN16 de DN63|
+~C|EME75||Manguito electrosoldable PE100 RC SDR11 PFA/PN16 Diám 75 mm|14.1|021220|0|
+~D|EME75|O01OB170\1\0.1\O01OB180\1\0.1\MAT.EME75\1\1\%CI%\1\0.06\|
+~T|EME75|Suministro e instalación de manguito electrosoldable para tubería de polietileno PE100 RC SDR11 PFA/PN16 de DN75|
+~C|EME90|ud|Manguito electrosoldable PE100 RC SDR11 PFA/PN16 Diám 90 mm|15.14|021220|0|
+~D|EME90|O01OB170\1\0.1\O01OB180\1\0.1\MAT.EME90\1\1\%CI%\1\0.06\|
+~T|EME90|Suministro e instalación de manguito electrosoldable para tubería de polietileno PE100 RC SDR11 PFA/PN16 de DN90|
+~C|EQH3421|ud|PISTON DE APERTURA Y CIERRE 50 X 100|3376.5|021220|0|
+~D|EQH3421|O01OB170\1\3\O01OB180\1\3\ACT101050\1\1\%CI%\1\0.06\|
+~T|EQH3421|Ud. de suministro, colocación y puesta en marcha de actuador automático de simple consigna con programador horario sobre válvula de mariposa (no incluida en ésta partida) instalada en la red en arqueta de registro con sistema de apertura-cierre, de accionamiento todo/nada. La calderería que conforma el actuador, será fabricada en acero inoxidable del grupo austenítico al Cromo–Manganeso–Níquel de la serie AISI 304 L o similar. Incluso realización de tomas en red aguas arriba y aguas abajo, collarín, piezas especiales, medios auxiliares y ayudas de otros oficios. Medida la unidad totalmente instalada, comprobada y funcionando.  Sistema de Aqualogy o equivalente.|
+~C|EQH3422|ud|PISTON DE APERTURA Y CIERRE 100 X 100|4067.21|021220|0|
+~D|EQH3422|O01OB170\1\3\O01OB180\1\3\ACT1010100\1\1\%CI%\1\0.06\|
+~T|EQH3422|Ud. de suministro, colocación y puesta en marcha de actuador automático de simple consigna con programador horario sobre válvula de mariposa (no incluida en ésta partida) instalada en la red en arqueta de registro con sistema de apertura-cierre, de accionamiento todo/nada. La calderería que conforma el actuador, será fabricada en acero inoxidable del grupo austenítico al Cromo–Manganeso–Níquel de la serie AISI 304 L o similar. Incluso realización de tomas en red aguas arriba y aguas abajo, collarín, piezas especiales, medios auxiliares y ayudas de otros oficios. Medida la unidad totalmente instalada, comprobada y funcionando.  Sistema de Aqualogy o equivalente.|
+~C|EQH3423|ud|PISTON DE APERTURA Y CIERRE 100 X 160|4501.93|021220|0|
+~D|EQH3423|O01OB170\1\3\O01OB180\1\3\ACT1010160\1\1\%CI%\1\0.06\|
+~T|EQH3423|Ud. de suministro, colocación y puesta en marcha de actuador automático de simple consigna con programador horario sobre válvula de mariposa (no incluida en ésta partida) instalada en la red en arqueta de registro con sistema de apertura-cierre, de accionamiento todo/nada. La calderería que conforma el actuador, será fabricada en acero inoxidable del grupo austenítico al Cromo–Manganeso–Níquel de la serie AISI 304 L o similar. Incluso realización de tomas en red aguas arriba y aguas abajo, collarín, piezas especiales, medios auxiliares y ayudas de otros oficios. Medida la unidad totalmente instalada, comprobada y funcionando.  Sistema de Aqualogy o equivalente.|
+~C|EQH3424|ud|PISTON DE APERTURA Y CIERRE 100 X 250|4600.6|021220|0|
+~D|EQH3424|O01OB170\1\3\O01OB180\1\3\ACT1010250\1\1\%CI%\1\0.06\|
+~T|EQH3424|Ud. de suministro, colocación y puesta en marcha de actuador automático de simple consigna con programador horario sobre válvula de mariposa (no incluida en ésta partida) instalada en la red en arqueta de registro con sistema de apertura-cierre, de accionamiento todo/nada. La calderería que conforma el actuador, será fabricada en acero inoxidable del grupo austenítico al Cromo–Manganeso–Níquel de la serie AISI 304 L o similar. Incluso realización de tomas en red aguas arriba y aguas abajo, collarín, piezas especiales, medios auxiliares y ayudas de otros oficios. Medida la unidad totalmente instalada, comprobada y funcionando.  Sistema de Aqualogy o equivalente.|
+~C|EQH3428|ud|PISTON DE APERTURA Y CIERRE 50 X 50|4110.51|090223|0|
+~T|EQH3428|Ud. de suministro, colocación y puesta en marcha de actuador automático de simple consigna con programador horario sobre válvula de mariposa (no incluida en ésta partida) instalada en la red en arqueta de registro con sistema de apertura-cierre, de accionamiento todo/nada. La calderería que conforma el actuador, será fabricada en acero inoxidable del grupo austenítico al Cromo–Manganeso–Níquel de la serie AISI 304 L o similar. Incluso realización de tomas en red aguas arriba y aguas abajo, collarín, piezas especiales, medios auxiliares y ayudas de otros oficios. Medida la unidad totalmente instalada, comprobada y funcionando.  Sistema de Aqualogy o equivalente.|
+~C|EQH9001|ud|Sum. y coloc. Contador ultrasónico DN50|1472.64|021020|0|
+~D|EQH9001|EQH9004MT\1\1\MO0100300\1\2.5\MO0100500\1\2.5\%CDC101000\1\0.1\%CI%\1\0.06\|
+~T|EQH9001|Suministro e instalación de contador ultrasónico con conexiones brida - brida DN50 R500, incluso módulos de conexión. Preparado para la lectura remota y sistemas AMR. Sistema de lectura LCD de dos lineas. Pantalla programable. Temperatura ambiente operacional: -25ºC a 55ºC. Medición muy precisa, ratio de lectura R500. Fundición dúctil con revestimiento epoxy (2”-12”). Acero inoxidable (1,5” - 6”). Con cuerpo de polímero reforzado en 40mm y 50mm. Presión de trabajo a 16bar. Medición bidireccional - incluye salidas de señal bidireccionales. Alimentación con batería de litio de tamaño 2D y 15 años de vida útil. Totalmente instalado y probado. Modelo/Marca OCTAVE ARAD o similar|
+~C|EQH9002|ud|Sum. y coloc. Contador ultrasónico DN65|1192.8|021020|0|
+~D|EQH9002|EQH9002MT\1\1\MO0100300\1\2.5\MO0100500\1\2.5\%CDC101000\1\0.1\%CI%\1\0.06\|
+~T|EQH9002|Suministro e instalación de contador ultrasónico con conexiones brida - brida DN65 R500, incluso módulos de conexión. Preparado para la lectura remota y sistemas AMR. Sistema de lectura LCD de dos lineas. Pantalla programable. Temperatura ambiente operacional: -25ºC a 55ºC. Medición muy precisa, ratio de lectura R500. Fundición dúctil con revestimiento epoxy (2”-12”). Acero inoxidable (1,5” - 6”). Con cuerpo de polímero reforzado en 40mm y 50mm. Presión de trabajo a 16bar. Medición bidireccional - incluye salidas de señal bidireccionales. Alimentación con batería de litio de tamaño 2D y 15 años de vida útil. Totalmente instalado y probado. Modelo/Marca OCTAVE ARAD o similar|
+~C|EQH9002MT|ud|Contador ultrasónico DN65|910|021020|3|
+~C|EQH9003|ud|Sum. y coloc. Contador ultrasónico DN80|1286.08|021220|0|
+~D|EQH9003|EQH9003MT\1\1\MO0100300\1\2.5\MO0100500\1\2.5\%CDC101000\1\0.1\%CI%\1\0.06\|
+~T|EQH9003|Suministro e instalación de contador ultrasónico con conexiones brida - brida DN80 R500, incluso módulos de conexión. Preparado para la lectura remota y sistemas AMR. Sistema de lectura LCD de dos lineas. Pantalla programable. Temperatura ambiente operacional: -25ºC a 55ºC. Medición muy precisa, ratio de lectura R500. Fundición dúctil con revestimiento epoxy (2”-12”). Acero inoxidable (1,5” - 6”). Con cuerpo de polímero reforzado en 40mm y 50mm. Presión de trabajo a 16bar. Medición bidireccional - incluye salidas de señal bidireccionales. Alimentación con batería de litio de tamaño 2D y 15 años de vida útil. Totalmente instalado y probado. Modelo/Marca OCTAVE ARAD o similar|
+~C|EQH9003MT|ud|Contador ultrasónico DN80|990|271023|3|
+~C|EQH9004|ud|Sum. y coloc. Contador ultrasónico DN100|1472.64|021020|0|
+~D|EQH9004|EQH9004MT\1\1\MO0100300\1\2.5\MO0100500\1\2.5\%CDC101000\1\0.1\%CI%\1\0.06\|
+~T|EQH9004|Suministro e instalación de contador ultrasónico con conexiones brida - brida DN100 R500, incluso módulos de conexión. Preparado para la lectura remota y sistemas AMR. Sistema de lectura LCD de dos lineas. Pantalla programable. Temperatura ambiente operacional: -25ºC a 55ºC. Medición muy precisa, ratio de lectura R500. Fundición dúctil con revestimiento epoxy (2”-12”). Acero inoxidable (1,5” - 6”). Con cuerpo de polímero reforzado en 40mm y 50mm. Presión de trabajo a 16bar. Medición bidireccional - incluye salidas de señal bidireccionales. Alimentación con batería de litio de tamaño 2D y 15 años de vida útil. Totalmente instalado y probado. Modelo/Marca OCTAVE ARAD o similar|
+~C|EQH9004MT|ud|Contador ultrasónico DN100|1150|021020|3|
+~C|EQH9005|ud|Sum. y coloc. Contador ultrasónico DN150|1872.1|021020|0|
+~D|EQH9005|EQH9005MT\1\1\MO0100300\1\3\MO0100500\1\3\%CDC101000\1\0.1\%CI%\1\0.06\|
+~T|EQH9005|Suministro e instalación de contador ultrasónico con conexiones brida - brida DN150 R500, incluso módulos de conexión. Preparado para la lectura remota y sistemas AMR. Sistema de lectura LCD de dos lineas. Pantalla programable. Temperatura ambiente operacional: -25ºC a 55ºC. Medición muy precisa, ratio de lectura R500. Fundición dúctil con revestimiento epoxy (2”-12”). Acero inoxidable (1,5” - 6”). Con cuerpo de polímero reforzado en 40mm y 50mm. Presión de trabajo a 16bar. Medición bidireccional - incluye salidas de señal bidireccionales. Alimentación con batería de litio de tamaño 2D y 15 años de vida útil. Totalmente instalado y probado. Modelo/Marca OCTAVE ARAD o similar|
+~C|EQH9005MT|ud|Contador ultrasónico DN150|1470|021020|3|
+~C|EQH9502|ud|Sum. y coloc. Válvula mariposa  DN 100|529.04|021220|0|
+~D|EQH9502|P26VM100\1\1\O01OB170\1\1\O01OB180\1\1\%CI%\1\0.06\|
+~T|EQH9502|Suministro e instalación de válvula de mariposa concéntrica con junta vulcanizada para agua potable y líquidos neutros max. 70°C BB y PN16 y DN100. Junta vulcanizada al cuerpo de EPDM certificada para agua potable con una excelente capacidad de compresión y, por lo tanto, excelente habilidad para recuperar su forma original. Eje y pasador cónico en acero inoxidable dúplex 1.4462, disco en acero inoxidable 1.4462 (DN 50-450) y acero inoxidable 1.4517 (DN>450). Collarines del eje en acero revestido de PTFE. Cuerpo en fundición dúctil con 200µ de revestimiento epoxi azul RAL 5017. Totalmente instalada y probada. Serie 75/20 Marca AVK o similar.|
+~C|EQH9503|ud|Sum. y coloc. Válvula mariposa  DN 150|1352.64|021220|0|
+~D|EQH9503|P26VM150\1\1\O01OB170\1\1\O01OB180\1\1\%CI%\1\0.06\|
+~T|EQH9503|Suministro e instalación de válvula de mariposa concéntrica con junta vulcanizada para agua potable y líquidos neutros max. 70°C BB y PN16 y DN150. Junta vulcanizada al cuerpo de EPDM certificada para agua potable con una excelente capacidad de compresión y, por lo tanto, excelente habilidad para recuperar su forma original. Eje y pasador cónico en acero inoxidable dúplex 1.4462, disco en acero inoxidable 1.4462 (DN 50-450) y acero inoxidable 1.4517 (DN>450). Collarines del eje en acero revestido de PTFE. Cuerpo en fundición dúctil con 200µ de revestimiento epoxi azul RAL 5017. Totalmente instalada y probada. Serie 75/20 Marca AVK o similar.|
+~C|EQH9504|ud|Sum. y coloc. Válvula mariposa  DN 200|2200.64|021220|0|
+~D|EQH9504|P26VM200\1\1\O01OB170\1\1\O01OB180\1\1\%CI%\1\0.06\|
+~T|EQH9504|Suministro e instalación de válvula de mariposa concéntrica con junta vulcanizada para agua potable y líquidos neutros max. 70°C BB y PN16 y DN200. Junta vulcanizada al cuerpo de EPDM certificada para agua potable con una excelente capacidad de compresión y, por lo tanto, excelente habilidad para recuperar su forma original. Eje y pasador cónico en acero inoxidable dúplex 1.4462, disco en acero inoxidable 1.4462 (DN 50-450) y acero inoxidable 1.4517 (DN>450). Collarines del eje en acero revestido de PTFE. Cuerpo en fundición dúctil con 200µ de revestimiento epoxi azul RAL 5017. Totalmente instalada y probada. Serie 75/20 Marca AVK o similar.|
+~C|EQH953125|ud|Sum. y coloc. Válvula mariposa  DN 125|1254.26|021220|0|
+~D|EQH953125|O01OB170\1\1\O01OB180\1\1\%CI%\1\0.06\P26VM125\1\1\|
+~T|EQH953125|Suministro e instalación de válvula de mariposa concéntrica con junta vulcanizada para agua potable y líquidos neutros max. 70°C BB y PN16 y DN125. Junta vulcanizada al cuerpo de EPDM certificada para agua potable con una excelente capacidad de compresión y, por lo tanto, excelente habilidad para recuperar su forma original. Eje y pasador cónico en acero inoxidable dúplex 1.4462, disco en acero inoxidable 1.4462 (DN 50-450) y acero inoxidable 1.4517 (DN>450). Collarines del eje en acero revestido de PTFE. Cuerpo en fundición dúctil con 200µ de revestimiento epoxi azul RAL 5017. Totalmente instalada y probada. Serie 75/20 Marca AVK o similar.|
+~C|EQH95350|ud|Sum. y coloc. Válvula mariposa  DN 50|781.26|021220|0|
+~D|EQH95350|O01OB170\1\1\O01OB180\1\1\%CI%\1\0.06\P26VM50\1\1\|
+~T|EQH95350|Suministro e instalación de válvula de mariposa concéntrica con junta vulcanizada para agua potable y líquidos neutros max. 70°C BB y PN16 y DN50. Junta vulcanizada al cuerpo de EPDM certificada para agua potable con una excelente capacidad de compresión y, por lo tanto, excelente habilidad para recuperar su forma original. Eje y pasador cónico en acero inoxidable dúplex 1.4462, disco en acero inoxidable 1.4462 (DN 50-450) y acero inoxidable 1.4517 (DN>450). Collarines del eje en acero revestido de PTFE. Cuerpo en fundición dúctil con 200µ de revestimiento epoxi azul RAL 5017. Totalmente instalada y probada. Serie 75/20 Marca AVK o similar.|
+~C|EQH95365|ud|Sum. y coloc. Válvula mariposa  DN 65|799.26|021220|0|
+~D|EQH95365|O01OB170\1\1\O01OB180\1\1\%CI%\1\0.06\P26VM65\1\1\|
+~T|EQH95365|Suministro e instalación de válvula de mariposa concéntrica con junta vulcanizada para agua potable y líquidos neutros max. 70°C BB y PN16 y DN65. Junta vulcanizada al cuerpo de EPDM certificada para agua potable con una excelente capacidad de compresión y, por lo tanto, excelente habilidad para recuperar su forma original. Eje y pasador cónico en acero inoxidable dúplex 1.4462, disco en acero inoxidable 1.4462 (DN 50-450) y acero inoxidable 1.4517 (DN>450). Collarines del eje en acero revestido de PTFE. Cuerpo en fundición dúctil con 200µ de revestimiento epoxi azul RAL 5017. Totalmente instalada y probada. Serie 75/20 Marca AVK o similar.|
+~C|EQH95383|ud|Sum. y coloc. Válvula mariposa  DN 80|613.24|021220|0|
+~D|EQH95383|P26VM80\1\1\O01OB170\1\1\O01OB180\1\1\%CI%\1\0.06\|
+~T|EQH95383|Suministro e instalación de válvula de mariposa concéntrica con junta vulcanizada para agua potable y líquidos neutros max. 70°C BB y PN16 y DN80. Junta vulcanizada al cuerpo de EPDM certificada para agua potable con una excelente capacidad de compresión y, por lo tanto, excelente habilidad para recuperar su forma original. Eje y pasador cónico en acero inoxidable dúplex 1.4462, disco en acero inoxidable 1.4462 (DN 50-450) y acero inoxidable 1.4517 (DN>450). Collarines del eje en acero revestido de PTFE. Cuerpo en fundición dúctil con 200µ de revestimiento epoxi azul RAL 5017. Totalmente instalada y probada. Serie 75/20 Marca AVK o similar.|
+~C|I03005|m³|Excavación mecánica zanja,  terreno compacto|18.24|010911|0|
+~D|I03005|M01055\1\0.46\|
+~O|I03005|000\0\001\0\002\0\003\0\004\0\005\0\Z0000\0\Z0100\0\Z0300\0\Z0500\0\Z0600\0\Z0700\0\Z1200\0\Z1900\0\|
+~T|I03005|Excavación mecánica en zanja en terreno compacto. Con la perfección que sea posible a máquina. Para cimentaciones y obras de fábrica. Acopio a pie de máquina.|
+~C|I03016|h|Achique en trabajos de zanja|9.37|010911|0|
+~D|I03016|O01009\1\0.25\M05010\1\1\%2.5CI\1\0.025\%4.0GG\1\0.04\|
+~O|I03016|000\0\001\0\002\0\003\0\004\0\005\0\Z0000\0\Z0100\0\Z0300\0\Z0500\0\Z0600\0\Z0700\0\Z1200\0\Z1900\0\|
+~T|I03016|Hora de tratamiento de achique en trabajos de zanja.|
+~C|L1#||LOTE 1: INSTALACIÓN Y SUMINISTRO DE EQUIPOS|44411.62|050203|0|
+~D|L1#|L1O1\1\1\L1O2\1\1\L1O3\1\1\L1O4\1\1\L1O5\1\1\L1O6\1\1\L1O7\1\1\L1O8\1\1\L1O9\1\1\L1O10\1\1\L1O11\1\1\|
+~C|L1O1#||MICROSECTOR 1|3069.62|050203|0|
+~D|L1O1#|L1O101\1\1\|
+~C|L1O10#||GESTIÓN DE RESIDUOS LOTE 1|185|130223|0|
+~D|L1O10#|W01RCD005\1\0\W01RCD001\1\0\W01RCD010\1\1\|
+~C|L1O101#||CAUDALIMETRO 01|3069.62|050203|0|
+~D|L1O101#|EQH9001\1\1\EQH9002\1\0\EQH9003\1\0\EQH9004\1\0\EQH9005\1\0\DTL10002\1\1\DTL10003\1\1\U06VPS0110\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL001.1\1\2\U06VPL080\1\0\U06VPL002\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95383\1\0\EQH9502\1\0\EQH9503\1\0\EQH9504\1\0\EQH3428\1\0\EME50\1\2\EME90\1\0\EME160\1\0\|
+~C|L1O11#||ESTUDIO DE SEGURIDAD Y SALUD LOTE 1|1068.82|130223|0|
+~D|L1O11#|WV8SEG001\1\1\|
+~C|L1O2#||MICROSECTOR 2|3547.08|050203|0|
+~D|L1O2#|L1O201\1\1\|
+~C|L1O201#||CAUDALÍMETRO 02|3547.08|050203|0|
+~D|L1O201#|EQH9001\1\0\EQH9002\1\0\EQH9003\1\0\EQH9004\1\0\EQH9005\1\1\DTL10002\1\1\DTL10003\1\1\U06VPS0110\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL002\1\0\U06VPL003\1\2\U06VPL200\1\0\U06TPS690M\1\0\EQH95383\1\0\EQH9502\1\0\EQH9503\1\0\EQH9504\1\0\EQH3428\1\0\EME50\1\0\EME90\1\0\EME160\1\2\|
+~C|L1O3#||MICROSECTOR 3|11461.86|050203|0|
+~D|L1O3#|L1O301\1\1\L1O302\1\1\L1O303\1\1\|
+~C|L1O301#||CAUDALÍMETRO 03|2816.6|050203|0|
+~D|L1O301#|EQH9001\1\0\EQH9002\1\0\EQH9003\1\1\EQH9004\1\0\EQH9005\1\0\DTL10002\1\1\DTL10003\1\1\U06VPS080\1\0\U06VPS0110\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL002\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95383\1\0\EQH9502\1\0\EQH9503\1\0\EQH9504\1\0\EQH3428\1\0\EME50\1\2\EME90\1\0\EME160\1\0\|
+~C|L1O302#||ACTUADOR 2|4340.16|050203|0|
+~D|L1O302#|U06VPS050\1\2\U06VPS065\1\0\U06VPS080\1\0\U06VPS0110\1\0\U06VPS0150\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL050\1\0\U06VPL065\1\0\U06VPL080\1\0\U06VPL002\1\0\U06VPL140\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95350\1\1\EQH95365\1\0\EQH95383\1\0\EQH9502\1\0\EQH953125\1\0\EQH9503\1\0\EQH9504\1\0\EQH3421\1\1\EQH3422\1\0\EQH3423\1\0\EQH3424\1\0\|
+~C|L1O303#||ACTUADOR 3|4305.1|050203|0|
+~D|L1O303#|U06VPS050\1\0\U06VPS065\1\1\U06VPS080\1\0\U06VPS0110\1\0\U06VPS0150\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL050\1\0\U06VPL065\1\0\U06VPL080\1\1\U06VPL002\1\0\U06VPL140\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95350\1\1\EQH95365\1\0\EQH95383\1\0\EQH9502\1\0\EQH953125\1\0\EQH9503\1\0\EQH9504\1\0\EQH3421\1\1\EQH3422\1\0\EQH3423\1\0\EQH3424\1\0\EME50\1\0\EME90\1\1\EME160\1\0\|
+~C|L1O4#||MICROSECTOR 4|4340.16|050203|0|
+~D|L1O4#|L1O402\1\1\|
+~C|L1O402#||ACTUADOR 1|4340.16|050203|0|
+~D|L1O402#|U06VPS050\1\2\U06VPS065\1\0\U06VPS080\1\0\U06VPS0110\1\0\U06VPS0150\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL050\1\0\U06VPL065\1\0\U06VPL080\1\0\U06VPL002\1\0\U06VPL140\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95350\1\1\EQH95365\1\0\EQH95383\1\0\EQH9502\1\0\EQH953125\1\0\EQH9503\1\0\EQH9504\1\0\EQH3421\1\1\EQH3422\1\0\EQH3423\1\0\EQH3424\1\0\|
+~C|L1O5#||MICROSECTOR 5|3012.02|050203|0|
+~D|L1O5#|L1O501\1\1\|
+~C|L1O501#||CAUDALIMETRO 04|3012.02|050203|0|
+~D|L1O501#|EQH9001\1\0\EQH9002\1\0\EQH9003\1\1\EQH9004\1\0\EQH9005\1\0\DTL10002\1\1\DTL10003\1\1\U06VPS080\1\2\U06VPS0110\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL002\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95383\1\0\EQH9502\1\0\EQH9503\1\0\EQH9504\1\0\EQH3428\1\0\|
+~C|L1O6#||MICROSECTOR 6|3069.62|050203|0|
+~D|L1O6#|L1O601\1\1\|
+~C|L1O601#||CAUDALÍMETRO 05|3069.62|050203|0|
+~D|L1O601#|EQH9001\1\1\EQH9002\1\0\EQH9003\1\0\EQH9004\1\0\EQH9005\1\0\DTL10002\1\1\DTL10003\1\1\U06VPS0110\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL001.1\1\2\U06VPL002\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95383\1\0\EQH9502\1\0\EQH9503\1\0\EQH9504\1\0\EQH3428\1\0\EME50\1\2\EME90\1\0\EME160\1\0\|
+~C|L1O7#||MICROSECTOR 7|3147.62|050203|0|
+~D|L1O7#|L1O701\1\1\|
+~C|L1O701#||CAUDALÍMETRO 06|3147.62|050203|0|
+~D|L1O701#|EQH9001\1\1\EQH9002\1\0\EQH9003\1\0\EQH9004\1\0\EQH9005\1\0\DTL10002\1\1\DTL10003\1\1\U06VPS0110\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL002\1\0\U06VPL003\1\2\U06VPL200\1\0\U06TPS690M\1\0\EQH95383\1\0\EQH9502\1\0\EQH9503\1\0\EQH9504\1\0\EQH3428\1\0\EME50\1\0\EME90\1\0\EME160\1\2\|
+~C|L1O8#||MICROSECTOR 8|3012.02|050203|0|
+~D|L1O8#|L1O801\1\1\|
+~C|L1O801#||CAUDALÍMETRO 07|3012.02|050203|0|
+~D|L1O801#|EQH9001\1\0\EQH9002\1\0\EQH9003\1\1\EQH9004\1\0\EQH9005\1\0\DTL10002\1\1\DTL10003\1\1\U06VPS080\1\2\U06VPS0110\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL002\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95383\1\0\EQH9502\1\0\EQH9503\1\0\EQH9504\1\0\EQH3428\1\0\|
+~C|L1O9#||MICROSECTOR 9|8497.8|050203|0|
+~D|L1O9#|LIO901\1\1\L1O902\1\1\|
+~C|L1O902#||ACTUADOR 05|4292.34|050203|0|
+~D|L1O902#|U06VPS050\1\1\U06VPS065\1\0\U06VPS080\1\0\U06VPS0110\1\0\U06VPS0150\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL001.1\1\1\U06VPL050\1\0\U06VPL065\1\0\U06VPL080\1\0\U06VPL002\1\0\U06VPL140\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95350\1\1\EQH95365\1\0\EQH95383\1\0\EQH9502\1\0\EQH953125\1\0\EQH9503\1\0\EQH9504\1\0\EQH3421\1\1\EQH3422\1\0\EQH3423\1\0\EQH3424\1\0\EME63\1\1\EME90\1\0\EME160\1\0\|
+~C|L2#||LOTE 2: OBRA CIVIL|28491.51|050203|0|
+~D|L2#|L2O1\1\1\L2O2\1\1\L2O3\1\1\L2O4\1\1\|
+~C|L2O1#||CAUDALIMETROS|17017.72|050203|0|
+~D|L2O1#|U01AF210\1\64\U07ZPF050C\1\1\U07ZPF060C\1\6\U06VPS0110\1\0\U06VPS0150\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VPL001.1\1\8\U06VPL080\1\2\U06VPL002\1\0\U06VPL003\1\8\U06VPL200\1\0\U06VRS010N\1\2\U06VRS011N\1\2\U06VRS060N\1\0\U06VRS090N\1\0\U06VAVS125\1\4\U06VAVS126\1\1\U06VAVS127\1\0\U06VAVS128\1\0\U06VAVS129\1\4\U06VAVS130\1\0\U06VTT0001\1\0\U06TUS040M\1\0\U06TPS680M\1\20\U06TPS685M\1\2.5\U06TPS690M\1\0\U06TPS705M\1\10\U06TPS715M\1\0\EME50\1\8\EME75\1\0\EME90\1\2\EME160\1\8\U01EZ021N\1\128\E02EA030\1\0\U01RZ040N\1\106\U01ZR020K\1\128\U04VCH026M\1\64\U03YD076N\1\64\|
+~C|L2O2#||ACTUADORES|8626.85|050203|0|
+~D|L2O2#|U01AF210\1\32\U07ZPF060C\1\2\U07ZPF050C\1\3\U06VPS050\1\1\U06VPS065\1\1\U06VPS0110\1\0\U06VPS0150\1\0\U06VPS0160\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VPL001.1\1\1\U06VPL050\1\0\U06VPL065\1\0\U06VPL080\1\3\U06VPL002\1\0\U06VPL003\1\0\U06VPL200\1\0\U06VRS010N\1\0\U06VRS011N\1\0\U06VRS060N\1\0\U06VRS090N\1\0\U06VAVS125\1\1\U06VAVS126\1\2\U06VAVS127\1\0\U06VAVS129\1\0\U06VAVS130\1\0\U06VTT0001\1\0\U06TUS040M\1\0\U06TPS680M\1\0\U06TPS681M\1\2.5\U06TPS685M\1\5\U06TPS690M\1\0\U06TPS705M\1\0\U06TPS715M\1\0\EME50\1\0\EME63\1\1\EME90\1\3\EME160\1\0\U01EZ021N\1\60\E02EA030\1\0\U01RZ040N\1\50\U01ZR020K\1\60\U04VCH026M\1\32\U03YD076N\1\32\|
+~C|L2O3#||GESTION DE RESIDUOS LOTE 2|941.94|130223|0|
+~D|L2O3#|W01RCD005\1\14.34\W01RCD001\1\173.66\W01RCD010\1\1\|
+~C|L2O4#||ESTUDIO DE SEGURIDAD Y SALUD LOTE 2|1905|130223|0|
+~D|L2O4#|WV8SEG002\1\1\|
+~C|LIO901#||ACTUADOR 04|4205.46|050203|0|
+~D|LIO901#|U06VPS050\1\0\U06VPS065\1\0\U06VPS080\1\2\U06VPS0110\1\0\U06VPS0150\1\0\U06VPS0200\1\0\U06VPS0250\1\0\U06VAVS127\1\0\U06VPL050\1\0\U06VPL065\1\0\U06VPL080\1\0\U06VPL002\1\0\U06VPL140\1\0\U06VPL003\1\0\U06VPL200\1\0\U06TPS690M\1\0\EQH95350\1\0\EQH95365\1\0\EQH95383\1\1\EQH9502\1\0\EQH953125\1\0\EQH9503\1\0\EQH9504\1\0\EQH3421\1\1\EQH3422\1\0\EQH3423\1\0\EQH3424\1\0\|
+~C|M01055|h|Retrocargo 71/100 CV, Cazo: 0,9-0,18 m³|39.65|010911|2|
+~C|M02019|h|Vibrador hormigón o regla vibrante, sin mano de obra|3.62|010911|2|
+~C|M05010|h|Motobomba hasta 30 CV, sin mano de obra|3.28|010911|2|
+~C|M05EC110|h.|Miniexcavadora hidráulica cadenas 1,2 t.|17.5|050916|2|
+~C|M05EN020|h.|Excav.hidráulica neumáticos 84 CV|25.76|140319|2|
+~C|M05EN030|h.|Excav.hidráulica neumáticos 100 CV|28.6|100415|2|
+~C|M05RN010|h.|Retrocargadora neumáticos 50 CV|17.92|100415|2|
+~C|M05RN020|h.|Retrocargadora neumáticos 75 CV|20.2|210207|2|
+~C|M06MR230|h.|Martillo rompedor hidráulico 600 kg.|5.65|210207|2|
+~C|M07CB020|h.|Camión basculante 4x4 14 t.|22.28|100415|2|
+~C|M07CB040|h.|Camión basculante 6x6 26 t.|26.97|100415|2|
+~C|M08CA110|h.|Cisterna agua s/camión 10.000 l.|16.46|100415|2|
+~C|M08RL010|h.|Rodillo vibrante manual tándem|3.18|100415|2|
+~C|M09F010|h.|Cortadora de pavimentos|4.48|100415|2|
+~C|M11PE010|h.|Equipo eléctrico soldadura polietileno|12.02|050203|2|
+~C|M13EF020|m2|Encof.panel metal.5/10 m2. 50 p.|1.53|140319|2|
+~C|M13EF040|m.|Fleje para encofrado metálico|0.17|140319|2|
+~C|MAT.06TPS680M.01|ud|Tub.polietil. a.d. PE100 PN10 DN=50mm. PN16|4.09|061123|3|
+~C|MAT.06TPS680M.02|ud|PP elementos de unión y codos tub. PE 50|5.19|061123|3|
+~C|MAT.EME160|ud|Manguito electrosoldable PE100 RC SDR11 PFA/PN16 Diám 160 mm|21.77|061123|3|
+~C|MAT.EME50|ud|Manguito electrosoldable PE100 RC SDR 11 PFA/PN16 Diám 50|5.01|061123|3|
+~C|MAT.EME75|ud|Manguito electrosoldable PE100 RC SDR 11 PFA/PN16 Diám 63 mm|8.74|071123|3|
+~C|MAT.EME90|ud|Manguito electrosoldable PE100 RC SDR11 PFA/PN16 Diám 90 mm|9.72|061123|3|
+~C|MAT.U06VAVS125|ud|Vál.compue.c/elást.brida D=50 mm i/juntas y tornillería|60.86|061123|3|
+~C|MAT.U06VAVS126|ud|Vál.compue.c/elást.brida D=80 mm i/juntas y tornillería|60.86|061123|3|
+~C|MAT.U6TPS685M.1|ud|Tub.polietil. a.d. PE100 PN10 DN=90mm. PN16|13.22|061123|3|
+~C|MAT.U6TPS685M.2|ud|PP elementos de unión y codos tub. PE 90|5.19|061123|3|
+~C|MAT.U6VRS010N|ud|Reducción PE 63/50 mm|13.36|061123|3|
+~C|MAT.U6VRS011N|ud|Reducción electrosoldable 90/50|21.74|061123|3|
+~C|MO0100300|h|Oficial 1ª|23.05|061123|1|
+~T|MO0100300|Oficial 1ª.|
+~C|MO0100500|h|Ayudante|22.14|061123|1|
+~T|MO0100500|Ayudante.|
+~C|MT.DTL10002|ud|Datalogger|1300|061123|3|
+~C|MTO01OB170.1|m|Tub.polietil. a.d. PE100 PN10 DN=63mm. PN16|4.75|061123|3|
+~C|MTO01OB170.2|ud|PP elementos de unión y codos tub. PE 63|5.19|061123|3|
+~C|MTU06VAVS128|ud|Vál.compue.c/elást.brida D=125mm i/juntas y tornillería|80.86|071123|3|
+~C|MU7ZPF050C.01|m3|Hormigón HM-20/B/20/X0, fabricado en central.|85.8|061123|3|
+~C|MU7ZPF050C.02|ud|Unidad de arqueta prefabribada de hormigón de dimensiones exteriores 100 x 100|172.36|061123|3|
+~C|MU7ZPF050C.03|ud|Tapa y marco fundición dúctil EN-GJS-500-7 y clase resistente B125|239|061123|3|
+~T|MU7ZPF050C.03|Tapa y marca de fundición dúctil para arqueta hidráulica de 100 x 100 cm de lado exterior. Clase resistente  B-125. Acaba pintado negro asfáltico. Modelo D-19-2-B-125. Marca Fábregas|
+~C|O01009|h|Peón régimen general|22.05|061123|1|
+~C|O01OA020|h.|Capataz|23.43|061123|1|
+~C|O01OA070|h.|Peón ordinario|21.91|061123|1|
+~C|O01OB010|h.|Oficial 1ª encofrador|23.05|061123|1|
+~C|O01OB020|h.|Ayudante encofrador|22.14|061123|1|
+~C|O01OB170|h.|Oficial 1ª fontanero calefactor|23.05|061123|1|
+~C|O01OB180|h.|Oficial 2ª fontanero calefactor|22.48|061123|1|
+~C|P01004|t|Cemento CEM I 42,5 R en sacos (p.o.)|128.13|010911|3|
+~C|P01AF038N|m3|Suelo seleccionado proced. préstamo y/o RCD pie de tajo|8.35|180216|3|
+~C|P01DC010|l.|Desencofrante p/encofrado metálico|0.9|140319|3|
+~C|P01HC003|m3|Hormigón HM-20/P/20/I central|87|010223|3|
+~C|P01MC010|m3|Mortero cem. gris II/B-M 32,5 M-15/CEM|40.69|050916|3|
+~C|P02CVW010|kg|Lubricante tubos PVC j.elástica|3.15|140319|3|
+~C|P02EPT010|ud|Trampillón Fundición dúctil B-125|6.55|140319|3|
+~C|P02EPT011|ud|Cerco/Tapa Fundición dúctil abatible GE 500-7 D-400|89|061123|3|
+~T|P02EPT011|Descripción: Tapa y marco de pozo abatible, con marco octogonal, con cierre abatible "Click", tapa extraible a 90º, con bloqueo de seguridad y cierre tipo "Ballesta". Material: Fundición Dúctil EN-GJS-500-7. Norma: EN 124-2.Clase: D 400. Se suministra con junta de polietileno. Marca Fábregas|
+~C|P03004|m3|Hormigón estructural en masa HM-20/sp/20, i/fibra pp, de planta|68.36|130223|3|
+~C|P03AM070|kg|Acero B500s armaduras cimentación|1.15|131118|3|
+~C|P03PA01|ud|Base pozo HA DN1200 H110, 2 taladros para tub PVC <=DN630|266.4|030322|3|
+~C|P03PA02|ud|Cono asimetrico reducción HA DN1200/600/900|94|030322|3|
+~C|P08XW020|ud|Junta dilatac.10 cm/16 m2 pavim.|0.27|300115|3|
+~C|P26PML0001|ud|Brida ac. DN100 i.tornillo|14.14|240114|3|
+~C|P26PML0001.01|ud|Brida ac. DN40 i.tornillo|14.14|061123|3|
+~C|P26PML0050|ud|Brida ac. DN50 i.tornillos|9.28|271023|3|
+~C|P26PML0065|ud|Brida ac. DN65 i.tornillos|10.85|271023|3|
+~C|P26PML0080|ud|Brida ac. DN80 i.tornillos|12.85|271023|3|
+~C|P26PML0125|ud|Brida ac. DN100 i.tornillo|19.88|271023|3|
+~C|P26PMLB003|ud|Brida ac. DN150 i.tornillos|23.17|240114|3|
+~C|P26PMLB200|ud|Brida ac. DN200 i.tornillos|33.17|020317|3|
+~C|P26PMP0001|ud|Portabrida cuello largo diám. 50 PE|4.29|061123|3|
+~C|P26PMP0002|ud|Portabrida cuello largo diám. 110 PE|6.7|240114|3|
+~C|P26PMP0003|ud|Portabrida cuello largo diám. 160 PE|13.42|240114|3|
+~C|P26PMP0063|ud|Portabrida cuello largo diám. 63 PE|4.07|271023|3|
+~C|P26PMP0075|ud|Portabrida cuello largo diám. 75 PE|4.58|271023|3|
+~C|P26PMP0090|ud|Portabrida cuello largo diám. 90 PE|5.85|271023|3|
+~C|P26PMP0140|ud|Portabrida cuello largo diám. 140 PE|10.78|271023|3|
+~C|P26PMP0200|ud|Portabrida cuello largo diám. 200 PE|23.42|020317|3|
+~C|P26PMP020A0|ud|Brida ench. PN16 DN90 Multijoint o equiv.|95.8|271023|3|
+~C|P26PMP020A1|ud|Brida ench. PN16 DN160 Multijoint o equiv.|105.48|061123|3|
+~C|P26PMP020A11|ud|Brida ench. PN16 DN50 Multijoint o equiv.|74.66|271023|3|
+~C|P26PMP020A12|ud|Brida ench. PN16 DN65 Multijoint o equiv.|80.89|271023|3|
+~C|P26PMP020A2|ud|Brida ench. PN16 DN160 Multijoint o equiv.|166.09|130223|3|
+~C|P26PMP020BA|ud|Brida ench. PN16 DN200 Multijoint o equiv.|266.99|130223|3|
+~C|P26PMP0250|ud|Brida ench. PN16 DN250 Multijoint o equiv.|615|261118|3|
+~C|P26PMR390N|ud|Reducc. embrid. FD 150/100 mm|39.06|140319|3|
+~C|P26PMR410N|ud|Reducc. embrid. FD 200/150 mm|66.76|140319|3|
+~C|P26RMT001|ud|Conjunto maniobra telescópico|31.65|140319|3|
+~C|P26TPA881N_|m.|Tub.polietil. a.d. PE100 PN10 DN=110mm. PN16|6.05|240114|3|
+~C|P26TPA911N|m.|Tub.polietil. a.d. PE100 PN16 DN=160mm.|15.68|131118|3|
+~C|P26TPA921N|m.|Tub.polietil. a.d. PE100 PN16 DN=200mm.|22.4|140319|3|
+~C|P26TUE036N|m.|Tub.fund.dúctil j.elást i/junta DN=200mm.|38.24|140319|3|
+~C|P26VC024|ud|Vál.compue.c/elást.brida D=100mm i/juntas y tornillería|60.86|130223|3|
+~C|P26VC026|ud|Vál.compue.c/elást.brida D=150mm i/juntas y tornillería|103.29|130223|3|
+~C|P26VC027|ud|Vál.compue.c/elást.brida D=200mm i/juntas y tornillería|176.23|130223|3|
+~C|P26VM100|ud|Válvula mariposa c/el s.D=100mm i/juntas y tornillería|453.56|061123|3|
+~C|P26VM125|ud|Válvula de mariposa c/el s.D=125mm i/juntas y tornillería|1206|271023|3|
+~C|P26VM150|ud|Vávula mariposa c/el s.D=150mm i/juntas y tornillería|1230.54|061123|3|
+~C|P26VM200|ud|Válvula mariposa c/el s.D=200mm i/juntas y tornillería|2030.54|061123|3|
+~C|P26VM50|ud|Válvula de mariposa c/el s.D=50mm i/juntas y tornillería|733|271023|3|
+~C|P26VM65|ud|Válvula de mariposa c/el s.D=65mm i/juntas y tornillería|751|271023|3|
+~C|P26VM80|ud|Válvula mariposa c/el s.D=80mm i/juntas y tornillería|533|061123|3|
+~C|P26Z010|m|malla señalización tubería detectable|0.2|300115|3|
+~C|P26Z050N|ud|PP elementos de unión y codos tub. PE 110|5.19|050916|3|
+~C|P26Z060N|ud|PP elementos de unión y codos tub. PE 160|10.12|140319|3|
+~C|PAVVARIOS|m2|Reposición pav. dif. tipologías|12.45|201117|3|
+~C|U01AF210|m2|DEM.Y LEVANTADO PAV. CUALQ TIPO I/ BASE HORM/ GRANULAR e<40cm|14.99|210207|0|
+~D|U01AF210|O01OA020\1\0.2\O01OA070\1\0.2\M05EN030\1\0.1\M06MR230\1\0.1\M05RN020\1\0.04\M07CB020\1\0.03\M09F010\1\0.035\%CI%\1\0.06\|
+~T|U01AF210|m². de demolición y levantado de pavimento de cualquier tipo, con medios mecánicos, incluso base de hormigón y/o zahorra, de espesor medio <40 cm, corte previo del pavimento, carga y transporte del material resultante a vertedero autorizado de RCDs, canon no incluido, con p.p. de medios manuales y demolición de bordillos existentes. Medida la superficie demolida.|
+~C|U01EZ021N|m3|EXCAV. ZANJA TIERRA C. MEDIA Y C/AGOTAM.AGUA (carga s/ dúmper)|19.63|010911|0|
+~D|U01EZ021N|I03005\1\1\I03016\1\0.03\%CI%\1\0.06\|
+~O|U01EZ021N|000\0\001\0\002\0\003\0\004\0\005\0\Z0000\0\Z0100\0\Z0300\0\Z0500\0\Z0600\0\Z0700\0\Z1200\0\Z1900\0\|
+~T|U01EZ021N|Excavación en zanja en terrenos de consistencia media y a cualquier profundidad, por medios mecánicos, incluso con agotamiento de agua, incluso carga de los productos de la excavación sobre vehículo de capacidad de carga inferior a 14 t a pie de obra  y transporte a punto de acopio a distancia <5km para posterior transporte a planta RCDs. Medido el volumen en perfil natural en zanjas.|
+~C|U01RZ040N|m3|RELLENO ZANJAS C/SUELO CANTERA (albero, zahorra, todo uno)|19.45|100415|0|
+~D|U01RZ040N|O01OA020\1\0.15\O01OA070\1\0.25\P01AF038N\1\1\M08CA110\1\0.02\M05RN010\1\0.02\M08RL010\1\0.1\%CI%\1\0.06\|
+~T|U01RZ040N|m3. de relleno para zanjas y trasdos de arquetas y pozos con suelo seleccionado procedente de cantera (zahorras, albero, todo uno, etc) , extendido, humectación y compactación con rodillo vibrante manual tándem de 800 Kg en capas de 20 cm. de espesor, con un grado de compactación del 98% del proctor modificado, considerando el suelo seleccionado procedente de cantera a pie de tajo. Medido el volumen en perfil natural compactado.|
+~C|U01ZR020K|m3|TRANSPORTE MATERIAL CARRETERA >20 Km|5.71|100415|0|
+~D|U01ZR020K|M07CB040\1\0.2\%CI%\1\0.06\|
+~T|U01ZR020K|Transporte de material clasificado a planta RCDs situada a distancia superior a 20 km mediante vehículo basculante 6x6 26 t, medido sobre perfil de excavación, incluso p.p. de espera en la carga y descarga. Medido el volumen en perfil natural.|
+~C|U03YD076N|m2|Reposición de pavimentos distintas tipologías|20.37|201117|0|
+~D|U03YD076N|MO0100300\1\0.15\O01009\1\0.15\PAVVARIOS\1\1\%CI%\1\0.06\|
+~O|U03YD076N|000\0\001\0\002\0\003\0\004\0\005\0\Z0000\0\Z0100\0\Z0300\0\Z0500\0\Z0600\0\Z0700\0\Z1200\0\Z1900\0\|
+~T|U03YD076N|m2. de reposición de pavimentos de distintas tipologías, asfalto, adoquín de granito nuevo y/o recuperado, adoquín de hormigón, pavimento de hormigón fratasado, hormigón impreso, baldosas idénticas a las existentes, bordillos afectados o cualquier otra afectada. Incluso ayudas de otros oficios y medios auxiliares. Medida la superficie totalmente ejecutada.|
+~C|U04VCH026M|m2|Pav. cont. horm. magr. HM-20.e=20 cm.|26.82|010911|0|
+~D|U04VCH026M|MO0100300\1\0.25\O01009\1\0.25\P03004\1\0.2\M02019\1\0.025\P01004\1\0\P08XW020\1\1\%CI%\1\0.06\|
+~O|U04VCH026M|000\0\001\0\002\0\003\0\004\0\005\0\Z0000\0\Z0100\0\Z0300\0\Z0500\0\Z0600\0\Z0700\0\Z1200\0\Z1900\0\|
+~T|U04VCH026M|Base de hormigón HM-20 de 20 cm. de espesor para pavimentos, armado con fibras de vidrio, sobre terreno compactado, i/preparación de la base, extendido, regleado, vibrado, fratasado, curado, y p.p. de juntas. Medida la superficie ejecutada.|
+~C|U06TPS680M|m|Sum. y coloc. cond. PE100 PN16 DN=50mm.|11.04|300115|0|
+~D|U06TPS680M|O01OB170\1\0.15\O01OB180\1\0.1\MAT.06TPS680M.01\1\1\MAT.06TPS680M.02\1\0.08\P26Z010\1\1\%CI%\1\0.06\|
+~T|U06TPS680M|Suministro y colocación de tubería de polietileno alta densidad PE100, de 50 mm. de diámetro nominal y una presión nominal de 16 bar, colocada en zanja sobre cama de arena de 15 cm, relleno lateral y superior hasta 10 cm. por encima de la generatríz con la misma arena, i/p.p. de codos y elementos de unión, medios auxiliares,descarga, desplazamiento y retranqueos necesarios de la tubería desde la zona de acopio a su colocación en zanja, sin incluir excavación y posterior relleno de la zanja, colocada según normas de aplicación. Medida la longitud ejecutada y comprobada.|
+~C|U06TPS681M|m|Sum. y coloc. cond. PE100 PN16 DN=63mm.|11.08|300115|0|
+~D|U06TPS681M|O01OB170\1\0.15\O01OB180\1\0.1\P26Z010\1\1\MTO01OB170.1\1\1\MTO01OB170.2\1\0.08\|
+~T|U06TPS681M|Suministro y colocación de tubería de polietileno alta densidad PE100, de 63 mm. de diámetro nominal y una presión nominal de 16 bar, colocada en zanja sobre cama de arena de 15 cm, relleno lateral y superior hasta 10 cm. por encima de la generatríz con la misma arena, i/p.p. de codos y elementos de unión, medios auxiliares,descarga, desplazamiento y retranqueos necesarios de la tubería desde la zona de acopio a su colocación en zanja, sin incluir excavación y posterior relleno de la zanja, colocada según normas de aplicación. Medida la longitud ejecutada y comprobada.|
+~C|U06TPS685M|m|Sum. y coloc. cond. PE100 PN16 DN=90mm.|19.55|300115|0|
+~D|U06TPS685M|O01OB170\1\0.15\O01OB180\1\0.1\MAT.U6TPS685M.1\1\1\MAT.U6TPS685M.2\1\0.08\P26Z010\1\1\|
+~T|U06TPS685M|Suministro y colocación de tubería de polietileno alta densidad PE100, de 90 mm. de diámetro nominal y una presión nominal de 16 bar, colocada en zanja sobre cama de arena de 15 cm, relleno lateral y superior hasta 10 cm. por encima de la generatríz con la misma arena, i/p.p. de codos y elementos de unión, medios auxiliares,descarga, desplazamiento y retranqueos necesarios de la tubería desde la zona de acopio a su colocación en zanja, sin incluir excavación y posterior relleno de la zanja, colocada según normas de aplicación. Medida la longitud ejecutada y comprobada.|
+~C|U06TPS690M|m.|Sum. y coloc. cond. PE100 PN16 DN=110mm.|13.12|240114|0|
+~D|U06TPS690M|O01OB170\1\0.15\O01OB180\1\0.1\P26TPA881N_\1\1\P26Z050N\1\0.08\P26Z010\1\1\%CI%\1\0.06\|
+~T|U06TPS690M|Suministro y colocación de tubería de polietileno alta densidad PE100, de 110 mm. de diámetro nominal y una presión nominal de 16 bar, colocada en zanja sobre cama de arena de 15 cm, relleno lateral y superior hasta 10 cm. por encima de la generatríz con la misma arena, i/p.p. de codos y elementos de unión, medios auxiliares,descarga, desplazamiento y retranqueos necesarios de la tubería desde la zona de acopio a su colocación en zanja, sin incluir excavación y posterior relleno de la zanja, colocada según normas de aplicación. Medida la longitud ejecutada y comprobada.|
+~C|U06TPS705M|m.|Sum. y coloc. cond. PE100 PN16 DN=160mm.|24.6|300115|0|
+~D|U06TPS705M|O01OB170\1\0.15\O01OB180\1\0.1\P26TPA911N\1\1\P26Z010\1\1\P26Z060N\1\0.16\%CI%\1\0.06\|
+~T|U06TPS705M|Suministro y colocación de tubería de polietileno alta densidad PE100, de 160 mm. de diámetro nominal y una presión nominal de 16 bar, colocada en zanja sobre cama de arena de 15 cm, relleno lateral y superior hasta 10 cm. por encima de la generatríz con la misma arena, i/p.p. elementos de unión (manguitos) en la unión entre barras, medios auxiliares,descarga, desplazamiento y retranqueos necesarios de la tubería desde la zona de acopio a su colocación en zanja, sin incluir excavación y posterior relleno de la zanja, colocada según normas de aplicación. Medida la longitud ejecutada y comprobada.|
+~C|U06TPS715M|m.|Sum. y coloc. cond. PE100 PN16 DN=200mm.|35.33|300115|0|
+~D|U06TPS715M|O01OB170\1\0.2\O01OB180\1\0.2\P26TPA921N\1\1\P26Z010\1\1\P26Z060N\1\0.16\%CI%\1\0.06\|
+~T|U06TPS715M|Suministro y colocación de tubería de polietileno alta densidad PE100, de 200 mm. de diámetro nominal y una presión nominal de 16 bar, colocada en zanja sobre cama de arena de 15 cm, relleno lateral y superior hasta 10 cm. por encima de la generatríz con la misma arena, i/p.p. de codos, tes y elementos de unión, medios auxiliares, instalación de malla de señalización con cable de detección, descarga, desplazamiento y retranqueos necesarios de la tubería desde la zona de acopio a su colocación en zanja, sin incluir excavación y posterior relleno de la zanja, colocada s/NTE-IFA-13.|
+~C|U06TUS040M|m.|SUM. Y COLOC. CONDUC. FD. DN=200|48.12|300115|0|
+~D|U06TUS040M|MO0100300\1\0.1\O01OA070\1\0.1\O01OB170\1\0.05\M05EN020\1\0.05\P26TUE036N\1\1\P02CVW010\1\0.005\P26Z010\1\1\%CI%\1\0.06\|
+~T|U06TUS040M|Suministro y colocación de tubería de fundición dúctil de 200 mm. de diámetro interior, clase K=9 (UNE-EN 545:2007) o Gama Superior (UNE-EN 545:2011), colocada en zanja sobre cama de arena, relleno lateral y superior por encima de la generatríz con la misma arena, i/p.p. de junta estándar colocada, medios auxiliares e instalación de malla de señalización con cable de detección, descarga, desplazamiento y retranqueos necesarios de la tubería desde la zona de acopio a su colocación en zanja, sin incluir excavación, ni arena, ni posterior relleno de la zanja, colocada s/NTE-IFA-11.|
+~C|U06VAVS125|ud|Válvula compuerta, ø 50 mm, 1,6 MPa, instalada|76.57|021220|0|
+~D|U06VAVS125|O01OB170\1\0.25\O01OB180\1\0.25\MAT.U06VAVS125\1\1\%CI%\1\0.06\|
+~T|U06VAVS125|Válvula de compuerta de diámetro 50 mm BB, presión de trabajo hasta 1,6 MPa, con lenteja de asiento elástico, cuerpo, tapa y compuerta de fundición dúctil GGG-50, eje de acero inoxidable AISI 420 comprimido en frío, revestimiento de pintura epoxi con espesor mínimo de 150 micras, compuerta guiada vulcanizada con caucho EPDM y con tuerca fija, con juntas tóricas lubricadas, embridada, cuadradillo, prolongador y trampillón de FD, así como tornillería bicromatada incluidos, instalada. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VAVS126|ud|Válvula compuerta, ø 80 mm, 1,6 MPa, instalada|76.57|021220|0|
+~D|U06VAVS126|O01OB170\1\0.25\O01OB180\1\0.25\MAT.U06VAVS126\1\1\%CI%\1\0.06\|
+~T|U06VAVS126|Válvula de compuerta de diámetro 80 mm BB, presión de trabajo hasta 1,6 MPa, con lenteja de asiento elástico, cuerpo, tapa y compuerta de fundición dúctil GGG-50, eje de acero inoxidable AISI 420 comprimido en frío, revestimiento de pintura epoxi con espesor mínimo de 150 micras, compuerta guiada vulcanizada con caucho EPDM y con tuerca fija, con juntas tóricas lubricadas, embridada, cuadradillo, prolongador y trampillón de FD, así como tornillería bicromatada incluidos, instalada. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VAVS127|ud|Válvula compuerta, ø 100 mm, 1,6 MPa, instalada|76.57|021220|0|
+~D|U06VAVS127|O01OB170\1\0.25\O01OB180\1\0.25\P26VC024\1\1\%CI%\1\0.06\|
+~T|U06VAVS127|Válvula de compuerta de diámetro 100 mm, presión de trabajo hasta 1,6 MPa, con lenteja de asiento elástico, cuerpo, tapa y compuerta de fundición dúctil GGG-50, eje de acero inoxidable AISI 420 comprimido en frío, revestimiento de pintura epoxi con espesor mínimo de 150 micras, compuerta guiada vulcanizada con caucho EPDM y con tuerca fija, con juntas tóricas lubricadas, embridada, cuadradillo, prolongador y trampillón de FD, así como tornillería bicromatada incluidos, instalada. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VAVS128|ud|Válvula compuerta, ø 125 mm, 1,6 MPa, instalada|97.77|021220|0|
+~D|U06VAVS128|O01OB170\1\0.25\O01OB180\1\0.25\MTU06VAVS128\1\1\%CI%\1\0.06\|
+~T|U06VAVS128|Válvula de compuerta de diámetro 125 mm, presión de trabajo hasta 1,6 MPa, con lenteja de asiento elástico, cuerpo, tapa y compuerta de fundición dúctil GGG-50, eje de acero inoxidable AISI 420 comprimido en frío, revestimiento de pintura epoxi con espesor mínimo de 150 micras, compuerta guiada vulcanizada con caucho EPDM y con tuerca fija, con juntas tóricas lubricadas, embridada, cuadradillo, prolongador y trampillón de FD, así como tornillería bicromatada incluidos, instalada. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VAVS129|ud|Válvula compuerta, ø 150 mm, 1,6 MPa, instalada|121.55|021220|0|
+~D|U06VAVS129|O01OB170\1\0.25\O01OB180\1\0.25\P26VC026\1\1\%CI%\1\0.06\|
+~T|U06VAVS129|Válvula de compuerta de diámetro 150 mm, presión de trabajo hasta 1,6 MPa, con lenteja de asiento elástico, cuerpo, tapa y compuerta de fundición dúctil GGG-50, eje de acero inoxidable AISI 420 comprimido en frío, revestimiento de pintura epoxi con espesor mínimo de 150 micras, compuerta guiada vulcanizada con caucho EPDM y con tuerca fija, con juntas tóricas lubricadas, embridada, cuadradillo, prolongador y trampillón de FD, así como tornillería bicromatada incluidos, instalada. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VAVS130|ud|Válvula compuerta, ø 200 mm, 1,6 MPa, instalada|220.28|210207|0|
+~D|U06VAVS130|O01OB170\1\0.25\O01OB180\1\0.25\M05RN020\1\1\P26VC027\1\1\%CI%\1\0.06\|
+~T|U06VAVS130|Suministro y colocación de válvula de compuerta de fundición PN 16 de 200 mm BB. de diámetro interior, cierre elástico, colocada en tubería de abastecimiento de agua de cualquier material, nueva y/o existente, incluso carrete de desmontaje, juntas, tornillería y accesorios, sin incluir dado de anclaje, completamente instalada.|
+~C|U06VPL001.1|ud|Sum. y coloc. portabrida cuello largo Diám. 50 PE|33.23|050203|0|
+~D|U06VPL001.1|O01OB170\1\0.2\O01OB180\1\0.4\M11PE010\1\0.1\P26PMP0001\1\1\P26PML0001.01\1\1\|
+~T|U06VPL001.1|Suministro y colocación de portabrida de cuello largo PE100 PN16 Diámetro 50, con brida loca de acero DN40, colocada en tubería de abastecimiento de agua de PE nueva y/o existente,i/soldadura a manguito, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPL002|ud|Sum. y coloc. portabrida cuello largo Diám. 110 PE|37.78|050203|0|
+~D|U06VPL002|O01OB170\1\0.2\O01OB180\1\0.4\P26PMP0002\1\1\M11PE010\1\0.1\P26PML0001\1\1\%CI%\1\0.06\|
+~T|U06VPL002|Suministro y colocación de portabrida de cuello largo PE100 PN16 Diámetro 110, con brida loca de acero DN100, colocada en tubería de abastecimiento de agua de PE nueva y/o existente,i/soldadura a manguito, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPL003|ud|Sum. y coloc. portabrida cuello largo Diám. 160 PE|54.47|050203|0|
+~D|U06VPL003|O01OB170\1\0.2\O01OB180\1\0.4\M11PE010\1\0.1\P26PMP0003\1\1\P26PMLB003\1\1\%CI%\1\0.06\|
+~T|U06VPL003|Suministro y colocación de portabrida de cuello largo PE100 PN16 Diámetro 160, con brida loca de acero DN175, colocada en tubería de abastecimiento de agua de PE nueva y/o existente,i/soldadura a manguito, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPL050|ud|Sum. y coloc. portabrida cuello largo Diám. 63 PE|29.04|050203|0|
+~D|U06VPL050|O01OB170\1\0.2\O01OB180\1\0.4\M11PE010\1\0.1\%CI%\1\0.06\P26PMP0063\1\1\P26PML0050\1\1\|
+~T|U06VPL050|Suministro y colocación de portabrida de cuello largo PE100 PN16 Diámetro 63, con brida loca de acero DN50, colocada en tubería de abastecimiento de agua de PE nueva y/o existente,i/soldadura a manguito, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPL065|ud|Sum. y coloc. portabrida cuello largo Diám. 75 PE|31.12|050203|0|
+~D|U06VPL065|O01OB170\1\0.2\O01OB180\1\0.4\M11PE010\1\0.1\%CI%\1\0.06\P26PMP0075\1\1\P26PML0065\1\1\|
+~T|U06VPL065|Suministro y colocación de portabrida de cuello largo PE100 PN16 Diámetro 75, con brida loca de acero DN65, colocada en tubería de abastecimiento de agua de PE nueva y/o existente,i/soldadura a manguito, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPL080|ud|Sum. y coloc. portabrida cuello largo Diám. 90 PE|34.39|050203|0|
+~D|U06VPL080|O01OB170\1\0.2\O01OB180\1\0.4\M11PE010\1\0.1\%CI%\1\0.06\P26PMP0090\1\1\P26PML0080\1\1\|
+~T|U06VPL080|Suministro y colocación de portabrida de cuello largo PE100 PN16 Diámetro 90, con brida loca de acero DN80, colocada en tubería de abastecimiento de agua de PE nueva y/o existente,i/soldadura a manguito, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPL140|ud|Sum. y coloc. portabrida cuello largo Diám. 140 PE|46.35|050203|0|
+~D|U06VPL140|O01OB170\1\0.2\O01OB180\1\0.4\M11PE010\1\0.1\%CI%\1\0.06\P26PMP0140\1\1\P26PML0125\1\1\|
+~T|U06VPL140|Suministro y colocación de portabrida de cuello largo PE100 PN16 Diámetro 140, con brida loca de acero DN125, colocada en tubería de abastecimiento de agua de PE nueva y/o existente,i/soldadura a manguito, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPL200|ud|Sum. y coloc. portabrida cuello largo Diám. 200 PE|75.67|050203|0|
+~D|U06VPL200|O01OB170\1\0.2\O01OB180\1\0.4\M11PE010\1\0.1\P26PMP0200\1\1\P26PMLB200\1\1\%CI%\1\0.06\|
+~T|U06VPL200|Suministro y colocación de portabrida de cuello largo PE100 PN16 Diámetro 200, con brida loca de acero DN200, colocada en tubería de abastecimiento de agua de PE nueva y/o existente,i/soldadura a manguito, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPS0110|ud|Sum. y coloc. brida aut. antitracc. DN100|123.87|021220|0|
+~D|U06VPS0110|O01OB170\1\0.25\O01OB180\1\0.25\P26PMP020A1\1\1\%CI%\1\0.06\|
+~T|U06VPS0110|Suministro y colocación de brida de enchufe autoblocante antitracción Multijoint o equivalente en prestaciones de fundición PN16  DN100, colocada en tubería de abastecimiento de agua de OD 110 aprox. existente,i/juntas y tornillería, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPS0150|ud|Sum. y coloc. brida aut. antitracc. DN150|188.12|021220|0|
+~D|U06VPS0150|O01OB170\1\0.25\O01OB180\1\0.25\P26PMP020A2\1\1\%CI%\1\0.06\|
+~T|U06VPS0150|Suministro y colocación de brida de enchufe autoblocante antitracción Multijoint o equivalente en prestaciones de fundición PN16  DN160 (154-192), colocada en tubería de abastecimiento de agua OD 160 aprox. existente,i/juntas y tornillería, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPS0160|ud|Sum. y coloc. brida aut. antitracc. DN160|188.12|021220|0|
+~D|U06VPS0160|O01OB170\1\0.25\O01OB180\1\0.25\P26PMP020A2\1\1\%CI%\1\0.06\|
+~T|U06VPS0160|Suministro y colocación de brida de enchufe autoblocante antitracción Multijoint o equivalente en prestaciones de fundición PN16  DN160 (154-192), colocada en tubería de abastecimiento de agua OD 160 aprox. existente,i/juntas y tornillería, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPS0200|ud|Sum. y coloc. brida aut. antitracc. DN200|295.07|021220|0|
+~D|U06VPS0200|O01OB170\1\0.25\O01OB180\1\0.25\P26PMP020BA\1\1\%CI%\1\0.06\|
+~T|U06VPS0200|Suministro y colocación de brida de enchufe autoblocante antitracción Multijoint o equivalente en prestaciones de fundición PN16  DN200, colocada en tubería de abastecimiento de agua de OD 200 aprox. existente,i/juntas y tornillería, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPS0250|ud|Sum. y coloc. brida aut. antitracc. DN250|700.16|261118|0|
+~D|U06VPS0250|O01OB170\1\1\O01OB180\1\1\P26PMP0250\1\1\%CI%\1\0.06\|
+~T|U06VPS0250|Suministro y colocación de brida de enchufe autoblocante antitracción Multijoint o equivalente en prestaciones de fundición PN16  DN200, colocada en tubería de abastecimiento de agua de OD 250 aprox. existente,i/juntas y tornillería, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPS050|ud|Sum. y coloc. brida aut. antitracc. DN50|91.2|021220|0|
+~D|U06VPS050|O01OB170\1\0.25\O01OB180\1\0.25\P26PMP020A11\1\1\%CI%\1\0.06\|
+~T|U06VPS050|Suministro y colocación de brida de enchufe autoblocante antitracción Multijoint o equivalente en prestaciones de fundición PN16 DN50 , colocada en tubería de abastecimiento de agua de OD 50/60/63 aprox. existente,i/juntas y tornillería, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPS065|ud|Sum. y coloc. brida aut. antitracc. DN65|97.81|021220|0|
+~D|U06VPS065|P26PMP020A12\1\1\O01OB170\1\0.25\O01OB180\1\0.25\%CI%\1\0.06\|
+~T|U06VPS065|Suministro y colocación de brida de enchufe autoblocante antitracción Multijoint o equivalente en prestaciones de fundición PN16  DN65, colocada en tubería de abastecimiento de agua de OD 63/75 aprox. . existente,i/juntas y tornillería, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VPS080|ud|Sum. y coloc. brida aut. antitracc. DN80|107.86|021220|0|
+~D|U06VPS080|O01OB170\1\0.25\O01OB180\1\0.25\%CI%\1\0.06\P26PMP020A0\1\1\|
+~T|U06VPS080|Suministro y colocación de brida de enchufe autoblocante antitracción Multijoint o equivalente en prestaciones de fundición PN16  DN80, colocada en tubería de abastecimiento de agua de OD 90 aprox. existente,i/juntas y tornillería, sin incluir dado de anclaje. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U06VRS010N|ud|Sum y colocación reducción PE electrosoldable 65/50|28.64|021220|0|
+~D|U06VRS010N|O01OB170\1\0.3\O01OB180\1\0.3\MAT.U6VRS010N\1\1\%CI%\1\0.06\|
+~T|U06VRS010N|Suministro y colocación de pieza de reducción de polietileno electrosaldable de 63 mm. y 50 mm. de diámetro PE100 RC SDR11 PFA/PN16, colocada en tubería de abastecimiento de agua de material plástico, nueva y/o existente, i/juntas, sin incluir dado de anclaje, completamente instalado.|
+~C|U06VRS011N|ud|Sum y colocación reducción PE electrosoldable 90/50|37.52|021220|0|
+~D|U06VRS011N|O01OB170\1\0.3\O01OB180\1\0.3\MAT.U6VRS011N\1\1\%CI%\1\0.06\|
+~T|U06VRS011N|Suministro y colocación de pieza de reducción de polietileno electrosaldable de 90 mm. y 50 mm. de diámetro PE100 RC SDR11 PFA/PN16, colocada en tubería de abastecimiento de agua de material plástico, nueva y/o existente, i/juntas, sin incluir dado de anclaje, completamente instalado.|
+~C|U06VRS060N|ud|SUM Y COLOCACIÓN REDUCCIÓN DOBLE BRIDA 150/100|55.88|140319|0|
+~D|U06VRS060N|O01OB170\1\0.3\O01OB180\1\0.3\P26PMR390N\1\1\%CI%\1\0.06\|
+~T|U06VRS060N|Suministro y colocación de pieza de reducción de fundición con dos bridas de 150 mm. y 100 mm. de diámetro, colocada en tubería de abastecimiento de agua de cualquier material, nueva y/o existente, i/juntas, sin incluir dado de anclaje, completamente instalado.|
+~C|U06VRS090N|ud|SUM Y COLOCACIÓN REDUCCIÓN DOBLE BRIDA 200/150|90.07|140319|0|
+~D|U06VRS090N|O01OB170\1\0.4\O01OB180\1\0.4\P26PMR410N\1\1\%CI%\1\0.06\|
+~T|U06VRS090N|Suministro y colocación de pieza de reducción de fundición con dos bridas de 200 mm. y 150 mm. de diámetro, colocada en tubería de abastecimiento de agua de cualquier material, nueva y/o existente, i/juntas, sin incluir dado de anclaje, completamente instalado.|
+~C|U06VTT0001|ud|SUM. Y COLOC. CONJ. MANIOBRA C/TAPA|64.63|140319|0|
+~D|U06VTT0001|O01OB170\1\0.5\O01OB180\1\0.5\P26RMT001\1\1\P02EPT010\1\1\%CI%\1\0.06\|
+~T|U06VTT0001|Suministro y colocación de conjunto de maniobra fijo para válvula enterrada, incluso trampillón en acera con tapa de fundición, i/juntas y tornillería.|
+~C|U07ZPF050C|ud|Sum. y coloc. arqueta prefabricada de hormigon 100 x 100 cm|639.17|050916|0|
+~D|U07ZPF050C|O01OA020\1\0.08\MO0100300\1\3.8\O01OA070\1\3.8\MU7ZPF050C.01\1\0.2\MU7ZPF050C.02\1\1\MU7ZPF050C.03\1\1\M05EC110\1\0.1\%CI%\1\0.06\|
+~T|U07ZPF050C|Arqueta fabricada en hormigón en masa, se sección cuadrada 100x100 cm exterior sobre solera de hormigón en masa HM-20/B/20/X0 de 20 cm de espesor, con tapa y marco de FD EN-GJS-500-7 y clase resistente B125 . Dispone de fondo. Posibilidad de ser fabricada en hormigón armado. Suplementos con diferentes alturas. Aprobada y ejecutada  según normas de ARE CIAR. Medida la unidad totalmente instalada y comprobada.|
+~C|U07ZPF060C|ud|SUM. Y COLOC. POZO PREF.REGISTRO D=120cm. h<=2,00m.|745.27|050916|0|
+~D|U07ZPF060C|O01OA020\1\0.08\MO0100300\1\3.8\O01OB010\1\0.3\O01OB020\1\0.3\O01OA070\1\3.8\P01HC003\1\0.7\P03PA01\1\1\P03PA02\1\1\P02EPT011\1\1\P01MC010\1\0.025\P03AM070\1\2\P01DC010\1\0.16\M13EF020\1\0.8\M13EF040\1\0.4\M05EC110\1\0.1\%CI%\1\0.06\|
+~T|U07ZPF060C|Ud. de suministro y colocación de pozo de registro, de 120 cm. de diámetro interior y de profundidad libre menor o igual a 2,00 m., formado por base y anillos prefabricados de hormigón armado, provistos de resaltos para su acoplamiento mediante juntas de goma, de 120 cm. de diámetro interior y 100 cm. de altura útil, con pates de polipropileno montados en fábrica, colocado sobre solera de hormigón HM-20 de 30 cm. de espesor; brocal prefabricado asimétrico en la coronación. Incluso compactación con pisón compactador manual tipo rana, sobreexcavación perimetral y p.p. de medios auxiliares. Medida la unidad totalmente instalada y comprobada.|
+~C|W01RCD001|m3|GESTIÓN RCDs TIERRAS|2.59|130223|0|
+~T|W01RCD001|Gestión RCDs tierras limpias, comprendiendo, canon, retirada y transporte por transportista autorizado (por la Consejería de Medio Ambiente de la Comunidad Autónoma correspondiente) de RCDs hasta destino final (bien centro de transferencia o planta de tratamiento). El precio incluye la carga sobre camión, transporte y canon en planta de RECDs autorizada. La capacidad total del camión será tal que no se supere el peso máximo autorizado del vehículo. El precio dado es teniendo en cuenta que dicha capacidad total del camión será exclusiva para un centro productor (obra). El transporte será a una distancia inferior a 25km. i/ trámites documentales. Medido el volumen teórico en perfil natural.|
+~C|W01RCD005|m3|GESTIÓN RCDs ESCOMBRO MIXTO|21.42|130223|0|
+~T|W01RCD005|Gestión RCDs mixtos limpios, comprendiendo, canon, retirada y transporte por transportista autorizado (por la Consejería de Medio Ambiente de la Comunidad Autónoma correspondiente) de RCDs hasta destino final (bien centro de transferencia o planta de tratamiento). El precio incluye la carga sobre camión, transporte y canon en planta de RECDs autorizada. La capacidad total del camión será tal que no se supere el peso máximo autorizado del vehículo. El precio dado es teniendo en cuenta que dicha capacidad total del camión será exclusiva para un centro productor (obra). El transporte será a una distancia inferior a 25km. i/ trámites documentales. Medido el volumen teórico en perfil natural.|
+~C|W01RCD010|ud|GESTIÓN RCDs s/ANEJO|185|130223|0|
+~T|W01RCD010|Costes de ejecución del Plan de Gestión de Residuos de la Construcción y Demolición según anejo a la Memoria del Proyecto de Construcción, conforme a lo establecido en el Real Decreto 105/2008 del 1 de Febrero.|
+~C|WV8SEG001|ud|ESTUDIO SEGURIDAD Y SALUD LOTE 1|1068.82|130223|0|
+~D|WV8SEG001|ZWSEG001\1\1068.82\|
+~T|WV8SEG001|Ejecución del Plan de Seguridad y Salud en el trabajo del lote 1, según anejo a la Memoria del proyecto, conforme a lo establecido en el R.D. 1.627/1.997 de 24 de Octubre.|
+~C|WV8SEG002|ud|ESTUDIO SEGURIDAD Y SALUD LOTE 2|1905|130223|0|
+~D|WV8SEG002|ZWSEG001\1\1905\|
+~T|WV8SEG002|Ejecución del Plan de Seguridad y Salud en el trabajo del lote 2, según anejo a la Memoria del proyecto, conforme a lo establecido en el R.D. 1.627/1.997 de 24 de Octubre.|
+~E|Z0000||Media Nacional|C\\\\\\\\\\|\\\|
+~E|Z0100||Media D.T. Galicia|C\\\\\\\\\\|\\\|
+~E|Z0300||Media D.T. Nordeste|C\\\\\\\\\\|\\\|
+~E|Z0500||Media D.T. Asturias, Cantabria, Castilla León|C\\\\\\\\\\|\\\|
+~E|Z0600||Media D.T. Centro|C\\\\\\\\\\|\\\|
+~E|Z0700||Media D.T. Levante e Islas Baleares|C\\\\\\\\\\|\\\|
+~E|Z1200||Media D.T. Canarias|C\\\\\\\\\\|\\\|
+~E|Z1900||Media D.T. Andalucia|C\\\\\\\\\\|\\\|
+~C|ZWSEG001|ud|Estudio de seguridad y salud s/anejo.|1|130223|3|
+~M|L1O101\EQH9001|1\1\1\1\|1||
+~M|L1O101\DTL10002|1\1\1\6\|1||
+~M|L1O101\DTL10003|1\1\1\7\|1||
+~M|L1O101\U06VPL001.1|1\1\1\13\|2||
+~M|L1O101\EME50|1\1\1\24\|2||
+~M|L1O201\EQH9005|1\2\1\5\|1||
+~M|L1O201\DTL10002|1\2\1\6\|1||
+~M|L1O201\DTL10003|1\2\1\7\|1||
+~M|L1O201\U06VPL003|1\2\1\14\|2||
+~M|L1O201\EME160|1\2\1\24\|2||
+~M|L1O301\EQH9003|1\3\1\3\|1||
+~M|L1O301\DTL10002|1\3\1\6\|1||
+~M|L1O301\DTL10003|1\3\1\7\|1||
+~M|L1O301\EME50|1\3\1\23\|2||
+~M|L1O302\U06VPS050|1\3\2\1\|2||
+~M|L1O302\EQH95350|1\3\2\17\|1||
+~M|L1O302\EQH3421|1\3\2\24\|1|\\1\\\\1\\\\\\|
+~M|L1O303\U06VPS065|1\3\3\2\|1||
+~M|L1O303\U06VPL080|1\3\3\11\|1||
+~M|L1O303\EQH95350|1\3\3\17\|1||
+~M|L1O303\EQH3421|1\3\3\24\|1|\\1\\\\1\\\\\\|
+~M|L1O303\EME90|1\3\3\29\|1||
+~M|L1O402\U06VPS050|1\4\1\1\|2||
+~M|L1O402\EQH95350|1\4\1\17\|1||
+~M|L1O402\EQH3421|1\4\1\24\|1|\\1\\\\1\\\\\\|
+~M|L1O501\EQH9003|1\5\1\3\|1||
+~M|L1O501\DTL10002|1\5\1\6\|1||
+~M|L1O501\DTL10003|1\5\1\7\|1||
+~M|L1O501\U06VPS080|1\5\1\8\|2||
+~M|L1O601\EQH9001|1\6\1\1\|1||
+~M|L1O601\DTL10002|1\6\1\6\|1||
+~M|L1O601\DTL10003|1\6\1\7\|1||
+~M|L1O601\U06VPL001.1|1\6\1\13\|2||
+~M|L1O601\EME50|1\6\1\23\|2||
+~M|L1O701\EQH9001|1\7\1\1\|1||
+~M|L1O701\DTL10002|1\7\1\6\|1||
+~M|L1O701\DTL10003|1\7\1\7\|1||
+~M|L1O701\U06VPL003|1\7\1\14\|2||
+~M|L1O701\EME160|1\7\1\24\|2||
+~M|L1O801\EQH9003|1\8\1\3\|1||
+~M|L1O801\DTL10002|1\8\1\6\|1||
+~M|L1O801\DTL10003|1\8\1\7\|1||
+~M|L1O801\U06VPS080|1\8\1\8\|2||
+~M|LIO901\U06VPS080|1\9\1\3\|2||
+~M|LIO901\EQH95383|1\9\1\19\|1||
+~M|LIO901\EQH3421|1\9\1\24\|1|\\1\\\\1\\\\\\|
+~M|L1O902\U06VPS050|1\9\2\1\|1||
+~M|L1O902\U06VPL001.1|1\9\2\9\|1||
+~M|L1O902\EQH95350|1\9\2\18\|1||
+~M|L1O902\EQH3421|1\9\2\25\|1|\\1\\\\1\\\\\\|
+~M|L1O902\EME63|1\9\2\29\|1||
+~M|L1O10\W01RCD010|1\10\3\|1||
+~M|L1O11\WV8SEG001|1\11\1\|1||
+~M|L2O1\U01AF210|2\1\1\|64|\CAU 01\\2\2\\\CAU 01 (Conexiones)\2\2\2\\\CAU 02\\2\2\\\CAU 02 (Conexiones)\2\2\2\\\CAU 03\\2\2\\\CAU 04\\2\2\\\CAU 05\\2\2\\\CAU 05 (Conexiones)\2\2\2\\\CAU 06\\2\2\\\CAU 06 (Conexiones)\2\2\2\\\CAU 07\\2\2\\\CAU 07 (Conexiones)\1\2\2\\1\\\\\\|
+~M|L2O1\U07ZPF050C|2\1\2\|1|\CAU 04\1\\\\1\\\\\\|
+~M|L2O1\U07ZPF060C|2\1\3\|6|\CAU 01\1\\\\\CAU 02\1\\\\\CAU 03\1\\\\\CAU 02\1\\\\\CAU 06\1\\\\\CAU 07\1\\\\1\\\\\\|
+~M|L2O1\U06VPL001.1|2\1\9\|8|\CAU 01\4\\\\\CAU 05\4\\\\1\\\\\\|
+~M|L2O1\U06VPL080|2\1\10\|2|\CAU 07\2\\\\1\\\\\\|
+~M|L2O1\U06VPL003|2\1\12\|8|\CAU 02\4\\\\\CAU 06\4\\\\1\\\\\\|
+~M|L2O1\U06VRS010N|2\1\14\|2|\CAU 01\2\\\\1\\\\\\|
+~M|L2O1\U06VRS011N|2\1\15\|2|\CAU 05\2\\\\1\\\\\\|
+~M|L2O1\U06VAVS125|2\1\18\|4|\CAU 01\2\\\\\CAU 05\2\\\\1\\\\\\|
+~M|L2O1\U06VAVS126|2\1\19\|1|\CAU 07\1\\\\1\\\\\\|
+~M|L2O1\U06VAVS129|2\1\22\|4|\CAU 02\2\\\\\CAU 06\2\\\\1\\\\\\|
+~M|L2O1\U06TPS680M|2\1\26\|20|\CAU 01\4\2.5\\\\CAU 05\4\2.5\\\1\\\\\\|
+~M|L2O1\U06TPS685M|2\1\27\|2.5|\CAU 07\1\2.5\\\1\\\\\\|
+~M|L2O1\U06TPS705M|2\1\29\|10|\CAU 02\2\2.5\\\\CAU 06\2\2.5\\\1\\\\\\|
+~M|L2O1\EME50|2\1\31\|8|\CAU 01\4\\\\\CAU 05\4\\\\1\\\\\\|
+~M|L2O1\EME90|2\1\33\|2|\CAU 07\2\\\\1\\\\\\|
+~M|L2O1\EME160|2\1\34\|8|\CAU 02\4\\\\\CAU 06\4\\\\1\\\\\\|
+~M|L2O1\U01EZ021N|2\1\35\|128|\CAU 01\\2\2\2\\CAU 01 (Conexiones)\2\2\2\2\\CAU 02\\2\2\2\\CAU 02 (Conexiones)\2\2\2\2\\CAU 03\\2\2\2\\CAU 04\\2\2\2\\CAU 05\\2\2\2\\CAU 05 (Conexiones)\2\2\2\2\\CAU 06\\2\2\2\\CAU 06 (Conexiones)\2\2\2\2\\CAU 07\\2\2\2\\CAU 07 (Conexiones)\1\2\2\2\1\\\\\\|
+~M|L2O1\U01RZ040N|2\1\37\|106|\Excav mecánica\128\\\\\A descontar pozos\\\\\\\-6\3.5\\\\\-1\1\\\1\\\\\\|
+~M|L2O1\U01ZR020K|2\1\38\|128||
+~M|L2O1\U04VCH026M|2\1\39\|64||
+~M|L2O2\U01AF210|2\2\1\|32|\ACT 01\\2\2\\\ACT 02\\2\2\\\ACT 03\\2\2\\\ACT 03 (Conexiones)\2\2\2\\\ACT 05\\2\2\\\ACT 05\\2\2\\\ACT 05 (Conexiones)\\2\2\\1\\\\\\|
+~M|L2O2\U07ZPF060C|2\2\2\|2|\ACT 03\1\\\\\ACT 05\1\\\\1\\\\\\|
+~M|L2O2\U07ZPF050C|2\2\3\|3|\ACT 01\1\\\\\ACT 02\1\\\\\ACT 04\1\\\\1\\\\\\|
+~M|L2O2\U06VPS050|2\2\4\|1|\ACT 05\1\\\\1\\\\\\|
+~M|L2O2\U06VPS065|2\2\5\|1|\ACT 03\1\\\\1\\\\\\|
+~M|L2O2\U06VPL001.1|2\2\11\|1|\ACT 05\1\\\\1\\\\\\|
+~M|L2O2\U06VPL080|2\2\14\|3|\ACT 03\3\\\\1\\\\\\|
+~M|L2O2\U06VAVS125|2\2\22\|1|\ACT 05\1\\\\1\\\\\\|
+~M|L2O2\U06VAVS126|2\2\23\|2|\ACT 03\2\\\\1\\\\\\|
+~M|L2O2\U06TPS681M|2\2\30\|2.5|\ACT 05\1\2.5\\\1\\\\\\|
+~M|L2O2\U06TPS685M|2\2\31\|5|\ACT 03\2\2.5\\\1\\\\\\|
+~M|L2O2\EME63|2\2\36\|1|\ACT 05\1\\\\1\\\\\\|
+~M|L2O2\EME90|2\2\37\|3|\ACT 03\3\\\\1\\\\\\|
+~M|L2O2\U01EZ021N|2\2\39\|60|\ACT 01\\2\2\\\ACT 02\\2\2\2\\ACT 03\\2\2\2\\ACT 03 (Conexiones)\\2\2\2\\ACT 05\\2\2\2\\ACT 05\\2\2\2\\ACT 05 (Conexiones)\2\2\2\2\1\\\\\\|
+~M|L2O2\U01RZ040N|2\2\41\|50|\Excav mecánica\60\\\\\A descontar pozos\\\\\\\-3\1\\\\\-2\3.5\\\1\\\\\\|
+~M|L2O2\U01ZR020K|2\2\42\|60||
+~M|L2O2\U04VCH026M|2\2\43\|32||
+~M|L2O2\U03YD076N|2\2\44\|32||
+~M|L2O3\W01RCD005|2\3\1\|14.34||
+~M|L2O3\W01RCD001|2\3\2\|173.66||
+~M|L2O3\W01RCD010|2\3\3\|1|\\1\\\\1\\\\\\|
+~M|L2O4\WV8SEG002|2\4\1\|1|\\1\\\\1\\\\\\|

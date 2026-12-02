@@ -1,0 +1,401 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%CI|%|Costes indirectos..(s/total)|3|140725|0|
+~C|05C111|ud|CONEXIÓN CON RED EXISTENTE|262.54|010325|0|
+~D|05C111|U01AA007\1\6.5\U01AA009\1\6.5\|
+~C|1#||TRABAJOS PREVIOS|148.26|010325|0|
+~D|1#|ADL015\1\2\D02AA700\1\26.35\|
+~C|2#||MOVIMIENTO DE TIERRAS|2878.39|010325|0|
+~D|2#|D02AA600\1\522.32\D02EP250\1\182.81\D02TK255\1\182.81\D02HF010\1\27.97\|
+~C|3#||SANEAMIENTO|2008.07|010325|0|
+~D|3#|D03DB108\1\3\D03DEB220\1\2\D03AG205\1\42.35\D36VL020\1\1\|
+~C|4#||PISTAS DE PADEL|64462.3|010325|0|
+~D|4#|D04QA100\1\80\D04EF061\1\4.94\D04IA153\1\20.03\D04PM105\1\400\D03AI212\1\20\BASE02\1\400\U38AO062\1\400\U38TC557\1\2\U38XA045\1\2\U38ED107\1\2\U38JD010\1\8\|
+~C|5#||ELECTRICIDAD-ILUMINACIÓN|9344.31|010325|0|
+~D|5#|D36YA020\1\5\D36YC010\1\164.23\D36YG120\1\15\D36YL010\1\164.23\D36YL050\1\120\EU090080\1\2\D36YG105\1\8\LUMINAR01\1\16\D27Z3BAJA505\1\1\|
+~C|6#||RIEGO|1068.88|010325|0|
+~D|6#|05C111\1\1\D36OG410\1\56.95\D03DB102\1\3\|
+~C|7#||URBANIZACION|5983.28|010325|0|
+~D|7#|D36CE005\1\211.56\D04PM155\1\122.32\D04PM500\1\122.32\|
+~C|8#||GESTION DE RESIUDOS|4534.7|010325|0|
+~D|8#|D01YA020\1\331\D01YJ010\1\331\D01ZA250\1\331\|
+~C|9#||SEGURIDAD Y SALUD|2116.55|200109|0|
+~D|9#|D41CA040\1\2\D41CA258\1\2\D41CA260\1\1\D41CC052\1\120\D41CC230\1\120\D41EA001\1\3\D41EA220\1\3\D41EA601\1\3\D41EE010\1\3\D41EG001\1\3\D41EG015\1\3\D41EC050\1\3\D41EB135\1\3\D41GG405\1\1\D41GA310\1\11\|
+~C|A01JF006|m³|MORTERO CEMENTO  M5|104.08|010325|3|
+~D|A01JF006|U01AA011\1\1.2\U04CA001\1\0.25\U04AA001\1\1.1\U04PY001\1\0.255\A03LA005\1\0.8\|
+~C|A02AA510|M3|HORMIGÓN H-200/40 elab. obra|134.37|010325|3|
+~D|A02AA510|U01AA011\1\1.191\U04CA001\1\0.365\U04AA101\1\0.66\U04AF150\1\1.32\U04PY001\1\0.16\A03LA005\1\0.5\|
+~C|A02BP510|m³|HORMIGÓN HNE-20/P/40 elab. obra|132.64|010325|3|
+~D|A02BP510|U01AA011\1\1.1\U04CA001\1\0.365\U04AA101\1\0.66\U04AF150\1\1.32\U04PY001\1\0.16\A03LA005\1\0.5\|
+~C|A02FA513|m³|HORMIGÓN HM-20/P/40/X0 CENTRAL|108.5|010325|3|
+~D|A02FA513|U04MA513\1\1\|
+~C|A02FA723|m³|HORMIGÓN HA-25/P/20/XC1-4 CENTRAL|118.5|010325|3|
+~D|A02FA723|U04MA723\1\1\|
+~C|A03CA005|h|CARGADORA S/NEUMÁTICOS C=1,30 m³|52.3|010325|3|
+~D|A03CA005|U02FA001\1\1\U%10\1\0.1\U02SW001\1\15\|
+~C|A03CD005|h|BULLDOZER DE 150 CV|81.98|010325|3|
+~D|A03CD005|U02FF020\1\1\U%10\1\0.1\U02SW001\1\31\|
+~C|A03FB010|h|CAMIÓN BASCULANTE 10 t|56.08|010325|3|
+~D|A03FB010|U02JA003\1\1\U%10\1\0.1\U02SW001\1\16\|
+~C|A03KB010|h|PLUMA GRÚA DE 30 m|8.73|010325|2|
+~D|A03KB010|U02OA010\1\1\U%10\1\0.1\U02SW005\1\16.2\U02OA025\1\1\|
+~C|A03LA005|h|HORMIGONERA ELÉCTRICA 250 L|1.78|010325|3|
+~D|A03LA005|U02LA201\1\1\U%10\1\0.1\U02SW005\1\3.5\|
+~C|A03PB030|h|FRATASADORA MECÁNICA|3.3|010325|3|
+~D|A03PB030|U02SA105\1\1\U%10\1\0.1\U02SW002\1\0.9\|
+~C|ADL015|Ud|TALADO DE ARBOL Y EXTRACCION DE TOCON|50.94|010325|0|
+~D|ADL015|U01FR005\1\0.92\U01FR011\1\0.92\MQ09SIE010\1\0.729\MQ01EXN020A\1\0.105\MQ102ROA010A\1\0.174\MQ04CAG010A\1\0.11\%CI\1\0.03\|
+~C|BASE02|m²|PAVIMENTO HORMIGON POROSO 8 CM|22.71|010325|0|
+~D|BASE02|U01AA007\1\0.1\U01AA011\1\0.1\A03KB010\1\0.1\U38AA552\1\1\U04QA005\1\1\%CI\1\0.03\|
+~C|D01YA020|m³|CARGA ESCOMBRO S/CAMIÓN A MÁQUINA|1.45|010325|0|
+~D|D01YA020|A03CA005\1\0.027\%CI\1\0.03\|
+~C|D01YJ010|m³|TRANSP. ESCOMBROS A VERTEDERO < 10 Km|6.07|010325|0|
+~D|D01YJ010|A03FB010\1\0.105\%CI\1\0.03\|
+~C|D01ZA250|m³|CANON VERTIDO / m³ ESCOMBRO = 6,00 €|6.18|010325|0|
+~D|D01ZA250|U02FW011\1\1\%CI\1\0.03\|
+~C|D02AA600|m²|RETIRADA CAPA VEGETAL A MÁQUINA|2.03|010325|0|
+~D|D02AA600|A03CD005\1\0.024\%CI\1\0.03\|
+~C|D02AA700|m²|LIMPIEZA, TALA ARBUSTOS Y RAÍCES|1.76|010325|0|
+~D|D02AA700|U01AA011\1\0.06\A03CA005\1\0.01\U02SA010\1\0.02\%CI\1\0.03\|
+~C|D02EP250|m³|EXCAV. MECÁNICA TERRENO DURO|3.2|010325|0|
+~D|D02EP250|U01AA010\1\0.064\U02FK012\1\0.045\%CI\1\0.03\|
+~C|D02HF010|m³|EXC. MINI-RETRO ZANJAS TERRENO FLOJO|16.57|010325|0|
+~D|D02HF010|U01AA011\1\0.232\U02FK205\1\0.417\%CI\1\0.03\|
+~C|D02TK255|m²|COMPACTADO PISÓN COMPACTADOR|4.21|010325|0|
+~D|D02TK255|U01AA011\1\0.15\U02FP006\1\0.15\U04AP001\1\0.2\U04PY001\1\0.2\%CI\1\0.03\|
+~C|D03AG205|m|TUBERÍA PVC TEJA SN-4 S/ARENA 110|25.7|010325|0|
+~D|D03AG205|U01FY105\1\0.15\U01FY110\1\0.15\U05AG105\1\1.05\U05AG025\1\0.5\U04AA001\1\0.1\%CI\1\0.03\|
+~C|D03AI212|m³|RELLENO GRAVA FILTRANTE CON CAMIÓN|36.02|010325|0|
+~D|D03AI212|U01AA011\1\0.1\U04AF201\1\1\U02JA002\1\0.07\%CI\1\0.03\|
+~C|D03DB102|ud|ARQUETA POLIPROPILENO 20x20 cm|41.36|010325|0|
+~D|D03DB102|U01AA007\1\1\A02BP510\1\0.01\U05DA021\1\1\U05DA031\1\1\U05DA035\1\1\%CI\1\0.03\|
+~C|D03DB108|ud|ARQUETA POLIPROPILENO 40x40 cm|99.31|010325|0|
+~D|D03DB108|U01AA007\1\1\A02BP510\1\0.016\U05DA025\1\1\U05DA033\1\1\U05DA038\1\1\%CI\1\0.03\|
+~C|D03DEB220|ud|TAPA / MARCO CUADRADA SUMIDERO 40x40 cm|75.6|010325|0|
+~D|D03DEB220|U01AA007\1\0.3\U01AA010\1\0.15\U05DE025\1\1\U05AG050\1\4\%CI\1\0.03\|
+~C|D04AA201|kg|ACERO CORRUGADO B 500-S|1.34|010325|0|
+~D|D04AA201|U01FA201\1\0.008\U01FA204\1\0.008\U06AA001\1\0.005\U06GG001\1\1.05\%CI\1\0.03\|
+~C|D04CA001|m²|ENCOFRADO MADERA ZAPATAS Y VIGAS|16.68|010325|0|
+~D|D04CA001|U01FA103\1\0.3\U01FA105\1\0.3\U07AI001\1\0.01\U06AA001\1\0.1\U06DA010\1\0.05\%CI\1\0.03\|
+~C|D04EF061|m³|HORMIGÓN RELLENO HM-20/P/40/X0 CENT. VERTIDO MANUAL|116.66|010325|0|
+~D|D04EF061|U01AA011\1\0.25\A02FA513\1\1\%CI\1\0.03\|
+~C|D04IA153|m³|HORMIGÓN HA-25/P/20/XC3 CIM. V. ENCOF.|235.23|010325|0|
+~D|D04IA153|U01AA011\1\0.5\A02FA723\1\1\D04AA201\1\50\D04CA001\1\2\%CI\1\0.03\|
+~C|D04PH010|m²|MALLAZO ELECTROSOLDADO 15x15 D=5|2.73|010325|0|
+~D|D04PH010|U01FA201\1\0.007\U01FA204\1\0.007\U06AA001\1\0.015\U06HA010\1\1.2\%CI\1\0.03\|
+~C|D04PM105|m²|SOLERA HA-25 #150x150x4 10 cm|23.29|010325|0|
+~D|D04PM105|U01AA007\1\0.2\U01AA011\1\0.2\D04PH010\1\1\A02FA723\1\0.1\%CI\1\0.03\|
+~C|D04PM155|m²|SOLERA HA-25 #150x150x5 15 cm|31.47|010325|0|
+~D|D04PM155|U01AA007\1\0.25\U01AA011\1\0.25\D04PH010\1\1\A02FA723\1\0.15\%CI\1\0.03\|
+~C|D04PM500|m²|INCREMENTO POR FRATASADO MECÁNICO|4.11|010325|0|
+~D|D04PM500|U01FC051\1\1\A03PB030\1\0.3\%CI\1\0.03\|
+~C|D04QA100|m³|RELLENO Y COMPACTACIÓN DE ZAHORRAS|29.22|010325|0|
+~D|D04QA100|U01AA011\1\0.3\U37BA002\1\0.1\U37BE355\1\0.3\U04AF400\1\0.8\U04QA005\1\1.1\U04AF201\1\0.2\%CI\1\0.03\|
+~C|D27Z3BAJA505|ud|PROYECTO ELÉCTRICO DE INSTALACION|566.5|010325|0|
+~D|D27Z3BAJA505|U30AC505\1\1\%CI\1\0.03\|
+~C|D36CE005|m|BORDILLO HORMIGÓN RECTO 10x20 cm|7.71|010325|0|
+~D|D36CE005|U01AA010\1\0.16\A01JF006\1\0.001\U37CE001\1\1\A02BP510\1\0.01\%CI\1\0.03\|
+~C|D36OG410|m|TUBERÍA POLIETILENO AD 32/6 atm|11.98|010325|0|
+~D|D36OG410|U01AA007\1\0.1\U01AA009\1\0.1\U04AA001\1\0.21\U37OG410\1\1.05\%CI\1\0.03\|
+~C|D36VL020|ud|CONEXIÓN A RED SANEAMIENTO EXISTENTE|470.54|010325|0|
+~D|D36VL020|U01AA007\1\3.5\U01AA011\1\2.5\U37SE005\1\12\U04AA001\1\3.232\A02BP510\1\0.054\A01JF006\1\0.05\U37SE020\1\1.85\U37SE778\1\2\U05DA091\1\1\%CI\1\0.03\|
+~C|D36YA020|ud|ARQUETA DE REGISTRO|70.41|010325|0|
+~D|D36YA020|U01AA501\1\0.95\U39SA001\1\75\U39GN001\1\1\%CI\1\0.03\|
+~C|D36YC010|m|CANALIZACIÓN ALUMBRADO 2 PVC 110|9.28|010325|0|
+~D|D36YC010|U01AA007\1\0.1\U01AA011\1\0.15\U39GK010\1\2\U39CA001\1\0.108\U39AA002\1\0.03\U39AH024\1\0.01\%CI\1\0.03\|
+~C|D36YG105|ud|BACULO ILUMINACION PISTA PADEL|350.98|010325|0|
+~D|D36YG105|U01AA007\1\0.3\U01AA011\1\0.3\U37VY100\1\1\%CI\1\0.03\|
+~C|D36YG120|ud|LUMINARIA LED PEDESTAL|71.48|010325|0|
+~D|D36YG120|U01AA007\1\0.9\U01AA011\1\0.9\U39TV003\1\1\%CI\1\0.03\|
+~C|D36YL010|m|CABLE 0,6-1KV DE 3x2,5 mm²|0.91|010325|0|
+~D|D36YL010|U01FY625\1\0.01\U01FY627\1\0.01\U37YO010\1\1\%CI\1\0.03\|
+~C|D36YL050|m|CABLE AMARILLO-VERDE 1x16 mm²|2.09|010325|0|
+~D|D36YL050|U01FY625\1\0.01\U01FY627\1\0.01\U37YO050\1\1\%CI\1\0.03\|
+~C|D41CA040|Ud|CARTEL INDICAT. RIESGO I/SOPORTE|25.84|020222|0|
+~D|D41CA040|U01AA011\1\0.708\U42CA005\1\1\U42CA501\1\0.33\A02AA510\1\0.06\|
+~C|D41CA258|Ud|CARTEL PELIGRO ZONA OBRAS|8.21|200109|0|
+~D|D41CA258|U01AA011\1\0.066\U42CA258\1\1\|
+~C|D41CA260|Ud|CARTEL COMBINADO 100X70 CM.|12.52|010325|0|
+~D|D41CA260|U01AA011\1\0.144\U42CA260\1\1\|
+~C|D41CC052|Ml|VALLA METÁLICA MÓVIL|8.28|200109|0|
+~D|D41CC052|U01AA011\1\0.134\U42CC254\1\0.2\U42CC260\1\0.11\U42CC040\1\0.05\|
+~C|D41CC230|m|CINTA DE BALIZAMIENTO ROJA/BLANCA|2.07|010325|0|
+~D|D41CC230|U01AA011\1\0.1\U42CC230\1\1\%CI\1\0.03\|
+~C|D41EA001|Ud|CASCO DE SEGURIDAD|3.72|200109|0|
+~D|D41EA001|U42EA001\1\1\|
+~C|D41EA220|Ud|GAFAS CONTRA IMPACTOS|13.8|200109|0|
+~D|D41EA220|U42EA220\1\1\|
+~C|D41EA601|Ud|PROTECTORES AUDITIVOS|9.59|200109|0|
+~D|D41EA601|U42EA601\1\1\|
+~C|D41EB135|ud|MASCARILLA POLVOS TÓXICOS FFP2|2.83|010325|0|
+~D|D41EB135|U42EB135\1\1\%CI\1\0.03\|
+~C|D41EC050|ud|PETO REFLECTANTE BUTANO/AMARILLO|20.31|010325|0|
+~D|D41EC050|U42EC050\1\1\%CI\1\0.03\|
+~C|D41EE010|Ud|PAR GUANTES NEOPRENO 100%|3.77|200109|0|
+~D|D41EE010|U42EE010\1\1\|
+~C|D41EG001|Ud|PAR BOTAS AGUA MONOCOLOR|9.4|200109|0|
+~D|D41EG001|U42EG001\1\1\|
+~C|D41EG015|Ud|PAR BOTAS SEGUR. PUNT. PIEL|29.41|200109|0|
+~D|D41EG015|U42EG015\1\1\|
+~C|D41GA310|Ud|TAPA PROVISIONAL PARA ARQUETA|43.59|020222|0|
+~D|D41GA310|U01AA011\1\0.167\U42GC208\1\1\|
+~C|D41GG405|ud|EXTINTOR POLVO ABC 6 kg EF 21A-113B|35.95|010325|0|
+~D|D41GG405|U01AA011\1\0.1\U35AA006\1\1\%CI\1\0.03\|
+~C|EU090080|Ud|CONJUNTO DE PUESTA A TIERRA|22.47|010325|0|
+~D|EU090080|U01FY625\1\0.1\P0261010\1\1\P0261020\1\1\%CI\1\0.03\|
+~C|LUMINAR01|ud|PROYECTOR LED 200 W|161.03|010325|0|
+~D|LUMINAR01|U01AA007\1\0.3\UNITPROY\1\1\%CI\1\0.03\|
+~C|MQ01EXN020A|h|Retroexcavadora hidráulica sobre neumáticos de 105 kW|51.91|140725|2|
+~C|MQ04CAG010A|h|Camión con grúa de hasta 6 t|55.38|140725|2|
+~C|MQ09SIE010|h|Motosierra a gasolina, de 50 cm de espada y 2 Kw de potencia|3.36|140725|2|
+~C|MQ102ROA010A|h|Rodillo vibrante de guiado manual de 700 kg|9.48|140725|2|
+~C|P0261010|u|Pica de tierra|18.01|160725|3|
+~C|P0261020|u|Grapa toma tierra|1.61|160725|3|
+~C|PISTAS_PADEL##||AMPLIACIÓN PISTAS DE PADEL|92544.74|200109|0|
+~D|PISTAS_PADEL##|1\1\1\2\1\1\3\1\1\4\1\1\5\1\1\6\1\1\7\1\1\8\1\1\9\1\1\|
+~C|U%10|%|Amortización y otros gastos|10|010325|0|
+~C|U01AA007|h|Oficial primera|21.12|010325|1|
+~C|U01AA009|h|Ayudante|19.27|010325|1|
+~C|U01AA010|h|Peón especializado|19.04|010325|1|
+~C|U01AA011|h|Peón suelto|19.03|010325|1|
+~C|U01AA501|h|Cuadrilla A|49.91|010325|1|
+~D|U01AA501|U01AA007\1\1\U01AA009\1\1\U01AA011\1\0.5\|
+~C|U01FA103|h|Oficial 1ª encofrador|22|010325|1|
+~C|U01FA105|h|Ayudante encofrador|19.5|010325|1|
+~C|U01FA201|h|Oficial 1ª ferralla|22|010325|1|
+~C|U01FA204|h|Ayudante ferralla|19.5|010325|1|
+~C|U01FC051|m²|Mano obra fratasado mecánico helicóptero|3|010325|1|
+~C|U01FR005|h|Jardinero especialista|19.5|010325|1|
+~C|U01FR011|h|Peón especializado jardinero|17.25|140725|1|
+~C|U01FY105|h|Oficial 1ª fontanero|22|010325|1|
+~C|U01FY110|h|Ayudante fontanero|19|010325|1|
+~C|U01FY625|h|Oficial especializado instalación eléctrica|22|010325|1|
+~C|U01FY627|h|Peón especializado instalación eléctrica|17.5|010325|1|
+~C|U01FZ303|h|Oficial  1ª vidriería|21.5|010325|1|
+~C|U01FZ305|h|Ayudante vidriería|19|010325|1|
+~C|U01FZ325|ud|Equipo cerrajero montaje|49.67|010325|1|
+~C|U02FA001|h|Pala cargadora 1,30 m³|26|010325|2|
+~C|U02FF020|h|Bulldozer de 150 CV con Ripper|30|010325|2|
+~C|U02FK012|h|Retro-giro 20 T cazo 1,50 m³|42|010325|2|
+~C|U02FK205|h|Mini retroexcavadora|28|010325|2|
+~C|U02FP006|h|Pisón compactador gasolina|2.2|010325|2|
+~C|U02FW011|m³|Canon vertido escombro a vertedero|6|010325|0|
+~C|U02JA002|h|Camión 8 t basculante|26|010325|2|
+~C|U02JA003|h|Camión 10  t basculante|28|010325|2|
+~C|U02LA201|h|Hormigonera 250 L|0.92|010325|2|
+~C|U02OA010|h|Pluma grúa de 30 m|4.6|010325|2|
+~C|U02OA025|h|Montaje y desmontaje pluma grúa longitud 30 m|0.11|010325|2|
+~C|U02SA010|h|Motosierra|2.31|010325|2|
+~C|U02SA105|h|Fratasadora de gasolina|1.65|010325|2|
+~C|U02SW001|L|Gasóleo A|1.58|010325|0|
+~C|U02SW002|L|Gasolina Efitec 95|1.64|010325|0|
+~C|U02SW005|ud|Kilowatio|0.22|010325|0|
+~C|U04AA001|m³|Arena de río (0-5 mm)|34|010325|3|
+~C|U04AA101|t|Arena de río (0-5 mm)|22.6|010325|3|
+~C|U04AF150|t|Garbancillo 20/40 mm|26|010325|3|
+~C|U04AF201|m³|Grava 40/80 mm|31.25|160725|3|
+~C|U04AF400|m³|Zahorra natural|12.8|010325|3|
+~C|U04AP001|m³|Tierra|2.9|010325|3|
+~C|U04CA001|t|Cemento EN 197-1- CEM II/B-P 32,5 R Granel|168|010325|3|
+~C|U04MA513|m³|Hormigón HM-20/P/40/X0 central (hasta un radio de10 km de la cen|108.5|010325|3|
+~C|U04MA723|m³|Hormigón HA-25/P/20/XC1-4 central (hasta un radio de10 km de la|118.5|010325|3|
+~C|U04PY001|m³|Agua|1.65|010325|3|
+~C|U04QA005|m²|Geotextil Sika Geotex PP 125 Plus|0.96|010325|3|
+~C|U05AG025|ud|P.p. de acces. tub. PVC|9.5|010325|3|
+~C|U05AG050|kg|Masilla asfáltica|2.64|010325|3|
+~C|U05AG105|m|Tubería PVC teja SN-4 D= 110 mm|10.14|010325|0|
+~C|U05DA021|ud|Arqueta PVC Adequa 20x20 cm|7.67|010325|3|
+~C|U05DA025|ud|Arqueta PVC Adequa 40x40 cm|39.99|010325|3|
+~C|U05DA031|ud|Marco PVC Adequa 20x20 cm|3.17|010325|3|
+~C|U05DA033|ud|Marco PVC Adequa 40x40 cm|7|010325|3|
+~C|U05DA035|ud|Tapa/rejilla PVC Adequa peatonal 20x20 cm|6.86|010325|0|
+~C|U05DA038|ud|Tapa/rejilla PVC Adequa peatonal 40x40 cm|26.19|010325|3|
+~C|U05DA091|ud|Tapa y cerco fundición 40x40|37.8|010325|3|
+~C|U05DE025|ud|Tapa/marco hierro fundido 40x40 cm|53.64|010325|3|
+~C|U06AA001|kg|Alambre atar 1,3 mm|1.88|010325|3|
+~C|U06DA010|kg|Puntas plana 20x100|4.2|010325|3|
+~C|U06GG001|kg|Acero corrugado B 500-SD en rama barras 6/12 m i/ transporte|0.9|010325|3|
+~C|U06HA010|m²|Mallazo electrosoldado 15x15 d=5|1.94|010325|3|
+~C|U07AI001|m³|Madera pino encofrar 26 mm|334.4|010325|3|
+~C|U30AC505|ud|Proyecto eléctrico + tasas colegiales edificio 0-50 m²|550|010325|0|
+~C|U35AA006|ud|Extintor polvo ABC 6 kg|33|010325|3|
+~C|U37BA002|h|Excavadora de neumáticos|31.27|010325|2|
+~C|U37BE355|h|Compactador manual|6.61|010325|2|
+~C|U37CE001|m|Bordillo hormigón recto 10x20|3|010325|3|
+~C|U37OG410|m|Tubería polietileno AD32/6 atm|0.43|010325|3|
+~C|U37SE005|m|Tubería PVC corrugado 200|5.87|010325|3|
+~C|U37SE020|m|Tubería PVC corrugada 400|22.88|010325|3|
+~C|U37SE778|ud|Clip elastomérico|31.26|010325|3|
+~C|U37VY100|ud|Columna de 6 m|328.71|010325|3|
+~C|U37YO010|m|Cable de .06-1kv 3x2.50 mm²|0.48|010325|3|
+~C|U37YO050|m|Cable amarillo PVC de 1x16|1.63|010325|3|
+~C|U38AA552|m²|Solera hormigón e=8 cm pequeñas superficies|16.21|010325|3|
+~C|U38AO062|m²|CESPED ARTIFICIAL 13 MM|15.1|010325|0|
+~D|U38AO062|U01AA010\1\0.1\UNIT0201\1\1.1\%CI\1\0.03\|
+~C|U38ED107|ud|Muro pádel cristal 10 mm, i/estructura y malla|14358.42|010325|0|
+~D|U38ED107|U01FZ303\1\18\U01FZ305\1\18\U01FZ325\1\27.4\UNIT0205\1\1\%CI\1\0.03\|
+~C|U38JD010|ud|Puerta pádel  2x1,20|253.08|010325|0|
+~D|U38JD010|U01AA011\1\0.3\UNIT0204\1\1\%CI\1\0.03\|
+~C|U38TC557|ud|POSTES Y RED DE PADEL|328.52|010325|0|
+~D|U38TC557|U01AA010\1\0.05\UNIT0202\1\1\%CI\1\0.03\|
+~C|U38XA045|ud|Marcado lineas padel|138.91|010325|0|
+~D|U38XA045|U01AA010\1\0.15\UNIT0203\1\30\%CI\1\0.03\|
+~C|U39AA002|h|Retroexcavadora neumáticos|38.02|010325|2|
+~C|U39AH024|h|Camión basculante 125 CV|26.66|010325|2|
+~C|U39CA001|t|Arena amarilla|3.66|010325|3|
+~C|U39GK010|m|Tubo PVC corrugado D=90 mm|1.12|010325|3|
+~C|U39GN001|ud|Tapa de fundición 400x400|11.95|010325|3|
+~C|U39SA001|ud|Ladrillo hueco sencillo|0.12|010325|3|
+~C|U39TV003|ud|Lámpara V.A.S.P. 250 W|33.26|010325|3|
+~C|U42CA005|Ud|Cartel indic.nor.0.30x0.30 m|2.3|150222|0|
+~C|U42CA258|Ud|Cartel de peligro zona de obras|6.95|200109|0|
+~C|U42CA260|Ud|Cartel combinado de 100x70 cm.|9.78|090725|0|
+~C|U42CA501|Ud|Soporte metálico para señal|6.09|020222|0|
+~C|U42CC040|Ud|Valla contención peatones|38.58|200109|0|
+~C|U42CC230|m|Cinta de balizamiento reflec.|0.11|010325|0|
+~C|U42CC254|Ml|Valla metálica móvil 3,50x2,00|14.22|200109|0|
+~C|U42CC260|Ud|Soporte de hormigón para valla|8.69|200109|0|
+~C|U42EA001|Ud|Casco de seguridad homologado|3.72|200109|0|
+~C|U42EA220|Ud|Gafas contra impactos.|13.8|200109|0|
+~C|U42EA601|Ud|Protectores auditivos.|9.59|200109|0|
+~C|U42EB135|ud|Mascarilla pol. TOXIC FFP2|2.75|010325|0|
+~C|U42EC050|ud|Peto reflectante BUT./amar.|18.98|010325|0|
+~C|U42EE010|Ud|Par Guantes neopreno 100%|3.77|200109|0|
+~C|U42EG001|Ud|Par de botas de agua.|9.4|200109|0|
+~C|U42EG015|Ud|Par de botas seguri.con punt/plan.|29.41|200109|0|
+~C|U42GC208|Ud|Tapa provisional para arqueta|40.41|020222|0|
+~C|UNIT0201|m2|Cesped artificial 13 mm|11.6|160725|3|
+~C|UNIT0202|u|Poste de red de padel y proteccion|318|160725|3|
+~C|UNIT0203|Kg|Pintura acrilica marcaje cesped artificial|4.4|160725|3|
+~C|UNIT0204|u|Puerta padel 2x1,20 m|240|160725|3|
+~C|UNIT0205|ud|Cerramiento pista padel|11850.25|160725|3|
+~C|UNITPROY|u|Proyector LED 200 W|150|160725|3|
+~T|05C111|Entronque o conexión a la red de riego existente de cualquier diámetro colocado.|
+~T|A01JF006|m³. Mortero de cemento EN 197-1- CEM II/B-P 32,5 R según RC-16 y arena de río M5 con una resistencia a compresión de 5 N/mm² según norma UNE-EN 998-2, confeccionado con hormigonera de 250 L.|
+~T|A02AA510|M3. Hormigón en masa de resistencia H-200 según EH-91, con cemento CEM II/A-P 32,5 R, arena de río y árido rodado tamaño máximo 40 mm. confeccionado con hormigonera de 250 l., para vibrar y consistencia plástica.|
+~T|A02BP510|m³. Hormigón en masa de resistencia HNE-20 N/mm² según Código Estructural 2021, con cemento EN 197-1- CEM II/B-P 32,5 R según RC-16, arena de río y árido rodado tamaño máximo 40 mm confeccionado con hormigonera de 250 L., para vibrar y consistencia plástica.|
+~T|A02FA513|m³. Hormigón en masa de resistencia HM-20/P/40/X0  Nmm², con cemento EN 197-1- CEM II/B-P 42,5 R según RC-16, arena de río y árido rodado tamaño máximo 40 mm, elaborado en central para un desplazamiento máximo a la obra de 10 km para vibrar y consistencia plástica, puesto en obra, con p.p. de mermas y cargas incompletas. Según Código Estructural 2021. CRITERIO DE MEDICIÓN Y PRECIO: El precio incluye el transporte hasta un radio de 10 km de la central (20 km en ida y vuelta). Si la obra estuviera a más distancia de la central habría que incrementar el coste del transporte utilizando la partida A02TA103 y considerando solo la distancia de ida.(El precio incluye el transporte hasta un radio de 10 km de la central. Si la obra estuviera a más distancia de la central habría que incrementar el coste del transporte según partida).|
+~T|A02FA723|m³. Hormigón para armar de resistencia HA-25/P/20/XC1-4  Nmm², con cemento EN 197-1- CEM II/B-P 42,5 R según RC-16 arena de río y árido rodado tamaño máximo 20 mm, elaborado en central para un desplazamiento máximo a la obra de 10 km para vibrar y consistencia plástica, puesto en obra, con p.p. de mermas y cargas incompletas. Según Código Estructural 2021. CRITERIO DE MEDICIÓN Y PRECIO: El precio incluye el transporte hasta un radio de 10 km de la central (20 km en ida y vuelta). Si la obra estuviera a más distancia de la central habría que incrementar el coste del transporte utilizando la partida A02TA103 y considerando solo la distancia de ida.(El precio incluye el transporte hasta un radio de 10 km de la central. Si la obra estuviera a más distancia de la central habría que incrementar el coste del transporte según partida).|
+~T|A03CA005|h. Pala cargadora sobre neumáticos con una potencia de 107 CV (145 kW) con cuchara dentada de capacidad 1,65 m³, con un peso total de 12.600 kg, de la casa Volvo ó similar, con un alcance de descarga de 3.810 mm, carga de basculación recta de 9.290 kg, fuerza de elevación a altura máxima de 162,1 kN, fuerza de arranque 119,9 kN, capacidad colmada 1,65 m³, ángulo máximo de excavación a 58°, fuerza hidraúlica de elevación a nivel del suelo 162,1 kN, longitud total de la máquina 7.120 mm, altura sobre el nivel del suelo de 303 mm, control por palanca única, dirección controlada por la transmisión ó por los frenos, i/ retirada y colocación del lugar de las obras.|
+~T|A03CD005|h. Bulldozer equipado con ripper, con una potencia de 150 CV (123 kW), de la casa Caterpillar ó similar, con un peso en la operación de 12.188 kg, ejerciendo una presión sobre el suelo de 0,273 kg/cm², con hoja Bulldozer en forma de media U, radiador de diseño modular, frenos y embragues de dirección de discos múltiples refrigerados por aceite, bastidor de rodillos unido al tractor mediante eje pivotante y barra estabilizadora con pasadores para la eliminación de tensiones diagonales i/ colocación y retirada de la máquina del recinto de la obra.|
+~T|A03FB010|h. Camión basculante de dos ejes con una potencia de 138 CV DIN (102kW), y capacidad para un peso total a tierra de 10 t con 4 tiempos y 4 cilindros en línea, de la casa Iveco ó similar, capaz de desarrollar una velocidad máxima cargada de 50 km/h, una carga de 10,9 Tn y una capacidad de caja a ras de 5 m³ y de 9 m³ colmada, con un radio de giro de 5,35 mt, longitud total máxima de 6.125 mm, anchura total máxima de 2.120 mm, distancia entre ejes 3.200 mm, suspensión mediante ballestas parabólicas, barra de torsión estabilizadora de diámetro 45 mm, frenos tipo duplex y duoservo con recuperación automática.|
+~T|A03KB010|h. Grúa torre con una altura máxima bajo gancho de 33,42 m y brazo de 31 m, con carga máxima de 2 t a 13,7 mt y una carga en punta de 750 kg, montada sobre carretón de traslación, realizado con perfiles de estructura ligera de alta resistencia, con tramos unidos por bulones con reductores de ataque directo, motor de 12 CV a 3.000 rpm, con una velocidad de elevación de 0-40 mpm, velocidad de giro 0.8 rpm de traslación de 25 rpm y de trepado hidraúlico de 1,5 mpm, con necesidad de un lastre de base de 38 t, para una altura total máxima de 33,42 m bajo gancho. Potencia necesaria para la acometida de eléctrica de 16,2 kW.|
+~T|A03LA005|h. Hormigonera eléctrica de 250 L con un motor eléctrico de 3CV, con bastidor y cabina de acero, pala mezcladoras, adecuadas para asegurar una mezcla rápida y homogénea, mecanismos protegidos herméticamente, con un peso en vacío de 290kg y un rendimiento aproximado de 3,4m³.|
+~T|A03PB030|h. Fratasadora alisadora, equipada con motor de gasolina y cuatro cuchillas, con un diámetro de 840 mm y dos velocidades de accionamiento de las cuchillas.|
+~T|ADL015|Talae árbol de entre 5 y 10 m de altura, de 15 a 30 cm de diámetro de tronco y copa frondosa, con motosierra, con extracción del tocón, carga manual a camión y transporte de los residuos vegetales a vertedero específico, situado una distancia máxima de 10 km.
+
+|
+~T|BASE02|M3. Pavimento de hormigón poroso HM-D-225/F/8 de bajo contenido en finos, fabricado en central, acabado gris, con resistencia a flexo tracción de 2N/mm2, una resistencia a compresión de 
+15N/mm2 y una capacidad drenante de 500l/(m2.min), con un 20% de huecos y resistencia al deslizamiento RD>45 según UNE-ENV 12633, resbaladicidad Clase3 según CTE, de 80mm de espesor, dispuesto sobre geotextil no tejido de polipropileno 120gr/m2 alta tenacidad. NO incluye base de gravilla de nivelación.(Superficies de  200-500 m²).
+|
+~T|D01YA020|m³. Carga, por medios mecánicos, a cielo abierto, de escombros sobre camión, i/ p.p. de costes indirectos.|
+~T|D01YJ010|m³. Transporte de escombros a vertedero en camión de 10 t, a una distancia menor de 10 km, i/p.p. de costes indirectos.|
+~T|D01ZA250|m³. Canon de vertido de escombros clasificados en vertedero con un precio de 6,00 €/m³ y p.p. de costes indirectos. (1 m³ equivalente a 1,55 t de escombro de grava, hormigones o similares,  y 0,75 t de escombro de ladrillo hueco o similares).|
+~T|D02AA600|m². Retirada de capa vegetal de 20 cm de espesor, con medios mecánicos, sin carga ni transporte y con p.p. de costes indirectos.|
+~T|D02AA700|m². Desbroce y limpieza de terreno, por medios mecánicos, con corte y retirada de arbustos, i/arrancado de raíces, sin carga ni transporte y con p.p. de costes indirectos.|
+~T|D02EP250|m³. Excavación a cielo abierto, en terreno de consistencia dura, con retro-giro de 20 toneladas de 1,50 m³ de capacidad de cazo, con extracción de tierra a los bordes, en vaciado, i/p.p. de costes indirectos.|
+~T|D02HF010|m³. Excavación, con mini-retroexcavadora, de terrenos de consistencia floja, en apertura de zanjas, con extracción de tierras a los bordes, i/p.p. de costes indirectos.|
+~T|D02TK255|m². Compactación de tierras, con pisón compactador de gasolina, en una tongada de hasta 20 cm de espesor, i/aporte de las mismas, regado y p.p. de costes indirectos.|
+~T|D03AG205|m. Tubería de PVC para saneamiento enterrado SN-4 de 110 mm de diámetro color teja, colocada sobre cama de arena, con una pendiente mínima del 2 %, i/ p.p. de piezas especiales según UNE EN 13476 y CTE/DB-HS 5.|
+~T|D03AI212|m³. Relleno de grava filtrante de 6/12 mm tamaño máximo, vertido directamente del camión que transporta la grava a la obra, con posibilidad de aproximación al lugar de vertido, según CTE/DB-HS 1.|
+~T|D03DB102|ud. Arqueta de polipropileno de dimensiones 20x20x20 cm, formada por cerco y tapa o rejilla de PVC para cargas de zonas peatonales, acoplables entre sí y colocada sobre solera de hormigón HM-20 N/mm² de 10 cm de espesor incluida, según CTE/DB-HS 5.|
+~T|D03DB108|ud. Arqueta de Polipropileno (PP) de dimensiones 40x40x40 cm, formada por cerco y tapa o rejilla de PVC para cargas de zonas peatonales, acoplables entre sí y colocada sobre solera de hormigón HM-20 N/mm² de 10 cm de espesor incluida, según CTE/DB-HS 5.|
+~T|D03DEB220|ud. Tapa y marco de fundición de 40x40 cm para sumidero pista de padel colocada sobre arqueta (no incluida en este precio), totalmente instalado i/ p.p. de material de agarre y medios auxiliares necesarios, según CTE/DB-HS 5.|
+~T|D04AA201|kg. Acero corrugado B 500-S incluso cortado, doblado, armado y colocado en obra, i/p.p. de mermas, solapes y despuntes. Según Código Estructural 2021.|
+~T|D04CA001|m². Encofrado y desencofrado con madera suelta en zapatas, zanjas y vigas riostras de cimentación, considerando 8 posturas.|
+~T|D04EF061|m³. Hormigón en masa HM-20/P/40/X0  N/mm², con tamaño máximo del árido de 40 mm elaborado en central para un desplazamiento máximo a la obra de 10 km para relleno y nivelado de fondos de cimentación, incluso vertido por medios manuales, vibrado y colocación. El espesor mínimo será de 10 cm, según CTE/DB-SE-C y Código Estructural 2021.|
+~T|D04IA153|m³. Hormigón armado HA-25/P/20/XC3  N/mm², con tamaño máximo del árido de 20 mm, elaborado en central para un desplazamiento máximo a la obra de 10 km en relleno Zuncho perimetral, incluso armadura B-500 S cantidad según documentación gráfica, encofrado y desencofrado, vertido por medios manuales, vibrado y colocado. Según CTE/DB-SE-C y Código Estructural 2021.|
+~T|D04PH010|m². Mallazo electrosoldado haciendo cuadrícula de 15x15 cm d=5 mm, con acero corrugado B 500 T, incluso p.p. de solapes y alambre de atar, colocado. Según Código Estructural 2021.|
+~T|D04PM105|m². Solera de 10 cm de espesor, realizada con hormigón HA-25/P/20/XC3 N/mm², tamaño máximo del árido 20 mm elaborado en central, i/vertido, colocación y armado con mallazo electrosoldado #150x150x4 mm, incluso p.p. de juntas, aserrado de las mismas y fratasado. Según Código Estructural 2021.|
+~T|D04PM155|m². Solera de 15 cm de espesor, realizada con hormigón HA-25/P/20/XC3 N/mm², tamaño máximo del árido 20 mm elaborado en central, i/vertido, colocación y armado con mallazo electrosoldado #150x150x5 mm, incluso p.p. de juntas, aserrado de las mismas y fratasado. Según Código Estructural 2021.|
+~T|D04PM500|m². Incremento de precio por la realización de fratasado mecánico (helicóptero), sobre la superficie de la solera ya extendida, incluso p.p. de aserrado posterior de juntas de retracción.|
+~T|D04QA100|m³. Relleno y compactación de zahorras en mejora del terreno base de losa de cimentación incluyendo capa separadora de geotextil, realizado en tongadas de 20 cm extendidas y compactadas, al 95 % con mezcla de zahorras y gravas. Incluye formación de pendiente para posterior ejecución de solera de hormigón armada|
+~T|D27Z3BAJA505|ud. Certificado de instalación eléctrica emitido por instalador autorizado.|
+~T|D36CE005|m. Bordillo prefábricado de hormigón de 10x20 cm, sobre solera de hormigón HM-20 N/mm². tmáx. 40 de 10 cm de espesor, incluso excavación necesaria, colocado.|
+~T|D36OG410|Tubería de polietileno de alta densidad de32mm PN10, para red de riego, con parte proporcional de junta elástica flexible y piezas especiales, arquetas y tapas de FD de 20x20cm. en piezas especiales, ramales de 16mm y goteros a árbol, incluso anclajes de hormigón armado y relleno, colocada en obra y probada.|
+~T|D36VL020|ud. Acometida domiciliaria de saneamiento a la red general, hasta una distancia media de quince metros, en cualquier clase de terreno, incluso excavación mecánica, tubo de PVC corrugado para saneamiento, color teja, de 200 mm de diámetro nominal, unión mediante copa (parte interior) lisa y junta elástica montada en el cabo del tubo, rigidez circunferencial específica 6 kN/m2, colocada en zanja sobre cama de arena de 10 cm de espesor, relleno lateral y superior hasta 10 cm por encima de la generatriz con la misma arena; arqueta de registro formada por tubería de PVC corrugada para saneamiento, color teja, de 400 mm de diámetro nominal, rigidez circunferencial específica 8 kN/m2 y 1,70 m de profundidad media, colocada sobre solera de hormigón HM-20 N/mm2. de 15 cm, formación de canal interior con mortero de cemento M15, cerco y tapa de fundición dúctil C-250, carretes de tubería a parcelas, relleno y apisonado con tierra procedente de la excavación, limpieza y transporte de tierras sobrantes a vertedero.|
+~T|D36YA020|ud. Arqueta de registro para cruces de calzada para red de alumbrado público, incluida excavación de 40x40x50 cm, totalmente terminada.|
+~T|D36YC010|Canalización para tendido de cables de la red electrica de alimentación de la instalación de alumbrado público, constituida por dos tubos de protección de Polietileno Alta Densidad (PE-AD), tubos curvables (siglas TPC), doble pared, interior lisa y exterior corrugada, de 110 mm de diámetro nominal, según norma UNE-EN 50.086-2-4 N, suministrada en rollos de máximo 50 m, o en resina de polietileno, incluso parte proporcional de manguitos dobles de unión de tubos DN=110mm, p.p.de separadores de polietileno cuatro posiciones DN=110 mm, cama de arena fina en lecho de zanja, prisma de refuerzo en hormigón en masa HM-20/P/20/I según detalle indicado en Planos y guias de alambre galvanizado de 2 mm por tubo colocado, totalmente terminada. Incluye replanteo, cama de arena y relleno. No incluye cableado.|
+~T|D36YG105|ud. Suministro y montaje de columna de 6,00 m de altura, con dos brazos de 1,0 m, fabricada en acero AE 235 grado B, según UNE-36080-83, acabado en acero galvanizado en caliente según UNE-375050-71, pintada de color verde RAL 6005 texturado, incluso pernos de anclaje. PROYECTORES FLOODLIGHT AREA DE LEDVANCE (O de características similares) de 200W en LED sobre 4 báculos de 6m|
+~T|D36YG120|ud. Suministro y montaje de luminaria para alumbrado público, tipo LED PEDESTAL UTRECHT PHILIPS 20 W E27 (O de características similares) en las zonas perimetrales de las pistas, fijación mediante tornillería a solera perimetral, conexionada.|
+~T|D36YL010|m. Suministro y tendido cable conductor de 0.6-1 kv. de 3x2.5 mm², de cable manguera tripolar para uso fijo (Fase, neutro y conductor de protección) flexible tipo RV-K 0,6/1 kV según UNE 21 123 (IEC 502) de conductor cobre electrolítico Clase 5 y 3x21/2 mm2 de sección, para transporte y distribución de energía eléctrica,no propagador de la llama, de 600/1000 V de tensión nominal, aislamiento de XLPE (polietileno reticulado), relleno de  material termoplástico, cubierta de PVC, coloración de aislamiento según UNE 21 089, incluso conexión y pruebas.|
+~T|D36YL050|m. Cable amarillo-verde de PVC de 750 V de 1x16 mm², colocado, y conexionado	|
+~T|D41CA040|Ud. Cartel indicativo de riesgo de 0,30x0,30 m. con soporte metálico de hierro galvanizado 80x40x2 mm. y 1,3 m. de altura, incluso apertura de pozo, hormigonado, colocación y desmontado.|
+~T|D41CA258|Ud. Cartel indicativo de peligro por zona de obras de 0,40x0,30 m. sin soporte metálico, incluso colocación y desmontado.|
+~T|D41CA260|Ud. Cartel combinado de advertencia de riesgos de 1,00x0,70 m. sin soporte metálico, incluso colocación y desmontado.|
+~T|D41CC052|Ml. Valla metálica galvanizada en caliente, en paños de 3,50x1,90 m., colocada sobre soportes de hormigón ( 5 usos).|
+~T|D41CC230|m. Cinta corrida de balizamiento plástica pintada a dos colores roja y blanca, incluso colocación y desmontado.|
+~T|D41EA001|Ud. Casco de seguridad con desudador, homologado CE.|
+~T|D41EA220|Ud. Gafas contra impactos antirayadura, homologadas CE.|
+~T|D41EA601|Ud. Protectores auditivos, homologados.|
+~T|D41EB135|ud. Mascarilla polvos tóxicos FFP2 con válvula, desechable, homologada CE.|
+~T|D41EC050|ud. Peto reflectante color butano o amarillo, homologada CE.|
+~T|D41EE010|Ud. Par de neopreno 100%, homologado CE.|
+~T|D41EG001|Ud. Par de botas de agua monocolor, homologadas CE.|
+~T|D41EG015|Ud. Par de botas de seguridad S3 piel negra con puntera y plantilla metálica, homologadas CE.|
+~T|D41GA310|Ud. Tapa provisional para arquetas, huecos de forjado o asimilables, formada mediante tablones de madera de 20x5 cm. armados mediante clavazón, incluso colocación (amortización en dos puestas).|
+~T|D41GG405|ud. Extintor de polvo ABC con eficacia 21A-113B para extinción de fuego de materias sólidas, líquidas, productos gaseosos e incendios de equipos eléctricos, de 6 kg. de agente extintor con soporte, manómetro y boquilla con difusor según norma UNE-23110, totalmente instalado. Certificado por AENOR.|
+~T|EU090080|Conjunto de puesta a tierra constituido por electrodo de acero cobrizado de 2,3 m de longitud y diámetro 18 mm, con cabeza roscada, cable de fijación del soporte al electrodo, terminal y restante material. Incluido conexionado.|
+~T|LUMINAR01|Ud. Suministro e instalación proyector LED de 200W OSRAM o similar con protección IP65 de tamaño 400x360x60 mm acabado color negro. Composición aluminio y cristal. Temperatura color 6000.|
+~T|U01AA501|h. Cuadrilla A de albañilería, cuantificando para su formación 1,00 h de oficial de primera, 1,00 h de ayudante y 0,50 h de peón suelto.|
+~T|U01FR005|do d|
+~T|U38AO062|Ud. Suministro y colocación de cesped artificial en pista de padel, pre-fibrilado recto de 13 mm. Compuesto de fibras de polietileno de 5.500DTEX y 50.400 puntadas/m2 /+/-10%) en rollos de
+4x20m y un rollo de 2x20m para pista de padel reglamentaria. Incluso materiales de montaje (cinta,cola de poliuretano) y arena de sílice redondeada, lavada y seca de granulometría entre 0,2-0,8 mm especial para césped artificial.|
+~T|U38ED107|Ud. Cerramiento de pista de pádel de 4m de altura en los fondos y en los 2 metros iniciales de cada lateral, y de 3m de altura en el resto, con cuatro puertas de acceso, lunas de vidrio de seguridad templado, de 10mm de espesor, formado por una estructura metálica compuesta por pilares de acero S275JR laminado en caliente, de 100x50 mm y 2mm de espesor con refuerzos de chapa plegada galvanizada en caliente de 3mm de espesor y 1m de longitud, soldada a pilar; placas de anclaje de acero S275JR laminado en caliente incluso perfil en L de acero para colocación de placas de 40x30 mm y mortero de nivelación sin retracción de 5 cm de espesor, con taladros de 18mm de diámetro, de 280x200mm  y 4mm de diámetro; elementos de fijación y armado de estructura en acero inoxidableA2-70 y tornillos de anclaje para altas cargas de M14x120 (contacto del vidrio con los tornillos interponiendo una arandela de neopreno de 1,5mm de espesor y de 8mm de espesor en los apoyos con los postes estructurales), marcos para fijación de malla electrosoldada compuestos por perfiles angulares de chapa galvanizada en caliente, de 3mm de espesor, con taladros para alojamiento de las puntas de malla electrosoldada; travesaños horizontales de tubo de acero galvanizado en caliente, de 40x3mm; un conjunto de lunas de vidrio de seguridad templado, de 10mm de espesor, compuesto por 14 lunas de vidrio de seguridad templado, de 2995x1995mm y 10mm de espesor, y 4 lunas de vidrio de seguridad templado, de 1995x1995mm y 10mm de espesor, con taladros para fijación a la estructura.|
+~T|U38JD010|Ud. Puerta para pista de padel de 2x1.20m de dimensiones exteriores fabricada con malla electrosoldada rígida de cuadricula 50x50mm/4mm grueso de varillas, acabado galvanizado. Perfiles tubulares de 60x40mm y travesaños de 48mm. Cerradura modelo pasador con endidura para asegurarla con candado. Instalada.|
+~T|U38TC557|Ud. Red de polipropileno de alta tenacidad suspendida mediante cables de acero plastificado fijados a postes de acero de 1.05m. de altura. incluso cabestrante para adaptación de alturas (920mm extremos y 880mm centro y protección de postes . Totalmente colocada.|
+~T|U38XA045|Ud. Marcado oficial de pista de padel mediante la aplicación con medios específicos de pintura acrílica especial para aplicación en pavimentos de cesped artificial. Totalmente terminado|
+~M|1#\ADL015|1\1\|2|\Arboles existentes zona intervención\2\\\\|
+~M|1#\D02AA700|1\2\|26.35|\Arbustos zona intervención\1\8.5\3.1\\|
+~M|2#\D02AA600|2\1\|522.32|\Zona de internvención (Pistas + acerado perimetral)\522.32\\\\|
+~M|2#\D02EP250|2\2\|182.81|\Zona de internvención (Pistas + acerado perimetral)\522.32\\\0.35\|
+~M|2#\D02TK255|2\3\|182.81|\Zona de internvención (Pistas + acerado perimetral)\522.32\\\0.35\|
+~M|2#\D02HF010|2\4\|27.97|\Zanja instalacioones\\\\\\SANEAMIENTO\1\\\\\Pista 1\1\12.45\0.4\0.4\\Pista 2\1\14.5\0.4\0.4\\Conexión a aqueta existente\1\15.4\0.4\0.4\\ELECTRICIDAD\\\\\\Canalización nueva\1\35.42\0.4\0.4\\\1\11\0.4\0.4\\\1\15.65\0.4\0.4\\\1\16.51\0.4\0.4\\Conexión con luminas pistas\8\2\0.4\0.4\\Iluminación caminos peatonales\1\12.9\0.2\0.2\\\1\5.75\0.2\0.2\\\1\28.5\0.2\0.2\\\1\22.5\0.2\0.2\\RIEGO\\\\\\Desvio instalación riego existente\1\56.95\0.2\0.2\|
+~M|3#\D03DB108|3\1\|3|\Arquetas sumidero pistas padel\2\\\\\Arqueta paso\1\\\\|
+~M|3#\D03DEB220|3\2\|2|\Arquetas sumidero pista padel\2\\\\|
+~M|3#\D03AG205|3\3\|42.35|\Pista 1\1\12.45\\\\Pista 2\1\14.5\\\\Conexión a aqueta existente\1\15.4\\\|
+~M|3#\D36VL020|3\4\|1|\Conexión a saneamiento existente\1\\\\|
+~M|4#\D04QA100|4\1\|80|\Bajo solera pistas padel\2\20\10\0.2\|
+~M|4#\D04EF061|4\2\|4.94|\Bajo cimentación zuncho perimetral pistas\2\61.7\0.4\0.1\|
+~M|4#\D04IA153|4\3\|20.03|\Zuncho perimetral pistas de padel\4\20.6\0.4\0.4\\\4\10.7\0.4\0.4\|
+~M|4#\D04PM105|4\4\|400|\Bajo solera pistas padel\2\20\10\\|
+~M|4#\D03AI212|4\5\|20|\Bajo solera pistas padel\2\20\10\0.05\|
+~M|4#\BASE02|4\6\|400|\Solera pistas padel\2\20\10\\|
+~M|4#\U38AO062|4\7\|400|\Pistas de padel\2\20\10\\|
+~M|4#\U38TC557|4\8\|2|\Poste pista padel\2\\\\|
+~M|4#\U38XA045|4\9\|2|\Pistas de padel\2\\\\|
+~M|4#\U38ED107|4\10\|2|\Pistas padel\2\\\\|
+~M|4#\U38JD010|4\11\|8|\Puertas pistas padel\2\4\\\|
+~M|5#\D36YA020|5\1\|5|\Nuevas arquteas alumbrado\5\\\\|
+~M|5#\D36YC010|5\2\|164.23|\Canalización nueva\1\35.42\\\\\1\11\\\\\1\15.65\\\\\1\16.51\\\\Conexión con luminas pistas\8\2\\\\Iluminación caminos peatonales\1\12.9\\\\\1\5.75\\\\\1\28.5\\\\\1\22.5\\\|
+~M|5#\D36YG120|5\3\|15|\Iliminación perimetral pistas\15\\\\|
+~M|5#\D36YL010|5\4\|164.23|\Canalización nueva\1\35.42\\\\\1\11\\\\\1\15.65\\\\\1\16.51\\\\Conexión con luminas pistas\8\2\\\\Iluminación caminos peatonales\1\12.9\\\\\1\5.75\\\\\1\28.5\\\\\1\22.5\\\|
+~M|5#\D36YL050|5\5\|120|\Cable de puesta a tierra\\\\\\Pistas padel\4\10\\\\\4\20\\\|
+~M|5#\EU090080|5\6\|2|\Pistas padel\2\\\\|
+~M|5#\D36YG105|5\7\|8|\4 BÁCULOS POR PISTA\8\\\\|
+~M|5#\LUMINAR01|5\8\|16|\2 Proyectores por báculo\16\\\\|
+~M|5#\D27Z3BAJA505|5\9\|1|\Boletín instalacion\1\\\\|
+~M|6#\05C111|6\1\|1|\Conexión riego\1\\\\|
+~M|6#\D36OG410|6\2\|56.95|\Desvio instalación riego existente\1\56.95\\\|
+~M|6#\D03DB102|6\3\|3|\Arqueta riego\3\\\\|
+~M|7#\D36CE005|7\1\|211.56|\Perímetro pistas de padel\4\10.75\\\\\4\20.65\\\\Perímetro pavimento con zona ajardinada\1\63.85\\\\\1\22.11\\\|
+~M|7#\D04PM155|7\2\|122.32|\Zona de actuación\522.32\\\\\A deducir pistas padel\-2\10\20\\|
+~M|7#\D04PM500|7\3\|122.32|\Zona de actuación\522.32\\\\\A deducir pistas padel\-2\10\20\\|
+~M|8#\D01YA020|8\1\|331|\Residuos excavación\315.24\1.05\\\|
+~M|8#\D01YJ010|8\2\|331|\Residuos excavación\315.24\1.05\\\|
+~M|8#\D01ZA250|8\3\|331|\Residuos excavación\315.24\1.05\\\|
+~M|9#\D41CA040|9\1\|2||
+~M|9#\D41CA258|9\2\|2||
+~M|9#\D41CA260|9\3\|1||
+~M|9#\D41CC052|9\4\|120||
+~M|9#\D41CC230|9\5\|120||
+~M|9#\D41EA001|9\6\|3||
+~M|9#\D41EA220|9\7\|3||
+~M|9#\D41EA601|9\8\|3||
+~M|9#\D41EE010|9\9\|3||
+~M|9#\D41EG001|9\10\|3||
+~M|9#\D41EG015|9\11\|3||
+~M|9#\D41EC050|9\12\|3||
+~M|9#\D41EB135|9\13\|3||
+~M|9#\D41GG405|9\14\|1||
+~M|9#\D41GA310|9\15\|11|\Arquetas ejecutadas\11\\\\|

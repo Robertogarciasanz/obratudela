@@ -1,0 +1,332 @@
+~V|RIB Spain|FIEBDC-3/2024\14102026|Presto 26.01||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\2\3\2\2\2\2\EUR\|4.5\13\6\0\0|3\2\\3\3\\2\2\2\2\2\2\2\2\EUR\|
+~C|01#||TRABAJOS PREVIOS|5517.6|250926|0|
+~D|01#|TP03\1\11\|
+~C|02#||DEMOLICIONES|20842.64|250926|0|
+~D|02#|DEM01\1\716.99\DEM02\1\3759.75\DEM03\1\5.6\|
+~C|03#||MOVIMIENTO DE TIERRAS|168517|250926|0|
+~D|03#|CAM01\1\37676.17\CAM02\1\13780.41\MT01\1\5964.91\CAM03\1\1049.59\TAL01\1\1544.4\|
+~C|04#||PAVIMENTACIÓN|434947.16|250926|0|
+~D|04#|CAM05\1\11246.91\CAM07\1\11246.91\CAM08\1\4440.1\CAM06\1\50.92\|
+~C|05#||DRENAJE|166570.97|250926|0|
+~D|05#|05.01\1\1\05.02\1\1\05.03\1\1\05.04\1\1\|
+~C|05.01#||CUNETAS|108216.06|250926|0|
+~D|05.01#|DRE01\1\1793.9\DRE02\1\6615.6\DRE001\1\709.7\|
+~C|05.02#||DRENAJE TRANSVERSAL|18653.02|250926|0|
+~D|05.02#|DTR02\1\8.12\DTC100\1\8.12\DTB100\1\1\DTA100\1\1\DTR03\1\34.62\DTC60\1\34.62\DTB60\1\4\DTA60\1\4\DTR04\1\32.11\DTC40\1\32.11\DTB40\1\3\DTA40\1\3\DRE10\1\21\|
+~C|05.03#||BADENES|34515.9|250926|0|
+~D|05.03#|DRE05\1\716.99\|
+~C|05.04#||PASACUNETAS|5185.99|250926|0|
+~D|05.04#|DRE08\1\42.95\DRE09\1\12\|
+~C|06#||ESTRUCTURAS|40958.69|250926|0|
+~D|06#|06.01\1\1\06.02\1\1\06.03\1\1\|
+~C|06.01#||MURO DE ESCOLLERA NUEVO|26059.56|250926|0|
+~D|06.01#|ESC03\1\86.1\ESC04\1\209.79\ESC05\1\68.88\ESC06\1\85.05\ESC07\1\30\ESC08\1\33.39\ESC09\1\119.91\ESC12\1\6.72\|
+~C|06.02#||RECONSTRUCCIÓN DE MURO DE ESCOLLERA|12670.63|250926|0|
+~D|06.02#|ESC11\1\29.28\|
+~C|06.03#||RECONSTRUCCIÓN DE MURO DE FÁBRICA DE LADRILLO|2228.5|250926|0|
+~D|06.03#|EST03\1\18.66\EST04\1\12.44\|
+~C|07#||GESTIÓN DE RESIDUOS|4822.46|250926|0|
+~D|07#|RCD01\1\1\|
+~C|08#||SEGURIDAD Y SALUD|14149.49|250926|0|
+~D|08#|SYS01\1\1\|
+~C|AUXFAB|m²|Fábrica de ladrillo perforado de 1 pie recibida con mortero|55.73|250926|0|
+~D|AUXFAB|OF1A\1\1\PEON\1\0.5\LADPERF\1\105\MORT5\1\0.06\|
+~T|AUXFAB|Fábrica de ladrillo cerámico perforado de 1 pie de espesor, recibida con mortero de cemento M-5, incluso replanteo, aplomado y rejuntado.|
+~C|AUXPAV20|m²|Extendido, vibrado y corte de juntas de pavimento de hormigón e=20 cm|7.78|250926|0|
+~D|AUXPAV20|OF1A\1\0.075\PEON\1\0.224\MQ02019\1\0.112\MQ02030\1\0.112\|
+~T|AUXPAV20|Extendido, vibrado con regla vibrante, fratasado y corte de juntas de pavimento de hormigón de 20 cm de espesor.|
+~C|AX03006|m³|Excavación mecánica zanja, terreno tránsito|5.13|250926|0|
+~D|AX03006|PEON\1\0.011\MQ01055\1\0.106\|
+~C|AX04001|m³|Riego, carga/descarga D<= 3 km|5.78|250926|2|
+~C|AX04002|m³|Riego a humedad óptima para compactación 80 l/m³, A1-A3, D<=3 km|0.46|250926|0|
+~D|AX04002|AX04001\1\0.08\|
+~C|AX04010|m²|Perfilado del plano de fundación o rasante, a> 3 m.|0.32|250926|0|
+~D|AX04010|PEON\1\0.001\MQ01172\1\0.004\|
+~C|AX04015|m²|Compactación plano fundación, A1-A3, 95% PN, con riego D<= 3 km|0.62|250926|0|
+~D|AX04015|PEON\1\0.001\MQ01174\1\0.007\AX04002\1\0.3\|
+~C|AX04019|m³|Construcción terraplén, A1-A3, 100% PN o 96% PM, a> 3 m, D<= 3 km|1.29|250926|0|
+~D|AX04019|PEON\1\0.001\MQ01172\1\0.003\MQ01174\1\0.009\AX04002\1\1\|
+~C|AX04030|m²|Refino y planeo de camino a> 3 m|0.32|250926|0|
+~D|AX04030|PEON\1\0.001\MQ01172\1\0.004\|
+~C|AX06015|m³|Construcción capa granular, material seleccionado 20 mm, 98% PM, 10< e<= 20 cm, a> 3 m, D<= 3 km|6.98|250926|0|
+~D|AX06015|PEON\1\0.045\MQ01077\1\0.045\MQ01084\1\0.042\AX04002\1\1\|
+~C|AX06035|m³|Construcción capa granular, material seleccionado 20 mm, 98% PM, 10< e<= 20 cm, a<= 3 m, D<= 3 km|8.86|250926|0|
+~D|AX06035|PEON\1\0.06\MQ01045\1\0.06\MQ01083\1\0.06\AX04002\1\1\|
+~C|AX06052|t|Suministro de zahorra ZA 0/32, D<= 20 km|10.59|250926|0|
+~D|AX06052|MA02026\1\1\|
+~C|AX07002|m²|Escarificado superficial firmes granulares a> 3 m, e<= 20 cm|0.54|250926|0|
+~D|AX07002|PEON\1\0.001\MQ01077\1\0.008\|
+~C|AX07005|m|Limpieza cunetas con motoniveladora, profundidad<=70 cm, a> 3 m.|0.54|250926|0|
+~D|AX07005|PEON\1\0.001\MQ01077\1\0.008\|
+~C|AX07006|m|Limpieza cunetas con retroexcavadora, profundidad<=70 cm|2.54|250926|0|
+~D|AX07006|PEON\1\0.004\MQ01063\1\0.04\|
+~C|AX10031|m³|Extendido tierras hasta 10 m|0.31|250926|0|
+~D|AX10031|PEON\1\0.001\MQ01039\1\0.003\|
+~C|AX14008|m³|Hormigón HM-20/spb/40-20/X0, planta, D<=20 km|133.67|250926|0|
+~D|AX14008|PEON\1\1.4\MA03003\1\1\MQ02018\1\0.1\|
+~C|AX14012|m³|Hormigón HA-25/spb/40-20/X0-XC1-XC2, planta, D<=20 km|137.47|250926|0|
+~D|AX14012|PEON\1\1.4\MA03005\1\1\MQ02018\1\0.1\|
+~C|AX14030|m³|Puesta en obra hormigón volúmenes aislados < 1 m³|31.35|250926|0|
+~D|AX14030|PEON\1\1.4\|
+~C|AX14046|m³|Incremento para cada m³ de hormigón por producto de curado de hormigón|2.45|250926|0|
+~D|AX14046|MA03025\1\1\|
+~C|AX15006|m²|Malla electrosoldada ME 15x15 ø 8-8 mm, B500T, colocada|8.1|250926|0|
+~D|AX15006|OF1A\1\0.022\PEON\1\0.022\MA01050\1\1.1\MA01045\1\0.01\MQ01020\1\0.013\|
+~C|AX16001|m|Encofrado y desencofrado pavimento hormigón h<= 0,20 m|4.41|250926|0|
+~D|AX16001|OF1A\1\0.05\PEON\1\0.05\MA01033\1\0.004\MA01044\1\0.03\MA01045\1\0.02\MA01041\1\0.004\|
+~C|AX16002|m²|Encofrado y desencofrado madera zapatas, vigas riostras y encepados|23.86|250926|0|
+~D|AX16002|OF1A\1\0.29\PEON\1\0.29\MA01033\1\0.02\MA01044\1\0.15\MA01045\1\0.1\MA01041\1\0.02\|
+~C|AX16006|m²|Encofrado y desencofrado muros, h <= 1,5 m, vistos|29.12|250926|0|
+~D|AX16006|OF1A\1\0.46\PEON\1\0.46\MA01033\1\0.002\MA01038\1\0.06\MA01044\1\0.05\MA01045\1\0.05\MA01042\1\0.07\MQ01028\1\0.092\|
+~C|AX17001|m³|Construcción revestimiento hormigón cunetas|104.7|250926|0|
+~D|AX17001|OF1A\1\1.16\PEON\1\3.48\|
+~C|AX17007|m²|Construcción pavimento hormigón 15 cm, pendiente 10-20%|6.08|250926|0|
+~D|AX17007|OF1A\1\0.056\PEON\1\0.168\MQ02019\1\0.112\MQ02030\1\0.112\|
+~C|AX25018|m|Paso salvacuneta ø 0,4 m, terreno tránsito|97.31|250926|0|
+~D|AX25018|CUADA\1\0.35\MA09005\1\1\MQ01054\1\0.15\AX14008\1\0.221\AX03006\1\0.39\AX16002\1\1\AX04019\1\0.238\AX10031\1\0.175\|
+~C|AX25020|ud|Paramento, paso salvacuneta ø 0,4 m|65.26|250926|0|
+~D|AX25020|AX14008\1\0.217\AX14030\1\0.105\AX16006\1\1.132\|
+~C|CAM01|m²|PERFILADO Y REFINO DE PLATAFORMA SIN APORTE DE MATERIAL|1.66|250926|0|
+~D|CAM01|AX07002\1\1\AX04030\1\1\AX04015\1\1\PEON\1\0.008\|
+~T|CAM01|Perfilado, refino y regularización de plataforma, rasante, márgenes y bombeo del camino existente, sin aporte de material, incluso limpieza y desbroce ligero de plataforma y márgenes, escarificado superficial, humectación, compactación al 95% PN y retirada de elementos sueltos.|
+~C|CAM02|m²|PERFILADO Y REFINO DE PLATAFORMA CON APORTE DE ZAHORRA RECICLADA PARA BACHEO|3.62|250926|0|
+~D|CAM02|AX07002\1\1\AX04030\1\1\AX04015\1\1\PEON\1\0.008\ZARECH\1\0.11\TRANSZR\1\0.11\AX06015\1\0.05\|
+~T|CAM02|Perfilado, refino y regularización de plataforma de camino con aporte de zahorra artificial reciclada 0/32 para relleno de baches y restitución de rasante, en cuantía media de 0,05 m³/m², incluso limpieza y desbroce ligero de plataforma y márgenes, suministro y transporte del árido, escarificado, extendido, humectación, compactación y retirada de elementos sueltos.|
+~C|CAM03|m³|ZAHORRA ARTIFICIAL RECICLADA 0/32 EN CAPA DE FIRME e=20 cm|39.25|250926|0|
+~D|CAM03|AX06015\1\1\ZARECH\1\2.2\TRANSZR\1\2.2\|
+~T|CAM03|Zahorra artificial reciclada 0/32 con marcado CE en capa de firme de camino, incluso suministro en planta, transporte a obra, extendido, humectación, perfilado y compactación al 98% PM.|
+~C|CAM05|m²|PAVIMENTO DE HORMIGÓN HA-25 e=15 cm EN ZONAS DE FUERTE PENDIENTE|27.07|250926|0|
+~D|CAM05|AX14012\1\0.15\AX17007\1\1\AX14046\1\0.15\|
+~T|CAM05|Pavimento de hormigón HA-25 de 15 cm de espesor elaborado en planta, incluso extendido, vibrado con regla vibrante, fratasado, acabado rayado transversal antideslizante, curado con producto filmógeno, juntas de retracción serradas y juntas de construcción. El acero en malla electrosoldada y el encofrado lateral se abonan en partidas independientes.|
+~C|CAM06|m|DENTELLÓN TRANSVERSAL DE ANCLAJE DE PAVIMENTO 0,30x0,40 m|21.69|250926|0|
+~D|CAM06|AX03006\1\0.09\AX14012\1\0.075\MAB500S\1\5.2\OF1A\1\0.08\PEON\1\0.08\|
+~T|CAM06|Dentellón transversal de anclaje de pavimento de hormigón en tramos de fuerte pendiente, de 0,30 m de ancho y 0,40 m de canto total (0,25 m bajo la losa), en hormigón HA-25 solidario con la losa, incluso excavación, armado, hormigonado y relleno.|
+~C|CAM07|m²|ACERO EN MALLA ELECTROSOLDADA ME 15x15 Ø8-8 B500T EN PAVIMENTO|8.1|250926|0|
+~D|CAM07|OF1A\1\0.022\PEON\1\0.022\MA01050\1\1.1\MA01045\1\0.01\MQ01020\1\0.013\|
+~T|CAM07|Acero en malla electrosoldada ME 15x15 cm Ø8-8 mm B500T para armado de pavimento de hormigón, colocada en obra sobre separadores, incluidos solapes, atado y pérdidas.|
+~C|CAM08|m|ENCOFRADO Y DESENCOFRADO LATERAL DE PAVIMENTO DE HORMIGÓN|4.41|250926|0|
+~D|CAM08|OF1A\1\0.05\PEON\1\0.05\MA01033\1\0.004\MA01044\1\0.03\MA01045\1\0.02\MA01041\1\0.004\|
+~T|CAM08|Encofrado y desencofrado de bordes laterales y juntas de hormigonado de pavimento de hormigón hasta 0,20 m de altura, incluso desencofrante y retirada.|
+~C|CAMBASC|h|Camión basculante|55|250926|2|
+~C|COMP2MART|h|Compresor diesel dos martillos|12|250926|2|
+~C|CUADA|h|Cuadrilla A (Of. 1ª + Of. 2ª + 0,5 peón)|57.05|250926|1|
+~D|CUADA|OF1A\1\1\OF2A\1\1\PEON\1\0.5\|
+~C|CUADT|h|Cuadrilla colocación de tuberías (Of. 1ª + 2 Of. 2ª)|68.61|250926|1|
+~D|CUADT|OF1A\1\1\OF2A\1\2\|
+~C|DEM01|m²|DEMOLICIÓN DE BADÉN DE HORMIGÓN EXISTENTE CON MEDIOS MECÁNICOS|13.17|250926|0|
+~D|DEM01|OF1A\1\0.05\PEON\1\0.05\MQRETMART\1\0.06\PALCARG\1\0.08\MQMINIRET\1\0.017\CAMBASC\1\0.024\|
+~T|DEM01|Demolición de badén o losa de hormigón en masa o armado existente, de hasta 20 cm de espesor, con retroexcavadora con martillo rompedor, incluso corte de armaduras, carga sobre camión y transporte de los productos a planta de gestor autorizado. El canon de gestión se abona en el capítulo de Gestión de Residuos.|
+~C|DEM02|m²|FRESADO DE FIRME DE MEZCLA BITUMINOSA EXISTENTE HASTA 10 cm|2.65|250926|0|
+~D|DEM02|PEON\1\0.02\FRESAD\1\0.01\MQ02033\1\0.01\CAMBASC\1\0.006\|
+~T|DEM02|Fresado de pavimento de mezcla bituminosa en caliente existente hasta 10 cm de espesor, con fresadora en frío, incluso barrido de la superficie, carga del material fresado sobre camión y transporte a planta de gestor autorizado. El canon de gestión se abona en el capítulo de Gestión de Residuos.|
+~C|DEM03|m³|DEMOLICIÓN DE MURO DE FÁBRICA DE LADRILLO U HORMIGÓN|96.1|250926|0|
+~D|DEM03|OF2A\1\0.9\PEON\1\2.4\COMP2MART\1\0.9\MQ01063\1\0.1\CAMBASC\1\0.09\|
+~T|DEM03|Demolición de muro de fábrica de ladrillo, mampostería u hormigón en masa con compresor y martillos, incluso despeje de escombros, carga sobre camión y transporte de los productos a planta de gestor autorizado. El canon de gestión se abona en el capítulo de Gestión de Residuos.|
+~C|DRE001|m|PERFILADO DE CUNETA CON APORTACIÓN DE MATERIAL|6.19|250926|0|
+~D|DRE001|AX07006\1\1\AX07005\1\1\AX06052\1\0.21\AX06035\1\0.1\|
+~T|DRE001|Perfilado de cuneta longitudinal con aportación de zahorra ZA 0/32 (0,10 m³/m) para restitución de la sección, incluso limpieza, desbroce, retirada de sedimentos, suministro, extendido, humectación y compactación del material aportado y extendido de los productos resultantes en márgenes.|
+~C|DRE01|m|CUNETA DE HORMIGÓN HM-20 DE 0,80 m CON RESALTE LATERAL|43.91|250926|0|
+~D|DRE01|AX03006\1\0.158\AX14008\1\0.166\AX17001\1\0.158\AX16006\1\0.15\|
+~T|DRE01|Cuneta revestida de hormigón HM-20 ejecutada in situ, de 0,80 m de ancho total, formada por solera de 15 cm de espesor con pendiente transversal del 20 % y resalte lateral de 0,20 m de ancho que sobresale 0,15 m sobre el fondo de la cuneta (sección de hormigón 0,158 m²/m), incluso excavación y perfilado de la caja, preparación y compactación del apoyo, encofrado del resalte, hormigonado, vibrado, fratasado, juntas, curado y conexiones.|
+~C|DRE02|m|PERFILADO DE CUNETA SIN APORTACIÓN DE MATERIAL|3.08|250926|0|
+~D|DRE02|AX07006\1\1\AX07005\1\1\|
+~T|DRE02|Perfilado de cuneta longitudinal de tierras sin aportación de material, restituyendo su sección hidráulica y pendiente, incluso limpieza, desbroce, retirada de sedimentos y extendido de los productos resultantes en márgenes.|
+~C|DRE05|m²|BADÉN DE HORMIGÓN ARMADO e=20 cm|46.07|250926|0|
+~D|DRE05|AX14012\1\0.2\AUXPAV20\1\1\AX15006\1\1\AX14046\1\0.2\AX16001\1\0.5\|
+~T|DRE05|Badén de hormigón armado de 20 cm de espesor con hormigón HA-25 elaborado en planta, armado con malla electrosoldada ME 15x15 Ø8-8 B500T colocada sobre separadores, incluso encofrado y desencofrado de bordes, extendido, vibrado, fratasado, acabado rugoso antideslizante, curado con producto filmógeno y juntas de retracción serradas. La demolición del badén existente y la preparación de la explanada se abonan en partidas independientes.|
+~C|DRE08|m|PASACUNETAS CON TUBO DE HORMIGÓN Ø400 mm|97.31|250926|0|
+~D|DRE08|AX25018\1\1\|
+~T|DRE08|Paso salvacuneta en accesos con tubo de hormigón machihembrado Ø400 mm, sin paramentos, incluso excavación en terreno de tránsito, suministro y colocación del tubo, cama y envolvente de hormigón HM-20, encofrado y relleno compactado.|
+~C|DRE09|ud|PARAMENTO DE PASACUNETAS Ø400|65.26|250926|0|
+~D|DRE09|AX25020\1\1\|
+~T|DRE09|Paramento de boca de paso salvacuneta Ø400 en hormigón HM-20 encofrado, completamente terminado.|
+~C|DRE10|m|CANAL DE HORMIGÓN HM-20 DE 0,60x0,50 m PARA ENCAUZAMIENTO HASTA ARROYO|70.22|250926|0|
+~D|DRE10|AX03006\1\0.585\AX14008\1\0.285\AX16006\1\1\|
+~T|DRE10|Canal abierto de hormigón HM-20 de sección rectangular de 0,60 m de ancho y 0,50 m de altura libre (sección hidráulica equivalente a tubo Ø600), con solera y cajeros de 0,15 m de espesor, para encauzamiento de las aguas del drenaje transversal desde el pie del muro hasta el arroyo, incluso excavación, encofrado interior, hormigonado, juntas y curado.|
+~C|DTA100|ud|ARQUETA DE ENTRADA DE FÁBRICA DE LADRILLO PARA CAÑO Ø1000|839.74|250926|0|
+~D|DTA100|AX03006\1\7.484\AUXFAB\1\11.417\AX14008\1\1.235\|
+~T|DTA100|Arqueta de entrada aguas arriba de caño Ø1000 con paredes de fábrica de ladrillo perforado de 1 pie recibido con mortero de cemento M-5 y solera de hormigón HM-20, incluso excavación, conexión con cuneta y caño, completamente terminada.|
+~C|DTA40|ud|ARQUETA DE ENTRADA DE FÁBRICA DE LADRILLO PARA CAÑO Ø400|241.77|250926|0|
+~D|DTA40|AX03006\1\1.584\AUXFAB\1\3.576\AX14008\1\0.257\|
+~T|DTA40|Arqueta de entrada aguas arriba de caño Ø400 con paredes de fábrica de ladrillo perforado de 1 pie recibido con mortero de cemento M-5 y solera de hormigón HM-20, incluso excavación, conexión con cuneta y caño, completamente terminada.|
+~C|DTA60|ud|ARQUETA DE ENTRADA DE FÁBRICA DE LADRILLO PARA CAÑO Ø600|426.71|250926|0|
+~D|DTA60|AX03006\1\3.705\AUXFAB\1\5.97\AX14008\1\0.561\|
+~T|DTA60|Arqueta de entrada aguas arriba de caño Ø600 con paredes de fábrica de ladrillo perforado de 1 pie recibido con mortero de cemento M-5 y solera de hormigón HM-20, incluso excavación, conexión con cuneta y caño, completamente terminada.|
+~C|DTB100|ud|BOQUILLA DE SALIDA CON ALETAS PARA CAÑO Ø1000|739.59|250926|0|
+~D|DTB100|AX03006\1\9.019\AX16006\1\13.334\AX14008\1\2.282\|
+~T|DTB100|Boquilla de salida aguas abajo de caño Ø1000 con muro frontal, aletas y solera de hormigón HM-20, incluso excavación, encofrado y desencofrado, hormigonado, vibrado y curado, completamente terminada.|
+~C|DTB40|ud|BOQUILLA DE SALIDA CON ALETAS PARA CAÑO Ø400|190.07|250926|0|
+~D|DTB40|AX03006\1\1.781\AX16006\1\4.005\AX14008\1\0.481\|
+~T|DTB40|Boquilla de salida aguas abajo de caño Ø400 con muro frontal, aletas y solera de hormigón HM-20, incluso excavación, encofrado y desencofrado, hormigonado, vibrado y curado, completamente terminada.|
+~C|DTB60|ud|BOQUILLA DE SALIDA CON ALETAS PARA CAÑO Ø600|326.41|250926|0|
+~D|DTB60|AX03006\1\2.968\AX16006\1\6.408\AX14008\1\0.932\|
+~T|DTB60|Boquilla de salida aguas abajo de caño Ø600 con muro frontal, aletas y solera de hormigón HM-20, incluso excavación, encofrado y desencofrado, hormigonado, vibrado y curado, completamente terminada.|
+~C|DTC100|m|CAÑO Ø1000: EXCAVACIÓN, CAMA Y ENVOLVENTE DE HORMIGÓN HM-20 Y RELLENO (SIN TUBO)|162.34|250926|0|
+~D|DTC100|AX03006\1\2.771\AX16002\1\1.36\AX14008\1\0.81\DTR07\1\0.867\|
+~T|DTC100|Obra de drenaje transversal con caño Ø1000: excavación en zanja, encofrado, cama y envolvente de hormigón HM-20 y relleno compactado de zanja, por metro de caño, sin incluir el tubo.|
+~C|DTC40|m|CAÑO Ø400: EXCAVACIÓN, CAMA Y ENVOLVENTE DE HORMIGÓN HM-20 Y RELLENO (SIN TUBO)|51.35|250926|0|
+~D|DTC40|AX03006\1\0.757\AX16002\1\0.64\AX14008\1\0.218\DTR07\1\0.358\|
+~T|DTC40|Obra de drenaje transversal con caño Ø400: excavación en zanja, encofrado, cama y envolvente de hormigón HM-20 y relleno compactado de zanja, por metro de caño, sin incluir el tubo.|
+~C|DTC60|m|CAÑO Ø600: EXCAVACIÓN, CAMA Y ENVOLVENTE DE HORMIGÓN HM-20 Y RELLENO (SIN TUBO)|82.33|250926|0|
+~D|DTC60|AX03006\1\1.282\AX16002\1\0.88\AX14008\1\0.377\DTR07\1\0.51\|
+~T|DTC60|Obra de drenaje transversal con caño Ø600: excavación en zanja, encofrado, cama y envolvente de hormigón HM-20 y relleno compactado de zanja, por metro de caño, sin incluir el tubo.|
+~C|DTR02|m|TUBO DE HORMIGÓN MACHIHEMBRADO Ø1000 mm COLOCADO|130.63|250926|0|
+~D|DTR02|CUADT\1\0.6\MA09011\1\1\MQ01063\1\0.207\|
+~T|DTR02|Tubo de hormigón machihembrado de Ø1000 mm para obra de drenaje transversal, incluso suministro, colocación en zanja con medios mecánicos, alineación y montaje de juntas. La excavación, la cama, la envolvente de hormigón y el relleno de la zanja se abonan en la partida de caño correspondiente.|
+~C|DTR03|m|TUBO DE HORMIGÓN MACHIHEMBRADO Ø600 mm COLOCADO|65.17|250926|0|
+~D|DTR03|CUADT\1\0.4\MA09007\1\1\MQ01054\1\0.2\|
+~T|DTR03|Tubo de hormigón machihembrado de Ø600 mm para obra de drenaje transversal, incluso suministro, colocación en zanja con medios mecánicos, alineación y montaje de juntas. La excavación, la cama, la envolvente de hormigón y el relleno de la zanja se abonan en la partida de caño correspondiente.|
+~C|DTR04|m|TUBO DE HORMIGÓN MACHIHEMBRADO Ø400 mm COLOCADO|42.16|250926|0|
+~D|DTR04|CUADT\1\0.3\MA09005\1\1\MQ01054\1\0.15\|
+~T|DTR04|Tubo de hormigón machihembrado de Ø400 mm para obra de drenaje transversal, incluso suministro, colocación en zanja con medios mecánicos, alineación y montaje de juntas. La excavación, la cama, la envolvente de hormigón y el relleno de la zanja se abonan en la partida de caño correspondiente.|
+~C|DTR07|m³|Relleno compactado de zanja de drenaje transversal|8.54|250926|0|
+~D|DTR07|PEON\1\0.06\MQ01051\1\0.06\MQ01083\1\0.06\AX04002\1\1\|
+~T|DTR07|Relleno de zanja con material seleccionado de la excavación, extendido y compactado al 100% PN en tongadas, incluso riego.|
+~C|ESC03|m³|EXCAVACIÓN EN CIMENTACIÓN DE MURO DE ESCOLLERA|5.13|250926|0|
+~D|ESC03|PEON\1\0.011\MQ01055\1\0.106\|
+~T|ESC03|Excavación mecánica en zanja para cimentación de muro de escollera, en terreno de tránsito, incluso carga de los productos para su reutilización en la propia obra.|
+~C|ESC04|m³|ESCOLLERA DE BLOQUES > 0,80 m COLOCADA EN MURO|66.75|250926|0|
+~D|ESC04|MQ01059\1\0.4\PEON\1\0.4\MA02038\1\1.25\|
+~T|ESC04|Escollera de bloques de roca de tamaño > 0,80 m, incluso suministro a pie de obra y colocación individual con retroexcavadora, acuñada y ajustada, y acuñado de los huecos del trasdós con ripios.|
+~C|ESC05|m³|RELLENO DRENANTE DE GRAVA GRUESA Y BOLOS EN TRASDÓS DE MURO DE ESCOLLERA|23.08|250926|0|
+~D|ESC05|GRAV\1\1\PEON\1\0.06\MQ01051\1\0.06\MQ01083\1\0.06\|
+~T|ESC05|Relleno drenante en trasdós de muro de escollera con grava gruesa 40/100 mm limpia, con contenido de finos inferior al 5 %, y bolos o piedra de 100 a 300 mm en contacto con la escollera, incluso suministro de los materiales, extendido y compactación por tongadas.|
+~C|ESC06|m²|GEOTEXTIL NO TEJIDO 250 g/m² EN TRASDÓS DE MURO|2.3|250926|0|
+~D|ESC06|OF1A\1\0.005\PEON\1\0.01\GTXNT250\1\1.1\|
+~T|ESC06|Geotextil no tejido de 250 g/m² como filtro entre terreno y relleno drenante del trasdós, incluso solapes.|
+~C|ESC07|m|TUBO DREN PE CORRUGADO RANURADO Ø200 mm EN TRASDÓS|19.28|250926|0|
+~D|ESC07|OF1A\1\0.1\PEON\1\0.1\TUBDREN200\1\1\MQ01063\1\0.02\|
+~T|ESC07|Drenaje subterráneo del trasdós del muro con tubo de polietileno corrugado ranurado Ø200 mm, incluso suministro, colocación sobre la solera de hormigón, uniones y conexión a la salida de aguas. La solera de hormigón y el relleno drenante que lo envuelve se abonan en sus partidas independientes.|
+~C|ESC08|m³|HORMIGÓN HM-20 EN JUNTAS DE CIMENTACIÓN DE ESCOLLERA Y SOLERA DE DREN|133.67|250926|0|
+~D|ESC08|PEON\1\1.4\MA03003\1\1\MQ02018\1\0.1\|
+~T|ESC08|Hormigón HM-20 elaborado en planta y puesto en obra en el relleno de juntas entre bloques de la escollera de cimentación y en la solera de apoyo del tubo dren, incluso vibrado y curado.|
+~C|ESC09|m³|RELLENO COMPACTADO EN TRASDÓS DE MURO CON MATERIAL SELECCIONADO DE APORTACIÓN|23.08|250926|0|
+~D|ESC09|PEON\1\0.06\MQ01051\1\0.06\MQ01083\1\0.06\AX04002\1\1\SUELSEL\1\1.15\|
+~T|ESC09|Relleno de la zona desprendida en trasdós del muro, desde la base del relleno drenante hasta el eje del camino, con material seleccionado de aportación, incluso suministro, extendido y compactación por tongadas al 100% PN y riego.|
+~C|ESC10|m³|DESMONTAJE DE ESCOLLERA Y BOLOS DEL MURO EXISTENTE|15.37|250926|0|
+~D|ESC10|MQ01059\1\0.15\PEON\1\0.15\|
+~T|ESC10|Desmontaje selectivo con retroexcavadora de los bloques de escollera y bolos del muro existente, acopio de piezas aprovechables y carga de sobrantes.|
+~C|ESC11|m|RECONSTRUCCIÓN DE MURO DE ESCOLLERA CON LA GEOMETRÍA DEL MURO EXISTENTE|414.11|250926|0|
+~D|ESC11|ESC10\1\1\ESC03\1\1.686\ESC04\1\4.105\ESC05\1\1.348\ESC06\1\2.596\ESC08\1\0.506\ESC12\1\0.085\|
+~T|ESC11|Reconstrucción de muro de escollera en la margen del arroyo con la misma geometría del muro existente, de altura comprendida entre 2,00 y 2,50 m, con bloques de roca de tamaño > 0,80 m colocados individualmente con retroexcavadora y acuñados. Incluye desmontaje y retirada de restos del muro existente, excavación de la cimentación, escollera de cimiento con juntas hormigonadas con HM-20 y escollera de alzado, acuñado de los huecos del trasdós con ripios, relleno drenante de grava gruesa y bolos en trasdós con geotextil filtro, capa de coronación de hormigón HM-20 de 5 cm de espesor, perfilado final y todos los medios necesarios para su completa ejecución.|
+~C|ESC12|m³|HORMIGÓN HM-20 EN CAPA DE CORONACIÓN DE MURO DE ESCOLLERA|133.67|250926|0|
+~D|ESC12|PEON\1\1.4\MA03003\1\1\MQ02018\1\0.1\|
+~T|ESC12|Hormigón HM-20 elaborado en planta y puesto en obra en capa de coronación de muro de escollera, incluso regleado, vibrado, acabado superior y curado.|
+~C|EST03|m²|RECONSTRUCCIÓN DE MURO DE FÁBRICA DE LADRILLO PERFORADO DE 1 PIE|55.73|250926|0|
+~D|EST03|AUXFAB\1\1\|
+~T|EST03|Reconstrucción de muro de fábrica de ladrillo cerámico perforado de 1 pie de espesor, recibida con mortero de cemento M-5, incluso replanteo, aplomado, encuentros con la fábrica existente, remate de coronación y rejuntado. La cimentación se abona en su partida independiente.|
+~C|EST04|m|CIMENTACIÓN CORRIDA DE HORMIGÓN ARMADO PARA MURO DE FÁBRICA|87.83|250926|0|
+~D|EST04|AX03006\1\0.45\AX14008\1\0.075\AX14012\1\0.375\MAB500S\1\10.6\OF1A\1\0.2\PEON\1\0.2\|
+~T|EST04|Cimentación corrida de muro de fábrica con hormigón armado HA-25 elaborado en planta, de 0,75 m de ancho y 0,50 m de canto, sobre capa de hormigón de limpieza HM-20 de 10 cm de espesor, armada con acero B500S en cuantía de 10,6 kg/m, incluso excavación, ferrallado, vertido, vibrado y curado.|
+~C|FRESAD|h|Fresadora de pavimentos en frío, ancho 1,0 m|160|250926|2|
+~C|GONDOLA|ud|Transporte de maquinaria en camión góndola, ida y vuelta|480|250926|2|
+~C|GRAV|m³|Grava gruesa 40/100 mm y bolos 100-300 mm para trasdós|15|250926|3|
+~C|GTXNT250|m²|Geotextil no tejido 250 g/m²|1.78|250926|3|
+~C|LADPERF|ud|Ladrillo cerámico perforado 24x11,5x7 cm|0.15|250926|3|
+~C|MA01033|m³|Madera encofrar|496.36|250926|3|
+~C|MA01038|ud|Panel metálico 50x100 cm con accesorios|30.88|250926|3|
+~C|MA01041|l|Aceite de desencofrado, encofrados absorbentes|5.57|250926|3|
+~C|MA01042|l|Aceite de desencofrado, encofrados metálicos|4.88|250926|3|
+~C|MA01044|kg|Puntas|3.54|250926|3|
+~C|MA01045|kg|Alambre|0.99|250926|3|
+~C|MA01050|m²|Malla electrosoldada ME 15x15 ø 8-8 B500T|5.95|250926|3|
+~C|MA02026|t|Zahorra ZA 0/32|10.59|250926|3|
+~C|MA02038|m³|Escollera de roca, tamaño > 0,80 m|20.6|250926|3|
+~C|MA03003|m³|Hormigón HM-20/spb/40-20/X0|102|250926|3|
+~C|MA03005|m³|Hormigón HA-25/spb/40-20/X0-XC1-XC2|105.8|250926|3|
+~C|MA03025|m³|Incremento para cada m³ de hormigón por producto de curado de hormigón|2.45|250926|3|
+~C|MA09005|m|Tubo hormigón machihembrado ø 0,40 m|15.82|250926|3|
+~C|MA09007|m|Tubo hormigón machihembrado ø 0,60 m|30.05|250926|3|
+~C|MA09011|m|Tubo hormigón machihembrado ø 1,00 m|76.78|250926|3|
+~C|MAB500S|kg|Acero B500S|1.4|250926|3|
+~C|MORT5|m³|Mortero de cemento M-5 elaborado en obra|94.8|250926|3|
+~C|MQ01020|h|Camión volquete grúa hasta 130 CV (96 kW)|41.71|250926|2|
+~C|MQ01028|h|Camión volquete grúa 241/310 CV (178/228 kW)|52.03|250926|2|
+~C|MQ01039|h|Tractor orugas 161/190 CV (119/140 kW)|96.41|250926|2|
+~C|MQ01045|h|Tractor ruedas hasta 130 CV (96 kW)|59.76|250926|2|
+~C|MQ01051|h|Minicargadora ruedas 31/70 CV (23/51 kW)|54.57|250926|2|
+~C|MQ01054|h|Retrocargo hasta 70 CV (51 kW), 3,0 t, cazo: 0,60-0,16 m³, cuchara 0,28 m³|38.41|250926|2|
+~C|MQ01055|h|Retrocargo 71/100 CV, (52/74 kW), 8 t, cazo: 0,90-0,18 m³, cuchara 1,00 m³|46.03|250926|2|
+~C|MQ01059|h|Retroexcavadora orugas hidráulica 161/190 CV (119/140 kW), 24 t, cazo 1,40 m³|80.09|250926|2|
+~C|MQ01063|h|Retroexcavadora ruedas hidráulica hasta 130 CV (96 kW), 16 t, cazo 0,70 m³|61.25|250926|2|
+~C|MQ01077|h|Motoniveladora 131/160 CV (97/118 kW)|65.29|250926|2|
+~C|MQ01083|h|Compactador vibro hasta 130 CV (96 kW)|57.86|250926|2|
+~C|MQ01084|h|Compactador vibro 131/160 CV (97/118 kW)|61.14|250926|2|
+~C|MQ01172|h|Motoniveladora 191/240 CV (141/177 kW)|74.97|250926|2|
+~C|MQ01174|h|Compactador vibro 161/190 CV (119/140 kW)|65.16|250926|2|
+~C|MQ02018|h|Vibrador hormigón, sin mano de obra|3.24|250926|2|
+~C|MQ02019|h|Regla vibrante, sin mano de obra|5.12|250926|2|
+~C|MQ02030|h|Cortadora de juntas hasta 30 CV, sin mano de obra|4.12|250926|2|
+~C|MQ02033|h|Barredora|26.74|250926|2|
+~C|MQMINIRET|h|Miniretrocargadora|47|250926|2|
+~C|MQRETMART|h|Retroexcavadora hidráulica pequeña con martillo|74|250926|2|
+~C|MT01|m²|PREPARACIÓN DE EXPLANADA BAJO PAVIMENTO: PERFILADO, RIEGO Y COMPACTACIÓN|0.94|250926|0|
+~D|MT01|AX04010\1\1\AX04015\1\1\|
+~T|MT01|Preparación del plano de fundación bajo pavimento de hormigón o capa de zahorra: perfilado de la rasante, riego a humedad óptima y compactación al 95% PN.|
+~C|OF1A|h|Oficial de 1ª|23.09|250926|1|
+~C|OF2A|h|Oficial de 2ª|22.76|250926|1|
+~C|OT26068##\0||PROYECTO CONSTRUCTIVO DE ACONDICIONAMIENTO DE DIVERSOS TRAMOS DE CAMINOS RURALES EN EL TÉRMINO MUNICIPAL DE ESTEPONA|856326.01|250926|0|
+~D|OT26068##|01\1\1\02\1\1\03\1\1\04\1\1\05\1\1\06\1\1\07\1\1\08\1\1\|
+~C|PALCARG|h|Pala cargadora|54.25|250926|2|
+~C|PEON|h|Peón|22.39|250926|1|
+~C|RCD01|ud|GESTIÓN DE RESIDUOS SEGÚN ESTUDIO DE GESTIÓN DE RESIDUOS|4614.79|250926|0|
+~T|RCD01|Gestión de los residuos de construcción y demolición generados en la obra según el Estudio de Gestión de Residuos del proyecto, que comprende el canon de entrega a gestor autorizado del hormigón procedente de la demolición de badenes, de la fábrica de ladrillo del muro demolido y de la mezcla bituminosa fresada, la gestión de los residuos generados durante la ejecución (restos pétreos, madera, plástico, papel y cartón, vidrio, yeso, metales, basuras y residuos peligrosos) y los gastos de gestión, de acuerdo con el desglose del anejo de Gestión de Residuos. La carga y el transporte de los residuos hasta la planta del gestor están incluidos en las unidades de obra que los generan.|
+~C|SUELSEL|m³|Material seleccionado de aportación para rellenos|12.64|250926|3|
+~C|SYS01|ud|SEGURIDAD Y SALUD SEGÚN ESTUDIO DE SEGURIDAD Y SALUD|13540.18|250926|0|
+~T|SYS01|Medidas de seguridad y salud durante la ejecución de las obras según el presupuesto del Estudio de Seguridad y Salud del proyecto, que comprende medicina preventiva y primeros auxilios, protecciones individuales, protecciones colectivas, señalización y balizamiento, formación y recurso preventivo, de acuerdo con el desglose del anejo de Seguridad y Salud.|
+~C|TAL01|m²|PERFILADO Y SANEO DE TALUD CON RETROEXCAVADORA|1.45|250926|0|
+~D|TAL01|PEON\1\0.01\MQ01063\1\0.02\|
+~T|TAL01|Saneo, limpieza y perfilado de talud con retroexcavadora, incluso retirada de bloques, tierras y materiales inestables o desprendidos, regularización de la superficie y carga de los productos para su reutilización en la propia obra.|
+~C|TP03|ud|TRASLADO DE MAQUINARIA A CAMINO|480|250926|0|
+~D|TP03|GONDOLA\1\1\|
+~T|TP03|Traslado a cada camino de actuación de toda la maquinaria y los equipos necesarios para la completa ejecución de los trabajos, cualquiera que sea su número y tipo (motoniveladora, compactador, retroexcavadora, equipos de hormigonado y demás medios), mediante camión góndola u otros medios de transporte, incluso carga, descarga, desplazamientos entre tajos, retirada y retorno. Se abona una sola unidad por camino, con independencia del número de máquinas y de traslados que resulten necesarios.|
+~C|TRANSZR|t|Transporte de árido reciclado desde planta a obra, 100 km|9.67|250926|2|
+~C|TUBDREN200|m|Tubo de polietileno corrugado ranurado Ø200 mm para drenaje|13.5|250926|3|
+~C|ZARECH|t|Zahorra artificial reciclada 0/32 con marcado CE, en planta|5|250926|3|
+~M|01\TP03|1\1\|11|\Camino Río Velerín / traslado de equipo\1\\\\\Camino de La Charca de Las Nutrias / traslado de equipo\1\\\\\Camino de Los Polvitos (1) / traslado de equipo\1\\\\\Camino de Los Polvitos (2) / traslado de equipo\1\\\\\Camino de La Alberdina / traslado de equipo\1\\\\\Camino Cuesta de Mojones / traslado de equipo\1\\\\\Camino La Cala Alta / traslado de equipo\1\\\\\Camino Pantoja / traslado de equipo\1\\\\\Camino La Malagueña / traslado de equipo\1\\\\\Camino del Castor / traslado de equipo\1\\\\\Camino Nicola-Velerín / traslado de equipo\1\\\\1\\\\\\|
+~M|02\DEM01|2\1\|716.99|\Camino de Los Polvitos (1) / badén existente PK 0+565,20 a 0+573,80\\8.6\5\\\Camino de Los Polvitos (2) / badén existente PK 0+270,80 a 0+282,60\\11.8\6\\\Camino Cuesta de Mojones / badén existente en ramal final, longitud 86,17 m y anchura 7,00 m\1\86.17\7\\1\\\\\\|
+~M|02\DEM02|2\2\|3759.75|\Camino de Los Polvitos (2) / fresado PK 0+000,00 a 0+270,80\\270.8\6\\\Camino Pantoja / fresado PK 1+211,10 a 1+635,00\\423.9\5\\\Camino Pantoja / fresado en acceso a finca PK 1+537,30 (MD)\\10.44\1.48\\1\\\\\\|
+~M|02\DEM03|2\3\|5.6|\Camino de Los Polvitos (2) / muro de fábrica de ladrillo PK 0+214,70 a 0+224,60 (esp. 0,30 m; altura media estimada 1,50 m)\1\12.44\0.3\1.5\1\\\\\\|
+~M|03\CAM01|3\1\|37676.17|\Camino Río Velerín / perfilado PK 0+000,00 a 1+995,00\\1995\5\\\Camino Río Velerín / perfilado de acceso a finca PK 1+018,10 (MI)\\4.35\2.08\\\Camino Río Velerín / perfilado de acceso a finca PK 1+666,50 (MD)\\9.12\1.91\\\Camino Río Velerín / perfilado de acceso a finca PK 1+740,20 (MD)\\6.53\2.38\\\Camino Río Velerín / perfilado de acceso a finca PK 1+819,70 (MD)\\6.03\2.1\\\Camino de La Charca de Las Nutrias / perfilado PK 0+012,33 a 0+846,00\\833.67\5\\\Camino de La Charca de Las Nutrias / perfilado de acceso a finca PK 0+026,00 (MI)\\11.99\3.6\\\Camino de La Charca de Las Nutrias / perfilado de acceso a finca PK 0+119,50 (MD)\\14.16\3.48\\\Camino Cuesta de Mojones / perfilado PK 0+000,00 a 0+211,70\\211.7\5\\\Camino Cuesta de Mojones / perfilado PK 0+550,60 a 0+675,00\\124.4\5\\\Camino La Cala Alta / perfilado PK 0+330,00 a 1+153,10\\823.1\5\\\Camino La Cala Alta / perfilado PK 1+332,90 a 1+590,00\\257.1\5\\\Camino La Cala Alta / perfilado de acceso a finca PK 0+939,70 (MD)\\7.31\3.32\\\Camino Pantoja / perfilado PK 0+000,00 a 1+211,10\\1211.1\5\\\Camino Pantoja / perfilado de acceso a finca PK 0+194,50 (MD)\\15.42\2.07\\\Camino Pantoja / perfilado de acceso a finca PK 0+267,10 (MD)\\11.83\2.71\\\Camino Pantoja / perfilado de acceso a finca PK 0+303,30 (MI)\\16.83\2.71\\\Camino La Malagueña / perfilado PK 0+000,00 a 1+630,00\\1630\5\\\Camino La Malagueña / perfilado de acceso a finca PK 0+990,50 (MI)\\4.57\3.25\\\Camino Nicola-Velerín / perfilado PK 0+000,00 a 0+390,00\\390\5\\1\\\\\\|
+~M|03\CAM02|3\2\|13780.41|\Camino de La Alberdina / perfilado con aporte PK 0+000,00 a 0+083,70\\83.7\5\\\Camino La Cala Alta / perfilado con aporte PK 0+086,80 a 0+330,00\\243.2\5\\\Camino La Cala Alta / perfilado con aporte PK 1+153,10 a 1+332,90\\179.8\5\\\Camino de La Charca de Las Nutrias / bajo losa de transición PK 0+000,00 a 0+012,33 (61,63 m²; ancho 5,00 m)\\12.33\5\\\Camino de Los Polvitos (1) / bajo losa PK 0+000,00 a 0+335,60\\335.6\5\\\Camino de Los Polvitos (1) / bajo losa PK 0+335,60 a 0+523,00\\187.4\5\\\Camino de Los Polvitos (1) / bajo losa PK 0+523,00 a 0+682,00\\159\5\\\Camino de Los Polvitos (1) / bajo losa de acceso a finca PK 0+211,50 (MI)\\8.13\3.31\\\Camino de Los Polvitos (1) / bajo losa de acceso a finca PK 0+296,40 (MI)\\12.36\3.7\\\Camino de Los Polvitos (2) / bajo losa PK 0+000,00 a 0+270,80\\270.8\6\\\Camino de La Alberdina / bajo losa PK 0+083,70 a 0+427,00\\343.3\5\\\Camino de La Alberdina / bajo losa de acceso a finca PK 0+160,00 (MD)\\9.61\2.14\\\Camino de La Alberdina / bajo losa de acceso a finca PK 0+180,70 (MI)\\5.21\2.02\\\Camino de La Alberdina / bajo losa de acceso a finca PK 0+199,80 (MI)\\3.74\4.61\\\Camino de La Alberdina / bajo losa de acceso a finca PK 0+265,30 (MD)\\5.59\5.19\\\Camino de La Alberdina / bajo losa de acceso a finca PK 0+350,70 (MD)\\5.75\2.6\\\Camino Cuesta de Mojones / bajo losa PK 0+211,70 a 0+550,60\\338.9\5\\\Camino Cuesta de Mojones / bajo losa de acceso a finca PK 0+443,90 (MI)\\6.51\3.48\\\Camino Cuesta de Mojones / bajo losa de acceso a finca PK 0+469,50 (MD)\\6.78\2.3\\\Camino Cuesta de Mojones / bajo losa de acceso a finca PK 0+508,00 (MI)\\6.46\1.6\\\Camino La Cala Alta / bajo losa en curva PK 0+000,00 a 0+086,80\\86.8\5\\\Camino Pantoja / bajo losa PK 1+211,10 a 1+635,00\\423.9\5\\\Camino Pantoja / bajo losa de acceso a finca PK 1+537,30 (MD)\\10.44\1.48\\\Camino de Los Polvitos (1) / a deducir badén PK 0+565,20 a 0+573,80\-1\8.6\5\\1\\\\\\|
+~M|03\MT01|3\3\|5964.91|\Camino de Los Polvitos (1) / bajo badén PK 0+565,20 a 0+573,80\\8.6\5\\\Camino de Los Polvitos (2) / bajo badén PK 0+270,80 a 0+282,60\\11.8\6\\\Camino Cuesta de Mojones / bajo badén en ramal final\1\86.17\7\\\Camino del Castor / bajo zahorra PK 0+000,00 a 0+689,00\\689\5\\\Camino del Castor / bajo zahorra PK 0+689,00 a 0+975,00\\286\5\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+184,20 (MD)\\9.41\5.43\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+206,60 (MD)\\7.04\3.08\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+231,00 (MD)\\7.45\1.73\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+264,80 (MD)\\7.35\5.75\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+327,50 (MD)\\5.22\4.49\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+372,90 (MD)\\9.08\2.78\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+409,20 (MD)\\9.95\3.38\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+559,40 (MD)\\6.37\2.13\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+617,60 (MD)\\13.4\5.46\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+770,20 (MD)\\8.27\2.46\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+879,00 (MD)\\7.86\4.27\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+902,00 (MD)\\3.95\0.91\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+925,90 (MD)\\6.8\1.95\\\Camino del Castor / bajo zahorra de acceso a finca PK 0+957,20 (MD)\\4.48\1.16\\1\\\\\\|
+~M|03\CAM03|3\4\|1049.59|\Camino del Castor / zahorra e=0,20 m PK 0+000,00 a 0+689,00\\689\5\0.2\\Camino del Castor / zahorra e=0,20 m PK 0+689,00 a 0+975,00\\286\5\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+184,20 (MD)\\9.41\5.43\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+206,60 (MD)\\7.04\3.08\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+231,00 (MD)\\7.45\1.73\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+264,80 (MD)\\7.35\5.75\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+327,50 (MD)\\5.22\4.49\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+372,90 (MD)\\9.08\2.78\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+409,20 (MD)\\9.95\3.38\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+559,40 (MD)\\6.37\2.13\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+617,60 (MD)\\13.4\5.46\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+770,20 (MD)\\8.27\2.46\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+879,00 (MD)\\7.86\4.27\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+902,00 (MD)\\3.95\0.91\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+925,90 (MD)\\6.8\1.95\0.2\\Camino del Castor / zahorra e=0,20 m en acceso a finca PK 0+957,20 (MD)\\4.48\1.16\0.2\1\\\\\\|
+~M|03\TAL01|3\5\|1544.4|\Camino La Cala Alta / talud PK 0+886,60 a 0+935,80\1\47.96\4\\\Camino Pantoja / talud PK 0+872,50 a 0+906,10\1\42.6\4\\\Camino Pantoja / talud PK 0+906,10 a 1+212,30\1\295.54\4\\1\\\\\\|
+~M|04\CAM05|4\1\|11246.91|\Camino de La Charca de Las Nutrias / losa de transición PK 0+000,00 a 0+012,33 (61,63 m²; ancho 5,00 m)\\12.33\5\\\Camino de Los Polvitos (1) / losa PK 0+000,00 a 0+335,60\\335.6\5\\\Camino de Los Polvitos (1) / losa PK 0+335,60 a 0+523,00\\187.4\5\\\Camino de Los Polvitos (1) / losa PK 0+523,00 a 0+682,00\\159\5\\\Camino de Los Polvitos (1) / losa de acceso a finca PK 0+211,50 (MI)\\8.13\3.31\\\Camino de Los Polvitos (1) / losa de acceso a finca PK 0+296,40 (MI)\\12.36\3.7\\\Camino de Los Polvitos (2) / losa PK 0+000,00 a 0+270,80\\270.8\6\\\Camino de La Alberdina / losa PK 0+083,70 a 0+427,00\\343.3\5\\\Camino de La Alberdina / losa de acceso a finca PK 0+160,00 (MD)\\9.61\2.14\\\Camino de La Alberdina / losa de acceso a finca PK 0+180,70 (MI)\\5.21\2.02\\\Camino de La Alberdina / losa de acceso a finca PK 0+199,80 (MI)\\3.74\4.61\\\Camino de La Alberdina / losa de acceso a finca PK 0+265,30 (MD)\\5.59\5.19\\\Camino de La Alberdina / losa de acceso a finca PK 0+350,70 (MD)\\5.75\2.6\\\Camino Cuesta de Mojones / losa PK 0+211,70 a 0+550,60\\338.9\5\\\Camino Cuesta de Mojones / losa de acceso a finca PK 0+443,90 (MI)\\6.51\3.48\\\Camino Cuesta de Mojones / losa de acceso a finca PK 0+469,50 (MD)\\6.78\2.3\\\Camino Cuesta de Mojones / losa de acceso a finca PK 0+508,00 (MI)\\6.46\1.6\\\Camino La Cala Alta / losa en curva PK 0+000,00 a 0+086,80\\86.8\5\\\Camino Pantoja / losa PK 1+211,10 a 1+635,00\\423.9\5\\\Camino Pantoja / losa de acceso a finca PK 1+537,30 (MD)\\10.44\1.48\\\Camino de Los Polvitos (1) / a deducir badén PK 0+565,20 a 0+573,80\-1\8.6\5\\1\\\\\\|
+~M|04\CAM07|4\2\|11246.91|\Camino de La Charca de Las Nutrias / losa de transición PK 0+000,00 a 0+012,33 (61,63 m²; ancho 5,00 m)\\12.33\5\\\Camino de Los Polvitos (1) / losa PK 0+000,00 a 0+335,60\\335.6\5\\\Camino de Los Polvitos (1) / losa PK 0+335,60 a 0+523,00\\187.4\5\\\Camino de Los Polvitos (1) / losa PK 0+523,00 a 0+682,00\\159\5\\\Camino de Los Polvitos (1) / losa de acceso a finca PK 0+211,50 (MI)\\8.13\3.31\\\Camino de Los Polvitos (1) / losa de acceso a finca PK 0+296,40 (MI)\\12.36\3.7\\\Camino de Los Polvitos (2) / losa PK 0+000,00 a 0+270,80\\270.8\6\\\Camino de La Alberdina / losa PK 0+083,70 a 0+427,00\\343.3\5\\\Camino de La Alberdina / losa de acceso a finca PK 0+160,00 (MD)\\9.61\2.14\\\Camino de La Alberdina / losa de acceso a finca PK 0+180,70 (MI)\\5.21\2.02\\\Camino de La Alberdina / losa de acceso a finca PK 0+199,80 (MI)\\3.74\4.61\\\Camino de La Alberdina / losa de acceso a finca PK 0+265,30 (MD)\\5.59\5.19\\\Camino de La Alberdina / losa de acceso a finca PK 0+350,70 (MD)\\5.75\2.6\\\Camino Cuesta de Mojones / losa PK 0+211,70 a 0+550,60\\338.9\5\\\Camino Cuesta de Mojones / losa de acceso a finca PK 0+443,90 (MI)\\6.51\3.48\\\Camino Cuesta de Mojones / losa de acceso a finca PK 0+469,50 (MD)\\6.78\2.3\\\Camino Cuesta de Mojones / losa de acceso a finca PK 0+508,00 (MI)\\6.46\1.6\\\Camino La Cala Alta / losa en curva PK 0+000,00 a 0+086,80\\86.8\5\\\Camino Pantoja / losa PK 1+211,10 a 1+635,00\\423.9\5\\\Camino Pantoja / losa de acceso a finca PK 1+537,30 (MD)\\10.44\1.48\\\Camino de Los Polvitos (1) / a deducir badén PK 0+565,20 a 0+573,80\-1\8.6\5\\1\\\\\\|
+~M|04\CAM08|4\3\|4440.1|\Camino de La Charca de Las Nutrias / losa de transición, ambos bordes PK 0+000,00 a 0+012,33\2\12.33\\\\Camino de Los Polvitos (1) / losa, ambos bordes PK 0+000,00 a 0+682,00\2\682\\\\Camino de Los Polvitos (1) / bordes libres de acceso a finca PK 0+211,50 (MI)\1\14.53\\\\Camino de Los Polvitos (1) / bordes libres de acceso a finca PK 0+296,40 (MI)\1\18.73\\\\Camino de Los Polvitos (2) / losa, ambos bordes PK 0+000,00 a 0+270,80\2\270.8\\\\Camino de La Alberdina / losa, ambos bordes PK 0+083,70 a 0+427,00\2\343.3\\\\Camino de La Alberdina / bordes libres de acceso a finca PK 0+160,00 (MD)\1\13.01\\\\Camino de La Alberdina / bordes libres de acceso a finca PK 0+180,70 (MI)\1\9.09\\\\Camino de La Alberdina / bordes libres de acceso a finca PK 0+199,80 (MI)\1\12.36\\\\Camino de La Alberdina / bordes libres de acceso a finca PK 0+265,30 (MD)\1\15.61\\\\Camino de La Alberdina / bordes libres de acceso a finca PK 0+350,70 (MD)\1\10.43\\\\Camino Cuesta de Mojones / losa, ambos bordes PK 0+211,70 a 0+550,60\2\338.9\\\\Camino Cuesta de Mojones / bordes libres de acceso a finca PK 0+443,90 (MI)\1\14.9\\\\Camino Cuesta de Mojones / bordes libres de acceso a finca PK 0+469,50 (MD)\1\10.85\\\\Camino Cuesta de Mojones / bordes libres de acceso a finca PK 0+508,00 (MI)\1\9.1\\\\Camino La Cala Alta / losa en curva, ambos bordes PK 0+000,00 a 0+086,80\2\86.8\\\\Camino Pantoja / losa, ambos bordes PK 1+211,10 a 1+635,00\2\423.9\\\\Camino Pantoja / bordes libres de acceso a finca PK 1+537,30 (MD)\1\12.63\\\\Camino de Los Polvitos (1) / a deducir badén (ambos bordes)\-2\8.6\\\1\\\\\\|
+~M|04\CAM06|4\4\|50.92|\Camino de Los Polvitos (1) / dentellón PK 0+055,60\1\6.6\\\\Camino de Los Polvitos (1) / dentellón PK 0+138,30\1\4.91\\\\Camino de Los Polvitos (1) / dentellón PK 0+207,40\1\5\\\\Camino de Los Polvitos (1) / dentellón PK 0+460,00\1\5.8\\\\Camino de Los Polvitos (1) / dentellón PK 0+523,10\1\5.8\\\\Camino de Los Polvitos (1) / dentellón PK 0+574,10\1\5.97\\\\Camino de Los Polvitos (1) / dentellón PK 0+607,20\1\5.31\\\\Camino de Los Polvitos (1) / dentellón PK 0+655,50\1\5.38\\\\Camino La Cala Alta / dentellón PK 0+086,70\1\6.15\\\1\\\\\\|
+~M|05.01\DRE01|5\1\1\|1793.9|\Camino de Los Polvitos (1) / cuneta de hormigón PK 0+055,00 a 0+335,60\1\280.6\\\\Camino de Los Polvitos (1) / cuneta de hormigón PK 0+335,60 a 0+523,00\1\187.4\\\\Camino de Los Polvitos (1) / cuneta de hormigón PK 0+523,00 a 0+682,00\1\159\\\\Camino de Los Polvitos (2) / cuneta de hormigón PK 0+282,30 a 0+294,00\1\11.7\\\\Camino de La Alberdina / cuneta de hormigón PK 0+220,60 a 0+262,80\1\42.2\\\\Camino de La Alberdina / cuneta de hormigón PK 0+268,20 a 0+346,90\1\78.7\\\\Camino de La Alberdina / cuneta de hormigón PK 0+287,00 a 0+321,60\1\34.6\\\\Camino de La Alberdina / cuneta de hormigón PK 0+326,50 a 0+427,00\1\100.5\\\\Camino de La Alberdina / cuneta de hormigón PK 0+355,00 a 0+427,00\1\72\\\\Camino Cuesta de Mojones / cuneta de hormigón PK 0+211,70 a 0+279,60\1\67.9\\\\Camino Cuesta de Mojones / cuneta de hormigón PK 0+279,60 a 0+439,80\1\160.2\\\\Camino Cuesta de Mojones / cuneta de hormigón PK 0+448,00 a 0+465,00\1\17\\\\Camino Cuesta de Mojones / cuneta de hormigón PK 0+465,00 a 0+504,00\1\39\\\\Camino Cuesta de Mojones / cuneta de hormigón PK 0+511,60 a 0+521,30\1\9.7\\\\Camino Cuesta de Mojones / cuneta de hormigón PK 0+527,70 a 0+539,60\1\11.9\\\\Camino Cuesta de Mojones / cuneta de hormigón PK 0+539,60 a 0+550,60\1\11\\\\Camino La Cala Alta / cuneta de hormigón PK 0+000,00 a 0+055,60\1\55.6\\\\Camino La Cala Alta / cuneta de hormigón PK 0+055,10 a 0+086,10\1\31\\\\Camino Pantoja / cuneta de hormigón PK 1+211,10 a 1+635,00\1\423.9\\\1\\\\\\|
+~M|05.01\DRE02|5\1\2\|6615.6|\Camino Río Velerín / perfilado de cuneta PK 0+000,00 a 0+205,00\1\205\\\\Camino Río Velerín / perfilado de cuneta PK 0+505,00 a 0+617,00\1\112\\\\Camino Río Velerín / perfilado de cuneta PK 0+617,00 a 0+622,50\1\5.5\\\\Camino Río Velerín / perfilado de cuneta PK 0+627,40 a 1+055,00\1\427.6\\\\Camino Río Velerín / perfilado de cuneta PK 1+235,10 a 1+275,00\1\39.9\\\\Camino Río Velerín / perfilado de cuneta PK 1+345,00 a 1+755,00\1\410\\\\Camino de La Charca de Las Nutrias / perfilado de cuneta PK 0+075,00 a 0+115,00\1\40\\\\Camino de La Charca de Las Nutrias / perfilado de cuneta PK 0+115,20 a 0+185,00\1\69.8\\\\Camino de La Charca de Las Nutrias / perfilado de cuneta PK 0+185,00 a 0+846,00\1\661\\\\Camino de Los Polvitos (2) / perfilado de cuneta PK 0+000,00 a 0+270,10\1\270.1\\\\Camino de La Alberdina / perfilado de cuneta PK 0+083,70 a 0+147,00\1\63.3\\\\Camino Cuesta de Mojones / perfilado de cuneta PK 0+020,00 a 0+055,00\1\35\\\\Camino Cuesta de Mojones / perfilado de cuneta PK 0+055,00 a 0+115,00\1\60\\\\Camino Cuesta de Mojones / perfilado de cuneta PK 0+115,00 a 0+211,30\1\96.3\\\\Camino La Cala Alta / perfilado de cuneta PK 0+330,00 a 0+355,00\1\25\\\\Camino La Cala Alta / perfilado de cuneta PK 0+355,00 a 0+435,00\1\80\\\\Camino La Cala Alta / perfilado de cuneta PK 0+435,00 a 1+153,10\1\718.1\\\\Camino La Cala Alta / perfilado de cuneta PK 1+332,90 a 1+585,10\1\252.2\\\\Camino Pantoja / perfilado de cuneta PK 0+000,00 a 0+075,00\1\75\\\\Camino Pantoja / perfilado de cuneta PK 0+035,00 a 0+305,00\1\270\\\\Camino Pantoja / perfilado de cuneta PK 0+075,00 a 0+105,00\1\30\\\\Camino Pantoja / perfilado de cuneta PK 0+105,00 a 0+175,00\1\70\\\\Camino Pantoja / perfilado de cuneta PK 0+365,00 a 0+425,00\1\60\\\\Camino Pantoja / perfilado de cuneta PK 0+495,00 a 0+907,10\1\412.1\\\\Camino Pantoja / perfilado de cuneta PK 0+907,10 a 1+211,10\1\304\\\\Camino La Malagueña / perfilado de cuneta PK 0+000,00 a 0+115,00\1\115\\\\Camino La Malagueña / perfilado de cuneta PK 0+124,90 a 0+165,10\1\40.2\\\\Camino La Malagueña / perfilado de cuneta PK 0+175,10 a 0+305,00\1\129.9\\\\Camino La Malagueña / perfilado de cuneta PK 0+301,10 a 0+475,00\1\173.9\\\\Camino La Malagueña / perfilado de cuneta PK 0+474,00 a 0+665,00\1\191\\\\Camino La Malagueña / perfilado de cuneta PK 0+664,10 a 0+795,10\1\131\\\\Camino La Malagueña / perfilado de cuneta PK 0+785,10 a 1+625,30\1\840.2\\\\Camino Nicola-Velerín / perfilado de cuneta PK 0+125,60 a 0+155,00\1\29.4\\\\Camino Nicola-Velerín / perfilado de cuneta PK 0+155,00 a 0+245,00\1\90\\\\Camino Nicola-Velerín / perfilado de cuneta PK 0+261,90 a 0+345,00\1\83.1\\\1\\\\\\|
+~M|05.01\DRE001|5\1\3\|709.7|\Camino La Cala Alta / perfilado de cuneta con aporte PK 0+086,10 a 0+330,00\1\243.9\\\\Camino La Cala Alta / perfilado de cuneta con aporte PK 1+153,10 a 1+332,90\1\179.8\\\\Camino del Castor / perfilado de cuneta con aporte PK 0+689,00 a 0+975,00\1\286\\\1\\\\\\|
+~M|05.02\DTR02|5\2\1\|8.12|\Camino de Los Polvitos (2) / ODT PK 0+276,30\1\8.12\\\1\\\\\\|
+~M|05.02\DTC100|5\2\2\|8.12|\Camino de Los Polvitos (2) / ODT PK 0+276,30\1\8.12\\\1\\\\\\|
+~M|05.02\DTB100|5\2\3\|1|\Camino de Los Polvitos (2) / ODT PK 0+276,30\1\\\\1\\\\\\|
+~M|05.02\DTA100|5\2\4\|1|\Camino de Los Polvitos (2) / ODT PK 0+276,30\1\\\\1\\\\\\|
+~M|05.02\DTR03|5\2\5\|34.62|\Camino de Los Polvitos (2) / ODT PK 0+192,20\1\10.26\\\\Camino de Los Polvitos (2) / ODT PK 0+214,00\1\8.12\\\\Camino de La Alberdina / ODT PK 0+219,80\1\8.12\\\\Camino Pantoja / ODT PK 0+452,10\1\8.12\\\1\\\\\\|
+~M|05.02\DTC60|5\2\6\|34.62|\Camino de Los Polvitos (2) / ODT PK 0+192,20\1\10.26\\\\Camino de Los Polvitos (2) / ODT PK 0+214,00\1\8.12\\\\Camino de La Alberdina / ODT PK 0+219,80\1\8.12\\\\Camino Pantoja / ODT PK 0+452,10\1\8.12\\\1\\\\\\|
+~M|05.02\DTB60|5\2\7\|4|\Camino de Los Polvitos (2) / ODT PK 0+192,20\1\\\\\Camino de Los Polvitos (2) / ODT PK 0+214,00\1\\\\\Camino de La Alberdina / ODT PK 0+219,80\1\\\\\Camino Pantoja / ODT PK 0+452,10\1\\\\1\\\\\\|
+~M|05.02\DTA60|5\2\8\|4|\Camino de Los Polvitos (2) / ODT PK 0+192,20\1\\\\\Camino de Los Polvitos (2) / ODT PK 0+214,00\1\\\\\Camino de La Alberdina / ODT PK 0+219,80\1\\\\\Camino Pantoja / ODT PK 0+452,10\1\\\\1\\\\\\|
+~M|05.02\DTR04|5\2\9\|32.11|\Camino Río Velerín / ODT PK 1+692,00\1\8.12\\\\Camino de Los Polvitos (1) / ODT PK 0+054,20\1\15.87\\\\Camino La Cala Alta / ODT PK 0+885,60\1\8.12\\\1\\\\\\|
+~M|05.02\DTC40|5\2\10\|32.11|\Camino Río Velerín / ODT PK 1+692,00\1\8.12\\\\Camino de Los Polvitos (1) / ODT PK 0+054,20\1\15.87\\\\Camino La Cala Alta / ODT PK 0+885,60\1\8.12\\\1\\\\\\|
+~M|05.02\DTB40|5\2\11\|3|\Camino Río Velerín / ODT PK 1+692,00\1\\\\\Camino de Los Polvitos (1) / ODT PK 0+054,20\1\\\\\Camino La Cala Alta / ODT PK 0+885,60\1\\\\1\\\\\\|
+~M|05.02\DTA40|5\2\12\|3|\Camino Río Velerín / ODT PK 1+692,00\1\\\\\Camino de Los Polvitos (1) / ODT PK 0+054,20\1\\\\\Camino La Cala Alta / ODT PK 0+885,60\1\\\\1\\\\\\|
+~M|05.02\DRE10|5\2\13\|21|\Camino de Los Polvitos (2) / encauzamiento desde pie de muro hasta arroyo\1\21\\\1\\\\\\|
+~M|05.03\DRE05|5\3\1\|716.99|\Camino de Los Polvitos (1) / badén PK 0+565,20 a 0+573,80\\8.6\5\\\Camino de Los Polvitos (2) / badén PK 0+270,80 a 0+282,60\\11.8\6\\\Camino Cuesta de Mojones / badén en ramal final\1\86.17\7\\1\\\\\\|
+~M|05.04\DRE08|5\4\1\|42.95|\Camino de La Alberdina / pasacunetas Ø400 PK 0+265,50\1\6\\\\Camino de La Alberdina / pasacunetas Ø400 PK 0+324,00\1\5\\\\Camino de La Alberdina / pasacunetas Ø400 PK 0+351,00\1\7.98\\\\Camino Cuesta de Mojones / pasacunetas Ø400 PK 0+443,90\1\9.69\\\\Camino Cuesta de Mojones / pasacunetas Ø400 PK 0+507,80\1\7.87\\\\Camino Cuesta de Mojones / pasacunetas Ø400 PK 0+524,50\1\6.41\\\1\\\\\\|
+~M|05.04\DRE09|5\4\2\|12|\Camino de La Alberdina / paramentos pasacunetas PK 0+265,50\2\\\\\Camino de La Alberdina / paramentos pasacunetas PK 0+324,00\2\\\\\Camino de La Alberdina / paramentos pasacunetas PK 0+351,00\2\\\\\Camino Cuesta de Mojones / paramentos pasacunetas PK 0+443,90\2\\\\\Camino Cuesta de Mojones / paramentos pasacunetas PK 0+507,80\2\\\\\Camino Cuesta de Mojones / paramentos pasacunetas PK 0+524,50\2\\\\1\\\\\\|
+~M|06.01\ESC03|6\1\1\|86.1|\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / excavación de cimiento (sección 4,103 m²)\1\21\4.1\\1\\\\\\|
+~M|06.01\ESC04|6\1\2\|209.79|\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / escollera en base (sección 4,103 m²)\1\21\4.1\\\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / escollera en alzado (sección 5,888 m²)\1\21\5.89\\1\\\\\\|
+~M|06.01\ESC05|6\1\3\|68.88|\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / grava en trasdós (sección 3,280 m²)\1\21\3.28\\1\\\\\\|
+~M|06.01\ESC06|6\1\4\|85.05|\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / geotextil en trasdós (desarrollo 4,05 m)\1\21\4.05\\1\\\\\\|
+~M|06.01\ESC07|6\1\5\|30|\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / dren Ø200 a lo largo del muro\1\21\\\\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / prolongación del dren para salida de aguas\1\9\\\1\\\\\\|
+~M|06.01\ESC08|6\1\6\|33.39|\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / solera del dren (sección 0,360 m²)\1\21\0.36\\\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / hormigón en juntas de la base (30 % de 4,103 m²)\0.3\21\4.1\\1\\\\\\|
+~M|06.01\ESC09|6\1\7\|119.91|\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / relleno de explanada en trasdós (sección 5,709 m²)\1\21\5.71\\1\\\\\\|
+~M|06.01\ESC12|6\1\8\|6.72|\Camino de Los Polvitos (2) / muro de escollera PK 0+188,00 a 0+209,00 / capa de coronación (sección 0,324 m²)\1\21\0.32\\1\\\\\\|
+~M|06.02\ESC11|6\2\1\|29.28|\Camino del Castor / reconstrucción de muro de escollera PK 0+562,90 a 0+592,50\1\29.28\\\1\\\\\\|
+~M|06.03\EST03|6\3\1\|18.66|\Camino de Los Polvitos (2) / reconstrucción de muro de fábrica PK 0+214,70 a 0+224,60 (altura media estimada 1,50 m)\1\12.44\\1.5\1\\\\\\|
+~M|06.03\EST04|6\3\2\|12.44|\Camino de Los Polvitos (2) / cimentación de muro de fábrica PK 0+214,70 a 0+224,60\1\12.44\\\1\\\\\\|
+~M|07\RCD01|7\1\|1||
+~M|08\SYS01|8\1\|1||

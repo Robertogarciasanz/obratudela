@@ -1,0 +1,773 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%0200|%|Medios auxiliares|2|041220|0|
+~C|%CI|ç|Costes Indirectos|6|230608|0|
+~C|%CI0000000000|%|Medios auxiliares|0|050225|3|
+~C|%U15_1|%|Pequeño material 1%|1|010325|0|
+~C|%U15_10|%|G.G. + B.I. empresa / autónomo eléctricidad 10%|10|010325|0|
+~C|0103005|m2|DESPEJE Y DESBROCE DE ZONAS ARBOLADAS|3.39|160707|0|
+~D|0103005|19P2\1\0.03\19P7\1\0.032\M01A\1\0.08\QR01\1\0.02\QL01\1\0.02\|
+~C|02.01EXC|m3|EXCAVACIÓN A MÁQUINA EN TERRENOS COMPACTOS|16.29|251024|0|
+~D|02.01EXC|O01OA020\1\0.015\M05EN040\1\0.15\M07CB020\1\0.15\|
+~C|02.03.0101|M2|REGULARIZACIÓN Y COMPACTACIÓN DEL TERRENO|2.33|160707|0|
+~D|02.03.0101|21P2\1\0.02\21P7\1\0.006\QO02\1\0.025\QM01\1\0.006\QC12\1\0.006\%CI\1\0.06\|
+~C|020102002|m³|EXCAVACIÓN DE ZANJAS|9.79|160707|0|
+~D|020102002|19P2\1\0.04\19P7\1\0.16\QS06\1\0.16\QL07\1\0.16\%CI\1\0.06\|
+~C|020202001|m³|RELLENO DE ZANJAS|12.28|160707|0|
+~D|020202001|19P2\1\0.04\19P7\1\0.2\QS08\1\0.2\QC12\1\0.1\QL06\1\0.1\%CI\1\0.06\|
+~C|020202005|m³|CAMA DE ARENA E=10 CM|30.17|160707|0|
+~D|020202005|19P7\1\0.25\P01AA020\1\1\QR06\1\0.08\%CI\1\0.06\|
+~C|03.005|M|BORD.HORM. REMONTABLE C9 BICAPA 50X25X15CM|22.03|230608|0|
+~D|03.005|21P17\1\0.2\U0300501\1\2\MBH63S\1\0.032\P01MC040\1\0.001\%CI\1\0.06\|
+~C|04.01.0302|m|BORD.HORM. A2 BICAPA 50X10/9X20CM|16.26|230608|0|
+~D|04.01.0302|21P17\1\0.2\P08XBH280\1\2\MBH63S\1\0.032\P01MC040\1\0.001\%CI\1\0.06\|
+~C|04001|M2|PAV. ADOQUÍN HORMIGÓN GRIS 20X10X8|34.86|230608|0|
+~D|04001|21P8\1\0.267\M08RB010\1\0.1\MBC91\1\0.07\P08XVA010\1\1\%CI\1\0.06\|
+~C|06002|Ud|COLUMNA TRO. ALT.4M. DIA 60 MM. 3 MM ESP.|400.42|230608|0|
+~D|06002|U07001\1\1\21P3\1\0.3\21P7\1\0.3\%CI\1\0.06\|
+~C|06003|Ud|LUM.MOD. SELENA O SIMILAR 35 W|452.76|230608|0|
+~D|06003|U07002\1\1\21P3\1\0.296\21P7\1\0.296\%CI\1\0.06\|
+~C|07.0561|M2|PAVIMENTO CONTINUO HORMIGÓN FRATASADO e=15 cm|31.04|050526|0|
+~D|07.0561|O01OA030\1\0.2\O01OA070\1\0.25\M11HF020\1\0.03\P01HAV360\1\0.15\P03AMT010\1\1.02\M11HR010\1\0.025\P01CC040\1\0.1\P08XW030\1\1\|
+~C|10.0106|Ml|PINTURA BLANCA ACRÍLICA BANDA DE 10 CM.|0.41|160707|0|
+~D|10.0106|21P2\1\0.001\21P6\1\0.001\21P7\1\0.001\M16H02\1\0.09\M16H20\1\0.048\QV10\1\0.001\QS39\1\0.001\%CI\1\0.06\|
+~C|10.0107|Ml|PINTURA BLANCA ACRÍLICA BANDA DE 15  CM|0.53|160707|0|
+~D|10.0107|21P3\1\0.001\21P6\1\0.001\21P7\1\0.001\M16H02\1\0.135\M16H20\1\0.072\QS39\1\0.001\QV10\1\0.001\%CI\1\0.06\|
+~C|10.0131|M2|MAT.PLÁ. FRÍO CONVENCIONAL (DOS COMPONENTES)|17.86|170707|0|
+~D|10.0131|21P8\1\0.1\M16H23\1\1\%CI\1\0.06\|
+~C|162|Ud|ENSAYO PAVIMENTO CONTINUO|643.65|271222|0|
+~D|162|mt49pac010a\1\1\mt49pac010b\1\1\|
+~C|168|Ud|PRUEBAS DE SERVICIO DE INSTALACIONES|111.32|041220|0|
+~D|168|mt49prs110d\1\1\mt49prs145b\1\1\%0200\1\0.02\|
+~C|169|Ud|PRUEBAS DE SERVICIO RED SANEAMIENTO|124.77|041220|0|
+~D|169|mt49prs080b\1\1\%0200\1\0.02\|
+~C|19P2|H|Capataz|27.14|110526|1|
+~C|19P3|h|Oficial 1ª|23.42|060526|1|
+~C|19P7|h|Peón ordinario|19.42|060526|1|
+~C|21P17|H|Cuadrilla F (Of. 2ª + Peón ordinario)|38.14|280621|1|
+~C|21P2|H|Capataz|27.14|110526|1|
+~C|21P3|H|Oficial 1ª|23.42|110526|1|
+~C|21P6|H|Peón especialista|19.03|280621|1|
+~C|21P7|H|Peón ordinario|19.42|110526|1|
+~C|21P8|H|Cuadrilla (Of.1ª + Ayte+ Peón)|57.44|280621|1|
+~C|A01JF006|m³|MORTERO CEMENTO  M5|104.54|010325|0|
+~D|A01JF006|U01AA011\1\1.2\U04CA001\1\0.25\U04AA001\1\1.1\U04PY001\1\0.255\A03LA005\1\0.8\|
+~C|A03H050|m3|HORMIGÓN HA-25/B/15/X0 o XC1 DOSIFICACIÓN 250 kg/m3 CEMENTO Tmáx|100.63|251024|3|
+~D|A03H050|O01OA070\1\0.937\M03HH065\1\0.937\P01CC038\1\0.258\P01AA030\1\0.697\P01AG020\1\1.393\P01DW050\1\0.18\|
+~C|A03LA005|h|HORMIGONERA ELÉCTRICA 250 L|1.78|010325|3|
+~D|A03LA005|U02LA201\1\1\U%10\1\0.1\U02SW005\1\3.5\|
+~C|BALU1001|Ud|BANCO HORMIGON PREFAB. BLANCO 180cm|573.8|120301|0|
+~D|BALU1001|19P3\1\0.5\19P7\1\0.5\QC31\1\0.25\UBALU100101\1\1\%CI\1\0.06\|
+~C|BALU1002|Ud|PAPELERA CILINDRICA 80L POLIETILENO|393.92|230608|0|
+~D|BALU1002|19P3\1\0.2\19P7\1\0.2\UBALU100201\1\1\%CI\1\0.06\|
+~C|BALU1003|Ud|APARCABICICLETAS 6 UD. ACERO GALVANIZADO|193|230608|0|
+~D|BALU1003|19P3\1\0.2\19P7\1\0.2\UBALI100301\1\1\%CI\1\0.06\|
+~C|BALU1013|Ud|CONJUNTO DE RESPALDO Y APOYABRAZOS|299.8|231222|0|
+~D|BALU1013|19P3\1\0.55\19P7\1\0.55\MTEUSRB\1\5\MTEURB\1\5\MTEUAB\1\2\MTEURBA\1\2\|
+~C|BALU1601|PA|INSTALACIÓN ELÉCTRICA|0|201222|0|
+~C|C10EF126|ud|C.B.R. COMPACT. PROCTOR MODIFICADO|224.95|290424|0|
+~D|C10EF126|P32SF250\1\1\|
+~C|C12H010|ud|ENSAYO HORMIGON SERIE 6 PROBETAS|103.88|290424|0|
+~D|C12H010|P32HF010\1\2\P32HF025\1\1\|
+~C|CAP01#||DEMOLICIONES Y TRABAJOS PREVIOS|7145.04|160707|0|
+~D|CAP01#|0103005\1\2107.68\|
+~C|CAP02#||MOVIMIENTO DE TIERRAS|53741.82|160707|0|
+~D|CAP02#|02.01EXC\1\1902.69\E02SA060\1\347.01\02.03.0101\1\3608.68\GMS04002\1\492\|
+~C|CAP03#||PAVIMENTACION|147029.61|160707|0|
+~D|CAP03#|U04VCH305\1\2129.04\GMS04003\1\159.13\04001\1\142.73\07.0561\1\82.65\D19AI025\1\16.4\U04VA110\1\208.64\04.01.0302\1\491.03\03.005\1\8.12\U13AM040\1\303.77\|
+~C|CAP04#||ELECTRICIDAD-ILUMINACION|56989.55|160707|0|
+~D|CAP04#|D36YC010\1\368.18\D36YL010\1\368.18\020102002\1\79.71\020202005\1\19.93\020202001\1\79.71\UYP010\1\52\D36YA020\1\32\D36YA02050\1\11\06002\1\32\06003\1\32\D27EC214\1\130\CGPM\1\1\LEGAL\1\1\|
+~C|CAP05#||SANEAMIENTO PLUVIALES|26711.23|160707|0|
+~D|CAP05#|GMS05001\1\304.07\GMS05002\1\45.61\GMS05003\1\304.07\GMS05005\1\89.36\GMS05006\1\214.71\acom500g\1\1\GMS05004\1\11\GMS05050\1\8\|
+~C|CAP06#||ABASTECIMIENTO AGUA POTABLE|1319.14|160707|0|
+~D|CAP06#|GMS05001\1\9.13\GMS05002\1\2.74\GMS05003\1\9.13\U06TPA030\1\34.91\U06TPA010\1\1.6\U06SA120\1\2\|
+~C|CAP07#||MOBILIARIO URBANO|8805.2|120301|0|
+~D|CAP07#|BALU1001\1\9\BALU1013\1\3\BALU1002\1\5\BALU1003\1\4\|
+~C|CAP08#||SEÑALIZACION|2792.84|160707|0|
+~D|CAP08#|10.0106\1\153.58\10.0107\1\733.01\10.0131\1\20.85\U17VAA012\1\3\U17VAT022\1\2\U17VAC012\1\5\U17VAO012\1\1\U17VAR012\1\1\|
+~C|CAP09#||SEGURIDAD Y SALUD|13233.54|101208|0|
+~D|CAP09#|CAP10.1\1\1\CAP10.2\1\1\CAP10.3\1\1\CAP10.4\1\1\|
+~C|CAP10#||CONTROL DE CALIDAD|7677.53|041220|0|
+~D|CAP10#|C10EF126\1\10\XHB010\1\10\C12H010\1\10\168\1\2\162\1\3\169\1\2\|
+~C|CAP10.1#||IMPLANTACION DE OBRA|2775.89|251024|0|
+~D|CAP10.1#|S01B280\1\1\S01B210\1\1\|
+~C|CAP10.2#||EQUIPOS PROTECCION COLECTIVA|8040.42|251024|0|
+~D|CAP10.2#|S02BV060\1\75\S02BV010\1\325\S02DC180\1\3\S02A040\1\10\S02GA040\1\35\S02E010\1\5\|
+~C|CAP10.3#||EQUIPOS PROTECCION INDIVIDUAL|1217.88|101208|0|
+~D|CAP10.3#|PSPCC100\1\30\PSPO400\1\10\PSPCG100\1\10\PSPCG200\1\10\PSPCP200\1\5\PSPV400\1\5\PSPV100\1\5\PSPMA200\1\30\PSPMV300\1\10\PSPME200\1\10\PSPMM100\1\5\PSPP50\1\15\PSPP350\1\10\PSPP200\1\5\PSPP450\1\10\PSPAC300\1\2\PSPAC200\1\2\PSPUF300\1\10\PSPUC100\1\30\PSPUP300\1\10\|
+~C|CAP10.4#||SEÑALIZACION|1199.35|251024|0|
+~D|CAP10.4#|S05A010\1\450\S05A035\1\20\S05B030\1\5\S05B010\1\5\S05C030\1\5\S05C040\1\5\S05C070\1\5\|
+~C|CAP11#||GESTION DE RESIDUOS|18411.42|230608|0|
+~D|CAP11#|PRNH300\1\4.02\PRIN300\1\11.94\PRNR100\1\1555.68\PRLA100\1\0.71\PRLM100\1\1.16\PRV100\1\18.66\PRV400\1\1574.34\PRV500\1\1574.34\PRV600\1\0.02\|
+~C|CGP|ud|CAJA GENERAL DE PROTECCIÓN|320|230726|3|
+~C|CGPM|UD|CONJUNTO DE PROTECCIÓN Y MEDIDA >63A NORMA ENDESA|1762|010325|0|
+~D|CGPM|CGP\1\1\PUERTAS\1\1\MEDIDA\1\1\TRANSF\1\1\U01FY630\1\8\U01FY635\1\8\|
+~C|D19AI025|m²|PAV. BALDOSA TERRACOTA 40x40x4 C3|27.59|230608|0|
+~D|D19AI025|U01FS003\1\1\U01AA011\1\0.2\U18GA030\1\1.05\A01JF006\1\0.025\U04AA001\1\0.02\U04CF005\1\0.001\%CI\1\0.06\|
+~C|D27EC214|m|LÍNEA GRAL. ALIMENTACIÓN (SUBT.) 4x70 Cu|62.85|230608|0|
+~D|D27EC214|U01FY630\1\0.15\U01FY635\1\0.15\U30EE235\1\1\U30JWC337\1\1\U30ER920\1\1.1\%U15_1\1\0.01\%U15_10\1\0.1\%CI\1\0.06\|
+~C|D36YA020|ud|ARQUETA DE ALUMBRADO 40X40cm|77.28|230608|0|
+~D|D36YA020|U01AA501\1\0.95\U39SA001\1\75\U39GN001\1\1\%CI\1\0.06\|
+~C|D36YA02050|ud|ARQUETA DE PASO 50X50|84.78|230608|0|
+~D|D36YA02050|U01AA501\1\0.95\U39SA001\1\75\U39GN00150\1\1\%CI\1\0.06\|
+~C|D36YC010|m|CANALIZACIÓN ALUMBRADO 2 PVC Ø110|9.86|230608|0|
+~D|D36YC010|U01AA007\1\0.1\U01AA011\1\0.15\U39GK010\1\2\U39CA001\1\0.108\U39AA002\1\0.03\U39AH024\1\0.01\%CI\1\0.06\|
+~C|D36YL010|m|CABLE 0,6-1KV DE 3x2,5 mm²|0.95|230608|0|
+~D|D36YL010|U01FY625\1\0.01\U01FY627\1\0.01\U37YO010\1\1\%CI\1\0.06\|
+~C|E02SA060|m3|RELLENO/APISONADO CIELO ABIERTO MECÁNICO S/APORTE|6.57|070526|0|
+~D|E02SA060|O01OA070\1\0.01\M05PN020\1\0.015\M07CB030\1\0.06\M08NM020\1\0.01\M08RN050\1\0.02\M08CA110\1\0.01\|
+~C|E02ZMA060|m3|EXCAVACIÓN ZANJA SANEAMIENTO A MÁQUINA TERRENO DURO C/RELLENO Y|31.19|191125|0|
+~D|E02ZMA060|O01OA070\1\0.95\M05EC110\1\0.29\M08RI010\1\0.9\|
+~C|EXPL_ESTE##|||343856.92|120301|0|
+~D|EXPL_ESTE##|CAP01\1\1\CAP02\1\1\CAP03\1\1\CAP04\1\1\CAP05\1\1\CAP06\1\1\CAP07\1\1\CAP08\1\1\CAP09\1\1\CAP10\1\1\CAP11\1\1\|
+~C|GMS04002|M3|EXTENDIDO Y COMPACTACION ZAHORRA ARTIFICIAL|24.51|160707|0|
+~D|GMS04002|21P2\1\0.01\21P7\1\0.018\QO03\1\0.018\QT11\1\0.018\QC13\1\0.018\QC04\1\0.018\QS46\1\15\P01AF030\1\2\%CI\1\0.06\|
+~C|GMS04003|M2|SOL. ARM. HORMIGÓN E=15 CM+ MALLAZO|25.48|160707|0|
+~D|GMS04003|21P3\1\0.2\21P7\1\0.2\P03AM180\1\1.02\QS10\1\0.03\P01CC040\1\0.1\P08XW020\1\1\MBH02\1\0.15\%CI\1\0.06\|
+~C|GMS05001|M3|EXCAVACIÓN DE ZANJA EN TODA CLASE DE TERRENO|10.19|160707|0|
+~D|GMS05001|21P2\1\0.03\21P7\1\0.15\QC06\1\0.04\QL07\1\0.15\%CI\1\0.06\|
+~C|GMS05002|M3|CAMA DE ARENA DE RÍO E=10 CM, BASE DE TUBO|25.14|160707|0|
+~D|GMS05002|21P7\1\0.05\P01AA020\1\1\QR06\1\0.05\%CI\1\0.06\|
+~C|GMS05003|M3|RELLENO DE ZANJAS CON MATERIAL EXCAVACIÓN|7.1|160707|0|
+~D|GMS05003|21P7\1\0.08\QC12\1\0.08\QS11\1\0.08\QL06\1\0.08\%CI\1\0.06\|
+~C|GMS05004|Ud| IMBORNAL CON REJILLA 70X30 CM. Y 1M, SIN CODO|389.49|160707|0|
+~D|GMS05004|21P8\1\2.5\MBH53\1\0.12\MBL01\1\180\M06SA43\1\1\MBC91\1\0.13\QL06\1\0.19\QC24\1\0.07\M06LAA26\1\1\%CI0000000000\1\0\|
+~C|GMS05005|Ml|TUB.SANEAM.PVC. LISO COLOR TEJA D=200 MM|29.23|110220|0|
+~D|GMS05005|21P2\1\0.01\21P3\1\0.04\21P7\1\0.04\P01AA020\1\0.09\TUB\1\1\%CI0000000000\1\0\|
+~C|GMS05006|Ml|TUB.SANEAM.PVC. LISO COLOR TEJA D=315 MM|47.42|110220|0|
+~D|GMS05006|21P2\1\0.015\21P3\1\0.045\21P7\1\0.045\P01AA020\1\0.18\TUB2\1\1\%CI0000000000\1\0\|
+~C|GMS05050|Ud|POZO PREF.HORM.TIPO II D=110,H= 2,60 M|353.01|160707|0|
+~D|GMS05050|21P3\1\1.8\21P7\1\1.8\MBH63\1\0.338\MBS61\1\2.25\MBC92\1\0.01\M06SP62\1\2\M06SP72\1\1\MBS41\1\8\QS16\1\0.2\QC10\1\1\%CI\1\0.06\|
+~C|LEGAL|PA|GESTIÓN PARA LA LEGALIZACIÓN DE LA INSTALACIÓN|1800|201222|0|
+~D|LEGAL|BALU1601\1\0\|
+~C|M01A|M3|Canon vertedero|2.53|160707|3|
+~C|M03HH065|h|Hormigonera 200 l eléctrica|2.89|251024|2|
+~C|M05EC110|h|Miniexcavadora hidráulica cadenas goma 1,2 t|31.88|191125|2|
+~C|M05EN040|h|Retroexcavadora hidráulica neumáticos 144 CV|61.15|251024|2|
+~C|M05PN010|h|Pala cargadora neumáticos 85 CV - 1,2 m3|39.67|040526|2|
+~C|M05PN020|h|Pala cargadora neumáticos 155 CV - 2,5 m3|44.51|110526|2|
+~C|M06CP010|h|Compresor portátil diésel 10 m3/min 12 bar|26.52|251024|2|
+~C|M06LAA26|Ud|Rejilla absorvedor fund. 50x50x6 cm|68.04|180707|3|
+~C|M06SA43|Ud|Arq.de pol. de 70x30 y 100 de profundidad|107.59|180707|3|
+~C|M06SP62|Ml|Anillo pozo HM D=120 H=110|47.53|170707|3|
+~C|M06SP72|Ml|Cono asim. Horm. Masa  120/75/60|51.32|170707|3|
+~C|M07CB020|h|Camión basculante 4x4 de 14 t|44.71|300425|2|
+~C|M07CB030|h|Camión basculante 6x4 de 20 t|53.08|110526|2|
+~C|M08CA110|h|Cisterna agua s/camión 10.000 l|41.88|070526|2|
+~C|M08NM010|h|Motoniveladora de 135 CV|75.11|070526|2|
+~C|M08NM020|h|Motoniveladora de 200 CV|87.22|110526|2|
+~C|M08RB010|h|Bandeja vibrante de 170 kg.|3.35|040225|2|
+~C|M08RI010|h|Pisón compactador 70 kg|3.88|191125|2|
+~C|M08RN050|h|Rodillo compactador mixto 18 t  a=222 cm|61.82|110526|2|
+~C|M08RT030|h|Rodillo compactador tándem 7500 kg|55.52|070526|2|
+~C|M10AF010|h|Sulfatadora mochila|2.56|050526|2|
+~C|M11HC040|m|Corte c/sierra disco hormig.fresco|6.37|050526|2|
+~C|M11HF020|h|Fratasadora de hormigón helicóptero eléctrica|6.68|110526|2|
+~C|M11HR010|h|Regla vibrante eléctrica 230V a=2000 mm|2.73|050526|2|
+~C|M11SA010|h|Ahoyadora gasolina 1 persona|6.19|171025|2|
+~C|M16H02|Kg|Pintura blanca acrílica|2.21|170707|3|
+~C|M16H20|Kg|Esfera de vidrio|0.79|170707|3|
+~C|M16H23|M2|Mat.plá. en flechas, letreros y símbolos|11.11|170707|3|
+~C|MBC91|M3|Mortero M-5|88.27|281021|3|
+~C|MBC92|M3|Morte. preparado central (M-100)|53.83|170707|3|
+~C|MBH02|M3|Hormigón tipo HM-20/B/12/IIa|87.97|110526|3|
+~C|MBH53|M3|Hormigón HNE-15/P/12|67.5|110526|3|
+~C|MBH63|M3|Hormigón HM-15/20|68.16|110526|3|
+~C|MBH63S|M3|Hormigón HNE-15/S/20|63.42|110526|3|
+~C|MBL01|Ud|Ladrillo perfora. tosco 25x12x7|0.25|190707|3|
+~C|MBS41|Ud|Pate polipropil.33x16 cm D=25 m|3.97|180707|3|
+~C|MBS61|M2|Malla 15x15x6|3.16|281021|3|
+~C|MEDIDA|UD|EQUIPO DE MEDIDA HOMOLOGADO|330|230726|3|
+~C|MTEUAB|ud|Apoyabrazos ac. galva|37.26|060526|3|
+~C|MTEURB|ud|Respaldo madera tecnica 180cm|18.66|231222|3|
+~C|MTEURBA|ud|Apoyo madera tecnica 30cm|7.56|060526|3|
+~C|MTEUSRB|ud|Soporte respaldo ac. galva|18.66|231222|3|
+~C|O01OA020|h|Capataz|27.14|110526|1|
+~C|O01OA030|h|Oficial 1ª|23.42|110526|1|
+~C|O01OA040|h|Oficial segunda|22.12|210425|1|
+~C|O01OA050|h|Ayudante|21.56|230425|1|
+~C|O01OA060|h|Peón especializado|21.14|191125|1|
+~C|O01OA070|h|Peón ordinario|19.42|110526|1|
+~C|O01OB170|h|Oficial 1ª fontanero calefactor|26.07|280426|1|
+~C|O01OB180|h|Oficial 2ª fontanero calefactor|24.48|280426|1|
+~C|O01OB200|h|Oficial 1ª electricista|23|050825|1|
+~C|O01OB280|h|Peón jardinería|22.32|040526|1|
+~C|P01AA020|m3|Arena de río 0/6 mm.|21.34|110220|3|
+~C|P01AA030|t|Arena de río 0/6 mm|25.68|251024|3|
+~C|P01AA110|m3|Arena caliza de machaqueo 0/5 mm|26.12|070526|3|
+~C|P01AF030|t.|Zahorra artif. ZA(40)/ZA(25) 75%|8.5|180621|3|
+~C|P01AG020|t|Garbancillo 4/20 mm|20.48|251024|3|
+~C|P01CC038|t|Cemento CEM II/B-M (S-V) 42,5 N sacos|128.02|251024|3|
+~C|P01CC040|kg|Cemento CEM II/A-V 32,5 R sacos|0.15|110526|3|
+~C|P01DW050|m3|Agua|1.47|191125|3|
+~C|P01DW090|u|Pequeño material|1.76|050825|3|
+~C|P01HAV360|m3|Hormigón HA-25/P/20/X0 o XC1 central|121.41|050526|3|
+~C|P01HMV220|m3|Hormigón HM-20/P/20/X0 o XC1 central|87.97|171025|3|
+~C|P01LT040|mu|Ladrillo perforado tosco 24x11,5x7 cm|147.32|171025|3|
+~C|P01MC010|m3|Mortero cemento gris CEM-II/B-M 32,5 M-15|89.78|251024|3|
+~C|P01MC040|m3|Mortero cem. gris II/B-M 32,5 M-5/CEM|61.31|050225|3|
+~C|P03AM180|m2|Malla 30x30x6     1,446 kg/m2|1.59|281021|3|
+~C|P03AMQ030|m2|Malla electrosoldada B500 SD/T #150x150x6 mm - 2,792 kg/m2|4.31|050526|3|
+~C|P03AMT010|m2|Malla electrosoldada B500 SD/T #300x300x6 mm - 1,446 kg/m2|2.12|110526|3|
+~C|P06SI170|m|Sellado poliuretano e=20 mm|7.15|050526|3|
+~C|P07WW070|m2|Film PE transparente e=0,2 mm|0.5|050526|3|
+~C|P08XBH280|ud|Bordillo homigón bicapa 10x20cm|2.81|270320|3|
+~C|P08XVA010|m2|Adoquín hormigón recto gris 20x10x8|11.03|040225|3|
+~C|P08XVC090|l|Resina acabado pavimento hormigón impreso|8.78|050526|3|
+~C|P08XVC120|kg|Colorante endurecedor hormigón impreso|2.37|050526|3|
+~C|P08XVC130|kg|Polvo desencofrante|9.12|050526|3|
+~C|P08XW020|ud|Junta dilatación 15 cm/16 m2 pavimento|0.54|050225|3|
+~C|P08XW030|u|Junta dilatación 10 cm/16 m2 pavimento|0.84|110526|3|
+~C|P26QA135|u|Registro fundición aparcamiento 50x50 cm|136.88|110526|3|
+~C|P26TPA020|m|Tubería polietileno AD PE40 PN10 DN=32 mm|0.79|060526|3|
+~C|P26TPA040|m|Tubería polietileno AD PE40 PN10 DN=50 mm|1.94|070526|3|
+~C|P27ERS030|u|Señal circular reflexiva RA-3 60 cm|69.88|171025|3|
+~C|P27ERS150|u|Señal triangular reflexiva RA-3 90 cm|85.79|171025|3|
+~C|P27ERS240|u|Señal octogonal reflexiva RA-3 60 cm|99.87|171025|3|
+~C|P27ERS330|u|Señal cuadrada reflexiva RA-3 60 cm|80.9|171025|3|
+~C|P27ERS450|u|Señal rectangular reflexiva RA-3 60x90 cm|115.51|171025|3|
+~C|P27EW011|m|Poste galvanizado 80x40x2 mm|13.01|171025|3|
+~C|P27EW012|m|Poste galvanizado 100x50x3 mm|27.09|171025|3|
+~C|P28DA020|m3|Tierra vegetal cribada|19.92|040526|3|
+~C|P31BC210|u|Caseta almacén 4,00x2,23 m|1557.11|080825|3|
+~C|P31BC290|u|Transporte caseta en ciudad|208.44|070425|3|
+~C|P31BC320|u|Caseta prefabricada aseo 1,36x1,36 m|906.12|251024|3|
+~C|P31CA040|u|Tapa provisional arqueta 80x80 cm|14.6|251024|3|
+~C|P31CB120|u|Valla obra reflectante 1,70 m|143.18|251024|3|
+~C|P31CB180|m|Valla enrejado móvil 3,5x2 m|22.59|251024|3|
+~C|P31CB200|u|Pie de hormigón con 4 agujeros|4.07|251024|3|
+~C|P31CB330|m2|Plancha de acero de e=12 mm|4.86|251024|3|
+~C|P31CE320|u|Cuadro de obra 100 A Modelo 16|3293.35|251024|3|
+~C|P31CI020|u|Extintor polvo ABC 6 kg 21A/113B|50.75|251024|3|
+~C|P31SB010|m|Cinta balizamiento bicolor 8 cm|0.06|251024|3|
+~C|P31SB050|u|Cono balizamiento estándar h=30 cm|5.01|251024|3|
+~C|P31SC010|u|Cartel PVC 220x300 mm obligación/prohibición/advertencia|3.25|251024|3|
+~C|P31SC030|u|Panel completo PVC 700x1000 mm|15.96|251024|3|
+~C|P31SV040|u|Señal circular D=60 cm reflexivo RA-1|67.42|251024|3|
+~C|P31SV060|u|Señal octogonal D=60 cm reflexivo RA-1|73.3|251024|3|
+~C|P31SV080|u|Poste galvanizado 80x40x2 mm 2,00 m|23.86|251024|3|
+~C|P31SV100|u|Panel dirección reflectante 164x45 cm|162.37|251024|3|
+~C|P31SV110|u|Soporte panel dirección metálico|17.28|251024|3|
+~C|P32HF010|ud|Consist.cono Abrams,hormigón|9.1|290424|3|
+~C|P32HF025|ud|Resist.compr.6 probetas,hormigón|85.68|290424|3|
+~C|P32SF250|ud|C.B.R. compactación Proctor modificado|224.95|290424|3|
+~C|PRIN300|t|GESTIÓN RESIDUOS INERTES MEZCL. VALORIZACIÓN EXT.|28.69|230608|0|
+~D|PRIN300|SVGM124\1\1\%CI\1\0.06\|
+~C|PRLA100|t|GESTIÓN RESIDUOS ACERO Y OTROS METÁLES VALORIZ.|-304.63|230608|0|
+~D|PRLA100|SVGR375\1\1\%CI\1\0.06\|
+~C|PRLM100|t|GESTIÓN RESIDUOS MADERA VALORIZACION.|1.17|230608|0|
+~D|PRLM100|SVGR575\1\1\%CI\1\0.06\|
+~C|PRNH300|t|GESTIÓN RESIDUOS HORMIGÓN VALORIZACIÓN EXTERNA|6.93|230608|0|
+~D|PRNH300|SVGN152\1\1\%CI\1\0.06\|
+~C|PRNR100|t|GESTIÓN RESIDUOS TIERRAS VERTEDERO|3.7|230608|0|
+~D|PRNR100|SVGN100\1\1\%CI\1\0.06\|
+~C|PRV100|t|SEPARACIÓN DE RESIDUOS EN OBRA|1.61|230608|0|
+~D|PRV100|SOM100\1\0.08\%CI\1\0.06\|
+~C|PRV400|t|ALQUILER DE CONTENEDOR RESIDUOS|3.84|230608|0|
+~D|PRV400|SVGV200\1\1\%CI\1\0.06\|
+~C|PRV500|t|TRANSPORTE RESIDUOS NO PELIGROSOS|4.08|230608|0|
+~D|PRV500|SMTC300\1\0.06\%CI\1\0.06\|
+~C|PRV600|t|TRANSPORTE RESIDUOS PELIGROSOS|54.42|230608|0|
+~D|PRV600|SMTC300\1\0.8\%CI\1\0.06\|
+~C|PSPAC200|u|EQUIPO ANTIC. ARNÉS DORSAL y TORSAL|9.23|101208|0|
+~D|PSPAC200|SVSIAC50\1\0.2\|
+~C|PSPAC300|u|EQUIPO ANTIC. ARNÉS DORSAL y TORSAL y ANCLAJES|18.31|101208|0|
+~D|PSPAC300|SOM200\1\0.05\SOM100\1\0.08\SVSIAA25\1\0.2\SVSIAL75\1\1\|
+~C|PSPCC100|u|CASCO DE OBRA AJUST. RUEDA|3.17|101208|0|
+~D|PSPCC100|SVSICC25\1\0.5\|
+~C|PSPCG100|u|GAFAS PROTEC. IMPACTOS|2.41|101208|0|
+~D|PSPCG100|SVSICG25\1\0.33\|
+~C|PSPCG200|u|GAFAS PROTEC. POLVO|0.94|101208|0|
+~D|PSPCG200|SVSICG50\1\0.33\|
+~C|PSPCP200|u|PANTALLA FIJA PROTEC. SOLDADURA|1.81|101208|0|
+~D|PSPCP200|SVSICP150\1\0.25\|
+~C|PSPMA200|u|GUANTES NITRILO ANTI-CORTE|1.48|101208|0|
+~D|PSPMA200|SVSIMA50\1\1\|
+~C|PSPME200|u|GUANTES LÁTEX AISLANTES 5000 V.|11.33|101208|0|
+~D|PSPME200|SVSIME50\1\0.33\|
+~C|PSPMM100|u|MANGUITO PROTECCIÓN CUERO|1.63|230914|0|
+~D|PSPMM100|SVSIP235\1\0.25\|
+~C|PSPMV300|u|GUANTES NEOPRENO PROTEC. QUÍMICOS|0.71|101208|0|
+~D|PSPMV300|SVSIMV75\1\0.33\|
+~C|PSPO400|u|CASCOS PROTEC. AUDITIVA|4.87|101208|0|
+~D|PSPO400|SVSIO100\1\0.25\|
+~C|PSPP200|u|BOTAS AISLANTES 5000 V.|16.27|101208|0|
+~D|PSPP200|SVSIP100\1\0.33\|
+~C|PSPP350|u|BOTAS ALTAS de AGUA|2.58|101208|0|
+~D|PSPP350|SVSIP175\1\0.33\|
+~C|PSPP450|u|RODILLERAS de SEGURIDAD POLIESTER|2.73|101208|0|
+~D|PSPP450|SVSIP225\1\0.33\|
+~C|PSPP50|u|ZAPATOS de SEGURIDAD C/PUNTERA ALUMINIO|23.11|110526|0|
+~D|PSPP50|SVSIP25\1\0.5\|
+~C|PSPUC100|u|CHALECO REFLECTANTE|3.52|101208|0|
+~D|PSPUC100|SVSIUC25\1\0.33\|
+~C|PSPUF300|u|FAJA ANTILUMBAGO|6.17|101208|0|
+~D|PSPUF300|SVSIUN75\1\0.25\|
+~C|PSPUP300|u|TRAJE IMPERMEAPLE POLIESTER|1.95|101208|0|
+~D|PSPUP300|SVSIUP75\1\0.33\|
+~C|PSPV100|u|MASCARILLA ANTIPOLVO DESECHABLE|0.62|101208|0|
+~D|PSPV100|SVSIV025\1\1\|
+~C|PSPV400|u|MÁSCARA ANTIGAS C/FILTRO RECAMBIABLE|26.5|101208|0|
+~D|PSPV400|SVSIV100\1\0.25\|
+~C|PUERTAS|UD|ARMARIO O NICHO NORMALIZADO|400|230726|3|
+~C|QC04|H|Camión caja basculante 4x4 de 8 m3|42.1|100220|2|
+~C|QC06|H|Camión caja basc. 6x4/10 m3 (Dumper)|35.05|160707|2|
+~C|QC10|H|Camión 4x2 con grúa aux. 17 tn|46.86|160707|2|
+~C|QC12|H|Camión cuba de agua 10 m3|30.05|160707|2|
+~C|QC13|H|Cisterna agua s/camión 10.000 l.|30.05|160707|2|
+~C|QC24|H|Dumper convencional 1.500 kg.|3.67|240113|2|
+~C|QC31|H|Camión 4x2 con grúa aux. 17 tn|38.55|120301|2|
+~C|QL01|H|Cargadora s/cadenas 67 CV/1 m3|44.25|280809|2|
+~C|QL06|H|Retrocargadora mixta de 7 tn/59 kw|28.52|160707|2|
+~C|QL07|H|Retrocargadora mixta de 9 tn/63 kw|29.92|160707|2|
+~C|QM01|H|Compactador suelo de 6 tn./78 kw|33.62|160707|2|
+~C|QO02|H|Motoniveladora de 13 tn/93 KW|46.58|160707|2|
+~C|QO03|H|Motoniveladora de 200 CV|70.3|160707|2|
+~C|QR01|H|Retroexc. s/ruedas de 14 tn/85 kw|43.6|280809|2|
+~C|QR06|H|MiniRetroexcavadoras Mixtas|28.26|160707|2|
+~C|QS06|H|Bandeja vibrante de 170 kg.|1.59|280809|2|
+~C|QS08|H|Bandejas Vibrantes prof.=30 cm.|3.76|280809|2|
+~C|QS10|H|Regla vibrante|3.28|160707|2|
+~C|QS11|H|Rodillo vibrante prof.=30 cm.|5.88|160707|2|
+~C|QS16|H|Vibrador de hormigón 36 mm.|1.09|160707|2|
+~C|QS39|H|Máquina para pintar de 760 l|35.89|160707|2|
+~C|QS46|t|km transporte zahorra|0.13|040225|2|
+~C|QT11|h|Rodillo vibrante autopropuls.mixto 15 t|54.44|040225|2|
+~C|QV10|H|Barredora|36.06|160707|2|
+~C|S01B210|u|CASETA ALMACÉN 8,92 m2|1765.55|070425|0|
+~D|S01B210|P31BC210\1\1\P31BC290\1\1\|
+~C|S01B280|u|CASETA ASEO 1,85 m2|1010.34|251024|0|
+~D|S01B280|P31BC320\1\1\P31BC290\1\0.5\|
+~C|S02A040|u|TAPA PROVISIONAL ARQUETA 80x80 cm|12.94|251024|0|
+~D|S02A040|O01OA070\1\0.2\P31CA040\1\0.5\P01DW090\1\1\|
+~C|S02BV010|m|VALLA ENREJADO GALVANIZADO|7.93|251024|0|
+~D|S02BV010|O01OA050\1\0.05\O01OA070\1\0.05\P31CB180\1\0.2\P31CB200\1\0.333\|
+~C|S02BV060|u|VALLA DE OBRA REFLECTANTE|30.58|251024|0|
+~D|S02BV060|O01OA070\1\0.1\P31CB120\1\0.2\|
+~C|S02DC180|u|CUADRO DE OBRA 100 A MODELO 16|850.94|251024|0|
+~D|S02DC180|O01OB200\1\1.2\P31CE320\1\0.25\|
+~C|S02E010|u|EXTINTOR POLVO ABC 6 kg PROTECCIÓN INCENDIOS|52.69|251024|0|
+~D|S02E010|O01OA070\1\0.1\P31CI020\1\1\|
+~C|S02GA040|m|PASARELA METÁLICA SOBRE ZANJAS|6.4|251024|0|
+~D|S02GA040|O01OA070\1\0.1\M05PN010\1\0.1\P31CB330\1\0.1\|
+~C|S05A010|m|CINTA BALIZAMIENTO BICOLOR 8 cm|1.04|251024|0|
+~D|S05A010|O01OA070\1\0.05\P31SB010\1\1.1\|
+~C|S05A035|u|CONO BALIZAMIENTO REFLECTANTE h=30 cm|3.19|251024|0|
+~D|S05A035|O01OA070\1\0.1\P31SB050\1\0.25\|
+~C|S05B010|u|CARTEL PVC 220x300 mm OBLIGACIÓN/PROHIBICIÓN/ADVERTENCIA|5.19|251024|0|
+~D|S05B010|O01OA070\1\0.1\P31SC010\1\1\|
+~C|S05B030|u|PANEL COMPLETO PVC 700x1000 mm|17.9|251024|0|
+~D|S05B030|O01OA070\1\0.1\P31SC030\1\1\|
+~C|S05C030|u|SEÑAL CIRCULAR RA-1 D=60 cm CON SOPORTE|30.52|251024|0|
+~D|S05C030|O01OA070\1\0.3\P31SV040\1\0.2\P31SV080\1\0.2\A03H050\1\0.064\|
+~C|S05C040|u|SEÑAL STOP RA-1 D=60 cm CON SOPORTE|31.7|251024|0|
+~D|S05C040|O01OA070\1\0.3\P31SV060\1\0.2\P31SV080\1\0.2\A03H050\1\0.064\|
+~C|S05C070|u|PANEL DIRECCIONAL CON SOPORTE|48.2|251024|0|
+~D|S05C070|O01OA070\1\0.3\P31SV100\1\0.2\P31SV110\1\0.2\A03H050\1\0.064\|
+~C|SMTC300|h|Camión basculante|64.17|060808|2|
+~C|SOM100|h|Peón|19.03|110526|1|
+~C|SOM200|h|Oficial 1ª|23.42|110526|1|
+~C|SVGM124|t|Tasa residuos mezclados para su valorización ext.|27.06|100109|0|
+~C|SVGN100|t|Tasa deposito directo en vertedero|3.49|131108|0|
+~C|SVGN152|t|Tasa gestión hormigón para valorización externa.|6.54|141108|0|
+~C|SVGR375|t|Tasa valorizacion  acero y otros met. con gestor|-287.39|150109|0|
+~C|SVGR575|t|Tasa valorización residuo madera.|1.1|141108|0|
+~C|SVGV200|t|Tasa alquiler contenedor residuos hasta llenado|3.62|050109|0|
+~C|SVSIAA25|u|Arnés anticaídas amarre dorsal|24.94|101208|3|
+~C|SVSIAC50|u|Equipo antic. arnés dorsal y torsal|46.14|101208|3|
+~C|SVSIAL75|u|Anclaje fijo|10.63|101208|3|
+~C|SVSICC25|u|Casco de obra ajustable c/rueda|6.34|101208|3|
+~C|SVSICG25|u|Gafas protec. contra impactos|7.29|101208|3|
+~C|SVSICG50|u|Gafas protec. polvo|2.85|101208|3|
+~C|SVSICP150|u|Pantalla fija para soldadura|7.25|101208|3|
+~C|SVSIMA50|u|Guantes de nitrilo anti-corte|1.48|101208|3|
+~C|SVSIME50|u|Guantes de látex aislantes 5000 V.|34.33|101208|3|
+~C|SVSIMV75|u|Guantes de neopreno protec. productos químicos|2.15|101208|3|
+~C|SVSIO100|u|Cascos protec. auditiva|19.48|101208|3|
+~C|SVSIP100|u|Botas aislantes 5000 V.|49.3|101208|3|
+~C|SVSIP175|u|Botas altas de agua|7.81|101208|3|
+~C|SVSIP225|u|Rodilleras de seguridad de poliester|8.26|101208|3|
+~C|SVSIP235|u|Manguitos cuero|6.51|230914|3|
+~C|SVSIP25|u|Zapatos de seguridad c/puntera de aluminio|46.21|110526|3|
+~C|SVSIUC25|u|Chaleco reflectante|10.68|101208|3|
+~C|SVSIUN75|u|Faja antilumbago|24.66|101208|3|
+~C|SVSIUP75|u|Traje impermeable de poliester|5.9|101208|3|
+~C|SVSIV025|u|Mascarilla antipolvo desechable|0.62|101208|3|
+~C|SVSIV100|u|Máscara antigas c/filtro recambiable|106|101208|3|
+~C|TRANSF|UD|CONJUNTO DE TRANSFORMADORES DE INTENSIDAD (si necesario)|380|230726|3|
+~C|TUB|m|TUB.SANEAM.PVC. LISO COLOR TEJA D=200 MM|25.32|040526|3|
+~C|TUB2|m|TUB.SANEAM.PVC. LISO COLOR TEJA D=315 MM|41.25|040526|3|
+~C|U%10|%|Amortización y otros gastos|10|010325|0|
+~C|U01AA007|h|Oficial 1ª|23.42|110526|1|
+~C|U01AA009|h|Ayudante|21.56|110526|1|
+~C|U01AA011|h|Peón ordinario|19.42|110526|1|
+~C|U01AA501|h|Cuadrilla A|54.69|110526|1|
+~D|U01AA501|U01AA007\1\1\U01AA009\1\1\U01AA011\1\0.5\|
+~C|U01FS003|m²|Mano obra solado baldosa hidráulica|6|010325|1|
+~C|U01FY625|h|Oficial especializado instalación eléctrica|22|010325|1|
+~C|U01FY627|h|Peón especializado instalación eléctrica|19.83|110526|1|
+~C|U01FY630|h|Oficial primera electricista|22|010325|1|
+~C|U01FY635|h|Ayudante electricista|19.5|010325|1|
+~C|U02LA201|h|Hormigonera 250 L|0.92|010325|2|
+~C|U02SW005|ud|Kilowatio|0.22|010325|0|
+~C|U0300501|ud|Bordillo hormigón bicapa 25x15cm|5.53|050225|3|
+~C|U04AA001|m³|Arena de río (0-5 mm)|34|010325|3|
+~C|U04CA001|t|Cemento EN 197-1- CEM II/B-P 32,5 R Granel|168|010325|3|
+~C|U04CF005|t|Cemento blanco BL II/B-L 42,5 R UNE 80305 Granel|259|010325|3|
+~C|U04PY001|m³|Agua|1.65|010325|3|
+~C|U04VA110|m2|PAVIMENTO TERRIZO ARENA CALIZA e=15 cm MECÁNICO|6.61|070526|0|
+~D|U04VA110|O01OA070\1\0.02\M08NM010\1\0.01\M08RT030\1\0.01\M08CA110\1\0.005\P01AA110\1\0.18\|
+~C|U04VCH305|m2|PAVIMENTO CONTINUO HORMIGÓN IMPRESO e=15 cm|57.52|191125|0|
+~D|U04VCH305|O01OA030\1\0.27\O01OA060\1\0.85\M11HR010\1\0.02\M11HC040\1\0.005\M10AF010\1\0.15\P01HAV360\1\0.157\P03AMQ030\1\1.02\P08XVC120\1\1.5\P08XVC130\1\0.1\P07WW070\1\0.75\P08XVC090\1\0.1\P06SI170\1\0.5\|
+~C|U06SA120|u|ARQUETA REGISTRO HIDRÁULICO APARCAMIENTO 50x50x60 cm|338.71|251024|0|
+~D|U06SA120|O01OA030\1\3.5\O01OA070\1\3.5\P01LT040\1\0.198\P01MC010\1\0.024\P01MC040\1\0.192\P01HMV220\1\0.1\P26QA135\1\1\|
+~C|U06TPA010|m|CONDUCTO POLIETILENO PE40 PN10 DN=32 mm|8.89|110220|0|
+~D|U06TPA010|O01OB170\1\0.08\O01OB180\1\0.08\P26TPA020\1\1\P01AA020\1\0.19\|
+~C|U06TPA030|m|CONDUCTO POLIETILENO PE40 PN10 DN=50 mm|11.48|110220|0|
+~D|U06TPA030|O01OB170\1\0.1\O01OB180\1\0.1\P26TPA040\1\1\P01AA020\1\0.21\|
+~C|U07001|Ud|Col.tro.4 m alt. term. 60 mm, esp. 3 mm|364.89|050225|3|
+~C|U07002|Ud|LUM.MOD. SELENA O SIMILAR 35 W|414.45|050225|3|
+~C|U13AM040|m³|SUMINISTRO Y EXTENSIÓN MECÁNICA TIERRA VEGETAL|9.8|040526|0|
+~D|U13AM040|O01OB280\1\0.1\M05PN010\1\0.04\P28DA020\1\0.3\|
+~C|U17VAA012|u|SEÑAL CIRCULAR REFLEXIVA RA-3 60 cm|144.72|210425|0|
+~D|U17VAA012|O01OA020\1\0.25\O01OA040\1\0.5\O01OA070\1\0.5\M11SA010\1\0.25\P27ERS030\1\1\P27EW011\1\2.5\P01HMV220\1\0.15\|
+~C|U17VAC012|u|SEÑAL CUADRADA REFLEXIVA RA-3 60 cm|155.74|210425|0|
+~D|U17VAC012|O01OA020\1\0.25\O01OA040\1\0.5\O01OA070\1\0.5\M11SA010\1\0.25\P27ERS330\1\1\P27EW011\1\2.5\P01HMV220\1\0.15\|
+~C|U17VAO012|u|SEÑAL OCTOGONAL REFLEXIVA RA-3 60 cm|170.31|210425|0|
+~D|U17VAO012|O01OA020\1\0.25\O01OA040\1\0.5\O01OA070\1\0.5\M11SA010\1\0.25\P27ERS240\1\1\P27EW011\1\2.5\P01HMV220\1\0.1\|
+~C|U17VAR012|u|SEÑAL RECTANGULAR REFLEXIVA RA-3 60x90 cm|239.48|210425|0|
+~D|U17VAR012|O01OA020\1\0.3\O01OA040\1\0.6\O01OA070\1\0.6\M11SA010\1\0.3\P27ERS450\1\1\P27EW012\1\2.8\P01HMV220\1\0.15\|
+~C|U17VAT022|u|SEÑAL TRIANGULAR REFLEXIVA RA-3 90 cm|173.17|210425|0|
+~D|U17VAT022|O01OA020\1\0.3\O01OA040\1\0.6\O01OA070\1\0.6\M11SA010\1\0.3\P27ERS150\1\1\P27EW011\1\2.68\P01HMV220\1\0.2\|
+~C|U18GA030|m²|Baldosa terracota 40x40 cm|12|010325|3|
+~C|U30EE235|m|Conductor Rz1-K (AS) 0,6/1kV 4x70 (cu) (3 fases+neutro)|44.34|010325|3|
+~C|U30ER920|m|Cinta balizamiento cables eléctricos 150x250 mm polietileno galg|0.53|010325|0|
+~C|U30JWC337|m|Tubo P.  doble pared ligero D= 160 mm corr. rollo para enterrar|2.22|010325|0|
+~C|U37YO010|m|Cable de .06-1kv 3x2.50 mm²|0.48|010325|3|
+~C|U39AA002|h|Retroexcavadora neumáticos|38.02|010325|2|
+~C|U39AH024|h|Camión basculante 125 CV|26.66|010325|2|
+~C|U39CA001|t|Arena amarilla|3.66|010325|3|
+~C|U39GK010|m|Tubo PVC corrugado D=90 mm|1.12|010325|3|
+~C|U39GN001|ud|Tapa de fundición 400x400|11.95|010325|3|
+~C|U39GN00150|ud|Tapa de fundición 500x500|19.02|040526|3|
+~C|U39SA001|ud|Ladrillo hueco sencillo|0.12|010325|3|
+~C|UBALI100301|Ud|Aparca-bicicleta 6 ud ac. galva.|173.51|111222|3|
+~C|UBALU100101|Ud|Banco hor.pref.blanco 1.8 m|510.26|111222|3|
+~C|UBALU100201|Ud|Papelera 80 l|363.06|111222|3|
+~C|UYP010|m²|REPOSICIÓN DE PAVIMENTACIÓN|157.87|041220|0|
+~D|UYP010|mt09rem090k\1\100\mt08aaa010a\1\0.01\mo041\1\0.626\mo087\1\0.626\%0200\1\0.02\|
+~C|XHB010|Ud|ENSAYO MEZCLA BITUMINOSA|198.61|041220|0|
+~D|XHB010|mt49des010\1\1\mt49mbi005\1\1\mt49mbi020\1\1\mt49mbi075\1\1\mt49mbi120\1\1\%0200\1\0.02\|
+~C|acom500g|u|ACOMETIDA RED GENERAL SANEAMIENTO PVC COMPACTA SN4 COLOR TEJA|405.21|251024|0|
+~D|acom500g|O01OA040\1\4.6\O01OA060\1\4.6\M06CP010\1\2.1\E02ZMA060\1\1.6\A03H050\1\1\|
+~C|mo041|h|Oficial 1ª construcción de obra civil.|25.63|270726|1|
+~C|mo087|h|Ayudante construcción de obra civil.|25.1|270726|1|
+~C|mt08aaa010a|m³|Agua.|1.5|270726|3|
+~C|mt09rem090k|kg|Mortero fluido, de fraguado rápido, color negro, con una resiste|1.23|270726|3|
+~C|mt49des010|Ud|Repercusión de desplazamiento a obra para la toma de muestras.|0.74|290426|3|
+~C|mt49mbi005|Ud|Toma de una muestra de mezcla bituminosa.|24.98|290426|3|
+~C|mt49mbi020|Ud|Ensayo para determinar la densidad aparente de una muestra de me|29.97|290426|3|
+~C|mt49mbi075|Ud|Ensayo para determinar los valores de estabilidad, deformación y|42.97|290426|3|
+~C|mt49mbi120|Ud|Informe de resultados de los ensayos realizados sobre una muestr|96.06|290426|3|
+~C|mt49pac010a|ud|Ensayo para determinar la resistencia al deslizamiento en condic|335.82|271222|0|
+~C|mt49pac010b|ud|Ensayo para determinar la resistencia al deslizamiento en condic|307.83|271222|0|
+~C|mt49prs080b|Ud|Prueba de servicio final para comprobar el correcto funcionamien|122.32|271222|0|
+~C|mt49prs110d|Ud|Prueba de servicio para comprobar el correcto funcionamiento de|41.98|271222|0|
+~C|mt49prs145b|Ud|Prueba de servicio para comprobar el correcto funcionamiento de|67.16|271222|0|
+~T|%CI|Costes Indirectos|
+~T|0103005|Despeje y desbroce de zonas arboladas exsitentes, incluso poda o arranque de árboles, carga en contenedor y transporte a vertedero.|
+~T|02.01EXC|Excavación a máquina en terrenos compactos por medios mecánicos, con parte proporcional de utilización de martillo en caso de ser necesario, con profundidad variable, incluso carga y transporte de los productos de excavación al lugar de acopio a pie de carga en obra, con parte proporcional de medios auxiliares y medidas de protección colectivas. Medición de volumen realmente ejecutado. Conforme a ORDEN FOM/1382/2002-PG3, CTE DB-SE-C y NTE-ADV.|
+~T|02.03.0101|Regularización y compactación del terreno hasta el 100 % Proctor Modificado. Medida la superficie a desbrozar.|
+~T|020102002|Excavación en zanjas y pozos en cualquier tipo de terreno, excepto roca, con medios mecánicos, incluso nivelación, rasanteo, limpieza de fondos y carga sobre contenedor.
+
+
+|
+~T|020202001|Relleno localizado en zanjas y pozos, extendido en tongadas de 0,30 m de espesor y compactado al 100 % de la densidad Proctor Normal, con material procedente de la excavación
+
+|
+~T|020202005|Cama de arena de río 0/4 mm para base del tubo de 10 cm de espesor
+|
+~T|03.005|Bordillo remontable de hormigón bicapa, de 25 cm de base y 15 cm de altura, colocado sobre base de hormigón no estructural (HNE-15/S/20) de 15 cm de espesor medio y 10 cm de anchura a cada lado del bordillo, vertido desde camión y rejuntado con mortero de cemento,de central,, M-5, incluso limpieza y relleno posterior. Medida la longitud ejecutada.
+|
+~T|04.01.0302|Bordillo de hormigón bicapa, de 10 cm de base y 20 cm de altura, colocado sobre base de hormigón no estructural (HNE-15/S/20) de 15 cm de espesor medio y 10 cm de anchura a cada lado del bordillo, vertido desde camióny rejuntado con mortero de cemento,de central,, M-5, incluso limpieza y relleno posterior. Medida la longitud ejecutada.|
+~T|04001|Pavimento de adoquín prefabricado de hormigón bicapa en color gris, de forma rectangular de 20x10x8 cm, colocado sobre mortero seco, rasanteado, de 7 cm de espesor, i/recebado de juntas, barrido y colocado. Medido deduciendo huecos mayores de 1,00 m2.
+
+|
+~T|06002|Suministro y colocación de Columna de 4 metros de altura, de sección troncocónica, con diámetro en punta de 60 mm con un espesor 3 mm y conicidad 12,5 x 1.000, con postezuela de acceso. Altura del cincho 140 mm y cartabones: 4 de 50 x 50 x 5, placa de asiento: 300 x 300 x 6, plana Distancia entre ejes, de 215 x 215 y pernos de anclaje 4M14x400, con acabado en galvanizado por inmersión en caliente Pintura termolocada al horno poliester RAL a 9006.|
+~T|06003|Suministro y colocación de luminaria modelo selena o similar de 35 W, óptica de distribución asimétrica según estudio lumínotécnico. Compuesto por cuerpo de fundición de aluminio pintado en gris RAL9006 y tratamiento para protección frente a la corrosión. Formada por fijación Lira L1, de un solo brazo. Con vidrio templado de 4 mm. Dimensiones Ø 460 mm. Provista de un dispositivo que permite la desconexión y por tanto la ausencia de tensión de red cuabdo se abre o se accede a la parte electónica de la luminaria. PCB compuesta por 140 leds que distribuyen en dos PCB independientes cada una de ellas con 70 led que se agrupan en conjuntos de 14 led. Eficiencia hasta 135 lm/w, IP66, IK09, L96B10 de 100.000 h con certificación laboratorio externo con acreditación ENAC. Driver 1-10 V. Protector adicional de sobretensiones SPD de 10 KV. Totalmente instalada y probada.|
+~T|07.0561|Pavimento continuo de hormigón HA-25/P/20/X0 o XC1, de 15 cm de espesor, armado con mallazo de acero 30x30x6, acabado superficial fratasado mecánico, i/preparación de la base, extendido, regleado, vibrado, fratasado, curado, y p.p. de juntas. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.
+
+|
+~T|10.0106|Pintura blanca acrílica repintada o de nueva aplicación en banda de 10 cm. de ancho, realmente pintado, incluso  limpieza   previa  de superficie.|
+~T|10.0107|Pintura blanca acrílica  repintada o de nueva aplicación en banda de 15  cm.  de ancho, realmente pintado,  incluso  limpieza  previa  de superficie.|
+~T|10.0131|Material plástico en frío convencional (dos componentes) en flechas, letreros y símbolos repintado o de nueva aplicación.|
+~T|162|Ensayo sobre una muestra de pavimento continuo, con determinación de: resistencia al deslizamiento en condiciones húmedas, resistencia al deslizamiento en condiciones secas.
+|
+~T|168|Conjunto de pruebas de servicio en urbanización, para comprobar el correcto funcionamiento de las siguientes instalaciones: electricidad y fontanería.
+|
+~T|169|Prueba de servicio final para comprobar el correcto funcionamiento de la red interior de evacuación de aguas pluviales y residuales.
+|
+~T|19P2|Capataz
+|
+~T|19P3|Oficial 1ª
+|
+~T|19P7|Peón ordinario
+|
+~T|21P3|Oficial 1ª|
+~T|21P6|Peón especialista|
+~T|21P8|Cuadrilla (O1ª + Ayte+ Peón)|
+~T|A01JF006|m³. Mortero de cemento EN 197-1- CEM II/B-P 32,5 R según RC-16 y arena de río M5 con una resistencia a compresión de 5 N/mm² según norma UNE-EN 998-2, confeccionado con hormigonera de 250 L.|
+~T|A03H050|Hormigón HM-25 realizado con dosificación de 250 kg/m3 de cemento CEM II/B-M (S-V) 42,5 N en sacos, arena de río y árido rodado Tmáx 20 mm, de consistencia plástica; realizado por procedimientos manuales en obra con hormigonera portátil de 200 litros, preparado para posterior puesta en obra, vertido y vibrado si procediera (no incluidos).|
+~T|A03LA005|h. Hormigonera eléctrica de 250 L con un motor eléctrico de 3CV, con bastidor y cabina de acero, pala mezcladoras, adecuadas para asegurar una mezcla rápida y homogénea, mecanismos protegidos herméticamente, con un peso en vacío de 290kg y un rendimiento aproximado de 3,4m³.|
+~T|BALU1001|Banco de hormigón prefabricado hidrofugado blanco 1.80x0.60x0.45 m. totalmente colocado y anclado. Banco hor. pref. blanco.|
+~T|BALU1002|Papelera cilindrica capacidad 80L, fabricada con polietileno aditivado con protección UV, con cubeta interior en polietileno, tornillería, herrajes y bisagras en acero inoxidable, con sistema de cierre y apagacigarrillos, personalizada con nombre, escudos o logotipos, totlamente instalada.
+|
+~T|BALU1003|Aparca-bicicletas modelo Copenhaguen o similar de tubo de acero galvanizado para 4 a 6 unidades, anclado a losa existente, totalmente instalado y terminado.|
+~T|BALU1013|Cojunto de respaldo y apoyabrazos para bancos, longitud 180 cm, a base de perfiles metalicos de acero galvanizado, y tableros de madera técnica apta para exteriores, fijados mecanicamente. Condiciones de diseño según plano de accesibilidad. Ejecutado conforme al decreto 293/2009 de Andalucía y el DB-SUA.
+|
+~T|C10EF126|Ensayo para determinar el C.B.R. compactación Proctor modificado, incluso emisión del informe.|
+~T|C12H010|Ensayo estadístico de un hormigón según EHE-08, con la toma de muestras, fabricación, conservación en cámara húmeda, refrendado y rotura de 5 probetas + 1 de reserva, cilíndricas de 15x30 cm., dos a 7 días, y las tres restantes a 28 días, con el ensayo de consistencia, con dos medidas por toma, según UNE 83303/4/13; incluso emisión del acta de resultados.|
+~T|CAP02#|AÑADIR 5% MARGEN MOVIMIENTO DE TIERRAS|
+~T|CGP|Ud. Caja General de Protección (CGP), de intensidad nominal según cálculo y conforme a las prescripciones de la empresa distribuidora, completamente instalada, conexionada y probada, incluso envolvente, bases portafusibles, fusibles, embarrado, bornes y cuantos accesorios sean necesarios para su correcta ejecución.|
+~T|CGPM|Ud. Conjunto de protección y medida en baja tensión para instalación trifásica >63A Norma Endesa, adecuado a la potencia prevista y conforme a las prescripciones de la empresa distribuidora, incluyendo envolvente o nicho, puertas, elementos de protección, equipo de medida directa o indirecta cuando proceda, embarrados, bornes, cableado interior, accesorios, montaje, conexionado y pruebas, totalmente instalado y en funcionamiento. 
+
+La configuración definitiva del conjunto, así como las características de sus elementos constituyentes, se determinarán durante la ejecución de las obras por la Dirección Facultativa, en función del estado de la instalación existente, la potencia finalmente autorizada y las condiciones técnicas establecidas por la empresa distribuidora.|
+~T|D19AI025|m². Pavimento solado de baldosa terracota 40x40x4cm C3, válida para exteriores (resistencia al deslizamiento Rd>45  s/ UNE-ENV 12633 CLASE 3), recibido con mortero de cemento y arena de río M5 según UNE-EN 998-2, i/cama de 2 cm de arena de río, rejuntado y limpieza, s/ CTE-DB-SU y NTE-RST-6.|
+~T|D27EC214|m. Línea general de alimentación (LGA) trifásica en instalación subterránea entubada discurriendo por zonas comunes (zanjas, acera, fábrica...), aislada Rz1-K (AS) 0,6/1 kV de 4x70 mm² (3 fases + neutro) de conductor de cobre, no propagadores de incendio y con emisiones de humos y opacidad reducida (clase Cca-s1b, d1, a1 según CPR), con 1 tubo Poliolefina corrugado ligero curvable diámetro nominal 160 mm, de color rojo con características mínimas exigidas en la tabla 8 del apartado 1.2.4. de la ITC-BT-21 (resistencia a compresión 250 N y resistencia al impacto ligero) y de acuerdo a la  norma UNE-EN 50086-2-4, y no debiendo instalar más de un circuito por tubo, marca Aiscan, tipo Aiscan-DPL (Doble Pared Ligero) curvable, con p.p. de accesorios (manguitos, tapones, separador...) y alambre guía, incluido el tendido del conductor en su interior, así como p/p de los terminales correspondientes.  Se señalizará con cinta amarilla de balizamiento con marcaje de "¡ATENCIÓN! debajo hay cables eléctricos". Todo ello de acuerdo a ITC-BT-14 e ITC-BT-07, cumpliendo el cable la norma UNE-EN 21.123 parte 4 ó 5, y el tubo la norma UNE-EN 50085-1 y UNE-EN 50086-2-4, totalmente montado y conexionado.|
+~T|D36YA020|ud. Arqueta de registro para cruces de calzada para red de alumbrado público, incluida excavación de 40x40x50 cm, totalmente terminada.|
+~T|D36YA02050|ud. Arqueta de registro para cruces de calzada para red de alumbrado público, incluida excavación de 40x40x50 cm, totalmente terminada.|
+~T|D36YC010|Canalización para tendido de cables de la red electrica de alimentación de la instalación de alumbrado público, constituida por dos tubos de protección de Polietileno Alta Densidad (PE-AD), tubos curvables (siglas TPC), doble pared, interior lisa y exterior corrugada, de 110 mm de diámetro nominal, según norma UNE-EN 50.086-2-4 N, suministrada en rollos de máximo 50 m, o en resina de polietileno, incluso parte proporcional de manguitos dobles de unión de tubos DN=110mm, p.p.de separadores de polietileno cuatro posiciones DN=110 mm, cama de arena fina en lecho de zanja, prisma de refuerzo en hormigón en masa HM-20/P/20/I según detalle indicado en planos y guias de alambre galvanizado de 2 mm por tubo colocado, totalmente terminada. Incluye replanteo, cama de arena y relleno. No incluye cableado.|
+~T|D36YL010|m. Suministro y tendido cable conductor de 0.6-1 kv. de 3x2.5 mm², de cable manguera tripolar para uso fijo (Fase, neutro y conductor de protección) flexible tipo RV-K 0,6/1 kV según UNE 21 123 (IEC 502) de conductor cobre electrolítico Clase 5 y 3x21/2 mm2 de sección, para transporte y distribución de energía eléctrica,no propagador de la llama, de 600/1000 V de tensión nominal, aislamiento de XLPE (polietileno reticulado), relleno de  material termoplástico, cubierta de PVC, coloración de aislamiento según UNE 21 089, incluso conexión y pruebas.|
+~T|E02SA060|Relleno extendido y apisonado de tierras propias a cielo abierto, por medios mecánicos, en tongadas de 30 cm de espesor, hasta conseguir un grado de compactación del 95% del proctor normal, sin aporte de tierras, incluido regado de las mismas y refino de taludes. Incluida parte proporcional de medios auxiliares. Según CTE DB-SE-C Y UNE 103500:1994.|
+~T|E02ZMA060|Excavación en zanjas de saneamiento, en terrenos de consistencia dura por medios mecánicos, con extracción de tierras a los bordes, y con posterior relleno y apisonado de las tierras procedentes de la excavación. Incluida parte proporcional de medios auxiliares. Según CTE DB-HS y NTE-ADZ.|
+~T|GMS04002|Zahorra artificial, husos ZA(40)/ZA(25) en capas de base, con 75 % de caras de fractura, puesta en obra, extendida y compactada, incluso preparación de la superficie de asiento, en capas de 20/30 cm de espesor, medido sobre perfil. Desgaste de los ángeles de los áridos < 30.Medido el volúmen teórico.|
+~T|GMS04003|Solera armada de  hormigón HA-25/P/20/I, de 15 cm de espesor, armado con mallazo de acero 15x15x4, acabado superficial fratasado a mano, para base de solería.|
+~T|GMS05001|Excavación en zanjas y pozos en cualquier tipo de terreno, con medios mecánicos, incluso nivelación, rasanteo, limpieza de fondos y carga de de los productos de la excavación. Medido el volúmen teórico de excavación.|
+~T|GMS05002|Cama de arena de río 0/4 mm para base del tubo de 10 cm de espesor.  Medido el volúmen teórico de extendido.|
+~T|GMS05003|Relleno y compactación de zanjas en tongadas de 0,30 m, con material procedente de la excavación.|
+~T|GMS05004|Absorbedor con rejilla, de  arqueta prefabricada, de 70x30 cm. y 1m. de altura, sin codo, totalmente terminado y conectado a la red. Medida la ud ejecutada.|
+~T|GMS05005|Ml de colocación de tubería de saneamiento de PVC liso color teja, unión por junta elástica, de 250 mm. de diámetro exterior, SN-4., sobre cama de arena de río de 10 cm. de espesor, con p.p. de juntas, sin incluir la excavación ni el relleno posterior de la zanja y con p.p. de medios auxiliares, totalmente colocada y probada. Medida la longitud a eje de pozo o arqueta.|
+~T|GMS05006|Ml de colocación de tubería de saneamiento de PVC liso color teja, unión por junta elástica, de 400 mm. de diámetro exterior, SN-4., sobre cama de arena de río de 10 cm. de espesor, con p.p. de juntas, sin incluir la excavación ni el relleno posterior de la zanja y con p.p. de medios auxiliares, totalmente colocada y probada. Medida la longitud a eje de pozo o arqueta.
+
+|
+~T|GMS05050|Pozo de registro de hormigón prefabricado completo en calzadas, tipo II de 110 cm. de diámetro interior y hasta 2,60 m. de altura útil interior, formado por solera de hormigón HM-15/40, ligeramente armada con mallazo, anillos de hormigón en masa de 1,00 m, prefabricados de borde machihembrado, y cono asimétrico para formación de brocal del pozo, de 60 cm. de altura, sellado de juntas con mortero de cemento, recibido de pates y de cerco de tapa y medios auxiliares, sin incluir la excavación del pozo y su relleno perimetral posterior, totalmente terminado y conectado a la red.|
+~T|LEGAL|Valoración gestión, tramitación, legalización ante industria, proyecto específico ante Industria, OCA, Certificado de instalación eléctrica.|
+~T|M01A|Canon vertedero|
+~T|M06LAA26|Rejilla absorvedor fund. 50x50x6 cm|
+~T|M06SA43|Arqueta de poliester de 60x60 y 55 de profundidad, con tapa fundición dúctil|
+~T|M06SP62|Anillo pozo HM rígid. D=120 H=110|
+~T|M06SP72|Cono asim. Horm. Masa 120/75/60|
+~T|M16H02|Pintura blanca acrílica|
+~T|M16H20|Esfera de vidrio para reflectorizar las marcas viales.|
+~T|M16H23|Material plástico en frío convencional (dos componentes) en flechas, letreros y símbolos|
+~T|MBC91|Mortero 1/6 de central (M-40)|
+~T|MBC92|Morte. preparado central (M-100)|
+~T|MBH02|Hormigón en masa o armado tipo HM-20/P/12/IIa|
+~T|MBH53|Hormigón HNE-15/P/12|
+~T|MBH63|Hormigón HM-15/20.|
+~T|MBH63S|Hormigón HNE-15/P/20|
+~T|MBL01|Ladrillo perfora. tosco 25x12x7|
+~T|MBS41|Pate polipropil.33x16 cm D=25 m|
+~T|MBS61|Malla 15x15x6|
+~T|MEDIDA|Ud. Equipo de medida para suministro en Baja Tensión, directo o indirecto según condiciones de la empresa distribuidora, incluyendo contador homologado, bases, bornes, cableado interior, accesorios de conexión y cuantos elementos sean necesarios para su correcta instalación, totalmente montado y conexionado.|
+~T|PRIN300|Tasa para el envío directo de residuos inertes mezclados entre sí exentos de materiales reciclables a un gestor final autorizado por la comunidad autónoma correspondiente, para su valorización. Sin incluir carga ni transporte. Según operación enumerada R5 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos.|
+~T|PRLA100|Precio para la gestión del residuo de acero y otros metales a un gestor autorizado por la comunidad autónoma correspondiente, para su reutilización, recuperación o valorización. Sin carga ni transporte. Según operación enumerada R 04 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos.|
+~T|PRLM100|Precio para la gestión del residuo de madera a un gestor final autorizado por la comunidad autónoma correspondiente, para su reutilización, recuperación o valorización. Sin carga ni transporte. Según operación enumerada R3 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos.|
+~T|PRNH300|Tasa para el envío directo del residuo de hormigón separado a un gestor final autorizado por la comunidad autónoma correspondiente, para su valorización. Sin incluir carga ni transporte. Según operación enumerada R5 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos.|
+~T|PRNR100|Tasa para la deposición directa de residuos de construcción de tierras y piedras de excavación exentos de materiales reciclables en vertedero autorizado por la comunidad autónoma correspondiente. Sin incluir carga ni transporte. Según operación enumerada D5 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos.|
+~T|PRV100|Separación manual de residuos en obra por fracciones según normativa vigente. Incluye mano de obra en trabajos de separación y mantenimiento de las instalaciones de separación de la obra.|
+~T|PRV400|Tasa para el alquiler de un contenedor para almacenamiento en obra de residuos de construcción y demolición. Sin incluir transporte ni gestión.|
+~T|PRV500|Tasa para el transporte de residuos no peligrosos de construcción y demolición desde la obra hasta las instalaciones de un gestor autorizado por la comunidad autónoma hasta un máximo de 20 km. Sin incluir gestión de los residuos.|
+~T|PRV600|Tasa para el transporte de residuos peligrosos de construcción y demolición desde la obra hasta las instalaciones de un gestor autorizado por la comunidad autónoma. Sin incluir gestión de los residuos.|
+~T|PSPAC200|Equipo de arnés anticaídas de seguridad con marcado CE, de amarre dorsal y torsal, compuesto por cinchas de nylon de 45 mm. de anchura y elementos metálicos de acero inoxidable, incluye dispositivo anticaídas de cierre y apertura de seguridad, cinta de seguridad de 1 m. y mosquetones de amarre. Amortizado en 5 obras.|
+~T|PSPAC300|Arnés anticaídas de seguridad con marcado CE, de amarre dorsal, compuesto por cinchas de nylon de 45 mm. de anchura y elementos metálicos de acero galvanizado, resiste fuerzas de hasta 15 kN. en posición estática. Amortizado en 5 obras y anclaje fijo embebido en soporte resistente mediante anclajes químicos o mecánicos para trabajos en altura.|
+~T|PSPCC100|Casco de obra con marcado CE ajustable por sistema de rueda con 6 posiciones y acolchado interior, protege de impactos y del contacto eléctrico involuntario de una tensión máxima de 400 V. Amortizado en 2 obras.|
+~T|PSPCG100|Gafas incoloras panorámicas con marcado CE para protección contra impactos de partículas de alta velocidad y baja energía, ligeras y con patillas planas. Amortizado en 3 obras.|
+~T|PSPCG200|Gafas incoloras panorámicas con marcado CE para protección contra el polvo, herméticas, con puente nasal flexible y sujeta a la cabeza mediante cinta ajustable. Amortizado en 3 obras.|
+~T|PSPCP200|Pantalla para trabajos de soldadura con marcado CE sujeta a la cabeza mediante arnés flexible, provista de cristal inactínico y visor de 105 x 50 mm. Amortizado en 4 obras.|
+~T|PSPMA200|Guantes anti-corte de nitrilo con marcado CE, interior tejido de punto dando resistencia ante objetos cortantes y abrasivos y con puño de seguridad de lona. Amortizado en 1 obra.|
+~T|PSPME200|Guantes aislantes de látex con marcado CE especialmente tratado para trabajos con un voltaje máximo de 5000 V. Amortizado en 3 obras.|
+~T|PSPMM100|Manguito de soldador con marcado CE para protección de trabajos de soldadura, confeccionada toda en serraje 1.25 mm. de grosor e interior de la palma con refuerzo de piel flor. Con puño elástico. Amortizado en 3 obras.|
+~T|PSPMV300|Guantes de neopreno con marcado CE para protección en la manipulación de productos químicos de un grosor entre 0.6 y 0.75 mm. e interior con tratamiento clorinado. Amortizado en 3 obras.|
+~T|PSPO400|Cascos para protección auditiva con marcado CE utilizado en ambiente sonoro de 95 dB., compuesto de arnés ancho almoadillado con dos puntos de anclaje para mejor fijación y cascos de orejera ajustables en sentido lateral y vertical con almohadillas de sellado. Amortizado en 4 obras.|
+~T|PSPP200|Botas de seguridad aislante eléctrico con marcado CE para trabajos con un voltaje máximo de 5000 V., suela de elastómero dieléctrico con costura especial de unión entre la parte superior de la bota y la suela. Amortizado en 3 obras.|
+~T|PSPP350|Botas altas de agua de gran resistencia con marcado CE, lavables y con suela antideslizante. Estas botas no son de seguridad, no dispone ni de puntera ni plantilla antiperforación. Amortizado en 3 obras.|
+~T|PSPP450|Rodilleras con marcado CE, ultraligeras de EVA con estructura de poliester antirrotura, alta protección y absorción de golpes, con parte central antideslizante y doble cierre elástico regulable. Amortizado en 3 obras.|
+~T|PSPP50|Zapatos de seguridad con marcado CE, fabricados en piel con forro de cuatro capas, puntera de aluminio y plantilla antiperforación. Amortizado en 2 obras.|
+~T|PSPUC100|Chaleco reflectante con marcado CE para mayor visibilidad, con cierre de velcro. Amortizado en 3 obras.|
+~T|PSPUF300|Faja elástica antilumbago con marcado CE, con cierre regulable de velcro, utilizable interior y exteriormente. Amortizado en 4 obras.|
+~T|PSPUP300|Traje impermeable de poliester con marcado CE, compuesto por chaqueta con capucha ajustable con dos bolsillos y pantalón con cintura ajustable. Amortizado en 3 obras.|
+~T|PSPV100|Mascarilla antipolvo desechable con marcado CE, ligeras y resistentes a la humedad, con elásticos deslizantes que permiten gran flexibilidad del ajuste.|
+~T|PSPV400|Máscara antigas facial completa reutilizable con marcado CE, con pantalla de policarbonato resistente a impactos y rayaduras, amplio campo de visión, faldón de silicona, cabezada y arnés en cuatro puntos y doble filtros laterales recambiables. Amortizado en 4 obras.|
+~T|PUERTAS|Ud. Armario o nicho normalizado para alojamiento del conjunto de protección y medida, de dimensiones y configuración según proyecto y condiciones de la empresa distribuidora, incluyendo envolvente, puertas, marcos, cerraduras, anclajes, elementos de fijación y cuantos accesorios sean necesarios para su correcta instalación, totalmente montado.|
+~T|QC06|Camión caja basculante 6x4 de 10 m3 (Dumper)|
+~T|QC10|Camión caja fija 4x2 y grúa auxiliar 17 tn|
+~T|QC12|Camión cuba de agua 10 m3|
+~T|QC31|Camión caja fija 4x2 y grúa auxiliar 17 tn|
+~T|QL01|Cargadora s/cadenas 67 CV/1 m3
+|
+~T|QL06|Retrocargadora mixta s/ruedas de 7 tn y 59 kw|
+~T|QL07|Retrocargadora mixta s/ruedas de 9 tn y 63 kw|
+~T|QM01|Compactador de suelo de 6 tn. y 78 kw|
+~T|QO02|Motoniveladora articulada de 13 tn. y 93 KW|
+~T|QR01|Retroexcavadora s/ruedas de 14 tn y 85 kw
+|
+~T|QR06|MiniRetroexcavadoras Mixtas incluso operario (O1ª)|
+~T|QS06|Bandeja vibrante de 170 kg.
+|
+~T|QS08|Bandejas Vibrantes modelo WP-1550 AW, 30 cm. de profundidad de compactación
+|
+~T|QS10|Regla vibrante|
+~T|QS11|Rodillo vibrante R-40, 30 cm. profundidad de compactación|
+~T|QS16|Vibrador de hormigón 36 mm.|
+~T|QS39|Máquina para pintar de 760 l|
+~T|QV10|Barredora|
+~T|S01B210|Caseta prefabricada para almacén de obra de 4,00x2,23x2,45 m de 8,92 m2. Estructura de acero galvanizado. Cubierta y cerramiento lateral de chapa galvanizada trapezoidal de 0,6 mm reforzada con perfiles de acero, interior prelacado. Suelo de aglomerado hidrófugo de 19 mm puerta de acero de 1 mm, de 0,80x2,00 m pintada con cerradura. Ventana fija de cristal de 6 mm, recercado con perfil de goma. Incluido transporte y descarga en obra.|
+~T|S01B280|Caseta prefabricada de aseo en obra de 1,36x1,36x2,45 m de 1,85 m2. Estructura y cerramiento de chapa galvanizada pintada, aislamiento de poliestireno expandido. Inodoro y lavabo de porcelana vitrificada, suelo contrachapado hidrófugo con capa fenolítica antideslizante y resistente al desgaste. Tubería de polibutileno aislante y resistente a incrustaciones, hielo y corrosiones, instalación eléctrica monofásica de 220 V con automático. Incluido transporte y descarga en obra. Según R.D. 486/97 y R.D. 1627/97.|
+~T|S02A040|Tapa provisional para huecos de 80x80 cm, arquetas o similares, formada mediante tablones de madera de 20x5 cm armados mediante clavazón, incluso colocación (amortizable en dos usos).|
+~T|S02BV010|Valla metálica móvil de módulos prefabricados de 3,50x2,00 m de altura, enrejados de 330x70 mm y D=5 mm de espesor, bastidores horizontales de D=42 mm y 1,50 mm de espesor, todo ello galvanizado en caliente, sobre soporte de hormigón prefabricado de 230x600x150 mm, separados cada 3,50 m, accesorios de fijación, considerando 5 usos, incluso montaje y desmontaje, según R.D. 486/97 y R.D. 1627/97.|
+~T|S02BV060|Valla de obra reflectante de 170x25 cm de poliéster reforzado con fibra de vidrio, con terminación en colores rojo y blanco, patas metálicas, amortizable en 5 usos, incluso colocación y desmontaje, según R.D. 486/97 y R.D. 1627/97.|
+~T|S02DC180|Cuadro de obra trifásico 100 A, compuesto por armario metálico con revestimiento de poliéster de 800x600 cm con salida lateral por toma de corriente y salida interior por bornes fijos, soportes, manecilla de sujeción y/o anillos de elevación, con cerradura, MT General de 4x100 A, 3 diferenciales de 2x25 A 30 mA, 4x63 A 30 mA, 4x63 A 30 mA, respectivamente, 8 MT por base, tres de 2x16 A, tres de 4x16 A, y dos de 4x32 A, incluyendo cableado, rótulos de identificación, 8 bases de salida y p.p. de conexión a tierra, instalado (amortizable en 4 obras), según ITC-BT-33 del REBT (R.D. 842/2002), R.D. 614/2001 y UNE-EN 61439-4:2013.|
+~T|S02E010|Extintor de polvo químico ABC polivalente antibrasa de eficacia 21A/113B, de 6 kg de agente extintor, con soporte, manómetro comprobable y boquilla con difusor. Medida la unidad instalada, según R.D. 486/97 y R.D. 1627/97.|
+~T|S02GA040|Pasarela de protección de zanjas, pozos o hueco, en superficies horizontales con chapa de acero de 12 mm, incluso colocación y desmontaje (amortizable en 10 usos), según R.D. 486/97 y R.D. 1627/97.|
+~T|S05A010|Cinta de balizamiento bicolor rojo/blanco de material plástico, incluso colocación y desmontaje, según R.D. 485/97 y R.D. 1627/97.|
+~T|S05A035|Cono de balizamiento reflectante de 30 cm de altura (amortizable en 4 usos), según R.D. 485/97 y R.D. 1627/97.|
+~T|S05B010|Cartel serigrafiado sobre planchas de PVC blanco de 0,6 mm de espesor nominal. Tamaño 220x300 mm. Válidas para señales de obligación, prohibición y advertencia, incluido colocación, según R.D. 485/97 y R.D. 1627/97.|
+~T|S05B030|Panel completo serigrafiado sobre planchas de PVC blanco de 0,6 mm de espesor nominal. Tamaño 700x1000 mm. Válido para incluir hasta 15 símbolos de señales, incluso textos "Prohibido el paso a toda persona ajena a la obra", incluido colocación, según R.D. 485/97 y R.D. 1627/97.|
+~T|S05C030|Señal de seguridad circular de D=60 cm, normalizada, con soporte metálico de acero galvanizado de 80x40x2 mm y 2 m de altura (amortizable en cinco usos), incluido p.p. de apertura de pozo, hormigonado H-100/40, colocación y desmontaje, según R.D. 485/97 y R.D. 1627/97.|
+~T|S05C040|Señal de stop, tipo octogonal de D=60 cm, normalizada, con soporte de acero galvanizado de 80x40x2 mm y 2 m de altura (amortizable en cinco usos), incluido p.p. de apertura de pozo, hormigonado H-100/40, colocación y desmontaje, según R.D. 485/97 y R.D. 1627/97.|
+~T|S05C070|Panel direccional reflectante de 165x45 cm, con soporte metálico (amortizable en cinco usos), incluido p.p. de apertura de pozo, hormigonado H-100/40, colocación y montaje, según R.D. 485/97 y R.D. 1627/97.|
+~T|TRANSF|Ud. Conjunto de transformadores de intensidad, de relación y clase de precisión según cálculo y condiciones de la empresa distribuidora, incluyendo soporte, cableado secundario, conexionado y accesorios necesarios para su correcta instalación, totalmente montado y probado.|
+~T|U01AA501|h. Cuadrilla A de albañilería, cuantificando para su formación 1,00 h de oficial de primera, 1,00 h de ayudante y 0,50 h de peón suelto.|
+~T|U04VA110|Pavimento terrizo peatonal de 15 cm de espesor, con arena caliza seleccionada de machaqueo, color, por medios mecánicos, sobre firme terrizo existente no considerado en el presente precio, i/rasanteo previo, extendido, perfilado de bordes, humectación, apisonado y limpieza, terminado.|
+~T|U04VCH305|Pavimento continuo de hormigón HA-25/P/20/X0 o XC1, de 15 cm de espesor, armado con mallazo de acero 15x15x6, endurecido y enriquecido superficialmente y con acabado impreso en relieve mediante estampación de moldes de goma, sobre firme no incluido en el presente precio, i/preparación de la base, extendido, regleado, vibrado, aplicación de aditivos, impresión curado, p.p. de juntas, lavado con agua a presión y aplicación de resinas de acabado, todo ello con productos de calidad. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~T|U06SA120|Arqueta para registro hidráulico para futura red de riego, de 50x50x60 cm interior, construida con fábrica de ladrillo macizo tosco de 1 pie de espesor, recibido con mortero de cemento, colocado sobre solera de hormigón en masa HM-20/P/20/X0, enfoscada y bruñida por el interior con mortero de cemento, y con tapa de fundición, terminada y con p.p. de medios auxiliares. |
+~T|U06TPA010|Tubería de polietileno alta densidad PE80, de 32 mm de diámetro nominal y una presión nominal de 10 kg/cm2, conforme UNE-EN 12201-1:2012, suministrada en rollos, colocada en zanja sobre cama de arena, relleno lateral y superior hasta 10 cm por encima de la generatriz con la misma arena, i/p.p. de elementos de unión y medios auxiliares, sin incluir la excavación ni el relleno posterior de la zanja, colocada s/NTE-IFA-13.|
+~T|U06TPA030|Tubería de polietileno alta densidad PE40, de 50 mm de diámetro nominal y una presión nominal de 10 kg/cm2, conforme UNE-EN 12201-1:2012, suministrada en rollos, colocada en zanja sobre cama de arena, relleno lateral y superior hasta 10 cm por encima de la generatriz con la misma arena, i/p.p. de elementos de unión y medios auxiliares, sin incluir la excavación ni el relleno posterior de la zanja, colocada s/NTE-IFA-13.|
+~T|U13AM040|Suministro y aplicación de arenas de río en el perfil del suelo, a razón de 0,3 m3/m2, extendido de tierra vegetal arenosa, limpia y cribada con medios mecánicos, suministrada a granel.|
+~T|U17VAA012|Señal circular vertical de diámetro 60 cm fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento.|
+~T|U17VAC012|Señal cuadrada vertical de 60 cm de lado fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento.|
+~T|U17VAO012|Señal octogonal vertical de 60 cm de doble apotema fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento.|
+~T|U17VAR012|Señal rectangular vertical de 60x90 cm fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento.|
+~T|U17VAT022|Señal triangular vertical de 90 cm de lado fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento.|
+~T|UBALU100201|Papelera mod. Ibiza 80 l|
+~T|UYP010|Reparación de pavimento en áreas públicas, de superficie horizontal, con mortero fluido, de fraguado rápido, color negro, con una resistencia a compresión a 28 días mayor o igual a 55 N/mm² y un módulo de elasticidad mayor o igual a 25000 N/mm², clase R4, tipo CC, según UNE-EN 1504-3, Euroclase A1 de reacción al fuego, según UNE-EN 13501-1, aplicado manualmente, en capa de 50 mm de espesor medio.
+Incluye: Humectación de la superficie soporte. Preparación de la mezcla. Aplicación del producto. Curado.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~T|XHB010|Ensayos a realizar en laboratorio acreditado en el área técnica correspondiente, sobre una muestra de mezcla bituminosa, tomada en obra, para la determinación de las siguientes características: densidad aparente según UNE-EN 12697-6, estabilidad, deformación y cociente Marshall según UNE-EN 12697-34.
+Incluye: Desplazamiento a obra. Toma de muestras. Realización de ensayos. Redacción de informe de los resultados de los ensayos realizados.
+Criterio de medición de proyecto: Ensayo a realizar, según documentación del Plan de control de calidad.|
+~T|acom500g|Acometida de la red de saneamiento enterrado de PVC de pared compacta de color teja y rigidez 4 kN/m2; unión por junta elástica a un pozo existente, formada por la rotura del pozo existente, con apertura de hueco para acometer la nueva red de saneamiento, ingerido y recibido del tubo con hormigón HA-25/B/15/X0 o XC1 , incluso limpieza de la zona de trabajo, con p.p. de medios auxiliares.|
+~T|mo041|Oficial 1ª construcción de obra civil.|
+~T|mo087|Ayudante construcción de obra civil.|
+~T|mt08aaa010a|Agua.|
+~T|mt09rem090k|Mortero fluido, de fraguado rápido, color negro, con una resistencia a compresión a 28 días mayor o igual a 55 N/mm² y un módulo de elasticidad mayor o igual a 25000 N/mm², clase R4, tipo CC, según UNE-EN 1504-3, Euroclase A1 de reacción al fuego, según UNE-EN 13501-1.|
+~T|mt49des010|Repercusión de desplazamiento a obra para la toma de muestras.|
+~T|mt49mbi005|Toma de una muestra de mezcla bituminosa.|
+~T|mt49mbi020|Ensayo para determinar la densidad aparente de una muestra de mezcla bituminosa, según UNE-EN 12697-6.|
+~T|mt49mbi075|Ensayo para determinar los valores de estabilidad, deformación y cociente Marshall de una muestra de mezcla bituminosa, según UNE-EN 12697-34.|
+~T|mt49mbi120|Informe de resultados de los ensayos realizados sobre una muestra de mezcla bituminosa.|
+~M|CAP01#\0103005|1\1\|2107.68|\arboledas exist.\1\728.01\\\\\1\252.9\\\\\1\269.27\\\\\1\857.5\\\|
+~M|CAP02#\02.01EXC|2\1\|1902.69|\Cota +22.00\1.05\453.14\\0.4\\\1.05\388.4\\0.4\\Cota +22.50\1.05\873.21\\0.9\\adap. terreno\-1.05\873.21\\0.4\\Cota +23.00\1.05\1731.44\\1.4\\adap. terreno\-1.05\1731.44\\0.8\|
+~M|CAP02#\E02SA060|2\2\|347.01|\zona acceso parking\1\694.01\\0.5\|
+~M|CAP02#\02.03.0101|2\3\|3608.68|\Viales circulacion\1\1124.48\\\\Aparcamiento 1\1\64.05\\\\Aparcamiento 2\1\95.2\\\\Aparcamiento 3\1\217.23\\\\Aparcamiento 4\1\75\\\\Aparcamiento 5\1\124.16\\\\Aparcamiento 6\1\248.13\\\\Aparcamiento 7\1\173.86\\\\Peatonal 1\1\39.6\\\\Peatonal 2\1\84.66\\\\Peatonal 3\1\18.47\\\\Ampliacion peatonal\1\82.65\\\\Anexo capilla\1\16.4\\\\Jardin 1\1\273.65\\\\Jardin 1 terrizo\1\179.26\\\\Jardin 2\1\77.82\\\\Jardin 3\1\272.74\\\\Jardin 4\1\276.6\\\\Jardín 4 Terrizo\1\29.38\\\\Jardin 6\1\135.34\\\\Jardín 7\\39.27\\\|
+~M|CAP02#\GMS04002|2\4\|492|\Viales circulacion\1\1124.48\\0.2\\Aparcamiento 1\1\64.05\\0.2\\Aparcamiento 2\1\95.2\\0.2\\Aparcamiento 3\1\217.23\\0.2\\Aparcamiento 4\1\75\\0.2\\Aparcamiento 5\1\124.16\\0.2\\Aparcamiento 6\1\248.13\\0.2\\Aparcamiento 7\1\173.86\\0.2\\Peatonal 1\1\39.6\\0.15\\Peatonal 2\1\84.66\\0.15\\Peatonal 3\1\18.47\\0.15\\Ampliacion peatonal\1\82.65\\0.15\\Anexo capilla\1\16.4\\0.15\\Jardin 1 terrizo\1\179.26\\0.15\\Jardín 4 Terrizo\1\29.38\\0.15\|
+~M|CAP03#\U04VCH305|3\1\|2129.04|\Viales circulacion + acera (paso peatones)\1\1124.29\\\\Aparcamiento 1\1\64.05\\\\Aparcamiento 2\1\95.2\\\\Aparcamiento 3\1\224.35\\\\Aparcamiento 4\1\75\\\\Aparcamiento 5\1\124.16\\\\Aparcamiento 6\1\248.13\\\\Aparcamiento 7\1\173.86\\\|
+~M|CAP03#\GMS04003|3\2\|159.13|\---Para adoquin---\\\\\\Peatonal 1\1\39.6\\\\Peatonal 2\1\84.66\\\\Peatonal 3\1\18.47\\\\---Para baldosa---\\\\\\Anexo capilla\1\16.4\\\|
+~M|CAP03#\04001|3\3\|142.73|\Peatonal 1\1\39.6\\\\Peatonal 2\1\84.66\\\\Peatonal 3\1\18.47\\\|
+~M|CAP03#\07.0561|3\4\|82.65|\Ampliacion peatonal\1\82.65\\\|
+~M|CAP03#\D19AI025|3\5\|16.4|\Anexo capilla\1\16.4\\\|
+~M|CAP03#\U04VA110|3\6\|208.64|\Jardin 1 terrizo\1\179.26\\\\Jardin 4 terrizo\1\29.38\\\|
+~M|CAP03#\04.01.0302|3\7\|491.03|\\1\92.3\\\\\1\28.26\\\\\1\20.28\\\\\1\139.25\\\\\1\9.77\\\\\1\9.18\\\\\1\25.53\\\\\1\37.59\\\\\1\13.96\\\\\1\25.25\\\\\1\0.9\\\\\1\88.76\\\|
+~M|CAP03#\03.005|3\8\|8.12|\\1\8.12\\\|
+~M|CAP03#\U13AM040|3\9\|303.77|\Jardin 1\1\289.68\\0.3\\Jardin 2\1\80.42\\0.3\\Jardin 3\1\235.63\\0.3\\Jardin 4\1\276.6\\0.3\\Jardin 6\1\130.22\\0.3\|
+~M|CAP04#\D36YC010|4\1\|368.18|\Canalizacion Nor-Oeste\1\142.62\\\\\1\22.6\\\\\1\58.84\\\\\1\11.51\\\\\1\18.54\\\\\1\2.96\\\\Canalizacion Este\1\48.64\\\\\1\2.06\\\\\1\3\\\\\1\14.05\\\\\1\0.99\\\\\1\0.71\\\\Canalizacion Sur\1\24.37\\\\\1\0.74\\\\\1\0.86\\\\\1\3.98\\\\\1\6.19\\\\\1\5.52\\\|
+~M|CAP04#\D36YL010|4\2\|368.18|\Canalizacion Urbanización Completa\368.18\\\\|
+~M|CAP04#\020102002|4\3\|79.71|\Instalación interior\1\368.18\0.4\0.4\\Previsión hasta centro de transformación\1\130\0.4\0.4\|
+~M|CAP04#\020202005|4\4\|19.93|\Instalación interior\1\368.18\0.4\0.1\\Previsión hasta centro de transformación\1\130\0.4\0.1\|
+~M|CAP04#\020202001|4\5\|79.71|\\79.71\\\\|
+~M|CAP04#\UYP010|4\6\|52|\Previsión hasta centro de transformación\1\130\0.4\\|
+~M|CAP04#\D36YA020|4\7\|32|\Canalizacion Nor-Oeste\18\\\\\Canalizacion Este\6\\\\\Canalizacion Sur\8\\\\|
+~M|CAP04#\D36YA02050|4\8\|11|\Canalizacion Nor-Oeste\8\\\\\Canalizacion Este\2\\\\\Canalizacion Sur\1\\\\|
+~M|CAP04#\06002|4\9\|32|\\32\\\\|
+~M|CAP04#\06003|4\10\|32|\\32\\\\|
+~M|CAP04#\D27EC214|4\11\|130|\Previsión hasta centro de transformación\1\130\\\|
+~M|CAP04#\CGPM|4\12\|1|\\1\\1\\|
+~M|CAP04#\LEGAL|4\13\|1|\\1\\\\|
+~M|CAP05#\GMS05001|5\1\|304.07|\principal\1\148.64\\\\secundario\1\66.07\\\\---conex. imbornales---\1\13.75\\\\\1\4.74\\\\\1\6.96\\\\\1\4.04\\\\\1\4\\\\\1\10.83\\\\\1\17.17\\\\\1\3.42\\\\\1\3.53\\\\\1\3.79\\\\\1\3.72\\\\\1\3.23\\\\\1\3.04\\\\\1\3.42\\\\\1\3.72\\\|
+~M|CAP05#\GMS05002|5\2\|45.61|\principal\1\148.64\\0.15\\secundario\1\66.07\\0.15\\---conex. imbornales---\1\13.75\\0.15\\\1\4.74\\0.15\\\1\6.96\\0.15\\\1\4.04\\0.15\\\1\4\\0.15\\\1\10.83\\0.15\\\1\17.17\\0.15\\\1\3.42\\0.15\\\1\3.53\\0.15\\\1\3.79\\0.15\\\1\3.72\\0.15\\\1\3.23\\0.15\\\1\3.04\\0.15\\\1\3.42\\0.15\\\1\3.72\\0.15\|
+~M|CAP05#\GMS05003|5\3\|304.07|\principal\1\148.64\\\\secundario\1\66.07\\\\---conex. imbornales---\1\13.75\\\\\1\4.74\\\\\1\6.96\\\\\1\4.04\\\\\1\4\\\\\1\10.83\\\\\1\17.17\\\\\1\3.42\\\\\1\3.53\\\\\1\3.79\\\\\1\3.72\\\\\1\3.23\\\\\1\3.04\\\\\1\3.42\\\\\1\3.72\\\|
+~M|CAP05#\GMS05005|5\4\|89.36|\---conex. imbornales---\1\13.75\\\\\1\4.74\\\\\1\6.96\\\\\1\4.04\\\\\1\4\\\\\1\10.83\\\\\1\17.17\\\\\1\3.42\\\\\1\3.53\\\\\1\3.79\\\\\1\3.72\\\\\1\3.23\\\\\1\3.04\\\\\1\3.42\\\\\1\3.72\\\|
+~M|CAP05#\GMS05006|5\5\|214.71|\principal\1\148.64\\\\secundario\1\66.07\\\|
+~M|CAP05#\acom500g|5\6\|1|1\\1\\\\|
+~M|CAP05#\GMS05004|5\7\|11|\pricipal\8\\\\\secundaria\3\\\\|
+~M|CAP05#\GMS05050|5\8\|8|\principal\6\\\\\secundario\2\\\\|
+~M|CAP06#\GMS05001|6\1\|9.13|\PE50\1\34.91\0.5\0.5\\PE32\1\1.6\0.5\0.5\|
+~M|CAP06#\GMS05002|6\2\|2.74|\PE50\1\34.91\0.5\0.15\\PE32\1\1.6\0.5\0.15\|
+~M|CAP06#\GMS05003|6\3\|9.13|\PE50\1\34.91\0.5\0.5\\PE32\1\1.6\0.5\0.5\|
+~M|CAP06#\U06TPA030|6\4\|34.91|\\1\34.91\\\|
+~M|CAP06#\U06TPA010|6\5\|1.6|\\1\1.6\\\|
+~M|CAP06#\U06SA120|6\6\|2|\\2\\\\|
+~M|CAP07#\BALU1001|7\1\|9|\\9\\\\|
+~M|CAP07#\BALU1013|7\2\|3|\\3\\\\|
+~M|CAP07#\BALU1002|7\3\|5|\\5\\\\|
+~M|CAP07#\BALU1003|7\4\|4|\\4\\\\|
+~M|CAP08#\10.0106|8\1\|153.58|\M1.3\1\65.12\\\\M7.8 amarilla\1\88.46\\\|
+~M|CAP08#\10.0107|8\2\|733.01|\aparcamiento 6-7 / M7.4\1\259.61\\\\aparcamiento 6-7 / M7.3\1\26.57\\\\aparcamiento 1 / M7.3\1\35.01\\\\aparcamiento 5 / M7.4\1\86.58\\\\aparcamiento 2 / M7.4\1\70\\\\aparcamiento 3 / M7.4\1\133.52\\\\aparcamiento 3 / M7.4\1\40\\\\M4.2\3\4.9\\\\M4.1\3\3.51\\\\M4.3\7\8.07\\\|
+~M|CAP08#\10.0131|8\3\|20.85|\Ceda\1\2.25\\\\Aparcamiento mobilidad reducida\2\1.8\\\\Motos\3\5\\\|
+~M|CAP08#\U17VAA012|8\4\|3|\r101\2\\\\\r400d\1\\\\|
+~M|CAP08#\U17VAT022|8\5\|2|\p26\1\\\\\r1\1\\\\|
+~M|CAP08#\U17VAC012|8\6\|5|\s17b\2\\\\\s17d\2\\\\\s17c\1\\\\|
+~M|CAP08#\U17VAO012|8\7\|1|\r2\1\\\\|
+~M|CAP08#\U17VAR012|8\8\|1|\s30\1\\\\|
+~M|CAP10.1#\S01B280|9\1\1\|1|\\1\\\\1\\\\\\|
+~M|CAP10.1#\S01B210|9\1\2\|1|\\1\\\\1\\\\\\|
+~M|CAP10.2#\S02BV060|9\2\1\|75|\\75\\\\1\\\\\\|
+~M|CAP10.2#\S02BV010|9\2\2\|325|\\1\325\\\1\\\\\\|
+~M|CAP10.2#\S02DC180|9\2\3\|3|\\3\\\\1\\\\\\|
+~M|CAP10.2#\S02A040|9\2\4\|10|\\10\\\\1\\\\\\|
+~M|CAP10.2#\S02GA040|9\2\5\|35|\\10\3.5\\\1\\\\\\|
+~M|CAP10.2#\S02E010|9\2\6\|5|\\5\\\\1\\\\\\|
+~M|CAP10.3#\PSPCC100|9\3\1\|30|\\30\\\\|
+~M|CAP10.3#\PSPO400|9\3\2\|10|\\10\\\\|
+~M|CAP10.3#\PSPCG100|9\3\3\|10|\\10\\\\|
+~M|CAP10.3#\PSPCG200|9\3\4\|10|\\10\\\\|
+~M|CAP10.3#\PSPCP200|9\3\5\|5|\\5\\\\|
+~M|CAP10.3#\PSPV400|9\3\6\|5|\\5\\\\|
+~M|CAP10.3#\PSPV100|9\3\7\|5|\\5\\\\|
+~M|CAP10.3#\PSPMA200|9\3\8\|30|\\30\\\\|
+~M|CAP10.3#\PSPMV300|9\3\9\|10|\\10\\\\|
+~M|CAP10.3#\PSPME200|9\3\10\|10|\\10\\\\|
+~M|CAP10.3#\PSPMM100|9\3\11\|5|\\5\\\\|
+~M|CAP10.3#\PSPP50|9\3\12\|15|\\15\\\\|
+~M|CAP10.3#\PSPP350|9\3\13\|10|\\10\\\\|
+~M|CAP10.3#\PSPP200|9\3\14\|5|\\5\\\\|
+~M|CAP10.3#\PSPP450|9\3\15\|10|\\10\\\\|
+~M|CAP10.3#\PSPAC300|9\3\16\|2|\\2\\\\|
+~M|CAP10.3#\PSPAC200|9\3\17\|2|\\2\\\\|
+~M|CAP10.3#\PSPUF300|9\3\18\|10|\\10\\\\|
+~M|CAP10.3#\PSPUC100|9\3\19\|30|\\30\\\\|
+~M|CAP10.3#\PSPUP300|9\3\20\|10|\\10\\\\|
+~M|CAP10.4#\S05A010|9\4\1\|450|\\1\450\\\1\\\\\\|
+~M|CAP10.4#\S05A035|9\4\2\|20|\\20\\\\1\\\\\\|
+~M|CAP10.4#\S05B030|9\4\3\|5|\\5\\\\1\\\\\\|
+~M|CAP10.4#\S05B010|9\4\4\|5|\\5\\\\1\\\\\\|
+~M|CAP10.4#\S05C030|9\4\5\|5|\\5\\\\1\\\\\\|
+~M|CAP10.4#\S05C040|9\4\6\|5|\\5\\\\1\\\\\\|
+~M|CAP10.4#\S05C070|9\4\7\|5|\\5\\\\1\\\\\\|
+~M|CAP10#\C10EF126|10\1\|10|\\10\\\\|
+~M|CAP10#\XHB010|10\2\|10|\\10\\\\|
+~M|CAP10#\C12H010|10\3\|10|\\10\\\\|
+~M|CAP10#\168|10\4\|2|\\2\\\\|
+~M|CAP10#\162|10\5\|3|\\3\\\\|
+~M|CAP10#\169|10\6\|2|\\2\\\\|
+~M|CAP11#\PRNH300|11\1\|4.02||
+~M|CAP11#\PRIN300|11\2\|11.94||
+~M|CAP11#\PRNR100|11\3\|1555.68||
+~M|CAP11#\PRLA100|11\4\|0.71||
+~M|CAP11#\PRLM100|11\5\|1.16||
+~M|CAP11#\PRV100|11\6\|18.66||
+~M|CAP11#\PRV400|11\7\|1574.34||
+~M|CAP11#\PRV500|11\8\|1574.34||
+~M|CAP11#\PRV600|11\9\|0.02||

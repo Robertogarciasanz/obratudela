@@ -1,0 +1,541 @@
+~V|RIB Spain|FIEBDC-3/2024\10112026|Presto 26.01|PRECIOS\Presupuesto\Almería 2008\Cádiz 2008\Córdoba 2008\General 2007\Granada 2008\Huelva 2008\Jaén 2008\Málaga 2007\Sevilla 2007|ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\3\3\2\2\2\2\EUR\|6\13\6\0\21|3\2\\3\3\\2\2\2\2\2\3\2\2\EUR\|
+~X||H2O\Consumo de agua\m3\mp\Materia prima\%\ce\Coste energético\MJ\pre\Contenido reciclado preconsumo\%\post\Contenido reciclado postconsumo\%\eCO2\Emisión de CO2\kg CO2eq\ler\Lista Europea de Residuos\\m\Masa\kg\v\Volumen\m3\|
+~C|01.01|m²|Desbroce en toda clase de terreno menor de 2 m|1.06|030209|0|
+~D|01.01|O0000000004\1\0.01\M0204\1\0.002\M0904\1\0.002\M0000000007\1\0.01\M0908\1\0.01\|
+~T|01.01|Desbroce en toda clase de terreno, incluso corta y arranque de especies vegetales, con apoyo de forma manual y/o con utilización de pequeña maquinaria, incluso carga para posterior transporte a vertedero autorizado o acopio de los productos resultantes, totalmente terminado. Medida la superficie realmente ejecutada.|
+~C|01.02|ud|Eliminación ejemplar arbóreo pie aislado|15.07|030209|0|
+~D|01.02|O1000\1\0.1\O0000000003\1\0.25\M0206\1\0.04\M0908\1\0.25\M0000000007\1\0.05\|
+~T|01.02|Eliminación de pie aislado de árbol con troncos de cualquier diámetro, incluso apeo por niveles y troceado del árbol y el traslado de la maquinaria de un pie a otro, en el caso de árboles diseminados, dejándolos fuera del lugar de plantación, incluso carga y transporte a vertedero o a valorización, totalmente terminado. Medida la unidad ejecutada.|
+~C|01.03|ud|Arranque tocones ejemplares arbóreos|7.75|010911|0|
+~D|01.03|O1000\1\0.05\O0000000003\1\0.1\M0206\1\0.04\M0000000007\1\0.03\|
+~T|01.03|Arranque de tocones de pies aislados de árboles con troncos de cualquier diámetro, incluso traslado de la maquinaria de un pie a otro, en el caso de árboles diseminados, dejándolos fuera del lugar de plantación, incluso carga y transporte a vertedero o a valorización, totalmente terminado. Medida la unidad ejecutada.|
+~C|02.01|m³|Excavación mecánica en zanja consistencia dura|4.51|050516|0|
+~D|02.01|M0000000022\1\0.053\|
+~T|02.01|Excavación en zanja de tierras de consistencia dura, realizada con medios mecánicos, hasta una profundidad máxima de 4,00 m, incluso extracción a los bordes y/o carga, perfilado de fondos y laterales. Medida en perfil natural.|
+~C|02.02|m³|Excavación en roca|35.63|010911|0|
+~D|02.02|O0000000003\1\0.1\M0000000005\1\0.6\M0206\1\0.05\M0000000007\1\0.1\|
+~T|02.02|Excavación localizada en zanjas y pozos en roca dura realizada con medios mecánicos, hasta una profundidad máxima de 6 m, incluso extracción a los bordes, perfilado de laterales, fondos y compactación realizada con medios mecánicos, carga y transporte a lugar de acopio para su posterior empleo o extendido en terrenos de labor de las inmediaciones, totalmente terminado. Medido el volumen en perfiles realmente ejecutados.|
+~C|02.03|m²|Entibación y desentibación en zanja|11.31|231112|0|
+~D|02.03|A0136\1\0.15\PMC00000007\1\1\PMC00000008\1\1\M0000000001\1\0.04\|
+~T|02.03|Entibación cuajada de zanjas hasta 4 m. de profundidad, mediante tablestacado de chapa de acero, correas y codales metálicos, incluyendo parte proporcional de medios auxiliares. Incluso desentibación. Medida la superficie ejecutada.|
+~C|02.04\MT..44|m³|Relleno arena fina|22.82|180208|0|
+~D|02.04|O0000000003\1\0.05\PMCAR000002\1\1.8\PMCHM000001\1\0.3\M0000000008\1\0.02\M0000000007\1\0.015\M0000000004\1\0.015\M0000000019\1\0.05\|
+~T|02.04|Relleno de arena fina en cama de asiento y protección de tuberías, incluso extendido, regado y compactado al 95% del proctor normal en tongadas de 20 cm, cuidando el perfecto arriñonamiento de la tubería, así como su perfilado ejecutado por medios manuales. Medido el volumen teórico ejecutado.|
+~C|02.05\MT..42|m³|Relleno tierras selec. medios mecánicos|5.88|180208|0|
+~D|02.05|O0000000003\1\0.04\PMCHM000001\1\0.3\M0000000002\1\0.07\M0000000006\1\0.07\M0000000008\1\0.04\|
+~T|02.05|Relleno con tierras seleccionadas procedentes de la excavación, realizado con medios mecánicos, comprendiendo: extendido en tongadas de 20 cm., regado y compactado al 100% del proctor normal. Medido en perfil compactado.|
+~C|02.06|m³|Extendido de tierras hasta 25 m y acondicionamiento de zona de vertido y trasiego|0.74|010911|0|
+~D|02.06|M0206\1\0.01\|
+~T|02.06|Extendido de tierras, procedentes de la excavación y limpieza de cauces y desagües, hasta una distancia de 25 m, incluso acopios intermedios necesarios, con acondicionamiento y perfilado en la zona de vertido y trasiego con la perfección posible a realizar con retroexcavadora de orugas, o similar, totalmente terminado. Medido el volumen teórico ejecutado y compactado.|
+~C|03.01#||TUBERIA DE ABASTECIMIENTO|618724.62|230412|0|
+~D|03.01#|03.01.01\1\1954\03.01.02\1\110\03.01.03\1\4128\|
+~C|03.01.01|ml|Suministro e instalación de Tubería de FD DN 600mm clase C30 con junta STANDARD para abastecimiento|277.88|230412|0|
+~D|03.01.01|O0000000001\1\0.18\O0000000002\1\0.09\M0000000022\1\0.09\PPAMNSB60G60AQ-E00\1\1.03\A22016\1\1\A22021\1\1\|
+~T|03.01.01|Tubería de fundición dúctil para abastecimiento, DN 600 mm, clase de presión C30 según Normas UNE EN 545:2011 y ISO 2531, con sistema de unión con junta automática flexible, mediante junta de elastómero en EPDM según UNE EN 681:1:1996, desviación angular máxima no inferior a 4°, con revestimiento exterior compuesto por una capa de aleación Zinc-Aluminio 85-15, de masa mínima 400 g/m2 y una capa de protección epoxi con espesor mínimo de 80 µm de color azul, revestida interiormente con mortero de cemento de alto horno aplicado por vibrocentrifugación según UNE EN 197:1:2000), incluso replanteo y comprobación de rasante, p.p. de juntas, piezas especiales y medios auxiliares para las pruebas de presión y estanqueidad, lubrificante, conexionados, totalmente colocada en zanja, totalmente desinfectada y en servicio. Medida la longitud realmente ejecutada.|
+~C|03.01.02|m|Tubería fundición dúctil C30 DN 600 mm acerrojada, con junta UNIVERSAL Ve o similar, instalada|363.55|230412|0|
+~D|03.01.02|O0000000001\1\0.4\O0000000002\1\0.4\P2935\1\1\P0119\1\2\A22016\1\1\A22021\1\1\M0214\1\0.04\M0204\1\0.4\|
+~T|03.01.02|Tubería de fundición dúctil acerrojada de doble cámara para abastecimiento, DN 600 mm, clase de presión C30 según Normas UNE EN 545:2011 y ISO 2531, con sistema de unión con junta acerrojada tipo Universal Standard Ve con cordón de soldadura y anillo metálico de acerrojado formado por segmentos de fundición unidos entre sí, o sistema equivalente, y junta de elastómero en EPDM bilabial según UNE EN 681:1:1996, o equivalente, desviación angular máxima no inferior a 1,2°, con revestimiento exterior compuesto por una capa de aleación Zinc-Aluminio 85-15 enriquecida con Cu, de masa mínima 400 g/m2 y una capa de protección epoxi con espesor mínimo de 80 µm de color azul, de revestimiento interior con mortero de cemento de alto horno aplicado por vibrocentrifugación, de espesor mínimo de 6 mm (según UNE EN 197:1:2000, con marcado CE), incluso replanteo y comprobación de rasante, p.p. de juntas, piezas especiales y medios auxiliares para las pruebas de presión y estanqueidad, lubrificante, conexionados, totalmente colocada en zanja, totalmente desinfectada y en servicio. Medida la longitud realmente ejecutada.|
+~C|03.01.03|ml|Banda señalizadora de tuberia de abastecimiento|0.18|050516|0|
+~D|03.01.03|O0000000003\1\0.004\T600020\1\1.1\|
+~T|03.01.03|Suministro, transporte y colocación de banda identificativa de tubería instalada, en material plástico y de color azul con la leyenda "ATENCIÓN - TUBERÍA DE AGUA POTABLE", colocada sobre la generatriz superior a una distancia vertical de 50 cm, de acuerdo a las I.T. vigentes. Medida la longitud completamente colocada.|
+~C|03.02#||DESAGÜES Y VENTOSAS|78622.38|160200|0|
+~D|03.02#|03.02.01\1\8\03.02.02\1\4\03.02.03\1\4\03.02.04\1\8\03.02.05\1\8\03.02.06\1\8\03.02.07\1\294.4\03.02.08\1\64\03.02.09\1\73.6\03.02.10\1\73.6\03.02.11\1\4\03.02.12\1\4\03.02.13\1\4\03.02.14\1\25.76\|
+~C|03.02.01|ud|Te E/E/B Fundición Ductil DN 600/100 mm PN 1,6 MPa con enchufes de unión Standard|1955.41|050516|0|
+~D|03.02.01|A0136\1\1\PPAMSEB60UD1FTT2-E00\1\1\PAFTK100000\1\1\03.05.01.03\1\7.64\P05HA30\1\1.2\P5002\1\48\P01145\1\30\P34047\1\0.02\|
+~T|03.02.01|Te EEB, DN 600 mm y derivación en brida orientable de DN 100 mm, PN (16), de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm; enchufes con unión de junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según norma UNE-EN 681-1:1996. Tornillería de acero inoxidable y juntas elastoméricas de estanqueidad. Anclaje conforme a NTE/IFA-22 y abrazaderas de anclaje. Totalmente instalada, probada y funcionando. Medida la unidad ejecutada.|
+~C|03.02.02|ud|Ventosa trifuncional y válvula de compuerta DN 100 mm PN 16|1166.67|050516|0|
+~D|03.02.02|A0136\1\2\P3085\1\1\PVCBB100016\1\1\PVT31610016\1\1\PAFTK100000\1\1\|
+~T|03.02.02|La unidad de instalación de ventosa trifuncional DN 100 mm PN 16 está compuesta por: 
+
+- 1 ud. de Válvula de compuerta embridada de cierre elástico DN 100 mm PN16, F4, distancia entre caras según EN 558 tabla 2 serie básica 14 con bridas y orificios según EN1092-2 (ISO 7005-2). Compuerta para agua potable y líquidos neutros hasta una temperatura máxima de 70ºC, diseñada según la norma EN 1074 parte 1 y 2 y según EN 1171, acreditado mediante certificado de producto por entidad externa, que evita el crecimiento microbiológico. Cuerpo, tapa y compuerta en fundición dúctil EN-GJS-500 (GGG-50), según la UNE-EN 1563, completamente vulcanizada interior y exteriormente con EPDM certificado para agua potable por entidad externa, que evita el crecimiento microbiológico. EPDM de dureza 70 Shore y resistencia a la tracción de 13.0 Mpa. Caucho vulcanizado al núcleo con un mínimo de 1,5 mm en toda la superficie y de 4 mm en todas las zonas de sellado lo que proporciona una protección contra la corrosión óptima y una capacidad de compresión de 8-12%, según la norma EN-UNE 681-1. Guías con zapatas de poliamida vulcanizadas que garantizan una fricción baja y un funcionamiento correcto. Tuerca de latón naval (CW626N, RDZ) resistente a la descinficación, acreditada para agua potable por entidad externa, integrada y encastrada en la compuerta evitando vibraciones, corrosiones y asegurando una mayor durabilidad. Eje mecanizado en frío de acero inoxidable 1.4104 (AISI430F), según la norma UNE-EN 10088, con anillo de paro y rosca laminada, con un gran orificio liso y cónico en el eje que previene el agua estancada y la acumulación de impurezas. Empaquetadura de triple seguridad con sellado superior de NBR, cojinete de poliamida con cuatro juntas tóricas de NBR y manguito inferior de EPDM, revestimiento epoxi mínimo de 250 micras según EN14901 y DIN3476-1 calidad GSK o similar. Tornillos de acero inoxidable 1.4301 (AISI 304), según la norma UNE-EN 10088, sellados con silicona y protegidos por la junta de la tapa y probada hidráulicamente según EN 1074. Accionamiento mediante volante, en fundición gris EN-GJL-250.
+- 1 ud. de Ventosa trifuncional de paso total DN 100 mm, presión de trabajo 1,6/2,5/4,0 MPa, embridada, con sistema de protección contra golpe de ariete, evitando cierre prematuro con cierre en doble etapa. Cuerpo de fundición dúctil fabricado según EN 1563 (GJS-500-7 o GJS 450-10) o según ASTM A536 (GR. 65-45-12), con revestimiento de pintura epoxi de espesor mínimo 250 µm, con certificado GSK o similar según DIN3476-1, o sistema equivalente con revestimiento epoxi fusionado de alta densidad FBE, endurecida al horno y con protección exterior con una capa de poliéster adicional para su protección frente a los rayos ultravioleta, certificada para agua potable según WRAS, NSF61, AS4020, AWWA C550, AS 4158 (sección 2), ISO 12944 (C5 Alta), flotador de polipropileno de nailon reforzado con fibra de vidrio, con todas las juntas de caucho EPDM aprobadas para agua potable, con componentes internos de acero inoxidable A-316 totalmente resistentes a la corrosión, sin partes móviles en contacto con el revestimiento interior, diseñada según EN 1074-4, con bridas y orificios según EN1092-2 (ISO 7005-2) y pruebas hidráulicas según EN 1074-1 / EN 12266. 
+- 1 ud. de Sifón de ventilación según planos.
+- Tornillería de acero inoxidable y juntas elastoméricas de estanqueidad.
+
+Conjunto totalmente instalado, probado y funcionando. 
+
+Medida la unidad ejecutada.|
+~C|03.02.03|ud|Desagüe DN 100 mm PN 16, con válvula, conexiones y tubería de PEAD|505.05|040906|0|
+~D|03.02.03|A0136\1\3\M0204\1\1\P14001\1\1\PVCBB100016\1\1\PAPPB110000\1\1\PAPBL110100\1\1\APE10011016\1\6\PAFTK100000\1\2\A0112\1\0.29\P01145\1\25\P34047\1\0.02\|
+~T|03.02.03|La unidad de instalación de Desagüe DN 100 mm PN 16 está compuesta por: 
+
+- 1 ud. de Codo de fundición dúctil 10º< a<= 90º, de 100 mm de diámetro, presión de trabajo hasta 1,6 MPa, con sistema de acople por bridas orientables, fabricado según norma UNE EN 545:2011, con recubrimiento exterior y un revestimiento interior mediante pintura bituminosa o resina sintética o mediante recubrimiento epoxi según norma EN 14901, con p.p. de juntas y tornillería.
+- 1 ud. de Válvula de compuerta embridada de cierre elástico DN 100 mm PN16, F4, distancia entre caras según EN 558 tabla 2 serie básica 14 con bridas y orificios según EN1092-2 (ISO 7005-2). Compuerta para agua potable y líquidos neutros hasta una temperatura máxima de 70ºC, diseñada según la norma EN 1074 parte 1 y 2 y según EN 1171, acreditado mediante certificado de producto por entidad externa, que evita el crecimiento microbiológico. Cuerpo, tapa y compuerta en fundición dúctil EN-GJS-500 (GGG-50), según la UNE-EN 1563, completamente vulcanizada interior y exteriormente con EPDM certificado para agua potable por entidad externa, que evita el crecimiento microbiológico. EPDM de dureza 70 Shore y resistencia a la tracción de 13.0 Mpa. Caucho vulcanizado al núcleo con un mínimo de 1,5 mm en toda la superficie y de 4 mm en todas las zonas de sellado lo que proporciona una protección contra la corrosión óptima y una capacidad de compresión de 8-12%, según la norma EN-UNE 681-1. Guías con zapatas de poliamida vulcanizadas que garantizan una fricción baja y un funcionamiento correcto. Tuerca de latón naval (CW626N, RDZ) resistente a la descinficación, acreditada para agua potable por entidad externa, integrada y encastrada en la compuerta evitando vibraciones, corrosiones y asegurando una mayor durabilidad. Eje mecanizado en frío de acero inoxidable 1.4104 (AISI430F), según la norma UNE-EN 10088, con anillo de paro y rosca laminada, con un gran orificio liso y cónico en el eje que previene el agua estancada y la acumulación de impurezas. Empaquetadura de triple seguridad con sellado superior de NBR, cojinete de poliamida con cuatro juntas tóricas de NBR y manguito inferior de EPDM, revestimiento epoxi mínimo de 250 micras según EN14901 y DIN3476-1 calidad GSK o similar. Tornillos de acero inoxidable 1.4301 (AISI 304), según la norma UNE-EN 10088, sellados con silicona y protegidos por la junta de la tapa y probada hidráulicamente según EN 1074. Accionamiento mediante volante, en fundición gris EN-GJL-250.
+- 1 ud. de Portabridas (valona) de polietileno de alta densidad PE 100 para diámetro 160 mm 1,6 MPa, con p.p. de juntas.
+- 1 ud. de Brida de acero al carbono para diámetro 150/160 mm 1,6 MPa.
+- 6 m. de Tubería de polietileno PE 100 de 160 mm de diámetro y 1,6 MPa de presión de trabajo y unión por soldadura a tope; incluyendo materiales a pie de obra, distribución de la tubería hasta una distancia máxima de 300 metros desde el lugar de descarga/acopio, montaje, colocación y prueba. 
+- Tornillería de acero inoxidable y juntas elastoméricas de estanqueidad.
+
+Conjunto totalmente instalado, probado y funcionando. 
+
+Medida la unidad ejecutada.|
+~C|03.02.04|ud|Cimentación hormigón armado en solera de arqueta registro de 2,60 x 2,60 x 0,40 m, sobre capa hormigón limpieza 0,10 m|912.29|180208|0|
+~D|03.02.04|A0136\1\1.5\03.05.01.03\1\4.16\A0112\1\0.9\P05HA30\1\2.7\P5002\1\263\M0000000006\1\0.2\|
+~T|03.02.04|Solera de cimentación de hormigón armado HA-30/F/20/XC2 en base de arquetas y pozos, de dimensiones 2,60 x 2,60 m y 40 cm de espesor, armada con acero B 500 SD con cuadricula Ø 12 a 20 cm en ambas caras, según planos, sobre capa de hormigón en masa de 10 cm de espesor para limpieza, incluso excavaciones y rellenos necesarios, preparación de la superficie y compactación, colocación y montaje de armaduras y encofrados, medios auxiliares necesarios, totalmente terminada. Medida la unidad ejecutada.|
+~C|03.02.05|ud|Muros hormigón armado en alzados de arqueta de registro de 2,00 m x 2,00 m interior, espesor 0,30 m, profundidad media de 4,00 m|4217.19|220304|0|
+~D|03.02.05|A0136\1\6\M0204\1\0.25\A0171\1\41.6\P05HA30\1\11.04\P5002\1\913\P1002\1\12\P3085\1\1\A01JF00600\1\0.03\|
+~T|03.02.05|Muros de arqueta en alzado de arquetas (4 caras) de hormigón armado HA-30/F/20/XC2 dimensiones 2,50 x 2,50 m interior y 30 cm de espesor, ejecutada con profundidad según necesidades (profundidad media valorada de 4,00 m), armados con acero B 500 SD con cuadricula de diámetro 12 cada 20 cm en ambas caras, según planos, incluso excavaciones y rellenos necesarios, extendido de material sobrante, colocación y montaje de armaduras y encofrados, medios auxiliares necesarios, pates de acero protegido con polipropileno cada 30 cm preinstalados, sellado a base de mortero hidrófugo, con sifón de ventilación, totalmente terminados. Medida la unidad ejecutada, y en función de la superficie realmente ejecutada y referida a la proyección horizontal interior de la arqueta.|
+~C|03.02.06|ud|Losa hormigón armada en forjado de arqueta registro de 2,60 x 2,60, espesor 0,20 m|505.67|050516|0|
+~D|03.02.06|A0136\1\1.5\03.05.01.03\1\2.08\P05HA30\1\1.35\P5002\1\127\A01JF00600\1\0.07\P0787\1\1\M0211\1\0.1\|
+~T|03.02.06|Losa de hormigón armado HA-30/F/20/XC2 en forjado de arquetas y pozos, de dimensiones 2,60 x 2,60 m y 20 cm de espesor, armada con acero B 500 SD con cuadricula Ø 12 a 20 cm en ambas caras, según planos, incluso entrada de hombre con tapa con bloqueo y marco de fundición dúctil clase C-250, según UNE-EN 124, con marcaje EMPROACSA Abastecimiento Agua Zona Sur, colocación y montaje, medios auxiliares necesarios, totalmente terminada. Medida la unidad ejecutada.|
+~C|03.02.07|m²|Impermabilización de paramentos con pintura bituminosa|6.35|050516|0|
+~D|03.02.07|MAT016\1\0.5\MAT017\1\0.6\O0000000001\1\0.06\O0000000003\1\0.1\|
+~T|03.02.07|Impermeabilización de paramentos a base de pintura bituminosa con dotación de medio kilogramo por metro cuadrado (0.5 kg/m2), sobre un riego de imprimación con emulsión bituminosa de rotura lenta (ECR-1), con dotación de un kilogramo por metro cuadrado (1 kg/m²). Medida la superficie a impermeabilizar.|
+~C|03.02.08|ml|Cordón hidroexpansivo|13.06|050516|0|
+~D|03.02.08|O0000000001\1\0.15\JUNTHIDR01\1\1.03\MASELLADO\1\0.05\|
+~T|03.02.08|Suministro y colocación de perfil hidroexpansivo para sellado e impermeabilización de junta entre muro y solera o muro y tubería, para deposito/arqueta enterrado, totalmente instalada.|
+~C|03.02.09|ml|Banda de PVC o EPDM de 32 cm, sellado de juntas de hormigonado|10.6|050516|0|
+~D|03.02.09|P34023\1\1.05\O0000000003\1\0.1\|
+~T|03.02.09|Banda de PVC o EPDM de 32 cm, sellado de juntas de hormigonado. Totalmente colocado y terminado. Medida la unidad ejecutada.|
+~C|03.02.10|ml|Media caña con mortero|11.45|050516|0|
+~D|03.02.10|O0000000001\1\0.2\O0000000002\1\0.2\PSIK622796\1\2\|
+~T|03.02.10|Ejecución de media caña en encuentros losa-muro con mortero de reparación estructural  de fraguado rápido, baja retracción y resistente a sulfatos, a base de un componente reforzado con fibras, clase R4 según UNE-EN 1504-3, tipo Sika MonoTop®-3120 Rapid o equivalente, provisto del marcado CE según norma UNE-EN 1504-3,  adherencia al soporte superior a 2 MPa (según EN 1542) y módulo de elasticidad superior a 20 GPa (según EN-13412) granulometría de 0 a 2 mm (según EN-12192-1), con resistencia al fuego, Euro clase A1 (según EN-13501-1), aplicado a mano por métodos tradicionales, con espesor de capa de entre 6 y 50 mm (calculado para 20 mm), con un consumo de 19 kg/m2 y cm, según indicaciones de la Hoja Técnica del producto, incluyendo suministro de materiales, aplicación, medios auxiliares y eliminación de residuos a vertedero.  Incluso humectación del soporte si no se requiere capa de imprimación, así como preparación de la mezcla con batidora manual y el posterior curado del mismo.|
+~C|03.02.11|ud|Cimentacion pozo registro de diámetro 1.000 mm|174.3|050516|0|
+~D|03.02.11|A0136\1\0.5\03.05.01.03\1\1.44\A0112\1\0.23\P05HA30\1\0.43\P5002\1\32.4\|
+~T|03.02.11|Cimentación de pozo de registro circular de 1.000 mm de diámetro interior, formado por solera de hormigón HA-30/F/20/XC2 de 30 cm de espesor, armada con acero B 500 SD con cuadricula Ø 8 a 15 cm, sobre capa de hormigón en masa de 10 cm de espesor para limpieza, incluso excavaciones y rellenos necesarios, preparación de la superficie y compactación, colocación y montaje de armaduras y encofrados, medios auxiliares necesarios, totalmente terminada. Medida la unidad ejecutada.|
+~C|03.02.12|ml|Alzado pozo registro de diámetro 1.000 mm|197.09|220304|0|
+~D|03.02.12|A0136\1\0.5\I03014\1\0.66\P1005\1\1\P1002\1\3.5\A01JF00600\1\0.02\M0204\1\1\M0211\1\0.25\|
+~T|03.02.12|Alzado pozo de registro visitable de 1.000 mm de diámetro interior, según UNE EN 1917 y con marcado CE, formado por anillos prefabricados de hormigón de altura útil 300-1.500 mm (el desarrollo del alzado se realizará con el menor número de piezas posibles), incluso excavaciones y demoliciones necesarias, entibación y agotamientos, sellado con mortero de cemento, juntas elásticas entre módulos y en orificios, pates de acero protegido con polipropileno cada 30 cm preinstalados, totalmente terminado. Medida la longitud ejecutada.|
+~C|03.02.13|ud|Embocadura pozo registro de diámetro 1.000 mm|143.43|050516|0|
+~D|03.02.13|A0136\1\0.5\P1001A\1\1\P0787\1\1\A01JF00600\1\0.06\|
+~T|03.02.13|Embocadura de pozo de registro visitable de 1.000 mm de diámetro interior, según UNE EN 1917 y con marcado CE, formado por cono asimétrico prefabricado de hormigón en masa, con unión rígida machihembrada con junta de goma, según UNE-EN 1917, de 100 a 60 cm de diámetro interior y 60-70 cm de altura, resistencia a compresión mayor de 250 kg/cm², con cierre de tapa circular con bloqueo y marco de fundición clase C-250 según UNE-EN 124, incluso excavaciones y demoliciones necesarias, entibación y agotamientos, sellado con mortero de cemento, juntas elásticas entre módulos, totalmente terminado. Medida la unidad ejecutada.|
+~C|03.02.14|m³|Relleno de grava gruesa limpia diámetro 40 - 80 mm|14.49|160200|0|
+~D|03.02.14|O0000000001\1\0.01\O0000000003\1\0.1\B00005\1\2.1\M0206\1\0.01\M0000000007\1\0.05\|
+~T|03.02.14|Relleno de grava gruesa limpia, de tamaño medio de 40-80 mm de diámetro en subbases, protecciones, estabilización de taludes, etc. incluso trabajos previos necesarios, excavación necesaria, extendido, colocación y rasanteo de piedra, compactado, carga y transporte desde cualquier distancia. Medido el volumen teórico ejecutado.|
+~C|03.03#||CONEXIONES|76559.83|050516|0|
+~D|03.03#|03.03.01\1\1\03.03.02\1\1\03.03.03\1\1\|
+~C|03.03.01|ud|Conexión Nº 1 - Inicio Conducción|28484.44|050516|0|
+~D|03.03.01|A0136\1\4\M0204\1\2\PPAMSEB60BE20TT2-E00\1\1\P2073\1\2\PPAMRPB60NCAH\1\2\PPAMBAB60UE2RTT2\1\1\ASFASFS\1\2\PAFBB600250\1\1\03.05.01.03\1\10.27\P05HA30\1\1.81\P5002\1\72.4\P01145\1\30\P34047\1\0.04\|
+~T|03.03.01|La unidad de conexión Nº1, en DN 600 mm, está compuesta por: 
+
+- 1 ud. de Brida-enchufe DN 600 de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB); en el enchufe, con sistema de unión con junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según UNE EN 681:1:1996. Unión con brida fija PN 16 conforme EN 1092-1. Juntas incluidas.
+- 2 ud. Brida-liso FD con collarín de anclaje DN 600 mm PN 16 Lu=2 m, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB). Unión con brida fija PN 16 conforme EN 1092-1. Junta incluida. Puesto en obra.
+- 2 ud. Válvula de mariposa doble excéntrica, embridada, DN 600 mm, PN16 según EN593, con asiento en acero inoxidable AISI 309 L soldado e integrado en el cuerpo, diseñada para agua potable y líquidos neutros a un máximo de 70ºC, acreditado por entidad externa. Junta del disco de EPDM, certificadas para agua potable. Cuerpo y disco de fundición dúctil GJS-500-7 según EN 1563. Disco inclinado que libere la tensión de la junta del disco después de pocos grados de apertura, extendiendo la durabilidad y dando bajos pares de maniobra. Disco fijado al eje para evitar vibraciones y con una ligera inclinación para un ajuste preciso de la posición de cierre, con conexiones roscadas y selladas con juntas tóricas de EPDM para protegerlas contra la corrosión. Anillo de retención de la junta en acero inoxidable 1.4301. Eje de acero inoxidable 1.4057 según EN 10088 (AISI 431) con cojinetes radiales en compuesto auto-lubricante de PTFE/bronce. Eje totalmente encapsulado en el disco y sellado mediante junta plana y junta tórica. Empaquetadura del eje reemplazable con dos juntas tóricas de EPDM. Cuerpo y disco revestido de epoxi de dos componentes, 250 µm, según DIN3476-1, color azul RAL5017, certificado GSK o similar, WRAS-DVGW-W270/UBA. Longitud entre bridas según EN 558 tabla 2, serie básica 13 con bridas y orificios según EN 1092-2 (ISO 7005-2). Indicador mecánico de posición y pletina de salida según ISO para futura motorización. IP68. Accionamiento mediante reductor manual.
+- 1 ud. Te BBB, con bridas fijas DN 600 mm y derivación con brida orientable de DN 600 mm, PN (16), de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB). Juntas incluidas.
+- 2 ud. Carrete de desmontaje de fundición dúctil, de 600 mm de diámetro, 1,6 MPa, diseñado con tres bridas con varillas completas, en la que la brida central aplique compresión en el sello a través de las varillas, con revestimiento de epoxi y diseñada para agua potable y líquidos neutros a un máximo de 70ºC. Bridas y orificios según EN1092-2 (ISO 7005-2), PN10/16. Varillas de acero cincado y pasivado 8.8, u opcional en A4. Ensayos conforme EN12266-1.
+- 1 ud. Carrete B-B DN-600 L-250.
+- Tornillería de acero inoxidable y juntas elastoméricas de estanqueidad.
+- Anclaje conforme a NTE/IFA-22.
+
+Conjunto totalmente instalado, probado y funcionando. 
+
+Medida la unidad ejecutada.|
+~C|03.03.02|ud|Conexión Nº 2 - Final Conducción|26791.11|050516|0|
+~D|03.03.02|A0136\1\4\M0204\1\2\PPAMSEB60BE20TT2-E00\1\2\P2073\1\1\PPAMRPB60NCAH\1\2\PPAMBAB60UE2RTT2\1\1\ASFASFS\1\2\PAFBB600250\1\1\03.05.01.03\1\10.27\P05HA30\1\1.81\P5002\1\72.4\P01145\1\30\P34047\1\0.04\|
+~T|03.03.02|La unidad de conexión Nº2, en DN 600 mm, está compuesta por: 
+
+- 2 ud. de Brida-enchufe DN 600 de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB); en el enchufe, con sistema de unión con junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según UNE EN 681:1:1996. Unión con brida fija PN 16 conforme EN 1092-1. Juntas incluidas. 
+- 1 ud. Brida-liso FD con collarín de anclaje DN 600 mm PN 16 Lu=2 m, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB). Unión con brida fija PN 16 conforme EN 1092-1. Junta incluida. 
+- 2 ud. Válvula de mariposa doble excéntrica, embridada, DN 600 mm, PN16 según EN593, con asiento en acero inoxidable AISI 309 L soldado e integrado en el cuerpo, diseñada para agua potable y líquidos neutros a un máximo de 70ºC, acreditado por entidad externa. Junta del disco de EPDM, certificadas para agua potable. Cuerpo y disco de fundición dúctil GJS-500-7 según EN 1563. Disco inclinado que libere la tensión de la junta del disco después de pocos grados de apertura, extendiendo la durabilidad y dando bajos pares de maniobra. Disco fijado al eje para evitar vibraciones y con una ligera inclinación para un ajuste preciso de la posición de cierre, con conexiones roscadas y selladas con juntas tóricas de EPDM para protegerlas contra la corrosión. Anillo de retención de la junta en acero inoxidable 1.4301. Eje de acero inoxidable 1.4057 según EN 10088 (AISI 431) con cojinetes radiales en compuesto auto-lubricante de PTFE/bronce. Eje totalmente encapsulado en el disco y sellado mediante junta plana y junta tórica. Empaquetadura del eje reemplazable con dos juntas tóricas de EPDM. Cuerpo y disco revestido de epoxi de dos componentes, 250 µm, según DIN3476-1, color azul RAL5017, certificado GSK o similar, WRAS-DVGW-W270/UBA. Longitud entre bridas según EN 558 tabla 2, serie básica 13 con bridas y orificios según EN 1092-2 (ISO 7005-2). Indicador mecánico de posición y pletina de salida según ISO para futura motorización. IP68. Accionamiento mediante reductor manual.
+- 1 ud. Te BBB, con bridas fijas DN 600 mm y derivación con brida orientable de DN 600 mm, PN (16), de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB). Juntas incluidas.
+- 2 ud. Carrete de desmontaje de fundición dúctil, de 600 mm de diámetro, 1,6 MPa, diseñado con tres bridas con varillas completas, en la que la brida central aplique compresión en el sello a través de las varillas, con revestimiento de epoxi y diseñada para agua potable y líquidos neutros a un máximo de 70ºC. Bridas y orificios según EN1092-2 (ISO 7005-2), PN10/16. Varillas de acero cincado y pasivado 8.8, u opcional en A4. Ensayos conforme EN12266-1.
+- 1 ud. Carrete B-B DN-600 L-250.
+- Tornillería de acero inoxidable y juntas elastoméricas de estanqueidad.
+- Anclaje conforme a NTE/IFA-22.
+
+Conjunto totalmente instalado, probado y funcionando. 
+
+Medida la unidad ejecutada.|
+~C|03.03.03|ud|Conexión Nº 3 - Implantación de Válvula de Corte|16950.7|050516|0|
+~D|03.03.03|A0136\1\4\M0204\1\2\PPAMSEB60BE20TT2-E00\1\2\P2073\1\1\PPAMRPB60NCAH\1\1\PPAMBAB60UE2RTT2\1\1\ASFASFS\1\1\03.05.01.03\1\13.15\P05HA30\1\2.25\P5002\1\90\P01145\1\45\P34047\1\0.06\|
+~T|03.03.03|La unidad de conexión Nº3, en DN 600 mm, está compuesta por: 
+
+- 2 ud. de Brida-enchufe DN 600 de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB); en el enchufe, con sistema de unión con junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según UNE EN 681:1:1996. Unión con brida fija PN 16 conforme EN 1092-1. Juntas incluidas. 
+- 1 ud. Brida-liso FD con collarín de anclaje DN 600 mm PN 16 Lu=2 m, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB). Unión con brida fija PN 16 conforme EN 1092-1. Junta incluida. 
+- 1 ud. Válvula de mariposa doble excéntrica, embridada, DN 600 mm, PN16 según EN593, con asiento en acero inoxidable AISI 309 L soldado e integrado en el cuerpo, diseñada para agua potable y líquidos neutros a un máximo de 70ºC, acreditado por entidad externa. Junta del disco de EPDM, certificadas para agua potable. Cuerpo y disco de fundición dúctil GJS-500-7 según EN 1563. Disco inclinado que libere la tensión de la junta del disco después de pocos grados de apertura, extendiendo la durabilidad y dando bajos pares de maniobra. Disco fijado al eje para evitar vibraciones y con una ligera inclinación para un ajuste preciso de la posición de cierre, con conexiones roscadas y selladas con juntas tóricas de EPDM para protegerlas contra la corrosión. Anillo de retención de la junta en acero inoxidable 1.4301. Eje de acero inoxidable 1.4057 según EN 10088 (AISI 431) con cojinetes radiales en compuesto auto-lubricante de PTFE/bronce. Eje totalmente encapsulado en el disco y sellado mediante junta plana y junta tórica. Empaquetadura del eje reemplazable con dos juntas tóricas de EPDM. Cuerpo y disco revestido de epoxi de dos componentes, 250 µm, según DIN3476-1, color azul RAL5017, certificado GSK o similar, WRAS-DVGW-W270/UBA. Longitud entre bridas según EN 558 tabla 2, serie básica 13 con bridas y orificios según EN 1092-2 (ISO 7005-2). Indicador mecánico de posición y pletina de salida según ISO para futura motorización. IP68. Accionamiento mediante reductor manual.
+- 1 ud. Te BBB, con bridas fijas DN 600 mm y derivación con brida orientable de DN 600 mm, PN (16), de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB). Juntas incluidas.
+- 2 ud. Carrete de desmontaje de fundición dúctil, de 600 mm de diámetro, 1,6 MPa, diseñado con tres bridas con varillas completas, en la que la brida central aplique compresión en el sello a través de las varillas, con revestimiento de epoxi y diseñada para agua potable y líquidos neutros a un máximo de 70ºC. Bridas y orificios según EN1092-2 (ISO 7005-2), PN10/16. Varillas de acero cincado y pasivado 8.8, u opcional en A4. Ensayos conforme EN12266-1.
+- Tornillería de acero inoxidable y juntas elastoméricas de estanqueidad.
+- Anclaje conforme a NTE/IFA-22.
+
+Conjunto totalmente instalado, probado y funcionando. 
+
+Medida la unidad ejecutada.|
+~C|03.04#||ARQUETAS EN CONEXIONES|33767.45|160200|0|
+~D|03.04#|03.04.01\1\3\03.04.02\1\3\03.04.03\1\3\03.02.07\1\196.8\03.02.08\1\54\03.02.09\1\49.2\03.02.10\1\42\03.02.14\1\18.78\|
+~C|03.04.01|ud|Cimentación hormigón armada en solera de arqueta registro de 4,10 x 4,10 x 0,40 m, sobre capa hormigón limpieza 0,10 m|1932.4|180208|0|
+~D|03.04.01|A0136\1\1.8\03.05.01.03\1\6.56\A0112\1\2.03\P05HA30\1\6.72\P5002\1\516\M0000000006\1\0.3\|
+~T|03.04.01|Solera de cimentación de hormigón armado HA-30/F/20/XC2 en base de arquetas y pozos, de dimensiones 4,10 x 4,10 m y 40 cm de espesor, armada con acero B 500 SD con cuadricula Ø 12 a 20 cm en ambas caras, según planos, sobre capa de hormigón en masa de 10 cm de espesor para limpieza, incluso excavaciones y rellenos necesarios, preparación de la superficie y compactación, colocación y montaje de armaduras y encofrados, medios auxiliares necesarios, totalmente terminada. Medida la unidad ejecutada.|
+~C|03.04.02|ud|Muros hormigón armado en alzados de arqueta de registro de 3,50 m x 3,50 m interior, espesor 0,30 m, profundidad media de 4,00 m|6726.97|220304|0|
+~D|03.04.02|A0136\1\6\A0171\1\65.6\P05HA30\1\18.24\P5002\1\1660\A01JF00600\1\0.03\P3085\1\1\P1002\1\8\M0211\1\0.25\|
+~T|03.04.02|Muros de arqueta en alzado de arquetas (4 caras) de hormigón armado HA-30/F/20/XC2 dimensiones 3,50 x 3,50 m interior y 30 cm de espesor, ejecutada con profundidad según necesidades (profundidad media valorada de 4,00 m), armados con acero B 500 SD con cuadricula de diámetro 12 cada 20 cm en ambas caras, según planos, incluso excavaciones y rellenos necesarios, extendido de material sobrante, colocación y montaje de armaduras y encofrados, medios auxiliares necesarios, pates de acero protegido con polipropileno cada 30 cm preinstalados, sellado a base de mortero hidrófugo, con sifón de ventilación, totalmente terminados. Medida la unidad ejecutada, y en función de la superficie realmente ejecutada y referida a la proyección horizontal interior de la arqueta.|
+~C|03.04.03|ud|Losa hormigón armada en forjado de arqueta registro de 4,10 x 4,10, espesor 0,20 m|882.86|050516|0|
+~D|03.04.03|A0136\1\1.8\03.05.01.03\1\3.28\P05HA30\1\3.36\P5002\1\183\A01JF00600\1\0.07\P0787\1\1\M0211\1\0.15\|
+~T|03.04.03|Losa de hormigón armado HA-30/F/20/XC2 en forjado de arquetas y pozos, de dimensiones 4,10 x 4,10 m y 20 cm de espesor, armada con acero B 500 SD con cuadricula Ø 12 a 20 cm en ambas caras, según planos, incluso entrada de hombre con tapa con bloqueo y marco de fundición dúctil clase C-250, según UNE-EN 124, con marcaje EMPROACSA Abastecimiento Agua Zona Sur, colocación y montaje, medios auxiliares necesarios, totalmente terminada. Medida la unidad ejecutada.|
+~C|03.05#||ANCLAJES|37542.71|050516|0|
+~D|03.05#|03.05.01\1\1\03.05.02\1\1\|
+~C|03.05.01#||ANCLAJES EN CONDUCCIÓN|18608.18|050516|0|
+~D|03.05.01#|03.05.01.03\1\188.46\03.05.02.01\1\48.33\03.05.02.02\1\3569.8\|
+~C|03.05.01.02|kg|Acero corrugado, >= ø 12 a 16 mm, B-500S/SD, colocado|1.92|050516|0|
+~D|03.05.01.02|O0000000001\1\0.018\O0000000003\1\0.018\P5002\1\1.05\P01045\1\0.015\|
+~T|03.05.01.02|Acero corrugado B500S/SD (500 N/mm² límite elástico), en barras o elaborado, diámetro 12 a 16 mm, incluso parte proporcional de solapes, calzos y separadores, colocado en obra.|
+~C|03.05.01.03|m²|Encofrado plano en anclajes, losas y cimientos|20.98|050516|0|
+~D|03.05.01.03|O0000000001\1\0.25\O0000000004\1\0.25\P01033\1\0.002\P01038\1\0.06\P01044\1\0.05\P01045\1\0.05\P01042\1\0.07\M0905\1\0.1\|
+~T|03.05.01.03|Encofrado plano en paramentos vistos en anclajes, losas y cimientos, de tablero fenólico con marco metálico ORMA o similar, incluso suministro, colocación, montaje y desmontaje, p.p. de molduras y sellado de juntas, apuntalamiento y desencofrado, limpieza y humectación antes de hormigonado, totalmente terminado. El criterio de medición se corresponde con la superficie total de panel de encofrado en contacto con el hormigón. Medida la superficie ejecutada.|
+~C|03.05.02#||ANCLAJES EN CONEXIONES|18934.53|050516|0|
+~D|03.05.02#|S03.05.02.01\1\1\S03.05.02.02\1\1\|
+~C|03.05.02.01|m³|Hormigón HA-30/F/20/XC2 para anclaje de tuberías y piezas especiales|149.02|050516|0|
+~D|03.05.02.01|A0136\1\0.14\M0204\1\0.07\P05HA30\1\1\|
+~T|03.05.02.01|Anclaje de tuberías y piezas especiales con hormigón para armar HA-30/F/20/XC2 sulforresistente, consistencia fluida, tamaño máximo árido 20 mm, elaborado en planta, incluso vertido con bomba si fuera necesario, vibrado, curado, de dimensiones y diseño según cálculos y planos de Proyecto y/o ejecución, totalmente terminado. Medido el volumen ejecutado.|
+~C|03.05.02.02|kg|Acero corrugado, ø > 12 mm, B-500S/SD, colocado|1.79|050516|0|
+~D|03.05.02.02|O0000000001\1\0.015\O0000000003\1\0.015\P5002\1\1.05\P01045\1\0.02\|
+~T|03.05.02.02|Acero corrugado B500S/SD (500 N/mm² límite elástico), en barras o elaborado, diámetro mayor a 12 mm, incluso parte proporcional de solapes, calzos y separadores, colocado en obra.|
+~C|03.06#||PIEZAS ESPECIALES EN CONDUCCIÓN|27742.89|050516|0|
+~D|03.06#|03.06.01\1\1\03.06.02\1\2\03.06.03\1\5\03.06.04\1\15\03.06.05\1\2\|
+~C|03.06.01|ud|Codo E/E 1/4 (90º) fundición dúctil DN 600 mm con unión Standard|4166.3|050516|0|
+~D|03.06.01|A0136\1\0.25\M0204\1\0.25\PPAMBAB60CA20TT\1\1\|
+~T|03.06.01|Codo E/E 1/4 (90º) de DN 600 mm, de presión mínima PN 16, de fundición dúctil según normas UNE EN 545, EN 1563 y ISO 2531, con sistema de unión con junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según UNE EN 681:1:1996, revestimiento interior y exterior epoxi de espesor medio 250 µm según EN 14901, DIN 3476:1, incluso suministro e instalación, excavaciones y rellenos necesarios, totalmente instalado y terminado. Medida la unidad ejecutada.|
+~C|03.06.02|ud|Codo E/E 1/8 (45º) fundición dúctil DN 600 mm con unión Standard|1265.83|050516|0|
+~D|03.06.02|A0136\1\0.25\M0204\1\0.25\PPAMBAB60CB20TT2\1\1\|
+~T|03.06.02|Codo E/E 1/8 (45º) de DN 600 mm, de presión mínima PN 16, de fundición dúctil según normas UNE EN 545, EN 1563 y ISO 2531, con sistema de unión con junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según UNE EN 681:1:1996, revestimiento interior y exterior epoxi de espesor medio 250 µm según EN 14901, DIN 3476:1, incluso suministro e instalación, excavaciones y rellenos necesarios, totalmente instalado y terminado. Medida la unidad ejecutada.|
+~C|03.06.03|ud|Codo E/E 1/16 (22,50º) fundición dúctil DN 600 mm con unión Standard|1014.82|050516|0|
+~D|03.06.03|A0136\1\0.25\M0204\1\0.25\PPAMBAB60CD20TT2\1\1\|
+~T|03.06.03|Codo E/E 1/16 (22,50º) de DN 600 mm, de presión mínima PN 16, de fundición dúctil según normas UNE EN 545, EN 1563 y ISO 2531, con sistema de unión con junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según UNE EN 681:1:1996, revestimiento interior y exterior epoxi de espesor medio 250 µm según EN 14901, DIN 3476:1, incluso suministro e instalación, excavaciones y rellenos necesarios, totalmente instalado y terminado. Medida la unidad ejecutada.|
+~C|03.06.04|ud|Codo E/E 1/32 (11,25º) fundición dúctil DN 600 mm con unión Standard|784.04|050516|0|
+~D|03.06.04|A0136\1\0.25\M0204\1\0.25\PPAMBAB60CE20TT2\1\1\|
+~T|03.06.04|Codo E/E 1/32 (11,25º) de DN 600 mm, de presión mínima PN 16, de fundición dúctil según normas UNE EN 545, EN 1563 y ISO 2531, con sistema de unión con junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según UNE EN 681:1:1996, revestimiento interior y exterior epoxi de espesor medio 250 µm según EN 14901, DIN 3476:1, incluso suministro e instalación, excavaciones y rellenos necesarios, totalmente instalado y terminado. Medida la unidad ejecutada.|
+~C|03.06.05|ud|Codo E/E 1/32 (11,25º) fundición dúctil DN 600 mm acerrojado con unión Universal Standard Ve|1319.95|050516|0|
+~D|03.06.05|A0136\1\0.25\M0204\1\0.25\ACE43QA\1\1\|
+~T|03.06.05|Codo E/E 1/32 (11,25º) de DN 600 mm, de presión mínima PN 16, de fundición dúctil según normas UNE EN 545, EN 1563 y ISO 2531, con sistema de unión acerrojada con junta tipo Universal Standard Ve y anillo metálico formado por segmentos de fundición unidos entre sí, o sistema equivalente, y junta de elastómero en EPDM bilabial según UNE EN 681:1:1996, revestimiento interior y exterior epoxi de espesor medio 250 µm según EN 14901, DIN 3476:1, incluso suministro e instalación, excavaciones y rellenos necesarios, totalmente instalado y terminado. Medida la unidad ejecutada.|
+~C|03.07#||SERVICIOS AFECTADOS|5610.54|190700|0|
+~D|03.07#|03.07.01\1\10\03.07.02\1\20\03.07.03\1\20\03.07.04\1\8\|
+~C|03.07.01|m³|Demolición elementos hormigón armado|55.97|050516|0|
+~D|03.07.01|O0000000003\1\0.25\M0000000005\1\1.2\|
+~T|03.07.01|Demolición parcial o total, con medios mecánicos, de elementos de hormigón armado o en masa y carga manual. Medido el volumen inicial.|
+~C|03.07.02|ml|Retirada y reposición de Valla Metálica|60.07|050516|0|
+~D|03.07.02|A0136\1\0.5\M0000000004\1\0.05\P03015\1\0.1\VALMET001\1\1\|
+~T|03.07.02|Retirada y reposición de valla metálica urbana, incluso obra civil necesaria.|
+~C|03.07.03|m³|Escollera protección cauce|64.55|190700|0|
+~D|03.07.03|O0000000001\1\0.4\PMCAR000007\1\1.975\PMC00000016\1\1\M0000000003\1\0.1\PMCAR000005\1\1\M0000000013\1\0.05\M0000000015\1\0.12\|
+~T|03.07.03|Escollera con bloques de piedra granitica de 400 a 800 kg para proteccion de cauce de arroyo tanto en lecho como en taludes. Incluso colocación. Relleno con grava gruesa limpia en tamaño adecuado para relleno de material filtrante en drenaje, ejecutado por tongadas según tamaño del árido, extendido y nivelado. Geotextil no tejido, de 350 g/cm2, 3,2 cm de espesor, agujado de filamentos continuos de 100 % polipropileno tipo Polyfelt TS 80 o similar, con resistencia a perforación CBR (EN ISO 12236) de 4250 N; resistencia a tracción (EN ISO 10319) de 28 KN/m, incluso p.p. de solapes, anclajes de fondo, laterales y perimetral de coronación, perfectamente extendido y colocado, según prescripciones del P.P.T. Medida la superficie realmente cubierta.|
+~C|03.07.04|ud|Reparación roturas servicios varios|280.12|050516|0|
+~D|03.07.04|A0136\1\4\PMC00000009\1\1\|
+~T|03.07.04|Reparación de roturas en redes de abastecimiento domiciliarias, telefonía, eléctricas, instalaciones de riego y otros servicios. Medida la unidad terminada.|
+~C|04.01#||CRUCES DE CAMINOS DE TERRIZO|4201.6|180208|0|
+~D|04.01#|04.01.01\1\160\|
+~C|04.01.01|m³|Relleno zahorra artificial|24.77|180208|0|
+~D|04.01.01|O0000000001\1\0.02\O0000000003\1\0.06\PMCAR000010\1\2.4\PMCHM000001\1\0.18\M0000000004\1\0.025\M0000000008\1\0.015\M0000000006\1\0.025\|
+~T|04.01.01|Relleno con zahorra artificial,  puesta en obra, extendida, regada y compactada al 98% PM, incluso preparación de la superficie de asiento, en capas de 30 cm de espesor, medido sobre perfil.|
+~C|05.01|m²|Recuperación ambiental terrenos afectados|3.12|230603|0|
+~D|05.01|O0000000003\1\0.05\PTR110210\1\0.02\PMTR100130\1\1\PMCHM000001\1\0.01\M0906\1\0.01\|
+~T|05.01|Superficie de recuperación de terrenos afectados mediante siembra de mezcla de semillas de plantas autóctonas mediterráneas (gramíneas, etc.), dotación mínima de 50 gr/m2, incluso estabilizador, aplicación y humectación periódica, apisonado. Medida la superficie ejecutada totalmente terminada.|
+~C|05.02|ud|Proyecto de Intervención arqueológico|1500|210426|0|
+~T|05.02|Proyecto de intervención para el control arqueológico del movimiento de tierras, incluyendo metodología de trabajo y fases de obra, y petición de permiso de la actuacion.|
+~C|05.03|ud|Elaboración de memorias arqueológicas|1250|030226|0|
+~T|05.03|Redacción de Memorias científicas, inventario y estudio de materiales arqueológicos, realización de cartografía y planimetría digital y presentación a la Consejería de Cultura.|
+~C|05.04|mes|Supervisión mensual arqueológica por arqueólogo|1250|031106|0|
+~D|05.04|O9000\1\1\AU200\1\0.25\|
+~T|05.04|Supervisión arqueológica a cargo de un arqueólogo titulado como Director de los trabajos, durante la fase de obra, con posible repercusión sobre yacimientos arqueológicos no inventariados (decapado, desbroce y excavaciones), incluso medios humanos auxiliares, identificación, toma de datos, redacción de fichas de unidades estratigráficas, fichas de elementos arqueológicos, coordinación de las tareas de dibujo y la correcta diferenciación de la secuencia estratigráfica, la totalidad de los informes necesarios (entre ellos, el proyecto general de investigación, libro diario, la memoria y el informe final de resultados e inventario), tramitación y seguimiento ante la Consejería de Cultura hasta la finalización del mismo, publicaciones necesarias, seguro de responsabilidad civil, totalmente finalizado el trabajo. Incluida p.p. en control de tráfico de obra durante la ejecución de la totalidad de la partida. Medidos los días de supervisión efectivos y considerando 22 días hábiles por mes y media jornada de movimiento real de tierras.|
+~C|A0112|m³|Hormigón HM-20/spb/40-20/X0-XC-XS-XA-XM, sulforresistente, planta|123.53|050516|0|
+~D|A0112|O0000000003\1\1\P03015\1\1\M02018\1\0.1\|
+~T|A0112|Hormigón en masa HM-20 (20 N/mm² de resistencia característica) sulforresistente, con árido de 40 o 20 mm de tamaño máximo, elaborado en planta, en cualquier elemento estructural, incluso vertido con bomba si fuera necesario, vibrado, curado y totalmente terminado. Medido el volumen teórico ejecutado.|
+~C|A0136\O...36|h|Cuadrilla A|46.05|050516|1|
+~D|A0136|O0000000003\1\1\O0000000001\1\1\|
+~T|A0136|Hora de cuadrilla de albañilería formada por un oficial 1ª y un peón ordinario.|
+~C|A0171|m²|Encofrado empleado en alzados|32.53|050516|0|
+~D|A0171|O0000000001\1\0.5\O0000000004\1\0.5\P01033\1\0.002\P01038\1\0.06\P01044\1\0.05\P01045\1\0.05\P01042\1\0.07\M0905\1\0.1\|
+~T|A0171|Encofrado plano en paramentos vistos en alzados, a dos caras, de tablero fenólico con marco metálico ORMA o similar, incluso suministro, colocación, montaje y desmontaje, p.p. de molduras y sellado de juntas, apuntalamiento y desencofrado, limpieza y humectación antes de hormigonado, totalmente terminado. El criterio de medición se corresponde con la superficie total de panel de encofrado en contacto con el hormigón (2 caras). Medida la superficie ejecutada.|
+~C|A01JF00600|m³|Mortero de cemento CEM II/A-P 32,5 R 1:6 (M-40) (p.o.)|90|300522|3|
+~T|A01JF00600|Mortero de cemento CEM II/A-P 32,5 N y arena de río 1:6 (M-40).|
+~C|A22016|m|Prueba de presión de tubería de 1,6 MPa diámetro 400< ø< 800 mm|7.67|050516|0|
+~D|A22016|A0136\1\0.051\M0204\1\0.035\M0000000008\1\0.057\M04037\1\0.051\P05HA30\1\0.007\|
+~T|A22016|Prueba de presión en tuberías de 1,6 MPa, de diámetro mayor de 400 mm y menor de 800 mm, incluyendo agua de llenado, bomba de presurización, montaje y desmontaje de tapones, anclajes, purga y realización de prueba en tramos superiores a 1.000 m ante la dirección facultativa.|
+~C|A22021|m|Limpieza y desinfección de tubería DN 600 mm|3.89|230412|0|
+~D|A22021|A0136\1\0.03\M0000000008\1\0.03\MQ0200ak\1\0.015\MT0110t\1\0.5\MT0K00hip\1\0.13\MT0K00bis\1\0.16\ANFQMVS\1\0.002\|
+~T|A22021|Limpieza interior de tubería de abastecimiento DN 600 mm mediante llenado con agua, circulación y vaciado para arrastre de sedimentos, seguida de desinfección con solución de hipoclorito sódico, a la concentración y tiempo de contacto exigidos por la normativa de redes de distribución de agua potable, con mantenimiento de la mezcla durante un mínimo de 24 horas, renovación final del agua y realización de analíticas completas de control de potabilidad en laboratorio acreditado. Incluye suministro de agua, productos desinfectantes, medios mecánicos de impulsión y dosificación, personal especializado, EPIs, señalización, medios auxiliares, toma de muestras cada 500 metros, documentación de resultados y cuantas operaciones sean necesarias para la completa ejecución de los trabajos.|
+~C|ACE43QA|ud|Codo EE 1/32 DN 600 PN16 con unión Standard y juntas STD (p.o)|1294.26|210426|3|
+~C|ANFQMVS|ud|Análisis físico-químico y microbiológico de agua para verificación de desinfección|300|031025|0|
+~T|ANFQMVS|Análisis físico-químico y microbiológico de agua de desinfección, realizado en laboratorio acreditado ENAC, por tramos de 500 m, incluyendo toma de muestra, conservación, transporte y emisión de informe.|
+~C|APE10011016|ml|Tubería Polietileno AD PE100 de 1,6 MPa, ø ext. 110 mm|11.6|040906|0|
+~D|APE10011016|O0000000003\1\0.072\O0000000001\1\0.072\PPE10011016\1\1\PAPME110016\1\0.17\P%\1\0.07\M0000000009\1\0.072\|
+~T|APE10011016|Tuberia de Polietileno ø 110 mm de Alta Densidad PE 100, de 1,6 MPa de presión nominal, colocada en zanja sobre cama, con relleno lateral y superior. Unión mediante manguitos electrosoldables, incluso p.p. de piezas especiales y máquina soldadora, construida según NTE/IFA. Medida la longitud real ejecutada.|
+~C|ASFASFS|ud|Carrete desmontaje Ø 600 mm PN 16 con brida intermedia y varillas completas en acero 8.8|3600.03|210426|3|
+~T|ASFASFS|Carrete de desmontaje de fundición dúctil, de 600 mm de diámetro, 1,6 MPa, diseñado con tres bridas con varillas completas, en la que la brida central aplique compresión en el sello a través de las varillas, con revestimiento de epoxi y diseñada para agua potable y líquidos neutros a un máximo de 70ºC. Bridas y orificios según EN1092-2 (ISO 7005-2), PN10/16. Varillas de acero cincado y pasivado 8.8, u opcional en A4. Ensayos conforme EN12266-1.|
+~C|AU200|ud|Medios auxiliares|1000|031106|0|
+~T|AU200|Medios auxiliares.|
+~E|Almería 2008|||C\\\\\\\\\\|\\\|
+~C|B00005|t|Grava gruesa limpia ø 40-80 mm|4.3|160200|3|
+~A|B00005|piedra\en\rama\|
+~T|B00005|Grava gruesa limpia ø 40-80 mm.|
+~C|C01#||TRABAJOS PREVIOS|17995.05|030209|0|
+~D|C01#|01.01\1\4080\01.02\1\555\01.03\1\555\|
+~C|C02#||MOVIMIENTO DE TIERRAS|134827.06|180208|0|
+~D|C02#|02.01\1\8420.76\02.02\1\100\02.03\1\555.6\02.04\1\2020\02.05\1\5396.84\02.06\1\2116.77\|
+~C|C03#||CONDUCCION DE ABASTECIMIENTO|878570.42|160200|0|
+~D|C03#|03.01\1\1\03.02\1\1\03.03\1\1\03.04\1\1\03.05\1\1\03.06\1\1\03.07\1\1\|
+~C|C04#||OBRAS COMPLEMENTARIAS Y ESPECIALES|4201.6|180208|0|
+~D|C04#|04.01\1\1\|
+~C|C05#||MEDIDAS DE PROTECCIÓN|10465.8|230603|0|
+~D|C05#|05.01\1\680\05.02\1\1\05.03\1\1\05.04\1\4\|
+~C|C06#||GESTION DE RESIDUOS|7969.82|210426|0|
+~D|C06#|G.R.\1\1\|
+~C|C07#||SEGURIDAD Y SALUD|6862.42|210426|0|
+~D|C07#|SYS\1\1\|
+~E|Cádiz 2008|||C\\\\\\\\\\|\\\|
+~E|Córdoba 2008|||C\\\\\\\\\\|\\\|
+~E|ENT0001||Fdo: Alfonso Herruzo Quiles|C\\\\\\\\\\|\\\|
+~E|ENT0002||Fdo.: Francisco Manuel Garrido Cabello|C\\\\\\\\\\|\\\|
+~E|ENT0003||Fdo.: Nombre del Director de Obra|C\\\\\\\\\\|\\\|
+~E|ENT0004||Fdo.: Nombre del Jefe de Obra|C\\Calle A, 1, 2-A\14001\CORDOBA\\\\\\|A11111111\\\|
+~E|ENT0005||Fdo.: Francisco Javier Aguilar Martínez|C\\\\\\\\\NICOS\|\\\|
+~C|G.R.|ud|Gestión de Residuos|7518.7|210426|0|
+~T|G.R.|Partida conforme a estudio de gestión de residuos incluido en el anejo nº10.|
+~E|General 2007|||C\\\\\\\\\\|\\\|
+~E|Granada 2008|||C\\\\\\\\\\|\\\|
+~E|Huelva 2008|||C\\\\\\\\\\|\\\|
+~C|I03014|m²|Entibación y agotamiento en pozo y zanjas con panel de aluminio|12.97|050516|0|
+~D|I03014|O0000000001\1\0.16\A0136\1\0.16\PMC00000007\1\1\|
+~T|I03014|Entibación en excavaciones de pozos y zanjas en terrenos disgregados, realizada con paneles ligeros de aluminio, incluso desentibado y p./p. de elementos complementarios hasta una altura máxima de 3 m.|
+~C|JUNTHIDR01|ml|Perfil hidroexpansivo 5x20 mm|8.75|050516|3|
+~E|Jaén 2008|||C\\\\\\\\\\|\\\|
+~C|M0000000001|h|Camión con grúa auxiliar de 3 t.|40|231112|2|
+~C|M0000000002\M....1|h|Pala cargadora|35|050516|2|
+~C|M0000000003|h|Pala cargadora grande sobre orugas, de 119 kW|55.33|231112|2|
+~C|M0000000004|h|Retroexcavadora hasta 10t|39|050516|2|
+~C|M0000000005\M....4|h|Retroexcavadora con martillo hasta 10t|42|050516|2|
+~C|M0000000006\M....8|h|Rulo vibratorio|11.33|180208|2|
+~C|M0000000007\M....9|h|Camión basculante|45|050516|2|
+~C|M0000000008\M...10|h|Camión cisterna|40|050516|2|
+~C|M0000000009|h|Equipo soldadura PE|7.21|040906|2|
+~C|M0000000013|h|Dumper senior 25 CV.|12.02|190700|2|
+~C|M0000000015|h|Apisonadora manual|2.55|040305|2|
+~C|M0000000019|h|Pisón vibrante dúplex|11.82|161008|2|
+~C|M0000000022|h|Retroexcavadora de ruedas u orugas hasta 36 t|85|050516|2|
+~C|M02018|h|Vibrador hormigón, sin mano de obra|3.28|200825|2|
+~T|M02018|Vibrador hormigón, sin mano de obra|
+~C|M0204\M....4|h|Retroexcavadora ruedas hidráulica 131/160 CV|56.72|031025|2|
+~T|M0204|Retroexcavadora ruedas hidráulica 131/160 CV (97/118 kW), 19 t, cazo 0,90 m³.|
+~C|M0206|h|Retroexcavadora oruga hidráulica 131/160 CV|73.9|010911|2|
+~T|M0206|Retroexcavadora oruga hidráulica 131/160 CV Cazo: 1,0-1,5 m3.|
+~C|M0211\M...11|h|Grúa móvil autopropulsada|50|140318|2|
+~T|M0211|Grúa móvil autopropulsada.|
+~C|M0214|h|Camión con grúa auxiliar de 6 t.|70|140318|2|
+~T|M0214|Camión con grúa auxiliar de 6 t.|
+~C|M04037|h|Grupo electrógeno hasta 9 CV, sin mano de obra|1.57|200825|2|
+~T|M04037|Grupo electrógeno hasta 9 CV, sin mano de obra|
+~C|M0904|h|Tractor sobre cadenas con hoja y riper de 125 kW|101.46|030209|2|
+~T|M0904|Tractor sobre cadenas con hoja y riper de 125 kW de potencia|
+~C|M0905|h|Camión caja fija con grúa auxiliar de 16 t|63.2|200819|2|
+~T|M0905|Camión caja fija con grúa auxiliar de 16 t.|
+~C|M0906|h|Camión caja fija con cisterna para agua de 10 t|52.23|030209|2|
+~T|M0906|Hormigón HM-20/P/20/IIl con cemento PA-350, árido rodado 18-20 mm. de tamaño máximo y consistencia plástica.|
+~C|M0908|h|Motosierra para corta de especies vegetales|7.5|030209|2|
+~T|M0908|Motosierra para corta de especies vegetales.|
+~C|MASELLADO|ud|Masilla de Sellado|9.5|050516|3|
+~C|MAT016|kg|Imprimación asfáltica|1.2|081122|3|
+~C|MAT017|kg|Pintura bituminosa|3.49|081122|3|
+~C|MQ0200ak|h|Bomba y equipo de dosificación de reactivos|30|031025|2|
+~T|MQ0200ak|Bomba y equipo de dosificación de reactivos.|
+~C|MT0110t|m³|Tasa de explotación de agua|0.21|230412|3|
+~T|MT0110t|Tasa de explotación de agua.|
+~C|MT0K00bis|l|Bisulfito sódico al 15%|0.5|031025|3|
+~T|MT0K00bis|Bisulfito sódico al 15%.|
+~C|MT0K00hip|l|Hipoclorito sódico al 15%|0.5|031025|3|
+~T|MT0K00hip|Hipoclorito sódico al 15% y 150 g/l.|
+~E|Málaga 2007|||C\\\\\\\\\\|\\\|
+~C|O0000000001\O....1|h|Oficial 1ª|23.78|050516|1|
+~C|O0000000002\O....3|h|Ayudante especialista|22.66|050516|1|
+~C|O0000000003\O....5|h|Peón ordinario|22.27|050516|1|
+~C|O0000000004\O....4|h|Peón especialista|22.44|210426|1|
+~T|O0000000004|Peón especialista.|
+~C|O1000|h|Capataz|24.1|210426|1|
+~T|O1000|Capataz.|
+~C|O9000|mes|Técnico arqueólogo 22 días/mes 50% movimiento de tierras|1000|210426|0|
+~T|O9000|Mensualidad de Técnico arqueólogo a razón de 22 días/mes con dedicación al 50% del movimiento de tierras.|
+~C|P%\O...19|ud|Material compl/piezas espec.|7|050516|3|
+~X|P%|H2O\0\ce\0\eCO2\0\m\0\v\0\|
+~C|P01033|m³|Madera encofrar (p.o.)|540.32|200825|3|
+~T|P01033|Madera para encofrar, puesta en obra.|
+~C|P01038|ud|Panel metálico 50x100 cm con accesorios (p.o.)|24.62|200825|3|
+~T|P01038|Panel metálico 50x100 cm con accesorios, puesto en obra.|
+~C|P01042|l|Aceite de desencofrado, encofrados metálicos (p.o.)|4.55|200825|3|
+~T|P01042|Aceite de desencofrado para todo tipo de encofrados, principalmente metálicos, a pie de obra. Para aplicar en dosis de 1 litro para 10 a 20 m².|
+~C|P01044|kg|Puntas (p.o.)|3.16|200825|3|
+~T|P01044|Puntas, puesta en obra.|
+~C|P01045|kg|Alambre (p.o.)|1.26|200825|3|
+~T|P01045|Alambre, puesto en obra.|
+~C|P01145|kg|Acero laminado en caliente S275JR|1.53|031025|3|
+~T|P01145|Acero laminado S275JR en caliente, en perfiles laminados en caliente para vigas, pilares, zunchos y correas mediante uniones atornilladas; i/p.p. de tornillos calibrados A4T, cortes, piezas especiales, despuntes y dos manos de imprimación con pintura de minio electrolítico.|
+~C|P0119\O...19|ud|Material complementario/piezas especiales|2.3|250821|3|
+~T|P0119|Material complementario/piezas especiales.|
+~C|P03015|m³|Hormigón HM-20/spb/40-20/X0-XC-XS-XA-XM, sulforresistente (p.o.)|100.93|200825|3|
+~T|P03015|Hormigón en masa HM-20 (20 N/mm² de resistencia característica) sulforresistente, con árido de 40 o 20 mm de tamaño máximo, elaborado en planta, en cualquier elemento estructural, incluso vertido con bomba si fuera necesario, vibrado, curado y totalmente terminado. Incluida puesta en obra.|
+~C|P05.HA30|m³|Hormigón HA-30/F/20/X0-XC1-XC2, sulforresistente (p.o.)|116|031025|3|
+~T|P05.HA30|Hormigón para armar HA-30 de resistencia 30 N/mm2 sulforresistente, con árido de 20 mm de tamaño máximo, elaborado en planta, para relleno de cualquier elemento estructural, incluso vertido con bomba si fuera necesario, vibrado y curado. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. HA-30/F/20/XC2, fabricado en central. Puesto en obra.|
+~C|P05HA30|m³|Hormigón HA-30/F/20/X0-XC1-XC2, planta|138.6|050516|0|
+~D|P05HA30|O0000000003\1\1\P05.HA30\1\1\M02018\1\0.1\|
+~T|P05HA30|Hormigón para armar HA-30 de resistencia 30 N/mm2 sulforresistente, con árido de 20 mm de tamaño máximo, elaborado en planta, para relleno de cualquier elemento estructural, incluso vertido con bomba si fuera necesario, vibrado, curado y totalmente terminado. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. HA-30/F/20/XC2, fabricado en central. Medida la unidad terminada.|
+~C|P0787|ud|Tapa y marco abatible FD ø libre 60 cm, C-250|65|210322|3|
+~T|P0787|Tapa circular y marco de pozo, con sistema abatible, de diámetro libre 60 cm, clase C-250, bloqueo de seguridad, con sistema de cierre elástico de doble lengüeta y junta de polietileno para insonorización. Fabricada según de norma UNE EN-124 en fundición dúctil EN-GJS-500-7, con marcaje en relieve.|
+~C|P1001A|ud|Cono asimétrico D=100 H=70|50|210322|3|
+~T|P1001A|Cono asimétrico D=100 H=70.|
+~C|P1002|ud|Pate acero con polipropileno 16x33 cm. D=2,5 mm.|7.28|220304|3|
+~T|P1002|Pate acero con polipropileno 16x33 cm. D=2,5 mm.|
+~C|P1005|m|Anillo pozo ench-camp.circ. HM  D=1 m|69|210322|3|
+~T|P1005|Anillo de pozo enchufe campana circular de hormigón machihembrado D=1 m.|
+~C|P14001|ud|Codo fundición bridas 10º< a<= 90º, ø 110 mm, p.p. juntas y tornilleria (p.o.)|15.11|210426|3|
+~T|P14001|Codo de fundición dúctil 10º< a<= 90º, de 150 mm de diámetro, presión de trabajo hasta 1,6 MPa, con sistema de acople por bridas orientables, fabricado según norma UNE EN 545:2011, con recubrimiento exterior y un revestimiento interior mediante pintura bituminosa o resina sintética o mediante recubrimiento epoxi según norma EN 14901, con p.p. de juntas y tornillería, a pie de obra.|
+~C|P2073|ud|Brida-liso FD con collarín de anclaje DN 600 mm PN 1,6 MPa Lu=2 m|2665.64|210625|3|
+~T|P2073|Brida-liso FD con collarín de anclaje DN 600 mm PN 16 Lu=2 m, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB). Unión con brida fija PN 16 conforme EN 1092-1. Junta incluida. Puesto en obra.|
+~C|P2935|m|Tuberia fundición dúctil C30 DN 600 mm con junta UNIVERSAL Ve o similar, con p.p. de juntas (p.o.)|303.33|210426|3|
+~T|P2935|Tubería de fundición dúctil acerrojada de doble cámara para abastecimiento, DN 1.000 mm, clase de presión C30 según Normas UNE EN 545:2011 y ISO 2531, con sistema de unión automática acerrojada tipo Universal Ve con cordón de soldadura, o equivalente, y junta de elastómero en EPDM bilabial según UNE EN 681:1:1996, o equivalente, desviación angular máxima no inferior a 1,2°, con revestimiento exterior compuesto por una capa de aleación Zinc-Aluminio 85-15 enriquecida con Cu, de masa mínima 400 g/m2 y una capa de protección epoxi con espesor mínimo de 80 µm de color azul, revestida interiormente con mortero de cemento de alto horno aplicado por vibrocentrifugación, de espesor mínimo de 6 mm (según UNE EN 197:1:2000, con marcado CE), incluso p.p. de juntas, a pie de obra.|
+~C|P3085|ud|Sifón ventilación en PVC ø110 según necesidades|22|210322|3|
+~T|P3085|Sifón ventilación con tubería de PVC ø110 mm, según necesidades.|
+~C|P34023|m|Banda de PVC o EPDM de 32 cm (p.o)|7.97|290424|3|
+~T|P34023|Banda de PVC o EPDM de 32 cm (p.o.)|
+~C|P34047|l|Minio electrolítico (p.o.)|19.37|031025|3|
+~T|P34047|Minio electrolítico, puesto en obra.|
+~C|P5002|kg|Acero B500S/SD (500 N/mm² límite elástico), en barras o elaborado (p.o.)|1.02|200825|3|
+~T|P5002|Acero corrugado B 500 SD (500 N/mm² límite elástico), en barras o elaborado, incluso parte proporcional de solapes, calzos y separadores, puesto en obra.|
+~C|P666##||Variante Conducción de Abastecimiento La Rambla|1060892.17|160200|0|
+~D|P666##|C01\1\1\C02\1\1\C03\1\1\C04\1\1\C05\1\1\C06\1\1\C07\1\1\|
+~C|PAFBB600250|ud|Carrete B-B DN-600 L-250|910.77|210426|3|
+~C|PAFTK100000|ud|Kit de tornilleria para brida DN-100|7.85|050516|3|
+~C|PAPBL110100|ud|Brida loca PE inyec DN-110/100 PN-16|10.52|050516|3|
+~C|PAPME110016|ud|Manguito PE EF DN-110 PN-16|5.24|050516|3|
+~C|PAPPB110000|ud|Portabrida PE inyec DN-110 PN-16|5.45|050516|3|
+~C|PMC00000007|ud|Panel ligero aluminio 200 x 50 cm|1.8|050516|3|
+~C|PMC00000008|ud|Transporte y recogida de material panel aluminio|1|010213|3|
+~C|PMC00000009|ud|Material vario reparación acometidas|95.92|050516|3|
+~C|PMC00000016|m²|Geotextil no tejido agujado de polipropileno|1.01|170306|3|
+~C|PMCAR000002\AP..16|tn|Arena fina|10.5|050516|3|
+~C|PMCAR000005\AP...4|m³|Grava ø 30/40 mm|15|231112|3|
+~C|PMCAR000007|tn|Bloque de piedra para formación de escolleras de piedra granítica de 400 a 800 kg de peso|16.5|231112|3|
+~C|PMCAR000010|tn|Zahorra artificial|8.75|050516|3|
+~C|PMCHM000001\AP...1|m³|Agua potable|0.5|180208|3|
+~C|PMTR100130|ud|Semillas variadas autóctonas 0,05 kg/m2|0.9|210322|3|
+~T|PMTR100130|Semillas variadas autóctonas 0,05 kg/m2.|
+~C|PPAMBAB60CA20TT\SGPAM|ud|Codo EE 1/4 DN 600 PN16 con unión Standard y juntas STD (p.o)|4140.61|210426|3|
+~F|PPAMBAB60CA20TT|0\AMu9Lk2Lt2FqD7l1xN97A0zN.pdf\guia-tecnica-accesorios\0\5ydCBGAcg7J3BC3B$8B4_FMI.rfa\natffbend90rf16rf16pecbpecbdn40-600spmanufacturer\||
+~T|PPAMBAB60CA20TT|Codo EE 1/4 de Saint-Gobain PAM, DN 600 mm con bridas orientables PN 16, de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB).|
+~C|PPAMBAB60CB20TT2\SGPAM|ud|Codo EE 1/8 DN 600 PN16 con unión Standard y juntas STD (p.o)|1240.14|210426|3|
+~F|PPAMBAB60CB20TT2|0\AMu9Lk2Lt2FqD7l1xN97A0zN.pdf\guia-tecnica-accesorios\0\0i8AFeCCW6mdFWt4tE6dw9$v.rfa\natffbend45rf16rf16pecbpecbdn40-600spmanufacturer\||
+~T|PPAMBAB60CB20TT2|Codo EE 1/8 de Saint-Gobain PAM, DN 600 mm con bridas orientables PN 16, de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB).|
+~C|PPAMBAB60CD20TT2\SGPAM|ud|Codo EE 1/16 DN 600 PN16 con unión Standard y juntas STD (p.o)|989.13|210426|3|
+~F|PPAMBAB60CD20TT2|0\AMu9Lk2Lt2FqD7l1xN97A0zN.pdf\guia-tecnica-accesorios\0\Auv0NoENBBU7F$qD856A22W8.rfa\natffbend22rf16rf16pecbpecbdn40-600spmanufacturer\||
+~T|PPAMBAB60CD20TT2|Codo EE 1/16 de Saint-Gobain PAM, DN 600 mm con bridas orientables PN 16, de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB).|
+~C|PPAMBAB60CE20TT2\SGPAM|ud|Codo E/E 1/32 (11,25º) fundición dúctil DN 600 mm, con unión acerrojada y juntas UNIVERSAL STD Ve (p.o)|758.35|210426|3|
+~F|PPAMBAB60CE20TT2|0\AMu9Lk2Lt2FqD7l1xN97A0zN.pdf\guia-tecnica-accesorios\0\FbsFRSEEODVK3Iu8vW6yn5yE.rfa\natffbend11rf16rf16pecbpecbdn40-600spmanufacturer\||
+~T|PPAMBAB60CE20TT2|Codo EE 1/32 de Saint-Gobain PAM, DN 600 mm con bridas orientables PN 16, de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB).|
+~C|PPAMBAB60UE2RTT2\SGPAM|ud|Te Fundición Ductil BBB DN 600/600 PN16|2200.91|210426|3|
+~T|PPAMBAB60UE2RTT2|Te BBB DN 600/600, PN 16, en fundición dúctil según norma UNE-EN 545:2011, con bridas fijas, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB).|
+~C|PPAMNSB60G60AQ-E00\SGPAM|m|Tubería de FD DN 600mm clase C30 con junta STANDARD o similar para abastecimiento|245|210426|3|
+~C|PPAMRPB60NCAH\SGPAM|ud|Válvula de mariposa DN 600 mm PN 1,6 MPa, doble excéntrica, embridada|5492.31|210426|3|
+~F|PPAMRPB60NCAH|0\04a6DXCxg7vW7O54GKBXBDkb.pdf\catalogo-valvulas-de-mariposa-eurostop\||
+~T|PPAMRPB60NCAH|Válvula de mariposa doble excéntrica, embridada, DN 600 mm, PN16 según EN593, con asiento en acero inoxidable AISI 309 L soldado e integrado en el cuerpo, diseñada para agua potable y líquidos neutros a un máximo de 70ºC, acreditado por entidad externa. Junta del disco de EPDM, certificadas para agua potable. Cuerpo y disco de fundición dúctil GJS-500-7 según EN 1563. Disco inclinado que libere la tensión de la junta del disco después de pocos grados de apertura, extendiendo la durabilidad y dando bajos pares de maniobra. Disco fijado al eje para evitar vibraciones y con una ligera inclinación para un ajuste preciso de la posición de cierre, con conexiones roscadas y selladas con juntas tóricas de EPDM para protegerlas contra la corrosión. Anillo de retención de la junta en acero inoxidable 1.4301. Eje de acero inoxidable 1.4057 según EN 10088 (AISI 431) con cojinetes radiales en compuesto auto-lubricante de PTFE/bronce. Eje totalmente encapsulado en el disco y sellado mediante junta plana y junta tórica. Empaquetadura del eje reemplazable con dos juntas tóricas de EPDM. Cuerpo y disco revestido de epoxi de dos componentes, 250 µm, según DIN3476-1, color azul RAL5017, certificado GSK, WRAS-DVGW-W270/UBA. Longitud entre bridas según EN 558 tabla 2, serie básica 13 con bridas y orificios según EN 1092-2 (ISO 7005-2). Indicador mecánico de posición y pletina de salida según ISO para futura motorización. IP68. Accionamiento mediante reductor manual.|
+~C|PPAMSEB60BE20TT2-E00\SGPAM|ud|Brida enchufe DN 600 PN16 con unión Standard y junta EPDM bilabial (p.o.)|972.31|210426|3|
+~F|PPAMSEB60BE20TT2-E00|0\AMu9Lk2Lt2FqD7l1xN97A0zN.pdf\guia-tecnica-accesorios\0\6ZhAEFFF_C$R3jXAGq9Gl93Q.pdf\13-brida-enchufe-exp-pecb-natural\||
+~T|PPAMSEB60BE20TT2-E00|Brida-enchufe DN 600 de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm., de acuerdo con la norma EN 14901 (PECB); en el enchufe, con sistema de unión con junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según UNE EN 681:1:1996. Unión con brida fija PN 16 conforme EN 1092-1. Juntas incluidas. Puesto en obra.|
+~C|PPAMSEB60UD1FTT2-E00\SGPAM|ud|Te EEB DN 600/100 PN16 con enchufes de unión Standard|1479.65|210426|3|
+~F|PPAMSEB60UD1FTT2-E00|0\AMu9Lk2Lt2FqD7l1xN97A0zN.pdf\guia-tecnica-accesorios\0\Cus7fB31u7sY4E24FoEki34J.pdf\10-te-exp-pecb-natural\||
+~T|PPAMSEB60UD1FTT2-E00|Te EEB, DN 1600 mm y derivación en brida orientable de DN 100 mm, PN (16), de fundición dúctil según norma UNE-EN 545:2011, con revestimiento interior y exterior de empolvado epoxi color azul de espesor medio 250 µm, de forma que el espesor mínimo medio de la capa no sea inferior a 200 µm; enchufes con unión de junta automática flexible tipo Standard, o equivalente, mediante junta de elastómero en EPDM bilabial según norma UNE-EN 681-1:1996. Juntas incluidas.|
+~C|PPE10011016|ml|TUBERÍA POLIETILENO PE100 PN16 DN 110 MM|6.37|050516|3|
+~C|PSIK622796|m|Sika MonoTop-3120 Rapid C803 25kg o equivalente|1.08|190325|3|
+~C|PTR110210|m³|Mejorador de suelo de ácidos húmicos y fúlvicos|29.11|230603|3|
+~T|PTR110210|Mejorador de suelo de ácidos húmicos y fúlvicos.|
+~C|PVCBB100016|ud|Válvula compuerta c. elástico/brida ø 100 mm, PN-16|119.34|210426|3|
+~C|PVT31610016|ud|Ventosa Trifuncional DN100 PN16 Interior AISI316|925.38|210426|3|
+~C|S03.05.02.01#||ANCLAJE EN VÁLVULAS|2325.19|050516|0|
+~D|S03.05.02.01#|03.05.01.03\1\25.8\03.05.02.01\1\6.42\03.05.01.02\1\361.42\|
+~C|S03.05.02.02#||ANCLAJE EN DERIVACIONES (TE)|16609.34|050516|0|
+~D|S03.05.02.02#|03.05.01.03\1\74.14\03.05.02.01\1\47.06\03.05.01.02\1\3689.64\|
+~C|SYS|ud|Estudio de Seguridad y Salud|6473.98|210426|0|
+~T|SYS|Partida conforme a estudio de seguridad y salud incluido en el anejo nº18.|
+~E|Sevilla 2007|||C\\\\\\\\\\|\\\|
+~C|T600020|m|Banda señalizadora|0.08|031025|3|
+~T|T600020|Banda identificativa de tubería instalada, en material plástico y de color adecuado al servicio identificado (azul:abtº / marrón:stº / verde:riego)  con la leyenda "RED DE ABASTECIMIENTO/SANEAMIENTO/RIEGO - EMASESA", colocada sobre la generatriz superior a una distancia vertical de 50 cm, de acuerdo a las I.T. vigente.|
+~C|VALMET001|ml|Valla Metálica|25|050516|3|
+~M|C01\01.01|1\1\|4080|\Desbroce en la traza\1\1360\3\\1\\\\\\|
+~M|C01\01.02|1\2\|555|\Árboles en totalidad de la traza\555\\\\1\\\\\\|
+~M|C01\01.03|1\3\|555|\Árboles en totalidad de la traza\555\\\\1\\\\\\|
+~M|C02\02.01|2\1\|8420.76|\Excavación en zanja según anejo de movimiento de tierras\1\5490\\\\\0.2\5490\\\\DESAGÜES\\\\\\D1 p.k. 0+011\1\6.6\6.6\3\\D2 p.k. 0+794\1\6.6\6.6\3\\D3 p.k. 0+970\1\6.6\6.6\3\\D4 p.k. 1+348\1\6.6\6.6\3\\VENTOSAS\\\\\\V1 p.k. 0+510\1\6.6\6.6\3\\V2 p.k. 0+901\1\6.6\6.6\3\\V3 p.k. 1+194\1\6.6\6.6\3\\V4 p.k. 1+442\1\6.6\6.6\3\\CONEXIONES\\\\\\Conexión nº 1\1\8.1\8.1\4\\Conexión nº 2\1\8.1\8.1\4\\Conexión nº 3\1\8.1\8.1\4\1\\\\\\|
+~M|C02\02.02|2\2\|100|\Excavación en roca\100\\\\1\\\\\\|
+~M|C02\02.03|2\3\|555.6|\Excavación en zanja\2\50\\3\\DESAGÜES\\\\\\D1 p.k. 0+011\1\6.6\\3\\D2 p.k. 0+794\1\6.6\\3\\D3 p.k. 0+970\1\6.6\\3\\D4 p.k. 1+348\1\6.6\\3\\VENTOSAS\\\\\\V1 p.k. 0+510\1\6.6\\3\\V2 p.k. 0+901\1\6.6\\3\\V3 p.k. 1+194\1\6.6\\3\\V4 p.k. 1+442\1\6.6\\3\\CONEXIONES\\\\\\Conexión nº 1\1\8.1\\4\\Conexión nº 2\1\8.1\\4\\Conexión nº 3\1\8.1\\4\1\\\\\\|
+~M|C02\02.04|2\4\|2020|\Relleno cama de arena fina según anejo de movimiento de tierras\1\200\\\\Relleno con arena fina en protección de tubería  según anejo de movimiento de tierras\1\1820\\\1\\\\\\|
+~M|C02\02.05|2\5\|5396.84|\Relleno con material seleccionado según anejo de movimiento de tierras\1\2830\\\\\0.388\2830\\\\DESAGÜES\\\\\\D1 p.k. 0+011\1\6.6\6.6\3\\\-1\2.6\2.6\3\\D2 p.k. 0+794\1\6.6\6.6\3\\\-1\2.6\2.6\3\\D3 p.k. 0+970\1\6.6\6.6\3\\\-1\2.6\2.6\3\\D4 p.k. 1+348\1\6.6\6.6\3\\\-1\2.6\2.6\3\\VENTOSAS\\\\\\V1 p.k. 0+510\1\6.6\6.6\3\\\-1\2.6\2.6\3\\V2 p.k. 0+901\1\6.6\6.6\3\\\-1\2.6\2.6\3\\V3 p.k. 1+194\1\6.6\6.6\3\\\-1\2.6\2.6\3\\V4 p.k. 1+442\1\6.6\6.6\3\\\-1\2.6\2.6\3\\CONEXIONES\\\\\\Conexión nº 1\1\8.1\8.1\4\\\-1\4.1\4.1\4\\Conexión nº 2\1\8.1\8.1\4\\\-1\4.1\4.1\4\\Conexión nº 3\1\8.1\8.1\4\\\-1\4.1\4.1\4\1\\\\\\|
+~M|C02\02.06|2\6\|2116.77|\Excedente de tierras según anejo de movimiento de tierras\0.7\2660\\\\Excedente de tierras del relleno del trasdós de arquetas\0.7\363.96\\\1\\\\\\|
+~M|03.01\03.01.01|3\1\1\|1954|\Tubería de Abastecimiento\1\1968\\\\Según circunstancias de ejecución\1\96\\\\Tubería Acerrojada p.k. 0+720 - p.k. 0.830\-1\110\\\1\\\\\\|
+~M|03.01\03.01.02|3\1\2\|110|\Tubería Acerrojada p.k. 0+720 - p.k. 0.830\1\110\\\1\\\\\\|
+~M|03.01\03.01.03|3\1\3\|4128|\Doble banda señalizadora de tubería de abastecimiento - espaciadas según plano\2\1968\\\\Tubería Acerrojada p.k. 0+720 - p.k. 0.830\2\-110\\\\Según circunstancias de ejecución\2\96\\\\Tubería Acerrojada p.k. 0+720 - p.k. 0.830\2\110\\\1\\\\\\|
+~M|03.02\03.02.01|3\2\1\|8|\DESAGÜES\\\\\\D1 p.k. 0+011\1\\\\\D2 p.k. 0+794\1\\\\\D3 p.k. 0+970\1\\\\\D4 p.k. 1+348\1\\\\\VENTOSAS\\\\\\V1 p.k. 0+510\1\\\\\V2 p.k. 0+901\1\\\\\V3 p.k. 1+194\1\\\\\V4 p.k. 1+442\1\\\\1\\\\\\|
+~M|03.02.01\03.05.01.03|3\2\1\4\|7.64|\\4\1.2\\0.72\\\4\0.5\\0.72\\\2\1.2\\0.91\\\2\0.31\\0.91\1\\\\\\|
+~M|03.02.01\P05HA30|3\2\1\5\|1.2|\\2\1.2\0.5\0.72\\\1\1.2\0.31\0.91\1\\\\\\|
+~M|03.02\03.02.02|3\2\2\|4|\V1 p.k. 0+510\1\\\\\V2 p.k. 0+901\1\\\\\V3 p.k. 1+194\1\\\\\V4 p.k. 1+442\1\\\\1\\\\\\|
+~M|03.02\03.02.03|3\2\3\|4|\D1 p.k. 0+011\1\\\\\D2 p.k. 0+794\1\\\\\D3 p.k. 0+970\1\\\\\D4 p.k. 1+348\1\\\\1\\\\\\|
+~M|03.02.03\A0112|3\2\3\9\|0.29|\\1\0.7\0.7\0.6\1\\\\\\|
+~M|03.02\03.02.04|3\2\4\|8|\Desagües\4\\\\\Ventosas\4\\\\1\\\\\\|
+~M|03.02.04\03.05.01.03|3\2\4\2\|4.16|\\4\2.6\\0.4\1\\\\\\|
+~M|03.02.04\A0112|3\2\4\3\|0.9|\\1\3\3\0.1\1\\\\\\|
+~M|03.02.04\P05HA30|3\2\4\4\|2.7|\\1\2.6\2.6\0.4\1\\\\\\|
+~M|03.02\03.02.05|3\2\5\|8|\Desagües\4\\\\\Ventosas\4\\\\1\\\\\\|
+~M|03.02.05\A0171|3\2\5\3\|41.6|\\4\2.6\\4\1\\\\\\|
+~M|03.02.05\P05HA30|3\2\5\4\|11.04|\\2\2.6\0.3\4\\\2\2\0.3\4\1\\\\\\|
+~M|03.02\03.02.06|3\2\6\|8|\Desagües\4\\\\\Ventosas\4\\\\1\\\\\\|
+~M|03.02.06\03.05.01.03|3\2\6\2\|2.08|\\4\2.6\\0.2\1\\\\\\|
+~M|03.02.06\P05HA30|3\2\6\3\|1.35|\\1\2.6\2.6\0.2\1\\\\\\|
+~M|03.02\03.02.07|3\2\7\|294.4|\Arquetas Ventosas\4\9.2\\4\\Arquetas Desagües\4\9.2\\4\1\\\\\\|
+~M|03.02\03.02.08|3\2\8\|64|\Ventosas\\\\\\Unión tubería-muro - Doble cordón\16\2\\\\Desagües\\\\\\Unión tubería-muro - Doble cordón\16\2\\\1\\\\\\|
+~M|03.02\03.02.09|3\2\9\|73.6|\Ventosas\\\\\\Unión losa-muro\4\9.2\\\\Desagües\\\\\\Unión losa-muro\4\9.2\\\1\\\\\\|
+~M|03.02\03.02.10|3\2\10\|73.6|\Ventosas\\\\\\Unión losa-muro\4\9.2\\\\Desagües\\\\\\Unión losa-muro\4\9.2\\\1\\\\\\|
+~M|03.02\03.02.11|3\2\11\|4|\CONTRAPOZOS\\\\\\D1 p.k. 0+011\1\\\\\D2 p.k. 0+794\1\\\\\D3 p.k. 0+970\1\\\\\D4 p.k. 1+348\1\\\\1\\\\\\|
+~M|03.02.11\03.05.01.03|3\2\11\2\|1.44|\\4\1.2\\0.3\1\\\\\\|
+~M|03.02.11\A0112|3\2\11\3\|0.23|\\1\1.5\1.5\0.1\1\\\\\\|
+~M|03.02.11\P05HA30|3\2\11\4\|0.43|\\1\1.2\1.2\0.3\1\\\\\\|
+~M|03.02\03.02.12|3\2\12\|4|\CONTRAPOZOS\\\\\\D1 p.k. 0+011\1\\\\\D2 p.k. 0+794\1\\\\\D3 p.k. 0+970\1\\\\\D4 p.k. 1+348\1\\\\1\\\\\\|
+~M|03.02.12\I03014|3\2\12\2\|0.66|\\0.33\2\\1\1\\\\\\|
+~M|03.02\03.02.13|3\2\13\|4|\CONTRAPOZOS\\\\\\D1 p.k. 0+011\1\\\\\D2 p.k. 0+794\1\\\\\D3 p.k. 0+970\1\\\\\D4 p.k. 1+348\1\\\\1\\\\\\|
+~M|03.02\03.02.14|3\2\14\|25.76|\Mejora terreno apoyo arquetas Desagües y Ventosas\8\3.1\3.1\0.3\\Mejora terreno apoyo Contrapozos\4\1.5\1.5\0.3\1\\\\\\|
+~M|03.03\03.03.01|3\3\1\|1|\Conexión nº 1\1\\\\1\\\\\\|
+~M|03.03.01\03.05.01.03|3\3\1\9\|10.27|\\4\1.2\\0.9\\\4\0.4\\0.9\\\2\0.8\\1.33\\\2\1.19\\\1\\\\\\|
+~M|03.03.01\P05HA30|3\3\1\10\|1.81|\\2\1.2\0.4\0.9\\\1\1.19\\0.8\1\\\\\\|
+~M|03.03\03.03.02|3\3\2\|1|\Conexión nº 2\1\\\\1\\\\\\|
+~M|03.03.02\03.05.01.03|3\3\2\9\|10.27|\\4\1.2\\0.9\\\4\0.4\\0.9\\\2\0.8\\1.33\\\2\1.19\\\1\\\\\\|
+~M|03.03.02\P05HA30|3\3\2\10\|1.81|\\2\1.2\0.4\0.9\\\1\1.19\\0.8\1\\\\\\|
+~M|03.03\03.03.03|3\3\3\|1|\Conexión nº 3\1\\\\1\\\\\\|
+~M|03.03.03\03.05.01.03|3\3\3\8\|13.15|\\6\1.2\\0.9\\\6\0.4\\0.9\\\2\0.8\\1.33\\\2\1.19\\\1\\\\\\|
+~M|03.03.03\P05HA30|3\3\3\9\|2.25|\\3\1.2\0.4\0.9\\\1\1.19\\0.8\1\\\\\\|
+~M|03.04\03.04.01|3\4\1\|3|\Conexión Nº1\1\\\\\Conexión Nº2\1\\\\\Conexión Nº3\1\\\\1\\\\\\|
+~M|03.04.01\03.05.01.03|3\4\1\2\|6.56|\\4\4.1\\0.4\1\\\\\\|
+~M|03.04.01\A0112|3\4\1\3\|2.03|\\1\4.5\4.5\0.1\1\\\\\\|
+~M|03.04.01\P05HA30|3\4\1\4\|6.72|\\1\4.1\4.1\0.4\1\\\\\\|
+~M|03.04\03.04.02|3\4\2\|3|\Conexión Nº1\1\\\\\Conexión Nº2\1\\\\\Conexión Nº3\1\\\\1\\\\\\|
+~M|03.04.02\A0171|3\4\2\2\|65.6|\\4\4.1\\4\1\\\\\\|
+~M|03.04.02\P05HA30|3\4\2\3\|18.24|\\2\4.1\0.3\4\\\2\3.5\0.3\4\1\\\\\\|
+~M|03.04\03.04.03|3\4\3\|3|\Conexión Nº1\1\\\\\Conexión Nº2\1\\\\\Conexión Nº3\1\\\\1\\\\\\|
+~M|03.04.03\03.05.01.03|3\4\3\2\|3.28|\\4\4.1\\0.2\1\\\\\\|
+~M|03.04.03\P05HA30|3\4\3\3\|3.36|\\1\4.1\4.1\0.2\1\\\\\\|
+~M|03.04\03.02.07|3\4\4\|196.8|\Arqueta Nº1\4\4.1\\4\\Arqueta Nº2\4\4.1\\4\\Arqueta Nº3\4\4.1\\4\1\\\\\\|
+~M|03.04\03.02.08|3\4\5\|54|\Conexión nº 1\\\\\\Unión tubería-muro - Doble cordón\9\2\\\\Conexión nº 2\\\\\\Unión tubería-muro - Doble cordón\9\2\\\\Conexión nº 3\\\\\\Unión tubería-muro - Doble cordón\9\2\\\1\\\\\\|
+~M|03.04\03.02.09|3\4\6\|49.2|\Conexión nº 1\\\\\\Unión losa-muro\4\4.1\\\\Conexión nº 2\\\\\\Unión losa-muro\4\4.1\\\\Conexión nº 3\\\\\\Unión losa-muro\4\4.1\\\1\\\\\\|
+~M|03.04\03.02.10|3\4\7\|42|\Conexión nº 1\4\3.5\\\\Conexión nº 2\4\3.5\\\\Conexión nº3\4\3.5\\\1\\\\\\|
+~M|03.04\03.02.14|3\4\8\|18.78|\Mejora terreno en arqueta de Conexión Nº 1\1\4.9\4.5\0.3\\Mejora terreno en arqueta de Conexión Nº 2\1\4.5\4.5\0.3\\Mejora terreno en arqueta de Conexión Nº 3\1\4.5\4.5\0.3\1\\\\\\|
+~M|03.05.01\03.05.01.03|3\5\1\1\|188.46|\CODOS HORIZONTALES\\\\\\Anclaje codo C.H.1 p.k. 0+510 - 45,00º\1\9\\1.2\\Anclaje codo C.H.2 p.k. 0+520 - 22,50º\1\7\\1.2\\Anclaje codo C.H.3 p.k. 0+632 - 45,00º\1\9\\1.2\\Anclaje codo C.H.4 p.k. 0+660 - 22,50º\1\7\\1.2\\Anclaje codo C.H.5 p.k. 0+845 - 11,25º\1\7\\1.2\\Anclaje codo C.H.6 p.k. 0+970 - 22,50º\1\9\\1.2\\Anclaje codo C.H.7 p.k. 1+280 - 22,50º\1\8\\1.2\\Anclaje codo C.H.8 p.k. 1+348 - 22,50º\1\8\\1.2\\Anclaje codo C.H.9 p.k. 1+767 - 11,25º\1\8\\1.2\\CODOS VERTICALES\\\\\\Anclaje codo C.V.1 p.k. 0+081 - 11,25º\\\\\\Base\1\5.12\\\\Dado\1\3.84\\\\Anclaje codo C.V.2 p.k. 0+163 - 11,25º\\\\\\Base\1\5.12\\\\Dado\1\3.84\\\\Anclaje codo C.V.3 p.k. 0+380 - 11,25º\\\\\\Base\1\4.5\\\\Dado\1\3.84\\\\Anclaje codo C.V.4 p.k. 0+585 - 11,25º\\\\\\Base\1\4.5\\\\Dado\1\3.84\\\\Anclaje codo C.V.7 p.k. 0+901 - 11,25º\\\\\\Base\1\3.38\\\\Dado\1\3.84\\\\Anclaje codo C.V.8 p.k. 1+030 - 11,25º\\\\\\Base\1\5.12\\\\Dado\1\3.84\\\\Anclaje codo C.V.9 p.k. 1+095 - 11,25º\\\\\\Base\1\5.12\\\\Dado\1\3.84\\\\Anclaje codo C.V.10 p.k. 1+145 - 11,25º\\\\\\Base\1\4.5\\\\Dado\1\3.84\\\\Anclaje codo C.V.11 p.k. 1+194 - 11,25º\\\\\\Base\1\4.5\\\\Dado\1\3.84\\\\Anclaje codo C.V.12 p.k. 1+406 - 11,25º\\\\\\Base\1\4.5\\\\Dado\1\3.84\\\\Anclaje codo C.V.13 p.k. 1+442 - 11,25º\\\\\\Base\1\4.5\\\\Dado\1\3.84\\\\Anclaje codo C.V.14 p.k. 1+664 - 11,25º\\\\\\Base\1\5.12\\\\Dado\1\3.84\\\1\\\\\\|
+~M|03.05.01\03.05.02.01|3\5\1\2\|48.33|\CODOS HORIZONTALES\\\\\\Anclaje codo C.H.1 p.k. 0+510 - 45,00º\3\\\\\Anclaje codo C.H.2 p.k. 0+520 - 22,50º\2\\\\\Anclaje codo C.H.3 p.k. 0+632 - 45,00º\3\\\\\Anclaje codo C.H.4 p.k. 0+660 - 22,50º\2\\\\\Anclaje codo C.H.5 p.k. 0+845 - 11,25º\1\\\\\Anclaje codo C.H.6 p.k. 0+970 - 22,50º\3\\\\\Anclaje codo C.H.7 p.k. 1+280 - 22,50º\2\\\\\Anclaje codo C.H.8 p.k. 1+348 - 22,50º\2\\\\\Anclaje codo C.H.9 p.k. 1+767 - 11,25º\2\\\\\CODOS VERTICALES\\\\\\Anclaje codo C.V.1 p.k. 0+081 - 11,25º\2.62\\\\\Anclaje codo C.V.2 p.k. 0+163 - 11,25º\2.62\\\\\Anclaje codo C.V.3 p.k. 0+380 - 11,25º\2.26\\\\\Anclaje codo C.V.4 p.k. 0+585 - 11,25º\2.26\\\\\Anclaje codo C.V.7 p.k. 0+901 - 11,25º\1.67\\\\\Anclaje codo C.V.8 p.k. 1+030 - 11,25º\2.62\\\\\Anclaje codo C.V.9 p.k. 1+095 - 11,25º\2.62\\\\\Anclaje codo C.V.10 p.k. 1+145 - 11,25º\2.26\\\\\Anclaje codo C.V.11 p.k. 1+194 - 11,25º\2.26\\\\\Anclaje codo C.V.12 p.k. 1+406 - 11,25º\2.26\\\\\Anclaje codo C.V.13 p.k. 1+442 - 11,25º\2.26\\\\\Anclaje codo C.V.14 p.k. 1+664 - 11,25º\2.62\\\\1\\\\\\|
+~M|03.05.02.01\P05HA30|3\5\1\2\3\|1|\\1\\\\1\\\\\\|
+~M|03.05.01\03.05.02.02|3\5\1\3\|3569.8|\CODOS HORIZONTALES\\\\\\Anclaje codo C.H.1 p.k. 0+510 - 45,00º\3\40\\\\Anclaje codo C.H.2 p.k. 0+520 - 22,50º\2\40\\\\Anclaje codo C.H.3 p.k. 0+632 - 45,00º\3\40\\\\Anclaje codo C.H.4 p.k. 0+660 - 22,50º\2\40\\\\Anclaje codo C.H.5 p.k. 0+845 - 11,25º\1\40\\\\Anclaje codo C.H.6 p.k. 0+970 - 22,50º\3\40\\\\Anclaje codo C.H.7 p.k. 1+280 - 22,50º\2\40\\\\Anclaje codo C.H.8 p.k. 1+348 - 22,50º\2\40\\\\Anclaje codo C.H.9 p.k. 1+767 - 11,25º\2\40\\\\CODOS VERTICALES\\\\\\Anclaje codo C.V.1 p.k. 0+081 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\194.56\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.2 p.k. 0+163 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\194.56\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.3 p.k. 0+380 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\171\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.4 p.k. 0+585 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\171\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.7 p.k. 0+901 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\128.44\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.8 p.k. 1+030 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\194.56\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.9 p.k. 1+095 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\194.56\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.10 p.k. 1+145 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\171\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.11 p.k. 1+194 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\171\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.12 p.k. 1+406 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\171\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.13 p.k. 1+442 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\171\\\\Armadura vertical (S1) - DADO\1\16.43\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\\Anclaje codo C.V.14 p.k. 1+664 - 11,25º\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\194.56\\\\Armadura vertical (S1) - DADO\1\21.91\\\\Armadura horizontal (S2) - DADO\1\25.28\\\\Armadura de refuerzo (S1*) - DADO\1\11.38\\\1\\\\\\|
+~M|S03.05.02.01\03.05.01.03|3\5\2\1\1\|25.8|\Anclaje de VA 01 en conexión nº 1\\\\\\Dado\1\6.38\\\\Anclaje de VA 02 en conexión nº 1\\\\\\Dado\1\6.38\\\\Anclaje de VA 04 en conexión nº 2\\\\\\Dado\1\6.52\\\\Anclaje de VA 05 en conexión nº 3\\\\\\Dado\1\6.52\\\1\\\\\\|
+~M|S03.05.02.01\03.05.02.01|3\5\2\1\2\|6.42|\Anclaje de VA 01 en conexión nº 1\\\\\\Dado\1\1.7\0.7\1.33\\Anclaje de VA 02 en conexión nº 1\\\\\\Dado\1\1.7\0.7\1.33\\Anclaje de VA 04 en conexión nº 2\\\\\\Dado\1\1.75\0.7\1.33\\Anclaje de VA 05 en conexión nº 3\\\\\\Dado\1\1.75\0.7\1.33\1\\\\\\|
+~M|03.05.02.01\P05HA30|3\5\2\1\2\3\|1|\\1\\\\1\\\\\\|
+~M|S03.05.02.01\03.05.01.02|3\5\2\1\3\|361.42|\Anclaje de VA 01 en conexión nº 1\\\\\\Armadura vertical (S1) - DADO\1\38.17\\\\Armadura horizontal (S2) - DADO\1\37.93\\\\Armadura de refuerzo (S1*) - DADO\1\13.78\\\\Anclaje de VA 02 en conexión nº 1\\\\\\Armadura vertical (S1) - DADO\1\38.17\\\\Armadura horizontal (S2) - DADO\1\37.93\\\\Armadura de refuerzo (S1*) - DADO\1\13.78\\\\Anclaje de VA 04 en conexión nº 2\\\\\\Armadura vertical (S1) - DADO\1\38.17\\\\Armadura horizontal (S2) - DADO\1\38.72\\\\Armadura de refuerzo (S1*) - DADO\1\13.94\\\\Anclaje de VA 05 en conexión nº 3\\\\\\Armadura vertical (S1) - DADO\1\38.17\\\\Armadura horizontal (S2) - DADO\1\38.72\\\\Armadura de refuerzo (S1*) - DADO\1\13.94\\\1\\\\\\|
+~M|S03.05.02.02\03.05.01.03|3\5\2\2\1\|74.14|\Anclaje de Te 600-600-600 mm en conexión nº 1\\\\\\Base\1\16.92\\\\Dado\1\6.38\\\\Anclaje de Te 600-600-600 mm en conexión nº 2\\\\\\Base\1\18\\\\Dado\1\6.52\\\\Anclaje de Te 600-600-600 mm en conexión nº 3\\\\\\Base\1\19.8\\\\Dado\1\6.52\\\1\\\\\\|
+~M|S03.05.02.02\03.05.02.01|3\5\2\2\2\|47.06|\Anclaje de Te 600-600-600 mm en conexión nº 1\\\\\\Base\1\4.9\4.5\0.9\\Dado\1\1.7\0.7\1.33\\Losa de Cimentación\-1\4.1\4.1\0.4\\Anclaje de Te 600-600-600 mm en conexión nº 2\\\\\\Base\1\4.5\4.5\1\\Dado\1\1.75\0.7\1.33\\Losa de Cimentación\-1\4.1\4.1\0.4\\Anclaje de Te 600-600-600 mm en conexión nº 3\\\\\\Base\1\4.5\4.5\1.1\\Dado\1\1.75\0.7\1.33\\Losa de Cimentación\-1\4.1\4.1\0.4\1\\\\\\|
+~M|03.05.02.01\P05HA30|3\5\2\2\2\3\|1|\\1\\\\1\\\\\\|
+~M|S03.05.02.02\03.05.01.02|3\5\2\2\3\|3689.64|\Anclaje de Te 600-600-600 mm en conexión nº 1\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\1160.9\\\\Armadura vertical (S1) - DADO\1\38.17\\\\Armadura horizontal (S2) - DADO\1\37.93\\\\Armadura de refuerzo (S1*) - DADO\1\13.78\\\\Anclaje de Te 600-600-600 mm en conexión nº 2\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\1111.5\\\\Armadura vertical (S1) - DADO\1\38.17\\\\Armadura horizontal (S2) - DADO\1\38.72\\\\Armadura de refuerzo (S1*) - DADO\1\13.94\\\\Anclaje de Te 600-600-600 mm en conexión nº 3\\\\\\Armadura de reparto (#Ø12/10) - BASE\1\1145.7\\\\Armadura vertical (S1) - DADO\1\38.17\\\\Armadura horizontal (S2) - DADO\1\38.72\\\\Armadura de refuerzo (S1*) - DADO\1\13.94\\\1\\\\\\|
+~M|03.06\03.06.01|3\6\1\|1|\Según circunstancias de ejecución\1\\\\1\\\\\\|
+~M|03.06\03.06.02|3\6\2\|2|\CODOS HORIZONTALES\\\\\\C.H. 1 p.k. 0+510\1\\\\\C.H.3 p.k. 0+632 - 45,00º\1\\\\1\\\\\\|
+~M|03.06\03.06.03|3\6\3\|5|\CODOS HORIZONTALES\\\\\\C.H. 2 p.k. 0+520\1\\\\\C.H.4 p.k. 0+660\1\\\\\C.H.6 p.k. 0+970\1\\\\\C.H.7 p.k. 1+280\1\\\\\C.H.8 p.k. 1+348\1\\\\1\\\\\\|
+~M|03.06\03.06.04|3\6\4\|15|\CODOS HORIZONTALES\1\\\\\C.H.5 p.k. 0+845\1\\\\\C.H.9 p.k. 1+767\1\\\\\CODOS VERTICALES\\\\\\C.V.1 p.k. 0+081\1\\\\\C.V.2 p.k. 0+163\1\\\\\C.V.3 p.k. 0+380\1\\\\\C.V.4 p.k. 0+585\1\\\\\C.V.7 p.k. 0+901\1\\\\\C.V.8 p.k. 1+030\1\\\\\C.V.9 p.k. 1+095\1\\\\\C.V.10 p.k. 1+145\1\\\\\C.V.11 p.k. 1+194\1\\\\\C.V.12 p.k. 1+406\1\\\\\C.V.13 p.k. 1+442\1\\\\\C.V.14 p.k. 1+664\1\\\\1\\\\\\|
+~M|03.06\03.06.05|3\6\5\|2|\C.V.5 p.k. 0+759\1\\\\\C.V.6 p.k. 0+794\1\\\\1\\\\\\|
+~M|03.07\03.07.01|3\7\1\|10|\Elementos de Hormigón Armado\1\10\\\1\\\\\\|
+~M|03.07\03.07.02|3\7\2\|20|\Valla Metálica\1\20\\\1\\\\\\|
+~M|03.07\03.07.03|3\7\3\|20|\Según circunstancias de ejecución\20\\\\1\\\\\\|
+~M|03.07\03.07.04|3\7\4\|8|\Según circunstancias de ejecución\8\\\\1\\\\\\|
+~M|04.01\04.01.01|4\1\1\|160|\p.k. 1+200 Conducción; Camino del Término (T.M. Montilla y La Rambla)\1\10\4\0.5\\Según circunstancias de ejecución\1\70\4\0.5\1\\\\\\|
+~M|C05\05.01|5\1\|680|\...Superficie\0.5\1360\\\1\\\\\\|
+~M|C05\05.02|5\2\|1|\Proyecto de Intervención Arqueológica\1\\\\1\\\\\\|
+~M|C05\05.03|5\3\|1|\Memoria Arqueológica\1\\\\1\\\\\\|
+~M|C05\05.04|5\4\|4|\Supervisón arqueológica en obra (media jornada)\0.5\8\\\1\\\\\\|
+~M|C06\G.R.|6\1\|1|\Gestión de residuos\1\\\\1\\\\\\|
+~M|C07\SYS|7\1\|1||

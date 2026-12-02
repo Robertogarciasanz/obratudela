@@ -1,0 +1,1243 @@
+{
+ "expediente": "OBR/2025/0000126340",
+ "organismo": "Dirección General de Infraestructuras y Equipamientos del Gobierno de Canarias",
+ "titulo": "Acondicionamiento de edificio de primaria en el CEO El Cardón",
+ "fecha": "2025-12-30",
+ "importe_anuncio": "161512.6 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=hJ2xGFnxAEE2OXIMrJFN1ITLgsp2mBGHoIpD9kAJCrRGholIVqofON5zP4IIY3WMaFDFioKlTxpRzWc8SCrf3avFd8XDp2XhtXP1H9UTQEJt/o8fNevwsujgRzaBbugn",
+ "provincia": "",
+ "comunidad": "",
+ "archivo_origen": "OBR_2025_0000126340_Adaptacion_Aulas_Primaria_CEO_El_Cardon.bc3",
+ "total_bc3": 132387.38,
+ "suma_partidas": 132387.38,
+ "costes_indirectos_pct": 3.0,
+ "capitulos": [
+  {
+   "codigo": "0",
+   "resumen": "Actuaciones previas",
+   "importe": 1483.24
+  },
+  {
+   "codigo": "D",
+   "resumen": "Demoliciones",
+   "importe": 6313.94
+  },
+  {
+   "codigo": "F",
+   "resumen": "Particiones y albañilería",
+   "importe": 35877.63
+  },
+  {
+   "codigo": "L",
+   "resumen": "Carpintería, cerrajería, vidrios y protecciones solares",
+   "importe": 15563.77
+  },
+  {
+   "codigo": "I",
+   "resumen": "Saneamiento y Fontanería",
+   "importe": 1765.52
+  },
+  {
+   "codigo": "ELEC",
+   "resumen": "Electricidad",
+   "importe": 12283.13
+  },
+  {
+   "codigo": "TEL",
+   "resumen": "Voz y Datos",
+   "importe": 11957.85
+  },
+  {
+   "codigo": "005",
+   "resumen": "Fontanería y Saneamiento",
+   "importe": 800.12
+  },
+  {
+   "codigo": "N",
+   "resumen": "Aislamientos e impermeabilizaciones",
+   "importe": 630.81
+  },
+  {
+   "codigo": "Q",
+   "resumen": "Cubiertas",
+   "importe": 4235.22
+  },
+  {
+   "codigo": "R",
+   "resumen": "Revestimientos y trasdosados",
+   "importe": 34185.52
+  },
+  {
+   "codigo": "S",
+   "resumen": "Señalización y equipamiento",
+   "importe": 4050.1
+  },
+  {
+   "codigo": "G",
+   "resumen": "Gestión de residuos",
+   "importe": 1359.66
+  },
+  {
+   "codigo": "X",
+   "resumen": "Control de calidad y ensayos",
+   "importe": 563.85
+  },
+  {
+   "codigo": "Y",
+   "resumen": "Seguridad y salud",
+   "importe": 1317.02
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "Actuaciones previas",
+   "codigo": "0AD010b",
+   "unidad": "Ud",
+   "resumen": "Desconexión de acometida del sistema de alarma.",
+   "cantidad": 1.0,
+   "precio": 55.31,
+   "importe": 55.31,
+   "descripcion": "Desconexión de la acometida del sistema de alarma del edificio, con corte de actividad y servicio, previa anulación y neutralización por parte de la compañía suministradora, sin afectar a la estabilidad de los elementos constructivos a los que pueda estar unida. Incluso limpieza, acopio, retirada y carga manual de escombros sobre camión o contenedor. Incluye: Desconexión de la acometida. Retirada de escombros. Carga de escombros sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Actuaciones previas",
+   "codigo": "0AG010b",
+   "unidad": "Ud",
+   "resumen": "Desconexión de acometida de gas.",
+   "cantidad": 1.0,
+   "precio": 82.98,
+   "importe": 82.98,
+   "descripcion": "Desconexión de la acometida de la instalación de gas del edificio, con corte del fluido mediante llave de cierre, previa anulación y neutralización por parte de la compañía suministradora, sin afectar a la estabilidad de los elementos constructivos a los que pueda estar unida. Incluso limpieza, acopio, retirada y carga manual de escombros sobre camión o contenedor. Incluye: Desconexión de la acometida. Colocación de tapones. Retirada de escombros. Carga de escombros sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Actuaciones previas",
+   "codigo": "0AF010b",
+   "unidad": "Ud",
+   "resumen": "Desconexión de acometida de la red de agua potable.",
+   "cantidad": 1.0,
+   "precio": 55.31,
+   "importe": 55.31,
+   "descripcion": "Desconexión de la acometida de la red de agua potable del edificio, con corte del fluido mediante llave de cierre, previa anulación y neutralización por parte de la compañía suministradora, sin afectar a la estabilidad de los elementos constructivos a los que pueda estar unida. Incluso limpieza, acopio, retirada y carga manual de escombros sobre camión o contenedor. Incluye: Desconexión de la acometida. Colocación de tapones. Retirada de escombros. Carga de escombros sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Actuaciones previas",
+   "codigo": "0AF020b",
+   "unidad": "Ud",
+   "resumen": "Desconexión de acometida de la red contra incendios.",
+   "cantidad": 1.0,
+   "precio": 55.31,
+   "importe": 55.31,
+   "descripcion": "Desconexión de la acometida de agua para abastecimiento de la red contra incendios del edificio, con corte del fluido mediante llave de cierre, previa anulación y neutralización por parte de la compañía suministradora, sin afectar a la estabilidad de los elementos constructivos a los que pueda estar unida. Incluso limpieza, acopio, retirada y carga manual de escombros sobre camión o contenedor. Incluye: Desconexión de la acometida. Colocación de tapones. Retirada de escombros. Carga de escombros sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Actuaciones previas",
+   "codigo": "0AA020b",
+   "unidad": "Ud",
+   "resumen": "Desconexión de acometida de telecomunicaciones.",
+   "cantidad": 1.0,
+   "precio": 41.49,
+   "importe": 41.49,
+   "descripcion": "Desconexión de la acometida de la instalación de telecomunicaciones del edificio, con corte de actividad y servicio, previa anulación y neutralización por parte de la compañía suministradora, sin afectar a la estabilidad de los elementos constructivos a los que pueda estar unida. Incluso limpieza, acopio, retirada y carga manual de escombros sobre camión o contenedor. Incluye: Desconexión de la acometida. Retirada de escombros. Carga de escombros sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Actuaciones previas",
+   "codigo": "0AS010b",
+   "unidad": "Ud",
+   "resumen": "Desconexión de acometida de saneamiento.",
+   "cantidad": 1.0,
+   "precio": 162.92,
+   "importe": 162.92,
+   "descripcion": "Desconexión de la acometida de la instalación de saneamiento del edificio, identificando su ubicación mediante consulta al Ayuntamiento e investigación in situ, detallando los puntos de acometida y trazado de los colectores, con realización de las catas necesarias y pruebas con aguas coloreadas, sin afectar a la estabilidad de los elementos constructivos a los que pueda estar unida. Incluso taponado del alcantarillado, limpieza, acopio, retirada y carga manual de escombros sobre camión o contenedor. Incluye: Desconexión de la acometida. Colocación de tapones. Retirada de escombros. Carga de escombros sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Actuaciones previas",
+   "codigo": "0DP010b",
+   "unidad": "Ud",
+   "resumen": "Arranque de árbol.",
+   "cantidad": 4.0,
+   "precio": 104.48,
+   "importe": 417.92,
+   "descripcion": "Trabajo necesario para el arranque de árbol de 300 cm de altura y 300 cm de diámetro de copa, mediante la utilización de medios manuales y mecánicos. Incluso tala de ramas y tronco de 20 cm de diámetro (medido a una altura de 1 m sobre el suelo), arrancado de cepa con posterior relleno del hueco de la cepa con tierra, recogida y carga sobre camión o contenedor de la broza generada. Incluye: Protección y señalización de los espacios afectados. Tala de las ramas hasta dejar limpio el tronco. Tala del tronco a ras de cepa. Arranque de la cepa. Recogida de la broza generada. Carga sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Actuaciones previas",
+   "codigo": "0CS010b",
+   "unidad": "m²",
+   "resumen": "Protección de suelos.",
+   "cantidad": 600.0,
+   "precio": 1.02,
+   "importe": 612.0,
+   "descripcion": "Suministro y colocación de lámina de plástico sobre la que se coloca una capa de cartón rizado fijado lateralmente en todo el perímetro, sobre el solado de moqueta, madera, piedra natural u otro material, para protegerlo frente a la suciedad y el polvo generados durante los trabajos de rehabilitación o reforma. Incluso vigilancia y mantenimiento de la protección mientras duren los trabajos, fijación de la protección en todas las juntas con cinta adhesiva, posterior retirada, recogida y carga manual sobre camión o contenedor. Incluye: Colocación de la protección. Retirada de la protección y carga sobre contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demoliciones",
+   "codigo": "DPM010b",
+   "unidad": "m²",
+   "resumen": "Desmontaje de mampara con recuperación de material para su reutilización en obra.",
+   "cantidad": 81.0,
+   "precio": 24.5,
+   "importe": 1984.5,
+   "descripcion": "Desmontaje de mampara separadora acristalada formada por paneles de aluminio, con medios manuales y recuperación del material para su posterior ubicación en otro emplazamiento, sin deteriorar los elementos constructivos a los que se sujeta, y carga manual sobre camión o contenedor. Incluye: Desmontaje del vidrio. Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente desmontada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demoliciones",
+   "codigo": "DPT020",
+   "unidad": "m²",
+   "resumen": "Demolición de partición interior y exterior de fábrica revestida.",
+   "cantidad": 73.26,
+   "precio": 9.14,
+   "importe": 669.6,
+   "descripcion": "Demolición de partición interior y exterior de fábrica revestida (enfoscado, yeso, monocapa, alicatado, etc.), formada por bloque de hormigón de 20 cm de espesor, con medios manuales, sin afectar a la estabilidad de los elementos constructivos contiguos, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye el desmontaje previo de las hojas de la carpintería. Incluye: Demolición de la fábrica y sus revestimientos. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demoliciones",
+   "codigo": "DLP010b",
+   "unidad": "m²",
+   "resumen": "Levantado de puerta de cualquier material.",
+   "cantidad": 37.5,
+   "precio": 17.85,
+   "importe": 669.38,
+   "descripcion": "Levantado de puerta de cualquier material, con medios manuales, sin deteriorar el paramento al que está sujeta, con recuperación del material para su posterior colocación. El precio incluye el levantado de las hojas, de los marcos, de los tapajuntas y de los herrajes. Incluye: Levantado del elemento. Retirada y acopio del material levantado. Limpieza de los restos de obra. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto."
+  },
+  {
+   "capitulo": "Demoliciones",
+   "codigo": "DLA010b",
+   "unidad": "m²",
+   "resumen": "Levantado de armario empotrado.",
+   "cantidad": 8.4,
+   "precio": 10.45,
+   "importe": 87.78,
+   "descripcion": "Levantado de armario empotrado, sin deteriorar el paramento al que está sujeto, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye el levantado de las hojas, de los marcos, de los tapajuntas y de los herrajes. Incluye: Levantado del elemento. Retirada y acopio del material levantado. Limpieza de los restos de obra. Carga manual del material levantado y restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente desmontada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demoliciones",
+   "codigo": "DSC020b",
+   "unidad": "m",
+   "resumen": "Desmontaje de conjunto de mobiliario de cocina.",
+   "cantidad": 8.0,
+   "precio": 63.3,
+   "importe": 506.4,
+   "descripcion": "Desmontaje de conjunto de mobiliario de cocina, con medios manuales, y recuperación del material para su posterior ubicación en otro emplazamiento, sin afectar a la estabilidad de los elementos resistentes a los que puedan estar unidos, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye el desmontaje de los accesorios. Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente desmontada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demoliciones",
+   "codigo": "DEF041b",
+   "unidad": "m³",
+   "resumen": "Apertura de hueco en muro de fábrica.",
+   "cantidad": 14.64,
+   "precio": 69.58,
+   "importe": 1018.65,
+   "descripcion": "Apertura de hueco en muro de fábrica de bloque de hormigón hueco, revestida, con martillo neumático, sin afectar a la estabilidad del muro, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye el corte previo del contorno del hueco y la demolición del revestimiento, pero no incluye el montaje y desmontaje del apeo del hueco ni la colocación de dinteles. Incluye: Replanteo del hueco en el paramento. Corte previo del contorno del hueco. Demolición del muro de fábrica y sus revestimientos. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor. Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente demolido según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demoliciones",
+   "codigo": "DRF020",
+   "unidad": "m²",
+   "resumen": "Eliminación de revestimiento de yeso o mortero.",
+   "cantidad": 73.38,
+   "precio": 7.56,
+   "importe": 554.75,
+   "descripcion": "Eliminación de revestimiento de yeso aplicado sobre paramento vertical de hasta 3 m de altura, con medios manuales, sin deteriorar la superficie soporte, que quedará al descubierto y preparada para su posterior revestimiento, y carga manual sobre camión o contenedor. Incluye: Eliminación del revestimiento. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Demoliciones",
+   "codigo": "DRC005b",
+   "unidad": "m²",
+   "resumen": "Demolición de revestimiento con piezas cerámicas.",
+   "cantidad": 108.56,
+   "precio": 7.58,
+   "importe": 822.88,
+   "descripcion": "Demolición de revestimiento con piezas cerámicas, con martillo eléctrico, y carga manual sobre camión o contenedor. Criterio de valoración económica: El precio incluye el picado del material de agarre adherido al soporte. Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "FFQ020c",
+   "unidad": "m²",
+   "resumen": "Hoja de partición interior, de fábrica de bloque de hormigón para revestir, 20x25x50 cm.",
+   "cantidad": 35.62,
+   "precio": 43.27,
+   "importe": 1541.28,
+   "descripcion": "Hoja de partición interior, de 20 cm de espesor, de fábrica de bloque hueco de hormigón vibrado sencillo, gris, 20x25x50 cm, con juntas horizontales y verticales de 10 mm de espesor, recibida con mortero de cemento confeccionado en obra, con 300 kg/m³ de cemento, color gris, con aditivo hidrófugo, dosificación 1:5, suministrado en sacos. Incluye: Replanteo y trazado en el forjado de los tabiques a realizar. Marcado en los pilares de los niveles de referencia general de planta y de nivel de pavimento. Colocación y aplomado de miras de referencia. Colocación, aplomado y nivelación de cercos y precercos de puertas y armarios. Tendido de hilos entre miras. Preparación del mortero. Colocación de las piezas por hiladas a nivel. Recibido a la obra de cercos y precercos. Encuentros de la fábrica con fachadas, pilares y tabiques. Encuentro de la fábrica con el forjado superior. Limpieza del paramento. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m². En los huecos que no se deduzcan, están incluidos los trabajos de realizar la superficie interior del hueco. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m². En los huecos que no se deduzcan, están incluidos los trabajos de realizar la superficie interior del hueco."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "FFQ020d",
+   "unidad": "m²",
+   "resumen": "Hoja de partición interior, de fábrica de bloque de hormigón para revestir, 12x25x50 cm.",
+   "cantidad": 9.84,
+   "precio": 27.25,
+   "importe": 268.14,
+   "descripcion": "Hoja de partición interior, de 12 cm de espesor, de fábrica de bloque hueco de hormigón vibrado sencillo, gris, 12x25x50 cm, con juntas horizontales y verticales de 10 mm de espesor, junta rehundida, recibida con mortero de cemento confeccionado en obra, con 250 kg/m³ de cemento, color gris, dosificación 1:6, suministrado en sacos. Incluye: Replanteo y trazado en el forjado de los tabiques a realizar. Marcado en los pilares de los niveles de referencia general de planta y de nivel de pavimento. Colocación y aplomado de miras de referencia. Colocación, aplomado y nivelación de cercos y precercos de puertas y armarios. Tendido de hilos entre miras. Preparación del mortero. Colocación de las piezas por hiladas a nivel. Recibido a la obra de cercos y precercos. Encuentros de la fábrica con fachadas, pilares y tabiques. Encuentro de la fábrica con el forjado superior. Limpieza del paramento. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m². En los huecos que no se deduzcan, están incluidos los trabajos de realizar la superficie interior del hueco. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m². En los huecos que no se deduzcan, están incluidos los trabajos de realizar la superficie interior del hueco."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "FCI010b",
+   "unidad": "m",
+   "resumen": "Dintel de hormigón armado.",
+   "cantidad": 18.5,
+   "precio": 27.37,
+   "importe": 506.35,
+   "descripcion": "Dintel de hormigón armado, de directriz recta, de 20x20 cm, realizado con hormigón HAF-25/P-1,5-1,5/F/12-48/XC2 fabricado en central, y acero UNE-EN 10080 B 400 SD, con una cuantía aproximada de 4,3 kg/m; montaje y desmontaje del sistema de encofrado recuperable de madera. Incluso alambre de atar, separadores y líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Criterio de valoración económica: El precio incluye la elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y el montaje en el lugar definitivo de su colocación en obra. Incluye: Replanteo. Montaje del sistema de encofrado. Colocación de las armaduras con separadores homologados. Vertido y compactación del hormigón. Curado del hormigón. Desmontaje del sistema de encofrado. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "RSB015d",
+   "unidad": "m²",
+   "resumen": "Base de hormigón ligero.",
+   "cantidad": 30.4,
+   "precio": 29.21,
+   "importe": 887.98,
+   "descripcion": "Base para pavimento, de 8 cm de espesor, de hormigón ligero, de resistencia a compresión 2,0 MPa y 690 kg/m³ de densidad, confeccionado en obra con arcilla expandida y cemento gris, acabado con capa de regularización de mortero de cemento, industrial, M-5 de 2 cm de espesor, fratasada y limpia. Incluso banda de panel rígido de poliestireno expandido para la preparación de las juntas perimetrales de dilatación. Incluye: Replanteo y marcado de niveles. Preparación de las juntas perimetrales de dilatación. Puesta en obra del hormigón. Formación de juntas de retracción. Vertido, extendido y regleado del mortero de regularización. Curado del mortero. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin deducir la superficie ocupada por los pilares situados dentro de su perímetro."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "RSB015c",
+   "unidad": "m²",
+   "resumen": "Base de hormigón ligero con formación de pendiente",
+   "cantidad": 9.84,
+   "precio": 24.37,
+   "importe": 239.8,
+   "descripcion": "Base para pavimento, de 8 cm de espesor, de hormigón aligerado de cemento y picón fino, con 115 kg de cemento CEM IV/A-P 32,5 N, confeccionado en obra, con refilo de mortero de cemento M-5 de 2 cm de espesor, acabado fratasado; y posterior aplicación de agente filmógeno, (0,15 l/m²). Incluso banda de panel rígido de poliestireno expandido para la preparación de las juntas perimetrales de dilatación. Incluye: Replanteo y marcado de niveles. Preparación de las juntas perimetrales de dilatación. Puesta en obra del hormigón. Formación de juntas de retracción. Vertido, extendido y regleado del mortero de refilo. Aplicación del agente filmógeno. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin deducir la superficie ocupada por los pilares situados dentro de su perímetro."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "RPE012",
+   "unidad": "m²",
+   "resumen": "Enfoscado de cemento para base de alicatado.",
+   "cantidad": 184.4,
+   "precio": 30.44,
+   "importe": 5613.14,
+   "descripcion": "Formación de revestimiento continuo de mortero de cemento, tipo GP CSII W0, maestreado, de 15 mm de espesor, aplicado sobre un paramento vertical interior, acabado superficial rayado, para servir de base a un posterior alicatado. Incluso preparación de la superficie soporte, colocación de malla de fibra de vidrio antiálcalis para refuerzo de encuentros entre materiales diferentes y en los frentes de forjado, en un 20% de la superficie del paramento, formación de juntas, rincones, maestras con separación entre ellas no superior a un metro, aristas, mochetas, jambas, dinteles, remates en los encuentros con paramentos, revestimientos u otros elementos recibidos en su superficie. Incluye: Colocación de la malla entre distintos materiales. Despiece de paños de trabajo. Colocación de reglones y tendido de lienzas. Colocación de tientos. Realización de maestras. Aplicación del mortero. Realización de juntas y encuentros. Acabado superficial. Curado del mortero. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin deducir huecos menores de 4 m² y deduciendo, en los huecos de superficie mayor de 4 m², el exceso sobre 4 m². Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo, en los huecos de superficie mayor de 4 m², el exceso sobre 4 m²."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "RBA040b",
+   "unidad": "m²",
+   "resumen": "Capa de mortero de cal sobre paramento interior.",
+   "cantidad": 182.33,
+   "precio": 30.79,
+   "importe": 5613.94,
+   "descripcion": "Capa de mortero de cal hidráulica natural transpirable, color avellana claro, de 15 mm de espesor, maestreado, con acabado fratasado, aplicado mecánicamente, sobre paramento interior de fábrica de bloque de hormigón celular, vertical, de más de 3 m de altura. Incluso junquillos de PVC, para formación de juntas y malla de fibra de vidrio antiálcalis en los cambios de material, para evitar fisuras. Criterio de valoración económica: El precio incluye la protección de los elementos del entorno que puedan verse afectados durante los trabajos y la resolución de puntos singulares. Incluye: Preparación de la superficie soporte. Despiece de paños de trabajo. Colocación de reglones y lienzas. Colocación de tientos. Formación de maestras. Preparación del mortero. Colocación de la malla entre distintos materiales. Aplicación del mortero. Realización de juntas y puntos singulares. Ejecución del acabado. Curado del mortero. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, deduciendo el 50% de los huecos entre 2 y 4 m² y el 100% de los huecos mayores de 4 m², añadiendo a cambio, en estos últimos, la superficie de la parte interior del hueco, correspondiente al desarrollo de jambas y dinteles. En los huecos que no se deduzcan, o que se deduzcan parcialmente, están incluidos los trabajos de realizar la superficie interior del hueco. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo el 50% de los huecos entre 2 y 4 m² y el 100% de los huecos mayores de 4 m², añadiendo a cambio, en estos últimos, la superficie de la parte interior del hueco, correspondiente al desarrollo de jambas y dinteles. En los huecos que no se deduzcan, o que se deduzcan parcialmente, están incluidos los trabajos de realizar la superficie interior del hueco."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "FBY015",
+   "unidad": "m²",
+   "resumen": "Tabique de placas de yeso laminado. Sistema \"KNAUF\".",
+   "cantidad": 142.62,
+   "precio": 110.83,
+   "importe": 15806.57,
+   "descripcion": "Tabique técnico W116.es \"KNAUF\" (15+15+70 + 70+15+15)/400 (70 + 70) LM - (4 cortafuego (DF)), de 200 mm de espesor total, con nivel de calidad del acabado Q3, formado por una estructura doble arriostrada de perfiles de chapa de acero galvanizado de 70 + 70 mm de anchura, a base de montantes (elementos verticales) separados 400 mm entre sí, con disposición normal \"N\" y canales (elementos horizontales), a la que se atornillan cuatro placas en total (dos placas tipo cortafuego (DF) en cada cara, de 15 mm de espesor cada placa); aislamiento acústico mediante panel semirrígido de lana mineral, espesor 65 mm, según UNE-EN 13162, en el alma. Incluso banda acústica de dilatación autoadhesiva \"KNAUF\"; tornillería para la fijación de las placas; cinta de papel con refuerzo metálico \"KNAUF\" y pasta de juntas Jointfiller 24H \"KNAUF\", pasta de juntas Jointfiller 24H \"KNAUF\", pasta de juntas Jointfiller 24H \"KNAUF\", cinta microperforada de papel \"KNAUF\". Criterio de valoración económica: El precio incluye la resolución de encuentros y puntos singulares. Incluye: Replanteo y trazado en el forjado inferior y en el superior de los tabiques a realizar. Colocación de banda de estanqueidad y canales inferiores, sobre solado terminado o base de asiento. Colocación de banda de estanqueidad y canales superiores, bajo forjados. Colocación y fijación de los montantes sobre los elementos horizontales. Corte de las placas. Fijación de las placas para el cierre de una de las caras del tabique. Colocación de los paneles de lana mineral entre los montantes. Fijación de las placas para el cierre de la segunda cara del tabique. Replanteo de las cajas para alojamiento de mecanismos eléctricos y de paso de instalaciones, y posterior perforación de las placas. Tratamiento de juntas. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros, siguiendo los criterios de medición expuestos en la norma UNE 92305. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin duplicar esquinas ni encuentros, siguiendo los criterios de medición expuestos en la norma UNE 92305."
+  },
+  {
+   "capitulo": "Particiones y albañilería",
+   "codigo": "HYA010d",
+   "unidad": "m²",
+   "resumen": "Ayudas de albañilería para ejecución de instalaciones eléctricas, telecomunicaciones, fontanería, saneamiento, C.I., alarma, etc. existentes",
+   "cantidad": 485.65,
+   "precio": 11.12,
+   "importe": 5400.43,
+   "descripcion": "Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación eléctrica, telecomunicaciones, fontanería, saneamiento, C.I., alarma, etc. existentes formada por: puesta a tierra, red de equipotencialidad, caja general de protección, línea general de alimentación, centralización de contadores, derivaciones individuales y red de distribución interior, acometida, tubo de alimentación, batería de contadores, grupo de presión, depósito, montantes, instalación interior, cualquier otro elemento componente de la instalación, accesorios y piezas especiales, sistema de evacuación (bajantes interiores y exteriores de aguas pluviales y residuales, canalones, botes sifónicos, colectores suspendidos, sistemas de elevación, derivaciones individuales y cualquier otro elemento componente de la instalación), con un grado de complejidad medio, en edificio de otros usos, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos. Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones. Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Carpintería, cerrajería, vidrios y protecciones solares",
+   "codigo": "LTM010",
+   "unidad": "Ud",
+   "resumen": "Puerta interior técnica de doble hoja abatible 1.20x2.03m,hoja principal de 0.90m, de madera, en edificio de uso público.",
+   "cantidad": 3.0,
+   "precio": 1002.16,
+   "importe": 3006.48,
+   "descripcion": "Puerta interior técnica de doble hoja abatible 1.20x2.03m,hoja principal de 0.90m, de madera, en edificio de uso público. hojas lisas, de 203x120x3,5 cm, compuesto por alma de tablero aglomerado de partículas, acabado lacado en color a elegir en sus caras y cantos, bastidor de tablero de fibras tipo MDF (tablero de MDF) y cerco de madera de pino; sobre precerco de pino país de 90x35 mm. Incluso pernios, manilla y cerradura de acero inoxidable, accesorios, herrajes de colgar y espuma de poliuretano para relleno de la holgura entre precerco y block de puerta. Criterio de valoración económica: El precio incluye la colocación en obra del precerco, fijado con tornillos. Incluye: Limpieza del precerco ya instalado. Alojamiento y calzado del block de puerta en el precerco. Fijación del block de puerta al precerco. Relleno de la holgura entre precerco y block de puerta con espuma de poliuretano. Colocación de herrajes de cierre y accesorios. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Carpintería, cerrajería, vidrios y protecciones solares",
+   "codigo": "LCL060",
+   "unidad": "Ud",
+   "resumen": "Ventana de aluminio, una hoja oscilobatiente de aluminio anodizado de 1200x1250 mm, con vidrio 3+3/8/3+3",
+   "cantidad": 9.0,
+   "precio": 608.39,
+   "importe": 5475.51,
+   "descripcion": "Ventana de aluminio, gama media, una hoja oscilobatiente, con apertura hacia el interior, dimensiones 1200x1250 mm, acabado anodizado, con el sello EWAA-EURAS, que garantiza el espesor y la calidad del proceso de anodizado, compuesta de hoja de 53 mm y marco de 45 mm, junquillos, galce, juntas de estanqueidad de EPDM, manilla y herrajes, según UNE-EN 14351-1; transmitancia térmica del marco: Uh,m = desde 5,7 W/(m²K); espesor máximo del acristalamiento: 30 mm, con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase 9A, según UNE-EN 12208, y clasificación a la resistencia a la carga del viento clase C5, según UNE-EN 12210, con premarco y sin persiana. Incluso sellador adhesivo y silicona neutra para sellado perimetral de las juntas exterior e interior, entre la carpintería y la obra. Doble acristalamiento stadip laminar), 3+3/8/3+3, conjunto formado por vidrio interior laminar incoloro de 3+3 mm de espesor compuesto por dos lunas de vidrio de 3 mm, cámara de aire deshidratada con perfil separador de aluminio y doble sellado perimetral, de 8 mm, y vidrio interior laminar incoloro de 3+3 mm de espesor compuesto por dos lunas de vidrio de 3 mm, unidas mediante una lámina incolora de butiral de polivinilo, 20 mm de espesor total. Criterio de valoración económica: El precio no incluye el recibido en obra del premarco. Incluye: Colocación de la carpintería sobre el premarco. Ajuste final de la hoja. Sellado perimetral de la junta entre la carpintería exterior y el paramento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Carpintería, cerrajería, vidrios y protecciones solares",
+   "codigo": "FOL010b",
+   "unidad": "Ud",
+   "resumen": "Mampara de aluminio, montaje del material recuperado en su nueva ubicación.",
+   "cantidad": 2.0,
+   "precio": 482.49,
+   "importe": 964.98,
+   "descripcion": "Mampara de aluminio, montaje del material recuperado en su nueva ubicación. Incluso herrajes, remates, sellado de juntas, soportes, encuentros con otros tipos de paramentos, colocación de canalizaciones para instalaciones y cajeados para mecanismos eléctricos. Totalmente terminada. Incluye: Replanteo y marcado de los puntos de fijación. Aplomado, nivelación y fijación de los perfiles que forman el entramado. Colocación y fijación del empanelado. Colocación de la canalización para instalaciones. Tratamiento de juntas. Remate del perímetro del elemento, por las dos caras. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Carpintería, cerrajería, vidrios y protecciones solares",
+   "codigo": "LPM021b",
+   "unidad": "Ud",
+   "resumen": "Puerta interior corredera, de madera, hueco de paso libre mínimo de 0,90m.",
+   "cantidad": 1.0,
+   "precio": 670.99,
+   "importe": 670.99,
+   "descripcion": "Puerta interior corredera para tabique de 25cm con hueco de paso libre mínimo de 0,90m., ciega, de una hoja de 203x92,5x3,5 cm, de tablero aglomerado, chapado con cerezo, barnizada en taller; precerco de pino país ,galces macizos, de cerezo, tapajuntas macizos, de cerezo en ambas caras. Incluso, herrajes de colgar, de cierre y tirador con manecilla para cierre de acero inoxidable, serie de diseño. Incluye: Presentación de la puerta. Colocación de los herrajes de colgar y guías. Colocación de la hoja. Colocación de los herrajes de cierre. Colocación de accesorios. Ajuste final. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Carpintería, cerrajería, vidrios y protecciones solares",
+   "codigo": "LCY015b",
+   "unidad": "Ud",
+   "resumen": "Puerta de aluminio panelada, anodizado 1000x2500.",
+   "cantidad": 2.0,
+   "precio": 695.09,
+   "importe": 1390.18,
+   "descripcion": "Puerta de aluminio, panelada \"CORTIZO\", con rotura de puente térmico, una hoja practicable, con apertura hacia el interior, dimensiones 1000x2500 mm, acabado anodizado,puerta panaleada con el sello EWAA-EURAS, que garantiza el espesor y la calidad del proceso de anodizado, compuesta de hoja de 68 mm y marco de 60 mm, junquillos, galce, juntas de estanqueidad de EPDM, manilla, herrajes y cerradura con llave, según UNE-EN 14351-1; transmitancia térmica del marco: Uh,m = desde 2,8 W/(m²K); espesor máximo del acristalamiento: 46 mm, con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208, y clasificación a la resistencia a la carga del viento clase C5, según UNE-EN 12210, con cerradura de seguridad, con premarco. Incluso sellador adhesivo y silicona neutra para sellado perimetral de las juntas exterior e interior, entre la carpintería y la obra. TSAC. Criterio de valoración económica: El precio no incluye el recibido en obra del premarco. Incluye: Colocación de la carpintería sobre el premarco. Ajuste final de las hojas. Sellado perimetral de la junta entre la carpintería exterior y el paramento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Carpintería, cerrajería, vidrios y protecciones solares",
+   "codigo": "LSZ031b",
+   "unidad": "m²",
+   "resumen": "Celosía de lamas de aluminio, sistema \"CORTIZO\" con estructura de aluminio de soporte.",
+   "cantidad": 7.55,
+   "precio": 537.17,
+   "importe": 4055.63,
+   "descripcion": "Celosía fija con lamas orientables de aluminio, de 190 mm de anchura, acabado anodizado \"CORTIZO\", colocadas sobre subestructura compuesta por perfiles montantes de aluminio, ejes de pivotación, elementos para fijación de las lamas realizados con chapa de aluminio de entre 3 y 6 mm de espesor y marco. Incluso estructura para fijación mediante atornillado con tacos de nylon y tornillos de acero inox. Incluye: Replanteo. Presentación y nivelación. Resolución de las uniones de la subestructura. Montaje de elementos complementarios. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, deduciendo los huecos de superficie mayor de 3 m². Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo los huecos de superficie mayor de 3 m²."
+  },
+  {
+   "capitulo": "Saneamiento y Fontanería",
+   "codigo": "IFI006",
+   "unidad": "m",
+   "resumen": "Tubería para instalación interior, empotrada en la pared. 25mm",
+   "cantidad": 20.0,
+   "precio": 7.14,
+   "importe": 142.8,
+   "descripcion": "Tubería para instalación interior, empotrada en la pared, formada por tubo de polipropileno copolímero random (PP-R), serie 5, de 25 mm de diámetro exterior y 2,3 mm de espesor. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales. Criterio de valoración económica: El precio no incluye las ayudas de albañilería para instalaciones. Incluye: Replanteo. Colocación y fijación de tubo y accesorios. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Saneamiento y Fontanería",
+   "codigo": "IFI006b",
+   "unidad": "m",
+   "resumen": "Tubería para instalación interior, empotrada en la pared. 20mm",
+   "cantidad": 25.0,
+   "precio": 5.84,
+   "importe": 146.0,
+   "descripcion": "Tubería para instalación interior, empotrada en la pared, formada por tubo de polipropileno copolímero random resistente a la temperatura (PP-RCT), de color verde, SDR7,4, serie 3,2, de 20 mm de diámetro exterior y 2,8 mm de espesor. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales. Criterio de valoración económica: El precio no incluye las ayudas de albañilería para instalaciones. Incluye: Replanteo. Colocación y fijación de tubo y accesorios. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Saneamiento y Fontanería",
+   "codigo": "IFW010",
+   "unidad": "Ud",
+   "resumen": "Válvula de corte. 25mm",
+   "cantidad": 1.0,
+   "precio": 42.96,
+   "importe": 42.96,
+   "descripcion": "Válvula de asiento de polipropileno copolímero random (PP-R), de 25 mm de diámetro. Incluye: Replanteo. Colocación, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Saneamiento y Fontanería",
+   "codigo": "IFI008",
+   "unidad": "Ud",
+   "resumen": "Llave de paso. 20mm",
+   "cantidad": 2.0,
+   "precio": 40.17,
+   "importe": 80.34,
+   "descripcion": "Válvula de asiento de polipropileno copolímero random (PP-R), de 20 mm de diámetro. Incluye: Replanteo. Conexión de la válvula a los tubos. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Saneamiento y Fontanería",
+   "codigo": "IFI012",
+   "unidad": "Ud",
+   "resumen": "Instalación interior para cocina.",
+   "cantidad": 1.0,
+   "precio": 309.14,
+   "importe": 309.14,
+   "descripcion": "Instalación interior de fontanería para cocina con dotación para: fregadero, toma y llave de paso para lavavajillas, realizada con tubo de polipropileno copolímero random resistente a la temperatura (PP-RCT), de color verde, serie 3,2, para la red de agua fría y caliente que conecta la derivación particular o una de sus ramificaciones con cada uno de los aparatos sanitarios, con los diámetros necesarios para cada punto de servicio. Incluso llaves de paso de cuarto húmedo para el corte del suministro de agua, de polipropileno copolímero random (PP-R), material auxiliar para montaje y sujeción a la obra, derivación particular, accesorios de derivaciones. Criterio de valoración económica: El precio no incluye las ayudas de albañilería para instalaciones. Incluye: Replanteo. Colocación y fijación de tuberías y llaves. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Saneamiento y Fontanería",
+   "codigo": "IFI011b",
+   "unidad": "Ud",
+   "resumen": "Instalación interior para cuarto de baño.",
+   "cantidad": 1.0,
+   "precio": 435.5,
+   "importe": 435.5,
+   "descripcion": "Instalación interior de fontanería para cuarto de baño con dotación para: inodoro, lavabo sencillo, ducha, realizada con tubo de polipropileno copolímero random resistente a la temperatura (PP-RCT), de color verde, serie 3,2, para la red de agua fría y caliente que conecta la derivación particular o una de sus ramificaciones con cada uno de los aparatos sanitarios, con los diámetros necesarios para cada punto de servicio. Incluso llaves de paso de cuarto húmedo para el corte del suministro de agua, de polipropileno copolímero random (PP-R), material auxiliar para montaje y sujeción a la obra, derivación particular, accesorios de derivaciones. Criterio de valoración económica: El precio no incluye las ayudas de albañilería para instalaciones. Incluye: Replanteo. Colocación y fijación de tuberías y llaves. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Saneamiento y Fontanería",
+   "codigo": "ISD021",
+   "unidad": "Ud",
+   "resumen": "Red interior de evacuación para cuarto de baño.",
+   "cantidad": 1.0,
+   "precio": 402.67,
+   "importe": 402.67,
+   "descripcion": "Red interior de evacuación, para cuarto de baño con dotación para: inodoro, lavabo sencillo, ducha, realizada con tubo de PVC, serie B para la red de desagües que conectan la evacuación de los aparatos con el bote sifónico y con la bajante, con los diámetros necesarios para cada punto de servicio, y bote sifónico de PVC, de 110 mm de diámetro, con tapa ciega de acero inoxidable. Incluso líquido limpiador, adhesivo para tubos y accesorios de PVC, material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales. Incluye: Replanteo. Presentación en seco de los tubos. Fijación del material auxiliar para montaje y sujeción a la obra. Colocación del bote sifónico. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Saneamiento y Fontanería",
+   "codigo": "ISD022",
+   "unidad": "Ud",
+   "resumen": "Red interior de evacuación para cocina.",
+   "cantidad": 1.0,
+   "precio": 206.11,
+   "importe": 206.11,
+   "descripcion": "Red interior de evacuación, para cocina con dotación para: fregadero, toma de desagüe para lavavajillas, realizada con tubo de PVC, serie B para la red de desagües que conectan la evacuación de los aparatos con la bajante, con los diámetros necesarios para cada punto de servicio. Incluso líquido limpiador, adhesivo para tubos y accesorios de PVC, material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales. Incluye: Replanteo del recorrido de la tubería y de la situación de los elementos de sujeción. Presentación en seco de los tubos. Fijación del material auxiliar para montaje y sujeción a la obra. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "DII010",
+   "unidad": "Ud",
+   "resumen": "Desmontaje, desvio y montaje de lumiarias existentes en las Aulas 2 y 3 mediante escaleras",
+   "cantidad": 4.0,
+   "precio": 31.01,
+   "importe": 124.04,
+   "descripcion": "Desmontaje de luminaria interior situada a más de 3 m de altura, instalada en superficie con medios manuales y recuperación, acopio y montaje del material en muevo o mismo emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, sin deteriorar los elementos constructivos a los que pueda estar sujeta, y carga manual sobre camión o contenedor. Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Reposición y conexionado del elemento. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas y repuestas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "DII010b",
+   "unidad": "Ud",
+   "resumen": "Desmontaje, desvio y montaje de lumiarias existentes en las Aulas 4 y 5 mediante andamios incluido desmontaje de focos y equipo de reproduccion en techo",
+   "cantidad": 4.0,
+   "precio": 38.82,
+   "importe": 155.28,
+   "descripcion": "Desmontaje de luminaria interior situada a más de 3 m de altura, suspendida con medios manuales y recuperación, acopio y montaje del material en muevo o mismo emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, sin deteriorar los elementos constructivos a los que pueda estar sujeta, y carga manual sobre camión o contenedor. Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Reposición y conexionado del elemento. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas y repuestas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "DIE100",
+   "unidad": "Ud",
+   "resumen": "Desmontaje, desvío y montaje de elementos eléctricos de cocina-aula 1 con medios manuales (luminaria, mecanismos, canalizaciones y cableado) en el mismo u otro emplazamiento",
+   "cantidad": 1.0,
+   "precio": 187.69,
+   "importe": 187.69,
+   "descripcion": "Desmontaje, desvío y montaje de elementos eléctricos de cocina-aula 1 con medios manuales (luminaria, mecanismos, canalizaciones y cableado) en el mismo u otro emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, y carga manual sobre camión o contenedor de material sobrante. Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Reposición y conexionado del elemento. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas y repuestas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "DIE104",
+   "unidad": "Ud",
+   "resumen": "Desmontaaje desvio y montaje de cuadro electrico existente en Aula 8 desvio de instalaciones a nueva ubicacion con canalizacion rigida con fijaciones y cajas de registro",
+   "cantidad": 1.0,
+   "precio": 31.01,
+   "importe": 31.01,
+   "descripcion": "Desmontaaje desvio y montaje de cuadro electrico existente en Aula 8 desvío de instalaciones a nueva ubicación con canalización riígida con fijaciones y cajas de registro, con medios manuales y recuperación del material para su posterior ubicación en otro emplazamiento, y carga manual sobre camión o contenedor. Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "III070",
+   "unidad": "Ud",
+   "resumen": "Suministro y colocacion de pantalla Adosada PTI - 209 QLE CDP rectangular",
+   "cantidad": 6.0,
+   "precio": 964.27,
+   "importe": 5785.62,
+   "descripcion": "LUMINARIA LED PARA ADOSAR O SUSPENDER CON ÓPTICA MICROPRISMÁTICA Cuerpo de la luminaria fabricado con chapa de acero de primera calidad, desengrasado, fosfatado y termoesmaltado. Componente óptico compuesto por un difusor de PMMA microprismático, Conical De-Glaring Prism , de alta transmitancia ( > 95%) y UGR controlado (UGR < 19). Fuente de luz. Módulos LED en 4.000ºK. Índice de reproducción cromática CRI>80. Small colour tolerance Mac Adam 3. Fuente de alimentación: TRIDONIC, INVENTRONIC o similar que garantiza el flujo luminoso y la temperatura de color. On/off, control Dali. Vida útil: L70/B50 72.000 horas. Altura máxima de instalación 4 m, con cable tripolar, con conductor flexible de cobre clase 5 de 1 mm² de sección, con aislamiento libre de halógenos, UNE 21123-2 hasta caja registro incluso tubo rígido totalmente instalada y en funcionemiento. Incluye: Replanteo. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "III111",
+   "unidad": "Ud",
+   "resumen": "Suministro y colocacion de luminaria PTI-292 600 4 CLE SHALLOW 522 200 CDP",
+   "cantidad": 2.0,
+   "precio": 389.87,
+   "importe": 779.74,
+   "descripcion": "Luminaria PTI-292 600 4 CLE SHALLOW 522 200 CDP de la serie PTI-292 CLE SHALLOW , flujos luminosos de 3.200lm con potencias nominales de 27W. Acabados blanco, cuenta con difusor PMMA de última generación para lograr un UGR<19, optimizando la calidad de la luz y minimizando el deslumbramiento. Instalación en superficie a una altura inferior de 4m. con cable tripolar, con conductor flexible de cobre clase 5 de 1 mm² de sección, con aislamiento libre de halógenos, UNE 21123-2 hasta caja registro incluso tubo rígido totalmente instalada y en funcionemiento. Incluye: Replanteo. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "III153",
+   "unidad": "Ud",
+   "resumen": "Suministro y colocacion de luminaria suspendida PTI - 2284507 LLE EP DALI REGULADA",
+   "cantidad": 4.0,
+   "precio": 554.96,
+   "importe": 2219.84,
+   "descripcion": "Luminaria 2284 LLE CDP es una solución iluminación LED, aluminio blanco, de 4.000K y un CRI >80 para una iluminación de alta calidad. Instalación en superficie a una altura inferior de 7m. con cable tripolar, con conductor flexible de cobre clase 5 de 1 mm² de sección, con aislamiento libre de halógenos, UNE 21123-2 hasta caja registro incluso tubo rígido totalmente instalada y en funcionemiento. Incluye: Replanteo. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IOA021",
+   "unidad": "Ud",
+   "resumen": "Punto de luz de emerencia en techo realizado con tubo rigido de 25 mm con fijaciones y cajas de registro con linea de 1,5 mm ES07Z1.",
+   "cantidad": 6.0,
+   "precio": 75.3,
+   "importe": 451.8,
+   "descripcion": "Punto de luz de emerencia en techo realizado con tubo rigido de 25 mm con fijaciones y cajas de registro con linea de 1,5 mm ES07Z1. Flujo luminoso 100 lúmenes, carcasa de 210x110x41 mm, aislamiento clase II, grados de protección IP42 e IK07, con baterías de Ni-Cd, autonomía de 1 h, alimentación a 220/240 V y 50-60 Hz y piloto luminoso indicador de carga color verde, en zonas comunes. Instalación en superficie. Incluso accesorios y elementos de fijación. Incluye: Replanteo. Fijación y nivelación. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IFI010a",
+   "unidad": "Ud",
+   "resumen": "Dispositivo de aviso de emergencia según CTE con señal acústica y luminosa en exterior baño PMR",
+   "cantidad": 1.0,
+   "precio": 412.0,
+   "importe": 412.0,
+   "descripcion": "Dispositivo de aviso de emergencia según CTE con señal acústica y luminosa en exterior baño PMR"
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IOA021b",
+   "unidad": "Ud",
+   "resumen": "Desmontaje, desvio y montaje en nueva ubicación de luminaria de emergencia existente. Incluso accesorios y elementos de fijación en techo, realizado con tubo rigido de 25 mm con fijaciones y cajas de registro con linea de 1,5 mm.",
+   "cantidad": 7.0,
+   "precio": 44.29,
+   "importe": 310.03,
+   "descripcion": "Desmontaje, desvio y montaje en nueva ubicación de luminaria de emergencia existente. Incluso accesorios y elementos de fijación en techo, realizado con tubo rigido de 25 mm con fijaciones y cajas de registro con linea de 1,5 mm. Incluye: Replanteo. Fijación y nivelación. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEI050",
+   "unidad": "Ud",
+   "resumen": "Red de distribución interior en Aula enclave y baño anexo.",
+   "cantidad": 1.0,
+   "precio": 574.76,
+   "importe": 574.76,
+   "descripcion": "Red eléctrica Red de distribución interior en Aula enclave y baño anexo. Para 40 m² de superficie construida y mecanismos gama media (tecla o tapa: blanco; marco: blanco; embellecedor: blanco). Incluso tubo rígido para canalización vistas, tendido de cables en su interior, cajas de derivación con tapas y regletas de conexión, cajas de superficie con tornillos de fijación, mecanismos eléctricos y cuantos accesorios sean necesarios para su correcta instalación. Totalmente montada, conexionada y probada. Incluye: Replanteo y trazado de conductos. Colocación y fijación de los tubos. Tendido y conexionado de cables. Colocación de mecanismos. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "III131",
+   "unidad": "Ud",
+   "resumen": "Punto de luz sencillo cuádruple Gewiss System-Virna",
+   "cantidad": 3.0,
+   "precio": 235.25,
+   "importe": 705.75,
+   "descripcion": "Punto de luz sencillo cuádruple (4 puntos accionados con un mismo interruptor), en alumbrado interior, con caja, mecanismo Gewiss serie System y placa Gewiss System-Virna o equivalente, con p.p. de tubo flexible corrugado (s/norma UNE-EN 61386-22) D 20 mm, cableado con cable cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 1,5 mm², caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas. Instalado s/RBT-02. Criterio de valoración económica: El precio incluye las ayudas de albañilería para instalaciones. Incluye: Replanteo. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEM066",
+   "unidad": "Ud",
+   "resumen": "Toma de corriente schuko c/seg 16 A Gewiss System-Virna",
+   "cantidad": 3.0,
+   "precio": 56.19,
+   "importe": 168.57,
+   "descripcion": "Toma de corriente empotrada schuko de 16 A toma de tierra lateral y dispositivo de seguridad, instalada con cable de cobre H07Z1-K (AS), 750 V, norma UNE 211002, norma UNE 211002, CPR Cca-s1b,d1,a1 de 2,5 mm² de sección nominal, empotrado y aislado bajo tubo flexible corrugado (s/norma UNE-EN 61386-22) D 20 mm, incluso caja, mecanismo Gewiss serie System y placa Gewiss System-Virna o equivalente, caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas, s/RBT-02. Incluye: Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEP030",
+   "unidad": "m",
+   "resumen": "Toma de tierra en bañeras, 2,5 mm²",
+   "cantidad": 25.0,
+   "precio": 6.09,
+   "importe": 152.25,
+   "descripcion": "Toma de tierra en bañeras, realizada con conductor aislado CPR Cca-s1b,d1,a1 de 2,5 mm². Instalada s/RBT-02. Incluye: Replanteo. Conexionado del electrodo y la línea de enlace. Montaje del punto de puesta a tierra. Trazado de la línea principal de tierra. Sujeción. Trazado de derivaciones de tierra. Conexionado de las derivaciones. Conexión a masa de la red. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEP025",
+   "unidad": "m",
+   "resumen": "Conducción de puesta a tierra enterrada 35 mm²",
+   "cantidad": 10.0,
+   "precio": 5.68,
+   "importe": 56.8,
+   "descripcion": "Conducción de puesta a tierra enterrada a una profundidad no menor de 0,5 m, instalada con conductor de cobre desnudo de 35 mm² de sección nominal, electrodos, incluso excavación, relleno y p.p. de soldadura aluminotérmica. Instalada s/RBT-02."
+  },
+  {
+   "capitulo": "Electricidad",
+   "codigo": "IEP021",
+   "unidad": "Ud",
+   "resumen": "Arqueta de puesta o conexión a tierra 245x245 mm con pica.",
+   "cantidad": 1.0,
+   "precio": 167.95,
+   "importe": 167.95,
+   "descripcion": "Arqueta de puesta o conexión a tierra 245x245 mm con pica de acero cobreado de 2 m de longitud, hincada en el terreno, conectada a puente para comprobación, dentro de una arqueta de registro de polipropileno de 30x30 cm. Incluso grapa abarcón para la conexión del electrodo con la línea de enlace y aditivos para disminuir la resistividad del terreno. Incluye: Replanteo. Excavación con medios manuales. Eliminación de las tierras sueltas del fondo de la excavación. Hincado de la pica. Colocación de la arqueta de registro. Conexión del electrodo con la línea de enlace. Relleno del trasdós. Conexión a la red de tierra. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "DIA080",
+   "unidad": "Ud",
+   "resumen": "Instalación en el armario Rack",
+   "cantidad": 1.0,
+   "precio": 301.91,
+   "importe": 301.91,
+   "descripcion": "Instalación sobre rack de 19\" de panel de voz y datos de categoría 6 y tipo UTP, con la conexión de cables e incluso fijación en el armario rack, peinado y conexionado de cables según la norma ISO/IEC 11801, totalmente instalado, comprobado y en correcto estado de funcionamiento, según la especicación de clase E de las normas ISO/IEC 11801 y la categoría de la norma EIA/TIA 568B. Criterio de valoración económica: El precio incluye el montaje y puesta en marcha."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IAF075",
+   "unidad": "Ud",
+   "resumen": "Punto de Acceso Wifi",
+   "cantidad": 3.0,
+   "precio": 518.24,
+   "importe": 1554.72,
+   "descripcion": "Instalación de roseta simple UTP para voz y datos de categoría 6 para caja universal, cada roseta cumplirá las especicaciones de la categoría 6 descritas en la norma ISO/IEC 11801 y estará cableada a ocho hilos siguiendo las especicaciones que se detallan en ella con un cable que cumpla también dicha norma, además cumplirá todo lo exigido en la misma norma para canal de clase E y en la norma EIA/TIA 568B para categoría 6 e incluso certicación según dichas normas con el equipo adecuado que garantice el cumplimiento de los parámetros requeridos, totalmente instalada, comprobada y en correcto estado de funcionamiento. También incluye el suministro e instalación de una AP con las siguientes características: • Certificado wifi 802.11ac wave 2/ax. • Debe incluir los siguientes protocolos y características: ? 802.3at Power Over Ethernet (PoE+) ? 802.1X (Radius) ? 802.1Q (VLAN y GVRP) • Gestionable vía SNMP, telnet, ssh y web. • Compatibilidad con el sistema WPA2 Personal/WPA2 Enterprise y el cifrado AES. • 2 puertos gigabit Ethernet. • Incluirá latiguillo de conexión a la toma de red. Modelo de referencia: Air Engine 5760-51."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IAF085c",
+   "unidad": "Ud",
+   "resumen": "Switch PoE",
+   "cantidad": 1.0,
+   "precio": 3160.59,
+   "importe": 3160.59,
+   "descripcion": "Intalación y suministro de switch para el cableado RJ45, incluso fijación, conexionado y pruebas, totalmente instalado, comprobado y en correcto estado de funcionamiento según la norma ISO/IEC 11801. Características del Switch: • Compatibilidad con la plataforma eSight de Huawei. • Soporte del estándar 802.3at (PoE+) en todos sus puertos. • 24/48 puertos de 1 Gbps. • 2 Puertos SFP • Fuente de alimentación interna ? 802.1X (Radius) ? 802. 1Q (VLAN y GVRP) ? Spanning Tree (802.1d, 1s y 1w) ? Loopback detection • Gestionable via: SNMP, telnet, ssh y web Modelo de referencia S5731-S24P4X Incluyendo el BASIC SOFTWARE LICENCIA L-MLIC-S57S y dos 1000W AC&240V DC POWER MODULO Incluye: Colocación del Switch, módulos de alimentación y licencias. Conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IAF020b",
+   "unidad": "Ud",
+   "resumen": "Punto de interconexión (Rack)",
+   "cantidad": 16.0,
+   "precio": 17.39,
+   "importe": 278.24,
+   "descripcion": "Suministro e instalación de conectores RJ45 de fácil conectorización en el patch panel y suministro y conexión de latiguillos, garantizando el cumplimiento de las especificaciones de Clase EA del sistema. Incluye montaje preciso, organización y etiquetado de las conexiones, así como pruebas de certificación para asegurar el rendimiento óptimo de la red según los estándares establecidos."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "ILE031",
+   "unidad": "Ud",
+   "resumen": "Certicacion de enlaces de redes Cat.6",
+   "cantidad": 40.0,
+   "precio": 8.55,
+   "importe": 342.0,
+   "descripcion": "Certicación y comprobación de enlaces de categoría 6, según la norma ISO/IEC 11801 con confeccionamiento y entrega de documentación en soporte papel e informático, mediante equipo homologado con calibración en vigor, de acuerdo con las normas y estándares de cableado. Se aportarán medidas de atenuación, diafonía, resistencia a la corriente, impedancia, capacidad y longitud."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IEM066b",
+   "unidad": "Ud",
+   "resumen": "Toma de corriente schucko (Pizarra Digital)",
+   "cantidad": 5.0,
+   "precio": 27.34,
+   "importe": 136.7,
+   "descripcion": "Instalación 1 Toma de corriente 2P+T doble bornes automáticos blanco"
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IAF075b",
+   "unidad": "Ud",
+   "resumen": "Roseta simple para red de voz y datos, UTP/RJ45 (Pizarra Digital)",
+   "cantidad": 5.0,
+   "precio": 22.88,
+   "importe": 114.4,
+   "descripcion": "Instalación de roseta simple UTP para voz y datos de categoría 6 para caja universal, cada roseta cumplirá las especicaciones de la categoría 6 descritas en la norma ISO/IEC 11801 y estará cableada a ocho hilos siguiendo las especicaciones que se detallan en ella con un cable que cumpla también dicha norma, además cumplirá todo lo exigido en la misma norma para canal de clase E y en la norma EIA/TIA 568B para categoría 6 e incluso certicación según dichas normas con el equipo adecuado que garantice el cumplimiento de los parámetros requeridos, totalmente instalada, comprobada y en correcto estado de funcionamiento."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IAO040",
+   "unidad": "Ud",
+   "resumen": "Caja puesto de trabajo de superficie 3 columnas blanco",
+   "cantidad": 6.0,
+   "precio": 178.59,
+   "importe": 1071.54,
+   "descripcion": "Instalación de caja puesto de trabajo, de superficie 3 columnas blanco equipado compuesto por: 1 Caja superficie 3 columnas blanco, 2 Toma de corriente 2P+T doble bornes automáticos blanco y 2 Toma RJ45 Cat 6 UTP 2 mód blanco."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IAM010",
+   "unidad": "Ud",
+   "resumen": "Marcado de 0-50 cables en armario rack",
+   "cantidad": 40.0,
+   "precio": 17.55,
+   "importe": 702.0,
+   "descripcion": "Identicación y marcado de 0 a 50 cables de cobre en armario rack previo a su conexionado en panel. Todo realizado según reglamento y normativa vigente. La nomenclatura a utilizar será la siguiente: · Los Armarios repartidores llevarán una etiqueta adhesiva en un lugar visible en el frontal, que indique su número, con la siguiente secuencia “AR1, AR2,…,ARn” siendo el AR1 el armario repartidor principal. · La rotulación, tanto de los paneles de parcheo como de los puntos de red, se etiquetarán en el espacio reservado para ello, teniendo en cuenta las siguientes consideraciones: - Se numeran las bocas de forma secuencial de izquierda a derecha desde el primer panel: 1001A, 1001B, 1002A, 1002B, etc. - Los enlaces entre armarios repartidos se realizarán utilizando las últimas bocas del último panel. Se etiquetarán atendiendo a los armario repartidores que se enlazan, así el enlace entre el armario repartidor principal (AR1) y el armario repartidor 2 (AR2), vendrá etiquetado en el AR1 con la nomenclatura E1201, E1202, E1203, etc. y en el armario repartidos AR2 con la nomenclatura E2101, E2102, E2103, etc. El número de enlaces a realizar coincidirá con el número de switches que se encuentren alojados en el armario secundario, más un enlace extra de reserva. - Los puntos de red WIFI, se etiquetarán atendiendo al armario repartidor al que están conectados; así, para el AR1 tendríamos los puntos de red wifi 1001W, 1002W, etc., con el mismo criterio de numeración que los puntos de red, diferenciándose tan sólo por la “W” de wifi. La rotulación en los paneles de parcheo de los puntos de red wifi, se realizará de derecha a izquierda, a continuación de los los enlaces entre armarios."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IEO010",
+   "unidad": "m",
+   "resumen": "Canalización telecomunicaciones 63mm diámetro",
+   "cantidad": 20.0,
+   "precio": 7.74,
+   "importe": 154.8,
+   "descripcion": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 63 mm de diámetro nominal, resistencia a la compresión 750 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IEO010b",
+   "unidad": "m",
+   "resumen": "Canalización telecomunicaciones 40mm diámetro",
+   "cantidad": 20.0,
+   "precio": 7.74,
+   "importe": 154.8,
+   "descripcion": "Canalización de tubo rígido de PVC, enchufable, curvable en caliente, de color gris RAL 7035, de 40 mm de diámetro nominal, resistencia a la compresión 750 N, resistencia al impacto 2 julios, con grado de protección IP44. Instalación fija en superficie. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IEO010g",
+   "unidad": "m",
+   "resumen": "Canalización telecomunicaciones 25mm diámetro",
+   "cantidad": 50.0,
+   "precio": 7.74,
+   "importe": 387.0,
+   "descripcion": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 25 mm de diámetro nominal, resistencia a la compresión 750 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IEO010h",
+   "unidad": "m",
+   "resumen": "Canalización telecomunicaciones 16mm diámetro",
+   "cantidad": 55.0,
+   "precio": 7.74,
+   "importe": 425.7,
+   "descripcion": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 16 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "ILE010",
+   "unidad": "m",
+   "resumen": "Cable UTP telecomunicaciones",
+   "cantidad": 480.0,
+   "precio": 1.68,
+   "importe": 806.4,
+   "descripcion": "Instalación completa del cableado desde el rack hasta los puestos de trabajo. Totalmente instalada, comprobada y en correcto estado de funcionamiento. Categoría 6 o superior"
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IEO010d",
+   "unidad": "m",
+   "resumen": "Canalización Electricidad",
+   "cantidad": 135.0,
+   "precio": 5.56,
+   "importe": 750.6,
+   "descripcion": "Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 16 mm de diámetro nominal, resistencia a la compresión 750 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie. Incluye: Replanteo. Colocación y fijación del tubo. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IOD030",
+   "unidad": "m",
+   "resumen": "Cable para baja tensión",
+   "cantidad": 405.0,
+   "precio": 1.39,
+   "importe": 562.95,
+   "descripcion": "Cableado formado por cable unipolar H07Z1-K (AS), reacción al fuego clase Cca-s1a,d1,a1, con conductor multifilar de cobre clase 5 (-K) de 1,5 mm² de sección, con aislamiento de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Incluso cuantos accesorios sean necesarios para su correcta instalación. Incluye: Tendido de cables. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IOD025c",
+   "unidad": "Ud",
+   "resumen": "Caja de derivación 105x105x55 mm.",
+   "cantidad": 40.0,
+   "precio": 8.55,
+   "importe": 342.0,
+   "descripcion": "Caja de derivación estanca, rectangular, de 105x105x55 mm, con 7 conos y tapa de registro con tornillos de 1/4 de vuelta. Instalación en superficie. Incluso regletas de conexión y elementos de fijación. Incluye: Replanteo. Fijación al paramento. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IEX050b",
+   "unidad": "Ud",
+   "resumen": "Interruptor automático magnetotérmico, modular.",
+   "cantidad": 2.0,
+   "precio": 28.9,
+   "importe": 57.8,
+   "descripcion": "Interruptor automático magnetotérmico, bipolar (1P+N), intensidad nominal 16 A, poder de corte 6 kA, curva C, modelo iK60N A9K17616 \"SCHNEIDER ELECTRIC\", de 36x94x78,5 mm, grado de protección IP20, montaje sobre carril DIN (35 mm). Totalmente montado, conexionado y probado. Incluye: Montaje y conexionado del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Voz y Datos",
+   "codigo": "IOD025b",
+   "unidad": "Ud",
+   "resumen": "Caja de derivación. 275x325x120 mm.",
+   "cantidad": 15.0,
+   "precio": 43.58,
+   "importe": 653.7,
+   "descripcion": "Caja de derivación estanca, rectangular, de 275x325x120 mm, con 12 conos y tapa de registro con tornillos de 1/4 de vuelta. Instalación en superficie. Incluso regletas de conexión y elementos de fijación. Incluye: Replanteo. Fijación al paramento. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Fontanería y Saneamiento",
+   "codigo": "IFI011",
+   "unidad": "Ud",
+   "resumen": "Instalación interior para cuarto de baño en Aula Enclave.",
+   "cantidad": 1.0,
+   "precio": 417.63,
+   "importe": 417.63,
+   "descripcion": "Instalación interior de fontanería para cuarto de baño con dotación para: inodoro, lavabo sencillo, ducha de obra, bidé, realizada con tubo de polipropileno copolímero random (PP-R), serie 2,5, para la red de agua fría y caliente que conecta la derivación particular o una de sus ramificaciones con cada uno de los aparatos sanitarios, con los diámetros necesarios para cada punto de servicio. Incluso llaves de paso de cuarto húmedo para el corte del suministro de agua, de polipropileno copolímero random (PP-R), material auxiliar para montaje y sujeción a la obra, derivación particular, accesorios de derivaciones. Criterio de valoración económica: El precio no incluye las ayudas de albañilería para instalaciones. Incluye: Replanteo. Colocación y fijación de tuberías y llaves. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Fontanería y Saneamiento",
+   "codigo": "ISD021b",
+   "unidad": "Ud",
+   "resumen": "Red interior de evacuación para cuarto de baño.",
+   "cantidad": 1.0,
+   "precio": 382.49,
+   "importe": 382.49,
+   "descripcion": "Red interior de evacuación, para cuarto de baño con dotación para: inodoro, lavabo sencillo, ducha de obra, bidé, realizada con tubo de PVC, serie B para la red de desagües que conectan la evacuación de los aparatos con el bote sifónico y con la bajante, con los diámetros necesarios para cada punto de servicio, bote sifónico de PVC, de 110 mm de diámetro, con tapa ciega de acero inoxidable y sumidero sifónico de PVC con rejilla de acero inoxidable de 100x100 mm y salidas vertical y horizontal de 50 mm de diámetro. Incluso líquido limpiador, adhesivo para tubos y accesorios de PVC, material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales. Criterio de valoración económica: El precio no incluye la impermeabilización del suelo y las paredes de la ducha, hasta 60 cm de altura ni el enfoscado con mortero hidrófugo. Incluye: Replanteo. Presentación en seco de los tubos. Fijación del material auxiliar para montaje y sujeción a la obra. Colocación del bote sifónico. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Aislamientos e impermeabilizaciones",
+   "codigo": "NLA020b",
+   "unidad": "m²",
+   "resumen": "Impermeabilización líquida bajo plato de ducha. Sistema Laminado Sin Límites Reinforced \"KERAKOLL\".",
+   "cantidad": 14.86,
+   "precio": 42.45,
+   "importe": 630.81,
+   "descripcion": "Impermeabilización líquida bajo plato de ducha. Sistema Laminado Sin Límites Reinforced \"KERAKOLL\", formado por dos capas de membrana impermeabilizante y transpirable, en gel, monocomponente Nanoflex Sin Límites \"KERAKOLL\", 7,13 kg/m², reforzada con malla de fibra de vidrio, Aquastop AR1 \"KERAKOLL\"; y banda de refuerzo, Aquastop 120 \"KERAKOLL\" de 120 mm de anchura, en puntos singulares, (1 m/m²), fijada con membrana impermeabilizante y transpirable, en gel, monocomponente Nanoflex Sin Límites \"KERAKOLL\". Criterio de valoración económica: El precio no incluye el revestimiento. Incluye: Limpieza de la superficie soporte. Armado de la superficie. Resolución de los puntos singulares. Aplicación del impermeabilizante. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Cubiertas",
+   "codigo": "EAT020b",
+   "unidad": "m²",
+   "resumen": "Estructura metálica ligera autoportante de cubierta inclinada.",
+   "cantidad": 37.2,
+   "precio": 48.65,
+   "importe": 1809.78,
+   "descripcion": "Estructura metálica ligera autoportante de cubierta inclinada, sobre espacio no habitable formada por acero UNE-EN 10162 S235JRC, en perfiles conformados en frío de las series L, U, C o Z, acabado galvanizado, con una cuantía de acero de 7 kg/m². Criterio de valoración económica: El precio incluye los tornillos, los cortes, los despuntes, las piezas especiales, los casquillos y los elementos auxiliares de montaje. Incluye: Replanteo y marcado de los ejes. Izado y presentación de los extremos de la estructura mediante grúa. Aplomado. Resolución de las uniones. Reglajes de las piezas y ajuste definitivo de las uniones entre los diferentes componentes de la estructura. Criterio de medición de proyecto: Superficie medida por su intradós en verdadera magnitud, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, en verdadera magnitud, por el intradós, la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Cubiertas",
+   "codigo": "QLL025b",
+   "unidad": "m²",
+   "resumen": "Lucernario de placas translúcidas \"ACH\", en cubierta inclinada con piezas especiales incluidas.",
+   "cantidad": 37.2,
+   "precio": 65.2,
+   "importe": 2425.44,
+   "descripcion": "Lucernario a un agua en cubierta inclinada de paneles en cubierta inclinada con piezas especiales incluidas. Con placas translúcidas planas de policarbonato celular, ACH Polivalente \"ACH\", de 30 mm de espesor. Incluso accesorios de fijación de las placas y silicona neutra oxímica, para sellado de juntas. Criterio de valoración económica: El precio no incluye la estructura soporte. Incluye: Colocación y fijación de las placas. Resolución del perímetro interior y exterior del conjunto. Sellado elástico de juntas. Criterio de medición de proyecto: Superficie del faldón medida en verdadera magnitud, según documentación gráfica de Proyecto."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RSC010b",
+   "unidad": "m²",
+   "resumen": "Pavimento interior de piezas de terrazo. Colocación en capa gruesa.",
+   "cantidad": 30.4,
+   "precio": 63.95,
+   "importe": 1944.08,
+   "descripcion": "Pavimento interior de piezas de terrazo grano medio (entre 6 y 27 mm), uso intensivo según UNE-EN 13748-1, de 40x40 cm, color beige y en posesión de certificados de ensayos, con un pulido inicial en fábrica, para pulir y abrillantar en obra. COLOCACIÓN: en capa gruesa, a golpe de maceta sobre lecho de mortero de cemento, industrial, M-7,5, de 3 cm de espesor. REJUNTADO: con mortero de cemento blanco coloreado en juntas de 1 a 1,5 mm de espesor. Incluye: Replanteo y marcado de niveles. Humectación de las piezas. Preparación de las juntas. Formación de juntas de movimiento. Extendido de la capa de mortero de agarre. Colocación de las piezas. Relleno de juntas de separación entre piezas. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. No se ha incrementado la medición por roturas y recortes, ya que en la descomposición se ha considerado un 5% más de piezas. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RSG120b",
+   "unidad": "m²",
+   "resumen": "Pavimento interior de piezas de gres porcelánico esmaltado. Colocación en capa fina.",
+   "cantidad": 9.84,
+   "precio": 56.35,
+   "importe": 554.48,
+   "descripcion": "Pavimento interior de piezas de gres porcelánico esmaltado, de 600x600x10 mm, gama media, capacidad de absorción de agua E<0,5%, grupo BIa, según UNE-EN 14411, con resistencia al deslizamiento 35<Rd<=45 según UNE-EN 16165 y resbaladicidad clase 2 según CTE. SOPORTE: de mortero de cemento. COLOCACIÓN: en capa fina y mediante encolado simple con adhesivo cementoso mejorado, C2 TE, según UNE-EN 12004, con deslizamiento reducido y tiempo abierto ampliado. REJUNTADO: con mortero de juntas cementoso mejorado, con absorción de agua reducida y resistencia elevada a la abrasión tipo CG 2 W A, color blanco, en juntas de 2 mm de espesor. Incluye: Limpieza y comprobación de la superficie soporte. Replanteo de los niveles de acabado. Replanteo de la disposición de las piezas y juntas de movimiento. Aplicación del adhesivo. Colocación de las crucetas. Colocación de las piezas a punta de paleta. Formación de juntas de partición, perimetrales y estructurales. Rejuntado. Eliminación y limpieza del material sobrante. Limpieza final del pavimento. Criterio de medición de proyecto: Superficie útil, medida según documentación gráfica de Proyecto. No se ha incrementado la medición por roturas y recortes, ya que en la descomposición se ha considerado un 5% más de piezas. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RSC020b",
+   "unidad": "m",
+   "resumen": "Rodapié interior de terrazo.",
+   "cantidad": 34.4,
+   "precio": 8.48,
+   "importe": 291.71,
+   "descripcion": "Rodapié de terrazo grano medio (entre 6 y 27 mm) para interior, color Beige, 40x7 cm, con el canto biselado ingletado y un grado de pulido de 220. COLOCACIÓN: con adhesivo cementoso. REJUNTADO: con lechada de cemento blanco BL-V 22,5 coloreada con la misma tonalidad de las piezas. Incluye: Replanteo de las piezas. Corte de las piezas y formación de encajes en esquinas y rincones. Colocación del rodapié. Rejuntado. Abrillantado y limpieza del rodapié. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, sin incluir huecos de puertas. No se ha incrementado la medición por roturas y recortes, ya que en la descomposición se ha considerado un 5% más de piezas. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RAG130b",
+   "unidad": "m²",
+   "resumen": "Revestimiento interior con piezas de azulejo. Colocación en capa fina.",
+   "cantidad": 184.4,
+   "precio": 33.21,
+   "importe": 6123.92,
+   "descripcion": "Revestimiento interior con piezas de azulejo, de 200x200 mm, color a elegir, acabado mate, gama media, capacidad de absorción de agua E>10%, grupo BIII, según UNE-EN 14411. SOPORTE: paramento de mortero de cemento, vertical, de hasta 3 m de altura. COLOCACIÓN: en capa fina y mediante encolado simple con adhesivo cementoso mejorado de ligantes mixtos, C2 TE, según UNE-EN 12004, con deslizamiento reducido y tiempo abierto ampliado Webercol Flex Duo \"WEBER\", color blanco. REJUNTADO: con mortero de juntas cementoso mejorado, tipo CG2 W A, según UNE-EN 13888, con absorción de agua reducida y resistencia elevada a la abrasión, Webercolor Junta Fina \"WEBER\", color Negro, en juntas de 3 mm de espesor. Incluso crucetas de PVC. Criterio de valoración económica: El precio no incluye las piezas especiales ni la resolución de puntos singulares. Incluye: Preparación de la superficie soporte. Replanteo de los niveles, de la disposición de piezas y de las juntas. Corte y cajeado de las piezas. Preparación y aplicación del material de colocación. Formación de juntas de movimiento. Colocación de las piezas. Rejuntado. Acabado y limpieza final. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, deduciendo los huecos de superficie mayor de 3 m². No se ha incrementado la medición por roturas y recortes, ya que en la descomposición se ha considerado un 5% más de piezas. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo los huecos de superficie mayor de 3 m²."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RTC016b",
+   "unidad": "m²",
+   "resumen": "Falso techo continuo de placas de yeso laminado. Sistema \"KNAUF\".",
+   "cantidad": 47.8,
+   "precio": 27.73,
+   "importe": 1325.49,
+   "descripcion": "Falso techo continuo suspendido, liso, situado a una altura mayor o igual a 4 m, con nivel de calidad del acabado Q2. Sistema D47.es \"KNAUF\" (12,5+17), constituido por: ESTRUCTURA: estructura metálica de acero galvanizado de maestras primarias 60/27 mm con una modulación de 500 mm y suspendidas del forjado o elemento soporte de hormigón con anclajes directos de 125 mm, para maestra 47/17, \"KNAUF\", y varillas cada 1200 mm; PLACAS: una capa de placas de yeso laminado H1 / UNE-EN 520 - 1200 / longitud / 12,5 / con los bordes longitudinales afinados, impregnada \"KNAUF\". Incluso banda acústica de dilatación, autoadhesiva, \"KNAUF\", perfiles U 30/30 \"KNAUF\", fijaciones para el anclaje de los perfiles, tornillería para la fijación de las placas, pasta de juntas Jointfiller 24H \"KNAUF\", cinta microperforada de papel \"KNAUF\" y accesorios de montaje. Incluye: Replanteo de los ejes de la estructura metálica. Nivelación y fijación de los perfiles perimetrales. Señalización de los puntos de anclaje al forjado o elemento soporte. Nivelación y suspensión de los perfiles primarios de la estructura. Corte de las placas. Fijación de las placas. Resolución de encuentros y puntos singulares. Tratamiento de juntas. Criterio de medición de proyecto: Superficie medida entre paramentos, según documentación gráfica de Proyecto, sin descontar huecos para instalaciones. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, siguiendo los criterios de medición expuestos en la norma UNE 92305."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RTC020b",
+   "unidad": "m",
+   "resumen": "Tabica para falso techo continuo de placas de yeso laminado h=1m",
+   "cantidad": 9.45,
+   "precio": 34.95,
+   "importe": 330.28,
+   "descripcion": "Tabica inclinada en cambio de nivel de falso techo continuo, mediante placas de yeso laminado recibidas con pasta de agarre, para cerrar un espacio de 50 cm de altura. Incluso corte, fijación con pasta de agarre, pasta de juntas y cinta de juntas. Incluye: Replanteo y trazado en los paramentos de la situación de la tabica. Presentación y corte de las piezas. Extendido de la pasta de agarre. Fijación de las placas. Resolución de encuentros y puntos singulares. Tratamiento de juntas. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RSC030b",
+   "unidad": "m²",
+   "resumen": "Tratamiento de acabado superficial en obra de pavimento interior de terrazo.",
+   "cantidad": 485.65,
+   "precio": 18.07,
+   "importe": 8775.7,
+   "descripcion": "Pulido y abrillantado mecánicos en obra de pavimento interior de terrazo, mediante extendido de lechada coloreada con la misma tonalidad de las baldosas; desbastado o rebaje, con una muela basta entre 36 y 60, según el tipo de terrazo y el estado en que se encuentre el suelo; planificado o pulido basto, con abrasivo de grano entre 80 y 120; extendido de una nueva lechada de las mismas características que la primera; planificado o pulido basto, con abrasivo de grano entre 80 y 120; y abrillantado con muelas de 400 o superior, previa aplicación de líquido cristalizador. Incluye: Preparación y extendido de la lechada. Desbastado o rebaje. Planificado o pulido basto. Extendido de nueva lechada. Afinado. Repaso de los rincones de difícil acceso, con pulidora de mano o fija. Lavado del pavimento. Evacuación de las aguas sucias. Protección del pavimento. Aplicación del líquido cristalizador. Abrillantado. Retirada y acopio de los restos generados. Carga de los restos generados sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RIS040b",
+   "unidad": "m²",
+   "resumen": "Pintura al silicato sobre paramento interior de yeso proyectado o placas de yeso laminado.",
+   "cantidad": 1123.97,
+   "precio": 10.56,
+   "importe": 11869.12,
+   "descripcion": "Aplicación manual de dos manos de pintura al silicato, color blanco, acabado mate, textura lisa, (rendimiento: 0,09 l/m² cada mano); previa aplicación de una mano de imprimación acrílica, reguladora de la absorción, sobre paramento interior de yeso proyectado o placas de yeso laminado, vertical, de más de 3 m de altura. Criterio de valoración económica: El precio incluye la protección de los elementos del entorno que puedan verse afectados durante los trabajos y la resolución de puntos singulares. Incluye: Preparación y limpieza previa del soporte. Preparación de la mezcla. Aplicación de una mano de fondo. Aplicación de dos manos de acabado. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, con el mismo criterio que el soporte base. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, con el mismo criterio que el soporte base."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RSA040b",
+   "unidad": "m²",
+   "resumen": "Capa fina de mortero autonivelante de cemento, \"WEBER\".",
+   "cantidad": 22.2,
+   "precio": 21.25,
+   "importe": 471.75,
+   "descripcion": "Capa fina de mortero autonivelante de cemento de fraguado rápido, Weberfloor TopGel, \"WEBER\", CT - C30 - F5, según UNE-EN 13813, de 10 mm de espesor, aplicada manualmente, para la regularización y nivelación de la superficie soporte interior de hormigón o mortero, previa aplicación de imprimación reguladora de la absorción, Weberprim TP05 \"WEBER\", preparada para recibir pavimento cerámico, de corcho, de madera, laminado, flexible o textil. Incluso banda de panel rígido de poliestireno expandido para la preparación de las juntas perimetrales de dilatación. Criterio de valoración económica: El precio no incluye el soporte de hormigón ni el revestimiento. Incluye: Replanteo y marcado de niveles de acabado. Preparación de las juntas perimetrales de dilatación. Aplicación de la imprimación. Amasado con batidor eléctrico. Vertido y extendido de la mezcla. Curado del mortero. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin deducir la superficie ocupada por los pilares situados dentro de su perímetro."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RSS048c",
+   "unidad": "m²",
+   "resumen": "Pavimento vinílico heterogéneo, en lamas.",
+   "cantidad": 22.2,
+   "precio": 44.66,
+   "importe": 991.45,
+   "descripcion": "Pavimento vinílico heterogéneo acabado imitación madera, Clase 33: Comercial intenso, suministrado en lamas de 184x950x3 mm. Colocación en obra: con adhesivo a base de copolímeros acrílicos modificados en dispersión acuosa, sobre capa fina de nivelación. Criterio de valoración económica: El precio no incluye la capa fina de nivelación. Incluye: Replanteo y recorte del pavimento. Aplicación del adhesivo. Colocación del pavimento. Resolución de encuentros y puntos singulares. Eliminación y limpieza del material sobrante. Limpieza final del pavimento. Criterio de medición de proyecto: Superficie útil, medida según documentación gráfica de Proyecto, deduciendo los huecos de superficie mayor de 1 m². Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo los huecos de superficie mayor de 1 m²."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RDS020",
+   "unidad": "m²",
+   "resumen": "Revestimiento con vinílico homogéneo, en rollo, h=1m en paredes.",
+   "cantidad": 25.31,
+   "precio": 49.3,
+   "importe": 1247.78,
+   "descripcion": "Revestimiento vinílico homogéneo, de 2,0 mm de espesor, con tratamiento de protección superficial a base de poliuretano, color a elegir; suministrado en rollos de 200 cm de anchura; peso total: 3150 g/m²; clasificación al uso, según UNE-EN ISO 10874: clase 23 para uso doméstico; clase 34 para uso comercial; clase 43 para uso industrial; reducción del ruido de impactos 4 dB, según UNE-EN ISO 10140; Euroclase Bfl-s1 de reacción al fuego, según UNE-EN 13501-1. Colocación en obra: con adhesivo, sobre enfoscado maestreado. Incluye: Limpieza y preparación de la superficie soporte. Replanteo. Corte y preparación del revestimiento. Aplicación del adhesivo. Colocación y fijación del revestimiento. Limpieza del adhesivo sobrante y paso del rodillo aplastajuntas. Resolución de encuentros y puntos singulares. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, deduciendo los huecos de superficie mayor de 2 m². Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo los huecos de superficie mayor de 2 m²."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "RSS100b",
+   "unidad": "m",
+   "resumen": "Rodapié de PVC.",
+   "cantidad": 25.31,
+   "precio": 9.51,
+   "importe": 240.7,
+   "descripcion": "Rodapié semirrígido de PVC expandido, de 80 mm de altura y 5 mm de espesor, color a elegir. Colocación en obra: con adhesivo. Incluye: Limpieza y preparación de la superficie soporte. Replanteo. Corte, colocación y fijación del rodapié. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, sin incluir huecos de puertas. No se ha incrementado la medición por roturas y recortes, ya que en la descomposición se ha considerado un 5% más de piezas. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Revestimientos y trasdosados",
+   "codigo": "HDS020",
+   "unidad": "m",
+   "resumen": "Perfil autoadhesivo de transición entre pavimentos a distinto nivel, de acero inoxidable.",
+   "cantidad": 2.4,
+   "precio": 7.94,
+   "importe": 19.06,
+   "descripcion": "Perfil autoadhesivo de transición entre pavimentos a distinto nivel, de acero inoxidable AISI 304, con superficie lisa, de 40 mm de anchura para salvar desniveles entre 5 y 12 mm. Incluye: Preparación de la superficie soporte. Replanteo. Corte y preparación. Colocación y fijación. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. No se ha incrementado la medición por roturas y recortes, ya que en la descomposición se ha considerado un 5% más de piezas. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SAI010b",
+   "unidad": "Ud",
+   "resumen": "Inodoro con tanque bajo, de porcelana sanitaria, \"ROCA\".",
+   "cantidad": 1.0,
+   "precio": 363.93,
+   "importe": 363.93,
+   "descripcion": "Taza de inodoro de tanque bajo, de porcelana sanitaria, modelo Victoria \"ROCA\", color Blanco, de 370x665x780 mm, con cisterna de inodoro, de doble descarga, de 385x180x430 mm, asiento y tapa de inodoro, de caída amortiguada. Incluso llave de regulación, enlace de alimentación flexible y silicona para sellado de juntas. Incluye: Replanteo. Colocación y fijación del aparato. Montaje del desagüe. Conexión a la red de evacuación. Montaje de la grifería. Conexión a la red de agua fría. Comprobación de su correcto funcionamiento. Sellado de juntas. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SPA020c",
+   "unidad": "Ud",
+   "resumen": "Barra de sujeción para minusválidos, rehabilitación y tercera edad.",
+   "cantidad": 2.0,
+   "precio": 158.67,
+   "importe": 317.34,
+   "descripcion": "Barra de sujeción para minusválidos, rehabilitación y tercera edad, para inodoro, colocada en pared, abatible, con forma de U, de acero inoxidable AISI 304 acabado brillante, de dimensiones totales 790x130 mm con tubo de 33 mm de diámetro exterior y 1,5 mm de espesor, con portarrollos de papel higiénico. Incluso elementos de fijación. Incluye: Replanteo y trazado en el paramento de la situación de la barra. Colocación, nivelación y fijación de los elementos de soporte. Limpieza del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SPL010b",
+   "unidad": "Ud",
+   "resumen": "Lavabo de porcelana sanitaria, mural, de altura regulable, de 640x550 mm, Roca Access o equivalente, instalado sobre soporte basculante mural para lavabo, Roca Acces o equivalente, equipado con grifo monomando de accionamiento por maneta gerontológica",
+   "cantidad": 1.0,
+   "precio": 1138.84,
+   "importe": 1138.84,
+   "descripcion": "Lavabo de porcelana sanitaria, mural, de altura regulable, de 640x550 mm, Roca Access o equivalente, instalado sobre soporte basculante mural para lavabo, Roca Acces o equivalente, equipado con grifo monomando de accionamiento por maneta gerontológica, cuerpo de latón cromado. Incluso elementos de conexión, enlaces de alimentación flexibles de 3/8\" de diámetro y 350 mm de longitud, válvula antirretorno y dos llaves de paso, válvula de desagüe, sifón individual y silicona para sellado de juntas. Incluye: Replanteo. Colocación y fijación del soporte. Colocación y fijación del aparato. Montaje del desagüe. Conexión a la red de evacuación. Montaje de la grifería. Conexión a las redes de agua fría. Comprobación de su correcto funcionamiento. Sellado de juntas. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto. cartucho cerámico, aireador y sin desagüe automático. Incluso elementos de conexión, enlaces de alimentación flexibles de 3/8\" de diámetro y 350 mm de longitud, válvula antirretorno y dos llaves de paso."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SPA050b",
+   "unidad": "Ud",
+   "resumen": "Espejo reclinable para minusválidos, rehabilitación y tercera edad.",
+   "cantidad": 1.0,
+   "precio": 245.95,
+   "importe": 245.95,
+   "descripcion": "Espejo reclinable para minusválidos, rehabilitación y tercera edad, para baño, de acero inoxidable AISI 304, de 500x700 mm. Incluso elementos de fijación. Incluye: Colocación, nivelación y fijación de los elementos de soporte. Limpieza del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SPD010b",
+   "unidad": "Ud",
+   "resumen": "Plato de ducha acrílico para minusválidos, rehabilitación y tercera edad.",
+   "cantidad": 1.0,
+   "precio": 377.0,
+   "importe": 377.0,
+   "descripcion": "Plato de ducha acrílico, rectangular, color blanco, de 1200x800x40 mm, con fondo antideslizante, lámina impermeabilizante premontada, sifón individual y rejilla de desagüe de acero inoxidable, empotrado en el pavimento y enrasado por su cara superior. Incluso silicona para sellado de juntas. Criterio de valoración económica: El precio no incluye la grifería. Incluye: Replanteo. Colocación y fijación del aparato. Montaje del desagüe. Conexión a la red de evacuación. Comprobación de su correcto funcionamiento. Sellado de juntas. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SGD020b",
+   "unidad": "Ud",
+   "resumen": "Grifería monomando para ducha.",
+   "cantidad": 1.0,
+   "precio": 108.16,
+   "importe": 108.16,
+   "descripcion": "Grifería monomando formada por grifo mezclador monomando mural para ducha, gama básica, de latón, acabado cromado, con cartucho cerámico, aireador, inversor, equipo de ducha formado por mango de ducha y flexible de latón. Incluso elementos de conexión, válvula antirretorno y dos llaves de paso. Incluye: Colocación. Conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SPA020d",
+   "unidad": "Ud",
+   "resumen": "Barra de sujeción para minusválidos, rehabilitación y tercera edad.",
+   "cantidad": 1.0,
+   "precio": 177.87,
+   "importe": 177.87,
+   "descripcion": "Barra de sujeción para minusválidos, rehabilitación y tercera edad, para bañera, con forma a dos aguas, modelo Prestobar 89150 \"PRESTO EQUIP\", de aluminio y nylon, de dimensiones totales 655x655 mm con tubo de 35 mm de diámetro exterior y 1,5 mm de espesor. Incluso elementos de fijación. Incluye: Replanteo y trazado en el paramento de la situación de la barra. Colocación, nivelación y fijación de los elementos de soporte. Limpieza del elemento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SPA010b",
+   "unidad": "Ud",
+   "resumen": "Asiento para minusválidos, rehabilitación y tercera edad, colocado en pared, abatible, aluminio o acer inoxidable, de dimensiones minimas 450x450 mm.",
+   "cantidad": 1.0,
+   "precio": 445.18,
+   "importe": 445.18,
+   "descripcion": "Asiento para PMR, colocado en pared, abatible, aluminio o acer inoxidable, de dimensiones minimas 450x450 mm. Incluso elementos de fijación.Cumplirá tanto en dimensiones como en su instalacion los requisitos mínimos eigidos en la normativa autonómica D227/1997 Reglamento de Accesibilidad y supresión de barreras fisicas y de la comunicacion en Canarias así como CTE SUA"
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "ICA010b",
+   "unidad": "Ud",
+   "resumen": "Termo eléctrico.",
+   "cantidad": 1.0,
+   "precio": 342.24,
+   "importe": 342.24,
+   "descripcion": "Termo eléctrico para el servicio de A.C.S., mural vertical, resistencia blindada, capacidad 30 l, potencia 1,2 kW, de 586 mm de altura y 353 mm de diámetro, formado por cuba de acero vitrificado, aislamiento de espuma de poliuretano, ánodo de sacrificio de magnesio. Incluso soporte y anclajes de fijación, válvula de seguridad antirretorno, llaves de corte de esfera, latiguillos flexibles, tanto en la entrada de agua como en la salida. Totalmente montado, conexionado y probado. Incluye: Replanteo del aparato. Fijación en paramento mediante elementos de anclaje. Colocación del aparato y accesorios. Conexionado con las redes de conducción de agua, eléctrica y de tierra. Puesta en marcha. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Señalización y equipamiento",
+   "codigo": "SML010b",
+   "unidad": "Ud",
+   "resumen": "Cambiador para adultos plegable 0,80x1,80m",
+   "cantidad": 1.0,
+   "precio": 533.59,
+   "importe": 533.59,
+   "descripcion": "Suministro y montaje en la superficie de la pared de mesa cambiador para adulto plegable de 800x1800 mm. Incluso elementos de fijación. Incluye: Replanteo y trazado en el paramento de la situación del accesorio. Colocación, nivelación y fijación de los elementos de soporte. Atornillado de la mesa cambiador a los elementos de soporte de pared. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Gestión de residuos",
+   "codigo": "GCA010",
+   "unidad": "m³",
+   "resumen": "Clasificación de residuos de la construcción.",
+   "cantidad": 25.86,
+   "precio": 17.29,
+   "importe": 447.12,
+   "descripcion": "Clasificación y depósito a pie de obra de los residuos de construcción y/o demolición, separándolos en las siguientes fracciones: hormigón, cerámicos, metales, maderas, vidrios, plásticos, papeles o cartones y residuos peligrosos; dentro de la obra en la que se produzcan, con medios manuales, y carga sobre camión. Incluye: Nada. Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente clasificado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Gestión de residuos",
+   "codigo": "GRA010b",
+   "unidad": "Ud",
+   "resumen": "Transporte de residuos inertes con contenedor.",
+   "cantidad": 4.0,
+   "precio": 102.52,
+   "importe": 410.08,
+   "descripcion": "Transporte de residuos inertes de ladrillos, tejas y materiales cerámicos, producidos en obras de construcción y/o demolición, con contenedor de 7 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor. Incluye: Carga a camión del contenedor. Transporte de residuos de construcción a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente transportadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Gestión de residuos",
+   "codigo": "GRB020",
+   "unidad": "m³",
+   "resumen": "Canon de vertido por entrega de residuos inertes a gestor autorizado.",
+   "cantidad": 25.86,
+   "precio": 19.43,
+   "importe": 502.46,
+   "descripcion": "Canon de vertido por entrega de mezcla sin clasificar de residuos inertes producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Criterio de valoración económica: El precio no incluye el transporte. Incluye: Nada. Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente entregado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Control de calidad y ensayos",
+   "codigo": "XRI010b",
+   "unidad": "Ud",
+   "resumen": "Conjunto de pruebas de servicio de las instalaciones previstas.",
+   "cantidad": 9.0,
+   "precio": 62.65,
+   "importe": 563.85,
+   "descripcion": "Conjunto de pruebas de servicio a realizar por laboratorio acreditado en el área técnica correspondiente, para comprobar el correcto funcionamiento de las siguientes instalaciones: electricidad, TV/FM, fontanería y saneamiento. Incluso informe de resultados. Incluye: Realización de las pruebas. Redacción de informe de los resultados de las pruebas realizadas. Criterio de medición de proyecto: Prueba a realizar, según documentación del Plan de control de calidad. Criterio de medición de obra: Se medirá el número de pruebas realizadas por laboratorio acreditado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YIC010b",
+   "unidad": "Ud",
+   "resumen": "Casco.",
+   "cantidad": 10.0,
+   "precio": 0.35,
+   "importe": 3.5,
+   "descripcion": "Casco contra golpes, destinado a proteger al usuario de los efectos de golpes de su cabeza contra objetos duros e inmóviles, amortizable en 10 usos. Incluye: Nada. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YIM010b",
+   "unidad": "Ud",
+   "resumen": "Par de guantes.",
+   "cantidad": 10.0,
+   "precio": 5.06,
+   "importe": 50.6,
+   "descripcion": "Par de guantes contra riesgos mecánicos, de algodón con refuerzo de serraje vacuno en la palma, resistente a la abrasión, al corte por cuchilla, al rasgado y a la perforación, amortizable en 4 usos. Incluye: Nada. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YIP010b",
+   "unidad": "Ud",
+   "resumen": "Calzado de seguridad, protección y trabajo.",
+   "cantidad": 10.0,
+   "precio": 28.42,
+   "importe": 284.2,
+   "descripcion": "Par de zapatos de seguridad, con puntera resistente a un impacto de hasta 200 J y a una compresión de hasta 15 kN, con resistencia al deslizamiento, con código de designación SB, amortizable en 2 usos. Incluye: Nada. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YSX010b",
+   "unidad": "Ud",
+   "resumen": "Conjunto de elementos de balizamiento y señalización provisional de obras.",
+   "cantidad": 5.0,
+   "precio": 103.0,
+   "importe": 515.0,
+   "descripcion": "Conjunto de elementos de balizamiento y señalización provisional de obras, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo. Incluso mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera, reparación o reposición, cambio de posición y transporte hasta el lugar de almacenaje o retirada a contenedor. Incluye: Nada. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YMM010b",
+   "unidad": "Ud",
+   "resumen": "Botiquín de urgencia.",
+   "cantidad": 1.0,
+   "precio": 149.62,
+   "importe": 149.62,
+   "descripcion": "Botiquín de urgencia para caseta de obra, provisto de desinfectantes y antisépticos autorizados, gasas estériles, algodón hidrófilo, venda, esparadrapo, apósitos adhesivos, un par de tijeras, pinzas, guantes desechables, bolsa de goma para agua y hielo, antiespasmódicos, analgésicos, tónicos cardíacos de urgencia, un torniquete, un termómetro clínico y jeringuillas desechables, fijado al paramento con tornillos y tacos. Incluye: Replanteo en el paramento. Colocación y fijación mediante tornillos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YSM006b",
+   "unidad": "m",
+   "resumen": "Cinta de señalización con vallas peatonales.",
+   "cantidad": 50.0,
+   "precio": 2.93,
+   "importe": 146.5,
+   "descripcion": "Señalización y delimitación de zonas de trabajo mediante doble cinta de señalización, de material plástico, de 8 cm de anchura y 0,05 mm de espesor, impresa por ambas caras en franjas de color amarillo y negro, sujeta a vallas peatonales de hierro, de 1,10x2,50 m, color amarillo, con barrotes verticales montados sobre bastidor de tubo, con dos pies metálicos, separadas cada 5,00 m entre ejes, amortizables en 20 usos. Incluso montaje, mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera y desmontaje. Incluye: Montaje de las vallas. Colocación de la cinta. Desmontaje del conjunto. Transporte hasta el lugar de almacenaje o retirada a contenedor. Criterio de medición de proyecto: Longitud medida según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá la longitud realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YIU050b",
+   "unidad": "Ud",
+   "resumen": "Faja de protección lumbar.",
+   "cantidad": 4.0,
+   "precio": 7.21,
+   "importe": 28.84,
+   "descripcion": "Faja de protección lumbar con amplio soporte abdominal y sujeción regulable mediante velcro, amortizable en 4 usos. Incluye: Nada. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YIU040b",
+   "unidad": "Ud",
+   "resumen": "Bolsa portaherramientas.",
+   "cantidad": 4.0,
+   "precio": 3.64,
+   "importe": 14.56,
+   "descripcion": "Cinturón con bolsa de varios compartimentos para herramientas, amortizable en 10 usos. Incluye: Nada. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "Seguridad y salud",
+   "codigo": "YPL010b",
+   "unidad": "h",
+   "resumen": "Limpieza de caseta o local provisional.",
+   "cantidad": 6.0,
+   "precio": 20.7,
+   "importe": 124.2,
+   "descripcion": "Horas de limpieza y desinfección de la caseta o local provisional en obra, realizadas por peón ordinario de construcción. Incluso material y elementos de limpieza. Según R.D. 486/1997. Incluye: Trabajos de limpieza. Criterio de medición de proyecto: Tiempo estimado. Criterio de medición de obra: Se medirá el tiempo realmente empleado."
+  }
+ ]
+}

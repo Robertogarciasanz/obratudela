@@ -1,0 +1,298 @@
+{
+ "expediente": "2026/4721",
+ "organismo": "Alcaldía del Ayuntamiento de Teguise",
+ "titulo": "Obras de reparación de muro perimetral de parcela en calle Las Piteras Nº6 de Costa Teguise",
+ "fecha": "2026-11-23",
+ "importe_anuncio": "56102.5 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=bubKw7iptlNpxueoVAVy0g259KPP5u7bfjRU%2BA0BmVLMkZ1HcrTklOVgBxLjG2ooDouy1AVdnfWhDIwYM%2BzskCztljbAjSG8XOMbt/hh9zp7QB3HKyQaFUExmUVQCerk",
+ "provincia": "Las Palmas",
+ "comunidad": "Canarias",
+ "archivo_origen": "2026_4721_Valorac_muro.bc3",
+ "total_bc3": 47144.96,
+ "suma_partidas": 47144.96,
+ "costes_indirectos_pct": 3.0,
+ "capitulos": [
+  {
+   "codigo": "1",
+   "resumen": "EXCAVACIONES Y RELLENOS",
+   "importe": 881.84
+  },
+  {
+   "codigo": "2",
+   "resumen": "DEMOLICIONES",
+   "importe": 4104.86
+  },
+  {
+   "codigo": "3",
+   "resumen": "ADECUACIÓN CIMENTACIÓN DEL MURO",
+   "importe": 2267.15
+  },
+  {
+   "codigo": "4",
+   "resumen": "REALIZACIÓN DEL MURO Y JUNTAS DE LA BASE",
+   "importe": 34016.78
+  },
+  {
+   "codigo": "5",
+   "resumen": "IMPERMEABILIZACIÓN",
+   "importe": 815.85
+  },
+  {
+   "codigo": "6",
+   "resumen": "INSTALACIÓN REJILLA",
+   "importe": 469.12
+  },
+  {
+   "codigo": "7",
+   "resumen": "GESTIÓN DE RESIDUOS",
+   "importe": 3703.11
+  },
+  {
+   "codigo": "8",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 886.25
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "EXCAVACIONES Y RELLENOS",
+   "codigo": "D02C0020",
+   "unidad": "m³",
+   "resumen": "Excav. manual en zanja terreno suelto.",
+   "cantidad": 15.75,
+   "precio": 44.43,
+   "importe": 699.77,
+   "descripcion": "Excavación manual en zanja en terreno suelto, hasta una altura de 1,50 m, con extracción de tierras al borde. La medición se hará sobre perfil."
+  },
+  {
+   "capitulo": "EXCAVACIONES Y RELLENOS",
+   "codigo": "D02D0070",
+   "unidad": "m³",
+   "resumen": "Relleno trasdós de muros material de excavación.",
+   "cantidad": 15.75,
+   "precio": 11.56,
+   "importe": 182.07,
+   "descripcion": "Relleno de trasdós de muros de contención con material procedente de la excavación, compactado por capas de 30 cm, al proctor modificado del 95 %, incluso riego."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01B0060",
+   "unidad": "m³",
+   "resumen": "Demolición fábrica mampostería mortero o hormig.compresor.",
+   "cantidad": 44.1,
+   "precio": 92.95,
+   "importe": 4099.1,
+   "descripcion": "Demolición fábrica de mamposteria recibida con mortero u hormigón, realizada con martillo compresor, incluso acopio de material a pie de carga y p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01E0050",
+   "unidad": "m²",
+   "resumen": "Demolición firmes asfálticos.",
+   "cantidad": 0.5,
+   "precio": 11.51,
+   "importe": 5.76,
+   "descripcion": "Demolición de firmes asfálticos y carga de escombros sobre camión."
+  },
+  {
+   "capitulo": "ADECUACIÓN CIMENTACIÓN DEL MURO",
+   "codigo": "D03B0020",
+   "unidad": "m³",
+   "resumen": "Horm. ciclópeo cimientos con encof.HM-20/B/20/X0",
+   "cantidad": 9.45,
+   "precio": 239.91,
+   "importe": 2267.15,
+   "descripcion": "Hormigón ciclópeo en cimientos con un 60% de hormigón en masa HM-20/B/20/X0 y un 40 % de piedra en rama tamaño máximo 30 cm incluso encofrado y desencofrado, colocación de la piedra, vertido y curado. s/ Código Estructural."
+  },
+  {
+   "capitulo": "REALIZACIÓN DEL MURO Y JUNTAS DE LA BASE",
+   "codigo": "D07BB0020",
+   "unidad": "m²",
+   "resumen": "Mampost. concertada con mortero dos caras vistas.",
+   "cantidad": 88.2,
+   "precio": 355.77,
+   "importe": 31378.91,
+   "descripcion": "Mampostería concertada a dos caras vistas de piedra basáltica en fábrica de espesor 30 cm, colocada con mortero 1:6, incluso rejuntado y limpieza de la misma."
+  },
+  {
+   "capitulo": "REALIZACIÓN DEL MURO Y JUNTAS DE LA BASE",
+   "codigo": "D07BA0030",
+   "unidad": "m²",
+   "resumen": "Mampost. piedra careada con mortero una cara vista.",
+   "cantidad": 21.42,
+   "precio": 123.15,
+   "importe": 2637.87,
+   "descripcion": "Mampostería careada a una cara vista de piedra basáltica en fábrica de espesor 30 cm, colocada con mortero 1:6, incluso rejuntado y limpieza de la misma."
+  },
+  {
+   "capitulo": "IMPERMEABILIZACIÓN",
+   "codigo": "D09E0150",
+   "unidad": "m²",
+   "resumen": "Impermeab trasdós muros emulsión bitum + protección drenante",
+   "cantidad": 31.5,
+   "precio": 25.9,
+   "importe": 815.85,
+   "descripcion": "Impermeabilización de trasdós de muro realizada con emulsión bituminosa aplicado en dos manos con una cuantía de 2 kg/m² y protección de la misma con lámina de polietileno de alta densidad con secciones troncocónicas, fijada al paramento por medios mecánicos i/ solapes."
+  },
+  {
+   "capitulo": "INSTALACIÓN REJILLA",
+   "codigo": "D29DCB0200",
+   "unidad": "m",
+   "resumen": "Rejilla 800x600 mm, fundición dúctil, D400",
+   "cantidad": 1.0,
+   "precio": 461.69,
+   "importe": 461.69,
+   "descripcion": "Rejilla de fundición dúctil para recogida lineal de 800x600 mm, para calzadas de Tráfico Medio Clase D400 según UNE-EN 124, paso libre 800x550 mm, exterior de reja 800x600 mm, altura de reja 35 mm, incluso instalación de la rejilla con dos perfiles laterales de sujección de referencia E7 a cada lado largo, recibido con mortero industrial M 10, preparación de la superficie y nivelación, instalada."
+  },
+  {
+   "capitulo": "INSTALACIÓN REJILLA",
+   "codigo": "D29FD0080",
+   "unidad": "m²",
+   "resumen": "Capa de rodadura de calzada, AC 16 surf D (antiguo D-12) e=3 cm",
+   "cantidad": 0.5,
+   "precio": 14.86,
+   "importe": 7.43,
+   "descripcion": "Capa de rodadura de calzada, de 3 cm de espesor, realizada con mezcla asfáltica en caliente tipo hormigón bituminoso, densa, AC 16 surf D (antiguo D-12), con marcado CE según UNE-EN 13108-1, puesta en obra, extendida y compactada. Densidad 2,4 t/m³"
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37A0010",
+   "unidad": "m³",
+   "resumen": "Clasificación en obra de residuos de la construcción",
+   "cantidad": 44.1,
+   "precio": 22.22,
+   "importe": 979.9,
+   "descripcion": "Clasificación a pie de obra de residuos de construcción o demolición en fracciones según Real Decreto 105/2008, con medios manuales."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37B0060",
+   "unidad": "m³",
+   "resumen": "Transporte residuos a instalac. autorizada 20 km.",
+   "cantidad": 44.11,
+   "precio": 13.51,
+   "importe": 595.93,
+   "descripcion": "Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión de 15 t, con un recorrido hasta 20 km."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37CC0020",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos de mezclas bituminosas a instalación de valorización",
+   "cantidad": 0.024,
+   "precio": 61.8,
+   "importe": 1.48,
+   "descripcion": "Coste de entrega de residuos de mezclas bituminosas sin contenido en alquitrán de hulla (tasa vertido), con código 170302 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D37CB0050",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos hormigón armado, a instalación de valorización",
+   "cantidad": 79.38,
+   "precio": 26.78,
+   "importe": 2125.8,
+   "descripcion": "Coste de entrega de residuos de hormigón armado, (tasa vertido), con código 170904 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32E0010",
+   "unidad": "ud",
+   "resumen": "Botiquín metálico tipo maletín, con contenido sanitario",
+   "cantidad": 1.0,
+   "precio": 51.38,
+   "importe": 51.38,
+   "descripcion": "Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32BB0040",
+   "unidad": "ud",
+   "resumen": "Valla metálica modular, tipo Ayuntamiento, de 2,50x1,10 m",
+   "cantidad": 27.0,
+   "precio": 7.11,
+   "importe": 191.97,
+   "descripcion": "Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32CA0030",
+   "unidad": "ud",
+   "resumen": "Cartel indicativo de riesgo de PVC, con soporte metálico",
+   "cantidad": 2.0,
+   "precio": 55.65,
+   "importe": 111.3,
+   "descripcion": "Cartel indicativo de riesgo, con soporte metálico de 1,3 m de altura, (amortización = 100 %) incluso colocación, apertura de pozo, hormigón de fijación, y desmontado."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32CB0010",
+   "unidad": "m",
+   "resumen": "Cinta de balizamiento bicolor",
+   "cantidad": 70.0,
+   "precio": 1.18,
+   "importe": 82.6,
+   "descripcion": "Cinta de balizamiento, bicolor (rojo y blanco), (amortización = 100 %), incluso colocación y desmontaje."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32AA0040",
+   "unidad": "ud",
+   "resumen": "Casco seguridad",
+   "cantidad": 4.0,
+   "precio": 17.11,
+   "importe": 68.44,
+   "descripcion": "Casco seguridad SH 4, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32AB0030",
+   "unidad": "ud",
+   "resumen": "Guantes anticorte nivel C 4X43C",
+   "cantidad": 4.0,
+   "precio": 9.98,
+   "importe": 39.92,
+   "descripcion": "Guantes anticorte nivel C 4X43C, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32AB0020",
+   "unidad": "ud",
+   "resumen": "Guantes nylon/nitrilo gris",
+   "cantidad": 4.0,
+   "precio": 3.42,
+   "importe": 13.68,
+   "descripcion": "Guantes nylon/nitrilo gris con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32AC0010",
+   "unidad": "ud",
+   "resumen": "Par de botas",
+   "cantidad": 4.0,
+   "precio": 55.68,
+   "importe": 222.72,
+   "descripcion": "Par de botas con puntera y plantilla metálica, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "YIJ010",
+   "unidad": "ud",
+   "resumen": "Protector ocular.",
+   "cantidad": 4.0,
+   "precio": 3.83,
+   "importe": 15.32,
+   "descripcion": "Gafas de protección con montura universal, de uso básico, con dos oculares integrados en una montura de gafa convencional con protección lateral, amortizable en 5 usos."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D32AA0010",
+   "unidad": "ud",
+   "resumen": "Mascarilla desechable FFP1 autofiltrante con válvula",
+   "cantidad": 36.0,
+   "precio": 2.47,
+   "importe": 88.92,
+   "descripcion": "Mascarilla desechable FFP1 autofiltrante con válvula contra partículas sólidas y líquidas nocivas, con marcado CE."
+  }
+ ]
+}

@@ -1,0 +1,838 @@
+{
+ "expediente": "14/859/2024",
+ "organismo": "Alcaldía del Ayuntamiento de Santa Cruz de Bezana",
+ "titulo": "Obras de urbanización - Mejora de accesibilidad en la calle San Vicente, en Maoño",
+ "fecha": "2025-12-30",
+ "importe_anuncio": "413220.21 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=L7eVeV9RxhXKnl%2B1pXbFSrYPulC05ujVUPp%2BEERROEpDiC4acS0/Uc2eglcYa6odvAbyvPDzR5l%2BgL1CK3WrPArti/fP6qSP%2Bj1eFAF4dB0C1/zDIE0Kw/PWNnLS0Z0z",
+ "provincia": "Cantabria",
+ "comunidad": "Cantabria",
+ "archivo_origen": "14_859_2024_BC3.bc3",
+ "total_bc3": 347243.88,
+ "suma_partidas": 347243.88,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "01",
+   "resumen": "TRABAJOS PRELIMINARES",
+   "importe": 10342.09
+  },
+  {
+   "codigo": "02",
+   "resumen": "EXCAVACIONES",
+   "importe": 12579.84
+  },
+  {
+   "codigo": "03",
+   "resumen": "RELLENOS Y MUROS DE ESCOLLERA",
+   "importe": 43951.64
+  },
+  {
+   "codigo": "04",
+   "resumen": "REDES DE SERVICIOS",
+   "importe": 54430.25
+  },
+  {
+   "codigo": "05",
+   "resumen": "DRENAJE",
+   "importe": 45847.27
+  },
+  {
+   "codigo": "06",
+   "resumen": "FIRMES Y PAVIMENTOS",
+   "importe": 108304.49
+  },
+  {
+   "codigo": "07",
+   "resumen": "SEÑALIZACIÓN Y DEFENSAS",
+   "importe": 11958.53
+  },
+  {
+   "codigo": "08",
+   "resumen": "ILUMINACIÓN",
+   "importe": 27581.58
+  },
+  {
+   "codigo": "09",
+   "resumen": "RESTAURACIÓN PAISAJISTICA",
+   "importe": 3111.53
+  },
+  {
+   "codigo": "10",
+   "resumen": "REPOSICIONES Y CIERRES",
+   "importe": 17740.9
+  },
+  {
+   "codigo": "11",
+   "resumen": "GESTIÓN DE RESIDUOS",
+   "importe": 7933.94
+  },
+  {
+   "codigo": "12",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 3461.82
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C300/07",
+   "unidad": "m2",
+   "resumen": "Desbroce del terreno.",
+   "cantidad": 2098.0,
+   "precio": 0.99,
+   "importe": 2077.02,
+   "descripcion": "Desbroce del terreno, retirada de vegetación superficial, incluido carga y transporte de los productos resultantes a Punto de Gestión autorizado."
+  },
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C301/04.01",
+   "unidad": "m3",
+   "resumen": "Demolición con máquina excavadora.",
+   "cantidad": 180.64,
+   "precio": 4.52,
+   "importe": 816.49,
+   "descripcion": "Demolición con máquina excavadora de elementos varios, incluso carga y retirada de los productos resultantes a punto de gestión de residuos autorizado."
+  },
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C301/04.02",
+   "unidad": "m3",
+   "resumen": "Demolición por fragmentación mecánica.",
+   "cantidad": 83.28,
+   "precio": 18.38,
+   "importe": 1530.69,
+   "descripcion": "Demolición por fragmentación mecánica de elementos constructivos varios, como aceras, muros de cierres, etc..., incluso carga y retirada de los productos resultantes a punto de gestión de residuos autorizado."
+  },
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C305/04",
+   "unidad": "m3",
+   "resumen": "Demolición de firme mediante fresado en frío.",
+   "cantidad": 66.68,
+   "precio": 49.01,
+   "importe": 3267.99,
+   "descripcion": "Demolición de firme mediante fresado en frío, para reperfilados, mejora de rasante, preparación de la superficie de aglomerado existente para extensión de nueva capa de firme o formación de uniones, incluida la carga y transporte de los residuos procedentes a punto de gestión o lugar autorizado por la Dirección de obra."
+  },
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C306/07.01",
+   "unidad": "m",
+   "resumen": "Tala de cierre vegetal con extracción de tocón.",
+   "cantidad": 62.0,
+   "precio": 22.92,
+   "importe": 1421.04,
+   "descripcion": "Tala de cierre vegetal con extracción de tocón, incluso retirada de los productos resultantes a punto de gestión autorizado, completamente terminado, incluso extensión de zahorra para dejar la superficie rematada en buen estado."
+  },
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C3606-15.04",
+   "unidad": "ud",
+   "resumen": "Tala de árbol grande extracción tocón medidas extraordinarias",
+   "cantidad": 2.0,
+   "precio": 501.02,
+   "importe": 1002.04,
+   "descripcion": "Tala de árbol grande con extracción de tocón con disposición de medidas extraordinarias de protección para evitar daños a bienes o servicios colindantes, incluso retirada, carga y transporte a lugar de gestión."
+  },
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C312/08.01",
+   "unidad": "ud",
+   "resumen": "Retirada elementos señalizacion vertical",
+   "cantidad": 6.0,
+   "precio": 4.64,
+   "importe": 27.84,
+   "descripcion": "Retirada de elemento de señalización vertical, incluso retirada de los elementos, carga y transporte a lugar de gestión o reutilización."
+  },
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C312/08.03",
+   "unidad": "ud",
+   "resumen": "Retirada de sumidero existente",
+   "cantidad": 2.0,
+   "precio": 13.49,
+   "importe": 26.98,
+   "descripcion": "Retirada de sumidero existente, con medios manuales, incluso retirada de los elementos, carga y transporte a lugar de gestión o reutilización."
+  },
+  {
+   "capitulo": "TRABAJOS PRELIMINARES",
+   "codigo": "C313/05",
+   "unidad": "m",
+   "resumen": "Retirada de barrera de seguridad.",
+   "cantidad": 25.0,
+   "precio": 6.88,
+   "importe": 172.0,
+   "descripcion": "Retirada de barrera de seguridad."
+  },
+  {
+   "capitulo": "EXCAVACIONES",
+   "codigo": "C320/08.01",
+   "unidad": "m3",
+   "resumen": "Excavación no clasificada.",
+   "cantidad": 2307.2,
+   "precio": 4.88,
+   "importe": 11259.14,
+   "descripcion": "Excavación de la explanación y préstamos. Excavación no clasificada. Incluso retirada de los productos resultantes, carga y transporte a lugar de gestión autorizado o reutilización."
+  },
+  {
+   "capitulo": "EXCAVACIONES",
+   "codigo": "C320/08.03",
+   "unidad": "m3",
+   "resumen": "Excavación roca con martillo hidráulico acoplado a retroexcavado",
+   "cantidad": 47.5,
+   "precio": 25.64,
+   "importe": 1217.9,
+   "descripcion": "Excavación de la explanación y préstamos. Excavación en roca con martillo hidráulico acoplado a retroexcavadora. Incluso retirada de los productos resultantes, carga y transporte a lugar de gestión autorizado o reutilización."
+  },
+  {
+   "capitulo": "EXCAVACIONES",
+   "codigo": "C321/11.02",
+   "unidad": "m3",
+   "resumen": "Excavación en zanjas y pozos tipo 2",
+   "cantidad": 20.0,
+   "precio": 5.14,
+   "importe": 102.8,
+   "descripcion": "Excavación en zanjas y pozos, tipo 2. Incluso retirada de los productos resultantes, carga y transporte a lugar de gestión o reutilización."
+  },
+  {
+   "capitulo": "RELLENOS Y MUROS DE ESCOLLERA",
+   "codigo": "C331/08.01",
+   "unidad": "m3",
+   "resumen": "Material para pedraplén procedente de cantera, a pie de obra",
+   "cantidad": 344.72,
+   "precio": 18.02,
+   "importe": 6211.85,
+   "descripcion": "Material para pedraplén procedente de cantera, puesto a pie de obra, para refuerzo sobre terreno natural excavado y creación de explanada en zonas de ampliación de plataforma."
+  },
+  {
+   "capitulo": "RELLENOS Y MUROS DE ESCOLLERA",
+   "codigo": "C331/08.02",
+   "unidad": "m3",
+   "resumen": "Formación de pedraplén.",
+   "cantidad": 344.72,
+   "precio": 3.42,
+   "importe": 1178.94,
+   "descripcion": "Formación de pedraplén, en zonas de ampliación de plataforma según material del terreno natural. Extendido y compactado. Incluidos todos los medios auxiliares necesarios."
+  },
+  {
+   "capitulo": "RELLENOS Y MUROS DE ESCOLLERA",
+   "codigo": "C333/04",
+   "unidad": "m3",
+   "resumen": "Relleno todo-uno.",
+   "cantidad": 50.65,
+   "precio": 17.2,
+   "importe": 871.18,
+   "descripcion": "Relleno todo-uno sobre pedraplén para recebado, debidamente extendido y compactado según condiciones del Pliego de Prescripciones Técnicas."
+  },
+  {
+   "capitulo": "RELLENOS Y MUROS DE ESCOLLERA",
+   "codigo": "C660/08.01",
+   "unidad": "m3",
+   "resumen": "Escollera seleccionada cantera para cimentación a pie de obra",
+   "cantidad": 267.68,
+   "precio": 24.17,
+   "importe": 6469.83,
+   "descripcion": "Escollera seleccionada para formación de base de asiento de obras de fábrica procedente de cantera, puesta a pie de obra."
+  },
+  {
+   "capitulo": "RELLENOS Y MUROS DE ESCOLLERA",
+   "codigo": "C660/08.02",
+   "unidad": "m3",
+   "resumen": "Formacion cimentación muro escollera con HM20",
+   "cantidad": 267.68,
+   "precio": 35.0,
+   "importe": 9368.8,
+   "descripcion": "Formación de base de asiento de obras de fabrica mediante escollera seleccionada."
+  },
+  {
+   "capitulo": "RELLENOS Y MUROS DE ESCOLLERA",
+   "codigo": "C661/08.01",
+   "unidad": "m3",
+   "resumen": "Escollera seleccionada cantera para alzado muro a pie de obra",
+   "cantidad": 316.2,
+   "precio": 26.18,
+   "importe": 8278.12,
+   "descripcion": "Escollera seleccionada para formación de muro de escollera procedente de cantera, puesta a pie de obra."
+  },
+  {
+   "capitulo": "RELLENOS Y MUROS DE ESCOLLERA",
+   "codigo": "C661/08.02",
+   "unidad": "m3",
+   "resumen": "Formación de muro de escollera.",
+   "cantidad": 316.2,
+   "precio": 36.6,
+   "importe": 11572.92,
+   "descripcion": "Formación de muro de escollera."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED ILUMINACIÓN",
+   "codigo": "C813/11.01",
+   "unidad": "m",
+   "resumen": "Canalización iluminación 2 PE 90 mm.con prisma HM",
+   "cantidad": 681.0,
+   "precio": 18.39,
+   "importe": 12523.59,
+   "descripcion": "Canalización para instalación red de iluminación, en zanja bajo acera o calzada, con prisma de hormigón HNE-15, en una sección total aproximada de 0,3 x 0,80 m., adosado a la zanja de la red de suministro eléctrico o entrazado independiente, con un (2) tubos de Polietileno de 90 mm de diámetro, con 10 cms de recubrimiento superior, y 5 cms de recubrimiento mínimo inferior y lateral, incluso excavación de tierras a máquina en terrenos no rocosos, tubo, cuerda guia para cables, hormigón y relleno de la capa superior con tierras procedentes de la excavación, en tongadas de menos de 25 cms, compactadas al 95% de P.N."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED ILUMINACIÓN",
+   "codigo": "C815/11.07",
+   "unidad": "ud",
+   "resumen": "Transición red alumbrado aérea - subterránea",
+   "cantidad": 1.0,
+   "precio": 104.44,
+   "importe": 104.44,
+   "descripcion": "Conjunto de transición de línea de alumbrado en canalización subterránea a sistema de instalación aérea, así como la protección de puesta a tierra de las partes metálicas y el tubo y sistemas de protección para sobrecargas compuesta por: unidad de pica de acero, abrazadera de bronce, grillete, conductor de cobre de 16 mm2 tornillería de bronce, tubo de acero de 2,50 m a 3,00 m y 30 mm de diámetro para la transición aéreo subterránea, capuchón de sellado, caja plex o para conexiones de la línea de la luminaria con fusible calibrado todo ello totalmente instalado probado y funcionando."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED ILUMINACIÓN",
+   "codigo": "C817/07.02",
+   "unidad": "ud",
+   "resumen": "Arqueta prefabricada servicios 40x40x40 cm3.",
+   "cantidad": 30.0,
+   "precio": 133.88,
+   "importe": 4016.4,
+   "descripcion": "Arqueta prefabricada para canalización de servicio de iluminación, incluso marco y tapa de fundición de clase mínima C-250 según UNE124, sobre base de hormigón, completamente terminada, incluida la excavación necesaria y relleno, incluso carga y transporte de productos resultantes a punto de gestión autorizado"
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED ILUMINACIÓN",
+   "codigo": "C820.01.05",
+   "unidad": "ud",
+   "resumen": "Desmontaje red de alumbrado existente",
+   "cantidad": 1.0,
+   "precio": 777.05,
+   "importe": 777.05,
+   "descripcion": "Desmontaje de apoyo y cableado de red de iluminación, con apeo, retirada, carga y transporte, en su caso, incluyendo la recuperación y desmontaje del material complementario, crucetas, cadenas de amarre o suspensión, aisladores, cableado, etc..."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED TELECOMUNICACIONES",
+   "codigo": "C813.11.04",
+   "unidad": "m",
+   "resumen": "Canalización teleco. HM 2 PVC 110 + tritubo PE 50",
+   "cantidad": 0.1,
+   "precio": 44.29,
+   "importe": 4.43,
+   "descripcion": "Canalización telefónica en zanja bajo acera o calzada con prisma de hormigón HNE-15, en una sección total aproximada de 450 x 860 m., con dos (2) tubos de PVC de 110 mm de diámetro + tritubo polietileno D=40 mm, con 10 cms de recubrimiento tanto superior, inferior y lateral, incluso excavación de tierras a máquina en terrenos no rocosos, tubos, soportes distanciadores cada 70 cms, cuerda guia para cables, hormigón y relleno de la capa superior con tierras procedentes de la excavación, en tongadas de menos de 25 cms, compactadas al 95% de P.N, ejecutado según normas compañia suministradora."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED TELECOMUNICACIONES",
+   "codigo": "C817.07.91",
+   "unidad": "ud",
+   "resumen": "Arqueta telef. prefabricada H",
+   "cantidad": 0.1,
+   "precio": 313.57,
+   "importe": 31.36,
+   "descripcion": "Arqueta Telefónica prefabricada tipo H prefabricada, según planos, con ventanas para entrada de conductos, incluso excavación de zanja en terreno de tipo no rocoso, 10 cms de hormigón de limpieza HM-20 N/mm2, embocadura de conductos, relleno de tierras perimetral y transporte de sobrantes a vertedero, ejecutada según pliego de condiciones o instrucciones compañia suministradora, completamente terminada, no incluidos marco y tapa."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED TELECOMUNICACIONES",
+   "codigo": "C817.07.93",
+   "unidad": "ud",
+   "resumen": "Arqueta telef. prefabricada M con tapa",
+   "cantidad": 0.1,
+   "precio": 174.66,
+   "importe": 17.47,
+   "descripcion": "Arqueta Tefónica tipo M prefabricada, según planos., con ventanas para entrada de conductos, incluso excavación de zanja en terreno de tipo no rocoso, 10 cms de hormigón de limpieza HM-20 N/mm2, embocadura de conductos, relleno de tierras perimetral y transporte de sobrantes a vertedero, ejecutada según pliego de condiciones o instrucciones compañia suministradora, completamente terminada, incluida tapa según clase correspondiente UNE-124"
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED TELECOMUNICACIONES",
+   "codigo": "C817.08.04",
+   "unidad": "ud",
+   "resumen": "Marco y tapa arqueta H",
+   "cantidad": 0.1,
+   "precio": 246.28,
+   "importe": 24.63,
+   "descripcion": "Conjunto de marco y tapa para arqueta Telefónica tipo H de clase D-400 según norma UNE-124, recibida en arqueta prefabricada, completamente terminada, para zona de tráfico rodado."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED TELECOMUNICACIONES",
+   "codigo": "C813.12.01",
+   "unidad": "ud",
+   "resumen": "Acometida red telecomunicaciones",
+   "cantidad": 0.1,
+   "precio": 190.94,
+   "importe": 19.09,
+   "descripcion": "Acometida de red telecomunicaciones formada canalización de 2 tubos de PVC de 63 mm de diámetro para alojamiento de cables, bajo aceras o calzada, incluso excavación, relleno y reposiciones.Totalmente ejecutado."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED TELECOMUNICACIONES",
+   "codigo": "C818/06.01",
+   "unidad": "ud",
+   "resumen": "Colocación de poste telecomunicaciones en nueva ubicación.",
+   "cantidad": 1.0,
+   "precio": 552.55,
+   "importe": 552.55,
+   "descripcion": "Colocación de poste de red de telecomunicaciones en nueva ubicación, incluso desvio de red aérea."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED ELÉCTRICA",
+   "codigo": "C813/11.07",
+   "unidad": "ud",
+   "resumen": "Acometida red eléctrica",
+   "cantidad": 6.0,
+   "precio": 650.63,
+   "importe": 3903.78,
+   "descripcion": "Acometida de red eléctrica formada canalización de 2 tubos de PE de 160 mm de diámetro para alojamiento de cables de energía eléctrica, incluso armario de tipo AV08 , ya sea sobre hornacina o empotrado en muro de cerramiento, situado en vía pública, según normatIva compañia suministradora, bajo aceras o calzada, incluso excavación, relleno y reposiciones necesarias. Totalmente ejecutado, incluidas demoliciones, excavación necesaria, etc...Incluye todos los trabajos necesarios desde la arqueta de conexión de la red general hasta el punto de conexión particular en AV08."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED ELÉCTRICA",
+   "codigo": "C813/11.11",
+   "unidad": "m",
+   "resumen": "Canalización eléctrica hormigón 4 tubos 160 mm+ Tritubo PE 50 mm",
+   "cantidad": 351.0,
+   "precio": 53.56,
+   "importe": 18799.56,
+   "descripcion": "Canalización para instalación red eléctrica, en zanja bajo calzada o acera, con prisma de hormigón HNE-15, en una sección total aproximada de 450 x 1150 m., con cuatro (4) tubos de Polietileno de 160 mm de diámetro, con mínimo de 10 cms de recubrimiento superior, y 5 cms de recubrimiento inferior y lateral, incluso excavación de tierras a máquina en terrenos no rocosos, tubos, cuerda guia para cables, hormigón y relleno de la capa superior con tierras procedentes de la excavación, en tongadas de menos de 25 cms, compactadas al 95% de P.N, ejecutado según normas compañia suministradora."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED ELÉCTRICA",
+   "codigo": "C817/07.11",
+   "unidad": "ud",
+   "resumen": "Arqueta red eléctrica homologada con tapa D-400 UNE 124",
+   "cantidad": 14.0,
+   "precio": 672.64,
+   "importe": 9416.96,
+   "descripcion": "Arqueta de hormigón prefabricado homologada Viesgo, según planos, incluso demoliciones, excavaciones, reposiciones y rellenos, solera de HM-20, marco y tapa de fundición de clase D-400 según UNE-124. Totalmente terminada."
+  },
+  {
+   "capitulo": "REDES DE SERVICIOS > RED ELÉCTRICA",
+   "codigo": "C816.11.05",
+   "unidad": "ud",
+   "resumen": "Conexión red eléctrica a viviendas desde punto suministro AV08",
+   "cantidad": 6.0,
+   "precio": 706.49,
+   "importe": 4238.94,
+   "descripcion": "Conexión desde punto de suministro en vía pública en armario AV08, hasta punto de conexión en vivienda particular, para suministro de energia eléctrica una vez conexionada la red soterrada y desmontada la red aérea, garantizando el suministro eléctrico a todas las viviendas afectadas en la nueva situación. Completamente terminada y realizada por empresa autorizada de acuerdo con los parámetros e indicaciones de la compañia suministradora. Incluido canalizaciones y reposiciones necesarias. Completamente terminada y operativa."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C410/11/PCH04",
+   "unidad": "ud",
+   "resumen": "Pozo hormigón 100 cm de diámetro interior, clase D-400 H=1 / 2 m",
+   "cantidad": 12.0,
+   "precio": 572.93,
+   "importe": 6875.16,
+   "descripcion": "Pozo de registro de hormigón prefabricado, de 100 cm de diámetro interior, de altura entre 1,00 y 2,00 metros, formado por anillos de hormigón armado de 50 cms de altura y piezas de tronco de cono de hormigón armado, sobre solera de hormigón HM-20 y tapa de registro de hierro clase D-400, completamente terminado y conexionado."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C411/11.10",
+   "unidad": "ud",
+   "resumen": "Sumidero prefab. 40x40x40 cm3 , con rejilla de 30x30 cm, C-250",
+   "cantidad": 14.0,
+   "precio": 164.12,
+   "importe": 2297.68,
+   "descripcion": "Sumidero prefabricado de hormigón de dimensiones interiores 40x40x40 cm3 , con rejilla de 30x30 cm, clase C-250, completamente terminado, incluso conexiones y carga y retirada de los residuos resultantes."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C415/07/PLR02",
+   "unidad": "m",
+   "resumen": "Tubo de PVC-L-R-H/200 sección reforzada",
+   "cantidad": 77.0,
+   "precio": 41.15,
+   "importe": 3168.55,
+   "descripcion": "Tubo de PVC liso de saneamiento sin presión de diámetro nominal 200 en sección reforzada con hormigón en lecho de asiento, incluso excavación, hormigón en lecho de asiento y en refuerzo y zahorra, completamente terminado y conexionado."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C415/07/PER03",
+   "unidad": "m",
+   "resumen": "Tubo de PVC-E-R-H/315 sección reforzada",
+   "cantidad": 397.0,
+   "precio": 62.18,
+   "importe": 24685.46,
+   "descripcion": "Tubo de PVC estructurado tipo B corrugado de diámetro nominal 315 en sección reforzada con hormigón en lecho de asiento, incluso excavación, lecho de asiento, zahorra artificial y refuerzo con hrmigón HNE-20, completamente termiando."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C420.06.30",
+   "unidad": "m",
+   "resumen": "Tubo dren de 160 mm de diámetro.",
+   "cantidad": 112.0,
+   "precio": 20.81,
+   "importe": 2330.72,
+   "descripcion": "Tubo dren de 160 mm de diámetro, colocado en trasdos de muro de escollera, para evacuación de las aguas."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C421.04.01",
+   "unidad": "m3",
+   "resumen": "Relleno localizado de material drenante.",
+   "cantidad": 215.52,
+   "precio": 15.15,
+   "importe": 3265.13,
+   "descripcion": "Relleno localizado de material drenante."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C422.04.01",
+   "unidad": "m2",
+   "resumen": "Lámina geotextil 330 gr/m2",
+   "cantidad": 475.6,
+   "precio": 6.78,
+   "importe": 3224.57,
+   "descripcion": "Geotextil como elemento separador. Grupo 0."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C510/09.04",
+   "unidad": "m3",
+   "resumen": "Zahorra de central con extendedora.",
+   "cantidad": 336.3,
+   "precio": 25.83,
+   "importe": 8686.63,
+   "descripcion": "Zahorra fabricada en central con áridos clasificados, puesta en obra mediante extendedora automotriz, incluido transporte, extensión y compactación."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C542.08.11",
+   "unidad": "m2",
+   "resumen": "Capa regularización AC 22 BIN S e=5 cms áridos calizos",
+   "cantidad": 1101.2,
+   "precio": 10.1,
+   "importe": 11122.12,
+   "descripcion": "Capa de regularización de mezcla bituminosa en caliente de tipo AC 22 BIN, de 5 cms de espesor, con áridos calizos, incluido betún y riego de imprimación."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C542/08.12",
+   "unidad": "m2",
+   "resumen": "Capa de rodadura AC 16 Surf D e=5 cms áridos calizos",
+   "cantidad": 2584.0,
+   "precio": 10.74,
+   "importe": 27752.16,
+   "descripcion": "Suministro y puesta en obra de mezcla bituminosa en caliente, en capa de rodadura de 5 cms de espesor, tipo AC 16 surf D, con áridos calizos, con desgaste de los Ángeles < 25, extendida y compactada, extendida sobre capa de regularización a firme existente, incluido riego de adherencia, betún de cualquier penetración y filler de aportación."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C542.08.13",
+   "unidad": "m2",
+   "resumen": "Capa de rodadura AC 8 SURF D e=5 cms áridos calizos",
+   "cantidad": 1030.0,
+   "precio": 10.82,
+   "importe": 11144.6,
+   "descripcion": "Suministro y puesta en obra de mezcla bituminosa en caliente, en capa de rodadura de 5 cms de espesor, tipo AC 8 surf D, con áridos calizos, con desgaste de los Ángeles < 25, extendida y compactada, extendida sobre capa de regularización o firme existente, incluido riego de adherencia, betún de cualquier penetración y filler de aportación."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C574/11",
+   "unidad": "m2",
+   "resumen": "Impresión en caliente de pavimento bituminoso",
+   "cantidad": 1031.0,
+   "precio": 14.73,
+   "importe": 15186.63,
+   "descripcion": "Tratamiento de impresión en caliente de aglomerado con acabado tipo adoquinado, completamente terminado, sobre capa bituminosa de rodadura nueva no incluida, con tratamiento superficial en color negro incluido, además de todos los medios auxiliares necesarios para la completa terminación."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C570/05/DC950",
+   "unidad": "m",
+   "resumen": "Bordillo de hormigón de doble capa C5-R3,5",
+   "cantidad": 311.0,
+   "precio": 17.06,
+   "importe": 5305.66,
+   "descripcion": "Bordillo prefabricado de hormigón recto o curvo de doble capa C9-R5 , incluido excavación, hormigón , mortero y todos los trabajos auxiliares necesarias para la completa ejecución de la unidad, totalmente terminado."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C571/10.07",
+   "unidad": "m2",
+   "resumen": "Acera de baldosa de terrazo tipo Ayuntamiento peatonal",
+   "cantidad": 512.0,
+   "precio": 42.74,
+   "importe": 21882.88,
+   "descripcion": "Acera de baldosa de terrazo bicapa tipo ayuntamiento de Santa Cruz de Bezana,incluida excavación, extensión y compactación de zahorra en una capa de 20 cms de espesor, hormigón tipo HNE-20 en capa de 20 cms de espesor y colocación de baldosa de terrazo rejunteada con mortero M-450."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C571.10.08",
+   "unidad": "m2",
+   "resumen": "Acera de baldosa terrazo \"tipo Ayuntamiento\" tráfico ligero",
+   "cantidad": 42.0,
+   "precio": 47.85,
+   "importe": 2009.7,
+   "descripcion": "Acera de baldosa de terrazo bicapa tipo ayuntamiento de Santa Cruz de Bezana,incluida excavación, extensión y compactación de zahorra en una capa de 20 cms de espesor, hormigón tipo HNE-20 en capa de 20 cms de espesor con mallazo de acero 15x15 cm y 6 mm de diámetro y colocación de baldosa de terrazo rejunteada con mortero M-450."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C610.08.03",
+   "unidad": "m2",
+   "resumen": "Coronación muro escollera en hormigón armado e=10cms",
+   "cantidad": 175.5,
+   "precio": 29.71,
+   "importe": 5214.11,
+   "descripcion": "Pavimento continuo en coronación de muro de escollera de hormigón de 10 cms de espesor, con junta de dilatación y retracción según planos o criterios de la dirección de obra, realizado con HA-25/B/20/IIa, procedente de central puesto en obra mediante vertido, extendido y vibrado manual, con malla electrosoldada de 15x15 cms y 6 mm de diámetro en acero B-500 T según UNE-En 10080, con acabado superficial fratasado según indicaciones de la Dirección de Obra, incluida la parte proporcional de formación de retenidas y encofrados, juntas, ejecutado sobre coronación de muro de escollera, extendido, regleado, vibrado, rayado, curado y parte proporcional de todos los elementos necesarios para su completa ejecución."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.01",
+   "unidad": "m",
+   "resumen": "Marca vial tipo II P-RR de pintura de 10 cm de anchura.",
+   "cantidad": 1220.5,
+   "precio": 1.43,
+   "importe": 1745.32,
+   "descripcion": "Aplicación mecánica con máquina autopropulsada de pintura a base de resinas acrílicas, color blanco o amarillo, acabado satinado, textura lisa, para marca vial longitudinal continua y discontinua de 15 cms de anchura, para bordes de calzada y delimitacion de zonas o plazas de aparcamiento, Incluso microesferas de vidrio. Se incluye el replanteo, premarcaje, barrido de la superficie y todos los trabajos auxiliares necesarios."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.20",
+   "unidad": "ud",
+   "resumen": "Símbolo \"Flecha Frente\" S=1,20 m2 con pintura tipo II P-RR",
+   "cantidad": 7.0,
+   "precio": 42.94,
+   "importe": 300.58,
+   "descripcion": "Marca vial tipo II P-RR de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo \"Flecha Frente,\" para carreteras con velocidad meno de 60 km/h, de tipo M-5.2, con pintura con pintura de dos componentes y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.22",
+   "unidad": "ud",
+   "resumen": "Símbolo \"Flecha Izquierda\" S=1,51 m2 con pintura tipo II P-RR",
+   "cantidad": 1.0,
+   "precio": 50.44,
+   "importe": 50.44,
+   "descripcion": "Marca vial tipo II P-RR de pintura en símbolos e inscripciones en color amarillo. Pintado de símbolo tipo \"Flecha izquierda,\" para carreteras con velocidad menor de 60 km/h, de tipo M-5.2, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.23",
+   "unidad": "ud",
+   "resumen": "Símbolo \"Flecha Izq-Der\" S=2,49 m2 con pintura tipo II P-RR",
+   "cantidad": 2.0,
+   "precio": 72.93,
+   "importe": 145.86,
+   "descripcion": "Marca vial tipo II P-RR de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo \"Flecha izquierda-derecha,\" para carreteras con velocidad menor de 60 km/h, de tipo M-5.2, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.24",
+   "unidad": "ud",
+   "resumen": "Símbolo \"Velocidad max 20\" con pintura tipo II P-RR",
+   "cantidad": 7.0,
+   "precio": 71.53,
+   "importe": 500.71,
+   "descripcion": "Marca vial tipo II P-RR de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo \"Velocidad max 20 km/h,\" de dimensiones aproximzdas de 3,5x2,0 metros, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.25",
+   "unidad": "ud",
+   "resumen": "Símbolo \"STOP\" con pintura tipo II P-RR",
+   "cantidad": 1.0,
+   "precio": 74.59,
+   "importe": 74.59,
+   "descripcion": "Marca vial tipo II P-RR de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo \"STOP,\" tipo M-6.4, para velocidades de vías menores de 60 km/h, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.26",
+   "unidad": "ud",
+   "resumen": "Símbolo \"Ceda el paso\" con pintura tipo II P-RR",
+   "cantidad": 3.0,
+   "precio": 48.6,
+   "importe": 145.8,
+   "descripcion": "Marca vial tipo II P-RR de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo \"Ceda el paso,\" tipo M-6.5, , de dimensiones 3,80x1,20 metros, para velocidades de vías menores de 60 km/h, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.27",
+   "unidad": "ud",
+   "resumen": "Símbolo \"Peatón\" con pintura tipo II P-RR",
+   "cantidad": 9.0,
+   "precio": 37.97,
+   "importe": 341.73,
+   "descripcion": "Marca vial tipo II P-RR de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo \"Peatón,\" de dimensiones aproximzdas de 2,00x1,0 metros, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C700-11.28",
+   "unidad": "m2",
+   "resumen": "Marca vial tipo II P-RR de pintura en símbolos (cebreados)",
+   "cantidad": 120.1,
+   "precio": 22.45,
+   "importe": 2696.25,
+   "descripcion": "Marca vial tipo II P-RR de pintura en símbolos e inscripciones en color blanco.Pintado de símbolos de tipo cebreados, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C701/05/AG.31",
+   "unidad": "ud",
+   "resumen": "Señal vertical octogonal tipo R-2 (STOP) acero 2A=60 cm, RA 2",
+   "cantidad": 1.0,
+   "precio": 185.25,
+   "importe": 185.25,
+   "descripcion": "Señal vertical de circulación octogonal tipo R-2 (STOP) de acero galvanizado, de 60 cm de doble apotema, con retrorreflectancia RA 2, completamente colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C701/05/AG.13",
+   "unidad": "ud",
+   "resumen": "Señal vertical triangular tipos P y R acero L=90 cm, RA 2",
+   "cantidad": 1.0,
+   "precio": 182.07,
+   "importe": 182.07,
+   "descripcion": "Señal vertical de circulación triangular tipos P y R de acero galvanizado, de 90 cm de lado, con retrorreflectancia RA 2, competamente colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C701/05/AG.23",
+   "unidad": "ud",
+   "resumen": "Señal vertical cuadrada tipos R y S acero L=60 cm, RA 2.",
+   "cantidad": 2.0,
+   "precio": 152.39,
+   "importe": 304.78,
+   "descripcion": "Señal vertical de circulación cuadrada tipos R y S de acero galvanizado, de 60x60 cm de lado, con retrorreflectancia RA 2."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C704/11.02",
+   "unidad": "m",
+   "resumen": "Barrera metálica doble onda, sin separador",
+   "cantidad": 94.0,
+   "precio": 39.0,
+   "importe": 3666.0,
+   "descripcion": "Barrera de seguridad metálica Normal/N2/W5/A, sin separador, pintada de fábrica en su cara posterior con pintura termolacada, instalada mediante hinca."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C704/11.54",
+   "unidad": "ud",
+   "resumen": "Abatimiento tipo H de 4 m.",
+   "cantidad": 1.0,
+   "precio": 297.95,
+   "importe": 297.95,
+   "descripcion": "Abatimiento de barrera de seguridad metálica, pintada de fábrica en su cara posterior con pintura termolacada, tipo H de 4 m de longitud."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y DEFENSAS",
+   "codigo": "C709/11.01",
+   "unidad": "ud",
+   "resumen": "Separador de carril tipo 1",
+   "cantidad": 20.0,
+   "precio": 66.06,
+   "importe": 1321.2,
+   "descripcion": "Separador de carril tipo 1"
+  },
+  {
+   "capitulo": "ILUMINACIÓN",
+   "codigo": "C810/11.03",
+   "unidad": "ud",
+   "resumen": "Columna tipo 1 PRFV 8 m de altura color blanco",
+   "cantidad": 18.0,
+   "precio": 753.64,
+   "importe": 13565.52,
+   "descripcion": "Columna troncocónica tipo 1, de poliéster reforzado con fibra de vidrio de 8 m de altura, incluso cimentación de hormigón, con pernos de anclaje, incluido conductor de cobre RV-K de 3x2,5mm desde caja hasta punto conexión a luminaria, completamente instalado, incluido carga y transporte de los productos resultantes a punto de Gestión autorizado."
+  },
+  {
+   "capitulo": "ILUMINACIÓN",
+   "codigo": "C810/11.22",
+   "unidad": "ud",
+   "resumen": "Columna tipo 1 PRFV 4 m de altura color blanco",
+   "cantidad": 6.0,
+   "precio": 561.9,
+   "importe": 3371.4,
+   "descripcion": "Columna troncocónica tipo 1, de poliéster reforzado con fibra de vidrio de 4 m de altura, incluso cimentación de hormigón, con pernos de anclaje, incluido conductor de cobre RV-K de 3x2,5mm desde caja hasta punto conexión a luminaria, completamente instalado, incluido carga y transporte de los productos resultantes a punto de Gestión autorizado."
+  },
+  {
+   "capitulo": "ILUMINACIÓN",
+   "codigo": "C812/11.21",
+   "unidad": "ud",
+   "resumen": "Luminaria LED vial en columna de 8 m según estudio",
+   "cantidad": 6.0,
+   "precio": 437.99,
+   "importe": 2627.94,
+   "descripcion": "Luminaria de Led tipo 1, modelo TECEO equivalente, según estudio luminotécnico, colocada en columna troncocónica de poliester de 8 metros de altura, completamente conexionada y regulada. incluso retirada de la existente si se trata de sustitución y piezas auxiliares necesarias."
+  },
+  {
+   "capitulo": "ILUMINACIÓN",
+   "codigo": "C812.11.22",
+   "unidad": "ud",
+   "resumen": "Luminaria LED vial en columna de 4 m según estudio",
+   "cantidad": 6.0,
+   "precio": 449.68,
+   "importe": 2698.08,
+   "descripcion": "Luminaria de Led tipo 1, modelo KAZU o equivalente, según estudio luminotécnico, colocada en columna troncocónica de poliester de 4 metros de altura, completamente conexionada y regulada. incluso retirada de la existente si se trata de sustitución y piezas auxiliares necesarias."
+  },
+  {
+   "capitulo": "ILUMINACIÓN",
+   "codigo": "C814/11.55",
+   "unidad": "m",
+   "resumen": "Conductor cobre aislamiento RV-K 4 x 6 mm2.",
+   "cantidad": 801.0,
+   "precio": 6.64,
+   "importe": 5318.64,
+   "descripcion": "Conductor de cobre con aislamiento RV-K de 4 x 6 mm2 de sección, de 0,6/1 kv instalado en canalización soterrada de red de iluminación y completamente conexionado. con todos los trabajos auxiliares necesarios."
+  },
+  {
+   "capitulo": "RESTAURACIÓN PAISAJISTICA",
+   "codigo": "C820/04.02",
+   "unidad": "m3",
+   "resumen": "Suministro y extendido de tierra vegetal 1º",
+   "cantidad": 83.8,
+   "precio": 23.33,
+   "importe": 1955.05,
+   "descripcion": "Suministro y extendido de tierra vegetal rica en materia orgánica y alta concentración en arena de sílice. entre el 30/40 % en un espesor mínimo de 10 cms para garantizar el correcto desarrollo del cesped."
+  },
+  {
+   "capitulo": "RESTAURACIÓN PAISAJISTICA",
+   "codigo": "C822/04.21",
+   "unidad": "m2",
+   "resumen": "Siembra manual a base de gramíneas y herbáceas.",
+   "cantidad": 556.0,
+   "precio": 2.08,
+   "importe": 1156.48,
+   "descripcion": "Siembra manual de festuca arrundinacea en aquellas zonas donde se precise debido a la ejecución de las obras o para restauración ambiental de la parcela, a razón entre la siembra y resiembra de calvas de 50-70 gr/m2, comprendiendo el fresado y reperfilado del terreno, distribución de fertilizante de liberación controlada Scott 2-3 meses, NPK 16-8-16 + MgO a razón de 35 gr/m2 detras de la primera siega. Será necesario para la siembra todas las buenas practicas que indique el el fabricante de la semilla a utilizar."
+  },
+  {
+   "capitulo": "REPOSICIONES Y CIERRES",
+   "codigo": "C610/0501.A25",
+   "unidad": "m3",
+   "resumen": "Hormigón HNE-20 en cimentación de muro",
+   "cantidad": 23.04,
+   "precio": 105.3,
+   "importe": 2426.11,
+   "descripcion": "Hormigón en cimentación de muro de cierre de bloques de mamposteria o bloques"
+  },
+  {
+   "capitulo": "REPOSICIONES Y CIERRES",
+   "codigo": "C654/05.01",
+   "unidad": "m3",
+   "resumen": "Mampostería en seco.",
+   "cantidad": 104.4,
+   "precio": 145.18,
+   "importe": 15156.79,
+   "descripcion": "Formación de muro de cierre en mampostería ordinaría de piedra selecionada sin labra y sin mortero, con piedras de varias dimensiones."
+  },
+  {
+   "capitulo": "REPOSICIONES Y CIERRES",
+   "codigo": "C806/04.05",
+   "unidad": "m2",
+   "resumen": "Reposición cierre tipo Hércules",
+   "cantidad": 50.0,
+   "precio": 3.16,
+   "importe": 158.0,
+   "descripcion": "Reposición de cierre de malla electrosoldada tipo Hércules, incluido retirada y reubicación."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "C908.01",
+   "unidad": "PA",
+   "resumen": "GESTIÓN DE RESIDUOS",
+   "cantidad": 1.0,
+   "precio": 7933.94,
+   "importe": 7933.94,
+   "descripcion": "Partida alzada de abono integro para gestión de residuos de la construcción, según estudio de gestión de residuos incluido en proyecto."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "C909.01",
+   "unidad": "PA",
+   "resumen": "SEGURIDAD Y SALUD",
+   "cantidad": 1.0,
+   "precio": 3461.82,
+   "importe": 3461.82,
+   "descripcion": "Partida alzada de abono integro para Seguridad y Salud durante la ejecución de las obras, según estudio de seguridad y salud incluido en el presente proyecto."
+  }
+ ]
+}

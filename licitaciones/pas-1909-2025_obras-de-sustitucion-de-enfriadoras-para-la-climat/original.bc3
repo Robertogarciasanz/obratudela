@@ -1,0 +1,949 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%0200|%|Medios auxiliares|2|290814|0|
+~C|%CI|%|Costes indirectos..(s/total)|3.45|020525|0|
+~C|01#||OBRA CIVIL|61236.51|080206|0|
+~D|01#|1.1\1\1\1.2\1\1\1.3\1\1\1.4\1\1\|
+~C|02#||ELECTRICIDAD|217802.49|080206|0|
+~D|02#|02.1\1\1\02.2\1\1\02.4\1\1\02.5\1\1\02.6\1\1\02.7\1\1\|
+~C|02.1#||ACOMETIDAS|76065.63|260715|0|
+~D|02.1#|2.1.1\1\292\2.1.2\1\25\2.1.3\1\197\2.1.4\1\280\|
+~C|02.2#||CUADROS|105594.37|260209|0|
+~D|02.2#|2.2.1\1\1\2.2.2\1\1\2.2.3\1\1\2.2.4\1\88\|
+~C|02.4#||ALUMBRADO|959.8|080206|0|
+~D|02.4#|2.4.2\1\3\2.4.3\1\8\2.4.4\1\3\2.4.6\1\8\|
+~C|02.5#||FUERZA|284.16|260209|0|
+~D|02.5#|2.5.1\1\12\|
+~C|02.6#||DATOS Y COMUNICACIONES|166.01|090222|0|
+~D|02.6#|2.6.1\1\100\2.6.2\1\2\2.6.3\1\1\|
+~C|02.7#||GESTIÓN CENTRALIZADA|34732.52|190210|0|
+~D|02.7#|2.7.1\1\1\2.7.2\1\4\2.7.3\1\6\2.7.4\1\18\2.7.5\1\1\2.7.6\1\6\2.7.7\1\4\|
+~C|03#||CLIMATIZACIÓN|984457.8|290814|0|
+~D|03#|03.1\1\1\03.4\1\1\03.5\1\1\|
+~C|03.1#||MAQUINAS|662167.28|290814|0|
+~D|03.1#|03.1.1\1\2\03.1.2\1\2\|
+~C|03.1.1|UD|ENFRIADORA 851 KW RECUPERADOR|176219.29|290814|0|
+~D|03.1.1|mt42bch105fp\1\1\BACNET\1\1\ANALREDES\1\1\CONTTERM\1\1\PANELESLAT\1\1\mt42www030\1\2\mt37www060k\1\2\mt37www040e\1\2\mt42www040\1\4\mt37sgl020d\1\2\mt42www050\1\4\mt37svs010h\1\2\30XBEZE0900A_\1\1\mo005\1\24\mo104\1\24\%0200\1\0.02\%CI\1\0.0345\|
+~C|03.1.2|UD|ENDRIADORA 864 KW|154864.35|290814|0|
+~D|03.1.2|mt42bch105fp4\1\1\BACNET\1\1\ANALREDES\1\1\CONTTERM\1\1\PANELESLAT\1\1\mt42www030\1\2\mt37www060k\1\2\mt37www040e\1\2\mt42www040\1\4\mt37sgl020d\1\2\mt42www050\1\4\mt37svs010h\1\2\mo005\1\24\mo104\1\24\%0200\1\0.02\%CI\1\0.0345\|
+~C|03.4#||RED DE DISTRIBUCIÓN DE AGUA|302546.72|290814|0|
+~D|03.4#|3.4.1\1\160\3.4.2\1\1\3.4.3\1\7\3.4.5\1\362\3.4.6\1\78\3.4.7\1\38\03.5.4\1\180\3.4.9\1\346\3.4.10\1\40\3.4.11\1\6\3.4.12\1\14\3.4.13\1\18\3.4.14\1\116\3.4.15\1\4\3.4.16\1\27\03.5.3\1\12\3.4.18\1\14\3.4.19\1\2\3.4.20\1\2\3.4.21\1\8\3.4.22\1\2\9.4.23\1\6\9.4.24\1\6\9.4.25\1\1\|
+~C|03.5#||ACS|19743.8|231114|0|
+~D|03.5#|03.5.1\1\2\03.5.2\1\2\03.5.3\1\4\03.5.4\1\60\|
+~C|03.5.1|UD|ACUMULADOR ACS 1500 LITROS|2883.4|121223|0|
+~D|03.5.1|U01FY105\1\3.5\U01FY110\1\3.5\ACUM3000\1\1\%CI\1\0.0345\|
+~C|03.5.2|Ud|INTERCAMBIADOR DE PLACAS ACERO INOXIDABLE AISI 316 500 KW|3350.96|231114|0|
+~D|03.5.2|mt38csg310B\1\1\mt37sve010d\1\4\mt42www040\1\4\mt42www050\1\4\mt38www011\1\1\mo003\1\1.104\mo101\1\1.104\%CI\1\0.0345\|
+~C|03.5.3|Ud|Trabajos  conexion de cto. hidraulico  climatización DN65|192.47|070125|0|
+~D|03.5.3|mo003\1\5\mo101\1\5\%CI\1\0.0345\|
+~C|03.5.4|m|TUBERIA DE DISTRIBUCION AGUA DE CLIMATIZACIÓN PP-R RP 160 mm|108.42|140216|0|
+~D|03.5.4|mo003\1\0.106\mo101\1\0.106\UTNIRCL16017\1\1\AB115160AZ\1\1.1\NT17160MM\1\0.1\NG9017160MM\1\0.1\mt17coe080hc\1\1.5\%CI\1\0.0345\|
+~C|04#||VARIOS|12695.43|080206|0|
+~D|04#|04.1\1\1\04.2\1\1\04.3\1\1\|
+~C|04.1#||SEGURIDAD Y SALUD|4329.76|260209|0|
+~D|04.1#|4.1.1\1\1\4.1.2\1\1\4.1.3\1\1\4.1.4\1\1\|
+~C|04.2#||GESTION DE RESIDUOS|2842.98|200210|0|
+~D|04.2#|8.2.1\1\379.57\|
+~C|04.3#||CONTROL DE CALIDAD|5522.69|080206|0|
+~D|04.3#|8.3.1\1\1\8.3.2\1\6\8.3.3\1\1\8.3.4\1\4\8.3.5\1\1\8.3.6\1\1\8.3.7\1\1\|
+~C|1.1#||DEMOLICIONES Y ACTUACIONES PREVIAS|23028.24|080206|0|
+~D|1.1#|1.1.1\1\1\1.1.2\1\1\1.1.3\1\1\1.1.4\1\1\|
+~C|1.1.1#||REVESTIMIENTOS Y ALBAÑILERIA|11986.5|080206|0|
+~D|1.1.1#|1.1.1.1\1\373\1.1.1.2\1\402\1.1.1.3\1\2\|
+~C|1.1.1.1|M2|DEMOLICION DE TABIQUE DE BLOQUE|8.86|080206|0|
+~D|1.1.1.1|U01AA007\1\0.075\U01AA011\1\0.3\U02AK001\1\0.2\%CI\1\0.0345\|
+~C|1.1.1.2|m²|Retirada de capa de protección formada por 10 cm de espesor de g|20.48|070125|0|
+~D|1.1.1.2|mo111\1\1\%CI\1\0.0345\|
+~C|1.1.1.3|m²|Demolición de partición exterior de fábrica revestida, formada p|224.38|070125|0|
+~D|1.1.1.3|mo113\1\5\U01AA007\1\5\%CI\1\0.0345\|
+~C|1.1.2#||INSTALACIONES|10465.48|260209|0|
+~D|1.1.2#|1.1.2.1\1\2\1.1.2.2\1\280\1.1.2.3\1\3\1.1.2.4\1\4\|
+~C|1.1.2.1|UD|DESMONTAJE DE ENFRIADORA|1460.96|260209|0|
+~D|1.1.2.1|M02GE110\1\5\mo004\1\5\mo103\1\5\%0200\1\0.02\%CI\1\0.0345\|
+~C|1.1.2.2|ml|RETIRADA DE TUBERIA DE CLIMATIZACIÓN EXISTENTE|22.35|070125|0|
+~D|1.1.2.2|U01AA008\1\0.5\U01AA011\1\0.5\%CI\1\0.0345\|
+~C|1.1.2.3|UD|DESMONTAJE DE BOMBA EXISTENTE|223.4|070125|0|
+~D|1.1.2.3|U01AA008\1\5\U01AA011\1\5\%CI\1\0.0345\|
+~C|1.1.2.4|UD|DESMONTAJE DE INSTALACIÓN ELECTRICA EXISTENTE|153.84|260209|0|
+~D|1.1.2.4|U01FY630\1\5\M02GE110\1\0.2\%CI\1\0.0345\|
+~C|1.1.3#||PROTECCIONES|486.9|111223|0|
+~D|1.1.3#|1.1.3.1\1\1\|
+~C|1.1.3.1|ud|EXTRACTOR DE POLVO OBRA  AL EXTERIOR|486.9|111223|0|
+~D|1.1.3.1|P21EG070\1\1\mo003\1\3\mo004\1\3\%CI\1\0.0345\|
+~A|1.1.3.1|galvanizar\acero\extractor\directo\grupo\ventilación\caja\equipo\centrífugo\extracción\control\mecánico\|
+~C|1.1.4#||CARPINTERIA|89.36|070125|0|
+~D|1.1.4#|1.1.4.1\1\2\|
+~C|1.1.4.1|ud|RETIRADA DE PUERTA|44.68|070125|0|
+~D|1.1.4.1|U01AA008\1\1\U01AA011\1\1\%CI\1\0.0345\|
+~C|1.2#||ALBAÑILERIA, FONTANERIA Y SANEAMIENTO|3980.75|080206|0|
+~D|1.2#|1.2.1\1\1\1.2.2\1\1\1.2.3\1\1\|
+~C|1.2.1#||FONTANERIA|416.33|080206|0|
+~D|1.2.1#|1.2.1.1\1\20\1.2.1.2\1\1\|
+~C|1.2.1.1|ML|TUBERÍA DE MULTICAPA DE 20/22 mm.|18.73|080206|0|
+~D|1.2.1.1|U01FY105\1\0.2\U01FY110\1\0.2\COQ20\1\1\U24LA006\1\1\U24LD010\1\0.3\%CI\1\0.0345\|
+~C|1.2.1.2|UD|LLAVE PASO BOLA 22x20|41.73|080206|0|
+~D|1.2.1.2|U01FY105\1\0.88\U01FY110\1\1\U26AR003\1\1\%CI\1\0.0345\|
+~C|1.2.2#||SANEAMIENTO|155.85|080206|0|
+~D|1.2.2#|1.2.2.1\1\1\1.2.2.2\1\15\|
+~C|1.2.2.1|ud|PUNTO DE DESAGÜE ELEMENTO|38.85|080206|0|
+~D|1.2.2.1|U01FY105\1\0.7\U01FY110\1\0.7\U25AA006\1\2.5\U25DA006\1\0.25\U25DD006\1\0.15\U25XP001\1\0.02\%CI\1\0.0345\|
+~C|1.2.2.2|m|Red de pequeña evacuación, colocada superficialmente, de PVC 40|7.8|290814|0|
+~D|1.2.2.2|mt36tit400b\1\1\mt36tit010bc\1\1.05\mt11var009\1\0.023\mt11var010\1\0.011\op00ato010\1\1\op00mar010\1\1\op00tal010\1\1\mo007\1\0.08\mo105\1\0.04\%0200\1\0.02\|
+~C|1.2.3#||CERRAMIENTOS INTERIORES Y ALBAÑILERÍA GENERAL|3408.57|290814|0|
+~D|1.2.3#|1.2.3.7\1\20\1.2.3.12\1\67.2\|
+~C|1.2.3.12|mÂ²|Muro de carga de 20 cm de espesor de fÃ¡brica de bloque 2 CV de|42.69|290814|0|
+~D|1.2.3.12|mt03bhp020xba\1\8.4\mt03bhp021t\1\0.021\mt03bhp022t\1\0.536\mt08aaa010a\1\0.004\mt01arg005a\1\0.011\mt08cem011a\1\2.111\mq06hor010\1\0.005\mo021\1\0.439\mo114\1\0.5\%0200\1\0.02\|
+~C|1.2.3.7|m²|RECRECIDO HORMIGON LIGERO 6 CM|26.99|290814|0|
+~D|1.2.3.7|mt16pea020a\1\1.05\mt01arl030ab\1\0.063\mt08cem011a\1\12\mt08aaa010a\1\0.003\mt09mor010c\1\0.02\mq06hor010\1\0.038\mo020\1\0.223\mo113\1\0.223\%0200\1\0.02\|
+~C|1.3#||CARPINTERIA Y CERRAJERIA|31661.24|290814|0|
+~D|1.3#|1.3.1\1\1\1.3.2\1\1\|
+~C|1.3.1#||CARPINTERIA  Y VIDRIO|2514.24|290814|0|
+~D|1.3.1#|1.3.1.8\1\2\|
+~C|1.3.1.2|m²|Imprimación antioxidante sobre superficie de acero.|4.9|290814|0|
+~D|1.3.1.2|mt27pfi200a\1\0.125\mq07ple010bg\1\0.01\mo038\1\0.07\mo076\1\0.07\%0200\1\0.02\|
+~C|1.3.1.3|m²|Esmalte sobre estructura de acero.|26.99|290814|0|
+~D|1.3.1.3|mt27pfi200a\1\0.125\mt27ess200c\1\0.154\mq07ple010bg\1\0.01\mo038\1\0.837\mo076\1\0.142\%0200\1\0.02\|
+~C|1.3.1.4|kg|Acero en vigas.|2.7|011223|0|
+~D|1.3.1.4|mt07ala010dab\1\1\mq08sol020\1\0.018\mo047\1\0.018\mo094\1\0.01\%CI\1\0.0345\|
+~C|1.3.1.5|ud|Bancada metálica soportación enfriadoras|8977.89|011223|0|
+~D|1.3.1.5|ESTRUCSIK\1\1\mo047\1\4\mo094\1\4\%CI\1\0.0345\|
+~C|1.3.1.6|Ud|Apoyo equipos de bombeo con cubierta de protección|258.3|011223|0|
+~D|1.3.1.6|APYSC\1\1\SILENTB\1\1\mo047\1\0.5\mo094\1\0.5\%CI\1\0.0345\|
+~C|1.3.1.7|ud|Estructura de Apoyo de colector a suelo|2029.15|011223|0|
+~D|1.3.1.7|ESTCCOLEC\1\1\mo047\1\4\mo094\1\4\%CI\1\0.0345\|
+~C|1.3.1.8|Ud|Puerta cortafuegos de acero galvanizado homologada, EI2 60-C5, d|1257.12|290814|0|
+~D|1.3.1.8|mt26pca020dAb\1\1\mt26pca100Da\1\2\mt26pca105a\1\1\mt26pca110y\1\1\mt26pca130a\1\2\op00ato010\1\1\mo020\1\1.331\mo077\1\1.331\mo003\1\0.231\mo102\1\0.231\%0200\1\0.02\|
+~C|1.3.2#||CERRAJERIA|29147|290814|0|
+~D|1.3.2#|1.3.1.2\1\20\1.3.1.3\1\20\1.3.1.4\1\1257.6\1.3.1.5\1\2\1.3.1.6\1\12\1.3.1.7\1\2\|
+~C|1.4#||PINTURA Y LIMPIEZAS|2566.28|180210|0|
+~D|1.4#|1.4.1\1\400\1.4.2\1\2\|
+~C|1.4.1|M2|PINTURA PLASTICA. COLORES CLAROS|5.12|180210|0|
+~D|1.4.1|mo038\1\0.1\mo076\1\0.1\U36CA020\1\0.3\%CI\1\0.0345\|
+~C|1.4.2|UD|LIMPIEZA FINAL DE OBRA|259.14|210210|0|
+~D|1.4.2|U01AA011\1\3\U01AA020\1\5\%CI\1\0.0345\|
+~C|2.1.1|M|ACOMETIDA 3x(2x185)+TT mm²|203.22|111223|0|
+~D|2.1.1|U01FY630\1\0.2\U01FY635\1\0.2\mt35cun010o1\1\7\%CI\1\0.0345\|
+~C|2.1.2|M|Bandeja perforada de PC, color gris RAL 7035, de 60x200 mm, res|27.29|080719|0|
+~D|2.1.2|mo002\1\0.201\mo102\1\0.09\MT35UNE002E\1\1\mt35une006a\1\0.667\%CI\1\0.0345\|
+~C|2.1.3|m|Bandeja perforada de PC, color gris RAL 7035, de 60x400 mm, res|68.02|080719|0|
+~D|2.1.3|mo002\1\0.201\mo102\1\0.09\mt35une001e\1\1\MT35UNE003F\1\1\mt35une006a\1\0.667\%CI\1\0.0345\|
+~C|2.1.4|M|ACOMETIDA 4x6+TT mm²|9.44|260715|0|
+~D|2.1.4|U01FY630\1\0.2\U01FY635\1\0.2\U30JW900\1\0.8\U30JA25\1\1\%CI\1\0.0345\|
+~C|2.2.1|UD|MODIFICACIÓN EN CGBT|9970.11|060319|0|
+~D|2.2.1|U01FY630\1\1\U01FY635\1\1\U30JW900\1\1\INT1\1\4\DIF\1\4\ENVCG\1\1\%CI\1\0.0345\|
+~C|2.2.2|ud|CS SALA FRIO|37001.19|260209|0|
+~D|2.2.2|O01OB200\1\5\CS-ALLURA\1\1\P01DW090\1\1\%CI\1\0.0345\|
+~C|2.2.3|ud|CS CLIMATIZACION|52814.19|260209|0|
+~D|2.2.3|O01OB200\1\10\PANEL\1\1\P01DW090\1\1\%CI\1\0.0345\|
+~C|2.2.4|ud|ADECUACIÓN DE CIRCUITOS|66.01|260209|0|
+~D|2.2.4|O01OB200\1\1\SAIAUX1\1\1\P01DW090\1\10\%CI\1\0.0345\|
+~C|2.4.2|ud|EQUIPO DE  EMERGENCIA HIDRA LD N3 160 LM|55.05|190210|0|
+~D|2.4.2|U01FY630\1\1\EME160LM\1\1\U30JW900\1\4\%CI\1\0.0345\|
+~C|2.4.3|ud|PTOS.LUZ FALSO TECHO|27.65|080206|0|
+~D|2.4.3|U01FY630\1\0.1\U30JW120\1\6\U30ER115\1\18\%CI\1\0.0345\|
+~C|2.4.4|ud|PTOS.LUZ EMERGENCIA FALSO TECHO|38.03|080206|0|
+~D|2.4.4|U01FY630\1\1\U30JW120\1\10\U30JW900\1\1\U30JW001\1\30\U30KA550\1\1\%CI\1\0.0345\|
+~C|2.4.6|ud|LUMINARIA ESTANCA 40 W 1200 MM|57.42|060319|0|
+~D|2.4.6|U01FY630\1\0.2\WT120C\1\1\U30JW900\1\4\%CI\1\0.0345\|
+~C|2.5.1|ud|PTOS.DE FUERZA BAJO TUBO|23.68|260209|0|
+~D|2.5.1|O01OB200\1\0.13\O01OB210\1\0.13\P15GB020\1\10\P15GA020\1\30\P01DW090\1\1\%CI\1\0.0345\|
+~C|2.6.1|m|CABLE S/STP CAT. 6|1.58|090222|0|
+~D|2.6.1|U01FY630\1\0.01\U01FY635\1\0.01\U30JW805\1\1\%CI\1\0.0345\|
+~C|2.6.2|Ud|Conexión a Conector|2.08|070125|0|
+~D|2.6.2|U01FY630\1\0.1\%CI\1\0.0345\|
+~C|2.6.3|ud|Certificación Toma Cat6|3.85|070125|0|
+~D|2.6.3|U01FY635\1\0.1\U01FY630\1\0.1\%CI\1\0.0345\|
+~C|2.7.1|ud|CUADRO DE GESTIÓN CENTRALIZADA|12049.02|190210|0|
+~D|2.7.1|U01FY630\1\25\GEST01\1\1\GEST02\1\1\GEST03\1\1\GEST5\1\1\%CI\1\0.0345\|
+~C|2.7.2|ud|SONDA DE PRESIÓN DIFERENCIAL TUBERÍAS|682.68|190210|0|
+~D|2.7.2|U01FY630\1\1\DP2500-R8-AZ\1\1\GEST03\1\1\%CI\1\0.0345\|
+~C|2.7.3|UD|CONTADOR DE ENERGÍA TERMICA  6"|988.91|140216|0|
+~D|2.7.3|U01FY630\1\1\CONT3\1\1\%CI\1\0.0345\|
+~C|2.7.4|ud|SONDA DE TEMPERATURA DE INMERSIÓN|175.39|250423|0|
+~D|2.7.4|5123104010\1\2\mo002\1\4\%CI\1\0.0345\|
+~C|2.7.5|ud|INGENIERIA DE INTEGRACIÓN DE CLIMATIZACIÓN|9310.5|190423|0|
+~D|2.7.5|mo-PEMCLIM\1\180\%CI\1\0.0345\|
+~C|2.7.6|ud|INTEGRACIÓN ANALIZADOR DE REDES|155.18|020223|0|
+~D|2.7.6|mo-IntAR05\1\1\%CI\1\0.0345\|
+~C|2.7.7|ud|INTEGRACIÓN ENFRIADORAS|155.18|020223|0|
+~D|2.7.7|mo-IntEnfriad\1\1\%CI\1\0.0345\|
+~C|3.4.1|m|TUBERIA DE DISTRIBUCION AGUA DE CLIMATIZACIÓN PP-R RP 200 mm|189.94|140216|0|
+~D|3.4.1|UTNIRCL20017\1\1\AB115200AZ\1\0.96\NT17200MM\1\0.1\NG9017200MM\1\0.1\mt17coe080hc\1\2\%CI\1\0.0345\mo003\1\0.106\mo101\1\0.106\|
+~C|3.4.10|Ud|Manguito antivibratorio doble onda DN-150 ( 6"), Bridas PN10|132.63|121223|0|
+~D|3.4.10|mo003\1\1\mo101\1\1\ANTI6\1\1\%CI\1\0.0345\|
+~C|3.4.11|Ud|Filtro de agua DN 150 6"|245.39|121223|0|
+~D|3.4.11|mo003\1\1\mo101\1\1\FILTR\1\1\%CI\1\0.0345\|
+~C|3.4.12|Ud|Válvula de retención embridada de clapeta partida DN125|273.32|121223|0|
+~D|3.4.12|mo003\1\1\mo101\1\1\RETORNO\1\1\%CI\1\0.0345\|
+~C|3.4.13|Ud|Conjunto Manometro de esfera con 3 válvulas|37.7|121223|0|
+~D|3.4.13|mo003\1\0.2\mo101\1\0.2\PUENTEMAN\1\1\%CI\1\0.0345\|
+~C|3.4.14|Ud|Señalización de Tuberias|23.21|121223|0|
+~D|3.4.14|mo003\1\0.2\mo101\1\0.2\SEÑALIZACION\1\1\%CI\1\0.0345\|
+~C|3.4.15|Ud|Manometro de glicerina|17.01|121223|0|
+~D|3.4.15|mo003\1\0.2\mo101\1\0.2\MANOMETRO\1\1\%CI\1\0.0345\|
+~C|3.4.16|Ud|Termometro de esfera 1/2" (0ºC a 120ºC)|23.21|121223|0|
+~D|3.4.16|mo003\1\0.2\mo101\1\0.2\TERMOME\1\1\%CI\1\0.0345\|
+~C|3.4.18|ud|Bomba Rotor Seco Giga2.0|5431.18|121223|0|
+~D|3.4.18|mo003\1\5\mo101\1\5\BOMB1\1\1\BACK\1\1\%CI\1\0.0345\|
+~C|3.4.19|Ud|Colector PPR Compuesto con FV: NIRON CLIMA SDR 11/Serie5 D=450mm|2753.1|300518|0|
+~D|3.4.19|UTNIRCL45017\1\4\33168458\1\0.55\mo003\1\10\mo101\1\10\%CI\1\0.0345\|
+~C|3.4.2|Ud|PUNTO DE LLENADO SISTEMA DE REFRIGERACIÓN|230.56|290814|0|
+~D|3.4.2|mt37tpu413a\1\10\mt37tpu013ae\1\10\mt37sve010b\1\2\mt37www060b\1\1\mt37cic020a\1\1\mt37svr010a\1\1\mt17coe055ci\1\10\mt17coe110\1\0.25\mo003\1\1.305\mo101\1\1.305\%0200\1\0.02\%CI\1\0.0345\|
+~C|3.4.20|ml|Tubería PPR Compuesto con FV: NIRON CLIMA SDR 11/Serie5 D=100mm|177.73|300518|0|
+~D|3.4.20|UTNIRCL63017\1\1\33168458\1\0.55\mo003\1\0.5\mo101\1\0.5\%CI\1\0.0345\|
+~C|3.4.21|ml|Aislamiento térmico tubería de 16" Pp Ø450 AF Exterior (e=60 mm)|62.37|140216|0|
+~D|3.4.21|mt17coe080hc\1\4\mo003\1\0.5\mo101\1\0.5\%CI\1\0.0345\|
+~C|3.4.22|ml|Aislamiento térmico tubería de 4" Pp Ø100 AF Exterior (e=60mm)|21.4|140216|0|
+~D|3.4.22|mt17coe080hc\1\0.2\mo003\1\0.5\mo101\1\0.5\%CI\1\0.0345\|
+~C|3.4.3|Ud|PUNTO DE VACIADO SISTEMA DE REFRIGERACIÓN|21.98|290814|0|
+~D|3.4.3|mt37tpu413b\1\2\mt37tpu013be\1\2\mt37sve010c\1\1\op00ato010\1\1\op00mar010\1\1\op00tal010\1\1\mo003\1\0.171\mo101\1\0.171\%0200\1\0.02\%CI\1\0.0345\|
+~C|3.4.5|m|TUBERIA DE DISTRIBUCION AGUA DE CLIMATIZACIÓN PP-R RP 200 mm AL|220.67|280715|0|
+~D|3.4.5|UTNIRCL20017\1\1\AB115200AZ\1\0.96\NT17200MM\1\0.1\NG9017200MM\1\0.1\mt17coe080hc\1\2\mt17coe150\1\0.77\%CI\1\0.0345\mo003\1\0.106\mo101\1\0.106\|
+~C|3.4.6|Ud|VALVULA DE MARIPOSA DN 6" CON RECTORA|209.19|121223|0|
+~D|3.4.6|mo003\1\1\mo101\1\1\VALV6\1\1\%CI\1\0.0345\|
+~C|3.4.7|Ud|VALVULA DE MARIPOSA DN 5" CON RECTORA|198.84|121223|0|
+~D|3.4.7|mo003\1\1\mo101\1\1\VALV5\1\1\%CI\1\0.0345\|
+~C|3.4.9|m|TUBERIA DE DISTRIBUCION AGUA DE CLIMATIZACIÓN PP-R RP 160 mm AL|135.52|280715|0|
+~D|3.4.9|mt17coe150\1\0.77\%CI\1\0.0345\mo003\1\0.106\mo101\1\0.106\UTNIRCL16017\1\1\AB115160AZ\1\1.1\NT17160MM\1\0.1\NG9017160MM\1\0.1\mt17coe080hc\1\1.5\|
+~C|30XBEZE0900A_|ud|recuperción total de energia|20238|051223|3|
+~C|33168458|u|Material aux. sujeción: Abrazadera isofónica Niron, de carga pes|96.7|300518|3|
+~C|4.1.1#||INSTALACIONES DE BIENESTAR|1582.74|260209|0|
+~D|4.1.1#|4.1.1.1\1\6\|
+~C|4.1.1.1|ms|ALQ. CASETA OFICINA+ASEO 8,20 m2|263.79|260209|0|
+~D|4.1.1.1|U01AA011\1\0.085\P31BC060\1\1\P31BC220\1\0.085\%CI\1\0.0345\|
+~A|4.1.1.1|transporte\vitrificado\melamina\contrachapado\lavabo\división\tablero\porcelana\entrega\resistencia\módulo\suelo\desgaste\tubería\grúa\automático\corrosión\hielo\termo\capa\incrustación\camión\chapa\mono\estructura\aislante\caseta\galvanizar\cerramiento\prefabricado\aseo\aislamiento\reja\hidrófugo\corredera\ventana\pintura\mes\ánodo\aluminio\luna\expandido\poliestireno\inodoro\alquiler\eléctrico\|
+~C|4.1.2#||SEÑALIZACIÓN|1297.19|260209|0|
+~D|4.1.2#|4.1.2.1\1\1\4.1.2.2\1\1\4.1.2.3\1\1\4.1.2.4\1\5\4.1.2.5\1\30\4.1.2.6\1\60\|
+~C|4.1.2.1|ud|CARTEL PVC. 220x300 mm. OBL., PROH. ADVER.|5.07|260209|0|
+~D|4.1.2.1|U01AA011\1\0.1\P31SC010\1\1\%CI\1\0.0345\|
+~A|4.1.2.1|blanco\PVC\cartel\obligar\plancha\|
+~C|4.1.2.2|ud|CARTEL  PVC. SEÑALIZACIÓN EXTINTOR, B. I.|5.02|260209|0|
+~D|4.1.2.2|U01AA011\1\0.05\P31SC020\1\1\%CI\1\0.0345\|
+~A|4.1.2.2|plancha\señalización\cartel\PVC\extintor\blanco\incendio\boca\|
+~C|4.1.2.3|ud|PANEL COMPLETO PVC 700x1000 mm.|15.3|260209|0|
+~D|4.1.2.3|U01AA011\1\0.05\P31SC030\1\1\%CI\1\0.0345\|
+~A|4.1.2.3|blanco\persona\PVC\panel\paso\plancha\|
+~C|4.1.2.4|ud|CHALECO DE OBRAS REFLECTANTE|5.12|260209|0|
+~D|4.1.2.4|P31SS080\1\1\%CI\1\0.0345\|
+~A|4.1.2.4|amortización\banda\círculo\reflejo\|
+~C|4.1.2.5|m.|CINTA BALIZAMIENTO BICOLOR 8 cm.|0.58|260209|0|
+~D|4.1.2.5|U01AA011\1\0.025\P31SB010\1\1.1\%CI\1\0.0345\|
+~A|4.1.2.5|baliza\desmontable\plástico\colocación\cinta\material\color\|
+~C|4.1.2.6|H|PEON DE MANTENIMIENTO Y SEGURIDAD|20.48|070125|0|
+~D|4.1.2.6|U01AA011\1\1\%CI\1\0.0345\|
+~C|4.1.3#||PROTECCIONES COLECTIVAS|734.18|260209|0|
+~D|4.1.3#|4.1.3.1\1\6\4.1.3.2\1\1\|
+~C|4.1.3.1|ud|TAPA PROVISIONAL ARQUETA 51x51|16.12|260209|0|
+~D|4.1.3.1|U01AA011\1\0.3\P31CA020\1\1\P01DW090\1\1\%CI\1\0.0345\|
+~A|4.1.3.1|forjado\amortización\tablón\tapa\madero\hueco\arqueta\armadura\clavazón\colocación\|
+~C|4.1.3.2|ud|CUADRO SECUNDARIO OBRA Pmáx.40kW|637.46|040514|0|
+~D|4.1.3.2|P31CE160\1\1\%CI\1\0.0345\|
+~A|4.1.3.2|circuito\salida\diferencial\rótulo\resistencia\conexión\tierra\amortización\magnetotérmico\protección\enchufe\metal\interruptor\base\máximo\armario\poliéster\revestimiento\cerrajería\cableado\cuadro\compuesto\automático\|
+~C|4.1.4#||PROTECCIONES INDIVIDUALES|715.65|260209|0|
+~D|4.1.4#|4.1.4.1\1\15\4.1.4.2\1\15\4.1.4.3\1\15\4.1.4.4\1\10\4.1.4.5\1\10\|
+~C|4.1.4.1|ud|CASCOS PROTECTORES AUDITIVOS|5.69|260209|0|
+~D|4.1.4.1|P31IA200\1\0.333\%CI\1\0.0345\|
+~A|4.1.4.1|casco\amortización\protección\círculo\oído\|
+~C|4.1.4.2|ud|SEMI MÁSCARA ANTIPOLVO 1 FILTRO|10.51|260209|0|
+~D|4.1.4.2|P31IA150\1\0.333\%CI\1\0.0345\|
+~A|4.1.4.2|círculo\máscara\polvo\amortización\filtro\|
+~C|4.1.4.3|ud|CASCO DE SEGURIDAD AJUST. RUEDA|14.45|260209|0|
+~D|4.1.4.3|P31IA010\1\1\%CI\1\0.0345\|
+~A|4.1.4.3|seguridad\medio\casco\rueda\cabeza\eléctrico\círculo\dentado\|
+~C|4.1.4.4|ud|CASCO + PROTECTOR DE OIDOS|22.02|260209|0|
+~D|4.1.4.4|P31IA015\1\1\%CI\1\0.0345\|
+~A|4.1.4.4|oído\círculo\casco\anclaje\acoplar\protección\punto\|
+~C|4.1.4.5|ud|GAFAS CONTRA IMPACTOS|3.57|260209|0|
+~D|4.1.4.5|P31IA120\1\0.333\%CI\1\0.0345\|
+~A|4.1.4.5|incoloro\protección\gafa\impacto\círculo\amortización\|
+~C|5123104010|us|Sonda de Temperatura de inmersión, L=100|44.55|250423|3|
+~C|8.2.1|M3|GESTIÓN DE RESIDUOS VARIOS|7.49|200210|0|
+~D|8.2.1|U01AA010\1\0.28\ASFDSDGF\1\1\%CI\1\0.0345\|
+~C|8.3.1|ud|C.C. INSTALACIÓN DE CLIMATIZACIÓN|630.8|230322|0|
+~D|8.3.1|P32HF020\1\1\%CI\1\0.0345\|
+~A|8.3.1|compresión\fibra\curado\conservación\fabricación\simple\laboratorio\probeta\refuerzo\comprobación\conformidad\ensayo\resistencia\hormigón\|
+~C|8.3.2|ud|ESTANQUEIDAD, TUBO PPR|80.02|130121|0|
+~D|8.3.2|P32RC020\1\1\%CI\1\0.0345\|
+~A|8.3.2|acero\ensayo\tubo\tubería\estanquidad\negro\conducción\calefacción\|
+~C|8.3.3|ud|PRUEBAS FINALES ITC-BAJA TENSIÓN|143.25|050614|0|
+~D|8.3.3|8.3.6.1\1\1\%CI\1\0.0345\|
+~C|8.3.4|Ud|PRUEBA DE ESTANQUEIDAD DE CUBIERTA|306.04|290814|0|
+~D|8.3.4|mt49prs010ad\1\1\%0200\1\0.02\|
+~C|8.3.5|UD|UD. INSPECCIÓN INICIAL O.C.A|308.11|080206|0|
+~D|8.3.5|U30AE105\1\1\%CI\1\0.0345\|
+~C|8.3.6|UD|AUDITARIA ACUSTICA|874.15|271224|0|
+~D|8.3.6|AUDITAC\1\1\%CI\1\0.0345\|
+~C|8.3.6.1|ud|Medicion de resistividad|138.47|050614|0|
+~C|8.3.7|UD|REALIZACIÓN DE CERTIFICADO ENERGETICO|1862.1|210515|0|
+~D|8.3.7|CERTEF\1\1\%CI\1\0.0345\|
+~C|9.4.23|Ud|Purgador automatico Spirotop|112.36|121223|0|
+~D|9.4.23|mo003\1\0.5\mo101\1\0.5\PRUG\1\1\%CI\1\0.0345\|
+~C|9.4.24|Ud|Embudo de vigilancia de vaciado 1 1/2"|23.21|121223|0|
+~D|9.4.24|mo003\1\0.2\mo101\1\0.2\EMB\1\1\%CI\1\0.0345\|
+~C|9.4.25|Ud|Valvula de equilibrado DN100 (4") STAF-100 con carcasa de aislam|1378.41|131223|0|
+~D|9.4.25|mo003\1\0.2\mo101\1\0.2\STAF100\1\1\%CI\1\0.0345\|
+~C|AB115160AZ|u|Material aux. sujeción: Abrazadera isofónica NIRON|10.18|300518|3|
+~C|AB115200AZ|u|Material aux. sujeción: Abrazadera isofónica NIRON|16.95|300518|3|
+~C|ACUM3000|UD|ACUMULADOR 1500 L|2657|121223|3|
+~C|ANALREDES|ud|analizador de redes|408.03|250716|3|
+~C|ANTI6|UD|ANTIVIBRATORIO 6"|91|121223|3|
+~C|APYSC|ud|Soportación de circuito hidraulico en cubierta pasarela|221|011223|3|
+~C|ASFDSDGF|Ud|Canon de acopio en planta o vertedero|1.41|200210|3|
+~C|AUDITAC|ud|Auditoría acustica|845|271224|1|
+~C|BACK|UD|TARJETA BACKNET|210|121223|3|
+~C|BACNET|ud|tarjeta de comunicaciones bacnet|866.84|160716|3|
+~C|BOMB1|ud|YONOS GIGA 2.-I 100/1-18/7,5|4854|121223|3|
+~C|CERTEF|UD|CERTIFICADO ENERGETICO|1800|210515|1|
+~C|CONT3|ud|contador 3"|935.82|140216|3|
+~C|CONTTERM|ud|contador de energia termica|861.4|250716|3|
+~C|COQ20|ml|Coquilla aislante 20/22 espesor 25 mm|0.94|020310|3|
+~C|CS-ALLURA|ud|Cuadro CS frio|35665|121223|3|
+~C|DIF|ud|Diferencial + toroide|250|111223|3|
+~C|DP2500-R8-AZ|ud|sonda dp2500-r8|414.83|190815|3|
+~C|EMB|ud|embudo de vigilancia|15|121223|3|
+~C|EME160LM|ud|Emergencia 160 lm|31.5|190210|3|
+~C|ENVCG|ud|envolvente cgbt+ barras|1800|111223|3|
+~C|ESTCCOLEC|ud|estructura apoyo colector|1783|011223|3|
+~C|ESTRUCSIK|ud|estructura modular galvanizada en caliente|8500|011223|0|
+~C|FILTR|ud|filtro 6"|200|121223|3|
+~C|GEST01|ud|Cuadro Gestión Centralizada|10649.5|090222|3|
+~C|GEST02|ud|Bus comunicaciones|224.97|190210|3|
+~C|GEST03|ud|cableado a cuardros|224.97|190210|3|
+~C|GEST5|hr|ingenieria de programación GESTION|45|170419|1|
+~C|INT1|UD|Interruptor 630 A|1700|111223|3|
+~C|M02GE110|h.|Grúa telescópica autoprop. 150 t.|240.79|260209|2|
+~A|M02GE110|grúa\telescópico\|
+~C|MANOMETRO|ud|manometro de glicerina|9|121223|3|
+~C|MT35UNE002E|M|Bandeja perforada de PVC, color gris RAL 7035, de 60x200 mm, res|18.77|250423|3|
+~C|MT35UNE003F|m|Tapa de PVC, color gris RAL 7035, de 60x40|29.17|111223|3|
+~C|NG9017160MM|u|Accesorio Codo ''a tope'', PP-RCT, SDR 17, D= 160 mm|68.41|300518|3|
+~C|NG9017200MM|u|Accesorio Codo ''a tope'', PP-RCT, SDR 17, D= 200 mm|181.24|300518|3|
+~C|NT17160MM|u|Accesorio Te ''a tope'', PP-RCT, SDR 17, D= 160 mm|71.92|300518|3|
+~C|NT17200MM|u|Accesorio Te ''a tope'', PP-RCT, SDR 17, D= 200 mm|255.73|300518|3|
+~C|O01OB200|h.|Oficial 1ª electricista cuadrista|20.11|070125|1|
+~A|O01OB200|electricidad\|
+~C|O01OB210|h.|Oficial 2ª electricista cuadrista|20.11|070125|1|
+~A|O01OB210|electricidad\|
+~C|P01DW090|ud|Pequeño material|1.67|260209|3|
+~A|P01DW090|material\|
+~C|P15GA020|m.|Cond. rígi. 750 V 2,5 mm2 Cu|0.45|260209|3|
+~C|P15GB020|m.|Tubo PVC corrugado M 25/gp5|0.25|260209|3|
+~A|P15GB020|PVC\corrugado\tubo\|
+~C|P21EG070|ud|Extractor monofase 600 a 2000 m3/h|350|111223|3|
+~A|P21EG070|extractor\|
+~C|P31BC060|ud|Alq. mes caseta pref. aseo-oficina 4x2,05|204.62|260209|3|
+~A|P31BC060|mes\caseta\|
+~C|P31BC220|ud|Transp.150km.entr.y rec.1 módulo|572.84|260209|2|
+~A|P31BC220|módulo\|
+~C|P31CA020|ud|Tapa provisional arqueta 51x51|7.97|260209|3|
+~A|P31CA020|arqueta\tapa\|
+~C|P31CE160|ud|Cuadro secundario obra pmáx.40kW|616.2|040514|3|
+~A|P31CE160|cuadro\|
+~C|P31IA010|ud|Casco seguridad con rueda|13.97|260209|3|
+~A|P31IA010|rueda\casco\seguridad\|
+~C|P31IA015|ud|Casco seguridad + protector oídos|21.29|260209|3|
+~A|P31IA015|oído\protección\casco\seguridad\|
+~C|P31IA120|ud|Gafas protectoras|10.36|260209|3|
+~A|P31IA120|gafa\protección\|
+~C|P31IA150|ud|Semi-mascarilla 1 filtro|30.52|260209|3|
+~A|P31IA150|filtro\|
+~C|P31IA200|ud|Cascos protectores auditivos|16.51|260209|3|
+~A|P31IA200|protección\casco\oído\|
+~C|P31SB010|m.|Cinta balizamiento bicolor 8 cm.|0.05|260209|3|
+~A|P31SB010|baliza\cinta\color\|
+~C|P31SC010|ud|Cartel PVC. 220x300 mm. Obli., proh., advert.|2.92|260209|3|
+~A|P31SC010|PVC\cartel\|
+~C|P31SC020|ud|Cartel PVC. Señalización extintor, boca inc.|3.86|260209|3|
+~A|P31SC020|señalización\extintor\PVC\boca\cartel\|
+~C|P31SC030|ud|Panel completo PVC 700x1000 mm.|13.8|260209|3|
+~A|P31SC030|panel\PVC\|
+~C|P31SS080|ud|Chaleco de obras reflectante.|4.95|260209|3|
+~A|P31SS080|reflejo\|
+~C|P32HF020|ud|Comprobación de estanquieidad|609.76|230322|3|
+~A|P32HF020|probeta\compresión\|
+~C|P32RC020|ud|Estanqueidad, tuberías acero|77.35|130121|3|
+~A|P32RC020|acero\estanquidad\tubería\|
+~C|PANEL|ud|cs climatizacion|50850.09|070125|3|
+~C|PANELESLAT|ud|paneles laterales|590.28|160716|3|
+~C|PRUG|ud|purgador automatico|90|121223|3|
+~C|PUENTEMAN|ud|PUENTE DE MANOMETROS|29|121223|3|
+~C|RETORNO|ud|ANTIRETORNO 6"|227|121223|3|
+~C|SAIAUX1|ud|Puentes|27|111223|3|
+~C|SEÑALIZACION|UD|SEÑALIZACION|15|121223|3|
+~C|SILENTB|ud|Silentblocks para soportación|6.38|011223|3|
+~C|STAF100|ud|Vavula de equilibrado STAF100|1325|131223|3|
+~C|TERMOME|ud|termometros|15|121223|3|
+~C|U01AA007|Hr|Oficial primera|23.58|070125|1|
+~C|U01AA008|Hr|Oficial segunda|23.39|070125|1|
+~C|U01AA010|Hr|Peón especializado|20.82|070125|1|
+~C|U01AA011|Hr|Peón ordinario|19.8|070125|1|
+~C|U01AA020|Hr|Cuadrilla de Limpieza|38.22|210210|1|
+~C|U01FY105|Hr|Oficial 1ª fontanero|20.11|070125|1|
+~C|U01FY110|Hr|Especialista fontanero|17.1|070125|1|
+~C|U01FY630|Hr|Oficial primera electricista B|20.11|070125|1|
+~C|U01FY635|Hr|Especialista electricista B|17.1|070125|1|
+~C|U02AK001|Hr|Martillo compresor 2.000 l/min|4.24|080206|2|
+~C|U24LA006|Ml|Tubería de cobre de 20*22 mm.|9.65|260715|3|
+~C|U24LD010|Ud|Codo cobre h-h de 22 mm.|0.27|080206|3|
+~C|U25AA006|Ml|Tub. PVC evac.110mm.UNE 53114|3.63|080206|3|
+~C|U25DA006|Ud|Codo 87º h-h PVC evac. 110 mm. EPE|3.96|080206|3|
+~C|U25DD006|Ud|Injerto simple PVC evac. 110mm|6|080206|3|
+~C|U25XP001|Kg|Adhesivo para PVC Tangit|26.66|080206|3|
+~C|U26AR003|Ud|Llave de esfera  3/4"|5.54|080206|3|
+~C|U30AE105|Ud|Inspec.inicial inst. tarifa fija B1>20 KW.|297.84|080206|1|
+~C|U30ER115|Ml|Conductor ES07Z1-K 1,5(Cu)|1.16|080206|3|
+~C|U30JA25|M|Conductor 0,6/1 Kv 5x10 (Cu)|1.37|260715|3|
+~C|U30JW001|Ml|Conductor rígido 750V;1,5(Cu)|0.18|080206|3|
+~C|U30JW120|Ml|Tubo PVC corrugado M 20/gp5|0.64|080206|3|
+~C|U30JW805|Ml|Cable informático categoria 6 (4x2)|1.16|090222|3|
+~C|U30JW900|Ud|p.p. cajas, regletas y peq. material|0.4|060319|3|
+~C|U30KA550|Ud|Interruptor SIMON 27|4.45|080206|3|
+~C|U36CA020|Kg|Pint.plást.blanca mate P.jum.pl.|1.62|180210|3|
+~C|UROLOGIAELX##|||1276192.23|080206|0|
+~D|UROLOGIAELX##|01\1\1\02\1\1\03\1\1\04\1\1\|
+~C|UTNIRCL16017|m|Tubo PP-R RP Compuesto con FV: NIRON CLIMA SDR 17/ Serie 8, D= 1|60|121223|3|
+~C|UTNIRCL20017|m|Tubo PP-R RP Compuesto con FV: NIRON CLIMA SDR 17/ Serie 8, D= 2|99|121223|3|
+~C|UTNIRCL45017|m|Tubo PP-R RP con FV: NIRON CLIMA SDR 11/ Serie 5, D= 450 x 25,5|559|300518|3|
+~C|UTNIRCL63017|m|Tubo PP-R RP Compuesto con FV: NIRON CLIMA SDR 11 Serie 5, D= 6|100|121223|3|
+~C|VALV5|UD|valvula 5" mariposa|155|121223|3|
+~C|VALV6|ud|valvula 6" mariposa|165|121223|3|
+~C|WT120C|ud|40 W IP65|49.89|020819|3|
+~C|mo-IntAR05|ud|Integracion Analizadores de Redes|150|020223|1|
+~C|mo-IntEnfriad|ud|Integracion Enfriadoras|150|020223|1|
+~C|mo-PEMCLIM|ud|Ingeniería integracion Clima y alumbrado|50|190423|1|
+~C|mo002|h|Oficial 1ª electricista.|20.11|070125|1|
+~C|mo003|h|Oficial 1ª calefactor.|20.11|070125|1|
+~C|mo004|h|Oficial 2ª calefactor.|20.11|070125|1|
+~C|mo005|h|Oficial 1ª instalador de climatización.|20.11|070125|1|
+~C|mo007|h|Oficial 1ª fontanero Saneamiento|20.11|070125|1|
+~C|mo020|h|Oficial 1ª construcción vertido hormigón|23.58|070125|1|
+~C|mo021|h|Oficial 1ª colocación bloque|23.58|070125|1|
+~C|mo038|h|Oficial 1ª pintor.|23.58|070125|1|
+~C|mo047|h|Oficial 1ª montador de estructura metálica.|23.58|070125|1|
+~C|mo076|h|Especialista pintor.|21.04|070125|1|
+~C|mo077|h|Ayudante construcción.|21.04|070125|1|
+~C|mo094|h|Especialista montador de estructura metálica.|21.04|070125|1|
+~C|mo101|h|Especialista calefactor.|17.1|070125|1|
+~C|mo102|h|Especialista electricista.|17.1|070125|1|
+~C|mo103|h|Peon calefactor.|16.01|070125|1|
+~C|mo104|h|Especialista instalador de climatización.|17.1|070125|1|
+~C|mo105|h|Oficial 3ª Fontanero|17.1|070125|1|
+~C|mo111|h|Peón ordinario construcción demoliciones|19.8|070125|1|
+~C|mo113|h|Peón ordinario construcción vertido hormigón|19.8|070125|1|
+~C|mo114|h|Peón Ordinario colocación de bloque|19.8|070125|1|
+~C|mq06hor010|h|Hormigonera.|1.68|160419|2|
+~C|mq07ple010bg|Ud|Alquiler diario de cesta elevadora de brazo articulado, motor di|129.04|011223|2|
+~C|mq08sol020|h|Equipo y elementos auxiliares para soldadura eléctrica.|3.42|011223|2|
+~C|mt01arg005a|t|Arena de cantera, para mortero preparado en obra.|21.38|120121|3|
+~C|mt01arl030ab|m³|Arcilla expandida, suministrada en sacos Big Bag, según UNE-EN 1|149.3|160419|3|
+~C|mt03bhp020xba|Ud|Bloque 2 CV de hormigÃ³n, split dos caras opuestas color blanco,|2.34|120121|3|
+~C|mt03bhp021t|Ud|Medio bloque 2 CV de hormigÃ³n, split dos caras opuestas color b|1.65|120121|3|
+~C|mt03bhp022t|Ud|Bloque de esquina 2 CV de hormigÃ³n, split dos caras opuestas co|2.61|120121|3|
+~C|mt07ala010dab|kg|Acero laminado UNE-EN 10025 S275JR, en perfiles laminados en cal|1.92|011223|3|
+~C|mt08aaa010a|m³|Agua.|1.78|160419|3|
+~C|mt08cem011a|kg|Cemento Portland CEM II/B-L 32,5 R, color gris, en sacos, según|0.12|160419|3|
+~C|mt09mor010c|m³|Mortero de cemento CEM II/B-P 32,5 N tipo M-5, confeccionado en|136.96|160419|3|
+~C|mt11var009|l|Líquido limpiador para pegado mediante adhesivo de tubos y acces|13.45|270715|3|
+~C|mt11var010|l|Adhesivo para tubos y accesorios de PVC.|20.49|270715|3|
+~C|mt16pea020a|m²|Panel rígido de poliestireno expandido, según UNE-EN 13163, meca|2.97|160419|3|
+~C|mt17coe055ci|m|Coquilla de espuma elastomérica, con un elevado factor de resist|6.79|230415|3|
+~C|mt17coe080hc|m|Coquilla cilíndrica de espuma elastomerica, abierta longitud|10.42|140216|3|
+~C|mt17coe110|l|Adhesivo para coquilla elastomérica.|13.87|230415|3|
+~C|mt17coe150|m²|Recubrimiento de aluminio sin aislamiento para tubería, incluyen|38.57|280715|3|
+~C|mt26pca020dAb|Ud|Puerta cortafuegos pivotante homologada, EI2 60-C5, según UNE-EN|580.82|140216|3|
+~C|mt26pca100Da|Ud|Cierrapuertas para uso frecuente de puerta cortafuegos de dos ho|150.93|140216|3|
+~C|mt26pca105a|Ud|Selector de cierre para asegurar el adecuado cerrado de las puer|48.92|140216|3|
+~C|mt26pca110y|Ud|Barra antipánico para puerta cortafuegos de dos hojas, según UNE|128.03|140216|3|
+~C|mt26pca130a|Ud|Electroimán para puerta cortafuegos a 24 V, con caja de bornes,|52.43|140216|3|
+~C|mt27ess200c|l|Esmalte sintético de secado rápido, para exterior, color blanco,|13.28|011223|3|
+~C|mt27pfi200a|l|Imprimación sintética antioxidante de secado rápido, color gris,|3.11|011223|3|
+~C|mt35cun010o1|m|Conductor 0,6/1Kv 1x185 (Cu)|27|111223|3|
+~C|mt35une001e|m|Bandeja perforada de PVC, color gris RAL 7035, de 60x400 mm, res|28.97|111223|3|
+~C|mt35une006a|Ud|Pieza de unión entre tramos de bandeja, de PVC, color gris RAL 7|3.04|080719|3|
+~C|mt36tit010bc|m|Tubo de PVC, serie B, de 40 mm de diámetro y 3 mm de espesor, se|4.06|270715|3|
+~C|mt36tit400b|Ud|Material auxiliar para montaje y sujeción a la obra de las tuber|0.56|270715|3|
+~C|mt37cic020a|Ud|Contador de agua fría, para roscar, de 1,5". de diámetro.|52.63|230415|3|
+~C|mt37sgl020d|Ud|Purgador automático de aire con boya y rosca de 1/2" de diámetro|6.28|160716|3|
+~C|mt37sve010b|Ud|Válvula de esfera de latón niquelado para roscar de 1,5".|4.91|230415|3|
+~C|mt37sve010c|Ud|Válvula de esfera de latón niquelado para roscar de 3/4".|7.07|230415|3|
+~C|mt37sve010d|Ud|Válvula de esfera de latón niquelado para roscar de 2".|9.81|231114|3|
+~C|mt37svr010a|Ud|Válvula de retención de latón para roscar de 1,5"..|3.4|230415|3|
+~C|mt37svs010h|Ud|Válvula de seguridad, de latón, con rosca de 3/4" de diámetro, t|7.7|160716|3|
+~C|mt37tpu013ae|m|Tubo de polietileno reticulado (PE-X), con barrera de oxígeno 40|2.57|230415|3|
+~C|mt37tpu013be|m|Tubo de polietileno reticulado (PE-X), con barrera de oxígeno (E|3.56|230415|3|
+~C|mt37tpu413a|Ud|Material auxiliar para montaje y sujeción a la obra de las tuber|0.11|230415|3|
+~C|mt37tpu413b|Ud|Material auxiliar para montaje y sujeción a la obra de las tuber|0.14|230415|3|
+~C|mt37www040e|Ud|Manguito antivibración, de goma, con bridas DN 200mm, para una p|38.35|160716|3|
+~C|mt37www060b|Ud|Filtro retenedor de residuos de latón, con tamiz de acero inoxid|5.92|230415|3|
+~C|mt37www060k|Ud|Filtro retenedor de residuos de bronce, con tamiz de acero inoxi|80.65|160716|3|
+~C|mt38csg310B|ud|Intercambiador de placas de acero inoxidable AISI 316, potencia|3029|081220|3|
+~C|mt38www011|Ud|Material auxiliar para instalaciones de A.C.S.|1.45|231114|3|
+~C|mt42bch105fp|Ud|Equipo agua-aire-agua para producción  de agua fría 851KW rec|142654.33|051223|3|
+~C|mt42bch105fp4|UD|Equipo agua-aire-agua para producción  de agua fría 864 KW|142654.33|051223|3|
+~C|mt42www030|Ud|Detector de flujo tipo paleta, de acero galvanizado con cubierta|48.05|160716|3|
+~C|mt42www040|Ud|Manómetro con baño de glicerina y diámetro de esfera de 100 mm,|13.07|231114|3|
+~C|mt42www050|Ud|Termómetro bimetálico, diámetro de esfera de 100 mm, con toma ve|19.04|160716|3|
+~C|mt49prs010ad|Ud|Prueba de servicio para comprobar la estanqueidad de una cubiert|300.04|130121|3|
+~C|op00ato010||Atornillador.|0|260715|0|
+~C|op00mar010||Martillo.|0|270715|0|
+~C|op00tal010||Taladro.|0|270715|0|
+~T|03.1.1|Suministro e instalación de equipo agua-aire para producción de agua fría, Marca CARRIER Modelo 30XBEZE 0900A o equivalente  EXTRASILENCIOSA de 851 kw en refrigeración y 877 Kw en recuperación, equipado con compresores de tornillo, acoplables electronicamente mediante sistema de control propio para establecer el punto de trabajo en el punto optimo de eficiencia,  Refrigerante HFO R-1234ze, ESEER minimo 4,63, EER minimo 3,14, sistema de silenciado del compresor y muy bajo nivel sonoro, paneles laterales, bateria de aluminio con microcanales (temperatura de entrada del aire: 45°C; temperatura de salida del agua: 7°C, salto térmico: 5°C), caudal de agua nominal de 40,60 l/s y potencia sonora de 93 dBA, estará equipada con un sistema de recuperación de energía de 506Kw, la maquina contara con un opcional para un solo punto de alimentación y alimentación trifásica sin neutro,  incluso manómetros, termómetros, válvula de seguridad, purgador, control de caudal, filtro, contador de energía electrica y térmica según RITE integrables en el sistema de gestión del edificio con comunicación BACNET, para instalación en exterior. Equipada con tarjeta de comunicaciones BACNET. Adaptación de bancada, silent blocks, y pequeño material. Totalmente montada, conexionada y puesta en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento y equipada con sistema de secuenciación de cuatro enfriadoras para su punto optimo de trabajo.|
+~T|03.1.2|Suministro e instalación de equipo agua-aire para producción de agua fría, Marca CARRIER Modelo 30XBPZE 0900A o equivalente  EXTRASILENCIOSA de 864 kw en refrigeración, equipado con compresores de tornillo, acoplables electronicamente mediante sistema de control propio para establecer el punto de trabajo en el punto optimo de eficiencia,  Refrigerante HFO R-1234ze, ESEER minimo 4,70, EER minimo 3,40, sistema de silenciado del compresor y muy bajo nivel sonoro, paneles laterales, bateria de aluminio con microcanales (temperatura de entrada del aire: 45°C; temperatura de salida del agua: 7°C, salto térmico: 5°C), caudal de agua nominal de 41,20 l/s y potencia sonora de 93 dBA, la maquina contara con un opcional para un solo punto de alimentación y alimentación trifásica sin neutro,  incluso manómetros, termómetros, válvula de seguridad, purgador, control de caudal, filtro, contador de energía electrica y térmica según RITE integrables en el sistema de gestión del edificio con comunicación BACNET, para instalación en exterior. Equipada con tarjeta de comunicaciones BACNET. Adaptación de bancada, silent blocks, y pequeño material. Totalmente montada, conexionada y puesta en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento y equipada con sistema de secuenciación de cuatro enfriadoras para su punto optimo de trabajo.
+|
+~T|03.5.1|Ud de suministro e instalación de acumulador existente deteriorado por uno nuevo de 1500 litros de ACS relizado en acero inoxidable AISI-316 Lapesa MXV1500RB o equivalente, para una presión maxima de trabajo de 10 Bar a 90 ºC, incluso boca de hombre laterla DN500, manguitos de rosca interior para conexion de fluidos, 3 patas de apoyo, calorifugado del deposito vertical mediantemanta negra de elastomero de 40 mm de espesor. Incluso instalación, transporte hasta el punto de instalación, retirada del existente, y conexión hidraulica, medida la unidad totalmente instalada. |
+~T|03.5.2|Suministro e instalación de intercambiador de placas de acero inoxidable AISI 316, potencia 500 kW marca VARSED modelo UFP-52/21 LH 21 -C1-PN10 AISI 316 - 0.5 mm  o similar, presión máxima de trabajo 10 bar y temperatura máxima de 100°C, incluso aislamiento termico de 40 mm según rite,  válvulas de corte, manómetros, termómetros, elementos de montaje y demás accesorios necesarios para su correcto funcionamiento, tanto en primario como en secundario. Totalmente montado, conexionado y probado.
+
+Salto termico en primario 45/40
+Salto termico en secundario 12/17
+Incluye: Replanteo. Colocación del interacumulador. Conexionado.
+
+Medida la unidad totalmente instalada.
+
+|
+~T|03.5.3|Ud de ejecución de trabajos conexión del circuito hidraulico de DN65 de climatización a lineas de colector existente.  Se incluyen trabajos de  corte del tramo de actuación y vaciado de la instalación, así como  su posterior llenado y purga,  picajes sobre tuberia, empleo de cortadora de disco para cortes de tuberia,  electrosoldadura, tuberia de acero negro sin soldadura de extremos lisos, DN65,  designacion a  2,5" DIN2448, formación de unión a colector existente, bridas  planas PN16 DN1125  , juntas universales DN65 PN16  Novatec Premium de la marca EPIDOR, o equivalente aprobado por la D.F., de combinación de grafito comprimido con  kevlar y un pequeño porcentaje de caucho NBR,. Incluso montaje de valvuleria contenida en la ampliación del ramal del circuito. Incluida mano de obra, soportación de tuberia y accesorios de las mimas caracteristicas que las existentes en las zonas de actuación, transportes, replanteos, limpieza y retirada del material sobrante. Se medirá la unidad totalmente instalada, verificada, ensayada y aprobada cumpliendo las normativas  vigentes y los ensayos exigidos por la D.F.
+|
+~T|03.5.4|Suministro y montaje de tubo NIRON CLIMA o equivalente compuesto de polipropileno copolímero random PP-R RP "Raised Pressure" con fibra de vidrio (1/4)PP-R // (2/4)PP-R+FV // (1/4)PP-R, SDR 17 serie 8, de diámetro 160 mm y 9,5 mm de espesor. Tubería fabricada y certificada según Reglamento Particular de Aenor RP 01.78 y accesorios fabricados según UNE EN 15874-3 y sistema de unión, inserciones incorporadas y electrofusión certificado según RP 01.78. Certificado de potabilidad Aimplas según RD 140/2003. Incluida p/p de accesorios y material auxiliar para montaje y sujeción en instalaciones de climatización (sistemas agua/agua, agua/aire) y refrigeración industrial con agua glicolada, con temperaturas comprendidas entre -15 °C y 95 °C. Instalado con abrazaderas isofónicas Niron o equivalente de goma lisa, según norma UNE EN 806-4. Espesor de aislamiento térmico conforme a RITE calculado mediante procedimiento alternativo según criterios de la norma UNE EN ISO 12241. Certificado según ISO 14001 y Declaración Ambiental de Producto ( DAP ). Aislada con coquilla Poliuretano "AF/Armaflex AF-54x114" de espesor 60 mm. de la marca ARMACELL ó equivalente  aprobada por la D.F. conformado por una plancha de aislamiento térmico fléxible de estructura celular cerrada de espuma elastomérica a base de caucho sintético El espesor será el exigido por la IT 1.2.4.2.3. El montaje se realizará despues de haber realizado el ensayo de presión del circuito hidráulico según se indica en la norma  UNE 100-151. Con marcado AENOR de producto certificado así como certificación LEED, WELL Y BREEAM. Incluida medición de cinta autoadhesiva AF, de la marca ARMACELL, o equivalente aprobado por la D.F, de 3 mm de espesor y 50 mm de ancho, asi como adhesivo Armaflex 520 para aplicación en juntas transversales de las coquillas y mantas y en el aislamiento de la parte proporcional de accesorios, con un rendimiento de 65 a 200 ml /l en función del diametro del aislamiento.Se incluyen la realización de bridas, codos, tes, reducciones, injertos, casquetes para la valvulería, bombas y cualquier elemento y las recomendaciones existentes en el manual de instalación del fabricante. 
+
+Abrazadera marca SIKLA con aislante modelo RB 114/40, referencia 193419 de la marca sikla o equivalente aprobado por la Dirección Facultativa. Para tubos de 200 mm de diámetro exterior. Tornillos con cabeza hexagonal y ranuras de estrella  con espuma rígida de poliuretanocon estribos de acero y con conector roscado integrado. Fijación para tuberías de agua fría que incluye aislamiento térmico y acústico  en una sola pieza. Insonorización de alta calidad con una capa de material elastomérico. Permite fijar  varios diámetros de tubería con un tamaño de abrazadera. La capa de material elastomérico permite acomodar las tolerancias  admisibles de las tuberías evitando huecos y fugas de humedad. No requiere masilla de sellado para sellar la unión entre coquillas y la tubería. Puede soportar grandes cargas. Realiza la rotura de puente térmico y evita la condensación.Tornillos con cabeza hexagonal y ranuras de estrellacon  espuma rígida de poliuretano con estribos de acero y con conector roscado integrado. Incluye carril de montaje en forjado MS 41/41/2 ref 193709 de la marca SIKLA o equivalente aprobado por D.F. con tapas de carril ADK 41/41, varilla roscada GST M10x1000, arandelas, tuercas, tornillos y cualquier otro elemento necesario para su correcta instalación suspedida de forjado. Se incluye parte proporcional de accesorios,varillas, tacos, tuercas y juntas. Se incluye  tambien el montaje, la limpieza de materiales sobrantes, transportes, elevaciones y replanteos.  Todo ello se considera instalado, verificado, ensayado. Se presentaran los certificados y homologaciones  que D.F. exiga. Se medira la unidad incluyendo todos los accesorios, totalmente instalada en el circuito hidráulico.
+
+Medida la unidad totalmente instalada|
+~T|1.1.1.1|Demolición de fábrica de bloque de 20 cm de espesor, por medios mecanicos y/o manuales, i.p.p. de enfoscados y/o enlucidos, medios auxiliares, de seguridad, replanteos, trasnporte de escombro a ecombrera y canon de vertido.Incluso desmontaje de puertas existentes, instalacioens y demas elementos existentes en los mismos. Medida la superficie de planos de proyecto.
+|
+~T|1.1.1.2|Retirada de capa de protección formada por 10 cm de espesor de grava en cubierta plana, con medios manuales. Incluso p/p de limpieza, acopio, retirada y carga manual de la grava sobre camión o contenedor.
+Incluye: Retirada de la grava. Acopio del material retirado. Limpieza de los restos. Carga de la grava sobre camión o contenedor y retirada a vertedero autorizado
+|
+~T|1.1.1.3|Demolición de partición exterior de fábrica revestida, formada por ladrillo hueco doble de 7/9 cm de espesor, con medios manuales, sin afectar a la estabilidad de los elementos constructivos contiguos. Incluso p/p de demolición de sus revestimientos (yeso, mortero, alicatados, etc.), instalaciones empotradas y carpinterías, previo desmontaje de los marcos y de las hojas; limpieza, acopio, retirada y carga manual de escombros sobre camión o contenedor.
+Incluye: Demolición manual de la fábrica y sus revestimientos. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga de escombros sobre camión o contenedor.
+
+|
+~T|1.1.2.1|Desmontaje de unidad enfriadora de aire acondicionado, en bancada exterior, de 10000 kg de peso máximo, con medios mecánicos. Incluso p/p de desmontaje de accesorios y soportes de fijación, limpieza, acopio, retirada y carga del material desmontado sobre camión o contenedor. Incluso Gestión de residuos, descarga y destrucción de gas refrigerante. Medida la unidad totalmente.. Las unidades se acopiaran en el lugar indicado por el hospital para su posible reutilización o donación, en caso de achatarramiento se realizará una valoración de los residuos valorizables.|
+~T|1.1.2.2|Retirada de tubería de climatización existente, i/p.p. de elementos de seccionamiento, aislamiento de los mismos, desconexiones de instalación, medios auxiliares, de seguridad, limpieza y retirada del escombro generado. Medida la unidad retirada.|
+~T|1.1.2.3|Retirada de unidad de bomba de agua existente, i/p.p. de elementos de fijación, aislamiento de los mismos, desconexiones de instalación, medios auxiliares, de seguridad, limpieza y retirada del escombro generado, incluso valorización de residuos. Medida la unidad retirada a gestor autorizado.
+|
+~T|1.1.2.4|Desmontaje de instalación electrica existente, cuadros,  incluso retirada a vertedero autorizado o acopio para su posterior recolocación. Medida la unidad totalmente ejecutada.|
+~T|1.1.3.1|Suministro e instalacion en cada Quirofano de Grupo de ventilacion mecánica controlada monofase, formado por caja de acero galvanizado, equipada con un ventilador centrífugo de accionamiento directo, para una extracción de 600 a 2000 m3/h, según CTE DB HS3. Reutilizacion en cada quirofano que se actue.|
+~T|1.1.4.1|Retirada de carpintería existente de una o dos hojas metálica o de madera por medios mecanicos y/o manuales. I/p.p. de retirada de  jambas, manillas, bisagras así como todos los herrajes asociados, medios auxiliares de elevación, de seguridad, limpieza y transporte a vertedero autorizado incluyendo el correspondiente canon de vertido. Medida la unidad retirada, ACOPIO Y CUSTODIA.|
+~T|1.2.1.1|Tubería de Multicapa, de 20/22 mm. de diámetro nominal, en instalación interior, para agua fría y caliente, con p.p. de piezas especiales de muticapa, totalmente instalada y funcionando, según normativa vigente, incluso con protección de tubo corrugado de PVC en zonas empotradas y coquilla aislante en zonas vistas con un aislamiento minimo de 30 mm. Medida la longitud ejecutada.|
+~T|1.2.1.2|Llave de paso de bola de diámetro 22/20 mm, incluso pequeño material, construído según NTE/IFC-23. Medida la unidad terminada.|
+~T|1.2.2.1|Suminstro y ejecución de punto de desagüe para lavabo, ducha, maquina de AA o inodoro D=110 MM, i.p.p. I/p.p. de picado de solera para posterior ejecución de zanja, colocación de tubería sobre una solera de 15cm de espesor de hormigón en masa HM-20, con una pendiente del 2%, posterior relleno de la misma con HM-20 hasta 10 cms por encima de la generatriz del tubo,extendido y compactado de zahorra artificiall hasta pavimento, relleno compactado por capas no superiores a 20 cm, hasta cota de bajo solera con todo uno, incluido replanteo, medios auxiliares, de seguridad, limpieza y desescombro.construido según CTE-HS. Medida la unidad ejecutada.|
+~T|1.2.2.2|Suministro e instalación de red de pequeña evacuación, colocada superficialment, colgada o fijada al paramento, formada por tubo de PVC, serie B, de 40 mm de diámetro y 3 mm de espesor, que conecta el aparato con la bajante, el colector o el bote sifónico. Incluso p/p de material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales colocados mediante unión pegada con adhesivo. Totalmente montada, conexionada y probada por la empresa instaladora mediante las correspondientes pruebas de servicio (incluidas en este precio).
+Incluye: Replanteo. Presentación de tubos, accesorios y piezas especiales. Fijación del material auxiliar para montaje y sujeción a la obra. Colocación y fijación de tubos, accesorios y piezas especiales. Realización de pruebas de servicio.
+|
+~T|1.2.3.12|Muro de carga de 20 cm de espesor de fábrica de bloque 2 CV de hormigón, split dos caras opuestas color blanco, 40x20x20 cm, resistencia normalizada R10 (10 N/mmÂ²), con juntas horizontales y verticales de 5 mm de espesor, junta rehundida, recibida con mortero de cemento confeccionado en obra, con 300 kg/mÂ³ de cemento, color gris, dosificaciÃ³n 1:5, suministrado en sacos, con piezas especiales tales como medios bloques y bloques de esquina.
+Incluye: Limpieza y preparaciÃ³n de la superficie soporte. Replanteo, planta a planta. ColocaciÃ³n y aplomado de miras de referencia. Tendido de hilos entre miras. ColocaciÃ³n de plomos fijos en las aristas. PreparaciÃ³n del mortero. ColocaciÃ³n de las piezas por hiladas a nivel. Repaso de juntas y limpieza del paramento. ResoluciÃ³n de esquinas y encuentros. Limpieza.
+Criterio de mediciÃ³n de proyecto: Superficie medida segÃºn documentaciÃ³n grÃ¡fica de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 2 mÂ².
+Criterio de mediciÃ³n de obra: Se medirÃ¡ la superficie realmente ejecutada segÃºn especificaciones de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 2 mÂ².
+Criterio de valoraciÃ³n econÃ³mica: El precio incluye los zunchos horizontales y la formaciÃ³n de los dinteles de los huecos del paramento.
+|
+~T|1.2.3.7|Recrecido, de 6 cm de espesor, de hormigón ligero, de resistencia a compresión 2,0 MPa y 690 kg/m³ de densidad, confeccionado en planta con arcilla expandida y cemento gris, acabado con capa de regularización de mortero de cemento, industrial, M-5 de 2 cm de espesor, fratasada y limpia. Incluso base de panel rígido de poliestireno extruido de alta densidad de 5 cm para apoyo y acabado con resina antipolvo.
+Medida la unidad totalmente instalada
+|
+~T|1.3.1.2|Aplicación manual de una mano de imprimación sintética antioxidante de secado rápido, color gris, acabado mate, a base de resinas alquídicas, pigmentos orgánicos, pigmentos inorgánicos, pigmentos antioxidantes y disolvente formulado a base de una mezcla de hidrocarburos (rendimiento: 0,125 l/m²), sobre estructura metálica de perfiles laminados de acero. 
+Incluye: Preparación y limpieza de la superficie soporte, lijado de la misma en caso necesario. Aplicación de una mano de imprimación.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.
+
+Medida la unidad totalmente ejecutada.|
+~T|1.3.1.3|Aplicación manual de dos manos de esmalte sintético de secado rápido, a base de resinas alquídicas, color blanco, acabado brillante, (rendimiento: 0,077 l/m² cada mano); previa aplicación de una mano de imprimación sintética antioxidante de secado rápido, a base de resinas alquídicas, color gris, acabado mate (rendimiento: 0,125 l/m²), sobre viga formada por piezas compuestas de perfiles laminados de acero.
+Incluye: Preparación y limpieza de la superficie soporte. Aplicación de una mano de imprimación. Aplicación de dos manos de acabado.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~T|1.3.1.4|Acero UNE-EN 10025 S275JR, en vigas formadas por piezas simples de perfiles laminados en caliente de las series IPN, IPE, HEB, HEA, HEM o UPN, acabado con imprimación antioxidante, con uniones soldadas en obra, a una altura de hasta 3 m.
+Criterio de valoración económica: El precio incluye las soldaduras, los cortes, los despuntes, las piezas especiales, los casquillos y los elementos auxiliares de montaje.
+Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional de la viga. Aplomado y nivelación. Ejecución de las uniones soldadas.
+Criterio de medición de proyecto: Peso nominal medido según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se determinará, a partir del peso obtenido en báscula oficial de las unidades llegadas a obra, el peso de las unidades realmente ejecutadas según especificaciones de Proyecto.|
+~T|1.3.1.5|Suministro y montaje de estructura soporte para enfriadoras marca “SIKLA”  o equivalente mediante carriles tipo MS 41/41/2.5 Doble ( ref.166757) y carril MS 41/21/2 (REF.193709) o equivalente aprobado previamente por la D.F. Se comprobará durante la ejecución de la obra, el montaje correcto de los anclajes para verificar la idoneidad de los mismos . Se incluyen las referencias sikla necesarias para el montaje. Incluye previo cálculo y análisis estructural del soporte replanteado en obra de estructura soporte definitiva a ejecutar según condiciones (tipo de forjado, altura de falso techo, dimensiones de la sala, etc...) y requerimientos del equipo medico a instalar. Se presentará a petición  de D.F los cálculos del soporte que aseguren el cumplimiento del eurocódigo 3 ( DIN EN 1993-1-3 : 2010) con las condiciones reales de montaje, las descripciones del material necesario, detalle de montaje y medidas del soporte que se reflejarán en el plano de detalle de montaje definitivo. Incluso pequeño manterial, materiales auxiliares, medios de elevación, Medida la unidad totalmente ejecutada.
+
+218865 SHB SQF F80 - 350
+195765 TPH F 80 HCP
+192856 STA F 80 HCP
+192674 ADK F 80
+192539 TP F 80 6 M HCP
+192512  FLS F
+111445 PK F 80 4KT HCP|
+~T|1.3.1.6| Soportación de unidad de bombeo en su ubicación en sala de máquinas mediante estructura tipo doble portico de aprox. 0.3 m. de altura y una cuadrícula de 1 m. de lado, para apoyo de bombas de circulación mm marca "HILTI", o equivalente aprobado por la D.F,  compuesta de:
+
+- 4 m. Carril de montaje MQ-74
+- 5 m. Carril de montaje MQ 21
+- 8 Ud Anclaje a segmentos HSA M10x90/20/25
+- 4 Ud Soporte MQK-71/300
+- 16 Ud Conexión a carril MQN
+- 8 Ud Angular 8 orificios MQW-8/90
+- 4 Ud Brida MQB-71
+- 16 Ud Arandela plana A 10,5/30 galv.
+- 16 Ud Placa-tuerca MQA-M16-B
+-  16 Ud Tuerca hexagonal M16 galv.
+- 4 Ud Bloque macizo de hormigón 40x20x10 cm
+- 4 Ud Junta de neopreno
+- 4 Ud Silentblocks para soportación 
+- 2 m² de chapa Glavanizada cubrición  equipo de bombeo en parte superior
+Se incluye parte proporcional de accesorios,varillas, tuercas, pegamento y juntas. Se incluye tambien el montaje,  la limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Todo ello se considera instalado, verificado, ensayado. Se presentaran los certificados y homologaciones que D.F. exiga.  Se medira la unidad incluyendo todos los accesorios, totalmente instalada en el circuito hidráulico.|
+~T|1.3.1.7| Estructura de estrucutra de apoyo de colector a suelo basada en perfil de montaje Siframo TPF80 equivalente aprobado por la
+D.F.
+Incluye las cantidades necesarias de los siguientes materiales:
+-Perfil TP F80.
+- Rótula GE F80-80 HCP.
+- Rótula GE F80/120-80HCP.
+- Apoyo STA F 80.
+- Apoyo STA F 80-E.
+- Tornillo auto roscante FLS F.
+- Material auxiliar necesario de la serie TPF80 para generar un apoyo en altura de 1.5 mts.
+- 6 Ud Soporte de tuberías marca "SIKLA" modelo "RB-175" para tuberías de DN315 y DN125
+Se incluye la p.p. de accesorios, juntas, tacos, tornillería, ayudas de albañileria . Asi mismo se incluye el montaje, limpieza de
+materiales sobrantes, transportes, elevaciones y replanteos. Se considera todo ello instalado, verificado, ensayado, y habiendo
+presentado a D.F. certificados, homologaciones y documentación tecnica.|
+~T|1.3.1.8|Suministro y colocación de puerta cortafuegos pivotante homologada, EI2 60-C5, de dos hojas de 63 mm de espesor, 2000x2000 mm de luz y altura de paso, acabado lacado en color blanco formada por 2 chapas de acero galvanizado de 0,8 mm de espesor, plegadas, ensambladas y montadas, con cámara intermedia de lana de roca de alta densidad y placas de cartón yeso, sobre cerco de acero galvanizado de 1,5 mm de espesor con junta intumescente y garras de anclaje a obra, incluso ambas hojas provistas de cierrapuertas para uso frecuente selector de cierre para asegurar el adecuado cerrado de las puertas, barra antipánico, tapa ciega para la cara exterior, electroimán retenedor, con caja de bornes, pulsador y placa de anclaje articulada. Elaborada en taller, con ajuste y fijación en obra. Totalmente montada y probada.
+Incluye: Marcado de puntos de fijación y aplomado del cerco. Fijación del cerco al paramento. Sellado de juntas perimetrales. Colocación de la hoja. Colocación de herrajes de cierre y accesorios.
+
+|
+~T|1.4.1|Pintura plástica acrílica lisa mate lavable profesional, en blanco o pigmentada RAL a definir por la DF, sobre paramentos horizontales y verticales, dos manos, incluso imprimación y plastecido, repaso de faltas, aplicada sobre paramentos de yeso, i.P.P. de medos auxiliares, de elevacion, deseguridad, limpiezas y desescombros.Medida la superficie teroica de planos totalmente terminada, deduciendo huecos mayores a 1 m2.
+|
+~T|2.1.1|Ml acometida mediante cable de 3x(2x185)+TT mm² Cca - s1b,d1,a1 0.6/1KV 0,6/1KV no propagador del incendio y con emisión de humos y opacidad reducida según UNE 21.123 o UNE 21.1002 tendido en bandeja rejiband o de PVC instalada o bajo tubo de PVC y/o bajo canaleta tras salida de bandeja. Incluso p.p. de tubo y conexión a receptores. Medida la longitud completamente instalada y conectada.
+|
+~T|2.1.2|Bandeja perforada de PC+ABS, UNEX serie U48X  libre de halogenos o equivalente color gris RAL 7035, de 60x300 mm, resistencia al impacto 20 julios, propiedades eléctricas: aislante, no propagador de la llama, estable frente a los rayos UV y con resistencia a la intemperie y a los agentes químicos, con 1 compartimento.
+Incluye: Replanteo. Colocación y fijación de la bandeja. Medida la unidad Totalmente instalada. Ensayada CTA tipo 1 plena carga vano 1,5 m 40ºC. 
+|
+~T|2.1.3|Bandeja perforada de PC+ABS, UNEX serie U48X  libre de halogenos o equivalente color gris RAL 7035, de 60x400 mm con tapa, resistencia al impacto 20 julios, propiedades eléctricas: aislante, no propagador de la llama, estable frente a los rayos UV y con resistencia a la intemperie y a los agentes químicos, con 1 compartimento. Los cables se tenderán en una sola capa contiguos.
+Incluye: Replanteo. Colocación y fijación de la bandeja. Medida la unidad Totalmente instalada. Ensayada CTA tipo 1 plena carga vano 1,5 m 40ºC. 
+|
+~T|2.1.4|Acometida mediante cable  de cobre Cca - s1b,d1,a1 0,6/1 KV de 4x6 mm²+TT  no propagador del incendio y con emisión de humos y opacidad reducida según UNE 21.123 o UNE 21.1002, tendido sobre bandeja y/o bajo tubo corrugado de PVC de doble pared. Incluso p.p. de tubo y terminales en ambos extremos. Medida la longitud completamene instalada y conectada.|
+~T|2.2.1|Ud de ampliación en CGBT añadiendo un panel con 4 salidas de 630 A con un poder de corte de 50 KA de schneider electric o equivalente, estará equipado con rele diferencial regulable en tiempo e intensidad. Incluso envolvente, pequeño material, embarrado, protección, medida la unidad totalmente instalada.|
+~T|2.2.2|Cuadro secundario de reparto CS SALA FRIO, construído en armario metálico tipo Schneider Electric o similar protección IP437 dimensionado con un 20% de ampliación de circuitos con puerta metálica, cerraduras con llave, tapas y accesorios de montaje, aparallaje tipo Schneider Electric, ABB, Siemens o similar, definido en esquema unifilar adecuado para obtener una selectividad total para cada una de las salidas, embarrados aislados, bornas, señalización, terminales, rótulos de identificación, canaletas, cableado y conexinado. Las reservas serán equipadas.Incluso transporte, descarga y ubicación del mismo en su posición definitiva. Conexión en obra del cableado de control dejado por parte del instalador del sistema de gestión para recogida de señales según sus especificaciones y medios auxiliares de fijación o sustentación. Medida la unidad completamente instalada y conectada. Funcionando |
+~T|2.2.3|Cuadro secundario de reparto CS CLIMATIZACIÓN, construído en armario metálico tipo Schneider Electric o similar protección IP437 dimensionado con un 20% de ampliación de circuitos con puerta metálica, cerraduras con llave, tapas y accesorios de montaje, aparallaje tipo Schneider Electric, ABB, Siemens o similar, definido en esquema unifilar adecuado para obtener una selectividad total para cada una de las salidas, embarrados aislados, bornas, señalización, terminales, rótulos de identificación, canaletas, cableado y conexinado. Las reservas serán equipadas.Incluso transporte, descarga y ubicación del mismo en su posición definitiva. Conexión en obra del cableado de control dejado por parte del instalador del sistema de gestión para recogida de señales según sus especificaciones y medios auxiliares de fijación o sustentación. Medida la unidad completamente instalada y conectada. Funcionando 
+|
+~T|2.2.4|Ud de adecuación de circuitos para conexión a nuevo cuadro, incluso manguitado de lineas, cajas de empalme, conductor necesario para la interconexión, mano de obra y pequeño material. Medida la unidad totalmente instalada|
+~T|2.4.2|Equipo de emergencia y señalización empotrable en falso techo tipo HIDRA LD N3 de Daisalux. Incluso pegatina de salida de emergencia cuando sea necesario y material auxiliar de fijación y sujeción. Medida la unidad completamente instalada y conectada.|
+~T|2.4.3|Puntos de luz en falso techo mediante cable de 3(1x2,5) mm² no propagador del incendio y con emisión de humos y opacidad reducida según UNE 21.123 o UNE 21.1002,  bajo tubo corrugado, cajas de derivación y registro.Material auxiliar. Medida la unidad completamente instalada  y conectada.    |
+~T|2.4.4|Puntos de luz en falso techo mediante cable de 3(1x1,5) no propagador del incendio y con emisión de humos y opacidad reducida según UNE 21.123 o UNE 21.1002,  bajo tubo coarrugado, cajas de derivación y registro.Material auxiliar. Medida la unidad completamente instalada  y conectada.|
+~T|2.4.6|Ud de suministro e instalación de luminaria de superficie estanca IP65 de 40 W led, modelo SIMON 840 o similar.  Incluso driver, parte proporcional de suspensión, montaje e instalación. Aprobada por D.F. Medida la unidad completamente instalada y conectada.
+
+
+
+
+|
+~T|2.5.1|Puntos de fuerza desde cuadro general bajo tubo de PVC mediante cable de 4(1x6) mm² no propagador del incendio y con emisión de humos y opacidad reducida según UNE 21.123 o UNE 21.1002.,  bornas, material auxiliar. Medida la unidad completamente instalada  y conectada.|
+~T|2.6.1|Cable Kerpen o similar ML 623 S/STP (pantalla por par + pantalla general) Cat. 6 250MHZ 4*2*AWG23, cubierta LSHF|
+~T|2.6.2|Ud. de conexión a conector RJ45 dejado en caja, i/p.p de materiales auxiliares, conector Cat6, totalmente funcionando.
+|
+~T|2.6.3|Ud. de certificación de punto de datos mediante Reflectomtro, incluso emisión de informe.|
+~T|2.7.1|Ud. De cuadro de gestión centralizada, Siemens, trend, Johnson controls o equivalente, totalmente compatible con la instalación en funcionamiento en el hospital, incluso elementos de campo, conexión con el cuadro de zona, con  maquinas de aire acondicionado y sais, totalmente instalado y funcionando.
+
+Puntos a controlar:
+ 
+- Enfriadoras parametros Bacnet
+- Bombas. Parametros Bacnet
+- Sondas de temperatura 18 (enfriadoras, recuperación, colectores, impulsión quirófanos)
+- Arranque paro de elementos con estado - 70
+- Analizadores de redes (3 ud)
+- Contadores de energia (6 ud)
+- Control de bombas de agua mediante control de presion variable
+- Control de consumos enfriadoras y producción
+
+Incluye valvulas de 3 vías, mandos motor, sondas de sobrepresión, termostato, consigna de temperatura, elementos de campo, cableado, canalizaciones y demas elementos para su correcto funcionamiento.
+
+Medida la unidad totalmente instalada y programada en el SCADA del hospital.
+|
+~T|2.7.2|Ud de sonda de presión diferencial de Siemens, trend, Johnson controls o equivalente, con salida 0-10 V en cada una de las magnitudes, totalmente integrable con el sistema de gestión centralizada del hospital, incluso reprogramación del sistema de gestión medida la unidad totalmente instalada.|
+~T|2.7.3|Ud de suministro e instalación de sistema modular de energía termica, de la marca Zenner multidata WR3 o equivalente para 6", totalmente integrable con el sistema de gestión centralizada del edificio, compuesto por:
+
+Unidad modular de medida de energia
+2 Sondas de Temperatura PT
+1 Sonda de caudal Ultrasonico.
+Tarjeta de comunicaciones.
+
+MEdida la unidad totalmente instalada.
+|
+~T|2.7.4|Sonda de Temperatura de inmersión, L inmersión = 100mm, tipo Termistor NTC 1,8 kOhm (a 25ºC). Caja de Poliamida con Protección IP65. Tubo de inmersión en acero inoxidable (diám. 6mm). Rango de lectura: -40ºC a 150 ºC. 
+Siemens, trend, Johnson controls o equivalente
+Medida la unidad totalmente instalada.|
+~T|2.7.5|TRABAJOS DE INGENIERÍA , PROGRAMACIÓN Y PUESTA EN MARCHA de las Instalaciones de CONTROL DE CLIMATIZACIÓN  incluidas en este proyecto.
+Comprende: • Desarrollo, de forma consensuada con la Dir.Facultativa y/o representantes de la Propiedad, del proyecto de Control de Clima en cuanto a las necesidades del sistema y soluciones generales. Incluye el replanteo técnico correspondiente a la arquitectura de comunicaciones correspondiente al edificio/s objeto del proyecto.• Ingenieria del sistema, selección de controladores y material de campo, realización de esquemas de conexionado • Programación de controladores para la implementación de las regulaciones, automatizaciones y gestión del sistema, según el proyecto de detalle. • Diseño de las pantallas gráficas de supervisión ,  con puntos de interacción con el sistema, para el/los puesto/s central/es de control. • Verificación del correcto funcionamiento del sistema de control de Clima.
+ • Puesta en marcha , comprobación de todas las señales tanto físicas como de integración • Verificación del correcto funcionamiento del sistema de control de Clima• Un curso de formación para el personal designado a la explotación del sistema. • Es necesaria la presencia de un representante del instalador durante la puesta en marcha. 
+La puesta en marcha comenzará cuando la instalación se haya ejecutado al 95% y se acordará con Control Ges o marca equivalente acorde con la instalación ejecutada a la fecha de inicio. Antes de iniciar la puesta en marcha deberá estar finalizada la red de comunicaciones. Todos los equipos deberán estar con alimentación eléctrica para realizar la puesta en marcha, si por causas ajenas, la alimentación eléctrica no es estable y produce retrasos en la puesta en marcha, se valorara aparte.|
+~T|2.7.6|INTEGRACIÓN EN EL SISTEMA DE SUPERVISIÓN del subsistema de control y gestión del sistema de ANALIZADORES DE REDES del edificio  con 15 puntos aproximadamente por equipo de medida mediante protocolo Modbus.. 
+Comprende: • Mapeo de variables, según documentación del sistema. • Diseño de las pantallas gráficas de supervisión, con puntos de interacción con el sistema, para el/los puesto/s central/es de control. 
+Se excluye: • Interface y/o software necesario para la comunicación abierta del sistema que se integra (suministrado por terceros) • Tarjetas de entradas/salidas del sistema a integrar, cuando sean requeridas • Documentación técnica completa, así como planos as-buit en soporte informático, del sistema que se integra. • Cualquier material y/o trabajo que deba proporcional el suministrador del sistema que se integra.|
+~T|2.7.7|INTEGRACIÓN EN EL SISTEMA DE SUPERVISIÓN del subsistema de control y gestión del sistema de ENFRIADORAS del edificio comprendiendo 1 Enfriadoras con 15 puntos aproximadamente.
+Comprende: • Mapeo de variables, según documentación del sistema. • Diseño de las pantallas gráficas de supervisión, con puntos de interacción con el sistema, para el/los puesto/s central/es de control. 
+Se excluye: • Interface y/o software necesario para la comunicación mediante protocolos abiertos (Lon, BacNet, Modbus)  del sistema que se integra (suministrado por terceros) • Tarjetas de entradas/salidas del sistema a integrar, cuando sean requeridas • Documentación técnica completa, así como planos as-buit en soporte informático, del sistema que se integra. • Cualquier material y/o trabajo que deba proporcional el suministrador del sistema que se integra.|
+~T|3.4.1|Suministro y montaje de tubo NIRON CLIMA o equivalente compuesto de polipropileno copolímero random PP-R RP "Raised Pressure" con fibra de vidrio (1/4)PP-R // (2/4)PP-R+FV // (1/4)PP-R, SDR 17 serie 8, de diámetro 200 mm y 9,4 mm de espesor. Tubería fabricada y certificada según Reglamento Particular de Aenor RP 01.78 y accesorios fabricados según UNE EN 15874-3 y sistema de unión, inserciones incorporadas y electrofusión certificado según RP 01.78. Certificado de potabilidad Aimplas según RD 140/2003. Incluida p/p de accesorios y material auxiliar para montaje y sujeción en instalaciones de climatización (sistemas agua/agua, agua/aire) y refrigeración industrial con agua glicolada, con temperaturas comprendidas entre -15 °C y 95 °C. Instalado con abrazaderas isofónicas Niron o equivalente de goma lisa, según norma UNE EN 806-4. Espesor de aislamiento térmico conforme a RITE calculado mediante procedimiento alternativo según criterios de la norma UNE EN ISO 12241. Certificado según ISO 14001 y Declaración Ambiental de Producto ( DAP ). Aislada con coquilla Poliuretano "AF/Armaflex AF-54x114" de espesor 60 mm. de la marca ARMACELL ó equivalente  aprobada por la D.F. conformado por una plancha de aislamiento térmico fléxible de estructura celular cerrada de espuma elastomérica a base de caucho sintético El espesor será el exigido por la IT 1.2.4.2.3. El montaje se realizará despues de haber realizado el ensayo de presión del circuito hidráulico según se indica en la norma  UNE 100-151. Con marcado AENOR de producto certificado así como certificación LEED, WELL Y BREEAM. Incluida medición de cinta autoadhesiva AF, de la marca ARMACELL, o equivalente aprobado por la D.F, de 3 mm de espesor y 50 mm de ancho, asi como adhesivo Armaflex 520 para aplicación en juntas transversales de las coquillas y mantas y en el aislamiento de la parte proporcional de accesorios, con un rendimiento de 65 a 200 ml /l en función del diametro del aislamiento.Se incluyen la realización de bridas, codos, tes, reducciones, injertos, casquetes para la valvulería, bombas y cualquier elemento y las recomendaciones existentes en el manual de instalación del fabricante. 
+
+Abrazadera marca SIKLA con aislante modelo RB 114/40, referencia 193419 de la marca sikla o equivalente aprobado por la Dirección Facultativa. Para tubos de 200 mm de diámetro exterior. Tornillos con cabeza hexagonal y ranuras de estrella  con espuma rígida de poliuretanocon estribos de acero y con conector roscado integrado. Fijación para tuberías de agua fría que incluye aislamiento térmico y acústico  en una sola pieza. Insonorización de alta calidad con una capa de material elastomérico. Permite fijar  varios diámetros de tubería con un tamaño de abrazadera. La capa de material elastomérico permite acomodar las tolerancias  admisibles de las tuberías evitando huecos y fugas de humedad. No requiere masilla de sellado para sellar la unión entre coquillas y la tubería. Puede soportar grandes cargas. Realiza la rotura de puente térmico y evita la condensación.Tornillos con cabeza hexagonal y ranuras de estrellacon  espuma rígida de poliuretano con estribos de acero y con conector roscado integrado. Incluye carril de montaje en forjado MS 41/41/2 ref 193709 de la marca SIKLA o equivalente aprobado por D.F. con tapas de carril ADK 41/41, varilla roscada GST M10x1000, arandelas, tuercas, tornillos y cualquier otro elemento necesario para su correcta instalación suspedida de forjado. Se incluye parte proporcional de accesorios,varillas, tacos, tuercas y juntas. Se incluye  tambien el montaje, la limpieza de materiales sobrantes, transportes, elevaciones y replanteos.  Todo ello se considera instalado, verificado, ensayado. Se presentaran los certificados y homologaciones  que D.F. exiga. Se medira la unidad incluyendo todos los accesorios, totalmente instalada en el circuito hidráulico.
+
+Medida la unidad totalmente instalada|
+~T|3.4.10| Manguito antivibratorio elástico de doble onda DN-150 (6") de la marca GENEBRE o  o equivalente aprobado por la D.F.,con código 283314, Cuerpo EPDM. Bridas DIN PN-10 zincadas. Presión de trabajo máxima: 10 bar. Temp: -10ºC +105ºC,  así como la tornillería de instalación de las bridas, montaje, limpieza de materiales sobrantes, transportes,  elevaciones y replanteos. Todo ello instalado, incluyendo verificaciones, ensayos, conexiones, controles, pruebas, certificados, homologaciones,etc.., puesta en servicio y funcionando. Medida la unidad colocada y comprobado su correcto funcionamiento.
+|
+~T|3.4.11| Filtro de agua DN 150 6", marca GENEBRE,  o e o equivalente aprobado por la D.F., de PN-16, con código 245814, cuerpo de hierro GG 25, tamiz de acero AISI 304, con chapa perforada, junta de grafito, conexión bridas DIN PN16. Presión de trabajo 16 bar, temp: -10ºC +200ºC. Se incluye el montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Se considera todo ello instalado, verificado, ensayado, conectado, y realización de pruebas, controles, puesta en servicio y funcionando. Se medirá la unidad colocada y comprobado su correcto funcionamiento.
+|
+~T|3.4.12|Ud de suministro e instalación de Válvula de retención embridada de clapeta partida de la Serie 741/10 marca AVK o equivalente aprobado por la D.F., de DN125, en PN 10/16, conexión wafer según ISO 5752 Serie 16, con cuerpo y clapetas en fundición dúctil EN-GJL-250 (GG-25), eje en acero inoxidable AISI-304, resorte en acero inoxidable AISI-302 y asiento en Nitrilo, con recubrimiento en pintura epoxi espesor mínimo 80 micras aplicada electrostáticamente, probada hidráulicamente según EN 1074. Incluyendo el montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Se considera todo ello instalado, verificado, ensayado, conectado, y realización de pruebas, controles, puesta en servicio y funcionando. Se medirá la unidad colocada y comprobado su correcto funcionamiento.
+ |
+~T|3.4.13| Ud de suministro e insalación de Manometro de esfera,marca WEC o equivalente aprobado D.F. de baño en glicerina, dotado de grifo de comprobación de 1/2" mediante válvula de bola y válvula de sustitución de 1/2", escala graduada de 0 a 10 Kg/cm2, esfera de diametro 120mm. La tuberia se protegerá mediante recubrimiento metálico,incluido las válvulas, dejando paso al vastágo de válvula y cerrando con silicona dicho paso. Se incluye montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Se entiende todo ello instalado, y con las verificaciones, ensayos, conexiones, enclavamientos, controles, pruebas, certificados, etc.., necesarias para su puesta en servicio y funcionamiento. Se medirá la unidad colocada y comprobado su correcto funcionamient  y totalmente instalada|
+~T|3.4.14|Ud de conjunto de Señalización de Tuberias, identificación de equipos y valvulas de corte, regulacicón y reguladores de caudal, marca SIKLA o similar aprobado de PVC a pegar en interior y sujetar con bridas en señalización de exterior, de acuerdo a las normas UNE en vigor y de la IT.IC. Se incluye tambien el montaje de la señalización, la limpieza de materiales sobrantes, transportes. Todo ello se considera instalado, verificado, ensayado. Se presentaran los certificados y homologaciones. Medida la unidad totalmente instalada.|
+~T|3.4.15| Ud de suministro e instalación de Manometro de glicerina, modelo MG63V, de la marca SEDICAL,o equivalente aprobado por la D.F., incluido el collarín de instalación y la cánula cola de cerdo para la correcta instalación del manómetro.Se incluye montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Se entiende todo ello instalado, y con las verificaciones, ensayos, conexiones, enclavamientos, controles, pruebas, certificados, etc.., necesarias para su puesta  en servicio y funcionamiento. Se medirá la unidad colocada y comprobado su correcto funcionamiento.
+|
+~T|3.4.16|Ud de suministro e instalación de  Termometro de esfera,marca WEC o similar aprobado, en baño en glicerina y vaina de inmersión en acero inoxidable de 1/2", escala graduada de 0 a 120ºC, esfera de diametro  de 120mm. La tuberia se protegerá mediante recubrimiento metálico. Se incluye montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Se entiende  todo ello instalado, y con las verificaciones, ensayos, conexiones, enclavamientos, controles, pruebas, certificados, etc.., necesarias para su puesta en servicio y funcionamiento. Se medirá la unidad colocada y comprobado su correcto funcionamiento.
+|
+~T|3.4.18|Ud de suministro e instalación de bomba Yonos GIGA2.0-I 100/1-18/7,5 de Wilo o equivalente aprobada por la DF. Bomba Inline de alta eficiencia con motor EC de clase de eficiencia energética IE5 conforme con IEC 60034-30-2, índice de eficiencia mínima hidráulica MEI = 0,4 y adaptación electrónica de potencia en tipo de bomba de rotor seco. La bomba está construida como bomba centrífuga de baja presión con conexión embridada y cierre mecánico. 
+
+Tipo:
+- Bomba centrífuga de baja presión de una etapa con eje prolongado en ejecución monobloc
+- Carcasa espiral de construcción Inline (boca de aspiración y de impulsión con bridas iguales en una línea)
+- Brida PN 16 (según EN 1092-2)
+- Conexiones de medición de la presión (R 1/8) para sonda de presión diferencial integrada (ejecución ...-R1 sin sonda de presión diferencial)
+- Carcasa de la bomba y linterna/brida del motor de serie con revestimiento por cataforesis
+- Cierre mecánico para el bombeo de agua hasta Tmax. = +120 °C. Hasta T = +40 °C está permitido un aditivo de glicol de un 20 % a un 40 % del volumen. Ha de preverse un cierre mecánico alternativo en mezclas agua-glicol con una proporción de glicol > 40 % hasta como máx. un 50 % de proporción en volumen y una temperatura del fluido > +40 °C hasta como máx. +120 °C u otros fluidos distintos al agua. En caso de utilizarse mezclas agua-glicol, se recomienda de forma general usar una variante S1 con el cierre mecánico correspondiente.
+- Tensiones de alimentación:
+- 3~440 V +-10 % 50/60 Hz; 3~400 V +-10 % 50/60 Hz; 3~380 V
+-5 % +10 % 50/60 Hz
+- Variante M-: de 1~220 V a 240 V (+-10 %), 50/60 Hz
+- Cumplimiento de la compatibilidad electromagnética sin medidas adicionales
+- Emisión de interferencias para el entorno residencial según EN 61800-3:2018
+- Resistencia a interferencias para el entorno industrial según EN61800-3:2018
+Modos de regulación:
+- Presión diferencial variable (dp-v)
+- Presión diferencial constante (dp-c)
+- Velocidad constante (n-const.)
+- Regulador PID definido por el usuario Funciones:
+- Modos de funcionamiento de bomba doble:
+Funcionamiento principal/reserva con funcionamiento en paralelo con rendimiento optimizado para dp-c y dp-v
+- Protección total del motor integrada Indicación en la pantalla de inicio de la pantalla gráfica:
+
+- Valor de consigna actual
+- Valor real actual
+- Caudal actual (solo con sonda de presión diferencial conectada) 
+- Consumo de potencia actual Ejecución:
+- 1 entrada analógica : 0…10 V, 2…10 V, 0…20 mA, 4…20 mA solo para el valor de sensor de la sonda de presión diferencial
+- 1 entrada analógica : 0…10 V, 2…10 V, 0…20 mA, 4…20 mA solo para sensor externo de valor de consigna
+- 1 entrada digital (Ext. OFF)
+- 2 relés para indicaciones de funcionamiento y avería
+- Punto de conexión para los módulos Wilo-CIF con interfaces para la automatización de edificios (accesorios opcionales: módulos CIF Ethernet Modbus RTU, BACnet MS/TP, LON, PLR, CAN)
+- Wilo Net como sistema de bus de Wilo para la comunicación en funcionamiento con bomba doble
+- Modo operativo de emergencia automático en condiciones especiales (velocidades de bomba definibles), p. ej. en caso de avería de la comunicación por bus o de los valores del sensor
+- Pantalla gráfica giratoria a color (2 pulgadas) con manejo a través de un nivel de mando manual mediante un botón
+- Gestión de bombas dobles integrada (las bombas dobles ya están cableadas) al utilizar 2 bombas simples como unidad de bomba doble, conexión a través Wilo Net
+- Detección de ruptura de cable en señal analógica (en combinación con 2 – 10 V o 4 – 20 mA)
+- Orificios de serie para salida de condensado en la carcasa del motor (cerrados en el momento de la entrega)
+- Válvula de purga en la linterna
+- Modo de regulación ajustado actualmente
+
+Incluirá  Módulo CIF Ethernet Multiprotocol (Modbus TCP, BACnet/IP)
+
+Medida la unidad totalmente instalada.
+|
+~T|3.4.19| Ud de suministro e instalación de Colector conformado con polipropileno copolímero random PPR450, compuesto con fibra de vidrio, (1/4)PPR // (2/4)PPR+FV // (1/4)PPR, SDR11 serie5, de diámetro 315 mm y 28,6 mm de espesor de la serie Niron de ITALSAN o equivalente aprobado por la D.F. cerrado por ambos  extremos y comprobada y certificada la estanqueida de dichos cierres. El colector dispondrá de:
+-Una longitud de 2,5 metros, que será verificada mediante el replanteo de la instalación in-situ y ajustada en +- 1 metro de acuerdo con el resultado de dicho replanteo, que deberá ser valorado y aprobado por la D.F. 
+- 4 conexiones de Ø5" y 2 conexiones de Ø4"
+-1 termometros
+-1 manometros para visualización
+- 1 vaciados y 1 llenados 
+Además dispondra de conexiones adecuadas para poder incorporar al menos 1 sondas de presión y 1 sondas de temperatura. Fabricado  y certificado según Reglamento Particular de Aenor RP 01.72 y certificado de potabilidad Aimplas según RD 140/2003. Incluida p/p de accesorios y material auxiliar para montaje y sujeción en instalaciones de climatización (calefacción, sistemas agua/agua, agua/aire), con temperaturas  comprendidas entre -20ºC y 70ºC. Espesor de aislamiento térmico conforme a RITE calculado mediante procedimiento alternativo según criterios  de la norma UNE EN ISO 12241. Se considera todo ello instalado y presentando a petición de D.T., ensayos,controles, certificados, homologaciones, pruebas de estanqueidad y pruebas de puesta en marcha. Se medirá la unidad colocada y en perfecto funcionamiento, como metro lineal a cinta corrida por la generatriz del tubo.|
+~T|3.4.2|Suministro e instalación de punto de llenado de red de distribución de agua, para sistema de climatización, formado por 10 m de tubo de polietileno reticulado (PE-X), con barrera de oxígeno (EVOH), de 40 mm de diámetro exterior y 1,8 mm de espesor, PN=6 atm, colocado superficialmente, con aislamiento mediante coquilla flexible de espuma elastomérica, válvulas de corte, filtro retenedor de residuos, contador de agua y válvula de retención. Incluso p/p de material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales. Totalmente montado, conexionado y probado por la empresa instaladora mediante las correspondientes pruebas de servicio (incluidas en este precio).
+Incluye: Replanteo del recorrido de las tuberías, accesorios y piezas especiales. Colocación y fijación de tuberías, accesorios y piezas especiales. Colocación del aislamiento. Realización de pruebas de servicio.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+|
+~T|3.4.20| Tuberia polipropileno copolímero random PPR100, compuesto con fibra de vidrio, (1/4)PPR // (2/4)PPR+FV // (1/4)PPR, SDR11 serie5, de diámetro 100 mm y 11,4 mm de espesor de la serie Niron de ITALSAN o equivalente aprobado por la D.F.. Fabricado y certificado según Reglamento Particular de Aenor RP 01.72 y certificado de potabilidad Aimplas según RD 140/2003.  Incluida p/p de accesorios y material auxiliar. Se considera todo ello instalado, y presentando a petición  de D.T., ensayos, controles, certificados, homologaciones, pruebas de estanqueidad y pruebas de puesta en marcha. Se medirá la unidad colocada y en perfecto  funcionamiento, como metro lineal a cinta corrida por la generatriz del tubo. Medida la unidad totalmente instalada|
+~T|3.4.21| Ud de suministro e instalación de aislamiento de tubería de 450 mm de diámetro exterior en su trazado por exterior con espesor mínimo de 60 mm según según IT 1.2.4.2.1 del RITE,  conformado por dos planchas de e= 30 mm de aislamiento térmico flexible de estrucutra celular cerrada de 1m de longitud, de la  MARCA "ARMACELL AF/Armaflex" o equivalente aprobada por la D.F. El espesor será el exigido por la IT1.2.4.2.1 de las IT. El montaje se realizará despues de haber realizado el ensayo de presión del circuito hidráulico según se indica en la norma UNE 100-151. Con marcado AENOR de producto certificado. Incluida medición de cinta autoadhesiva AF, de la marca  ARMACELL, o equivalente aprobado por la D.F, de 3 mm de espesor y 50 mm de ancho, asi como adhesivo Armaflex 520 para aplicación en juntas transversales de las coquillas y mantas y en el aislamiento de la parte proporcional de accesorios,  con un rendimiento de 65 a 200 ml /l en función del diametro del aislamiento.Se incluyen la realización de bridas, codos, tes, reducciones, injertos, casquetes  para la valvulería, bombas y cualquier elemento y las recomendaciones existentes en el manual de instalación  del fabricante.  Se incluye parte proporcional de replanteos, recortes de material, pequeño material, limpieza de materiales sobrantes,  transportes, elevaciones y replanteos. Se considera todo ello instalado,verificado,ensayado,probado y puesto en servicio. Medido el metro lineal, incluyendo todos  los accesorios, a cinta corrida por la generatriz inferior o superior de la tuberia a la que aisla.
+|
+~T|3.4.22| Aislamiento de tubería de 4" de 100 mm de diámetro exterior en su trazado por exterior con espesor mínimo de 60 mm según  el Apéndice IT 1.2.4.2.1 del RITE, conformado por una coquilla AF-54X140 (e= 60 mm) de aislamiento  térmico flexible de estructura celular cerrada de 2m de longitud, para tuberia de DN100 4", de la  MARCA "ARMACELL AF/Armaflex" o equivalente aprobada por la D.F. El espesor será el exigido por la IT 1.2.4.2.1. El montaje se realizará despues de haber realizado el ensayo de presión del circuito hidráulico según se indica en la norma UNE 100-151. Con marcado AENOR de producto certificado. Incluida medición de cinta autoadhesiva AF, de la marca  ARMACELL, o equivalente aprobado por la D.F, de 3 mm de espesor y 50 mm de ancho, asi como adhesivo  Armaflex 520 para aplicación en juntas transversales de las coquillas y mantas y en el aislamiento de la parte proporcional de accesorios, con un rendimiento de 65 a 200 ml /l en función del diametro del aislamiento.Se incluyen la realización de bridas, codos, tes, reducciones,  injertos, casquetes para la valvulería, bombas y cualquier elemento y las recomendaciones existentes en el manual  de instalación del fabricante.  Se incluye parte proporcional de replanteos, recortes de material, pequeño material, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Se considera todo ello instalado,verificado,ensayado,probado y puesto en servicio. Medido el metro lineal,  incluyendo todos los accesorios, a cinta corrida por la generatriz inferior o superior de la tuberia a la que aisla. Medida la unidad totalmente instalada.
+|
+~T|3.4.3|Suministro e instalación de punto de vaciado de red de distribución de agua, para sistema de climatización, formado por 2 m de tubo de polietileno reticulado (PE-X), con barrera de oxígeno (EVOH), de 20 mm de diámetro exterior y 1,9 mm de espesor, PN=6 atm, colocado superficialmente y válvula de corte. Incluso p/p de material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales. Totalmente montado, conexionado y probado por la empresa instaladora mediante las correspondientes pruebas de servicio (incluidas en este precio).
+Incluye: Replanteo del recorrido de las tuberías, accesorios y piezas especiales. Colocación y fijación de tuberías, accesorios y piezas especiales. Realización de pruebas de servicio.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~T|3.4.5|Suministro y montaje de tubo NIRON CLIMA o equivalente compuesto de polipropileno copolímero random PP-R RP "Raised Pressure" con fibra de vidrio (1/4)PP-R // (2/4)PP-R+FV // (1/4)PP-R, SDR 17 serie 8, de diámetro 200 mm y 11,9 mm de espesor. Tubería fabricada y certificada según Reglamento Particular de Aenor RP 01.78 y accesorios fabricados según UNE EN 15874-3 y sistema de unión, inserciones incorporadas y electrofusión certificado según RP 01.78. Certificado de potabilidad Aimplas según RD 140/2003. Incluida p/p de accesorios y material auxiliar para montaje y sujeción en instalaciones de climatización (sistemas agua/agua, agua/aire) y refrigeración industrial con agua glicolada, con temperaturas comprendidas entre -15 °C y 95 °C. Instalado con abrazaderas isofónicas Niron o equivalente de goma lisa, según norma UNE EN 806-4. Espesor de aislamiento térmico conforme a RITE calculado mediante procedimiento alternativo según criterios de la norma UNE EN ISO 12241. Certificado según ISO 14001 y Declaración Ambiental de Producto ( DAP ). Aislada con coquilla Poliuretano "AF/Armaflex AF-54x114" de espesor 60 mm. de la marca ARMACELL ó equivalente  aprobada por la D.F. conformado por una plancha de aislamiento térmico fléxible de estructura celular cerrada de espuma elastomérica a base de caucho sintético El espesor será el exigido por la IT 1.2.4.2.3. El montaje se realizará despues de haber realizado el ensayo de presión del circuito hidráulico según se indica en la norma  UNE 100-151. Con marcado AENOR de producto certificado así como certificación LEED, WELL Y BREEAM. Incluida medición de cinta autoadhesiva AF, de la marca ARMACELL, o equivalente aprobado por la D.F, de 3 mm de espesor y 50 mm de ancho, asi como adhesivo Armaflex 520 para aplicación en juntas transversales de las coquillas y mantas y en el aislamiento de la parte proporcional de accesorios, con un rendimiento de 65 a 200 ml /l en función del diametro del aislamiento.Se incluyen la realización de bridas, codos, tes, reducciones, injertos, casquetes para la valvulería, bombas y cualquier elemento y las recomendaciones existentes en el manual de instalación del fabricante. 
+
+Abrazadera marca SIKLA con aislante modelo RB 114/40, referencia 193419 de la marca sikla o equivalente aprobado por la Dirección Facultativa. Para tubos de 200 mm de diámetro exterior. Tornillos con cabeza hexagonal y ranuras de estrella  con espuma rígida de poliuretanocon estribos de acero y con conector roscado integrado. Fijación para tuberías de agua fría que incluye aislamiento térmico y acústico  en una sola pieza. Insonorización de alta calidad con una capa de material elastomérico. Permite fijar  varios diámetros de tubería con un tamaño de abrazadera. La capa de material elastomérico permite acomodar las tolerancias  admisibles de las tuberías evitando huecos y fugas de humedad. No requiere masilla de sellado para sellar la unión entre coquillas y la tubería. Puede soportar grandes cargas. Realiza la rotura de puente térmico y evita la condensación.Tornillos con cabeza hexagonal y ranuras de estrellacon  espuma rígida de poliuretano con estribos de acero y con conector roscado integrado. Incluye carril de montaje en forjado MS 41/41/2 ref 193709 de la marca SIKLA o equivalente aprobado por D.F. con tapas de carril ADK 41/41, varilla roscada GST M10x1000, arandelas, tuercas, tornillos y cualquier otro elemento necesario para su correcta instalación suspedida de forjado. Se incluye parte proporcional de accesorios,varillas, tacos, tuercas y juntas. Se incluye  tambien el montaje, la limpieza de materiales sobrantes, transportes, elevaciones y replanteos.  Todo ello se considera instalado, verificado, ensayado. Se presentaran los certificados y homologaciones  que D.F. exiga. Se medira la unidad incluyendo todos los accesorios, totalmente instalada en el circuito hidráulico.
+
+Recubrimiento de aluminio sin aislamiento para tubería, incluyendo el recubrimiento de bridas, codos,tes, injertos, reducciones,valvulería, bombas, termometros, manómetros y cualquier otro elemento montado en el circuito hidráulico, frigorifico, mediante chapa de aluminio brillante de 0,6mm de espesor o alucinc del mismo espesor. Se incluye la p.p.  de accesorios, juntas, bordones, tornillería, sellado con silicona, etc.. para una correcta terminación del recubrimiento.  Se medira el metro lineal, incluyendo todos los accesorios, con el mismo criterio que la tubería que recubre.
+
+
+Medida la unidad totalmente instalada|
+~T|3.4.6|Ud de suministro e instalación de Válvula DN-6", marca "GENEBRE" de mariposa o equivalente aprobado por la D.F., PN-16, tipo LUG,accionamiento por reductor manual, cuerpo fundición nodular GGG-40, disco CF8M(316), elastómero EPDM, tóricas eje NBR, Temperatura de trabajo -20ºC+120ºC. Montaje actuador según ISO 5210. Código 510813. Montaje entre bridas taladradas, incluyendo montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Todo ello instalado, verificaciones, ensayos, conexiones, controles, pruebas, certificados, homologaciones,etc.., puesta en servicio y funcionando. Medida la unidad colocada y comprobado su correcto funcionamiento.Incluido carrete en tubería del mismo material en que esté realizada la instalación en ambos lados de la válvula.
+|
+~T|3.4.7|Ud de suministro e instalación de Válvula DN-5", marca "GENEBRE" de mariposa o equivalente aprobado por la D.F., PN-16, tipo LUG,accionamiento por reductor manual, cuerpo fundición nodular GGG-40, disco CF8M(316), elastómero EPDM, tóricas eje NBR, Temperatura de trabajo -20ºC+120ºC. Montaje actuador según ISO 5210. Código 510813. Montaje entre bridas taladradas, incluyendo montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Todo ello instalado, verificaciones, ensayos, conexiones, controles, pruebas, certificados, homologaciones,etc.., puesta en servicio y funcionando. Medida la unidad colocada y comprobado su correcto funcionamiento.Incluido carrete en tubería del mismo material en que esté realizada la instalación en ambos lados de la válvula.
+|
+~T|3.4.9|Suministro y montaje de tubo NIRON CLIMA o equivalente compuesto de polipropileno copolímero random PP-R RP "Raised Pressure" con fibra de vidrio (1/4)PP-R // (2/4)PP-R+FV // (1/4)PP-R, SDR 17 serie 8, de diámetro 200 mm y 11,9 mm de espesor. Tubería fabricada y certificada según Reglamento Particular de Aenor RP 01.78 y accesorios fabricados según UNE EN 15874-3 y sistema de unión, inserciones incorporadas y electrofusión certificado según RP 01.78. Certificado de potabilidad Aimplas según RD 140/2003. Incluida p/p de accesorios y material auxiliar para montaje y sujeción en instalaciones de climatización (sistemas agua/agua, agua/aire) y refrigeración industrial con agua glicolada, con temperaturas comprendidas entre -15 °C y 95 °C. Instalado con abrazaderas isofónicas Niron o equivalente de goma lisa, según norma UNE EN 806-4. Espesor de aislamiento térmico conforme a RITE calculado mediante procedimiento alternativo según criterios de la norma UNE EN ISO 12241. Certificado según ISO 14001 y Declaración Ambiental de Producto ( DAP ). Aislada con coquilla Poliuretano "AF/Armaflex AF-54x114" de espesor 60 mm. de la marca ARMACELL ó equivalente  aprobada por la D.F. conformado por una plancha de aislamiento térmico fléxible de estructura celular cerrada de espuma elastomérica a base de caucho sintético El espesor será el exigido por la IT 1.2.4.2.3. El montaje se realizará despues de haber realizado el ensayo de presión del circuito hidráulico según se indica en la norma  UNE 100-151. Con marcado AENOR de producto certificado así como certificación LEED, WELL Y BREEAM. Incluida medición de cinta autoadhesiva AF, de la marca ARMACELL, o equivalente aprobado por la D.F, de 3 mm de espesor y 50 mm de ancho, asi como adhesivo Armaflex 520 para aplicación en juntas transversales de las coquillas y mantas y en el aislamiento de la parte proporcional de accesorios, con un rendimiento de 65 a 200 ml /l en función del diametro del aislamiento.Se incluyen la realización de bridas, codos, tes, reducciones, injertos, casquetes para la valvulería, bombas y cualquier elemento y las recomendaciones existentes en el manual de instalación del fabricante. 
+
+Abrazadera marca SIKLA con aislante modelo RB 114/40, referencia 193419 de la marca sikla o equivalente aprobado por la Dirección Facultativa. Para tubos de 200 mm de diámetro exterior. Tornillos con cabeza hexagonal y ranuras de estrella  con espuma rígida de poliuretanocon estribos de acero y con conector roscado integrado. Fijación para tuberías de agua fría que incluye aislamiento térmico y acústico  en una sola pieza. Insonorización de alta calidad con una capa de material elastomérico. Permite fijar  varios diámetros de tubería con un tamaño de abrazadera. La capa de material elastomérico permite acomodar las tolerancias  admisibles de las tuberías evitando huecos y fugas de humedad. No requiere masilla de sellado para sellar la unión entre coquillas y la tubería. Puede soportar grandes cargas. Realiza la rotura de puente térmico y evita la condensación.Tornillos con cabeza hexagonal y ranuras de estrellacon  espuma rígida de poliuretano con estribos de acero y con conector roscado integrado. Incluye carril de montaje en forjado MS 41/41/2 ref 193709 de la marca SIKLA o equivalente aprobado por D.F. con tapas de carril ADK 41/41, varilla roscada GST M10x1000, arandelas, tuercas, tornillos y cualquier otro elemento necesario para su correcta instalación suspedida de forjado. Se incluye parte proporcional de accesorios,varillas, tacos, tuercas y juntas. Se incluye  tambien el montaje, la limpieza de materiales sobrantes, transportes, elevaciones y replanteos.  Todo ello se considera instalado, verificado, ensayado. Se presentaran los certificados y homologaciones  que D.F. exiga. Se medira la unidad incluyendo todos los accesorios, totalmente instalada en el circuito hidráulico.
+
+Recubrimiento de aluminio sin aislamiento para tubería, incluyendo el recubrimiento de bridas, codos,tes, injertos, reducciones,valvulería, bombas, termometros, manómetros y cualquier otro elemento montado en el circuito hidráulico, frigorifico, mediante chapa de aluminio brillante de 0,6mm de espesor o alucinc del mismo espesor. Se incluye la p.p.  de accesorios, juntas, bordones, tornillería, sellado con silicona, etc.. para una correcta terminación del recubrimiento.  Se medira el metro lineal, incluyendo todos los accesorios, con el mismo criterio que la tubería que recubre.
+
+
+Medida la unidad totalmente instalada|
+~T|4.1.1#|Ud. de Alumbrado Provisional de obras, con|
+~T|4.1.1.1|Mes de alquiler de caseta prefabricada para un despacho de oficina y aseo de obra de 4,00x2,05x2,30 m.  Estructura y cerramiento de chapa galvanizada pintada, aislamiento de poliestireno expandido.  dos ventana de 0,84x0,80 m. de aluminio anodizado, correderas, con rejas y lunas de 6 mm., termo eléctrico de 50 l., dos inodoros y dos lavabos de porcelana vitrificada, suelo contrachapado hidrófugo con capa fenolítica antideslizante y resistente al desgaste. Divisiones en tablero de melamina.  Tubería de polibutileno aislante y resistente a incrustaciones, hielo y corrosiones, instalación eléctrica mono. 220 V. con automático. Con transporte a 150 km.(ida y vuelta). Entrega y recogida del módulo con camión grúa. Según R.D. 486/97.  .|
+~T|4.1.2.1|Cartel serigrafiado sobre planchas de PVC blanco de 0,6 mm. de espesor nominal. Tamaño 220X300 mm. Válidas para señales de obligación, prohibición y advertencia i/colocación. s/R.D. 485/97.|
+~T|4.1.2.2|Cartel serigrafiado sobre planchas de PVC blanco de 0,6 mm. de espesor nominal. Para señales de lucha contra incendios (extintor, boca de incendio), i/colocación. s/R.D. 485/97.|
+~T|4.1.2.3|Panel completo serigrafiado sobre planchas de PVC blanco de 0,6 mm. de espesor nominal. Tamaño 700x1000 mm. Válido para incluir hasta 15 símbolos de señales, incluso textos "Prohibido el paso a toda persona ajena a la obra", i/colocación. s/R.D. 485/97.|
+~T|4.1.2.4|Chaleco de obras con bandas reflectante. Amortizable en 1 usos. Certificado CE. s/R.D. 773/97.|
+~T|4.1.2.5|Cinta de balizamiento bicolor rojo/blanco de material plástico, incluso colocación y desmontaje. s/R.D. 485/97.|
+~T|4.1.3.1|Tapa provisional para arquetas de 51x51 cm., huecos de forjado o asimilables, formada mediante tablones de madera de 20x5 cm. armados mediante clavazón, incluso colocación, (amortizable en dos usos).|
+~T|4.1.3.2|Cuadro secundario de obra para una potencia máxima de 40 kW. compuesto por armario metálico con revestimiento de poliéster, de 90x60 cm., índice de protección IP 559, con cerradura, interruptor automático magnetotérmico+diferencial de 4x125 A., dos interruptores automático magnetotérmico de 4x63 A., dos de 4x30 A., dos de 2x25 A. y dos de 2x16 A., dos bases de enchufe IP 447 de 400 V. 63 A. 3p+T., dos de 400 V. 32 A. 3p+T., dos de 230 V. 32 A. 2p+T. y dos de 230 V. 16 A. 2p+T, alumbrado provisional de obra con focos halogenos de 500 w. incluyendo cableado, rótulos de identificación de circuitos, bornes de salida y p.p. de conexión a tierra, para una resistencia no superior de 80 Ohmios, instalado (amortizable en 4 obras).  s/R.D. 486/97.   s/ITC-BT-33 del REBT, RD 842/2002 de 02/08/2002 y R.D. 614/2001.|
+~T|4.1.4.1|Protectores auditivos con arnés a la nuca, (amortizables en 3 usos).  Certificado CE. s/R.D. 773/97 y R.D. 1407/92.|
+~T|4.1.4.2|Semi-mascarilla antipolvo un filtro, (amortizable en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92.|
+~T|4.1.4.3|Casco de seguridad con arnés de cabeza ajustable por medio de rueda dentada, para uso normal y eléctrico hasta 440 V. Certificado CE. s/R.D. 773/97 y R.D. 1407/92.|
+~T|4.1.4.4|Conjunto formado por casco con atalaje provisto de 6 puntos de anclaje + protectores de oídos acoplables. Certificado CE. s/R.D. 773/97 y R.D. 1407/92.|
+~T|4.1.4.5|Gafas protectoras contra impactos, incoloras, (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92.|
+~T|8.2.1|M3 de gestión de resíduos procedentes de excavación de zanjas de diversa naturaleza, residuos inertes de derribos, sin contaminantes algunos, retirada a zona de acopio, lugar de empleo, relleno vegetal, etc, o planta de tratamiento o vertedero
+.|
+~T|8.3.1|Comprobación de la conformidad, de la instalación de climatización según RITE, Nivel sonoro emitido, y Norma UNE 100173:2005|
+~T|8.3.2|Ensayo para determinación de la estanqueidad de tuberías de acero para conducciones de calefacción, s/ UNE 37505:1989.|
+~T|8.3.3|Ud de medición y certificación de sala de intervención consistente en:
+
+- el funcionamiento de las medidas de protección
+- la continuidad de los conductores activos y de los conductores de protección y puesta a tierra.
+- la resistencia de las conexiones de los conductores de protección y de las conexiones de equipotencialidad
+- la resistencia de aislamiento entre conductores activos y tierra en cada circuito
+- la resistencia de puesta a tierra
+
+
+Medida la unidad totalmente instalada
+|
+~T|8.3.4|Prueba de servicio a realizar por laboratorio acreditado en el área técnica correspondiente, para comprobar la estanqueidad de una cubierta plana de hasta 100 mm de superficie mediante inundación de toda su superficie. Incluso desplazamiento a obra e informe de resultados.
+Incluye: Desplazamiento a obra. Realización de la prueba. Redacción de informe del resultado de la prueba realizada.
+Criterio de medición de proyecto: Prueba a realizar, según documentación del Plan de control de calidad.
+Criterio de medición de obra: Se medirá el número de pruebas realizadas por laboratorio acreditado según especificaciones de Proyecto.
+|
+~T|8.3.5|Inspección inicial antes de la puesta en servicio por Organismo de Control Técnico autorizado, de acuerdo con lo previsto en el Artículo 21 del REBT y según lo establecido en el Real Decreto 2200/1995 de 28 de Diciembre, siguiendo la metodología descrita en la norma UNE 20460-6-61. Medida la unidad completamente ejecutada.|
+~T|8.3.6|Ud de auditoría acustica tras la ejecución de la obra, realizada por organismo acreditado por ENAC y la GVA, para verificar el cumplimiento de la Ley 7/2002, de 3 de diciembre, de protección contra la contaminación acústica de la Comunidad Valenciana, el Real Decreto 1367/2007, de 19 de octubre, por el que se desarrolla la Ley 37/2003, de 17 de noviembre, del Ruido, en lo referente a zonificación acústica, objetivos de calidad y emisiones acústicas, así como las ordenanzas municipales de aplicación.
+
+El certificado sera realizado por un software aprobado por el Ministerio para la Transición ecológica  y el reto demográfico como pueden ser  LIDER-CALENER (HULC), del CE3, del CE3X o del CERMA, CYPETHERM HE Plus, SG SAVE.
+
+Incluso la emisión del certificado. Medida la unidad totalmente ejecutada|
+~T|8.3.7|Ud de realización de certificado energético realizado por técnico compentente del edificio, debidamente diligenciado por el organismo competente. 
+
+
+Medida la unidad totalmente terminada y el informe emitido con la clasificación energetica del edificio.|
+~T|9.4.23|Ud de suministro e instalación de purgador de aire automatico de alta eficiencia y fiabilidad marca "SEDICAL" modelo "SPIROTOP" de 1/2" o equivalente aprobado por D.T., de latón estampado, con flotador de polipropileno, presión maxima de trabajo 10bar y temperatura máxima 130ºC.Incluyendo montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Todo ello instalado, incluyendo verificaciones, ensayos, conexiones, controles, pruebas, certificados, homologaciones,y documentación técnica a petición de D.F.etc.., puesta en servicio y funcionando. Medida la unidad colocada y comprobado su correcto funcionamiento. Medida la unidad totalmente instalada
+|
+~T|9.4.24|Ud de suminstro e instalación de  Embudo de vigilancia construido en PVC  de 1 1/2"  marca "ROCA". Incluyendo parte proporcional de bridas, soportes, pegamento, soldaura, así como  el montaje, limpieza de materiales sobrantes, transportes, elevaciones y replanteos. Se considera todo ello instalado, verificado, ensayado, conectado, realización de  pruebas de estanqueidad, controles, puesta en servicio y funcionando. Se medirá la unidad colocada y comprobado su correcto funcionamiento.
+Medida la unidad totalmente instalada
+|
+~T|9.4.25|Ud de suministro e instalación de válvula de equilibrado hidráulico marca "TA", modelo STAF-100, o equivalente aprobada por D.F con referencia 52 181-090, fabricada totalmente en Ametal, de asiento inclinado y conexiones embriadadas. Provista de tomas de presión permanentes y autoestancas para ajuste y medición del caudal, de la presión diferencial y de la temperatura. Posee un volante de nylon con indicación de dos dígitos de la posición de ajuste. Memorización oculta de dicha posición mediante llave Allen para su utilización como válvula de corte. Presión nominal PN20, presion maxima de 20 bar. Temperatura maxima de trabaja 150ºC. Temperatura mínima de trabajo: -20ºC. Se incluye aislamiento  compuesto por dos coquillas y abarazaderas o correas de fijación, fabricado en poliuretano con revestimiento en PVC. Se incluye bridas, tornillos, montaje, limpieza de materiales sobrantes, transportes, elevaciones, replanteos y cualquier otro elemento para su correcta conexión al circuito hidráulico. Todo ello instalado, incluyendo verificaciones, ensayos, conexiones, controles, pruebas, certificados, homologaciones,etc.., a petición de D.F., puesta en servicio y funcionando. Medida la unidad colocada, con medicion del caudal y perdida, entregando a D.F. informe en el que se indiquen los parametros de equilibrao y comprobado su correcto funcionamiento. Medida la unidad totalmente instalada.|
+~T|NG9017160MM|Accesorio segmentado para soldadura ''a tope'', tipo codo de polipropileno copolímero random PP-R, fabricado según norma UNE EN 15874-3, para instalaciones de fontanería (AFS, ACS) y climatización (sistemas agua/agua, agua/aire), con temperaturas comprendidas entre -15 °C y 70 °C.|
+~T|NG9017200MM|Accesorio segmentado para soldadura ''a tope'', tipo codo de polipropileno copolímero random PP-R, fabricado según norma UNE EN 15874-3, para instalaciones de fontanería (AFS, ACS) y climatización (sistemas agua/agua, agua/aire), con temperaturas comprendidas entre -15 °C y 70 °C.|
+~T|NT17160MM|Accesorio segmentado para soldadura ''a tope'', tipo te de polipropileno copolímero random PP-R, fabricado según norma UNE EN 15874-3, para instalaciones de fontanería (AFS, ACS) y climatización (sistemas agua/agua, agua/aire), con temperaturas comprendidas entre -15 °C y 70 °C.|
+~T|NT17200MM|Accesorio segmentado para soldadura ''a tope'', tipo te de polipropileno copolímero random PP-R, fabricado según norma UNE EN 15874-3, para instalaciones de fontanería (AFS, ACS) y climatización (sistemas agua/agua, agua/aire), con temperaturas comprendidas entre -15 °C y 70 °C.|
+~T|UTNIRCL16017|Tubo compuesto NIRON CLIMA de polipropileno copolímero random PP-R RP "Raised Pressure" con fibra de vidrio (1/4)PP-R RP // (2/4)PP-R RP+FV // (1/4)PP-R RP, SDR 17 serie 8, de diámetro 160 mm y 9,5 mm de espesor. Fabricado y certificado según Reglamento Particular de Aenor RP 01.78 y accesorios fabricados según UNE EN 15874-3. Certificado de potabilidad Aimplas según RD 140/2003. Para uso en instalaciones de fontanería (AFS, ACS) y climatización (sistemas agua/agua, agua/aire) y refrigeración industrial con agua glicolada, con temperaturas comprendidas entre -15 °C y 95 °C. Instalado con abrazaderas isofónicas Niron de goma lisa, según norma UNE EN 806-4. Certificado según ISO 14001 y Declaración Ambiental de Producto ( DAP ). Presentación en barra de 5,8 m, color azul Niron con banda horizontal azul Niron Clima, ref. TNIRCL16017 de la serie Niron de ITALSAN.|
+~T|UTNIRCL20017|Tubo compuesto NIRON CLIMA de polipropileno copolímero random PP-R RP "Raised Pressure" con fibra de vidrio (1/4)PP-R RP // (2/4)PP-R RP+FV // (1/4)PP-R RP, SDR 17 serie 8, de diámetro 200 mm y 11,9 mm de espesor. Fabricado y certificado según Reglamento Particular de Aenor RP 01.78 y accesorios fabricados según UNE EN 15874-3. Certificado de potabilidad Aimplas según RD 140/2003. Para uso en instalaciones de fontanería (AFS, ACS) y climatización (sistemas agua/agua, agua/aire) y refrigeración industrial con agua glicolada, con temperaturas comprendidas entre -15 °C y 95 °C. Instalado con abrazaderas isofónicas Niron de goma lisa, según norma UNE EN 806-4. Certificado según ISO 14001 y Declaración Ambiental de Producto ( DAP ). Presentación en barra de 5,8 m, color azul Niron con banda horizontal azul Niron Clima, ref. TNIRCL20017 de la serie Niron de ITALSAN.|
+~T|UTNIRCL45017|Tubo compuesto NIRON CLIMA de polipropileno copolímero random PP-R RP "Raised Pressure" con fibra de vidrio, (1/4)PP-R RP // (2/4)PP-R RP+FV // (1/4)PP-R RP, SDR 17 serie 8, de diámetro 450 mm y 25,5 mm de espesor. Fabricado y certificado según Reglamento Particular de Aenor RP 01.78 y accesorios fabricados según UNE EN 15874-3. Certificado de potabilidad Aimplas según RD 140/2003. Incluida p/p de accesorios y material auxiliar para montaje y sujeción en instalaciones de climatización (sistemas agua/agua, agua/aire) y refrigeración industrial con agua glicolada, con temperaturas comprendidas entre -15 °C y 95 °C. Instalado con abrazaderas isofónicas Niron de goma lisa, según norma UNE EN 806-4. Certificado según ISO 14001 y Declaración Ambiental de Producto ( DAP ). Presentación en barra de 5,8 m, color gris, ref. TNIRCL45017 de la serie Niron de ITALSAN.|
+~T|UTNIRCL63017|Tubo compuesto NIRON CLIMA de polipropileno copolímero random PP-R RP "Raised Pressure" con fibra de vidrio (1/4)PP-R // (2/4)PP-R+FV // (1/4)PP-R, SDR 17 serie 8, de diámetro 630 mm y 35,7 mm de espesor. Tubería fabricada según Reglamento Particular de Aenor RP 01.78 y accesorios fabricados según UNE EN 15874-3. Certificado de potabilidad Aimplas según RD 140/2003. Incluida p/p de accesorios y material auxiliar para montaje y sujeción en instalaciones de climatización (sistemas agua/agua, agua/aire) y refrigeración industrial con agua glicolada, con temperaturas comprendidas entre -15 °C y 95 °C. Instalado con abrazaderas isofónicas Niron de goma lisa, según norma UNE EN 806-4. Certificado según ISO 14001 y Declaración Ambiental de Producto ( DAP ). Presentación en barra de 5,8 m, color gris, ref. TNIRCL63017 de la serie Niron de ITALSAN.|
+~T|mo038|Oficial 1ª pintor.|
+~T|mo047|Oficial 1ª montador de estructura metálica.|
+~T|mo076|Ayudante pintor.|
+~T|mo094|Ayudante montador de estructura metálica.|
+~T|mq07ple010bg|Alquiler diario de cesta elevadora de brazo articulado, motor diésel, de 16 m de altura máxima de trabajo, incluso mantenimiento y seguro de responsabilidad civil.|
+~T|mq08sol020|Equipo y elementos auxiliares para soldadura eléctrica.|
+~T|mt07ala010dab|Acero laminado UNE-EN 10025 S275JR, en perfiles laminados en caliente, piezas simples, para aplicaciones estructurales, de las series IPN, IPE, HEB, HEA, HEM o UPN, acabado con imprimación antioxidante. Trabajado y montado en taller, para colocar con uniones soldadas en obra.|
+~T|mt27ess200c|Esmalte sintético de secado rápido, para exterior, color blanco, acabado brillante, a base de resinas alquídicas, pigmentos orgánicos, pigmentos inorgánicos, pigmentos antioxidantes y disolvente formulado a base de una mezcla de hidrocarburos, para aplicar con brocha, rodillo o pistola sobre superficies metálicas.|
+~T|mt27pfi200a|Imprimación sintética antioxidante de secado rápido, color gris, acabado mate, a base de resinas alquídicas, pigmentos orgánicos, pigmentos inorgánicos, pigmentos antioxidantes y disolvente formulado a base de una mezcla de hidrocarburos, para aplicar con brocha, rodillo o pistola sobre superficies metálicas.|
+~T|mt35cun010o1|Cable unipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1 según UNE-EN 50575, con conductor de cobre clase 5 (-K) de 185 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Según UNE 21123-4.|
+~E|A Coruña|||C\\\\\\\\\\|\\\|
+~E|Girona|||C\\\\\\\\\\|\\\|
+~E|Guipúzcoa|||C\\\\\\\\\\|\\\|
+~E|Jaén|||C\\\\\\\\\\|\\\|
+~E|Lleida|||C\\\\\\\\\\|\\\|
+~E|Ourense|||C\\\\\\\\\\|\\\|
+~E|Álava|||C\\\\\\\\\\|\\\|
+~E|Ávila|||C\\\\\\\\\\|\\\|
+~M|1.1.1#\1.1.1.1|1\1\1\1\|373|\sala de maquinas\23\4\\\\revestimiento tuberias cubierta\211\1\\\\\35\2\\\|
+~M|1.1.1#\1.1.1.2|1\1\1\2\|402|\zona maquinas\151\\\\\Aona tuberias\251\\\\|
+~M|1.1.1#\1.1.1.3|1\1\1\3\|2|\hueco paso de tuberias\1\1\\\\hueco paso acometidas\1\1\\\|
+~M|1.1.2#\1.1.2.1|1\1\2\1\|2|\enfriadora 1\1\\\\\enfriadora 2\1\\\\|
+~M|1.1.2#\1.1.2.2|1\1\2\2\|280|\enfriadora 1\50\2\\\\enfriadora 2\50\2\\\\verticales\10\4\\\\sala de maquinas\10\4\\\|
+~M|1.1.2#\1.1.2.3|1\1\2\3\|3|\primario 1\1\\\\\primario 2\1\\\\\primario 3\1\\\\|
+~M|1.1.2#\1.1.2.4|1\1\2\4\|4|\CUADRO ELECTRICO\2\\\\\ACOMETIDA ENFRIADORA 1\1\\\\\ACOMETIDA ENFRIADORA 2\1\\\\|
+~M|1.1.3#\1.1.3.1|1\1\3\1\|1||
+~M|1.1.4#\1.1.4.1|1\1\4\1\|2|\puertas sala de maquinas\2\\\\|
+~M|1.2.1#\1.2.1.1|1\2\1\1\|20|\acometida llenado\1\20\\\|
+~M|1.2.1#\1.2.1.2|1\2\1\2\|1||
+~M|1.2.2#\1.2.2.1|1\2\2\1\|1|\vaciado red\1\\\\|
+~M|1.2.2#\1.2.2.2|1\2\2\2\|15|\vaciado red\15\\\\|
+~M|1.2.3#\1.2.3.7|1\2\3\1\|20|\enanos bancada\20\\\\|
+~M|1.2.3#\1.2.3.12|1\2\3\2\|67.2|\sala de maquinas\24\2.8\\\|
+~M|1.3.1#\1.3.1.8|1\3\1\1\|2||
+~M|1.3.2#\1.3.1.2|1\3\2\1\|20|\bancada existente\20\\\\|
+~M|1.3.2#\1.3.1.3|1\3\2\2\|20|\bancada existente\20\\\\|
+~M|1.3.2#\1.3.1.4|1\3\2\3\|1257.6|\ipn200\26.2\12\4\\|
+~M|1.3.2#\1.3.1.5|1\3\2\4\|2||
+~M|1.3.2#\1.3.1.6|1\3\2\5\|12|\BOMBAS\12\\\\|
+~M|1.3.2#\1.3.1.7|1\3\2\6\|2|\primario\1\\\\\secundario\1\\\\|
+~M|1.4#\1.4.1|1\4\1\|400|\zona bombas\400\\\\|
+~M|1.4#\1.4.2|1\4\2\|2||
+~M|02.1#\2.1.1|2\1\1\|292|\ENFRIADORA 1\1\82\\\\ENFRIADORA 2\1\82\\\\ENFRIADORA 3\1\64\\\\ENFRIADORA 4\1\64\\\|
+~M|02.1#\2.1.2|2\1\2\|25|\BOMBAS\25\\\\|
+~M|02.1#\2.1.3|2\1\3\|197|\INTERCONEXIÓN CUADROS\3\15\\\\ACOMETIDA ENFRIADORAS 1 Y 2\1\85\\\\ACOMETIDA ENFRIADORAS 3 Y 4\1\67\\\|
+~M|02.1#\2.1.4|2\1\4\|280|\BOMBA PRIMARIO ENFRIADORA 1\2\20\\\\BOMBA PRIMARIO ENFRIADORA 2\2\20\\\\BOMBA PRIMARIO ENFRIADORA 3\2\20\\\\BOMBA PRIMARIO ENFRIADORA 4\2\20\\\\BOMBA RECUPERACIÓN ENFRIADORA 1\2\20\\\\BOMBA RECUPERACIÓN ENFRIADORA 2\2\20\\\\BOMBA SECUNDARIO QUIROFANOS\2\20\\\|
+~M|02.2#\2.2.1|2\2\1\|1||
+~M|02.2#\2.2.2|2\2\2\|1||
+~M|02.2#\2.2.3|2\2\3\|1||
+~M|02.2#\2.2.4|2\2\4\|88|\CS FRIO\18\\\\\CS CLIMATIZACION\70\\\\|
+~M|02.4#\2.4.2|2\3\1\|3||
+~M|02.4#\2.4.3|2\3\2\|8||
+~M|02.4#\2.4.4|2\3\3\|3||
+~M|02.4#\2.4.6|2\3\4\|8||
+~M|02.5#\2.5.1|2\4\1\|12|\bombas\12\\\\|
+~M|02.6#\2.6.1|2\5\1\|100|\GESTION\1\100\1\\|
+~M|02.6#\2.6.2|2\5\2\|2|\GESTION\2\1\1\\|
+~M|02.6#\2.6.3|2\5\3\|1||
+~M|02.7#\2.7.1|2\6\1\|1||
+~M|02.7#\2.7.2|2\6\2\|4||
+~M|02.7#\2.7.3|2\6\3\|6||
+~M|02.7#\2.7.4|2\6\4\|18||
+~M|02.7#\2.7.5|2\6\5\|1||
+~M|02.7#\2.7.6|2\6\6\|6||
+~M|02.7#\2.7.7|2\6\7\|4||
+~M|03.1#\03.1.1|3\1\1\|2||
+~M|03.1#\03.1.2|3\1\2\|2||
+~M|03.4#\3.4.1|3\2\1\|160|\ENFRIADORA 1\2\20\\\\ENFRIADORA 2\2\20\\\\ENFRIADORA 3\2\20\\\\ENFRIADORA 4\2\20\\\|
+~M|03.4#\3.4.2|3\2\2\|1||
+~M|03.4#\3.4.3|3\2\3\|7|\vaciado\1\\\\\embudos\6\\\\|
+~M|03.4#\3.4.5|3\2\4\|362|\ENFRIADORA 1\2\56\\\\ENFRIADORA 2\2\49\\\\ENFRIADORA 3\2\42\\\\ENFRIADORA 4\2\34\\\|
+~M|03.4#\3.4.6|3\2\5\|78|\enfriadoras\4\2\\\\filtros\6\3\\\\colector\6\2\\\\bombas\14\2\\\\salidas\6\2\\\|
+~M|03.4#\3.4.7|3\2\6\|38|\recuperacion\4\2\\\\filtros\2\3\\\\depositos\2\2\\\\bombas\4\2\\\\intercambiador\4\2\\\\Qx\2\2\\\|
+~M|03.4#\03.5.4|3\2\7\|180|\ENFRIADORA 1 REC\2\35\\\\ENFRIADORA 2 REC\2\35\\\\QX\2\20\\\|
+~M|03.4#\3.4.9|3\2\8\|346|\ENFRIADORA 1 REC\2\42\\\\ENFRIADORA 2 REC\2\34\\\\QX\2\97\\\|
+~M|03.4#\3.4.10|3\2\9\|40|\ENFRIADORAS\4\\\\\RECUPERACION\4\\\\\BOMBAS\8\2\2\\|
+~M|03.4#\3.4.11|3\2\10\|6|\enfriadoras\4\\\\\recuperacion\2\\\\1\\\\\\|
+~M|03.4#\3.4.12|3\2\11\|14|\BOMBAS\7\2\\\|
+~M|03.4#\3.4.13|3\2\12\|18|\BOMBAS\14\\\\\INTERCAMBIADORES\4\\\\|
+~M|03.4#\3.4.14|3\2\13\|116|\enfriadoras\4\2\\\\filtros\6\3\\\\colector\6\2\\\\bombas\14\2\\\\salidas\6\2\\\\recuperacion\4\2\\\\filtros\2\3\\\\depositos\2\2\\\\bombas\4\2\\\\intercambiador\4\2\\\\Qx\2\2\\\|
+~M|03.4#\3.4.15|3\2\14\|4|\COLECTORES\2\\\\1\CIRC. RECUPERACION\2\\\\|
+~M|03.4#\3.4.16|3\2\15\|27|\DEPOSITOS\2\\\\\INTERCAMBIADORES\4\\\\\COLECTORES\2\\\\\circuitos de retorno\7\\\\\enfriadoras\6\2\\\|
+~M|03.4#\03.5.3|3\2\16\|12|\colector\6\2\\\|
+~M|03.4#\3.4.18|3\2\17\|14|\PRIMARIO\4\2\\\\ACS\2\2\\\\QX\1\2\\\|
+~M|03.4#\3.4.19|3\2\18\|2|\IMPULSIÓN\1\\\\\RETORNO\1\\\\|
+~M|03.4#\3.4.20|3\2\19\|2|\UNION COLECTORES IMP-RET\1\2\\\1\\\\\\|
+~M|03.4#\3.4.21|3\2\20\|8|\IMPULSION FRIO\4\\\\\RETORNO FRIO\4\\\\1\\\\\\|
+~M|03.4#\3.4.22|3\2\21\|2|\UNION COLECTORES IMP-RET\2\1\\\1\\\\\\|
+~M|03.4#\9.4.23|3\2\22\|6|\enfriadoras\2\\\\\recuperación\2\\\\\colectores\2\\\\|
+~M|03.4#\9.4.24|3\2\23\|6|\enfriadoras\2\\\\\recuperación\2\\\\\colectores\2\\\\|
+~M|03.4#\9.4.25|3\2\24\|1||
+~M|03.5#\03.5.1|3\3\1\|2||
+~M|03.5#\03.5.2|3\3\2\|2||
+~M|03.5#\03.5.3|3\3\3\|4|\intercambiador 1\2\\\\\intercambiador 2\2\\\\|
+~M|03.5#\03.5.4|3\3\4\|60|\acs\2\30\\\|
+~M|4.1.1#\4.1.1.1|4\1\1\1\|6||
+~M|4.1.2#\4.1.2.1|4\1\2\1\|1||
+~M|4.1.2#\4.1.2.2|4\1\2\2\|1||
+~M|4.1.2#\4.1.2.3|4\1\2\3\|1||
+~M|4.1.2#\4.1.2.4|4\1\2\4\|5||
+~M|4.1.2#\4.1.2.5|4\1\2\5\|30||
+~M|4.1.2#\4.1.2.6|4\1\2\6\|60||
+~M|4.1.3#\4.1.3.1|4\1\3\1\|6||
+~M|4.1.3#\4.1.3.2|4\1\3\2\|1||
+~M|4.1.4#\4.1.4.1|4\1\4\1\|15||
+~M|4.1.4#\4.1.4.2|4\1\4\2\|15||
+~M|4.1.4#\4.1.4.3|4\1\4\3\|15||
+~M|4.1.4#\4.1.4.4|4\1\4\4\|10||
+~M|4.1.4#\4.1.4.5|4\1\4\5\|10||
+~M|04.2#\8.2.1|4\2\1\|379.57||
+~M|04.3#\8.3.1|4\3\1\|1||
+~M|04.3#\8.3.2|4\3\2\|6||
+~M|04.3#\8.3.3|4\3\3\|1||
+~M|04.3#\8.3.4|4\3\4\|4|\PREVIAS\2\\\\\POSTERIORES\2\\\\|
+~M|04.3#\8.3.5|4\3\5\|1||
+~M|04.3#\8.3.6|4\3\6\|1||
+~M|04.3#\8.3.7|4\3\7\|1||

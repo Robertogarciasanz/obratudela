@@ -7,7 +7,8 @@ Uso:
   python scripts/generar-licitaciones.py
   python scripts/generar-licitaciones.py --origen F:\\presupuestos\\placsp-descargas --destino F:\\presupuestos\\licitaciones
 
-Lee los .bc3 y resumen.json de --origen (lo que deja buscar-bc3-placsp.py) y crea en --destino:
+Lee los .bc3 y resumen*.json de las carpetas de --origen (lo que deja buscar-bc3-placsp.py; por defecto
+placsp-descargas y placsp-2026, se pueden dar varias) y crea en --destino:
   indice.csv                 control en Excel (todas, con la columna "estado")
   <ano>/<expediente_titulo>/ original.bc3, partidas.csv, datos.json
   web/licitaciones/          lo unico que se subiria a la web (index.html, una pagina por licitacion y descargas)
@@ -24,13 +25,14 @@ import shutil
 import sys
 import unicodedata
 
+from provincias import provincia_de   # scripts/provincias.py
+
 URL_WEB = 'https://www.obratudela.com/licitaciones/'
 # GitHub avisa a partir de 50 MB por archivo y rechaza los de mas de 100 MB: lo que pase de aqui no se sube
-MAX_WEB = 45 * 1024 * 1024
+MAX_WEB = 10 * 1024 * 1024   # con cientos de licitaciones, a 45 MB la web pasaria del limite de 1 GB de GitHub Pages
 DESCARGAS = (('original.bc3', 'BC3', 'text/plain'), ('partidas.csv', 'CSV', 'text/csv'),
              ('datos.json', 'JSON', 'application/json'))
 CORREO = re.compile(rb'[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9.-]{1,80}\.[A-Za-z]{2,10}')   # con tope: sin el se atasca
-DNI = re.compile(rb'\b(?:\d{8}[A-HJ-NP-TV-Z]|[XYZ]\d{7}[A-Z])\b')
 
 
 def leer_bc3(ruta):
@@ -120,6 +122,28 @@ def slug(s, largo):
   return re.sub(r'[^a-z0-9]+', '-', s).strip('-')[:largo].strip('-')
 
 
+def nombres_de_partes(nombres_bc3, fichas):
+  """Si una licitacion trae varios BC3 (p. ej. 252_2026_Arucas.bc3, 252_2026_Moya.bc3...), da a cada uno
+  el nombre de su parte, sacado de lo que cambia en el nombre del archivo: {archivo: 'Arucas', ...}."""
+  grupos = {}
+  for nombre in sorted(nombres_bc3):
+    d = fichas.get(nombre)
+    if d and d.get('expediente'):
+      grupos.setdefault((d['expediente'], d.get('titulo', '')), []).append(nombre)
+  partes = {}
+  for nombres in grupos.values():
+    if len(nombres) < 2:
+      continue
+    raices = [os.path.splitext(n)[0] for n in nombres]
+    comun = os.path.commonprefix(raices)
+    comun = comun[:comun.rfind('_') + 1] if '_' in comun else ''   # cortar en un "_", no a media palabra
+    for n, r in zip(nombres, raices):
+      # quitar un "de_"/"de_la_" del principio ("DE_LA_BT" -> "BT"), pero no el articulo de un pueblo ("La_Aldea")
+      resto = re.sub(r'^(de|del)_((la|el|los|las)_)?', '', r[len(comun):], flags=re.I)
+      partes[n] = resto.replace('_', ' ').strip() or r
+  return partes
+
+
 def euros(v):
   return f'{v:,.2f}'.replace(',', ' ').replace('.', ',').replace(' ', '.') + ' €'
 
@@ -183,7 +207,8 @@ def copiar_al_sitio(web, repo, urls):
 
 def main():
   ap = argparse.ArgumentParser()
-  ap.add_argument('--origen', default=r'F:\presupuestos\placsp-descargas')
+  # varias carpetas de descargas: cada busqueda de buscar-bc3-placsp.py puede haber guardado en una distinta
+  ap.add_argument('--origen', nargs='+', default=[r'F:\presupuestos\placsp-descargas', r'F:\presupuestos\placsp-2026'])
   ap.add_argument('--destino', default=r'F:\presupuestos\licitaciones')
   ap.add_argument('--copiar-en', help='carpeta del repositorio de la web donde copiar las paginas')
   a = ap.parse_args()
@@ -191,8 +216,11 @@ def main():
   # los datos de cada licitacion se acumulan: resumen.json se reescribe en cada busqueda
   fichas_ruta = os.path.join(a.destino, 'fichas.json')
   fichas = json.load(open(fichas_ruta, encoding='utf-8')) if os.path.exists(fichas_ruta) else {}
-  res = os.path.join(a.origen, 'resumen.json')
-  if os.path.exists(res):
+  # resumen.json (ultima busqueda), resumen-AAAAMM.json (buscar-bc3-placsp.py --mes) y otros resumen-*.json guardados
+  origenes = [o for o in a.origen if os.path.isdir(o)]
+  resumenes = [os.path.join(o, f) for o in origenes for f in sorted(os.listdir(o))
+               if re.fullmatch(r'resumen[-\w]*\.json', f)]
+  for res in resumenes:
     for r in json.load(open(res, encoding='utf-8')):
       urls = r.get('documentos_bc3', [])
       for i, f in enumerate(r.get('archivos_guardados', [])):
@@ -201,16 +229,20 @@ def main():
           'titulo': ' '.join(r.get('titulo', '').split()), 'fecha': r.get('fecha', '')[:10],
           'importe_anuncio': r.get('importe', ''), 'enlace_documento': urls[i]['url'] if i < len(urls) else ''}
   json.dump(fichas, open(fichas_ruta, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+  # todos los BC3 de las carpetas de origen; si un nombre se repite, vale el de la primera carpeta
+  bc3s = {}
+  for o in origenes:
+    for nombre in sorted(os.listdir(o)):
+      if nombre.lower().endswith('.bc3'):
+        bc3s.setdefault(nombre, os.path.join(o, nombre))
+  partes = nombres_de_partes(bc3s, fichas)
 
   web = os.path.join(a.destino, 'web', 'licitaciones')
   if os.path.isdir(web):
     shutil.rmtree(web)
   os.makedirs(web)
   filas, publicadas, vistos, carpetas = [], [], {}, set()
-  for nombre in sorted(os.listdir(a.origen)):
-    if not nombre.lower().endswith('.bc3'):
-      continue
-    ruta = os.path.join(a.origen, nombre)
+  for nombre, ruta in sorted(bc3s.items()):
     crudo = open(ruta, 'rb').read()
     huella = hashlib.sha1(crudo).hexdigest()
     if huella in vistos:
@@ -218,6 +250,13 @@ def main():
       continue
     vistos[huella] = nombre
     d = fichas.get(nombre, {})
+    if d:
+      # la provincia sale del organismo ("Ayuntamiento de Arucas") o del titulo ("... en Grijota (Palencia)")
+      prov, comunidad = provincia_de(d.get('organismo', ''), d.get('titulo', ''))
+      d = dict(d, provincia=prov, comunidad=comunidad)
+    if nombre in partes:
+      # una licitacion con varios BC3 (p. ej. uno por municipio): cada pagina lleva el nombre de su parte
+      d = dict(d, parte=partes[nombre], titulo=f"{partes[nombre]} · {d.get('titulo', '')}")
     conceptos, desc, textos = leer_bc3(ruta)
     caps, partidas, total = arbol(conceptos, desc, textos)
     suma = round(sum(p['importe'] for p in partidas), 2)
@@ -228,7 +267,9 @@ def main():
       s2 = round(sum(p['importe'] for p in p2), 2)
       if abs(s2 - total) < abs(suma - total):
         caps, partidas, suma, aplicado = c2, p2, s2, ci
-    personales = len(set(CORREO.findall(crudo))) + len(set(DNI.findall(crudo))) + crudo.count(b'~E|')
+    # solo correos: los "DNI" que salian eran codigos de partida (8 cifras y una letra, p. ej. 17109513A)
+    # y los registros ~E (entidades) suelen ir vacios o con el promotor publico
+    personales = len(set(CORREO.findall(crudo)))
     faltas = []
     if not d.get('expediente') or not d.get('organismo'):
       faltas.append('falta ficha (organismo/expediente)')
@@ -242,10 +283,13 @@ def main():
       faltas.append('revisar datos personales')
     ano = (d.get('fecha') or '')[:4] or '_sin_fecha'
     base = slug(d.get('expediente', ''), 30) or slug(os.path.splitext(nombre)[0], 40)
-    carpeta = base + '_' + slug(d.get('titulo') or os.path.splitext(nombre)[0], 50)
-    n = 2
-    while carpeta in carpetas:
-      carpeta, n = f'{carpeta}-{n}', n + 1
+    carpeta = base + '_' + slug(fichas.get(nombre, {}).get('titulo') or os.path.splitext(nombre)[0], 50)
+    if d.get('parte'):
+      carpeta += '_' + slug(d['parte'], 30)
+    unica, n = carpeta, 2
+    while unica in carpetas:
+      unica, n = f'{carpeta}-{n}', n + 1
+    carpeta = unica
     carpetas.add(carpeta)
     local = os.path.join(a.destino, ano, carpeta)
     os.makedirs(local, exist_ok=True)
@@ -287,7 +331,9 @@ def main():
     enlace = (f'<p><a href="{html.escape(d["enlace_documento"])}" rel="nofollow">Documento oficial</a></p>'
               if d.get('enlace_documento', '').startswith('https://contrataciondelestado.es/') else '')
     cuerpo = (f'<p><a href="../../">← Inicio</a> · <a href="../">Licitaciones</a></p>\n<h1>{html.escape(d["titulo"])}</h1>\n'
-              f'<p>{html.escape(d["organismo"])}<br>Expediente {html.escape(d["expediente"])} · {d["fecha"]}<br>'
+              f'<p>{html.escape(d["organismo"])}<br>'
+              + (f'{html.escape(d["provincia"])} ({html.escape(d["comunidad"])})<br>' if d.get('provincia') else '')
+              + f'Expediente {html.escape(d["expediente"])} · {d["fecha"]}<br>'
               f'{len(partidas)} partidas · presupuesto del BC3: {euros(suma)}</p>\n'
               f'<p>Descargar: {enlaces_descarga("", archivos)}</p>\n{enlace}')
     script = '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
@@ -307,7 +353,7 @@ def main():
                    f'<h1>Licitaciones públicas</h1>\n<p>{len(publicadas)} presupuestos</p>\n<ul>\n{lis}</ul>', URL_WEB))
   with open(os.path.join(web, 'indice.json'), 'w', encoding='utf-8') as f:
     # "bc3": false si el original pasa de MAX_WEB (pages/licitaciones.html enlaza entonces el documento oficial)
-    json.dump([dict({k: p[k] for k in ('expediente', 'organismo', 'titulo', 'fecha', 'partidas', 'total')},
+    json.dump([dict({k: p.get(k, '') for k in ('expediente', 'organismo', 'titulo', 'fecha', 'partidas', 'total', 'provincia', 'comunidad')},
                     url=URL_WEB + p['carpeta'] + '/',
                     **({} if 'original.bc3' in p['archivos'] else
                        {'bc3': False, 'enlace_documento': p.get('enlace_documento', '')}))

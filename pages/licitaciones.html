@@ -71,21 +71,25 @@
       <span>Ordenar por</span>
       <select id="orden">
         <option value="importe-desc">Importe, de mayor a menor</option>
+        <option value="fecha-desc">Más recientes primero</option>
         <option value="importe-asc">Importe, de menor a mayor</option>
         <option value="partidas-desc">Más partidas</option>
         <option value="titulo">Nombre de la obra</option>
       </select>
     </label>
-    <label class="campo-check">
-      <input type="checkbox" id="solo-cerca">
-      <span>Solo Valladolid y Castilla y León</span>
+    <label class="campo">
+      <span>Provincia</span>
+      <!-- Las opciones (con cuántas licitaciones hay en cada una) las pone js/licitaciones.js -->
+      <select id="provincia">
+        <option value="">Todas las provincias</option>
+      </select>
     </label>
   </section>
 
   <ol class="lic-lista" id="lista"></ol>
 
   <p class="lic-vacio" id="vacio" hidden>
-    Ninguna licitación coincide con la búsqueda. Prueba con otra palabra o quita el filtro de Valladolid.
+    Ninguna licitación coincide con la búsqueda. Prueba con otra palabra o elige «Todas las provincias».
   </p>
 
   <p class="lic-nota">

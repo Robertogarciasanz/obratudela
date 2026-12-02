@@ -1,0 +1,603 @@
+{
+ "expediente": "889/26",
+ "organismo": "Junta de Gobierno de la Diputación Provincial de Córdoba",
+ "titulo": "Contratación de las obras de mejora de la carretera CO-3303 de A-3052 en La Victoria a La Rambla por San Sebastián de los Ballesteros, fase 2, en Córdoba",
+ "fecha": "2026-11-19",
+ "importe_anuncio": "1239669.42 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Wf7fTWya8uuxM7VEf2%2BUdKunxL9fa7DlvYKEqicGfmPuoubQg8QSJs2ghp5xw3ANoITiwEmAZJhggWLWK52NxmFhCb8robiED7rdTQ42flffdyQgZAdTm3EfcUAC7CJ6",
+ "provincia": "Córdoba",
+ "comunidad": "Andalucía",
+ "archivo_origen": "889_26_CO-3303_F2.bc3",
+ "total_bc3": 1007861.32,
+ "suma_partidas": 1008282.64,
+ "costes_indirectos_pct": 3.0,
+ "capitulos": [
+  {
+   "codigo": "01",
+   "resumen": "TRABAJOS PREVIOS",
+   "importe": 52049.63
+  },
+  {
+   "codigo": "02",
+   "resumen": "MOVIMIENTO DE TIERRAS",
+   "importe": 161001.93
+  },
+  {
+   "codigo": "03",
+   "resumen": "DRENAJE",
+   "importe": 58538.71
+  },
+  {
+   "codigo": "04",
+   "resumen": "ESTRUCTURAS",
+   "importe": 79958.25
+  },
+  {
+   "codigo": "05",
+   "resumen": "FIRMES Y PAVIMENTOS",
+   "importe": 596329.47
+  },
+  {
+   "codigo": "06",
+   "resumen": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "importe": 23246.39
+  },
+  {
+   "codigo": "07",
+   "resumen": "REPOSICIONES",
+   "importe": 6993.7
+  },
+  {
+   "codigo": "08",
+   "resumen": "GESTIÓN DE RCD'S",
+   "importe": 15699.22
+  },
+  {
+   "codigo": "09",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 14465.34
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C305a0c",
+   "unidad": "m",
+   "resumen": "Desmontaje barrera metálica",
+   "cantidad": 240.0,
+   "precio": 7.5,
+   "importe": 1800.0,
+   "descripcion": "Desmontaje de barrera metálica, incluso elementos de sustentación y cimentación, con transporte de materiales a gestor autorizado, lugar de valoración o lugar de acopio para su posible reutilización."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C300a0bb",
+   "unidad": "m2",
+   "resumen": "Desbroce en terreno blando mayor de 2 m",
+   "cantidad": 19220.09,
+   "precio": 0.26,
+   "importe": 4997.22,
+   "descripcion": "Desbroce en terreno blando, ancho mayor de 2 m, incluso corta y arranque de especies vegetales, carga y transporte a gestor autorizado, lugar de valoración o acopio de los productos resultantes."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C304a0aca",
+   "unidad": "m2/cm",
+   "resumen": "Fresado pavimento bituminoso, ancho > 2,00 m, espesor <10 cm.",
+   "cantidad": 200.0,
+   "precio": 0.72,
+   "importe": 144.0,
+   "descripcion": "Fresado de pavimento bituminoso, ancho > 2,00 m, espesor <10 cm, incluso carga, barrido y transporte de residuos a lugar de empleo, gestor autorizado o lugar de evaluación."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C305c0a",
+   "unidad": "ud",
+   "resumen": "Desmontaje de señal vertical.",
+   "cantidad": 22.0,
+   "precio": 10.39,
+   "importe": 228.58,
+   "descripcion": "Desmontaje de señal vertical, incluso elementos de sustentación y cimentación, con transporte de materiales resultantes a gestor autorizado, lugar de evaluación o a almacén para su posible empleo posterior."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C301a0d",
+   "unidad": "m3",
+   "resumen": "Demolición de fábrica de hormigón armado.",
+   "cantidad": 81.45,
+   "precio": 33.61,
+   "importe": 2737.53,
+   "descripcion": "Demolición de fábrica de hormigón armado, incluso carga y transporte de productos resultantes a gestor autorizado o lugar de valoración."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C301a0d2",
+   "unidad": "m3",
+   "resumen": "Demolición de cuneta",
+   "cantidad": 81.45,
+   "precio": 21.31,
+   "importe": 1735.7,
+   "descripcion": "Demolición de fábrica de hormigón armado, incluso carga y transporte de productos resultantes a gestor autorizado o lugar de valoración."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C301a0b",
+   "unidad": "m3",
+   "resumen": "Demolición de fábrica de mampostería.",
+   "cantidad": 215.0,
+   "precio": 14.24,
+   "importe": 3061.6,
+   "descripcion": "Demolición de fábrica de mampostería, incluso carga y transporte de productos resultantes a gestor autorizado o lugar de valoración."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C300a0ax",
+   "unidad": "m",
+   "resumen": "Limpieza y perfilado de cuentas y márgenes",
+   "cantidad": 3500.0,
+   "precio": 3.56,
+   "importe": 12460.0,
+   "descripcion": "Limpieza de cunetas existentes y márgenes en terreno flojo a cielo abierto, con medios mecánicos, incluso carga sobre camión de los productos sobrantes de la excavación y refino de taludes."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS",
+   "codigo": "C304d0ac",
+   "unidad": "m",
+   "resumen": "Corte pavimento bituminoso, espesor mayor de 10 cm.",
+   "cantidad": 3500.0,
+   "precio": 7.11,
+   "importe": 24885.0,
+   "descripcion": "Corte de pavimento bituminoso, espesor mayor de 10 cm."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C320c0bc",
+   "unidad": "m3",
+   "resumen": "Desmonte en terreno blando mayor de 5 km.",
+   "cantidad": 13274.15,
+   "precio": 3.21,
+   "importe": 42610.02,
+   "descripcion": "Excavación en desmonte en terreno blando mayor de 5 km, incluso carga y transporte a lugar de empleo, gestor autorizado o lugar de evaluación."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C330d0abae2",
+   "unidad": "m3",
+   "resumen": "Relleno general con suelo S1, de préstamo y transporte mayor de 15",
+   "cantidad": 1092.7,
+   "precio": 8.47,
+   "importe": 9255.17,
+   "descripcion": "Relleno general con suelo tipo S3 de los definidos en la Instrucción de Firmes de Carreteras de Andalucía procedente de préstamo, con distancia de transporte mayor de 15, extendido y compactado."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C330d0bbae",
+   "unidad": "m3",
+   "resumen": "Capa de asiento con suelo S3, de préstamo y transporte mayor de 15",
+   "cantidad": 6698.4,
+   "precio": 12.6,
+   "importe": 84399.84,
+   "descripcion": "Capa de asiento con suelo tipo S3 de los definidos en la Instrucción de Firmes de Carreteras de Andalucía procedente de préstamo, con distancia de transporte mayor de 15, extendido y compactado."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C65800bc",
+   "unidad": "m3",
+   "resumen": "Escollera de cantos de peso medio entre 0,5 y 1,5 t concertada con HM-20.",
+   "cantidad": 400.0,
+   "precio": 36.34,
+   "importe": 14536.0,
+   "descripcion": "Escollera de cantos de peso medio entre 0,5 y 1,5 t concertada con HM-20, totalmente acabada."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C422a0ab",
+   "unidad": "m2",
+   "resumen": "Geotextil función separadora y grupo requisito 1.",
+   "cantidad": 500.0,
+   "precio": 1.56,
+   "importe": 780.0,
+   "descripcion": "Geotextil con función separadora entre capas de diferente granulometría y grupo de requisito 1, según artículo 422 del PG-3, incluso solape entre láminas, totalmente colocado."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C321a0b",
+   "unidad": "m3",
+   "resumen": "Excavación emplazamiento en terreno blando.",
+   "cantidad": 396.0,
+   "precio": 3.58,
+   "importe": 1417.68,
+   "descripcion": "Excavación para emplazamiento de obras de paso o de drenaje en terreno blando, incluso carga y transporte a lugar de empleo o gestor autorizado."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C332b0cbbe",
+   "unidad": "m3",
+   "resumen": "Relleno localizado zanjas con material granular de cantera o gravera, distancia mayor de 15.",
+   "cantidad": 189.45,
+   "precio": 15.49,
+   "importe": 2934.58,
+   "descripcion": "Relleno localizado de zanjas y cimentaciones con material granular procedente de cantera o gravera, con distancia de transporte mayor de 15, extendido y compactado."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "C332b0abbe",
+   "unidad": "m3",
+   "resumen": "Relleno localizado trasdós con material granular de cantera o gravera, distancia mayor de 15.",
+   "cantidad": 316.0,
+   "precio": 16.04,
+   "importe": 5068.64,
+   "descripcion": "Relleno localizado de trasdós de obra de fábrica con material granular procedente de cantera o gravera, con distancia de transporte mayor de 15, extendido y compactado."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C402a0aaa",
+   "unidad": "m",
+   "resumen": "Cuneta revestida lateral, triangular y de 2 m de desarrollo",
+   "cantidad": 2488.0,
+   "precio": 19.19,
+   "importe": 47744.72,
+   "descripcion": "Formación de cuneta revestida lateral, de sección triangular y 2 m de desarrollo, con hormigón HM-20 y 10 cm. de espesor, incluso líquido de curado y parte proporcional de juntas y conexiones."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C400a0aab",
+   "unidad": "m",
+   "resumen": "Cuneta terriza de pie de terraplén triangular de 3 m de desarrollo",
+   "cantidad": 2000.0,
+   "precio": 1.03,
+   "importe": 2060.0,
+   "descripcion": "Formación de cuneta terriza de pie de terraplén de sección triangular y 3 m de desarrollo."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C41600bb",
+   "unidad": "ud",
+   "resumen": "Embocaduras de aletas para caño de diámetro nominal de 1200 mm",
+   "cantidad": 1.0,
+   "precio": 2119.65,
+   "importe": 2119.65,
+   "descripcion": "Embocadura de aletas, para obra de paso de caño de diámetro de 1500 mm, formada con hormigón armado HA-25 en ambiente IIa, incluso acero, encofrado y desencofrado, totalmente terminada."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C413a0ccb",
+   "unidad": "m",
+   "resumen": "Tubo de H.A, para obra de paso. DN 1200 mm, clase 135 sobre base de hormigón.",
+   "cantidad": 4.0,
+   "precio": 298.96,
+   "importe": 1195.84,
+   "descripcion": "Tubo de hormigón armado para obra de paso de diámetro nominal 1200 mm clase 135, según Norma UNE-EN 127916, apoyado sobre hormigón. Colocado en obra, incluso juntas de estanqueidad y material de relleno."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C41600bb2",
+   "unidad": "ud",
+   "resumen": "Embocaduras de aletas para caño de diámetro nominal de 800 mm",
+   "cantidad": 2.0,
+   "precio": 1645.25,
+   "importe": 3290.5,
+   "descripcion": "Embocadura de aletas, para obra de paso de caño de diámetro de 1500 mm, formada con hormigón armado HA-25 en ambiente IIa, incluso acero, encofrado y desencofrado, totalmente terminada."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "C413a0ccb2",
+   "unidad": "m",
+   "resumen": "Tubo de H.A, para obra de paso. DN 800 mm, clase 135 sobre base de hormigón.",
+   "cantidad": 8.0,
+   "precio": 266.0,
+   "importe": 2128.0,
+   "descripcion": "Tubo de hormigón armado para obra de paso de diámetro nominal 1200 mm clase 135, según Norma UNE-EN 127916, apoyado sobre hormigón. Colocado en obra, incluso juntas de estanqueidad y material de relleno."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C690a0a",
+   "unidad": "m2",
+   "resumen": "Impermeabilización bituminosa de paramentos.",
+   "cantidad": 429.1,
+   "precio": 6.4,
+   "importe": 2746.24,
+   "descripcion": "Impermeabilización bituminosa de paramentos, totalmente acabado."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C680a0ab",
+   "unidad": "m2",
+   "resumen": "Encofrado plano en paramentos vistos.",
+   "cantidad": 119.6,
+   "precio": 27.38,
+   "importe": 3274.65,
+   "descripcion": "Encofrado plano en paramentos vistos, incluso desencofrado y acopio de material."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C680a0aa",
+   "unidad": "m2",
+   "resumen": "Encofrado plano en paramentos ocultos.",
+   "cantidad": 130.0,
+   "precio": 23.48,
+   "importe": 3052.4,
+   "descripcion": "Encofrado plano en paramentos ocultos, incluso desencofrado y acopio de material."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C610a0a",
+   "unidad": "m3",
+   "resumen": "Hormigón de limpieza HL-20.",
+   "cantidad": 26.57,
+   "precio": 59.78,
+   "importe": 1588.35,
+   "descripcion": "Hormigón de limpieza HL-20 , según EHE-08 , vibrado y colocado, totalmente terminado."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C610b0bbbb",
+   "unidad": "m3",
+   "resumen": "Hormigón HA-35/XC4 en alzados.",
+   "cantidad": 28.62,
+   "precio": 106.16,
+   "importe": 3038.3,
+   "descripcion": "Hormigón HA-35/XC4, según EHE-08, colocado mediante bomba y vibrado, empleado en alzados."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C610b0bbba",
+   "unidad": "m3",
+   "resumen": "Hormigón HA-35/XC4 en cimientos.",
+   "cantidad": 38.96,
+   "precio": 102.92,
+   "importe": 4009.76,
+   "descripcion": "Hormigón HA-35/XC4, según EHE-08, colocado mediante bomba y vibrado, empleado en cimientos."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C600a0c",
+   "unidad": "kg",
+   "resumen": "Acero B500S en barras para armado.",
+   "cantidad": 3714.8,
+   "precio": 0.99,
+   "importe": 3677.65,
+   "descripcion": "Acero en redondos para armadura pasiva tipo B500S, según normas UNE EN 10080 y UNE 36068, elaborado y colocado, incluso p.p. de solapes, calzos y separadores."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C630b0dcb",
+   "unidad": "m",
+   "resumen": "Marco prefabricado, LH=2.5 m LV=2 m y H tierras < 1,5 m.",
+   "cantidad": 33.0,
+   "precio": 715.09,
+   "importe": 23597.97,
+   "descripcion": "Marco prefabricado de 2.5 m de luz horizontal y 2 m de luz vertical, para una altura de tierras hasta 1,5 m sobre clave, incluso lecho de arena y p.p. de sellado de juntas, totalmente terminado."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C630b0feb",
+   "unidad": "m",
+   "resumen": "Marco prefabricado, LH=4 m LV=3 m y H tierras < 1,5 m.",
+   "cantidad": 11.0,
+   "precio": 1514.63,
+   "importe": 16660.93,
+   "descripcion": "Marco prefabricado de 4 m de luz horizontal y 3 m de luz vertical, para una altura de tierras hasta 1,5 m sobre clave, incluso lecho de arena y p.p. de sellado de juntas, totalmente terminado."
+  },
+  {
+   "capitulo": "ESTRUCTURAS",
+   "codigo": "C65800ad",
+   "unidad": "m3",
+   "resumen": "Escollera de cantos de peso medio entre 1,5 y 3 t .",
+   "cantidad": 480.0,
+   "precio": 38.15,
+   "importe": 18312.0,
+   "descripcion": "Escollera de cantos de peso medio entre 1,5 y 3 t , totalmente acabada."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C510a0ac",
+   "unidad": "m3",
+   "resumen": "Zahorra artificial tipo ZA 0/32 (ZA-25), distancia mayor de 10 km.",
+   "cantidad": 3473.5,
+   "precio": 30.19,
+   "importe": 104864.97,
+   "descripcion": "Zahorra artificial tipo ZA 0/32 (ZA-25), según art. 510 del PG-3, distancia mayor de 10 km."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C530a0a",
+   "unidad": "t",
+   "resumen": "Emulsión C60BF4 IMP en riego imprimación",
+   "cantidad": 15.18,
+   "precio": 372.02,
+   "importe": 5647.26,
+   "descripcion": "Emulsión catiónica tipo C60BF4 IMP empleada en riego de imprimación, barrido y preparación de la superficie, totalmente terminado,según artículo 530 del PG-3."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C531a0a",
+   "unidad": "t",
+   "resumen": "Emulsión C60B3 ADH en riego de adherencia.",
+   "cantidad": 18.38,
+   "precio": 368.25,
+   "importe": 6768.44,
+   "descripcion": "Emulsión catiónica tipo C60B3 ADH empleada en riego de adherencia, barrido y preparación de la superficie, totalmente terminado,según artículo 531 del PG-3."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C549a0a",
+   "unidad": "m2",
+   "resumen": "Suministro y colocación de geomalla con resistencia a la tracción de 55 kN.",
+   "cantidad": 8750.0,
+   "precio": 4.91,
+   "importe": 42962.5,
+   "descripcion": "Suministro y colocación de geomalla para refuerzo de capas bituminosas de 55 kN de resistencia a la tracción, incluso barrido de superfice,riego de adherencia con emulsión tipo ECR-2m, extendido de la geomalla y parte proporcianal de solapes."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C542a0bbbb2",
+   "unidad": "t",
+   "resumen": "Mezcla bituminosa en caliente tipo hormigón bituminoso en capa intermedia AC22 bin B 35/50 S.",
+   "cantidad": 2002.2,
+   "precio": 65.45,
+   "importe": 131043.99,
+   "descripcion": "Fabricación, transporte y extendido de mezcla bituminosa en caliente en capa intermedia, tipo AC 22 bin B 35/50 S, según artículo 542 del PG-3, incluso ligante y fíller de aportación."
+  },
+  {
+   "capitulo": "FIRMES Y PAVIMENTOS",
+   "codigo": "C542a0aabb2",
+   "unidad": "t",
+   "resumen": "Mezcla bituminosa en caliente tipo hormigón bituminoso en capa rodadura AC16 surf B 35/50 S.",
+   "cantidad": 4119.41,
+   "precio": 74.05,
+   "importe": 305042.31,
+   "descripcion": "Fabricación, transporte y extendido de mezcla bituminosa en caliente en capa rodadura, tipo AC 16 surf B 35/50 S, según artículo 542 del PG-3, incluso ligante y fíller de aportación."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C700a0aca",
+   "unidad": "m",
+   "resumen": "M vial permanente Tipo II (RR), con termoplásticos en caliente 15 cm.",
+   "cantidad": 10500.0,
+   "precio": 0.75,
+   "importe": 7875.0,
+   "descripcion": "Marca vial permanente Tipo II (RR), realizada con termoplásticos en caliente en formación de lineas de 10 cm de anchura, totalmente acabada incluído preparado de superficie, premarcado y borrado de marcas existentes. Medida la longitud realmente pintada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C700h0ad",
+   "unidad": "m2",
+   "resumen": "M. vial permanante plásticos en frio 2 componentes",
+   "cantidad": 50.4,
+   "precio": 4.59,
+   "importe": 231.34,
+   "descripcion": "Marca vial permanante realizada con plásticos en frio 2 componentes en formación símbolos, flechas y cebreados, totalmente acabada incluso preparado de la superficie, premarcaje y borrado de marcas existentes. Medida la superficie realmente pintada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C701c0abb",
+   "unidad": "ud",
+   "resumen": "Señal para carretera convencional sin arcén, permanente, triangular, 900 mm de lado nivel 2.",
+   "cantidad": 4.0,
+   "precio": 143.61,
+   "importe": 574.44,
+   "descripcion": "Señal para carretera convencional sin arcén, triangular de 900 mm de lado con un nivel de retroreflexión 2 de uso permanente, incluso excavación de cimentación, macizo de anclaje en hormigón HM-20, poste de sustentación, elementos de sujección en acero galvanizado y parte proporcional de tornillería y piezas especiales. Totalmente colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C701c0aab",
+   "unidad": "ud",
+   "resumen": "Señal para carretera convencional sin arcén, permanente, circular, 600 mm de diámetro nivel 2.",
+   "cantidad": 4.0,
+   "precio": 127.28,
+   "importe": 509.12,
+   "descripcion": "Señal para carretera convencional sin arcén, circular de 600 mm de diámetro con un nivel de retroreflexión 2 de uso permanente, incluso excavación de cimentación, macizo de anclaje en hormigón HM-20, poste de sustentación, elementos de sujección en acero galvanizado y parte proporcional de tornillería y piezas especiales. Totalmente colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C701h0a",
+   "unidad": "ud",
+   "resumen": "Hito kilométrico.",
+   "cantidad": 3.0,
+   "precio": 136.35,
+   "importe": 409.05,
+   "descripcion": "Hito kilométrico, totalmente colocado."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C701b0acb",
+   "unidad": "ud",
+   "resumen": "Señal para carretera convencional con arcén, permanente, cuadradra, 900 mm de lado nivel 2",
+   "cantidad": 4.0,
+   "precio": 170.43,
+   "importe": 681.72,
+   "descripcion": "Señal para carretera convencional con arcén, cuadradra de 900 mm de lado con un nivel de retroreflexión 2 de uso permanente , incluso excavación de cimentación, macizo de anclaje en hormigón HM-20, poste de sustentación, elementos de sujección en acero galvanizado y parte proporcional de tornillería y piezas especiales.Totalmente colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C704a2beda",
+   "unidad": "m",
+   "resumen": "Barrera de seguridad doble, con nivel de contención N2.",
+   "cantidad": 40.0,
+   "precio": 60.38,
+   "importe": 2415.2,
+   "descripcion": "Barrera de seguridad doble, con nivel de contención N2, anchura de trabajo W5<=1,7m o inferior, deflexión dinámica D<=1,3m o inferior, índice de severidad A, incluidos captafaros, postes, parte proporcional de uniones, tornillería y anclajes, totalmente instalada. Se medirá y considerarán las transiciones y los abatimientos como longitud de barrera."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C704a1bcca",
+   "unidad": "m",
+   "resumen": "Barrera de seguridad simple, con nivel de contención N2.",
+   "cantidad": 230.0,
+   "precio": 43.27,
+   "importe": 9952.1,
+   "descripcion": "Barrera de seguridad simple, con nivel de contención N2, anchura de trabajo W3<=1,0m o inferior, deflexión dinámica D<=1,0m o inferior, índice de severidad A, incluidos captafaros, postes, parte proporcional de uniones, tornillería y anclajes, totalmente instalada. Se medirá y considerarán las transiciones y los abatimientos como longitud de barrera."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C701f0babx",
+   "unidad": "ud",
+   "resumen": "Sustentación y colocación de cartel acero chapa (no incluido)",
+   "cantidad": 1.0,
+   "precio": 40.02,
+   "importe": 40.02,
+   "descripcion": "sustentación y colocación de cartel de acero en chapa (no incluido), incluso excavación de cimentación, macizo de anclaje en hormigón HM-20, poste de sustentación, elementos de sujección en acero galvanizado y parte proporcional de tornillería y piezas especiales empleado en señalización vertical."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN, BALIZAMIENTO Y DEFENSAS",
+   "codigo": "C701b0acbx",
+   "unidad": "ud",
+   "resumen": "Sustentación y colocación de señal vertical (no incluida)",
+   "cantidad": 20.0,
+   "precio": 27.92,
+   "importe": 558.4,
+   "descripcion": "Sustentación y colocación de señal para carretera convencional (no incluida), incluso excavación de cimentación, macizo de anclaje en hormigón HM-20, poste de sustentación, elementos de sujección en acero galvanizado y parte proporcional de tornillería y piezas especiales.Totalmente colocada."
+  },
+  {
+   "capitulo": "REPOSICIONES",
+   "codigo": "C9101",
+   "unidad": "ud",
+   "resumen": "Reposición acceso a camino",
+   "cantidad": 5.0,
+   "precio": 515.0,
+   "importe": 2575.0,
+   "descripcion": ""
+  },
+  {
+   "capitulo": "REPOSICIONES",
+   "codigo": "C9102",
+   "unidad": "ud",
+   "resumen": "Reposición acceso a parcela",
+   "cantidad": 11.0,
+   "precio": 401.7,
+   "importe": 4418.7,
+   "descripcion": ""
+  },
+  {
+   "capitulo": "GESTIÓN DE RCD'S",
+   "codigo": "c10001",
+   "unidad": "Ud",
+   "resumen": "Canon de vertido residuos inertes",
+   "cantidad": 626.95,
+   "precio": 7.73,
+   "importe": 4846.32,
+   "descripcion": "Canon de vertido residuos inertes por tonelada"
+  },
+  {
+   "capitulo": "GESTIÓN DE RCD'S",
+   "codigo": "C330b0a",
+   "unidad": "m3",
+   "resumen": "Relleno general.",
+   "cantidad": 19040.18,
+   "precio": 0.57,
+   "importe": 10852.9,
+   "descripcion": "Relleno general con material procedente de desmonte, extendido y compactado ."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "09-9.1",
+   "unidad": "",
+   "resumen": "SEGURIDAD Y SALUD",
+   "cantidad": 1.0,
+   "precio": 14465.34,
+   "importe": 14465.34,
+   "descripcion": ""
+  }
+ ]
+}

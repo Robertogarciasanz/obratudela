@@ -1,0 +1,2551 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2004|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|3\3\3\3\2\2\2\2\EUR\|0\16\6\\7|\2\\\3\\2\2\2\3\3\3\EUR\||
+~C|PCI_HULP_2026##||Hospital La Palma PCI|1292131.93|030821|0|
+~D|PCI_HULP_2026##
+|DET#\\1
+\EXT#\\1
+\SEN_SEC#\\1
+\EPV#\\1
+\BT#\\1
+\GR#\\1
+\SS#\\1
+\VAR#\\1
+\|
+~C|%0.01|%|Medios auxiliares|0||4|
+~T|%0.01|Medios auxiliares|
+~C|%0.09_|%|Costes indirectos|0||4|
+~T|%0.09_|Costes indirectos|
+~C|%0.23|%|Incremento precio isla NO capitalina +23%|0||4|
+~T|%0.23|Medios auxiliares.2155% (s/total)|
+~C|3__100_PEM|Ud|% PEM IMPREVISTOS|27780.78|290520|0|
+~T|3__100_PEM|3% PEM IMPREVISTOS|
+~C|7amperios|ud|BATERIAS DE EMERGENCIA 12 V. 7A|38||3|
+~T|7amperios|Baterías de emergencia autorrecargables sin mantenimiento.|
+~C|A02A0030|m³|Mortero 1:5 de cemento|125.74||0|
+~T|A02A0030|Mortero 1:5 de cemento y arena, M-7,5, confeccionado con hormigonera, s/RC-08
+.|
+~D|A02A0030
+|M01A0030\\2.4
+\E01BA0040\\0.3
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|A02A0120|m³|Mortero industrial M 2,5|191.47|280410|0|
+~T|A02A0120|Mortero industrial seco M 2,5 (UNE-EN 998-2), confeccionado con hormigonera, s/RC-08.|
+~D|A02A0120
+|M01A0030\\2.4
+\E01FG0090\\1700
+\E01E0010\\0.24
+\QAD0010\\0.5
+\|
+~C|A02D0030|m³|Mortero bastardo 1:2:10, cemento, cal y arena fina|165.74||0|
+~T|A02D0030|Mortero bastardo 1:2:10 de cemento, cal y arena fina, M 1, confeccionado con hormigonera, s/RC-08.|
+~D|A02D0030
+|M01A0030\\2.4
+\E01BA0040\\0.195
+\E01CA0050\\0.75
+\E01BB0010\\207
+\E01E0010\\0.167
+\QAD0010\\0.8
+\|
+~C|A03A0080|m³|Hormigón en masa HM-25/P/16/I|145.8|230421|0|
+~T|A03A0080|Hormigón en masa HM-25/P/16/I, confeccionado hormigonera.|
+~D|A03A0080
+|M01A0030\\2
+\E01BA0070\\0.333
+\E01CA0010\\1.261
+\E01CB0070\\0.532
+\E01E0010\\0.216
+\QAD0010\\0.5
+\|
+~C|A04A0010|kg|Acero corrugado B 400 S, elaborado y colocado.|2.1|230421|0|
+~T|A04A0010|Acero corrugado B 400 S, elaborado y colocado, con parte proporcional de despuntes.|
+~D|A04A0010
+|M01A0010\\0.02
+\M01A0030\\0.02
+\E01AA0010\\1.05
+\E09A0010\\0.02
+\|
+~C|A05AG0040|m²|Encofrado y desencofrado dinteles|25.73|110112|0|
+~T|A05AG0040|Encofrado y desencofrado dinteles|
+~D|A05AG0040
+|M01A0010\\0.55
+\M01A0030\\0.55
+\E31AB0050\\1
+\E01IB0010\\0.002
+\E01MA0020\\0.02
+\E01DB0120\\0.02
+\|
+~C|A07B0010|m|Apertura y sellado de rozas en fábricas de bloques de hormigón|5.21||0|
+~T|A07B0010|Apertura de rozas en fábricas de bloques de hormigón, con rozadora eléctrica, incluso limpieza y acopio de escombros a pié de carga, sellado con mortero 1:5 de cemento y arena y p.p. de pequeño material.|
+~D|A07B0010
+|M01A0030\\0.17
+\QBH0010\\0.06
+\A02A0030\\0.01
+\%0.01\\0.01
+\|
+~C|A12140IG|Ud|BATERIA 12 BOTELLAS DE IG55 DE 140 L EN SIMPLE FILA|42000||3|
+~C|A4120IG|Ud|BOTELLA DE 4 BOTELLAS DE IG55 DE 120 L|13200||3|
+~T|A4120IG|BOTELLA DE 4 BOTELLAS DE IG55 DE 120 L|
+~C|AEXCO|kg|Kilogramos de CO2|6.7||0|
+~T|AEXCO|Suministro de CO2|
+~D|AEXCO
+|KGCO2\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AEX_BPP|ud|Botellin piloto disparo CO2 6,7 L C/P|2362.31|230913|0|
+~T|AEX_BPP|Suministro y montaje de BOTELLIN PILOTO DISPARO CO2 6,7 L C/P AEX/BPP de Aguilera o equivalente, totalmente instalado conectado y probado, incluso p.p. de pequeños accesorios y elementos de conexión y cableado.|
+~D|AEX_BPP
+|AEX_BPPm\\1
+\O01C00003\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AEX_BPPm|ud|BOTELLIN PILOTO DISPARO CO2 6,7 L C/P|1697|201014|3|
+~T|AEX_BPPm|Botella de alta presión CO2 de 6,70 litros, fabricadas en acero aleado (según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE). Presión de trabajo 60 bar, presión de prueba 250 bar, temperatura de servicio de -10ºC a +60ºC. Equipada con: válvulas, herrajes, protector. Grabadas y pintadas según normativa, AEX/CO6A de GRUPO AGUILERA.|
+~C|AEX_SBP1080|Ud|BAT. CO2 10 CIL. 80 L CON PESAJE|16200||3|
+~C|AEX_SDR|ud|Sistema de disparo para valvula direccional AEX/SDR|519.77|230913|0|
+~T|AEX_SDR|Suministro y montaje de Sistema de disparo para valvula direccional AEX/SDR de Aguilera o equivalente, totalmente instalado conectado y probado, incluso p.p. de pequeños accesorios y elementos de conexión y cableado.|
+~D|AEX_SDR
+|AEX_SDRm\\1
+\O01C00003\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AEX_SDRm|ud|Sistema de disparo para valvula direccional AEX/SDR|322.68|201014|3|
+~T|AEX_SDRm|Botella de alta presión CO2 de 6,70 litros, fabricadas en acero aleado (según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE). Presión de trabajo 60 bar, presión de prueba 250 bar, temperatura de servicio de -10ºC a +60ºC. Equipada con: válvulas, herrajes, protector. Grabadas y pintadas según normativa, AEX/CO6A de GRUPO AGUILERA.|
+~C|AEX_VDAR1|ud|VALVULA DIRECCIONAL 1" AEX/VDAR1|3315.55|230913|0|
+~T|AEX_VDAR1|Suministro y montaje de VALVULA DIRECCIONAL 1" AEX/VDAR1 de Aguilera o equivalente, totalmente instalado conectado y probado, incluso p.p. de pequeños accesorios y elementos de conexión y cableado.|
+~D|AEX_VDAR1
+|AEX_VDAR1m\\1
+\O01C00003\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AEX_VDAR1m|ud|VALVULA DIRECCIONAL 1"  AEX/VDAR1|2408|201014|3|
+~T|AEX_VDAR1m|Botella de alta presión CO2 de 6,70 litros, fabricadas en acero aleado (según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE). Presión de trabajo 60 bar, presión de prueba 250 bar, temperatura de servicio de -10ºC a +60ºC. Equipada con: válvulas, herrajes, protector. Grabadas y pintadas según normativa, AEX/CO6A de GRUPO AGUILERA.|
+~C|AEX_VDAR3|ud|VALVULA DIRECCIONAL 3" AEX/VDAR3|6860.44|230913|0|
+~T|AEX_VDAR3|Suministro y montaje de BOTELLIN PILOTO DISPARO CO2 6,7 L C/P AEX/BPP de Aguilera o equivalente, totalmente instalado conectado y probado, incluso p.p. de pequeños accesorios y elementos de conexión y cableado.|
+~D|AEX_VDAR3
+|AEX_VDAR3m\\1
+\O01C00003\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AEX_VDAR3m|ud|VALVULA DIRECCIONAL 3"  AEX/VDAR3|5052.06|201014|3|
+~T|AEX_VDAR3m|Botella de alta presión CO2 de 6,70 litros, fabricadas en acero aleado (según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE). Presión de trabajo 60 bar, presión de prueba 250 bar, temperatura de servicio de -10ºC a +60ºC. Equipada con: válvulas, herrajes, protector. Grabadas y pintadas según normativa, AEX/CO6A de GRUPO AGUILERA.|
+~C|AE_SA_TCR|ud|Terminal de control remoto|1960.84||0|
+~T|AE_SA_TCR|Suministro y montaje de Terminal de Control AE/SA-TCR fabricado por AGUILERA ELECTRÓNICA o equivalente, desarrollado para el control y gestión remota de las instalaciones de protección contra incendios para centrales algorítmicas. Este terminal permite controlar "a distancia" vía cable (RS-485) cualquier instalación basada en las centrales AE/SA-C1, AE/SA-C2 y AE/SA-C8.
+La conexión se realiza en red, a través de un canal de comunicaciones RS-485.
+Todos los Paneles de Control muestran el estado general de todas las centrales existentes en la red y desde cualquiera de ellos se puede controlar cualquier central.
+Dispone de fuente de alimentación independiente y capacidad para 2 baterías de 7 Ah.
+Medidas: 410 x 310 x 120 mm.|
+~D|AE_SA_TCR
+|AE_SA_TCR_m\\1
+\M01B0080\\5
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AE_SA_TCR_m|ud|Terminal de control remoto|1355||3|
+~T|AE_SA_TCR_m|Tarjeta de red TCP para la conexión de las centrales algorítmicas en redes Ethernet TCP/IP 10/100 Mbps.Referencia AE/SA-TCPCX
+La tarjeta va alojada en el interior de la central|
+~C|AE_V_PSBB|ud|base AE/V-PSBB|1.7|250526|3|
+~T|AE_V_PSBB|base AE/V-PSBB|
+~C|AGE_46|ud|Instalación de software AGE 46|3351.75|240526|0|
+~T|AGE_46|Suministro e instalación de software AGE 46 o equivalente para monitorización de Centros dependientes del HULP. Totalmente instalado y probado.|
+~D|AGE_46
+|AGE_46_m\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGE_46_m|ud|AGE 46|2500|240526|3|
+~T|AGE_46_m|AGE 46|
+~C|AGU30103|Ud|AE/SA-M. Modulo master para una 1 zona de detectores|226.38||0|
+~T|AGU30103|Suministro y montaje de Modulo master para los kits de asistencia a discapacitados, Referencia AE/SA-M o equivalente.
+
+Unidad microprocesada direccionable marca AGUILERA ELECTRONICA o equivalente, según norma EN54-18.2003 que controla un bucle con detectores convencionales. 
+Dispone de un relé de salida supervisado para la activación de una maniobra de evacuacíon en cumplimiento de la norma de instalación EN 54-14.
+Especial para controlar zonas de detectores convencionales en áreas donde no se instalan detectores inteligentes.
+- Admite alimentación auxiliar para los equipos del bucle.
+- Autoaislador del equipo
+- Conexión a 2 hilos con clemas extraíbles.
+- Alimentación: entre 18 y 27 Vcc..
+- Consumo máximo: 900 ìA 
+- Consumo máximo bucle alimentación auxiliar: 44 mA.
+- Montado en caja de ABS de 105 x_82_x 25mm.
+Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado. Totalmente montado, probado y funcionando.|
+~D|AGU30103
+|AGU3010305P\\1
+\AGUDESC005\\10
+\M01B0070\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\E22CAD0070\\30
+\E22IA0020\\60
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGU3010301P|Ud|AE/SA-2S. Módulo de dos salidas para maniobras|58.5||3|
+~C|AGU3010305P|Ud|Modulo master para una 1 zona.|64.8||3|
+~C|AGU3010306|Ud|AE/SA-8E. Modulo de ocho entradas para control de señales|167.52||0|
+~T|AGU3010306|Suministro y montaje de Modulo de ocho entradas para control de señales del grupo de presion, Referencia AE/SA-8E, unidad microprocesada direccionable marca AGUILERA ELECTRONICA o equivalente según norma prEN 54-18:2003 que gestiona la información de ocho entradas digitales, con capacidad para personalizar hasta ocho equipos, identificar su ubicación e informar de los cambios de estado que se generen en cada uno de ellos. Cada entrada puede ser seleccionada para contacto abierto o cerrado.
+- Provisto de autoaislador que le aisla del resto de la instalción en caso de cortocircuito en su interior.
+- Conexión a 2 hilos con clemas extraíbles.
+- Alimentación: entre 18 y 27 Vcc.
+- Consumo: 1,2ìA en reposo y 1,2mA con las ocho entradas activadas.
+- Montado en caja de ABS de 105 x_82_x 25mm.
+Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado. Totalmente montado, probado y funcionando.|
+~D|AGU3010306
+|AGU3010306P\\1
+\AGUDESC005\\10
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGU30103062s|Ud|AE/SA-2S. Módulo de dos salidas para maniobras|217.93||0|
+~T|AGU30103062s|Suministro y montaje de Modulo de 2 salidas para retenedores, UTAS y Ventiladores, referencia AE/SA-SE, unidad microprocesada direccionable marca AGUILERA ELECTRONICA o equivalente según norma prEN 54-18:2003 que gestiona con 2 salidas con relé libre de tensión para activar una maniobra.
+- Provisto de autoaislador que le aisla del resto de la instalación en caso de cortocircuito en su interior.
+- Conexión a 2 hilos con clemas extraíbles.
+- Alimentación: entre 18 y 27 Vcc.
+- Consumo: 1.5 mA
+- Montado en caja de ABS de 105 x_82_x 25mm.
+Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante  manguera 2x1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado. Totalmente montado, probado y funcionando.|
+~D|AGU30103062s
+|AGU3010306P2s\\1
+\AGUDESC005\\10
+\M01B0070\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\E22CAD0070\\30
+\E22IA0020\\60
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGU3010306P|Ud|AE/SA-8E. Modulo de ocho entradas para control de señales|55.4||3|
+~C|AGU3010306P2s|Ud|AE/SA-2S Modulo de 2 salidas|58.5||3|
+~T|AGU3010306P2s|Unidad microprocesada direccionable marca AGUILERA ELECTRONICA según norma prEN 54-18:2003 que gestiona con una salida con relé libre de tensión para activar una maniobra y una entrada que confirma que ésta se ha realizado. Si la maniobra no fuese confirmada en un tiempo programado, la central indicará en su presentación esta situación. Especial para actuar sobre el control de válvulas, compuertas y puertas cortafuegos cuando se requiere tener confirmación de que la maniobra se ha realizado.
+
+- Provisto de autoaislador que le aisla del resto de la instalción en caso de cortocircuito en su interior.
+
+- Conexión a 2 hilos con clemas extraíbles.
+- Alimentación: entre 18 y 27 Vcc.
+- Consumo: 1.5 mA
+- Montado en caja de ABS de 105 x_82_x 25mm.
+
+Incluido p.p. de cableado hastala Central de Detección y Alarma mediante manguera AE/MANG2RF30C resistente al fuego 30 minutos libre de halogenos, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado.Totalmente montado, probado y funcionando.|
+~C|AGU3010306Pse|Ud|AE/SA-SE. Modulo de una salida y entrada activa|55.2||3|
+~T|AGU3010306Pse|Unidad microprocesada direccionable marca AGUILERA ELECTRONICA según norma prEN 54-18:2003 que gestiona con una salida con relé libre de tensión para activar una maniobra y una entrada que confirma que ésta se ha realizado. Si la maniobra no fuese confirmada en un tiempo programado, la central indicará en su presentación esta situación. Especial para actuar sobre el control de válvulas, compuertas y puertas cortafuegos cuando se requiere tener confirmación de que la maniobra se ha realizado.
+
+- Provisto de autoaislador que le aisla del resto de la instalción en caso de cortocircuito en su interior.
+
+- Conexión a 2 hilos con clemas extraíbles.
+- Alimentación: entre 18 y 27 Vcc.
+- Consumo: 1.5 mA
+- Montado en caja de ABS de 105 x_82_x 25mm.
+
+Incluido p.p. de cableado hastala Central de Detección y Alarma mediante manguera AE/MANG2RF30C resistente al fuego 30 minutos libre de halogenos, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado.Totalmente montado, probado y funcionando.|
+~C|AGU3010306se|Ud|AE/SA-SE. Modulo de una salida y entrada activa|167.25||0|
+~T|AGU3010306se|Suministro y montaje de Modulo de una salida y entrada activa para compuertas cortafuegos, referencia AE/SA-SE, unidad microprocesada direccionable marca AGUILERA ELECTRONICA o equivalente según norma prEN 54-18:2003 que gestiona con una salida con relé libre de tensión para activar una maniobra y una entrada que confirma que ésta se ha realizado. Si la maniobra no fuese confirmada en un tiempo programado, la central indicará en su presentación esta situación. Especial para actuar sobre el control de válvulas, compuertas y puertas cortafuegos cuando se requiere tener confirmación de que la maniobra se ha realizado.
+- Provisto de autoaislador que le aisla del resto de la instalción en caso de cortocircuito en su interior.
+- Conexión a 2 hilos con clemas extraíbles.
+- Alimentación: entre 18 y 27 Vcc.
+- Consumo: 1.5 mA
+- Montado en caja de ABS de 105 x_82_x 25mm.
+Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado. Totalmente montado, probado y funcionando.|
+~D|AGU3010306se
+|AGU3010306Pse\\1
+\AGUDESC005\\10
+\M01B0070\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGU3010307|Ud|AE/SA-2E. modulo de dos entradas para control de señales|90.16||0|
+~T|AGU3010307|Modulo de dos entradas para control de señales marca AGUILERA ELECTRONICA Mod. AE/SA-2E o equivalente, fabricado según norma EN 54-18:2003 que gestiona la información de dos entradas digitales. 
+Apto para personalizar dos equipos, definir su ubicación y los cambios de estado en cada uno de ellos. Permite el control independiente en cada entrada y sus contactos son seleccionables normalmento abierto o cerrado.
+Provisto de:
+- Autoaislador que le aisla del resto de la instalción en caso de cortocircuito en su interior.
+- Conexión a 2 hilos con clemas extraíbles.
+- Alimentación: entre 18 y 27 Vcc.
+- Consumo: 1,2ìA en reposo y 1,2mA con las ocho entradas activadas.
+Montado en caja de ABS de 105 x_82_x 25mm
+
+Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado.Totalmente montado, probado y funcionando.|
+~D|AGU3010307
+|AGU3010307P\\1
+\AGUDESC005\\10
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGU3010307P|Ud|AE/SA-2E. modulo de dos entradas para control de señales|44||3|
+~C|AGU3IG4120|ud|BOTELLA DE 4 BOTELLAS DE IG55 DE 120 L|18005.6||0|
+~T|AGU3IG4120|Suministro y montaje de Botella de 4 botellas de gas IG55 de 120 L, de Aguilera extinción referencia AEX/IGB120-04 o equivalente, naterías de cilindros de alta presión de 120 cargados con IG-55 al máximo de su capacidad, fabricados en acero aleado tratado térmicamente sin soldadura según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE. Las baterías están compuestas por cilindros esclavos y un cilindro piloto, excepto en el caso de los sistemas con válvulas direccionales en los que todos los cilindros serán esclavos y van equipados con un botellín piloto de nitrógeno aparte.
+Componentes:
+1. Cilindro
+2. Válvula para inertes DN12
+3. Regulador de presión
+4. Válvula de retención
+5. Travesaño posterior
+6. Arco herraje cilindro
+7. Soporte colector inertes
+8. Colector
+9. Latiguillo descarga
+10. Actuador neumático
+11. Latiguillo disparo
+12. Válvula de alivio
+13. Manómetro con presostato
+14. Actuador eléctrico
+15. Actuador manual
+16. Contactor de paso 
+Perfectamente montada según isométrica del fabricante AGUILERA EXTINCIÓN, instalada, conectada al panel de control de extinción, probada y funcionando.|
+~D|AGU3IG4120
+|A4120IG\\1
+\AGUDESC049\\10
+\O01C00003\\2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGU4030401011p80|ud|Batería CO2 10 CIL. 80 L con pesaje|22201.99||0|
+~T|AGU4030401011p80|Suministro y montaje de Baterías de alta presión formadas por 10 cilindros de 80 l de capacidad cada uno. Fabricados en acero tratado térmicamente, sin soldadura (según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE). Presión de trabajo 42 bar. Presión de prueba 250 bar, temperatura de servicio de -20ºC a +50ºC. Grabados y pintados en color rojo (RAL 3002). Equipados con válvula principal con apertura neumática a través del cabezal, válvulas antirretorno, latiguillos para el accionamiento neumático de disparo y latiguillos de descarga. Ensamblados en bastidor metálico especial para pesaje continuo, colector de descarga con brida de acoplamiento a la instalación y válvula de descompresión.
+Incluso:
+- Cartel aviso extinción CO2, referencia AEX/CAECO o equivalente. 
+- Cartel aviso disparo extinción CO2 , referenica AEX/CAECOP o equivalente.  
+Perfectamente montada según isométrica del fabricante AGUILERA EXTINCIÓN o equivalente, instalada, conectada al panel de control de extinción, probada y funcionando.|
+~D|AGU4030401011p80
+|AEX_SBP1080\\1
+\AGUDESC049\\10
+\O01C00003\\4
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGU4actuadorSWITCH|ud|Actuador Manual con switch|723.98||0|
+~T|AGU4actuadorSWITCH|Actuador Manual para el sistema lineal de detección con sensor de presion con salida por relé para la realización de maniobras.Referencia AEX/SFKPS o equivalente
+
+Totalmente montado, probado y funcionando.|
+~D|AGU4actuadorSWITCH
+|A_403actuadorSWITH\\1
+\AGUDESC049\\1
+\O01C00003\\2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGUDESC005|Ud|Pequeño material|0.05||3|
+~C|AGUDESC018|h|Oficial especialista|31.75||1|
+~C|AGUDESC049|Ud|Pequeño material de Instalación|10||3|
+~C|AGUDET34|ud|MODULO COMUNICACIONES ALGORITMICO AE/SA-RS.|49.8|250526|3|
+~T|AGUDET34|Módulo de comunicaciones necesario para la integración de las centrales de Serie SA en la red de centrales de AE2NET.|
+~C|AGUIG12140|ud|BATERIA 12 BOTELLAS DE IG55 DE 140 L EN SIMPLE FILA|56966.34||0|
+~T|AGUIG12140|Suministro y montaje de Bateria de 12 botellas de 140 L de IG-55 en simple fila marca Aguilera Extinción Referencia AEX/IGB140-12 o equivalente. Incluye botella de disparo de nitrogeno, baterías de cilindros de alta presión de 140L cargados con IG-55 al máximo de su capacidad, fabricados en acero aleado tratado térmicamente sin soldadura según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE. Las baterías están compuestas por cilindros esclavos y un cilindro piloto, excepto en el caso de los sistemas con válvulas direccionales en los que todos los cilindros serán esclavos y van equipados con un botellín piloto de nitrógeno aparte.
+Componentes:
+1. Cilindro
+2. Válvula para inertes DN12
+3. Regulador de presión
+4. Válvula de retención
+5. Travesaño posterior
+6. Arco herraje cilindro
+7. Soporte colector inertes
+8. Colector
+9. Latiguillo descarga
+10. Actuador neumático
+11. Latiguillo disparo
+12. Válvula de alivio
+13. Manómetro con presostato
+14. Actuador eléctrico
+15. Actuador manual
+16. Contactor de paso 
+Perfectamente montada según isométrica del fabricante AGUILERA EXTINCIÓN, instalada, conectada al panel de control de extinción, probada y funcionando.|
+~D|AGUIG12140
+|A12140IG\\1
+\AGUDESC049\\10
+\O01C00003\\6
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGucampana|ud|Agente extintor Guardex de 6 litros|2739.73||0|
+~T|AGucampana|Sistema de extinción de incendios de Aguilera Extinción o equivalente, para cocinas de 6 litros con agente extintor GUARDEX (referencia AEX/SFK6) compuesto por:
+
+- Cilindro de 6 litros
+- Válvula de disparo con manómetro incorporado
+- 6 litros de agente extintor GUARDEX
+- sistema de detección lineal mediante tubo sensor de temperatura de 10 metros de tubería y manómetro final de línea
+- Herraje de sujeción de cilindro
+
+Totalmente montado, probado y funcionando.|
+~D|AGucampana
+|Acampana\\1
+\AGUDESC049\\10
+\O01C00003\\3.5
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGucampana12|ud|Agente extintor Guardex de 12 litros|3455.66|250526|0|
+~T|AGucampana12|Sistema de extinción de incendios de Aguilera Extinción o equivalente, para cocinas de 12 litros con agente extintor GUARDEX (referencia AEX/SFK12) compuesto por:
+
+- Válvula de disparo con manómetro incorporado
+- 12 litros de agente extintor GUARDEX
+- sistema de detección lineal mediante tubo sensor de temperatura de 10 metros de tubería y manómetro final de línea
+- Herraje de sujeción de cilindro
+
+Totalmente montado, probado y funcionando.|
+~D|AGucampana12
+|Acampana12\\1
+\AGUDESC049\\10
+\O01C00003\\3.5
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|AGucampana9|ud|Agente extintor Guardex de 9.5 litros|2986.41||0|
+~T|AGucampana9|Sistema de extinción de incendios de Aguilera Extinción o equivalente, para cocinas de 9.5 litros con agente extintor GUARDEX (referencia AEX/SFK9.5) compuesto por:
+
+- Válvula de disparo con manómetro incorporado
+- 9.5 litros de agente extintor GUARDEX
+- sistema de detección lineal mediante tubo sensor de temperatura de 10 metros de tubería y manómetro final de línea
+- Herraje de sujeción de cilindro
+
+Totalmente montado, probado y funcionando.|
+~D|AGucampana9
+|Acampana9\\1
+\AGUDESC049\\10
+\O01C00003\\3.5
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|A_403actuadorSWITH|Ud|Actuador Manual|400||3|
+~C|Acampana|Ud|Agente extintor Guardex|1716||3|
+~C|Acampana12|Ud|Agente extintor Guardex 12 litros|2250||3|
+~C|Acampana9|Ud|Agente extintor Guardex 9.5 litros|1900||3|
+~C|BT#||INSTALACIÓN ELÉCTRICA DE BT|7315.42|081121|0|
+~T|BT#|INSTALACIÓN ELÉCTRICA DE BT|
+~D|BT#
+|BT_01\\1
+\D18JEC0010\\6
+\D18I0020\\100
+\DX8I0010\\35
+\|
+~C|BT_01|Ud|Subcuadro DETECCIÓN|3589.11|270608|0|
+~T|BT_01|Suministro y montaje de Subcuadro DETECCIÓN con aparamenta iK60 N Schneider o equivalente con la aprobación de la DF, montada sobre cofret Pragma 24 DE 4 FILAS o similar con la aprobación de la DF, de superficie con puerta de cristal, conteniendo toda la aparamenta indicada en el esquema unifilar eléctrico, incluso toda aquella derivada del mismo aunque no se indique en el esquema. Totalmente instalado y conexionado, incluso etiquetado de todos los circuitos, bornas, punteras y esquemas unifilares actualizados, interruptor de protección de 4x40 A iC60 Schneider. De acuerdo al REBT02 y las exigencias del proyecto.|
+~D|BT_01
+|BT_01_C\\1
+\M01B0070\\4
+\M01B0080\\4
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|BT_01_C|Ud|Subcuadro detección|2500|120617|3|
+~C|CAB_DET|ud|DETECTOR OPTICO ALGORÍTMICO|16||3|
+~T|CAB_DET|Detector de humos fabricado por AGUILERA
+ELECTRONICA según Norma UNE EN 54-7:2001,
+dispone de certificado de conformidad CE y
+marca de calidad AENOR.
+Unidad algorítmica direccionable que gestiona un
+sensor óptico de humos. Su función es la de
+tomar medidas de la luz que dispersan las
+partículas de humo, evaluar su densidad y
+porcentaje de incremento en tiempo y enviar a la
+central una información ya analizada para que
+esta tome la decisión de alarma siempre que se
+alcancen los parametros programados para cada
+caso.
+Dotado con:
+· Tecnología compartida con la central.
+· Diseño de ventilación natural, qu
+facilita la cacaptación de humos lentos.
+· Ajuste automático de sensibilidad.
+· Ajuste automático de sensibilidad.
+· Autoaislador del equipo incorporado.
+· Salida para alarma remota.
+· Conexión a 2 hilos.
+· Alimentación: entre 18 y 27 Vcc.
+· Consumo: 2 mA en reposo y 5 mA e
+alarma.|
+~C|CENTRAL_MEG|ud|Estación de llamada|46591.93|150313|0|
+~T|CENTRAL_MEG|Suministro y montaje de Central de Megafonía compuesta por: 
+1 ud. Controlador y gestor de sistema PVA-4CR12 de BOSCH o equivalente, 8 entradas audio conmutadas a 4 salidas de audio, gestor vía 2 canales de mensajes pregrabados integrado. Bajo consumo de alimentación en el modo de espera, excelente calidad del sonido: más de 106 dB de relación señal a ruido, hasta 85 minutos de almacenamiento digital interno de mensajes. El controlador procesa, supervisa, y controla todas las funciones de audio en el sistema. Ampliable hasta 492 zonas y 16 estaciones de llamada. Incluidos, supervisión interna y de unidades  externas. El controlador viene equipado con 12 zonas, 18 entradas de contacto GPI, 19 salidas de contacto GPO, y gestiona una carga de altavoces de hasta 2000 W de potencia. Adicionalmente, el numero de zonas y potencia son ampliables añadiendo hasta 20 enrutadores externos y 40 amplificadores de  2x 500W, certificado EVAC según UNE-EN 54-16, Alimentación de corriente continua 21–32 V CC., dimensiones 19"/2U. Totalmente instalado, conectado según proyecto e instrucciones del fabricante y probado.
+2 ud  Enrutador de 24 zonas PVA-4R24 de BOSCH o equivalente, 20 GPI, 24 GPO y 2 relés de control al sistema y se controla y supervisa a través del bus CAN mediante el controlador PVA-4CR12. Es posible conectar hasta 20 enrutadores externos a un controlador. Un enrutador puede gestionar una carga de los altavoces de hasta 4000 W. La carga máxima de una zona es de 500 W, bajo consumo de alimentación en el modo de espera, excelente calidad del sonido: más de 103 dB de relación señal a ruido, certificado EVAC según UNE-EN 54-16, alimentación de corriente continua 21–32 V CC., dimensiones 19"/2U. Totalmente instalado, conectado según proyecto e instrucciones del fabricante y probado.
+6 uds. Amplificador de audio profesional de 2x 500 W PVA-2P500 de BOSCH o equivalente, funciona desde la red eléctrica y desde una fuente de alimentación de CC. La tensión de salida está galvánicamente aislada, supervisión constante para detectar fallos de conexión a tierra, modo de ahorro de energía y ventiladores de temperatura controlada reducen el consumo de energía y los niveles de ruido. Las funciones de control y supervisión mediante el bus CAN. Salida flotante de 100 V o salida de potencia de 70 V,  etapa amplificadora de alto rendimiento en tecnología de clase D, protegido contra ralentí y cortocircuito de salidas, alimentación 120 a 240 V (50/60 Hz) o reserva de emergencia de 24 V CC.  Memoria FLASH no volátil para los datos de configuración, supervisión interna y de líneas de altavoces,  relés de audio integrados, certificado EVAC según UNE-EN 54-16,  dimensiones 19"/2U.  Totalmente instalado, conectado según proyecto e instrucciones del fabricante y probado.  
+2 uds. Estación de llamada básica hasta 492 zonas, micrófono de cuello flexible con protección antirruido y supervisión permanente, 20 teclas, pantalla LC iluminada y altavoz integrado. Las funciones de control y supervisión mediante el bus CAN. Puede modificarse para adaptarla a las necesidades del usuario conectando hasta cinco extensiones de estación de llamada PVA-20CSE, cada una de ellas con 20 botones de selección personalizables. Otras propiedades: 5 teclas de menú/función (preprogramadas): 1 indicador verde o 1 indicador amarillo por cada botón, 15 botones de selección (personalizables): dos indicadores (verde/rojo) por cada botón, etiqueta con cubierta transparente: la etiqueta puede cambiarse en cualquier momento, puede utilizarse como dispositivo independiente o de sobremesa/empotrado en un bastidor, supervisión interna con registro de  errores: conforme con todas las normas nacionales e internacionales relevantes, fácil configuración: uso del asistente de configuración o del software IRIS-Net, puerto CAN BUS 10, 20 o 62,5 kbit/s, 1 RJ-45, longitud máxima 1000 m certificado EVAC según UNE-EN 54-16.
+4 uds. Extensión de estación de llamada tipo PVA-20CSE de BOSCH o equivalente, para estación de llamada PVA-15CST. La extensión de estación  de llamada dispone  de 20 botones  de selección  personalizables. Es posible instalar  un máximo de cinco extensiones en una estación  de llamada.  Otras propiedades: 2 indicadores (verde  y rojo)  por cada botón,  etiqueta  con cubierta transparente: la etiqueta puede cambiarse  en cualquier momento ,  puede utilizarse como dispositivo independiente o de sobremesa/empotrado en un bastidor,   supervisión interna con registro de errores, certificado EVAC según UNE-EN 54-16.
+1 ud. Cargador baterías de 12 amperios/fuente de alimentación 24Vcc, salidas 6 x 40A, 3 x 5A, batería de reserva de 150A, salidas relés de fallo, completamente supervisado, con la certificación EN 54-4, protección contra bajas tensiones y sobretensión, 195 a 264 VCA, 50 a 60 Hz, dimensiones 19"/2U.
+4 ud. Batería Hermética de Plomo Acido 12Vcc / 40 Ah
+1 ud. Armario Rack 600x600, 42U de altura, puerta de cristal con cerradura y ruedas, completamente cableado, terminado en bornas para cada una de las zonas, etiquetado, programacion básica, protecciones eléctricas, incluida documentacion de equipos.
+Totalmente instalada, conectada, programada y probada, según especificaciones del HNSD y la DF.|
+~D|CENTRAL_MEG
+|PVA_4CR12\\1
+\PVA_4R24\\2
+\PVA_2P500\\6
+\PVA_15CST\\2
+\PVA_20CSE\\4
+\PLN_24CH12\\1
+\IPS_BAT12V_45AH\\4
+\RCK_42_6060\\1
+\M01B0160\\80
+\M01B0170\\80
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|COMPUERTADUX300|Ud|Compuerta de alivio de presión. Para AGENTES QUIMICOS. referencia :AEX/CVF300|2064||3|
+~T|COMPUERTADUX300|Compuertas de alivio de presión, Referencia AEX/CVFL300, FVA m2 100pA= 0.27/0.27.
+
+Compuertas de venteo válida para el venteo de picos de presión
+positivos producidos por la descarga de gases inertes, y picos negativos/positivos producidos
+por la descarga de agentes limpios, con solo quitar un tornillo.
+Compuertas de venteo de presión ponderadas en peso.
+VÁLIDAS PARA TODOS LOS AGENTES GASEOSOS DE EXTINCIÓN DE INCENDIOS
+• Ventilación bidireccional
+• Construcción soldada de acero
+• Fácil de instalar
+• Cumple con la guía de la FIA
+
+Las lamas de la compuerta comienzan a abrirse a más de 60 Pascal y están completamente abiertas a una presión de 80 Pascal. El diseño
+especial proporciona un área de ventilación libre del 90% para presiones positivas y negativas. La ventilación de presión negativa se utiliza
+cuando se ventilan agentes químicos limpios, tales como el FK-5-1-12 y el HFC227ea con solo quitar un tornillo de seguridad en la base
+de la compuerta de venteo.
+
+Características y beneficios.
+• 4 horas de resistencia al fuego
+• 90% de área de ventilación libre
+• Bridas de 100 mm para AEX/CVF700 y AEX/CVF1000
+• Construcción soldada sólida.
+• Diseño estéticamente agradable
+• Protección pico positivo y pico negativo.
+
+
+Totalmente montado, probado y funcionando.|
+~C|COMPUERTADUX3f000|Ud|Compuerta de alivio de presión. Para AGENTES QUIMICOS. referencia :AEX/CVF1000|4300||3|
+~C|D01B0030|m²|Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor|16.81||0|
+~T|D01B0030|Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso remate de hueco, limpieza y acopio de escombros a pie de obra.|
+~D|D01B0030
+|M01A0030\\0.5
+\QBC0010\\0.3
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D01D0040|m²|Demolición y arreglo falso techo placas.|20.85|230421|0|
+~T|D01D0040|Apertura de hueco de 60x60 cm en falso techo continuo de placas, por medios manuales, y arreglo del mismo con placa de yeso laminado, incluso p/p de empastado lijado y pintado, limpieza y acopio de escombros a pie de obra.|
+~D|D01D0040
+|mt12psp010aeb\\1
+\M01A0030\\0.25
+\E35KA0030\\0.2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D01F0010|ud|Arranque carpintería de cualquier tipo.|20.52||0|
+~T|D01F0010|Arranque carpintería de cualquier tipo en tabiques, con o sin recuperación, incluso cerco, hojas y tapajuntas, con superficie de hueco < 5,0 m², por medios manuales, incluso limpieza, apilado y acopio de material a pie de obra.|
+~D|D01F0010
+|M01A0030\\0.5
+\M01A0020\\0.2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D07AA0020|m²|Fábrica bl.hueco sencillo 20x25x50 cm|45.19|280410|0|
+~T|D07AA0020|Fábrica de bloques huecos de hormigón vibrado de 20 cm de espesor (20x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso, aplomado, nivelado, replanteo humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo con armaduras de acero B 400 S en esquinas y cruces.|
+~D|D07AA0020
+|M01A0010\\0.4
+\M01A0030\\0.4
+\E10AB0020\\8.4
+\A02A0120\\0.02
+\E10CB0010\\0.5
+\A04A0010\\0.15
+\E31CD0030\\0.01
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D07I0010|m|Dintel horm armado 20x25 HA-25/P/16/I 4D12|89.01|110112|0|
+~T|D07I0010|Dintel de hormigón armado de 20x25 cm, con hormigón HA-25/P/16/I, armado con 4 D 12, estribos D 6 c/ 20 cm, incluso separadores, encofrado y desencofrado, vertido, vibrado y curado.|
+~D|D07I0010
+|M01A0010\\0.77
+\M01A0030\\0.59
+\A03A0080\\0.05
+\A04A0010\\4.5
+\A05AG0040\\0.7
+\QBA0010\\0.07
+\E13DA0030\\4
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D07L0010|m²|Enfosc maestread fratasado vert inter.acabd mort 1:5|38.6||0|
+~T|D07L0010|Enfoscado maestreado fratasado en paramentos verticales interiores con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en juntas de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte.|
+~D|D07L0010
+|M01A0010\\0.57
+\M01A0030\\0.57
+\A02A0030\\0.015
+\A02D0030\\0.005
+\E37KB0030\\0.2
+\djfusk\\0.001
+\E01E0010\\0.005
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D07X1040|ud|Apertura de hueco|16.81||0|
+~T|D07X1040|Apertura de hueco en pared de espesor <25 cm para paso de instalaciones, incluso remate del mismo, limpieza y acopio de escombros a pie de obra.|
+~D|D07X1040
+|M01A0030\\0.5
+\QBC0010\\0.3
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0001opi|ud|Detector Óptico Algorítmico de perfil bajo|156.27||0|
+~T|D15DA0001opi|Suministro y montaje de Detector de humos de perfil bajo AE/SA-OPI fabricado por AGUILERA ELECTRONICA según Norma UNE EN 54-7:2001 o equivalente, con certificado de conformidad CE y marca de calidad AENOR, montado sobre zócalo AE/SA-ZB2 en techo o equivalente, incluso parte proporcional módulo aislador AE/SA-AB o equivalente, caja de derivacion, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluso pp de cableado y tubo correspondiente, con certificado CPR. Totalmente montado, probado y funcionando.|
+~D|D15DA0001opi
+|T15DA0001Oopi\\1
+\T15DA0042\\0.03
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\M01B0080\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0001opiV|ud|Detector Óptico Algorítmico de perfil bajo instalación vista|159.62||0|
+~T|D15DA0001opiV|Suministro y montaje de Detector de humos de perfil bajo AE/SA-OPI fabricado por AGUILERA ELECTRONICA según Norma UNE EN 54-7:2001 o equivalente, con certificado de conformidad CE y marca de calidad AENOR, montado sobre zócalo AE/SA-ZB2 en techo o equivalente, incluso parte proporcional módulo aislador AE/SA-AB o equivalente, caja de derivacion, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluso pp de cableado y tubo correspondiente, con certificado CPR. Totalmente montado, probado y funcionando.|
+~D|D15DA0001opiV
+|T15DA0001Oopi\\1
+\T15DA0042\\0.03
+\T15DA0040\\11.8
+\E22CAE0330\\10
+\M01B0080\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA000CD|ud|Cable detector EPC 68ºC|51.57||0|
+~T|D15DA000CD|Suministro y montaje de detector de calor lineal,  cable térmico que consta de dos conductores acerados
+trenzados cubiertos por una capa de polímero sensible al calor. Al alcanzar la termpera
+tura, se provoca el contacto entre los dos conductores, generando la señal de alarma.
+Disponible en varias temperaturas de disparo.
+Cómo características principales destacamos:
+Su resistividad de 0.65 /m que nos permite identificar la distancia a la fuente de calor.
+Incluso con fiador externo de acero para facilidad de instalación.
+Diámetro 4mm.
+Área de cobertura extendida hasta 15,2 metros.
+Homologaciones UL y FM.
+Cobertura exterior de vinilo. Idóneo para aplicaciones generales. resistente a polvo,
+humedad, suciedad y agresivos químicos comunes.Totalmente montado, probado y funcionando.|
+~D|D15DA000CD
+|CAB_DET\\1
+\T15DA0042\\0.03
+\M01B0080\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA004conv|ud|Panel de Control de Extinción convencional, serie C5|1688.64||0|
+~T|D15DA004conv|Suministro y montaje de Panel AE/PX2C5 o equivalente, de control de Extinción Automática Convencional-Serie C5.Desarrollado y fabricado por AGUILERA ELECTRÓNICA según Norma UNE EN 12094-1. 
+Características:
+- Dos zonas de detección supervisada.
+- Zona de detección supervisada para pulsador de disparo de extinción.
+- Modo de funcionamiento programable: Doble detección, Cruzada y Mixta
+- Entrada supervisada para pulsador de paro de extinción.
+- Salida vigilada de evacuación y salida para cartel de disparo.
+- Llave de seleción de modo: Automático, Manual o Desarmado.
+- Display con indicación del tiempo restante para la descarga.
+- Tiempo de salida antes de la extinción programable entre 0 y 60 segundos.
+- Pulsadores de bloqueo y disparo ubicados en su panel frontal.
+- Dos entradas vigiladas independientes para supervisión de presostato o control de pesaje y control de flujo.
+- Dimensiones: 320 X 272 X 125 mm.,con capacidad para alojar 2 baterías de 12V/7Ah.
+- Fuente de alimentación de 24 V., 2 A., con cargador de baterías que garantizan la autonomía de sus funciones.
+- Tarjeta microprocesada que mantiene informada a la central algorítmica de su estado permanente.	
+Incluye:
+- 2 baterías de 12 V./7 Ah, referencia B/12-6
+- 1 Pulsador de bloqueo, referencia AE/V-PB2.
+- 1 Pulsador de disparo, referencia  AE/V-PD2.
+- 1 Cartel de extinción disparada, referencia AE/V-CE.
+- 1 Sirena con foco,referencia AE/V-ASF23.
+Conexionado de todos los elementos que componen la instalación de extinción, montados, probados y funcionando, incluso cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm libre de halogenos, correctamente entubado. Totalmente montado, probado y funcionando.|
+~D|D15DA004conv
+|T15DA00conv\\1
+\7amperios\\2
+\T15DC0012\\1
+\T15DC0013\\1
+\T15DC0037\\1
+\T15DC0031\\1
+\T15DA0040\\40
+\M01B0070\\2
+\M01B0080\\2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0050A|ud|Retenedor para puertas cortafuego de 1 hoja|252.95||0|
+~T|D15DA0050A|Suministro y montaje de Retenedor AE/V-R2440 para para accionamiento de puertas cortafuego de 1 hoja de Aguilera o equivalente, conectado al sistema algorítmico  mediante módulo de 2 salidas para maniobras AE/SA-2S, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo hasta la fuente de alimentación o la central, correctamente entubado,incluso parte proporcional de módulo aislador AE/SA-AB y caja de derivacion. Totalmente montado, probado y funcionando.|
+~D|D15DA0050A
+|T15DC0022\\1
+\AGU3010301P\\1
+\T15DA0041\\0.1
+\T15DA0040\\11.8
+\M01B0080\\1
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0051A|ud|Retenedores (2) para puertas cortafuego de 2 hojas|364.09||0|
+~T|D15DA0051A|Suministro y montaje de Conjunto (par) de retenedores, AE/V-R2440 y AE/V-R2440S con  selector de Aguilera o equivalente, para accionamiento de puertas cortafuego de doble hoja, conectado a sistema algorítmico  mediante módulo de 2 salidas para maniobras AE/SA-2S, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo hasta la fuente de alimentación o la central,, correctamente entubado,y parte proporcional de módulo aislador AE/SA-AB y caja de derivacion. Totalmente montado, probado y funcionando.|
+~D|D15DA0051A
+|T15DC0021\\1
+\T15DC0022\\1
+\AGU3010301P\\1
+\T15DA0040\\11.8
+\T15DA0041\\0.1
+\M01B0080\\1
+\M01B0070\\1
+\E22CAD0430\\5
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0061a|ud|Pulsador de alarma con aislador incorporado|150.35||0|
+~T|D15DA0061a|Suministro y montaje de Pulsador de Alarma Algorítmico Direccionable AE/SA-PTA o equivalente, con aislador incorporado. Desarrollado y fabricado por AGUILERA ELECTRÓNICA según Norma EN 54-11:2001 . Equipados con módulo direccionable provisto de Microrruptor, led de alarma y autochequeo, sistema de comprobación con llave de rearme, lámina calibrada para que se enclave y no rompa y microprocesador que controle su funcionamiento e informe a la central de Alarma. Cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR.  
+Totalmente montado, probado y funcionando.|
+~D|D15DA0061a
+|AE_V_PSBB\\1
+\T15DA0030a\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0061aV|ud|Pulsador de alarma con aislador incorporado en instalación vista|153.71||0|
+~T|D15DA0061aV|Suministro y montaje de Pulsador de Alarma Algorítmico Direccionable AE/SA-PTA o equivalente, con aislador incorporado. Desarrollado y fabricado por AGUILERA ELECTRÓNICA según Norma EN 54-11:2001 . Equipados con módulo direccionable provisto de Microrruptor, led de alarma y autochequeo, sistema de comprobación con llave de rearme, lámina calibrada para que se enclave y no rompa y microprocesador que controle su funcionamiento e informe a la central de Alarma. Cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR. 
+Totalmente montado, probado y funcionando.|
+~D|D15DA0061aV
+|AE_V_PSBB\\1
+\T15DA0030a\\1
+\T15DA0040\\11.8
+\E22CAE0330\\10
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0072asf23|ud|Sirena algorítmica optico-acustica bitonal de alarma de interior|297.7||0|
+~T|D15DA0072asf23|Suministro y montaje de Sirena óptico-acustica bitonal AE/SA-ASF23 de Aguilera o equivalente, con aislador incorporado, certificada segun EN 54-23 y EN 54-3, conectada al bucle algorítmico de detección, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos,incluido el entubado correspondiente, con certificado CPR . 
+Totalmente montado, probado y funcionando.|
+~D|D15DA0072asf23
+|T15DC0033asf23\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0072asf23V|ud|Sirena algorítmica optico-acustica bitonal de alarma de interior en instalación vista .|301.06||0|
+~T|D15DA0072asf23V|Suministro y montaje de Sirena óptico-acustica bitonal AE/SA-ASF23 de Aguilera o equivalente, con aislador incorporado, certificada segun EN 54-23 y EN 54-3, conectada al bucle algorítmico de detección, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos,incluido el entubado correspondiente, con certificado CPR . 
+Totalmente montado, probado y funcionando.|
+~D|D15DA0072asf23V
+|T15DC0033asf23\\1
+\T15DA0040\\11.8
+\E22CAE0330\\10
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA0072asf23wp|ud|Sirena algorítmica optico-acustica bitonal de alarma de exterior|326.93||0|
+~T|D15DA0072asf23wp|Suministro y montaje de Sirena óptico-acustica bitonal AE/SA-ASF23WP de Aguilera o equivalente, con aislador incorporado, certificada segun EN 54-23 y EN 54-3,con una IP66 (para exteriores), conectada al bucle algorítmico de detección, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos,incluido el entubado correspondiente, con certificado CPR . 
+Totalmente montado, probado y funcionando.|
+~D|D15DA0072asf23wp
+|T15DC0033asf23wp\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DA008|ud|Central Algorítmica de 8 lazos (1000 equipos)|4521.58||0|
+~T|D15DA008|Suministro y montaje de Central algorítmica AE/SA-C8 con 8 lazos o equivalente, con capacidad para controlar hasta 1000 equipos, fabricada por  AGUILERA ELECTRÓNICA según normativas EN 54-2:1998 y EN 54-4:1998 o equivalente, para controlar instalaciones de protección contra incendios con plena autonomía y actuar como subcentral si se la conecta al Puesto de Control. Con:
+- 8 líneas analógicas bidireccionales de 125 elementos cada una a las que se conectan los equipos que configuran la instalación: Detectores, Pulsadores, Máster, Módulos de Control, Módulos de Maniobras, Paneles de Extinción, Fuentes de Alimentación Auxiliares, Campanas, Retenedores, etc.
+- Personalizar cada punto de la instalación, programar las maniobras, programar los niveles de alarma y mantenimiento de los detectores analógicos y archivar hasta 250 eventos que pueden presentarle en display, impresora o nivel superior.
+Provista con:
+- Impresora AE/V-LPTTSA
+- Fuente de Alimentación conmutada de 4 A., con cargador de baterías.
+- 2 baterías AE/B15 de 12 V /17 A.
+- Display gráfico de 240x64 pixels
+- Memoria de eventos no volátil, con capacidad para más de 1000 registros
+- Gestión total de listados de eventos
+- Reloj en tiempo real
+- Salidas incorporadas de evacuación, alarma, prealarma y avería
+- Modo DIA/NOCHE configurable automáticamente mediante calendario programable.
+- Modos de test y pruebas incorporados para cada zona
+- Capacidad multilenguaje
+- Control de acceso restringido mediante llave o clave programable
+- Puerto de impresora serie incorporado
+- Puertos RS-232 y RS-485 independientes
+La central va alojada en una cabina metálica de 500 x 145 x 390 mm. 
+Conexionada a todos los elementos analógicos que componen la instalación mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, programada de acuerdo a los parámetros fijados para el correcto funcionamiento de la instalación, conectada a fuentes de alimentación y baterías de capacidad adecuada según norma UNE23007-14. Totalmente montada, probada y puesta en marcha de la instalación.|
+~D|D15DA008
+|T15DA00528\\1
+\T15DA0054\\4
+\T15DC0065M\\2
+\AGUDET34\\1
+\T15DA0059\\1
+\M01B0070\\2
+\M01B0080\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DC0062|ud|Fuente de alimentación 5 A|1621.97||0|
+~T|D15DC0062|Suministro y montaje de Fuente de alimentación de 5 A para sistema algorítmico AE/SA-FA 5A estabilizada cortocircuitable con cargador de baterías de Aguilera o equivalente.Provísta con fusible de protección, piloto indicador de presencia de red, piloto indicador de baterías, amperímetro indicador de consumo y voltímetro indicador de tensión de salida. Incluso parte proporcional de cableado hasta la Central de Detección y Alarma mediante  manguera 2 x 1.5 mm resistente al fuego 30 minutos libre de halogenos y cableado electrico de 2x1,5 mm HZ07Z1-K hasta el Subcuadro detección, correctamente entubado, con certificado CPR. Totalmente montado, probado y funcionando.|
+~D|D15DC0062
+|T15DC0062\\1
+\T15DC0065M\\2
+\M01B0070\\2
+\T15DA0040\\11.8
+\E22IA0020\\300
+\E22CAD0430\\160
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15DC5001|ud|Detector de Humos Óptico convencional|137.49||0|
+~T|D15DC5001|Suministro y montaje de Detector Óptico de Humos DOE-120 fabricado por AGUILERA ELECTRONICA o equivalente, según Norma EN 54-7:2000, dispone de certificado de conformidad CE y marca de calidad LPCB, montado sobre zócalo, incluso suplemento para zócalo (referencia ZCE-120), cableado hasta la Central de Detección y Alarma mediante cable de 2x1,5mm2 de Cu, libre de halógenos RF, correctamente entubado. Totalmente montado, probado y funcionando.|
+~D|D15DC5001
+|T15DC0001C5\\1
+\M01B0070\\1
+\T15DA0040\\11.8
+\E22CAE0330\\10
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15EG0DR382|ud|Difusor trompeta para CO2 de 1/2" Calibrado|133.07||0|
+~T|D15EG0DR382|Suministro y montaje de Difusor radial AEX/DTCO12C o equivalente, para extinción automática mediante agente extintor CO2, calibrado, de diámetro 1/2 ", conectado al sistema fijo de extinción automática mediante tubería de acero tipo DIN 2440, ASTM o similar, según isométrica facilitada por el fabricante AGUILERA EXTINCION o equivalente, incluso con p.p. de tubería ASTM A106 GRADO B SCH40 de 1/2" y de accesorios de tipo forjados de alta presión para uniones y derivaciones.|
+~D|D15EG0DR382
+|T15EG0DR22\\1
+\TUB_D_1_2P\\3
+\O01C00003\\0.25
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15EG2DR61IG55|ud|Difusor radial de 1 "|265.26||0|
+~T|D15EG2DR61IG55|Suministro y montaje de Difusor radial AEX/IGD1C  para extinción automática calibrado, de diámetro 1", conectado al sistema fijo de extinción automática mediante tubería Sch, ASTM o similar según isométrica facilitada por el fabricante AGUILERA EXTINCION o equivalente, incluso con  p.p. de tubería ASTM A106 GRADO B SCH40 de los diametros indicados en planos y de accesorios de tipo forjados de alta presión para uniones y derivaciones.|
+~D|D15EG2DR61IG55
+|T15EG2DR1IG55IG55\\1
+\TUB_D_1P\\2.5
+\O01C00003\\1.5
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15FLXWC|ud|Flash para montaje en pared. Certificada EN 54-23.Referencia AE/V-AFLXW|185.3||0|
+~T|D15FLXWC|Suministro y montaje de Flash para montaje en pared. Tipo W-2.4-7.5 de Aguilera. CERTIFICADO EN 54-23. Referencia AE/V-AFLXW o equivalente, con base baja AE/V-ASBB, longitud de cobertura 7.5 m.
+Tecnología led que garantiza una intensidad luminosa de 0.4 lux/m2 en todo el área.
+Frecuencia de Flash seleccionable entre 1 Hz y 0.5 Hz.
+Consumo máximo 25 mA. Protección IP65 con base alta.|
+~D|D15FLXWC
+|T1FLXWC\\1
+\M01B0080\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15PX2DQ61IG51|ml|Tubería ASTM A106 GRADO B SCH40 D1"|51.55||0|
+~T|D15PX2DQ61IG51|Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D1" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio.|
+~D|D15PX2DQ61IG51
+|O01C00003\\0.15
+\TUB_D_1P_01\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15RX2DM61IG51|ml|Tubería ASTM A106 GRADO B SCH40 D2"|69.87||0|
+~T|D15RX2DM61IG51|Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D2" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio.|
+~D|D15RX2DM61IG51
+|TUB_D_2P_01\\1
+\O01C00003\\0.2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D15XG2DZ61IG51|ml|Tubería ASTM A106 GRADO B SCH40 D3"|93.72||0|
+~T|D15XG2DZ61IG51|Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D3" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio.|
+~D|D15XG2DZ61IG51
+|TUB_D_3P\\1
+\O01C00003\\0.2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D18I0020|m|Línea distribución eléctrica int. 2,5 mm², circuito fuerza|20.61||0|
+~T|D18I0020|Línea de distribución eléctrica, en circuito de fuerza en instalación interior, formada por conductores de cobre (fase + neutro + tierra) H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 2,5 mm² de sección y tubo flexible corrugado  (s/norma UNE-EN 61386-22) D 20 mm, incluso p.p. de cajas de registro, apertura y sellado de rozas y ayudas de albañilería. Instalada, s/RBT-02.|
+~D|D18I0020
+|M01B0070\\0.15
+\M01B0080\\0.15
+\E22CAD0410\\1
+\E22IA0030\\3
+\A07B0010\\1
+\E22FD0500\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D18JEC0010|ud|Toma de corriente schuko c/seg 10-16 A Simon 270 blanco|86.86|240125|0|
+~T|D18JEC0010|Toma de corriente empotrada schuko de 10-16 A toma de tierra lateral y dispositivo de seguridad, instalada con cable de cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 2,5 mm² de sección nominal, empotrado y aislado bajo tubo flexible corrugado (s/norma UNE-EN 61386-22) D 20 mm, incluso caja, mecanismo y marco, blanco, Simon 270 o equivalente, caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas, s/RBT-02.|
+~D|D18JEC0010
+|M01B0070\\0.4
+\M01B0080\\0.4
+\E22FE0010\\1
+\E22JCBB0100\\1
+\E22JCBA0100\\1
+\E22JCBB0010\\1
+\E22CAD0410\\5
+\A07B0010\\5
+\E22IA0030\\15
+\E22FD0025\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D1difusd1g|ud|Difusor para campanas. Referencia AEX/SFKD1G.|86.81||0|
+~T|D1difusd1g|Difusor de un caudal con cobertura alta,  de acero inoxidable , de 3/8 " hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD1G o equivalente.
+
+Totalmente montado, probado y funcionando.|
+~D|D1difusd1g
+|T1difusord1g\\1
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D1difusoRd2d|ud|Difusor para campanas. Referencia AEX/SFKD2G.|86.81||0|
+~T|D1difusoRd2d|Difusor de dos caudales de cobertura ,  de acero inoxidable , de 3/8 " hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD2G o equivalente.
+
+Totalmente montado, probado y funcionando.|
+~D|D1difusoRd2d
+|T1difusord2d\\1
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D1difusord1d|ud|Difusor para campanas,Referencia AEX/SFKD1D.|86.81||0|
+~T|D1difusord1d|Difusor de un caudal direccional,  de acero inoxidable , de 3/8 " hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD1D o equivalente.
+
+Totalmente montado, probado y funcionando.|
+~D|D1difusord1d
+|T1difusod1d\\1
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D1difusord2d|ud|Difusor para campanas.Referencia AEX/SFKD2D.|86.81||0|
+~T|D1difusord2d|Difusor de dos caudales con cobertura alta ,  de acero inoxidable , de 3/8 " hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD2D o equivalente.
+
+Totalmente montado, probado y funcionando.|
+~D|D1difusord2d
+|T1difusorcocina\\1
+\M01B0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D21ALQAND_m|ud|PRO SAFE 75x190 - 4,20|1500||3|
+~T|D21ALQAND_m|Alquiler diario de m³ de andamio de volumen, de 10 m de altura máxima de trabajo, constituido por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, fabricado cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001, según UNE-EN 12810 y UNE-EN 12811; incluso p/p de escalera interior con trampilla y barandilla con dos barras y rodapié.|
+~C|D21SUMAND|ud|Suministro de andamio PRO SAFE 75x190 - 4,20|2013.95|250526|0|
+~T|D21SUMAND|Suministro de andamio PRO SAFE 75x190 Referencia 90053 de 4,20 m de altura de trabajo de IBER ANDAMIOS o equivalente, se suministrará al comienzo de la obra para su utilización en la misma, tras la finalización de los trabajos se entregarán al hospital para su reutilización.|
+~D|D21SUMAND
+|D21ALQAND_m\\1
+\M01A0030\\0.1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27BAA0020|ud|Extintor portátil de polvo polivalente, 6 kg, fuegos ABC|54.03|251114|0|
+~T|D27BAA0020|Extintor portátil de polvo químico polivalente contra fuegos A B C, de 6 kg de agente extintor, con soporte, válvula de disparo, difusor y manómetro, incluídas fijaciones a la pared, totalmente instalado. Según C.T.E. DB SI.|
+~D|D27BAA0020
+|M01A0030\\0.2
+\E26BAA0020\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27BAC0010|ud|Extintor portátil de CO2, 2 kg, fuegos BC|67.21|251114|0|
+~T|D27BAC0010|Extintor portátil de CO2, contra fuegos BC (incluso en presencia de tensión eléctrica), de 2 kg de agente extintor, con soporte, válvula y boquilla con difusor, incluídas fijaciones, colocado. Según C.T.E. DB SI.|
+~D|D27BAC0010
+|M01A0030\\0.2
+\E26BAC0010\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27BAC0020|ud|Extintor portátil de CO2, 5 kg, fuegos BC|113.41|251114|0|
+~T|D27BAC0020|Extintor portátil de CO2, contra fuegos BC (incluso en presencia de tensión eléctrica), de 5 kg de agente extintor, con soporte, válvula y boquilla con difusor, incluídas fijaciones, colocado. Según C.T.E. DB SI.|
+~D|D27BAC0020
+|M01A0030\\0.2
+\E26BAC0020\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27CAA0030|ud|Detector Termovelocimétrico Algorítimico|159.22||0|
+~T|D27CAA0030|Detector termovelocimétrico AE/SA-T fabricado por AGUILERA ELECTRONICA según Norma UNE EN 54-5:2001 o equivalente, dispone de certificado de conformidad CE y marca de calidad AENOR, montado sobre zócalo AE/SA-ZB2 en techo o equivalente, incluso parte proporcional módulo aislador AE/SA-AB o equivalente, caja de derivacion, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR.
+Totalmente montado, probado y funcionando.|
+~D|D27CAA0030
+|E26CAA0030\\1
+\T15DA0042\\0.03
+\T15DA0040\\11.8
+\M01B0080\\1
+\E22CAD0430\\10
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27DA0010|ud|Placa de señalización de evacuación y medios móviles de extinción|18.18||0|
+~T|D27DA0010|Placa de señalización de evacuación y medios móviles de extinción en aluminio luminiscente TAM 297x210 mm, colocada. Según C.T.E. DB SI.|
+~D|D27DA0010
+|E26DA0010\\1
+\M01A0010\\0.15
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27EH0010|ud|Sellado de paso con 3 almohadillas cortafuegos 120x200x30 mm, EI|52.21|260319|0|
+~T|D27EH0010|Sellado de paso con 3 almohadillas cortafuegos AF BAGS de AF SYSTEMS o equivalente, de 120x200x30 mm cada una, constituidas por una carcasa de fibra de vidrio incombustible de 200 g/m², tratada con una resina de poliuretano y que contiene material granular intumescente, minerales termoaislantes adicionales y productos para la liberación gradual del agua, con clasificación de resistencia al fuego según EN 1366-3: clase EI 180: para forjados de hormigón, clase EI 120: para paredes de hormigón celular o de PYL, atravesados por cables eléctricos sobre bandejas, colocadas con el lado certificado de 120 mm paralelo al espesor de la pared o forjado, instaladas. Según C.T.E. DB SI.|
+~D|D27EH0010
+|M01A0030\\0.15
+\E26EBA0030\\3
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27FCA0060|ud|Pta. met. cortaf 1 H, EI2 90 C5, med. nominal 1000x2050 mm, panel Formica, Andreu Sigma|1301.39||0|
+~T|D27FCA0060|Puerta metálica cortafuegos EI2 90 C5, de una hoja abatible, mod. Sigma de Andreu o equivalente, de medida nominal 1000x2050 mm y 66 mm de espesor, con certificado de homologación, formada por hoja constituida por dos chapas de acero galvanizado de e=0,8 mm ensambladas entre sí sin soldadura, revestidas con dos paneles laminados estratificados de alta presión Formica de 0,7 mm de espesor, adheridos a las chapas metálicas con adhesivos especiales y mediante perfilería perimetral de acero galvanizado, lacado en color RAL a elegir por la dirección facultativa, según carta de colores y acabados del fabricante, y núcleo interior de material ignífugo, formado por doble capa de lana de roca de alta densidad y placa de cartón yeso, tornillería métrica, 3 bisagras con marcado CE de doble pala y regulación en altura, con marco tipo CS5 de acero galvanizado de 1,5 mm de espesor con junta intumescente y burlete de goma incorporado, con garras de acero para fijación a obra o tornillería para fijar a premarco, cerradura embutida con cierre a un punto, escudos metálicos y manivelas resistentes al fuego mod. Tesa Sena, en acero inoxidable, incluso ajuste y colocación, según C.T.E. DB SI. (No se incluye el cierrapuertas).|
+~D|D27FCA0060
+|M01A0010\\1.5
+\M01A0030\\1.5
+\E26FCA0220\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27FCB0010|ud|Pta. met. cortaf 2 H, EI2 90 C5, med. nominal 1600x2050 mm, gavanizada, Andreu Turia|1283.75||0|
+~T|D27FCB0010|Puerta metálica cortafuegos EI2 90 C5, de dos hojas abatibles, galvanizada, mod. Turia de Andreu o equivalente, de medida nominal 1600x2050 mm y 63 mm de espesor, con certificado de homologación, formada por hojas constituidas por dos chapas de acero galvanizado de e=0,8 mm ensambladas entre sí sin soldadura y núcleo interior de material ignífugo, formado por doble capa de lana de roca de alta densidad y placa de cartón yeso, tornillería métrica, 3 bisagras con marcado CE por hoja, de doble pala y regulación en altura, con marco tipo CS5 de acero galvanizado de 1,5 mm de espesor, con junta intumescente incorporada, con garras de acero para fijación a obra o tornillería para fijar a premarco, cerradura embutida con cierre a un punto, escudos metálicos y manivelas resistentes al fuego de nylon negro, con mecanismo de cierre automático de cremona interior en hoja inactiva, incluso ajuste y colocación, según C.T.E. DB SI. (No se incluyen: el selector de cierre y los cierrapuertas, uno por hoja).|
+~D|D27FCB0010
+|M01A0010\\2
+\M01A0030\\2
+\E26FCB0050\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27FCB0070|ud|Pta. met. cortaf 2 H, EI2 90 C5, med. nominal 1800x2050 mm, prelac. bl/gris, Andreu Turia|1460.13||0|
+~T|D27FCB0070|Puerta metálica cortafuegos EI2 90 C5, de dos hojas abatibles, mod. Turia de Andreu o equivalente, de medida nominal 1800x2050 mm y 63 mm de espesor, con certificado de homologación, formada por hojas constituidas por dos chapas de acero galvanizado de e=0,8 mm ensambladas entre sí sin soldadura, con acabado prelacado color blanco o gris, y núcleo interior de material ignífugo, formado por doble capa de lana de roca de alta densidad y placa de cartón yeso, tornillería métrica, 3 bisagras con marcado CE por hoja, de doble pala y regulación en altura, con marco tipo CS5 de acero galvanizado de 1,5 mm de espesor, con junta intumescente incorporada, con garras de acero para fijación a obra o tornillería para fijar a premarco, cerradura embutida con cierre a un punto, escudos metálicos y manivelas resistentes al fuego de nylon negro, con mecanismo de cierre automático de cremona interior en hoja inactiva, incluso ajuste y colocación, según C.T.E. DB SI. (No se incluyen: el selector de cierre y los cierrapuertas, uno por hoja).|
+~D|D27FCB0070
+|M01A0010\\2
+\M01A0030\\2
+\E26FCB0260\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D27FEA0120|ud|Cierrapuertas c/brazo, fuerza 2-3-4-5, ancho máx. 1250 mm, apertura ext, ABLOY DC140, ANDREU|173.42|100223|0|
+~T|D27FEA0120|Cierrapuertas sin retención con brazo, ABLOY DC140 de ANDREU o equivalente, fuerza 2-3-4-5 (fuerza 3 o superior para puertas cortafuegos), para ancho máximo de puerta 1250 mm, uso frecuente, con instalación invertida estándar y/o fijo con marco intermedio, para puertas con apertura exterior, completo e instalado.|
+~D|D27FEA0120
+|E26FE0120\\1
+\M01B0010\\0.2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D28AAA0030|m²|Pintura plástica ecológica mate, int., Ecoplast, PALCANARIAS|12.08||0|
+~T|D28AAA0030|Pintura plástica ecológica para interior/exterior, acabado mate, sin olor residual, Ecoplast de PALCANARIAS o equivalente, con certificado Aenor  medio ambiente por su bajo contenido en compuestos orgánicos volátiles y otros requisitos exigidos, i/imprimación, lijado y empaste, acabado a 2 manos, color blanco.|
+~D|D28AAA0030
+|M01B0090\\0.15
+\M01B0100\\0.15
+\E35KA0030\\0.2
+\E35LAA0070\\0.09
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32BB0010|m|Valla cerram obras malla electrosoldada de acero galv h=2 m|29.04||0|
+~T|D32BB0010|Valla para cerramiento de obras y cerramientos provisionales, de h=2 m, realizado con paneles de malla electrosoldada de acero galvanizado de 3,5x2 m y postes de tubo de ø=40 mm unidos a la malla mediante soldadura, y bases de hormigón armado, i/accesorios de fijación, totalmente montada.|
+~D|D32BB0010
+|M01A0010\\0.15
+\M01A0030\\0.15
+\E38BB0040\\0.29
+\E38BB0050\\0.29
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32BB0040|ud|Valla metálica modular, tipo Ayuntamiento, de 2,50x1,10 m|8.88||0|
+~T|D32BB0040|Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada.|
+~D|D32BB0040
+|M01A0030\\0.1
+\E38BB0010\\0.1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DA0010|ud|Alquiler mensual de Caseta prefabricada para oficina de obra|393.89||0|
+~T|D32DA0010|Alquiler mensual de Caseta prefabricada para oficina de obra, de 6,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de paneles sandwich de 35 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, 1 ud de puerta de aluminio de apertura exterior con cerradura, incluso instalación eléctrica interior con dos tomas de corriente, dos pantallas con dos tubos fluorescentes y cuadro de corte.|
+~D|D32DA0010
+|E38DA0010\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DA0020|ud|Alquiler mensual de Caseta prefabricada para vestuario, comedor o almacén de obra|374.33||0|
+~T|D32DA0020|Alquiler mensual de Caseta prefabricada para vestuario, comedor o almacén de obra, de 6,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de chapa greca de 23 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, y 1 ud de puerta de perfilería soldada de apertura exterior con cerradura.|
+~D|D32DA0020
+|E38DA0020\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DA0025|ud|Alquiler mensual de Caseta prefabricada para sanitarios de obra|357.8|270416|0|
+~T|D32DA0025|Alquiler mensual de Caseta prefabricada sanitaria de 4,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de paneles sandwich de 35 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 1 ud de ventana de hojas correderas de aluminio con rejas y cristales armados, 1 ud de puerta de aluminio de apertura exterior con cerradura, incluso plato de ducha, inodoro, calentador eléctrico y lavabo, instalación eléctrica interior con dos tomas de corriente, dos pantallas con dos tubos fluorescentes y cuadro de corte.|
+~D|D32DA0025
+|E38DA0025\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DA0030|ud|Transporte a obra, descarga o recogida de caseta provisional obra.|194.59||0|
+~T|D32DA0030|Transporte a obra, descarga y posterior recogida de caseta provisional de obra.|
+~D|D32DA0030
+|E38DA0030\\1
+\M01A0030\\2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DB0BN1|ud|Alfombrilla antibacteriana|385.97||0|
+~T|D32DB0BN1|Suministro y montaje de alfombrilla antibacteriana descontaminada de 90x115 cm instalada.
+Incluye Replanteo en el paramento, colocación y fijación mediante tornillos.|
+~D|D32DB0BN1
+|D32DB0BN1_m\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DB0BN1_m|ud|Alfombrilla antibacteriana|287.89||3|
+~C|D32DB0BN2|ud|Protección de mobiliario y equipos|230.02||0|
+~T|D32DB0BN2|Suministro y montaje de protección del polvo y los escombros del mobiliario y equipos médicos, así como conductos y rejillas de ventilación con velo de polietileno de 0,25 mm, totalmente instalado.|
+~D|D32DB0BN2
+|M01A0030\\1
+\D32DB0BN2_m\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DB0BN2_m|ud|Material para protección de equipos|150||3|
+~C|D32DB0BN3|ud|Ventilador Extractor Industrial VEVOR 592W-10 m-5175 CFM|720.32|130616|0|
+~T|D32DB0BN3|Suministro de Ventilador Extractor Industrial de 592 W de potencia, con 10 m de manguera de extracción de aire de 406,4 mm, Q= 8792 m3/h, con 2 Engranajes para Extracción de Polvo y Humo, una clasificación de impermeabilidad IP44 y protección contra sobrecalentamiento, especificación 592W-10 m-5175 CFM de VEVOR o equivalente, para su utilización durante las obras en las zonas criticas del hospital conectando la manguera al exterior del edificio, incluso filtros y p.p. de colocación y puesta en funcionamiento, tras la finalización de las obras este será entregado al hóspital para su inventariado y reutilización. Incluso conexión y desconexion del mismo 160 veces.|
+~D|D32DB0BN3
+|M01A0030\\11
+\D32DB0BN3m\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DB0BN3m|ud|Ventilador Extractor Industrial 592 W Q=8792 m3/h de VEVOR|300|130616|3|
+~T|D32DB0BN3m|Equipo medida Activa-Reactiva, medida indirecta, completo e instalado.|
+~C|D32DB0BN4|ud|Cuadro eléctrico provisional de obra|526.12||0|
+~T|D32DB0BN4|Cuadro eléctrico provisional de obra para una potencia máxima de 15 Kw, compuesto por armario de distribución con dispositivo de corte de emergencia tipo seta, 4 tomas de corriente de 2P 16 A y una toma de corriente 4P 32 A, así como los interruptores automáticos magnetotérmicos y diferenciales necesarios,  amortizable en 10 usos, conectado e instalado según RBT-02.|
+~D|D32DB0BN4
+|M01B0070\\3
+\M01B0080\\3
+\E22FC0470\\1
+\E22HD0100\\1
+\E22HC0040\\1
+\E22HB0010\\1
+\E22HC0020\\2
+\E22HD0020\\4
+\E22JACA0050\\4
+\mt35cti105r\\1
+\PULSTZTA\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DB0BN5|ud|Saco de escombro de 4 asas 90x90x100 cm 1000 Kg|15.38|130616|0|
+~T|D32DB0BN5|Suministro de sacos de escombros para residuos de demolición y ensacado de los mismos hasta una cantidad de 1.000 kg, de rafia y con 4 asas, incluso traslado a deposito de escombros.|
+~D|D32DB0BN5
+|M01A0030\\0.3
+\D32DB0BN5m\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D32DB0BN5m|ud|SACO ESCOMBRO RAFIA 4 ASAS 90X90X100CM 1000KG|5|130616|3|
+~T|D32DB0BN5m|Equipo medida Activa-Reactiva, medida indirecta, completo e instalado.|
+~C|D37A0010|m³|Clasificación en obra de residuos de la construcción|28.92||0|
+~T|D37A0010|Clasificación a pie de obra de residuos de construcción o demolición en fracciones según Real Decreto 105/2008, con medios manuales.|
+~D|D37A0010
+|M01A0030\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D37B0060|m³|Transporte residuos a instalac. autorizada 20 km.|17.32||0|
+~T|D37B0060|Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión de 15 t, con un recorrido hasta 20 km.|
+~D|D37B0060
+|QAB0030\\0.33
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D37CB0070|t|Coste entrega residuos mezclados sucios, a instalación de valorización|603.32|020424|0|
+~T|D37CB0070|Coste de entrega de residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03, residuos mezclados sucios, (tasa vertido), con código 170904 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CB0070
+|E41CA0047\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D37CC0010|t|Coste entrega residuos a partir de yesos, a instalación de valor|536.28|230421|0|
+~T|D37CC0010|Coste de entrega de residuos a partir de yesos, limpios (tasa vertido), con código 170802 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011.|
+~D|D37CC0010
+|E41CA0070\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D37CC0070|t|Coste entrega residuos de plástico a instalación de valorización|1005.53|181113|0|
+~T|D37CC0070|Coste de entrega de residuos de plástico (tasa vertido), con código 170203 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011.|
+~D|D37CC0070
+|E41CA0140\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D37CC0080|t|Coste entrega residuos de papel y cartón a instalación de valorización|737.39|181113|0|
+~T|D37CC0080|Coste de entrega de residuos de papel y cartón (tasa vertido), con código 200101 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CC0080
+|E41CA0150\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|D37D0030|t|Coste entrega resid. envases plásticos contaminados a gestor aut|938.49|181113|0|
+~T|D37D0030|Entrega de residuos de envases plásticos que contienen resto de sustancias peligrosas o están contaminados por ellas, (tasa vertido), con código 150110 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de eliminación, según RD 105/2008 y la Ley 22/2011.|
+~D|D37D0030
+|E41CB0030\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|DESMONTAJE|ud|Levantado de instalación de Detección y Comunicación de alarma existente|14952.16||0|
+~T|DESMONTAJE|Desconexión, desmontaje de instalación de PCI y comunicación de alarma existentes a las que sustituyan las nuevas instalaciones objeto de proyecto una vez que la nueva se encuentre funcionando, incluso elementos de detección y alarma, botellas de agente extintor en desuso, altavoces, cableado de conexión de elementos de detección y canalizaciones, incluso tubería de acero de sistema de extinción de trafos y difusores, totalmente desmontada, incluso p/p de canalización y cableado existente, totalmente terminado.|
+~D|DESMONTAJE
+|M01A0010\\250
+\M01A0030\\250
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|DET#||DETECCIÓN|573722.13|030821|0|
+~D|DET#
+|europaIV\\1
+\personalizacionC8\\1
+\AGE_46\\1
+\D15DA008\\4
+\AE_SA_TCR\\1
+\D15DA0001opi\\1427
+\D15DA0001opiV\\435
+\D27CAA0030\\88
+\DX7CAA0030\\12
+\D15DA000CD\\670
+\D15DA0061a\\71
+\D15DA0061aV\\42
+\D15DA0072asf23\\77
+\D15DA0072asf23V\\45
+\D15DA0072asf23wp\\27
+\AGU30103\\18
+\DISC\\15
+\D15FLXWC\\15
+\D15DA0050A\\3
+\D15DA0051A\\100
+\AGU30103062s\\133
+\AGU3010306\\3
+\D15DC0062\\11
+\AGU3010306se\\202
+\|
+~C|DISC|ud|Kit de asistencias para discapacitados, referencia AE/DDA|498.58||0|
+~T|DISC|Suministro y montaje de Kit de asistencias para discapacitados, referencia AE/DDA de Aguilera o equivalente, el Kit de asistencia incluye:
+- Boton de reset
+- Indicador luminoso
+- Fuente de alimentación
+- Letrero
+- Módulo y control de aviso
+Totalmente montado, conectado, probado y funcionando.|
+~D|DISC
+|d111DIS\\1
+\T15DA0040\\20
+\E22CAD0430\\10
+\M01B0080\\8
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|DX0BA0030|ud|Reparación en falso techo|7.65|230421|0|
+~T|DX0BA0030|Reparación de huecos dejados por los elementos de detección retirados en falsos techos con falso techo contínuo Knauf tipo D 113 o equivalente, incluso empastado, lijado y pintado, tratamiento de juntas, fijaciones. Totalmente terminado.|
+~D|DX0BA0030
+|E14AA0350\\0.01
+\M01A0030\\0.25
+\E35KA0030\\0.01
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|DX5PX2DQ61IG51|ml|Tubería ASTM A106 GRADO B SCH40 D1/2"|44.98||0|
+~T|DX5PX2DQ61IG51|Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D1/2" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio.|
+~D|DX5PX2DQ61IG51
+|TUB_D_0_5P_01\\1
+\O01C00003\\0.15
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|DX5PX2D_61IG51|ml|Tubería ASTM A106 GRADO B SCH40 D11/2"|54.63||0|
+~T|DX5PX2D_61IG51|Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D1/2" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio.|
+~D|DX5PX2D_61IG51
+|TUB_D_1_1_2\\1
+\O01C00003\\0.15
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|DX7CAA0030|ud|Detector Termovelocimétrico Algorítimico en instalación vista|162.57||0|
+~T|DX7CAA0030|Detector termovelocimétrico AE/SA-T fabricado por AGUILERA ELECTRONICA según Norma UNE EN 54-5:2001 o equivalente, dispone de certificado de conformidad CE y marca de calidad AENOR, montado sobre zócalo AE/SA-ZB2 en techo o equivalente, incluso parte proporcional módulo aislador AE/SA-AB o equivalente, caja de derivacion, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR.
+Totalmente montado, probado y funcionando.|
+~D|DX7CAA0030
+|E26CAA0030\\1
+\T15DA0042\\0.03
+\T15DA0040\\11.8
+\E22CAE0330\\10
+\M01B0080\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|DX8I0010|m|Línea distribución eléctrica 5G10 SZ1-K|32.69|030712|0|
+~T|DX8I0010|Línea de distribución eléctrica, en instalación interior con cableado RF libre de halógenos de 5x10 mm2 desde el Cuadro CE-DO hasta el Subcuadro DETECCION, formada por cable eléctrico multiconductor, Afumex Class Firs (AS+) "PRYSMIAN", tipo SZ1-K (AS+), tensión nominal 0,6/1 kV, de alta seguridad y resistencia al fuego (AS+), reacción al fuego clase Cca-s1b,d1,a1, con conductores de cobre recocido, de 5G10 mm² de sección, aislamiento de silicona, cubierta de poliolefina termoplástica, de tipo Afumex Z1, de color naranja, y con las siguientes características: no propagación de la llama, no propagación del incendio, baja emisión de humos opacos, reducida emisión de gases tóxicos, libre de halógenos, nula emisión de gases corrosivos, resistencia al fuego, resistencia a la absorción de agua, resistencia al frío y resistencia a los rayos ultravioleta, bajo tubo flexible corrugado (s/norma UNE-EN 61386-22) D 40 mm, incluso p.p. de cajas de registro y ayudas de albañilería. Instalada, s/RBT-02.|
+~D|DX8I0010
+|M01B0070\\0.1
+\M01B0080\\0.1
+\mt35pry023L\\1
+\E22CAD0350\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|DinMet06E|m|Dintel metálico IPN, S 275 JR|111.95||0|
+~T|DinMet06E|Dintel de perfil de acero UNE-EN 10025 S275JR, laminado en caliente, formado por una pieza simple de la serie IPN 120, acabado con capa de imprimación anticorrosiva mediante aplicación de dos manos, cortado a medida y colocado en obra sobre pletinas de apoyo. Incluso pletinas con capa de imprimación anticorrosiva, colocadas sobre las jambas del hueco para apoyo del dintel.|
+~D|DinMet06E
+|M01B0010\\1
+\M01B0020\\1
+\E01ACAB0020\\1
+\E09F0020\\6.88
+\E35LAD0160\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|E01AA0010|kg|Acero corrugado B 400 S (precio medio)|1.11|141122|3|
+~T|E01AA0010|Acero corrugado B 400 S, UNE 36068 (precio medio)|
+~C|E01ACAB0020|kg|Perfil de acero UNE-EN 10025 S275JR, serie IPN 120, laminado en caliente, para aplicaciones estructurales. Trabajado y montado en taller, para colocar en obra.|22.22|170608|3|
+~T|E01ACAB0020|Perfil laminado en caliente, IPE 100 mm, acero S 275 JR, UNE-EN 10025.|
+~C|E01BA0040|t|Cemento portland, CEM II/B-P 32,5 R, granel|136.25|030712|3|
+~T|E01BA0040|Cemento portland, CEM II/B-P 32,5 R, UNE-EN 197-1, tipo II/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01BA0070|t|Cemento portland, CEM II/A-P 42,5 R, granel|187.71|230421|3|
+~T|E01BA0070|Cemento portland, CEM II/A-P 42,5 R, UNE-EN 197-1, tipo II/A, con puzolana natural (P), clase de resistencia 42,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01BB0010|kg|Cal hidratada|0.32||3|
+~T|E01BB0010|Cal hidratada, con marcado CE s/UNE-EN 459-1.|
+~C|E01CA0010|t|Arena seca|21.23|230421|3|
+~T|E01CA0010|Arena seca|
+~C|E01CA0020|m³|Arena seca|26.7||3|
+~T|E01CA0020|Arena seca|
+~C|E01CA0050|m³|Arena fina de picón.|21||3|
+~T|E01CA0050|Arena fina de picón.|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|18.3|230421|3|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~C|E01DB0120|l|Desencofrante concentrado, D 120, Würth|8.27|110112|3|
+~T|E01DB0120|Desencofrante concentrado a base de aceites sintéticos y emulsionantes especiales para diluir con agua, consumo 80-120 m²/l, D 120, Würth|
+~C|E01E0010|m³|Agua|2.33||3|
+~T|E01E0010|Agua|
+~C|E01FG0090|kg|Mortero seco M 2,5 p/albañilería|0.08|141122|3|
+~T|E01FG0090|Mortero industrial seco M 2,5 (UNE-EN 998-2) p/albañilería, conductividad térmica 0,52-0,65 W/mK, reacción al fuego Clase A1, con marcado CE|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350|230421|3|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~C|E01MA0020|kg|Clavos 2"|2.5|230421|3|
+~T|E01MA0020|Clavos 2"|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|2|230421|3|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~C|E09F0020|ud|p.p. pequeño material (electrodos, discos)|0.22||3|
+~T|E09F0020|p.p. pequeño material (electrodos, discos ..)|
+~C|E10AB0020|ud|Bloque de hormigón de áridos de picón 20x25x50 cm, CE cat. I / I|1.35|141122|3|
+~T|E10AB0020|Bloque de hormigón de áridos de picón 20x25x50 cm, con marcado CE, categoría I / II s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|E10CB0010|m|Fleje metálico perforado.|0.19|141122|3|
+~T|E10CB0010|Fleje metálico perforado.|
+~C|E12BC0030|ud|Extracción trépano de 100 mm, i/ corte, refrent. y rotura|116.5||3|
+~T|E12BC0030|Ensayo para hormigón endurecido con extracción de unidad de probeta de hormigón mediante trépano de 100 mm de diámetro, incluyendo corte, refrentado y ensayo a compresión de las probetas, según UNE-EN 12504-1.|
+~C|E13DA0030|ud|Separ. plást. arm. horiz. D=0-30 r 30 mm|0.16|230421|3|
+~T|E13DA0030|Separador plástico armadura horizontal, D=0-30 tipo mesa, recub. 30 mm.|
+~C|E14AA0350|m²|Falso techo continuo PYL 12,5 mm, inst. (precio medio)|23||3|
+~T|E14AA0350|Falso techo continuo PYL 12,5 mm, inst. (precio medio)|
+~C|E22CAD0070|m|Tubo flexible corrug D 20 mm categ 3422, ICTA Gewiss|0.81|230421|3|
+~T|E22CAD0070|Tubo flexible corrugado D 20 mm, categoría 3422 (s/norma UNE-EN 61386-22), ICTA de Gewiss|
+~C|E22CAD0350|m|Tubo PVC flexible gris M40, DIFLEX Gewiss|6.95|130114|3|
+~T|E22CAD0350|Tubo de PVC flexible gris M40 mm,categoría 2311 (s/norma UNE-EN 61386-22) DIFLEX DX30040 de Gewiss|
+~C|E22CAD0410|m|Tubo de PVC flexible, corrugado, reforzado D20 mm categ 2321|0.74|260220|3|
+~T|E22CAD0410|Tubo curvable de PVC, transversalmente elástico, corrugado, forrado, de color negro, de 20 mm de diámetro nominal, para canalización empotrada en obra de fábrica (paredes y techos). Resistencia a la compresión 320 N, resistencia al impacto 2 julios, temperatura de trabajo -5°C hasta 60°C, con grado de protección IP547 según UNE 20324, propiedades eléctricas: aislante, no propagador de la llama. Según UNE-EN 61386-1 y UNE-EN 61386-22.|
+~C|E22CAD0430|m|Tubo de PVC flexible, corrugado, reforzado D32 mm categ 2321|1.68|230421|3|
+~T|E22CAD0430|Tubo curvable de PVC, transversalmente elástico, corrugado, forrado, de color negro, de 32 mm de diámetro nominal, para canalización empotrada en obra de fábrica (paredes y techos). Resistencia a la compresión 320 N, resistencia al impacto 2 julios, temperatura de trabajo -5°C hasta 60°C, con grado de protección IP547 según UNE 20324, propiedades eléctricas: aislante, no propagador de la llama. Según UNE-EN 61386-1 y UNE-EN 61386-22.|
+~C|E22CAE0330|m|Tubo PVC rígido gris M32, RKB de Gewiss|1.93|130114|3|
+~T|E22CAE0330|Tubo PVC rígido gris M32 mm, (s/norma UNE-EN 61386-1), categoría 4321, RKB de Gewiss|
+~C|E22FC0470|ud|Caja p/cuadro distrib. empotr IP40, 24 mód, pta transp bl, Gewiss 40 CDi- CDKi|40.43|191214|3|
+~T|E22FC0470|Caja p/cuadro de distribución de empotrar con puerta transparente ahumada blanco leche, IP40, 24 módulos, Gewiss serie 40 CDi-CDKi, ref. GW40233TB|
+~C|E22FD0025|ud|Caja deriv 100x100x50 mm IP 55|1.93|300921|3|
+~T|E22FD0025|Caja derivación 100x100x50 mm, IP 55|
+~C|E22FD0500|ud|p.p. de cajas y pequeño material.|1.61||3|
+~T|E22FD0500|p.p. de cajas y pequeño material.|
+~C|E22FE0010|ud|Caja empotrar universal enlazable 60 mm|0.63||3|
+~T|E22FE0010|Caja empotrar universal enlazable 60 mm|
+~C|E22HB0010|ud|Interrupt gral automático 1P+Nx25 A, 10 kA, serie 90 MCB, Gewiss|14.3||3|
+~T|E22HB0010|Interruptor general automático de corte omnipolar convencional 1P+Nx25 A (P.C. 10 kA), 2 mód. serie 90 MCB Ref. GW92029 de Gewiss|
+~C|E22HC0020|ud|Interruptor diferencial 2Px40A sensib 30 mA, Gewiss|17.04||3|
+~T|E22HC0020|Interruptor diferencial 2Px40A sensibilidad 30 mA, clase AC, 2 mód, p/viviendas, Gewiss, ref. GWD4456|
+~C|E22HC0040|ud|Interrup diferencial terc 4x40A sensib 30 mA, Gewiss|57.13||3|
+~T|E22HC0040|Interruptor diferencial terciario 4x40A sensibilidad 30 mA, clase AC, 4 mód, Gewiss, ref. GWD4431|
+~C|E22HD0020|ud|Interrupt automát magnet 1P+N x 16 A, 6kA, vdas, Gewiss|3.82||3|
+~T|E22HD0020|Interruptor automático magnetotérmico 1P+N x 16 A, 2 mód, curva C, 6kA, viviendas, Gewiss ref. GW91527|
+~C|E22HD0100|ud|Interruptor automático magnetotérmico 3P+N x 40 A, Gewiss|44.58||3|
+~T|E22HD0100|Interruptor automático magnetotérmico 3P+N x 40 A, ref. GW92091 Gewiss|
+~C|E22IA0020|m|Conductor cobre H07Z1-K(AS), 750 V, CPR Cca-s1b,d1,a1 unipolar 1|0.17|230421|3|
+~T|E22IA0020|Cable eléctrico unipolar, de alta deslizabilidad, tipo H07Z1-K (AS), tensión nominal 450/750 V, de alta seguridad en caso de incendio (AS), reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre recocido, flexible (clase 5), de 1x1,5 mm² de sección, aislamiento material termoplástico libre de halógenos tipo TI-7. Norma diseño UNE 211002; UNE-EN 50525-3-31|
+~C|E22IA0030|m|Conductor cobre H07Z1-K(AS),750 V, CPR Cca-s1b,d1,a1 unipolar 2,5 mm²|0.39||3|
+~T|E22IA0030|Cable eléctrico unipolar, de alta deslizabilidad, tipo H07Z1-K (AS), tensión nominal 450/750 V, de alta seguridad en caso de incendio (AS), reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre recocido, flexible (clase 5), de 1x2,5 mm² de sección, aislamiento material termoplástico libre de halógenos tipo TI-7. Norma diseño UNE 211002; UNE-EN 50525-3-31|
+~C|E22JACA0050|ud|Toma corriente Schuko c/seg 2P+T, 16A, Gewiss System|5.69||3|
+~T|E22JACA0050|Toma de corriente Schuko con seguridad, 16A 2P+TTL Gewiss System, 2 módulos, ref. GW20265|
+~C|E22JCBA0100|ud|Base de enchufe Schuko 16A 250V, blanco, SIMON 270|5.9|080125|3|
+~T|E22JCBA0100|Base de enchufe Schuko 16A 250V con sistema de embornamiento a tornillo Simon 270, blanco, ref. 20000432-090, SIMON 270.|
+~C|E22JCBB0010|ud|Marco estética icon 1 elemento, blanco, SIMON 270|2.13|080125|3|
+~T|E22JCBB0010|Marco estética icon 1 elemento, blanco, ref. 27000610-090, SIMON 270.|
+~C|E22JCBB0100|ud|Bastidor 1 elemento, SIMON 270|0.9|080125|3|
+~T|E22JCBB0100|Bastidor 1 elemento, ref. 20000910-039, SIMON 270.|
+~C|E26BAA0020|ud|Extint port polvo poliv 6 kg ABC|35.99|101014|3|
+~T|E26BAA0020|Extintor portátil de polvo polivalente, 6 kg, fuegos ABC, s/ UNE EN 3|
+~C|E26BAC0010|ud|Extintor portátil CO2 fuegos BC 2 kg|45.82|101014|3|
+~T|E26BAC0010|Extintor portátil CO2 fuegos BC, 2 kg, s/ UNE EN 3|
+~C|E26BAC0020|ud|Extintor portátil CO2 fuegos BC 5 kg|80.28|101014|3|
+~T|E26BAC0020|Extintor portátil CO2 fuegos BC, 5 kg, s/ UNE EN 3|
+~C|E26CAA0030|ud|AE/SA-T. Detector termovelocimétrico algorítimico|50||3|
+~T|E26CAA0030|AE/SA-T. Detector termovelocimétrico algorítimico (Aguilera Electrónica)|
+~C|E26DA0010|ud|Placa señaliz evac y medios móv extinc Al 297x210 mm|10.1||3|
+~T|E26DA0010|Placa señalización evacuación y medios móviles extinción aluminio 297x210 mm|
+~C|E26EBA0030|ud|Almohadilla cortafuegos 120x200x30 mm EI 120/180, AF BAGS|11.9|260319|3|
+~T|E26EBA0030|Almohadilla cortafuegos 120x200x30 mm EI 120 (en paredes) EI 180 (forjados), para pasos de cables eléctricos, colocados en bandejas, constituida por una carcasa en fibra de vidrio ignífugo de 200 g / m² que contiene material granular termo expansivo, minerales termoaislantes y productos con liberación gradual de agua, AF BAGS de AF SYSTEMS.|
+~C|E26FCA0220|ud|Pta cortaf 1 H, EI2 90 C5, med. nominal 1,00x2,05 m, panel Formica, Andreu Sigma|903.76||3|
+~T|E26FCA0220|Puerta cortafuegos 1 H abatible, EI2 90 C5, medida nominal (hueco obra) 1,00x2,05 m, hueco paso 0,90x2,00 m, panelada con Formica, Andreu mod. Sigma|
+~C|E26FCB0050|ud|Pta cortaf 2H, EI2 90 C5, med. nominal 1,60x2,05 m, gavanizada, Andreu Turia|868.3||3|
+~T|E26FCB0050|Puerta cortafuegos 2 H abatibles, EI2 90 C5, medida nominal (hueco obra) 1,60x2,05 m, hueco paso 1,50x2,00 m, gavanizada, Andreu mod. Turia|
+~C|E26FCB0260|ud|Pta cortaf 2H, EI2 90 C5, med. nominal 1,80x2,05 m, prelac. bl/gris, Andreu Turia|999.86||3|
+~T|E26FCB0260|Puerta cortafuegos 2 H abatibles, EI2 90 C5, medida nominal (hueco obra) 1,80x2,05 m, hueco paso 1,70x2,00 m, prelacada blanca o gris, Andreu mod. Turia|
+~C|E26FE0120|ud|Cierrapuertas c/brazo, F 2-3-4-5, a(máx)=1250 mm, uso frec, apertura ext, ABLOY DC140, ANDREU, preinst.|124.8|100223|3|
+~T|E26FE0120|Cierrapuertas sin retención con brazo, fuerza 2-3-4-5 (fuerza 3 o superior para puertas cortafuegos), para ancho máximo de puerta 1250 mm, uso frecuente, incluso preinstalación (invertida estándar y/o fijo con marco intermedio, para puertas con apertura exterior), con marcado CE, mod. ABLOY DC140, ANDREU|
+~C|E31AB0050|ud|Puntal metál 3 m (50 puestas)|0.28|221013|3|
+~T|E31AB0050|Puntal metálico 3 m (50 puestas).|
+~C|E31CD0030|ud|Andamio para interiores verticales.|26.52|141122|3|
+~T|E31CD0030|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|E35KA0030|l|Pintura ecológica, blanco, Ecoplast|8.76||3|
+~T|E35KA0030|Pintura ecológica basada en copolímeros acrílicos especiales para interiores y exteriores, blanco, rendimiento 10-12 m²/l, Ecoplast, de Palcanarias|
+~C|E35LAA0070|l|Imprimación acrílica, selladora blanca, IMPACRIL BLANCO|5.89|241220|3|
+~T|E35LAA0070|Imprimación blanquecina a base de resinas acrílicas, para la fijación y consolidación de soportes débiles o caleados en interiores y exteriores, con un rendimiento teórico por mano de 10-12 m²/l IMPACRIL BLANCO, de Palcanarias|
+~C|E35LAD0160|l|Imprim. antioxidante fosfocromatante, PALVEROL METAL PRIMER|20.28||3|
+~T|E35LAD0160|Imprimación fosfocromatante, para superficies férricas y no férricas (galvanizado, acero inox), color gris, acabado semi-mate, con un rendimiento teórico por mano de 14-16 m²/l, PALVEROL METAL PRIMER, de Palcanarias|
+~C|E37KB0030|m²|Malla fibra vidrio impregnada PVC, 10x10 mm (precio medio)|3.03||3|
+~T|E37KB0030|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general (precio medio)|
+~C|E38AA0300|ud|Mascarilla desechable FFP1 autofiltrante, Würth|2.4|151111|3|
+~T|E38AA0300|Mascarilla desechable FFP1 autofiltrante básica contra partículas sólidas y líquidas nocivas, con marcado CE, Würth|
+~C|E38AA0340|ud|Tapones antirruidos, Würth|0.67|161111|3|
+~T|E38AA0340|Tapones antirruidos, valor medio de protección 36dB, Würth|
+~C|E38AA0360|ud|Casco seguridad 6 Pro-tec, 0899 200 25X, Würth|33.25|221111|3|
+~T|E38AA0360|Casco seguridad 6 Pro-tec, CAT II EN 397:1995, con regulador roscado para ajustarlo a la cabeza, con marcado CE, ref. 0899 200 25X, Würth|
+~C|E38AB0210|ud|Guantes nylon/nitrilo gris, 0899 442 x, Würth|3.28|161111|3|
+~T|E38AB0210|Guantes nylon/nitrilo gris, EN420, 4121 s/EN388, con marcado CE, ref. 0899 442 x, Würth|
+~C|E38AC0110|ud|Botas Hercules S3, M422 149 XXX, Würth|35.9|161111|3|
+~T|E38AC0110|Par de botas Hercules S3, con puntera y plantilla metálica, con marcado CE, ref. M422 149 XXX, Würth|
+~C|E38AD0040|ud|Cinturón portaherramientas.|25.21||3|
+~T|E38AD0040|Cinturón portaherramientas.|
+~C|E38AD0060|ud|Mono algodón azulina doble cremallera, puño elást.|15.5||3|
+~T|E38AD0060|Mono algodón azulina doble cremallera, puño elástico. CE.|
+~C|E38BB0010|ud|Valla metálica amarilla de 2,50x1 m|44.7||3|
+~T|E38BB0010|Valla metálica amarilla de 2,50x1 m|
+~C|E38BB0040|ud|Valla cerram obras malla electros de acero galv de 3,5x2 m i/postes|41.71||3|
+~T|E38BB0040|Valla p/cerramiento de obras de paneles de malla electrosoldada de acero galvanizado de 3,5x2 m y postes de tubo de ø=40 mm|
+~C|E38BB0050|ud|Base p/cerramiento de obras de hormigón armado|9.86|250414|3|
+~T|E38BB0050|Base p/cerramiento de obras de hormigón armado|
+~C|E38CA0030|ud|Señal cartel obras, PVC, 45x30 cm|6.5||3|
+~T|E38CA0030|Señal de cartel de obras, PVC, 45x30 cm|
+~C|E38DA0010|ud|Caseta tipo oficina, 6,0 x 2,4 x 2,4 m.|293.8||3|
+~T|E38DA0010|Caseta tipo oficina de 6,0 x 2,4 x 2,4 m.|
+~C|E38DA0020|ud|Caseta tipo vest., almacén o comedor, 6x2,4x2,4 m|279.2||3|
+~T|E38DA0020|Caseta tipo vestuario, almacén o comedor de 6,0 x 2,4 x 2,4 m.|
+~C|E38DA0025|ud|Caseta tipo sanitaria, 4,0 x 2,4 x 2,4 m.|266.88|270416|3|
+~T|E38DA0025|Caseta tipo sanitaria de 4,0 x 2,4 x 2,4 m.|
+~C|E38DA0030|ud|Transp., descarga o recogida caseta obra|102||3|
+~T|E38DA0030|Transporte, descarga y posterior recogida de caseta de obra.|
+~C|E38E0010|ud|Botiquín metál. tipo maletín c/contenido|49.88||3|
+~T|E38E0010|Botiquín metálico tipo maletín preparado para colgar en pared, con contenido.|
+~C|E41CA0047|t|Tasa gestor aut. valorización residuos mezclados sucios, LER 170904|450|020424|3|
+~T|E41CA0047|Tasa de gestor autorizado valorización en residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03, residuos mezclados sucios, LER 170904. (Densidad aproximada entre 1,25 y 1,50 t/m³)|
+~C|E41CA0070|t|Tasa gestor aut. valorización yesos, escayola, ... sin contamina|400|230421|3|
+~T|E41CA0070|Tasa de gestor autorizado valorización en residuos de yesos, escayola, falsos techos y tabiques de yeso, ... sin contaminar, LER 170802.|
+~C|E41CA0140|t|Tasa gestor aut. valorización residuos plástico, LER 170203|750|181113|3|
+~T|E41CA0140|Tasa de gestor autorizado valoración en residuos de plástico, LER 170203|
+~C|E41CA0150|t|Tasa gestor aut. valorización residuos papel y cartón, LER 200101|550|181113|3|
+~T|E41CA0150|Tasa de gestor autorizado valoración en residuos de papel y cartón, LER 200101. (Densidad aproximada entre 0,60 y 0,80 t/m³)|
+~C|E41CB0030|t|Tasa gestor aut. resid. envases plásticos contaminados, LER 1501|700|181113|3|
+~T|E41CB0030|Tasa de gestor autorizado de residuos de envases plásticos que contienen resto de sustancias peligrosas o están contaminados por ellas, LER 150110|
+~C|EPV#||EVACUACION POR VOZ|199666.02|071121|0|
+~T|EPV#|EVACUACION POR VOZ|
+~D|EPV#
+|CENTRAL_MEG\\1
+\LCE_06CWE\\388
+\LB8_UM06E\\87
+\LP1_UC20E_1\\10
+\LC7_UM06E3_AB\\441
+\LHE_10GCE\\7
+\|
+~C|EUROPAIV|Ud|Puesto de control Europa IV|6700||3|
+~T|EUROPAIV|Puesto de control Europa IV o equivalente.
+
+El puesto de control incorporará las siguientes prestaciones:
+- Sistema operativo Microsoft Windows XP Professional o superior.
+- Representación gráfica de toda la instalación, permitiendo el uso de planos llave por sectores de incendios.
+- Se pueden definir en cada plano botones activos para poder realizar acciones de manera más sencilla, tales como: silencias tonos de aviso, reponer alarmas, cambiar el modo de funiconamiento del sistema, realizar saltos a planos determinados...
+- Manejo total del sistema mediante ratón o teclado.
+- Se pueden restringir , mediante claves, el acceso de personas ajenas al sistema de las funciones del puesto de control, así como asignar a cada usuario su operatividad mediante la asignación de niveles.
+- Listado histórico de todas las incidencias producidas en la instalación y su evolución.
+- Símbolos de elementos activos totalmente definibles por el usuario.|
+~C|EXT#||EXTINCIÓN|275591.92|281021|0|
+~D|EXT#
+|EXT_CO2#\\1
+\EXT_IG55#\\1
+\EXT_CAMP#\\1
+\EXT_MOV#\\1
+\|
+~C|EXT_CAMP#||EXTINCIÓN CAMPANAS|33389.15|250526|0|
+~T|EXT_CAMP#|EXTINCIÓN CAMPANAS|
+~D|EXT_CAMP#
+|AGucampana12\\1
+\AGucampana9\\3
+\AGucampana\\3
+\AGU4actuadorSWITCH\\7
+\D1difusord1d\\15
+\D1difusd1g\\14
+\D1difusord2d\\6
+\D1difusoRd2d\\4
+\TUBAISI304\\75
+\AGU3010307\\7
+\|
+~C|EXT_CO2#||EXTINCIÓN CO2|81562.07|250526|0|
+~T|EXT_CO2#|EXTINCIÓN CO2|
+~D|EXT_CO2#
+|D15DA004conv\\5
+\AGU4030401011p80\\1
+\AEXCO\\536
+\D15EG0DR382\\24
+\AEX_BPP\\1
+\AEX_SDR\\5
+\AEX_VDAR1\\4
+\AEX_VDAR3\\1
+\DX5PX2D_61IG51\\12
+\DX5PX2DQ61IG51\\360
+\D15DC5001\\16
+\|
+~C|EXT_IG55#||EXTINCION IG_55|159752.34|310526|0|
+~T|EXT_IG55#|EXTINCION IG_55|
+~D|EXT_IG55#
+|D15DA004conv\\2
+\AGU3IG4120\\1
+\AGUIG12140\\2
+\D15XG2DZ61IG51\\20
+\D15RX2DM61IG51\\25
+\D15PX2DQ61IG51\\72
+\D15EG2DR61IG55\\10
+\compuertaDUX300\\1
+\persiana.EXP300\\1
+\compuertaF1000\\1
+\persianaf1000\\1
+\D15DC5001\\15
+\|
+~C|EXT_MOV#||EXTINTORES|888.36|310526|0|
+~T|EXT_MOV#|EXTINTORES|
+~D|EXT_MOV#
+|D27BAA0020\\11
+\D27BAC0020\\2
+\D27BAC0010\\1
+\|
+~C|GR#||GESTION DE RESIDUOS|10291.28|081121|0|
+~T|GR#|GESTION DE RESIDUOS|
+~D|GR#
+|D37A0010\\21.92
+\D37B0060\\21.92
+\D37CC0070\\2
+\D37D0030\\0.3
+\D37CC0080\\1
+\D37CC0010\\4
+\D37CB0070\\6.8
+\|
+~C|IF01|ud|Trepano hasta D=100 mm|163.91|100714|0|
+~T|IF01|Realización de trépano de diámetro hasta 100 mm en piso de NUEVA SALA DE TALLA para conexión de saneamiento con bajantes existentes en Nivel inferior. Totalmente terminado, rematado y sellado una vez se inst|
+~D|IF01
+|M01A0010\\0.25
+\E12BC0030\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|IMPREV|PA|Partida alzada a justifica por imprevistos de la obra 3% PEM|37245.69|300519|0|
+~T|IMPREV|Partida alzada a justificar por imprevistos de la obra|
+~D|IMPREV
+|3__100_PEM\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|INC_NOCT|ud|Incremento por trabajador/hora de trabajo nocturno o fin de semana|9.16|160998|0|
+~T|INC_NOCT|Incremento por persona y hora en trabajo nocturno o de fin de semana en CT, quirófanos, salas blancas, y aquellos trabajos que por la disponibilidad del servicio no se puedan realizar en horario normal.|
+~D|INC_NOCT
+|M01B0070\\0.3
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|IPS_BAT12V_45AH|ud|Batería hermética de plomo ácido 12 Vcc/40 Ah IPS-BAT12V-45AH de BOSCH|196.35|140313|3|
+~T|IPS_BAT12V_45AH|Ventilador para montaje sobre bastidor BST 807, mod. VNT 800, ref. 83818, Fagor.|
+~C|KGCO2|1|Kg de CO2|5||3|
+~T|KGCO2|Kg. de CO2|
+~C|LB8_UM06E|ud|Altavoz de superficie LB8-UM06E|151.92||0|
+~T|LB8_UM06E|Suministro y montaje de Altavoz de superficie LB1-UM06E-1 de BOSCH o equivalente, caja metálica rectangular, 6W/102dB, superficie en techo o pared, blanco RAL 9010, acero, 100V, certificado EVAC según UNE-EN 54-24, según ficha de características adjunta, perfectamente ajustado según proyecto, incluso sujeciones, p.p. cableado hasta la Central de megafonía mediante cable RF-30 de 2x1,5mm2 de Cu, libre de halógenos, correctamente entubado, accesorios y pequeño material. Totalmente instalado según proyecto e instrucciones del fabricante y probado.|
+~D|LB8_UM06E
+|LB8_UM06E_m\\1
+\T15DA0040\\11.8
+\E22CAE0330\\10
+\M01B0160\\0.25
+\M01B0170\\0.25
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|LB8_UM06E_m|ud|Altavoz de superficie LB8-UM06E|53.45||3|
+~T|LB8_UM06E_m|Altavoz de superficie, caja metálica rectangular, 6W/102dB, superficie en techo o pared, blanco RAL 9010, acero, 100V, certificado EVAC según UNE-EN 54-24.|
+~C|LC1_CBB|ud|Caja posterior de cerramiento LC1-CBB de BOSCH|6.02||3|
+~T|LC1_CBB|l|
+~C|LC1_CMR|ud|Anillo ABS LC1-CMR de BOSCH|6.12|140313|3|
+~C|LC7_UM06E3_AB|ud|Altavoz de techo LC7-UM06E3-AB|198.89||0|
+~T|LC7_UM06E3_AB|Suministro y montaje de Proyector unidireccional  LP1-UC20E-1 de BOSCH o equivalente, 20W/100dB, selección 1/1, 1/2, 1/4, 1/8 potencias, ABS, blanco RAL9010, rejilla gris, IP65, 100V, certificado EVAC según UNE-EN 54-24, perfectamente ajustado según proyecto, incluso sujeciones, p.p. cableado hasta la Central de megafonía mediante cable RF-30 de 2x1,5mm2 de Cu, libre de halógenos, correctamente entubado, accesorios y pequeño material. Totalmente instalado según proyecto e instrucciones del fabricante y probado.|
+~D|LC7_UM06E3_AB
+|LC7_UM06E3_AB_01\\1
+\T15DA0040\\11.8
+\M01B0160\\0.25
+\M01B0170\\0.25
+\E22CAD0430\\10
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|LC7_UM06E3_AB_01|ud|Altavoz de techo LC7-UM06E3-AB de BOSCH|90.98||3|
+~T|LC7_UM06E3_AB_01|Amplificador de banda para mástil serie AML-LTE, 1 entrada UHF salida 108 dBµV, G=25 dB, Modelo AML 210, Ref. 36601. Fagor.|
+~C|LCE_06CWE|ud|Altavoz modular de techo LCE-06CWE|124.64||0|
+~T|LCE_06CWE|Suministro y montaje de Altavoz modular de techo LCE-06CWE de BOSCH o equivalente,Altavoz 6" 6W/98,7dB, rejilla metálica. 100V, RAL 9003.Dimensiones (W x H) 197mm x 75mm, orificio montaje 180mm. Cupùla trasera ABS. Certificado EN54/24, perfectamente ajustado según proyecto, incluso sujeciones, p.p. cableado hasta la Central de megafonía mediante cable RF-30 de 2x1,5mm2 de Cu, libre de halógenos, correctamente entubado, accesorios y pequeño material. Totalmente instalado según proyecto e instrucciones del fabricante y probado.|
+~D|LCE_06CWE
+|LCE_06CWE_m\\1
+\LC1_CMR\\1
+\LC1_CBB\\1
+\T15DA0040\\11.8
+\M01B0160\\0.25
+\M01B0170\\0.25
+\E22CAD0430\\10
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|LCE_06CWE_m|ud|LCE_06CWE|23.46||3|
+~C|LHE_10GCE|ud|Bocina LHE-10CGE ABS  10W|148.02||0|
+~T|LHE_10GCE|Suministro y montaje de Bocina LHE-10CGE ABS  10W de BOSCH o equivalente,según ficha de caracteristicas adjunta. Totalmente instalado y probado según proyecto e instrucciones del fabricante.|
+~D|LHE_10GCE
+|LHE_10GCE_m\\1
+\T15DA0040\\11.8
+\E22CAD0430\\10
+\M01B0160\\0.25
+\M01B0170\\0.25
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|LHE_10GCE_m|ud|Bocina LHE-10CGE ABS  10W|53.04||3|
+~C|LP1_UC20E_1|ud|Proyector unidireccional LP1-UC20E-1|275.01||0|
+~T|LP1_UC20E_1|Suministro y montaje de Proyector unidireccional  LP1-UC20E-1 de BOSCH o equivalente, 20W/100dB, selección 1/1, 1/2, 1/4, 1/8 potencias, ABS, blanco RAL9010, rejilla gris, IP65, 100V, certificado EVAC según UNE-EN 54-24, perfectamente ajustado según proyecto, incluso sujeciones, p.p. cableado hasta la Central de megafonía mediante cable RF-30 de 2x1,5mm2 de Cu, libre de halógenos, correctamente entubado, accesorios y pequeño material. Totalmente instalado según proyecto e instrucciones del fabricante y probado.|
+~D|LP1_UC20E_1
+|LP1_UC20E_1_01\\1
+\T15DA0040\\11.8
+\M01B0160\\0.25
+\M01B0170\\0.25
+\E22CAE0330\\10
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|LP1_UC20E_1_01|ud|Proyector unidireccional LP1-UC20E-1 de BOSCH|145.25||3|
+~T|LP1_UC20E_1_01|Amplificador de banda para mástil serie AML-LTE, 1 entrada UHF salida 108 dBµV, G=25 dB, Modelo AML 210, Ref. 36601. Fagor.|
+~C|M01A0010|h|Oficial primera|23.04||1|
+~T|M01A0010|Oficial primera|
+~C|M01A0020|h|Oficial segunda|22.61||1|
+~T|M01A0020|Oficial segunda|
+~C|M01A0030|h|Peón|21.57||1|
+~T|M01A0030|Peón|
+~C|M01B0010|h|Oficial cerrajero|22.75||1|
+~T|M01B0010|Oficial cerrajero|
+~C|M01B0020|h|Ayudante cerrajero|16.74||1|
+~T|M01B0020|Ayudante cerrajero|
+~C|M01B0070|h|Oficial electricista|22.75|130616|1|
+~T|M01B0070|Oficial electricista|
+~C|M01B0080|h|Ayudante electricista|21.51|130616|1|
+~T|M01B0080|Ayudante electricista|
+~C|M01B0090|h|Oficial pintor|23.04||1|
+~T|M01B0090|Oficial pintor|
+~C|M01B0100|h|Ayudante pintor|21.81||1|
+~T|M01B0100|Ayudante pintor|
+~C|M01B0160|h|Oficial instalador telecomunicaciones|22.75||1|
+~T|M01B0160|Oficial instalador telecomunicaciones|
+~C|M01B0170|h|Ayudante instalador telecomunicaciones|21.51||1|
+~T|M01B0170|Ayudante instalador telecomunicaciones|
+~C|MA_PA_INC_MO#||MEDIOS AUXILIARES, INCREMENTO MO Y PA IMPREVISTOS|91101.49|310526|0|
+~T|MA_PA_INC_MO#|MEDIOS AUXILIARES, INCREMENTO MO Y PA IMPREVISTOS|
+~D|MA_PA_INC_MO#
+|INC_NOCT\\5000
+\D21SUMAND\\4
+\IMPREV\\1
+\|
+~C|O01C00003|H.|Cuadrilla C(Ayud.+P.esp.+P.or./2)|65||1|
+~T|O01C00003|Cuadrilla C (Ayudante + Peón especializado + Peón ordinario/2)|
+~C|OB_CIV#||OBRA CIVIL|56017.32|310526|0|
+~T|OB_CIV#|OBRA CIVIL|
+~D|OB_CIV#
+|D01B0030\\14.295
+\DESMONTAJE\\1
+\D01F0010\\22
+\D07X1040\\25
+\XT7X1040\\3000
+\D01D0040\\108
+\DX0BA0030\\3000
+\DinMet06E\\12
+\D07I0010\\30
+\D07AA0020\\22.515
+\D07L0010\\28.59
+\D28AAA0030\\28.59
+\IF01\\8
+\|
+~C|PLN_24CH12|ud|Cargador de baterías PLN-24CH12 de BOSCH|1790.81||3|
+~T|PLN_24CH12|Carga coaxial 75 Ohms F- macho, para sistema multitratamiento SCM 7000 rack 19". Modelo CX 75F. Ref. 84011. Fagor.|
+~C|PULSTZTA|Ud|Pulsador parada metálico tipo seta Ø60 completo (pulsar-tirar) Referencia: XB2-BX42|10.08|310526|3|
+~T|PULSTZTA|Pulsador de parada de seta diámetro 60mm con enclavamiento, 1 contacto cerrado, cuerpo metálico, borde cromado. Tirar para desbloquear.
+
+El suministro incluye el pulsador completo con un contacto cerrado.|
+~C|PVA_15CST|ud|Estación de llamada PVA-15CST de BOSCH|726.04|140313|3|
+~T|PVA_15CST|Bus de alimentacion, aplicación 7 módulos + fuente, mod. BA 807, ref. 83807, Fagor.|
+~C|PVA_20CSE|ud|Extensión de estación de llamada PVA-20CSE de BOSCH|437.17|140313|3|
+~T|PVA_20CSE|Puente coaxial RF serie 8000, aplicación serie 8000, mod. PMD 800, ref. 83814, Fagor.|
+~C|PVA_2P500|ud|Amplificador de audio PVA-2P500 de BOSCH|2678.42|140313|3|
+~T|PVA_2P500|Fuente de alimentación, multitensión conectable a un BUS de alimentación común compartido con varias fuentes, 95 W de salida, SPS 8000, ref. 68000, Fagor.|
+~C|PVA_4CR12|ud|Controlador y gestor del sistema PVA_4CR12 de BOSCH|2255.53|140313|3|
+~T|PVA_4CR12|Transmodulador digital/digital DVB-S ó DVB-S2 a DVB-T, Free-to-air, banda de frecuencia entre 950 y 2150 MHz, nivel de entrada entre 40 y 86 dBµV, serie STT 8000, ref. 08280, Fagor.|
+~C|PVA_4R24|ud|Enrutador 24 zonas PVA-4R24 de BOSCH|1973.6|140313|3|
+~T|PVA_4R24|Amplificador de banda ancha de entrada única, 1 entrada, banda de frecuencia entre 47 y 862 MHz, nivel de salida IM3 120 dBµV, SHA 8000, ref. 35083, Fagor.|
+~C|PersonalizacionAESAC8|ud|Personalización Puesto Europa IV para centrales AE/SA-C8.|2500||3|
+~T|PersonalizacionAESAC8|Personalización Puesto Europa IV para centrales AE/SA-C8.
+
+Personalización con los planos de la instalación y todas las maniobras programadas, según las necesidades concretas en cada caso, incluso instalación de software AEG.Incluso el microservi|
+~C|QAB0030|h|Camión basculante 15 t|39.15||2|
+~T|QAB0030|Camión basculante 15 t|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.28||2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|QBA0010|h|Vibrador eléctrico|7.55|230421|2|
+~T|QBA0010|Vibrador eléctrico|
+~C|QBC0010|h|Martillo eléctrico manual picador.|5.84||2|
+~T|QBC0010|Martillo eléctrico manual picador.|
+~C|QBH0010|h|Rozadora eléctrica 220 V|3.75||2|
+~T|QBH0010|Rozadora eléctrica 220 V|
+~C|RCK_42_6060|ud|Armario RACK|3160.92|140313|3|
+~T|RCK_42_6060|Bastidor soporte de los elementos de la serie 8000, (incluido en cofre) mod. BST 807, ref. 83805, Fagor.|
+~C|SEN_SEC#||SEÑALIZACIÓN Y SECTORIZACIÓN|38957.84|071121|0|
+~T|SEN_SEC#|SEÑALIZACIÓN Y SECTORIZACIÓN|
+~D|SEN_SEC#
+|D27FCB0070\\1
+\D27FCB0010\\15
+\D27FCA0060\\6
+\D27FEA0120\\5
+\D27DA0010\\239
+\D27EH0010\\100
+\|
+~C|SS#||SEGURIDAD Y SALUD|39468.51|261114|0|
+~T|SS#|Seguridad y Salud|
+~D|SS#
+|SS_1#\\1
+\SS_2#\\1
+\SS_3#\\1
+\|
+~C|SS10|ud|Mono algodón azulina, doble cremallera|20.79||0|
+~T|SS10|Mono algodón azulina, doble cremallera, puño elástico CE.|
+~D|SS10
+|E38AD0060\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS11|ud|Botas marrón S3, Würth|48.13|231111|0|
+~T|SS11|Botas marrón S3 (par), Würth o equivalente, con puntera y plantilla metálica, con marcado CE.|
+~D|SS11
+|E38AC0110\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS2|ud|Botiquín metálico tipo maletín, con contenido sanitario|66.87||0|
+~T|SS2|Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas.|
+~D|SS2
+|E38E0010\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS3|h|Hora de peón, p/conservación y limpieza de inst. personal|28.92||0|
+~T|SS3|Hora de peón, para conservación y limpieza de instalaciones de personal.|
+~D|SS3
+|M01A0030\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS4|ud|Señal de cartel obras, PVC, sin soporte metálico|14.5||0|
+~T|SS4|Señal de cartel de obras, de PVC, sin soporte metálico, (amortización = 100 %), incluso colocación y desmontaje.|
+~D|SS4
+|M01A0030\\0.2
+\E38CA0030\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS5|ud|Mascarilla desechable FFP1 autofiltrante, Würth|3.22|231111|0|
+~T|SS5|Mascarilla desechable FFP1 autofiltrante básica, Würth o equivalente, contra partículas sólidas y líquidas nocivas, con marcado CE.|
+~D|SS5
+|E38AA0300\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS6|ud|Tapones antirruidos , Würth|0.89|231111|0|
+~T|SS6|Tapones antirruidos, Würth o equivalente, valor medio de protección 36dB, con marcado CE.|
+~D|SS6
+|E38AA0340\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS7|ud|Casco seguridad SH 6, Würth|44.58|231111|0|
+~T|SS7|Casco seguridad 6 Pro-tec o equivalente, CAT II EN 397:1995, con regulador roscado para ajustarlo a la cabeza, con marcado CE, ref. 0899 200 25X, Würth|
+~D|SS7
+|E38AA0360\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS8|ud|Guantes nylon/nitrilo gris, Würth|4.39|231111|0|
+~T|SS8|Guantes nylon/nitrilo gris, Würth o equivalente, con marcado CE.|
+~D|SS8
+|E38AB0210\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS9|ud|Cinturón portaherramientas|33.8||0|
+~T|SS9|Cinturón portaherramientas CE s/normativa vigente.|
+~D|SS9
+|E38AD0040\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|SS_1#||EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO|13707.79|310526|0|
+~T|SS_1#|EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO|
+~D|SS_1#
+|SS5\\2080
+\SS6\\2080
+\SS7\\8
+\SS8\\8
+\SS9\\8
+\SS10\\8
+\SS11\\8
+\D32BB0010\\10
+\D32BB0040\\10
+\SS2\\1
+\SS3\\120
+\SS4\\2
+\|
+~C|SS_2#||INSTALACIONES AUXILIARES|14679.78|290520|0|
+~T|SS_2#|INSTALACIONES AUXILIARES|
+~D|SS_2#
+|D32DA0010\\12
+\D32DA0020\\12
+\D32DA0025\\12
+\D32DA0030\\6
+\|
+~C|SS_3#||BARRERAS NOCOSOMIALES|11080.94|250526|0|
+~T|SS_3#|Barreras nocosomiales|
+~D|SS_3#
+|D32DB0BN1\\10
+\D32DB0BN2\\10
+\D32DB0BN3\\4
+\D32DB0BN4\\3
+\D32DB0BN5\\30
+\|
+~C|T15DA0001Oopi|ud|DETECTOR OPTICO ALGORÍTMICO|47.8||3|
+~T|T15DA0001Oopi|Detector de humos fabricado por AGUILERA
+ELECTRONICA según Norma UNE EN 54-7:2001,
+dispone de certificado de conformidad CE y
+marca de calidad AENOR.
+Unidad algorítmica direccionable que gestiona un
+sensor óptico de humos. Su función es la de
+tomar medidas de la luz que dispersan las
+partículas de humo, evaluar su densidad y
+porcentaje de incremento en tiempo y enviar a la
+central una información ya analizada para que
+esta tome la decisión de alarma siempre que se
+alcancen los parametros programados para cada
+caso.
+Dotado con:
+· Tecnología compartida con la central.
+· Diseño de ventilación natural, qu
+facilita la cacaptación de humos lentos.
+· Ajuste automático de sensibilidad.
+· Ajuste automático de sensibilidad.
+· Autoaislador del equipo incorporado.
+· Salida para alarma remota.
+· Conexión a 2 hilos.
+· Alimentación: entre 18 y 27 Vcc.
+· Consumo: 2 mA en reposo y 5 mA e
+alarma.|
+~C|T15DA0030a|ud|PULSADOR DE ALARMA IDENTIFICABLE|41.4||3|
+~T|T15DA0030a|Pulsador de Alarma Algorítmico Direccionable AE/SA-PTA, con aislador incorporado. Desarrollado y fabricado por AGUILERA ELECTRÓNICA según Norma EN 54-11:2001.Equipados con módulo direccionable provisto de Microrruptor, led de alarma y autochequeo, sistema de comprobación con llave de rearme, lámina calibrada para que se enclave y no rompa y microprocesador que controle su funcionamiento e informe a la central de Alarma. Cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR. 
+Totalmente montado, probado y funcionando.|
+~C|T15DA0040|Ml|CABLE-MANGUERA RESISTENTE AL FUEGO 30 MINUTOS PARA SISTEMA ALGORITMICO|2.5||3|
+~T|T15DA0040|Mangera AE/MANG2RF30C resistente al fuego 30 minutos libre de halogenos,, no propagadora de la llama y no propagadora del incendio, de 2 cables flexibles: 2 de 1,5 mm. apantallados con una cinta de alumimio poliester, con colores diferentes que facilitan el conexionado, la localización de errores en la puesta a punto y el mantenimiento posterior.
+
+Homologada para sistemas algorítmicos. 
+
+Precio por metro.|
+~C|T15DA0041|ud|CAJA DE DERIVACION|14.1||3|
+~T|T15DA0041|Formada por circuito impreso provisto con entrada y salida para línea analógica y 4 derivaciones donde se conectan los detectores, pulsadores y demás módulos del sistema. Dotado con clemas extraibles que facilitan el conexionado, puesta a punto y posterior mantenimiento de la instalación. 
+
+Montado en caja de PVC de 100 X 100 mm., con entradas para diferentes medidas de tubos (de 9 a 21 mm. de diámetro).|
+~C|T15DA0042|ud|MODULO AISLADOR DE LÍNEA|31.5||3|
+~T|T15DA0042|Equipo microprocesado bidireccional que proporciona un aislamiento inmediato de la zona afectada por cualquier posibilidad de cortocircuito (negativo-positivo, negativo-comunicaciones, positivo-comunicaciones). El rearme del aislador se produce automáticamente al subsanarse la avería.
+
+Permite ser intercalado en instalaciones con líneas en bucle cerrado (conexión Clase A), líneas abiertas (conexión Clase B) o mixtas (conexión Clase A con derivaciones en Clase B), facilitando el cumplimiento de la Norma Europea EN 54-17:2004 al poder conectar más de 32 detectores o pulsadores en un circuito de detección.|
+~C|T15DA00528|ud|CENTRAL ALGORITMICA CON CAPACIDAD HASTA 8 LAZOS|1550||3|
+~T|T15DA00528|Central algorítmica AE/SA-C8 con 8 lazos , con capacidad para controlar hasta 1000 equipos, fabricada por  AGUILERA ELECTRÓNICA según normativas EN 54-2:1998 y EN 54-4:1998, para controlar instalaciones de protección contra incendios con plena autonomía y actuar como subcentral si se la conecta al Puesto de Control
+Sus características principales son:
+- Capacidad de 1 a 4 lazos de 125 equipos cada uno
+- Microprocesador independiente para cada 250 equipos
+- Display gráfico de 240x64 pixels
+- Memoria de eventos no volátil, con capacidad para más de 1000 registros
+- Gestión total de listados de eventos
+- Reloj en tiempo real
+- Salidas incorporadas de evacuación, alarma, prealarma y avería
+- Modo DIA/NOCHE configurable automáticamente mediante calendario programable
+- Modos de test y pruebas incorporados para cada zona
+- Capacidad multilenguaje
+- Control de acceso restringido mediante llave o clave programable
+- Puerto de impresora serie incorporado
+- Puertos RS-232 y RS-485 independientes
+La central va alojada en una cabina metálica de 500 x 145 x 390 mm. Está provista de fuente de alimentación de 4 A. Tiene capacidad para dos baterías de 12 V / 17 Ah.|
+~C|T15DA0054|ud|TARJETA ALGORITMICA DE DOS BUCLES AE/SA-CTL|266.11||3|
+~T|T15DA0054|Unidad enchufable en la central AE/SA-C8 y a la cabina de ampliación AE/SA-CC8.
+
+Su capacidad es de dos bucles analógicos de 125 puntos, a los que se conectan todos los equipos del sistema (detectores, pulsadores, diferentes módulos, paneles de extinción, etc).|
+~C|T15DA0059|ud|IMPRESORA DE TINTA PARA CENTRALES ALGORITMICAS|400||3|
+~T|T15DA0059|Impresora matricial de tinta compatible con la centrales AE/SA-C23H, AE/SA-C83H y Puesto de Control.
+
+Se suministra con cable de 1,5 m., provisto de conectores CANNON y Centronic para su conexión con las centrales.|
+~C|T15DA00conv|ud|PANEL DE CONTROL DE EXTINCIÓN|747||3|
+~T|T15DA00conv|Panel AE/PX2C5 de control de Extinción Automática Convencional Serie C5.Desarrollado y fabricado por AGUILEARA ELECTRÓNICA según Norma UNE EN 12094-1. 
+Características:
+- Dos zonas de detección supervisada.
+- Zona de detección supervisada para pulsador de disparo de extinción.
+- Modo de funcionamiento programable: Doble detección, Cruzada y Mixta
+- Entrada supervisada para pulsador de paro de extinción.
+- Salida vigilada de evacuación y salida para cartel de disparo.
+- Llave de seleción de modo: Automático, Manual o Desarmado.
+- Display con indicación del tiempo restante para la descarga.
+- Tiempo de salida antes de la extinción programable entre 0 y 60 segundos.
+- Pulsadores de bloqueo y disparo ubicados en su panel frontal.
+- Dos entradas vigiladas independientes para supervisión de presostato o control de pesaje y control de flujo.
+- Dimensiones: 320 X 272 X 125 mm.,con capacidad para alojar 2 baterías de 12V/7Ah.
+- Fuente de alimentación de 24 V., 2 A., con cargador de baterías que garantizan la autonomía de sus funciones.
+- Tarjeta microprocesada que mantiene informada a la central algorítmica de su estado permanente.|
+~C|T15DC0001C5|ud|Detector óptico serie 100|31||3|
+~T|T15DC0001C5|Diseñado según norma UNE-23007/7.
+
+Formado por cámara oscura, diseñada con un laberinto que permite su entrar el humo pero no a la luz, provista de emisor y receptor que operan según el principio de luz dispersa y un circuito con la electrónica adecuada para un correcto control.
+
+Salida para indicador de alarma remota, estabilizador de tensión y chequeo automático de funcionamiento, visible en el led luminoso el cual queda enclavaddo cuando entra en alarma.
+
+Montado en carcasa de ABS blanco de 105 X 68 mm. de alto.
+
+Consumo: 60 uA. en reposo y 20 mA. en alarma.
+
+Zócalo convencional incluido.|
+~C|T15DC0012|ud|PULSADOR BLOQUEO EXTINCIÓN|20||3|
+~T|T15DC0012|Desarrollado y fabricado por AGUILERA ELECTRÓNICA, según Normativa EN-54-11.
+
+Equipado con: Microrruptor, led de alarma, sistema de cumprobación con llave de rearme y lámina de plástico calibrada para que se enclave y no rompa.
+
+Ubicado en caja de ABS de 95 X 95 X 30 mm.|
+~C|T15DC0013|ud|PULSADOR DISPARO EXTINCIÓN|20||3|
+~T|T15DC0013|Desarrollado y fabricado por AGUILERA ELECTRÓNICA, según Normativa EN-54-11.
+
+Equipado con: Microrruptor, led de alarma, sistema de cumprobación con llave de rearme y lámina de plástico calibrada para que se enclave y no rompa.
+
+Ubicado en caja de ABS de 95 X 95 X 30 mm.|
+~C|T15DC0021|ud|RETENEDOR ELECTROMAGNETICO CON SELECTOR|74.5||3|
+~T|T15DC0021|Formado por: 
+
+Electroimán con selector para doble hoja mecanizado en caja metálica lacada en blanco, de fijación mural y placa de tracción con rótula de adaptación que se fija en la hoja móvil de la puerta.
+
+Dotado con un pulsador manual que al pulsarle corta la alimentación del electroimán liberando la puerta, que se cerrará por la presión del muelle.
+
+Fuerza de tracción 40 Kg.
+Consumo 83 mA. a 24 Vcc.|
+~C|T15DC0022|ud|RETENEDOR ELECTROMAGNETICO|55||3|
+~T|T15DC0022|Electroimán mecanizado en caja metálica lacada en blanco, de fijación mural y placa de tracción con rótula de adaptación que se fija en la hoja móvil de la puerta.
+
+Dotado con un pulsador manual que al pulsarle corta la alimentación del electroimán liberando la puerta, que se cerrará por la presión del muelle.
+
+Fuerza de tracción 40 Kg.
+Consumo 83 mA. a 24 Vcc.|
+~C|T15DC0031|ud|AE/V-ASF23 SIRENA ELECTRONICA CON FOCO|93||3|
+~T|T15DC0031|Fabricada en aleación especial que amplifica su resonancia. Provista de micromotor para accionar el mecanismo de sonería, pintada en rojo y serigrafiada con la palabra "FUEGO".
+
+Alimentación: 24 V. 
+
+Consumo: 30 mA.
+
+Nivel sonoro: 110 dB.|
+~C|T15DC0033asf23|ud|SIRENA ELECTRÓNICA BITONAL CON FLASH|153||3|
+~T|T15DC0033asf23|Sirena óptico-acustica bitonal AE/SA-ASF23, con aislador incorporado, certificada segun EN 54-23 y EN 54-3, conectada al bucle algorítmico de detección, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos,incluido el entubado correspondiente, con certificado CPR . 
+Totalmente montado, probado y funcionando|
+~C|T15DC0033asf23wp|ud|SIRENA ELECTRÓNICA BITONAL CON FLASH|174.8||3|
+~T|T15DC0033asf23wp|Sirena óptico-acustica bitonal AE/SA-ASF23, con aislador incorporado, certificada segun EN 54-23 y EN 54-3, conectada al bucle algorítmico de detección, cableado hasta la Central de Detección y Alarma mediante  manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos,incluido el entubado correspondiente, con certificado CPR . 
+Totalmente montado, probado y funcionando|
+~C|T15DC0037|ud|CARTEL DE EXTINCION DISPARADA|115||3|
+~T|T15DC0037|Formado por sirena piezoeléctrica y lámpara incandescente que ilumina la leyenda de "NO ENTRAR EXTINCIÓN DISPARADA".
+
+Alimentado a 24 V., consumo en alarma 95 mA.|
+~C|T15DC0062|ud|FUENTE DE ALIMENTACION DE 24 V.|620||3|
+~T|T15DC0062|Fuente de alimentación estabilizada, cortocircuitable con cargador de baterías.
+
+Provísta con voltímetro y amperímetro para comprobar la tensión y la intensidad que está suministrando en cada momento, ventilador para la refrigeración de sus componentes y pilotos indicadores de presencia de red, baterías y conectado.
+
+Ubicada en cabina metálica con capacidad para 2 baterías de 15 Amp.
+
+Alimentación 220 V. c.a.
+
+Salida 24 V. c.c. 5 Amp.
+
+Medidas: 420 X 400 X 150 mm.|
+~C|T15DC0065M|ud|BATERIAS DE EMERGENCIA 12 V. 15 A|97.5||3|
+~T|T15DC0065M|Baterías de emergencia autorrecargables sin mantenimiento.|
+~C|T15EG0DR22|ud|DIFUSOR TROMPETA PARA CO2 DE 1/2" CALIBRADO|53||3|
+~T|T15EG0DR22|Difusor radial para extinción automática mendiante agente extintor CO2, calibrado según isométrica facilitada por el fabricante AGUILERA EXTINICION, de diámetro 1/2"|
+~C|T15EG2DR1IG55IG55|ud|Difusor radial de 1 "|61||3|
+~T|T15EG2DR1IG55IG55|Difusor radial  de 1 "|
+~C|T1FLXWC|ud|Flash para montaje en pared. Certificada EN 54-23.Referencia Referencia AE/V-AFLXC1|70.4||3|
+~T|T1FLXWC|Flash para montaje en pared. Tipo W-2.4-7.5. CERTIFICADO EN 54-23. Referencia AE/V-AFLXC1, con base baja AE/V-ASBB
+longitud de cobertura 7.5 m.
+Tecnología led que garantiza una intensidad luminosa de 0.4 lux/m2 en todo el área.
+Frecuencia de Flash seleccionable entre 1 Hz y 0.5 Hz.
+Consumo máximo 25 mA. Protección IP65 con base alta.|
+~C|T1difusod1d|ud|Difusor de acero inoxidable para el sistema de extinción para cocinas.|42||3|
+~T|T1difusod1d|Difusor de un caudal direccional,  de acero inoxidable , de 3/8 " hembra, para el sistema de extinción para cocinas SFEGUARD.
+
+Totalmente montado, probado y funcionando.|
+~C|T1difusorcocina|ud|Difusor de acero inoxidable para el sistema de extinción para cocinas.|42||3|
+~C|T1difusord1g|ud|Difusor de acero inoxidable para el sistema de extinción para cocinas.|42||3|
+~T|T1difusord1g|Difusor de un caudal con cobertura alta,  de acero inoxidable , de 3/8 " hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD1G.|
+~C|T1difusord2d|ud|Difusor de acero inoxidable para el sistema de extinción para cocinas.|42||3|
+~C|TUBAISI304|m|Tubería AISI 304 de 16 mm|48.94||0|
+~T|TUBAISI304|Suministro y montaje de Tubería formada por tubo de acero inoxidable clase 1.4301 según UNE-EN 10088-1 (AISI 304), con soldadura longitudinal, de 18 mm de diámetro exterior y 0,7 mm de espesor, serie 1 según UNE-EN 10312. Instalación en superficie. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.|
+~D|TUBAISI304
+|O01C00003\\0.5
+\tuberiaAISI304\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|TUB_D_0_5P_01|ml|Tubería ASTM A106 GRADO B SCH40 D1/2" incluso soporteria y pequeños accesorios|23.8|071121|3|
+~T|TUB_D_0_5P_01|Tubería ASTM A106 GRADO B SCH40 D1/2"|
+~C|TUB_D_1P|ml|Tubería ASTM A106 GRADO B SCH40 D1"|15.74|071121|3|
+~T|TUB_D_1P|Tubería ASTM A106 GRADO B SCH40 D1/2"|
+~C|TUB_D_1P_01|ml|Tubería ASTM A106 GRADO B SCH40 D1" incluso soporteria y pequeños accesorios|28.7|071121|3|
+~T|TUB_D_1P_01|Tubería ASTM A106 GRADO B SCH40 D1"|
+~C|TUB_D_1_1_2|ml|Tubería ASTM A106 GRADO B SCH40 D11/2" incluso soporteria y pequeños accesorios|31|071121|3|
+~T|TUB_D_1_1_2|Tubería ASTM A106 GRADO B SCH40 D1/2"|
+~C|TUB_D_1_2P|ml|Tubería ASTM A106 GRADO B SCH40 D1/2"|10|071121|3|
+~T|TUB_D_1_2P|Tubería ASTM A106 GRADO B SCH40 D1/2"|
+~C|TUB_D_2P_01|ml|Tubería ASTM A106 GRADO B SCH40 D2" incluso soporteria y pequeños accesorios|39.11|071121|3|
+~T|TUB_D_2P_01|Tubería ASTM A106 GRADO B SCH40 D2"|
+~C|TUB_D_3P|ml|Tubería ASTM A106 GRADO B SCH40 D3" incluso soporteria y pequeños accesorios|56.9|071121|3|
+~T|TUB_D_3P|Tubería ASTM A106 GRADO B SCH40 D3"|
+~C|VAR#||VARIOS|147118.81|071121|0|
+~T|VAR#|VARIOS|
+~D|VAR#
+|MA_PA_INC_MO#\\1
+\OB_CIV#\\1
+\|
+~C|XT7X1040|m²|Desmontaje y reposición de falso techo registrable|2.32||0|
+~T|XT7X1040|Desmontaje de falso techo registrable con medios manuales y recuperación del material para su posterior montaje en el mismo emplazamiento, sin afectar a la estabilidad de los elementos contructivos a los que sustenta. Incluso p/p de acopio y protección del material desmontado en obra hasta su posterior montaje, limpieza, acopio, retirada y carga manual de escombros sobre camion o contenedor. Totalmente montado.|
+~D|XT7X1040
+|M01A0030\\0.08
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|compuertaDUX300|ud|Compuerta de alivio de presión. Para AGENTES QUIMICOS. referencia :AEX/CVF300|2937.47||0|
+~T|compuertaDUX300|Suministro y montaje de Compuerta de alivio de presión, Referencia AEX/CVFL300, FVA m2 100pA= 0.27/0.27 de Aguilera Extinción o equivalente, compuerta de venteo válida para el venteo de picos de presión positivos producidos por la descarga de gases inertes, y picos negativos/positivos producidos por la descarga de agentes limpios, con solo quitar un tornillo. Compuertas de venteo de presión ponderadas en peso.
+VÁLIDAS PARA TODOS LOS AGENTES GASEOSOS DE EXTINCIÓN DE INCENDIOS
+• Ventilación bidireccional
+• Construcción soldada de acero
+• Fácil de instalar
+• Cumple con la guía de la FIA
+Las lamas de la compuerta comienzan a abrirse a más de 60 Pascal y están completamente abiertas a una presión de 80 Pascal. El diseño especial proporciona un área de ventilación libre del 90% para presiones positivas y negativas. La ventilación de presión negativa se utiliza cuando se ventilan agentes químicos limpios, tales como el FK-5-1-12 y el HFC227ea con solo quitar un tornillo de seguridad en la base de la compuerta de venteo.
+Características y beneficios.
+• 4 horas de resistencia al fuego
+• 90% de área de ventilación libre
+• Bridas de 100 mm para AEX/CVF700 y AEX/CVF1000
+• Construcción soldada sólida.
+• Diseño estéticamente agradable
+• Protección pico positivo y pico negativo.
+Totalmente montado, probado y funcionando.|
+~D|compuertaDUX300
+|COMPUERTADUX300\\1
+\AGUDESC018\\4
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|compuertaF1000|ud|Compuerta de alivio de presión. Para AGENTES QUIMICOS. referencia :AEX/CVF1000|5850.15||0|
+~T|compuertaF1000|Suministro y montaje de Compuerta de alivio de presión. Para AGENTES QUIMICOS. referencia: AEX/CVF1000 de Aguilera Extinción o equivalente, FVA m2 100pA= 0.92/0.92, compuerta de venteo válida para el venteo de picos de presión positivos producidos por la descarga de gases inertes, y picos negativos/positivos producidos por la descarga de agentes limpios, con solo quitar un tornillo. Compuerta de venteo de presión ponderada en peso.
+VÁLIDA PARA TODOS LOS AGENTES GASEOSOS DE EXTINCIÓN DE INCENDIOS
+• Ventilación bidireccional
+• Construcción soldada de acero
+• Fácil de instalar
+• Cumple con la guía de la FIA
+Las lamas de la compuerta comienzan a abrirse a más de 60 Pascal y están completamente abiertas a una presión de 80 Pascal. El diseño especial proporciona un área de ventilación libre del 90% para presiones positivas y negativas. La ventilación de presión negativa se utiliza cuando se ventilan agentes químicos limpios, tales como el FK-5-1-12 y el HFC227ea con solo quitar un tornillo de seguridad en la base de la compuerta de venteo.
+Características y beneficios.
+• 4 horas de resistencia al fuego
+• 90% de área de ventilación libre
+• Bridas de 100 mm para AEX/CVF700 y AEX/CVF1000
+• Construcción soldada sólida.
+• Diseño estéticamente agradable
+• Protección pico positivo y pico negativo.
+Totalmente montada, probada y funcionando.|
+~D|compuertaF1000
+|COMPUERTADUX3f000\\1
+\AGUDESC018\\2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|d111DIS|ud|Kit de asistencias para discapacitados, referencia AE/DDA|133||3|
+~T|d111DIS|Kit de asistencias para discapacitados, referencia AE/DDA
+
+El Kit de asistencia incluye:
+- Boton de reset
+- Indicador luminoso
+- Fuente de alimentación
+- Letrero
+- Módulo y control de aviso
+
+Totalmente montado, probado y funcionando.|
+~C|djfusk|ud|Andamio para interiores verticales.|27.05||3|
+~T|djfusk|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|europaIV|1|Puesto de Control EUROPA IV|8982.69||0|
+~T|europaIV|Suministro y montaje de puesto de control Europa IV o equivalente, sistema de control gráfico de instalaciones con software ejecutable referencia SGE-400LB instalado con llave de protección
+Formado por el siguiente hardware:
+• Un ordenador con teclado y ratón.
+• Capacidad para gestionar todos los planos de planta o sectores de uno o varios edificios, con todos los elementos de la instalación.
+• Una impresora color de inyección de tinta, para imprimir listados de personalización, alarmas pendientes,históricos de incidencias...etc.
+• Un monitor TFT de 19” de alta resolución.
+• Un convertidor RS-232/RS-485 (en modelo AE/SA-PC1).
+• Una fuente de alimentación ininterrumpida (SAI).
+Debera tener las siguientes prestaciones:
+- Sistema operativo Microsoft Windows XP Professional o superior.
+- Representación gráfica de toda la instalación, permitiendo el uso de planos llave por sectores de incendios.
+- Se pueden definir en cada plano botones activos para poder realizar acciones de manera más sencilla, tales como: silenciar tonos de aviso, reponer alarmas, cambiar el modo de funcionamiento del sistema, realizar saltos a planos determinados...
+- Manejo total del sistema mediante ratón o teclado.
+- Se pueden restringir , mediante claves, el acceso de personas ajenas al sistema de las funciones del puesto de control, así como asignar a cada usuario su operatividad mediante la asignación de niveles.
+- Listado histórico de todas las incidencias producidas en la instalación y su evolución.
+- Símbolos de elementos activos totalmente definibles por el usuario.
+Totalmente instalado.|
+~D|europaIV
+|EUROPAIV\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|mt12psp010aeb|m²|Placa de yeso laminado A / UNE-EN 520 - 1200 / 3000 / 15 / con los bordes longitudinales afinados, estándar N "PLADUR", Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1.|8.41||3|
+~C|mt35cti105r|Ud|Toma de corriente para empotrar CETAC 3P+T 6 h de 32 A a 380-415 V, color rojo, con grados de protección IP44 e IK09.|21|310526|3|
+~T|mt35cti105r|Toma de corriente para empotrar CETAC 3P+N+T 6 h de 32 A a 200-240/346-415 V, color rojo, con grados de protección IP44 e IK09, según UNE-EN IEC 60309-1 y UNE-EN IEC 60309-2, con elementos de fijación.|
+~C|mt35pry023L|m|Cable eléctrico multiconductor, Afumex Class Firs (AS+) "PRYSMIAN", tipo SZ1-K (AS+), tensión nominal 0,6/1 kV, de alta seguridad y resistencia al fuego (AS+), reacción al fuego clase Cca-s1b,d1,a1, con conductores de cobre recocido, de 5G10 mm² de sección, aislamiento de silicona, cubierta de poliolefina termoplástica, de tipo Afumex Z1, de color naranja, y con las siguientes características: no propagación de la llama, no propagación del incendio, baja emisión de humos opacos, reducida emisión de gases tóxicos, libre de halógenos, nula emisión de gases corrosivos, resistencia al fuego, resistencia a la absorción de agua, resistencia al frío y resistencia a los rayos ultravioleta. Según UNE 211025.|13||3|
+~C|persiana.EXP300|ud|Persiana para compuertas de agentes quimicos. Referencia AEX/CVFL300|1078.6||0|
+~T|persiana.EXP300|Suministro y montaje de Persianas para protección de las compuertas AEX/CVF300, Referencia AEX/CVFL300 de Aguilera Extinción o equivalente, diseñadas para proporcionar el mínimo nivel de resistencia y mantener el área de venteo de las compuertas Flow2, esta no se ve reducida al incorporar la persiana. Las unidades están pintadas RAL9006 Gris Plateado con acabado en polvo. Ofrecen una alta resistencia a la entrada partículas del exterior. La instalación se realiza atornillando la persiana en los laterales interiores de la compuerta de venteo, que junto a un sellante garantizan la estanqueidad del conjunto.
+Referencia AEX/CVFL300 para la compuerta AEX/CVF300.
+• Ventilación bidireccional
+• 90% de área de ventilación libre
+• Acero soldado
+• Fácil de instalar
+• Cumple con la guía de la FIA
+Totalmente montado, probado y funcionando.|
+~D|persiana.EXP300
+|persinaEXP500\\1
+\AGUDESC018\\2
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|persianaf1000|ud|Persiana para compuertas de agentes quimicos. Referencia AEX/CVFL1000|2522.86||0|
+~T|persianaf1000|Suministro y montaje de Persianas para protección de las compuertas AEX/CVF1000, Referencia AEX/CVFL1000 de Aguilera Extinción o equivalente, diseñadas para proporcionar el mínimo nivel de resistencia y mantener el área de venteo de las compuertas Flow2, esta no se ve reducida al incorporar la persiana. Las unidades están pintadas RAL9006 Gris Plateado con acabado en polvo. Ofrecen una alta resistencia a la entrada partículas del exterior. La instalación se realiza atornillando la persiana en los laterales interiores de la compuerta de venteo, que junto a un sellante garantizan la estanqueidad del conjunto.
+Referencia AEX/CVFL1000 para la compuerta AEX/CVF1000.
+• Ventilación bidireccional
+• 90% de área de ventilación libre
+• Acero soldado
+• Fácil de instalar
+• Cumple con la guía de la FIA
+Totalmente montado, probado y funcionando.|
+~D|persianaf1000
+|persinaf000\\1
+\AGUDESC018\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|persinaEXP500|Ud|Compuerta de alivio de presión por promedio de peso con doble acción para presiones positivas y negativas. Para AGENTES QUIMICOS.|741||3|
+~T|persinaEXP500|Compuerta de alivio de presión por promedio de peso con doble acción para presiones positivas y negativas. Para AGENTES QUIMICOS.
+
+Referencia AEX/CVFL300.
+incluye: compuerta, sujeciones, etiquetas de seguridad y manuel de instrucciones.
+
+FVA negativo : 2120 cm2
+FVA positivo: 1280 cm2
+
+
+Totalmente montado, probado y funcionando.|
+~C|persinaf000|Ud|Persiana para compuertas de agentes quimicos. Referencia AEX/CVFL1000|1850||3|
+~T|persinaf000|Las persianas de protección para las compuertas de venteo Flow2 están diseñadas para
+proporcionar el mínimo nivel de resistencia y mantener el área de venteo de las compuertas
+Flow2, esta no se ve reducida al incorporar la persiana.
+Las unidades están pintadas RAL9006 Gris Plateado con acabado en polvo. Ofrecen una
+alta resistencia a la entrada partículas del exterior. La instalación se realiza atornillando
+la persiana en los laterales interiores de la compuerta de venteo, que junto a un sellante
+garantizan la estanqueidad del conjunto.
+Referencia AEX/CVFL1000 para la compuerta AEX/CVF1000.
+España: Madrid A Coruña Barcelona Valencia Sevilla Las Palmas
+• Ventilación bidireccional
+• 90% de área de ventilación libre
+• Acero soldado
+• Fácil de instalar
+• Cumple con la guía de la FIA
+Totalmente montado, probado y funcionando.|
+~C|personalizacionC8|ud|Personalización Puesto Europa IV para centrales AE/SA-C8.|3351.75||0|
+~T|personalizacionC8|Personalización Puesto Europa IV o equivalente, personalización 250 P de software SEG-400L, 
+
+Personalización con los planos de la instalación y todas las maniobras programadas, según las necesidades concretas en cada caso.
+
+Incluso la instalación y la conexión desde la central del Edificio hasta el puesto de control, mediante Manguera libre de Halógenos de 3 conductores de 0.75 mm2 de baja capacidad, apantallados con una cinta de aluminio más hilo de drenaje. Recomendada para las conexiones serie RS-485 de las redes de Aguilera Electrónica. Cumple las normas EN 60265-2-1, EN 50266, EN 50267-2 y EN50268. Totalmente programado, probado y funcionando.|
+~D|personalizacionC8
+|PersonalizacionAESAC8\\1
+\%0.23\\0.23
+\%0.09_\\0.09
+\|
+~C|tuberiaAISI304|m|Tubería AISI 304 de 16 mm|4|250526|3|
+~T|tuberiaAISI304|sas|
+~M|DET#\europaIV|1\1\|1||
+~M|DET#\personalizacionC8|1\2\|1||
+~M|DET#\AGE_46|1\3\|1||
+~M|DET#\D15DA008|1\4\|4||
+~M|DET#\AE_SA_TCR|1\5\|1||
+~M|DET#\D15DA0001opi|1\6\|1427|
+\Planta Primera\697\\\\
+\Planta Baja\554\\\\
+\Sotano 1\176\\\\|
+~M|DET#\D15DA0001opiV|1\7\|435|
+\Sótano -2\132\\\\
+\Entreplanta\120\\\\
+\Planta cubierta\183\\\\|
+~M|DET#\D27CAA0030|1\8\|88|
+\Sótano -1\62\\\\
+\Planta baja\8\\\\
+\Planta Primera\18\\\\|
+~M|DET#\DX7CAA0030|1\9\|12|
+\Entreplanta\12\\\\|
+~M|DET#\D15DA000CD|1\10\|670|
+\Entreplanta\670\\\\|
+~M|DET#\D15DA0061a|1\11\|71|
+\Sótano -1\16\\\\
+\Planta Baja\24\\\\
+\Planta Primera\31\\\\|
+~M|DET#\D15DA0061aV|1\12\|42|
+\Sótano -2\13\\\\
+\Entreplanta\11\\\\
+\Planta cubierta\18\\\\|
+~M|DET#\D15DA0072asf23|1\13\|77|
+\Sótano-1\21\\\\
+\Planta Baja\24\\\\
+\Planta Primera\32\\\\|
+~M|DET#\D15DA0072asf23V|1\14\|45|
+\Sótano -2\16\\\\
+\Entreplanta\11\\\\
+\Planta cubierta\18\\\\|
+~M|DET#\D15DA0072asf23wp|1\15\|27|
+\Sótano -1\10\\\\
+\Planta Baja\8\\\\
+\Planta 1\8\\\\
+\Entreplanta\1\\\\|
+~M|DET#\AGU30103|1\16\|18|
+\Sótano-1\1\\\\
+\Planta Baja\6\\\\
+\Planta Primera\8\\\\
+\Entreplanta\3\\\\|
+~M|DET#\DISC|1\17\|15|
+\Sótano-1\1\\\\
+\Planta Baja\6\\\\
+\Planta Primera\8\\\\|
+~M|DET#\D15FLXWC|1\18\|15|
+\Sótano-1\1\\\\
+\Planta Baja\6\\\\
+\Planta Primera\8\\\\|
+~M|DET#\D15DA0050A|1\19\|3|
+\Sótano -2\3\\\\|
+~M|DET#\D15DA0051A|1\20\|100|
+\Sótano -2\8\\\\
+\Sótano-1\22\\\\
+\Entreplanta\3\\\\
+\Planta Baja\32\\\\
+\Planta Primera\35\\\\|
+~M|DET#\AGU30103062s|1\21\|133|
+\Sótano -2\6\\\\
+\Sótano-1\14\\\\
+\Entreplanta\16\\\\
+\Planta Baja\26\\\\
+\Planta Primera\31\\\\
+\Planta cubierta\40\\\\|
+~M|DET#\AGU3010306|1\22\|3|
+\Sótano -2\3\\\\|
+~M|DET#\D15DC0062|1\23\|11|
+\Sótano-1\1\\\\
+\Entreplanta\1\\\\
+\Planta Baja\3\\\\
+\Planta Primera\4\\\\
+\Planta cubierta\2\\\\|
+~M|DET#\AGU3010306se|1\24\|202|
+\Sótano-1\15\\\\
+\Entreplanta\19\\\\
+\Planta Baja\32\\\\
+\Planta Primera\23\\\\
+\Planta cubierta\113\\\\|
+~M|EXT_CO2#\D15DA004conv|2\1\1\|5|
+\Centro de Transformación\4\\\\
+\Sala G.E.\1\\\\|
+~M|EXT_CO2#\AGU4030401011p80|2\1\2\|1|
+\Extincion CO2\1\\\\|
+~M|EXT_CO2#\AEXCO|2\1\3\|536|
+\Sala G.E.\536\\\\|
+~M|EXT_CO2#\D15EG0DR382|2\1\4\|24|
+\Centro de Transformación\8\\\\
+\Sala G.E.\16\\\\|
+~M|EXT_CO2#\AEX_BPP|2\1\5\|1||
+~M|EXT_CO2#\AEX_SDR|2\1\6\|5|
+\Centro de Transformación\4\\\\
+\Sala G.E.\1\\\\|
+~M|EXT_CO2#\AEX_VDAR1|2\1\7\|4|
+\Centro de Transformación\4\\\\|
+~M|EXT_CO2#\AEX_VDAR3|2\1\8\|1|
+\Sala G.E.\1\\\\|
+~M|EXT_CO2#\DX5PX2D_61IG51|2\1\9\|12|
+\Tuberías reparto Grupo Electrógeno\2\6.000\\\
+\\\\\\|
+~M|EXT_CO2#\DX5PX2DQ61IG51|2\1\10\|360|
+\Línea principal\4\50.000\\\
+\Alimentación difusores trompeta CT\16\2.000\\5.000\
+\\\\\\|
+~M|EXT_CO2#\D15DC5001|2\1\11\|16|
+\Centro de Transformación\8\\\\
+\Grupo Electrógeno\8\\\\|
+~M|EXT_IG55#\D15DA004conv|2\2\1\|2|
+\Almacén Productos de Limpieza\1\\\\
+\Archivo\1\\\\|
+~M|EXT_IG55#\AGU3IG4120|2\2\2\|1|
+\Almacén de procutos de limpieza\1\\\\|
+~M|EXT_IG55#\AGUIG12140|2\2\3\|2|
+\Archivo\2\\\\|
+~M|EXT_IG55#\D15XG2DZ61IG51|2\2\4\|20|
+\Salida conjunto botellas archivo\1\20.000\\\|
+~M|EXT_IG55#\D15RX2DM61IG51|2\2\5\|25|
+\Distribución en archivo\25\\\\|
+~M|EXT_IG55#\D15PX2DQ61IG51|2\2\6\|72|
+\Ramales archivo\5\5.000\\\
+\\4\3.000\\\
+\Distribución almacen productos limpieza\1\35.000\\\|
+~M|EXT_IG55#\D15EG2DR61IG55|2\2\7\|10|
+\Almacén de procutos de limpieza\1\\\\
+\Archivo\9\\\\|
+~M|EXT_IG55#\compuertaDUX300|2\2\8\|1|
+\Almacén de productos de limpieza\1\\\\|
+~M|EXT_IG55#\persiana.EXP300|2\2\9\|1|
+\Almacén de productos de limpieza\1\\\\|
+~M|EXT_IG55#\compuertaF1000|2\2\10\|1|
+\Archivo\1\\\\|
+~M|EXT_IG55#\persianaf1000|2\2\11\|1|
+\Archivo\1\\\\|
+~M|EXT_IG55#\D15DC5001|2\2\12\|15|
+\Almacén Productos de Limpieza\2\\\\
+\Archivo\13\\\\|
+~M|EXT_CAMP#\AGucampana12|2\3\1\|1|
+\CAMPANA 1\1\\\\|
+~M|EXT_CAMP#\AGucampana9|2\3\2\|3|
+\CAMPANA 2\1\\\\
+\CAMPANA 6\1\\\\
+\CAMPANA 7\1\\\\|
+~M|EXT_CAMP#\AGucampana|2\3\3\|3|
+\CAMPANA 3\1\\\\
+\CAMPANA 4-HORNO\1\\\\
+\CAMPANA 5- MARMITA DE GAS\1\\\\|
+~M|EXT_CAMP#\AGU4actuadorSWITCH|2\3\4\|7|
+\CAMPANA 1\1\\\\
+\CAMPANA 2\1\\\\
+\CAMPANA 3\1\\\\
+\CAMPANA 4-HORNO\1\\\\
+\CAMPANA 5- MARMITA DE GAS\1\\\\
+\CAMPANA 6\1\\\\
+\CAMPANA 7\1\\\\|
+~M|EXT_CAMP#\D1difusord1d|2\3\5\|15|
+\CAMPANA 1\2\\\\
+\CAMPANA 2\2\\\\
+\CAMPANA 3\1\\\\
+\CAMPANA 4-HORNO\2\\\\
+\CAMPANA 5- MARMITA DE GAS\2\\\\
+\CAMPANA 6\3\\\\
+\CAMPANA 7\3\\\\|
+~M|EXT_CAMP#\D1difusd1g|2\3\6\|14|
+\CAMPANA 1\6\\\\
+\CAMPANA 3\2\\\\
+\CAMPANA 4-HORNO\1\\\\
+\CAMPANA 5- MARMITA DE GAS\1\\\\
+\CAMPANA 6\2\\\\
+\CAMPANA 7\2\\\\|
+~M|EXT_CAMP#\D1difusord2d|2\3\7\|6|
+\CAMPANA 1\2\\\\
+\CAMPANA 2\1\\\\
+\CAMPANA 3\1\\\\
+\CAMPANA 6\1\\\\
+\CAMPANA 7\1\\\\|
+~M|EXT_CAMP#\D1difusoRd2d|2\3\8\|4|
+\CAMPANA 2\2\\\\
+\CAMPANA 6\1\\\\
+\CAMPANA 7\1\\\\|
+~M|EXT_CAMP#\TUBAISI304|2\3\9\|75|
+\Extinción Campanas\75\\\\|
+~M|EXT_CAMP#\AGU3010307|2\3\10\|7|
+\CAMPANA 1\1\\\\
+\CAMPANA 2\1\\\\
+\CAMPANA 3\1\\\\
+\CAMPANA 4-HORNO\1\\\\
+\CAMPANA 5- MARMITA DE GAS\1\\\\
+\CAMPANA 6\1\\\\
+\CAMPANA 7\1\\\\|
+~M|EXT_MOV#\D27BAA0020|2\4\1\|11|
+\Farmacia\4\\\\
+\zona capilla\4\\\\
+\Escaleras sotano 2\3\\\\|
+~M|EXT_MOV#\D27BAC0020|2\4\2\|2|
+\Sala G.E.\1\\\\
+\Centro de Transformación\1\\\\|
+~M|EXT_MOV#\D27BAC0010|2\4\3\|1|
+\Varios\1\\\\|
+~M|SEN_SEC#\D27FCB0070|3\1\|1|
+\Sotano 2\1\\\\|
+~M|SEN_SEC#\D27FCB0010|3\2\|15|
+\Sotano 2\15\\\\|
+~M|SEN_SEC#\D27FCA0060|3\3\|6|
+\Sotano 2\6\\\\|
+~M|SEN_SEC#\D27FEA0120|3\4\|5|
+\Almacen productos limpieza\1\\\\
+\Archivo\1\\\\
+\Sótano 2\3\\\\|
+~M|SEN_SEC#\D27DA0010|3\5\|239|
+\Sótano -2\18\\\\
+\Sótano-1\34\\\\
+\Entreplanta\14\\\\
+\Planta Baja\53\\\\
+\Planta Primera\60\\\\
+\Planta cubierta\20\\\\
+\Varios\40\\\\|
+~M|SEN_SEC#\D27EH0010|3\6\|100||
+~M|EPV#\CENTRAL_MEG|4\1\|1||
+~M|EPV#\LCE_06CWE|4\2\|388|
+\Sótano -2\6\\\\
+\Sótano -1\75\\\\
+\Entreplanta\20\\\\
+\Planta Baja\151\\\\
+\Planta Primera\136\\\\|
+~M|EPV#\LB8_UM06E|4\3\|87|
+\Sótano -2\16\\\\
+\Sótano -1\54\\\\
+\Entreplanta\17\\\\|
+~M|EPV#\LP1_UC20E_1|4\4\|10|
+\Sótano -2\10\\\\|
+~M|EPV#\LC7_UM06E3_AB|4\5\|441|
+\Planta Baja\242\\\\
+\Planta Primera\199\\\\|
+~M|EPV#\LHE_10GCE|4\6\|7|
+\Quirófanos\7\\\\|
+~M|BT#\BT_01|5\1\|1||
+~M|BT#\D18JEC0010|5\2\|6|
+\Tomas PCI\6\\\\|
+~M|BT#\D18I0020|5\3\|100|
+\Estación de llamada\2\10.000\\\
+\Tomas PCI\2\10.000\\\
+\Centralitas\4\15.000\\\|
+~M|BT#\DX8I0010|5\4\|35|
+\Linea desde Cuadro CE-DO hasta el Subcuadro DETECCION\1\35.000\\\|
+~M|GR#\D37A0010|6\1\|21.92|
+\Naturaleza no petrea\15.8\\\\
+\Naturaleza petrea\4.5\\\\
+\Otros residuos\1.62\\\\|
+~M|GR#\D37B0060|6\2\|21.92|
+\Naturaleza no petrea\15.8\\\\
+\Naturaleza petrea\4.5\\\\
+\Otros residuos\1.62\\\\|
+~M|GR#\D37CC0070|6\3\|2||
+~M|GR#\D37D0030|6\4\|0.3||
+~M|GR#\D37CC0080|6\5\|1||
+~M|GR#\D37CC0010|6\6\|4||
+~M|GR#\D37CB0070|6\7\|6.8||
+~M|SS_1#\SS5|7\1\1\|2080|
+\Ocho trabajadores durante 52 semanas una mascarilla diaria\8\52.000\5.000\\|
+~M|SS_1#\SS6|7\1\2\|2080|
+\Ocho trabajadores durante 52 semanas una mascarilla diaria\8\52.000\5.000\\|
+~M|SS_1#\SS7|7\1\3\|8||
+~M|SS_1#\SS8|7\1\4\|8||
+~M|SS_1#\SS9|7\1\5\|8||
+~M|SS_1#\SS10|7\1\6\|8||
+~M|SS_1#\SS11|7\1\7\|8||
+~M|SS_1#\D32BB0010|7\1\8\|10||
+~M|SS_1#\D32BB0040|7\1\9\|10||
+~M|SS_1#\SS2|7\1\10\|1||
+~M|SS_1#\SS3|7\1\11\|120||
+~M|SS_1#\SS4|7\1\12\|2||
+~M|SS_2#\D32DA0010|7\2\1\|12|
+\12 meses\12\\\\|
+~M|SS_2#\D32DA0020|7\2\2\|12|
+\12 meses\12\\\\|
+~M|SS_2#\D32DA0025|7\2\3\|12|
+\12 meses\12\\\\|
+~M|SS_2#\D32DA0030|7\2\4\|6|
+\Traer 3 casetas\3\\\\
+\Recoger 3 casetas\3\\\\|
+~M|SS_3#\D32DB0BN1|7\3\1\|10|
+\Según ESS\10\\\\|
+~M|SS_3#\D32DB0BN2|7\3\2\|10|
+\Según ESS\10\\\\|
+~M|SS_3#\D32DB0BN3|7\3\3\|4|
+\Previsión de 4 areas de trabajo independientes\4\\\\|
+~M|SS_3#\D32DB0BN4|7\3\4\|3|
+\Previsión obra\3\\\\|
+~M|SS_3#\D32DB0BN5|7\3\5\|30|
+\Demolición sotano -2\10\\\\
+\Varios resto obra\20\\\\|
+~M|MA_PA_INC_MO#\INC_NOCT|8\1\1\|5000|
+\Trabajo en Trafos\2\20.000\\\
+\Trabajo en quirófanos\2\20.000\\\
+\Trabajo en salas blancas (UCI, paritorio)\4\20.000\\\
+\Trabajos en urgencias\4\20.000\\\
+\Trabajos en hospital infantil\2\20.000\\\
+\Trabajos en hospitalización\4\40.000\\\
+\Trabajos en dialisis\2\20.000\\\
+\Trabajos varios (esterilización, fisioterapia, endoscopia)\2\60.000\\\
+\Trabajos en cafeterías\2\40.000\\\
+\Varios\1\4320.000\\\|
+~M|MA_PA_INC_MO#\D21SUMAND|8\1\2\|4|
+\4 equipos de trabajo de 2 personas\4\\\\|
+~M|MA_PA_INC_MO#\IMPREV|8\1\3\|1||
+~M|OB_CIV#\D01B0030|8\2\1\|14.295|
+\escaleras evacuacion sotano 2\3\3.250\\2.500\
+\a descontar huecos\-3\1.600\\2.100\|
+~M|OB_CIV#\DESMONTAJE|8\2\2\|1||
+~M|OB_CIV#\D01F0010|8\2\3\|22|
+\Sotano 2\16\\\\
+1\\\\\\
+\Sotano 2\6\\\\
+1\\\\\\
+2\\\\\\|
+~M|OB_CIV#\D07X1040|8\2\4\|25|
+\Paso de instalaciones\25\\\\|
+~M|OB_CIV#\XT7X1040|8\2\5\|3000|
+\Planta 1\1250\\\\
+\Planta baja \1250\\\\
+\Planta sótano 1\500\\\\|
+~M|OB_CIV#\D01D0040|8\2\6\|108|
+\Huecos en falso techo continuo\300\0.600\0.600\\|
+~M|OB_CIV#\DX0BA0030|8\2\7\|3000|
+\Detectores\1500\\\\
+\Altavoces\1500\\\\|
+~M|OB_CIV#\DinMet06E|8\2\8\|12|
+\Puertas sótano 2\4\3.000\\\|
+~M|OB_CIV#\D07I0010|8\2\9\|30||
+~M|OB_CIV#\D07AA0020|8\2\10\|22.515|
+\escaleras evacuacion sotano 2\3\3.250\\2.500\
+\a descontar huecos\-3\1.600\\2.100\
+\nueva puerta en pasillo\1\3.000\\4.000\
+\a descontar huecos\-1\1.800\\2.100\|
+~M|OB_CIV#\D07L0010|8\2\11\|28.59|
+\escaleras evacuacion sotano 2\6\3.250\\2.500\
+\a descontar huecos\-6\1.600\\2.100\|
+~M|OB_CIV#\D28AAA0030|8\2\12\|28.59|
+\escaleras evacuacion sotano 2\6\3.250\\2.500\
+\a descontar huecos\-6\1.600\\2.100\|
+~M|OB_CIV#\IF01|8\2\13\|8|
+\Paso de instalaciones\8\\\\|

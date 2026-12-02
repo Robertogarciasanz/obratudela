@@ -1,0 +1,2242 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|3\16\6\\0|3\2\\3\3\\2\2\2\-9\3\3\3\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|PRESUP_ACTUAL_IES_1_MAYO##||Rehabilitación de las canchas del IES Primero de Mayo-LPGC|259941.44|170524|0|
+~D|PRESUP_ACTUAL_IES_1_MAYO##
+|1#\\1
+\2#\\1
+\3#\\1
+\4#\\1
+\5#\\1
+\6#\\1
+\7#\\1
+\8#\\1
+\9#\\1
+\10#\\1
+\11#\\1
+\12#\\1
+\13#\\1
+\14#\\1
+\|
+~C|1#||DEMOLICIONES, DESMONTAJES Y MOV. DE TIERRAS|27570.13|170524|0|
+~D|1#
+|D01F0020-v\\366.355
+\D01F0010\\1
+\D01B0030\\80.565
+\D01E0090-cort\\41
+\D01E0040\\439.44
+\D01G0100-can\\84.2
+\D01E0090b\\11
+\D01E0100b\\94.339
+\D01E0010\\21.58
+\D01D0070\\91.235
+\D01A0060c\\4.44
+\D01J0010\\15
+\D02A0010\\142
+\D02D0030\\89.055
+\D02D0040\\194.448
+\D02D0020\\40.3
+\D02D0100\\27.7
+\D02D0070\\4.951
+\D02D0010\\4
+\D02C0010\\34.699
+\D02C0030\\10
+\D02G0010\\6
+\D01I0010b\\35.76
+\D02E0010\\0.001
+\D01E0100-t\\2
+\D01E0100-t2\\1
+\|
+~C|D01F0020-v|m²|Arranque vallado en suelo o muros.|12.44|200524|0|
+~T|D01F0020-v|Arranque de vallado anclado en pavimento o canto de muros, por medios manuales, con o sin recuperación, incluso elementos de anclaje y apoyo, limpieza y acopio de escombros a pie de obra.|
+~D|D01F0020-v
+|M01A0030\\0.35
+\M01A0020\\0.2
+\|
+~C|M01A0030|h|Peón|22.22||1|
+~T|M01A0030|Peón|
+~C|M01A0020|h|Oficial segunda|23.3||1|
+~T|M01A0020|Oficial segunda|
+~C|D01F0010|ud|Arranque carpintería de cualquier tipo.|15.77||0|
+~T|D01F0010|Arranque carpintería de cualquier tipo en tabiques, con o sin recuperación, incluso cerco, hojas y tapajuntas, con superficie de hueco < 5,0 m², por medios manuales, incluso limpieza, apilado y acopio de material a pie de obra.|
+~D|D01F0010
+|M01A0030\\0.5
+\M01A0020\\0.2
+\|
+~C|D01B0030|m²|Demolición tabique bloque horm. 15 a 25 cm|12.92||0|
+~T|D01B0030|Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01B0030
+|M01A0030\\0.5
+\QBC0010\\0.3
+\|
+~C|QBC0010|h|Martillo eléctrico manual picador.|6.02||2|
+~T|QBC0010|Martillo eléctrico manual picador.|
+~C|D01E0090-cort|m²|Corte pavim. horm. masa 10 cm espesor medios mecánicos.|9.56|220524|0|
+~T|D01E0090-cort|Corte de pavimento de hormigón en masa o similar de hasta 10 cms. de espesor por medios mecánicos, maquina cortadora de pavimento, replanteo y marcado, incluso acopio de escombros junto al lugar de carga.|
+~D|D01E0090-cort
+|M01A0030\\0.35
+\QBH0010\\0.3
+\|
+~C|QBH0010|h|Rozadora eléctrica 220 V|5.93||2|
+~T|QBH0010|Rozadora eléctrica 220 V|
+~C|D01E0040|m²|Demolición con compresor pavimento asfáltico.|8.32||0|
+~T|D01E0040|Demolición con compresor de pavimento asfáltico de hasta 8 cms de espesor y acopio de escombros a pie de obra.|
+~D|D01E0040
+|M01A0030\\0.23
+\QBB0010\\0.23
+\|
+~C|QBB0010|h|Compresor caudal 2,5 m³/min 2 martillos.|13.96||2|
+~T|QBB0010|Compresor caudal 2,5 m³/min 2 martillos.|
+~C|D01G0100-can|m|Desmontaje de canal recogida pluviales de hormigón|7.68|060525|0|
+~T|D01G0100-can|Desmontaje de canal recogida pluviales de hormigón, polímero o similar incluso rejilla superior, elementos de fijación y sujeción, acopio del material a pie de carga.|
+~D|D01G0100-can
+|M01A0030\\0.22
+\QBB0010\\0.2
+\|
+~C|D01E0090b|m|Demolición peldañeado de escalera h. masa 10 cm espesor medios mecánicos.|7.43|200524|0|
+~T|D01E0090b|Demolición de peldañeado escalera de hormigón en masa de 10 cms. de espesor medio y 27 cms. fondo, por medios mecánicos, incluso acopio de escombros junto al lugar de carga.|
+~D|D01E0090b
+|M01A0030\\0.12
+\QAA0020\\0.12
+\|
+~C|QAA0020|h|Retroexcavadora 72 kW|39.66||2|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~C|D01E0100b|m²|Demolición de asiento de grada ejecutado en hormigón armado|13.02|060525|0|
+~T|D01E0100b|Demolición de asiento de grada ejecutado en hormigón armado, de hasta 10 cms. de espesor con martillo compresor, hasta descubrimiento y liberación de perímetro de armadura, incluso corte y arranque de redondos de acero vistos o suelto, acopio de escombros junto al lugar de carga.|
+~D|D01E0100b
+|M01A0030\\0.3
+\M01A0010\\0.15
+\QBB0010\\0.2
+\|
+~C|M01A0010|h|Oficial primera|23.73||1|
+~T|M01A0010|Oficial primera|
+~C|D01E0010|m²|Demolición solado de baldosas cerám. terrazos ..|13.33||0|
+~T|D01E0010|Demolición de solado de terrazo, hormigón o cerámica y rodapié, por medios manuales, incluso retirada de atezado o solera ligera, limpieza y acopio de escombros a pie de obra.|
+~D|D01E0010
+|M01A0030\\0.6
+\|
+~C|D01D0070|m²|Picado enfoscado mortero cem. en vertical.|12.62||0|
+~T|D01D0070|Picado de enfoscado de mortero de cemento en paramentos verticales y cantos, con martillo eléctrico manual, dejando el soporte al descubierto, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01D0070
+|M01A0030\\0.5
+\QBC0010\\0.25
+\|
+~C|D01A0060c|m²|Picado y demolición de capa superficial dañada en vigas|26.28|240524|0|
+~T|D01A0060c|Picado y demolición de capa superficial dañada en vigas o zapatas de hormigón armado, con martillo rompedor, hasta descubrimiento y liberación de perímetro de armadura; por medios manuales, incluso limpieza y acopio de material sobrante a pie de obra. Medido en espesor de 40mm, por capas.|
+~D|D01A0060c
+|M01A0030\\0.9
+\QBB0010\\0.45
+\|
+~C|D01J0010|m²|Apeo de estructura altura hasta 6m.|40.78||0|
+~T|D01J0010|Apeo de estructura con altura máxima de 6 m, realizado con puntales y sopandas metálicas o de madera, y durmiente de apoyo de madera, incluso preparación de apoyo y posterior desapeo, vertical o inclinada sobre muro.|
+~D|D01J0010
+|M01A0010\\0.8
+\M01A0030\\0.9
+\E31AA0030\\1
+\|
+~C|E31AA0030|ud|Elementos metálicos p/apeos para 1 m²|1.8||3|
+~T|E31AA0030|Elementos metálicos para apeos (puntales y sopandas), para un m²|
+~C|D02A0010|m²|Desbroce y limpieza medios mecánicos.|2.93||0|
+~T|D02A0010|Desbroce y limpieza de terrenos con medios mecánicos, con carga sobre camión, sin transporte. La medición se hará sobre perfil.|
+~D|D02A0010
+|M01A0030\\0.03
+\QAA0080\\0.03
+\|
+~C|QAA0080|h|Pala cargadora sobre cadenas, 186 kW|75.24|261110|2|
+~T|QAA0080|Pala cargadora sobre cadenas, 186 kW, peso en orden de trabajo 20220 kg|
+~C|D02D0030|m³|Relleno medios mecánicos con zahorra artificial|33.33||0|
+~T|D02D0030|Relleno de zahorra artificial, con medios mecánicos, compactado por capas de 30 cm (o menor), al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0030
+|M01A0030\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\E01CG0060\\1
+\|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 96 kW|46.82||2|
+~T|QAA0070|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~C|QAA0160|h|Compactador de suelo 65 kW|45.07|261110|2|
+~T|QAA0160|Compactador de suelo 65 kW, peso en orden de trabajo 7210 kg|
+~C|QAF0010|h|Camión caja fija con cisterna/agua de 10 t|54.98||2|
+~T|QAF0010|Camión de caja fija con cisterna para agua con carga máxima autorizada de 10 t|
+~C|E01CG0060|m³|Zahorra artificial (todo en uno)|29.36||3|
+~T|E01CG0060|Zahorra artificial (todo en uno)|
+~C|D02D0040|m³|Relleno medios mecánicos con grava|36.42|061113|0|
+~T|D02D0040|Relleno de grava, con medios mecánicos, compactado por capas de 30 cm (o menor), al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0040
+|M01A0030\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\E01CB0100\\1
+\|
+~C|E01CB0100|m³|Arido machaqueo 16-32 mm|32.45||3|
+~T|E01CB0100|Arido machaqueo 16-32 mm|
+~C|D02D0020|m³|Relleno medios mecánicos productos préstamo|7.03||0|
+~T|D02D0020|Relleno con medios mecánicos, con productos de préstamo, compactado por capas de 30 cm, al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0020
+|M01A0030\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\E01CH0010\\1
+\|
+~C|E01CH0010|m³|Productos de préstamos para rellenos.|3.06||3|
+~T|E01CH0010|Productos de préstamos para rellenos.|
+~C|D02D0100|m²|Compactado superficial tierras apisonadora manual|6.04||0|
+~T|D02D0100|Compactado superficial de tierras con apisonadora mecánica manual para posterior ejecución de la solera.|
+~D|D02D0100
+|M01A0030\\0.25
+\E01E0010\\0.06
+\QBD0020\\0.04
+\|
+~C|E01E0010|m³|Agua|3.17||3|
+~T|E01E0010|Agua|
+~C|QBD0020|h|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|7.17||2|
+~T|QBD0020|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|
+~C|D02D0070|m³|Relleno trasdós de muros material de excavación.|11.53||0|
+~T|D02D0070|Relleno de trasdós de muros de contención con material procedente de la excavación, compactado por capas de 30 cm, al proctor modificado del 95 %, incluso riego.|
+~D|D02D0070
+|M01A0030\\0.376
+\QAA0020\\0.05
+\QBD0020\\0.08
+\E01E0010\\0.2
+\|
+~C|D02D0010|m³|Relleno medios mecánicos productos de excavación|3.97||0|
+~T|D02D0010|Relleno realizado con medios mecánicos, con productos seleccionados procedentes del desmonte y excavación, compactado por capas de 30 cm, al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0010
+|M01A0030\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\|
+~C|D02C0010|m³|Excav. en zanjas, pozos cualquier terreno, medios mecánicos|18.22||0|
+~T|D02C0010|Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado.|
+~D|D02C0010
+|M01A0030\\0.1
+\QAA0020\\0.3
+\QAB0030\\0.1
+\|
+~C|QAB0030|h|Camión basculante 15 t|40.95||2|
+~T|QAB0030|Camión basculante 15 t|
+~C|D02C0030|m³|Excav. manual en zanjas terreno compacto.|32.3||0|
+~T|D02C0030|Excavación manual en terreno compacto, hasta una profundidad de 0,50 m, con extracción de tierras al borde. La medición se hará sobre perfil.|
+~D|D02C0030
+|M01A0030\\0.7
+\QBB0010\\1.2
+\|
+~C|D02G0010|m²|Perfilado manual fondos zapatas y zanjas.|4||0|
+~T|D02G0010|Perfilado manual en fondos y laterales de zapatas y zanjas de cimentación previamente excavadas a máquina, con tierras paleadas al borde de la excavación, con promedio de espesor a perfilar de 10 cm.|
+~D|D02G0010
+|M01A0030\\0.18
+\|
+~C|D01I0010b|m³|Transporte de tierras en dumper dentro obra.|4.57|141224|0|
+~T|D01I0010b|Transporte de tierras con dumper de los productos procedentes de la excavación de cualquier tipo de terreno dentro de la obra, a una distancia menor de 0,5 km, i/ carga de tierras procedentes de excavaciones, con medios mecánicos.|
+~D|D01I0010b
+|QAB0060\\0.4
+\QAA0020\\0.03
+\|
+~C|QAB0060|h|Dumper 1500 kg|8.45||2|
+~T|QAB0060|Dumper 1500 kg|
+~C|D02E0010|m³|Carga mecánica y transporte tierras vertedero aut, camión.|10.53||0|
+~T|D02E0010|Carga mecánica y transporte de tierras a vertedero autorizado, con camión de 15 t, con un recorrido máximo de 20 Km.|
+~D|D02E0010
+|QAA0070\\0.015
+\QAB0030\\0.24
+\|
+~C|D01E0100-t|ud|Traslado de equipamiento deportivo, canastas de baloncesto|370.95|060525|0|
+~T|D01E0100-t|Traslado de equipamiento deportivo, canastas de baloncesto, estructura y lastres existentes en cancha inferior, en mismo entorno (distancia max. 50 mts) y reposición en lugar original, incluso arranque de anclajes, custodia y protección.|
+~D|D01E0100-t
+|M01A0030\\9
+\M01A0010\\4
+\QAB0060\\9
+\|
+~C|D01E0100-t2|ud|Traslado de equipamiento deportivo, porteria balonmano|107.29|060525|0|
+~T|D01E0100-t2|Traslado de equipamiento deportivo, porteria balonmano existente en cancha superior en mismo entorno (distancia max. 50 mts) y reposición en lugar original, incluso arranque de anclajes, custodia y protección.|
+~D|D01E0100-t2
+|M01A0030\\3
+\M01A0010\\1
+\QAB0060\\2
+\|
+~C|2#||SANEAMIENTO-PLUVIALES|17828.13|170524|0|
+~D|2#
+|D04AB0070\\7.01
+\D04AB0090\\64.3
+\D04AB0110\\36.503
+\D04BA0050\\2
+\D04BA0080\\4
+\D29DBA0010\\1
+\D29DCA0040\\1
+\D29DBB0110\\3
+\D29DCA0010b\\4
+\D29DCB0230\\4
+\|
+~C|D04AB0070|m|Tub. saneam. exter. PVC-U, D160 e=4,0 TERRAIN i/excav. y relleno|53.31||0|
+~T|D04AB0070|Tubería de saneamiento SN-4, de PVC-U, UNE-EN 1401-1, TERRAIN o equivalente, de D 160 mm y 4,0 mm de espesor, con junta elástica, enterrada en zanja, con p.p. de piezas especiales, incluso excavación con extracción de tierras al borde, solera de arena de 10 cm de espesor, colocación de la tubería, relleno y compactación de la zanja con arena volcánica, carga y transporte de tierras a vertedero. Totalmente instalada y probada, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~D|D04AB0070
+|M01A0010\\0.2
+\M01A0030\\0.2
+\E28EBB0030\\1
+\E01CA0020\\0.066
+\A06B0010\\0.33
+\A06C0010\\0.28
+\A06D0020\\0.33
+\|
+~C|E28EBB0030|m|Tub. PVC-U saneam. D 160 mm j. elást. SN-4, TERRAIN|26||3|
+~T|E28EBB0030|Tubería PVC-U saneamiento D 160 mm junta elástica, e=4,0 mm, UNE EN 1401-1, serie SN-4, TERRAIN|
+~C|E01CA0020|m³|Arena seca|35.96||3|
+~T|E01CA0020|Arena seca|
+~C|A06B0010|m³|Excavación en zanjas y pozos.|14.12||0|
+~T|A06B0010|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~D|A06B0010
+|M01A0030\\0.1
+\QAA0020\\0.3
+\|
+~C|A06C0010|m³|Relleno de zanjas con arena volcánica.|33||0|
+~T|A06C0010|Relleno de zanjas con arena volcánica, compactado por capas de 30 cm de espesor al proctor modificado del 95 %, incluso extendido, refino y riego.|
+~D|A06C0010
+|M01A0030\\0.26
+\E01CD0030\\1
+\E01E0010\\0.2
+\QAA0020\\0.02
+\QBD0020\\0.05
+\|
+~C|E01CD0030|m³|Picón de relleno, garbancillo grueso|25.44||3|
+~T|E01CD0030|Picón de relleno, garbancillo grueso (trasdós de muros, jardines...)|
+~C|A06D0020|m³|Carga mecánica, transporte tierras vertedero, camión, máx. 10 km|5.61||0|
+~T|A06D0020|Carga mecánica y transporte de tierras a vertedero, con camión de 18 Tn, con un recorrido máximo de 10 Km.|
+~D|A06D0020
+|QAA0070\\0.015
+\QAB0030\\0.12
+\|
+~C|D04AB0090|m|Tub. saneam. exter. PVC-U, D200 e=4,9 TERRAIN i/excav. y relleno|70.22||0|
+~T|D04AB0090|Tubería de saneamiento SN-4, de PVC-U, UNE-EN 1401-1, TERRAIN o equivalente, de D 200 mm y 4,9 mm de espesor, con junta elástica, enterrada en zanja, con p.p. de piezas especiales, incluso excavación con extracción de tierras al borde, solera de arena de 10 cm de espesor, colocación de la tubería, relleno y compactación de la zanja con arena volcánica, carga y transporte de tierras a vertedero. Totalmente instalada y probada, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~D|D04AB0090
+|M01A0010\\0.2
+\M01A0030\\0.2
+\E28EBB0040\\1
+\E01CA0020\\0.07
+\A06B0010\\0.42
+\A06C0010\\0.34
+\A06D0020\\0.42
+\|
+~C|E28EBB0040|m|Tub. PVC-U saneam. D 200 mm j. elást. SN-4, TERRAIN|39||3|
+~T|E28EBB0040|Tubería PVC-U saneamiento D 200 mm junta elástica e=4,9 mm, UNE EN 1401-1, serie SN-4, TERRAIN|
+~C|D04AB0110|m|Tub. saneam. exter. PVC-U, D250 e=6,2 TERRAIN i/excav. y relleno|95.45||0|
+~T|D04AB0110|Tubería de saneamiento SN-4, de PVC-U, UNE-EN 1401-1, TERRAIN o equivalente, de D 250 mm y 6,2 mm de espesor, con junta elástica, enterrada en zanja, con p.p. de piezas especiales, incluso excavación con extracción de tierras al borde, solera de arena de 10 cm de espesor, colocación de la tubería, relleno y compactación de la zanja con arena volcánica, carga y transporte de tierras a vertedero. Totalmente instalada y probada, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~D|D04AB0110
+|M01A0010\\0.2
+\M01A0030\\0.2
+\E28EBB0050\\1
+\E01CA0020\\0.075
+\A06B0010\\0.44
+\A06C0010\\0.36
+\A06D0020\\0.44
+\|
+~C|E28EBB0050|m|Tub. PVC-U saneam. D 250 mm j. elást. SN-4, TERRAIN|63||3|
+~T|E28EBB0050|Tubería PVC-U saneamiento D 250 mm junta elástica e=6,2 mm, UNE EN 1401-1, serie SN-4, TERRAIN|
+~C|D04BA0050|ud|Arqueta 50x50 horm. fck 15 N/mm² tapa fund. dúctil|324.27||0|
+~T|D04BA0050|Arqueta de registro de 50x50 cm, de dimensiones interiores y altura variable entre 50 y 80 cm, constituída por paredes de hormigón en masa de fck=15 N/mm² de 12 cm de espesor, solera de hormigón en masa de fck=10 N/mm² de 10 cm de espesor, con aristas y rincones a media caña, y registro peatonal B-125 s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos, según C.T.E. DB HS-5.|
+~D|D04BA0050
+|M01A0010\\3
+\M01A0030\\3
+\A03A0030\\0.195
+\A03A0010\\0.055
+\A05AG0020\\1.3
+\E28BAA0110\\1
+\A06B0010\\0.689
+\A06D0020\\0.471
+\|
+~C|A03A0030|m³|Hormigón en masa de fck= 15 N/mm²|138.89||0|
+~T|A03A0030|Hormigón en masa de fck= 15 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~D|A03A0030
+|M01A0030\\2
+\E01BA0040\\0.27
+\E01CA0010\\0.62
+\E01CB0070\\1.25
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01BA0040|t|Cemento puzolánico, CEM VI/B (P) 32,5 R, granel|189.86|030712|3|
+~T|E01BA0040|Cemento puzolánico, CEM VI/B (P) 32,5 R, UNE-EN 197-1, tipo VI/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CA0010|t|Arena seca|23.97||3|
+~T|E01CA0010|Arena seca|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|19.57||3|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.47||2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|A03A0010|m³|Hormigón en masa de fck= 10 N/mm²|131.37||0|
+~T|A03A0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~D|A03A0010
+|M01A0030\\2
+\E01BA0040\\0.225
+\E01CA0010\\0.6
+\E01CB0090\\1.2
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01CB0090|t|Arido machaqueo 16-32 mm|21.63||3|
+~T|E01CB0090|Arido machaqueo 16-32 mm|
+~C|A05AG0020|m²|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|26.72||0|
+~T|A05AG0020|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|
+~D|A05AG0020
+|M01A0010\\0.47
+\M01A0030\\0.47
+\E01IB0010\\0.013
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|360.5||3|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~C|E01IA0110|m³|Madera pino gallego|386.25||3|
+~T|E01IA0110|Madera pino gallego|
+~C|E01MA0020|kg|Clavos 2"|2.6||3|
+~T|E01MA0020|Clavos 2"|
+~C|E28BAA0110|ud|Tapa redonda y marco cuadrado Ø 350 mm, fundición dúctil, B-125, TC 500, EJ-NORINCO|105|300317|3|
+~T|E28BAA0110|Tapa redonda y marco cuadrado de fundición dúctil, clase B-125, cumpliendo norma EN-124, con medidas exteriores de marco 500x500x30 mm y hueco libre de Ø 350 mm, certificado AENOR, peso del conjunto tapa y marco de 19 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref TC 250, de EJ-NORINCO|
+~C|D04BA0080|ud|Arqueta 60x60 horm. fck 15 N/mm² tapa fund. dúctil|390.36||0|
+~T|D04BA0080|Arqueta de registro de 60x60 cm, de dimensiones interiores y altura variable entre 50 y 90 cm, constituída por paredes de hormigón en masa de fck=15 N/mm² de 12 cm de espesor, solera de hormigón en masa de fck=10 N/mm² de 10 cm de espesor, con aristas y rincones a media caña, y registro peatonal B-125 s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos, según C.T.E. DB HS-5.|
+~D|D04BA0080
+|M01A0010\\3
+\M01A0030\\3
+\A03A0030\\0.198
+\A03A0010\\0.071
+\A05AG0020\\1.68
+\E28BAA0070\\1
+\A06B0010\\0.875
+\A06D0020\\0.611
+\|
+~C|E28BAA0070|ud|Tapa cuadrada 500x500 mm, fundición dúctil B-125, QUATTRO 600, EJ-NORINCO|155|300317|3|
+~T|E28BAA0070|Tapa cuadrada y marco monobloque con garganta hidráulica anti-olores de fundición dúctil, 4 patines de goma clipados sobre la tapa impidiendo el contacto metal/metal entre tapa y marco y anti-ruido, clase B-125, con medidas exteriores de marco 600x600x40 mm y hueco libre de 500x500 mm, certificado AENOR, peso del conjunto tapa y marco de 19 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref QUATTRO 600, de EJ-NORINCO|
+~C|D29DBA0010|ud|Arqueta acometida a red alcantarillado, deriv. o registro, 40x40 cm, tapa dúctil EJ-Norinco|173.46|020225|0|
+~T|D29DBA0010|Arqueta de acometida a la red de alcantarillado, derivación o registro, de dimensiones interiores 50x50 cm, y altura variable entre 50 y 80 cms, ejecutada con paredes y solera de hormigón en masa de fck=15 N/mm² de 15 cm de espesor, registro peatonal B 125, s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, p.p. de tubería de PVC de D 250 mm, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos. Totalmente terminada s/ordenanzas municipales.|
+~D|D29DBA0010
+|A06B0010\\0.48
+\A06D0020\\0.28
+\A03A0030\\0.35
+\A05AG0020\\1.28
+\E28EB0280\\2
+\E28BAA0050\\1
+\M01A0010\\0.594
+\M01A0030\\0.594
+\|
+~C|E28EB0280|m|Tub. PVC-U saneam. D 200 mm j. elást. SN-4, Terrain|15|020225|3|
+~T|E28EB0280|Tubería PVC-U saneamiento D 200 mm junta elástica e=4,9 mm, UNE EN 1401-1, serie SN-4, Terrain|
+~C|E28BAA0050|ud|Tapa cuadrada 300x300 mm, fundición dúctil B-125, QUATTRO 400, EJ-NORINCO|25|020225|3|
+~T|E28BAA0050|Tapa cuadrada y marco monobloque con garganta hidráulica anti-olores de fundición dúctil, 4 patines de goma clipados sobre la tapa impidiendo el contacto metal/metal entre tapa y marco y anti-ruido, clase B-125, con medidas exteriores de marco 400x400x40 mm y hueco libre de 300x300 mm, certificado AENOR, peso del conjunto tapa y marco de 12 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref QUATTRO 400, de EJ-NORINCO|
+~C|D29DCA0040|m|Imbornal aguas pluviales horm., a=0,45 m y h=0,30 m, reja fund. dúctil C 250|459.42|170111|0|
+~T|D29DCA0040|Imbornal de recogida de aguas pluviales, en calzadas, de dimensiones interiores: ancho 0,45 m y h=0,30 m, ejecutado con paredes y solera de hormigón en masa de fck=15 N/mm² de 15 cm de espesor, con marco y reja reforzada, C 250, s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos y recubrimiento de hormigón en los 2 últimos metros del tubo, s/ordenanzas municipales.|
+~D|D29DCA0040
+|M01A0030\\2
+\M01A0010\\1.5
+\A06B0010\\0.55
+\A06D0020\\0.33
+\A03A0030\\0.25
+\A05AG0020\\1.3
+\E28BFA0015\\1.43
+\|
+~C|E28BFA0015|ud|Reja articulada plana y marco rectangular, fundición dúctil, C-250, GC055030A, EJ-NORINCO|210|240317|3|
+~T|E28BFA0015|Reja articulada plana y marco rectangular de fundición dúctil, articulada de barrotes rectos con un eje de articulación cautivo paralelo a la acera con ángulo de apertura 100º, articulacion anti-robo despues del sellado, fuerza de resistencia de 400 kN, con medidas exteriores de 725x400x80 mm y hueco libre de 530x300 mm, clase C-250, certificado Aenor y NF, peso del conjunto rejilla y marco de 40 Kg, superficie tragante 1100 cm², s/ norma EN-124, ref GC055030A, de EJ-NORINCO|
+~C|D29DBB0110|ud|Pozo saneam prefabr. PP D=600 mm, h=756-2800 mm, Wavin Tegra 600|1623.11|190320|0|
+~T|D29DBB0110|Pozo de registro prefabricado modular WAVIN TEGRA 600 o equivalente, para saneamiento y evacuación enterrados sin presión, ajustable en altura, D=600 mm, h=756-2800 mm, fabricado en polipropileno según norma EN 13598-2, formado por base con tomas articuladas de 315 mm a 180°, que permiten la conexión a conducciones con movimiento en la zanja hasta un ángulo de 15°, realce con tubería corrugada en PP, juntas de estanqueidad EPDM, corona de distribución en hormigón con tapa según UNE EN 124, i/excavación, relleno de trasdós con tierras saneadas, carga y transporte de tierras a vertedero, acometida y remate de tubos, según C.T.E. DB HS-5.|
+~D|D29DBB0110
+|M01A0010\\0.4
+\M01A0030\\0.4
+\QAC0010\\0.2
+\E28ABC0020\\1
+\A06B0010\\4.3
+\A06C0020\\3.61
+\A06D0020\\0.69
+\|
+~C|QAC0010|h|Camión grúa 20 t|40.25||2|
+~T|QAC0010|Camión grúa de 20 t, pluma de 23 m|
+~C|E28ABC0020|ud|Pozo registro prefabr. PP D=600 mm, h=756-2800 mm, Wavin Tegra 600|1500|190320|3|
+~T|E28ABC0020|Pozo prefabricado modular WAVIN TEGRA 600, altura hasta 2800 mm, de polipropileno según norma EN 13598-2, con base, tomas articuladas, realce, juntas de estanqueidad, corona hormigón y tapa, Wavin Tegra 600, de WAVIN.|
+~C|A06C0020|m³|Relleno de zanjas compactado con productos procedentes de las mismas.|8.89||0|
+~T|A06C0020|Relleno de zanjas compactado por capas de 30 cm de espesor al proctor modificado del 95 %, con productos procedentes de las mismas, incluso riego, aportación de finos y material de préstamos si fuera necesario|
+~D|A06C0020
+|M01A0030\\0.32
+\E01E0010\\0.2
+\QAA0020\\0.02
+\QBD0020\\0.05
+\|
+~C|D29DCA0010b|ud|Arqueta sumidero aguas pluviales, en canal o caz, dim. interiores 0,35x0,35x0,60 m|157.15|080525|0|
+~T|D29DCA0010b|Arqueta sumidero de recogida de aguas pluviales, en canal o caz, de dimensiones interiores 0,35x0,35x0,60 m, (superficie exterior 50x50 cms.), ejecutado con paredes y solera de hormigón en masa de fck=15 N/mm² de 15 cm de espesor, con preparacion para recibir rejilla cóncava cuadrada de 400x400mm, de fundición dúctil(no incluida), incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos.|
+~D|D29DCA0010b
+|M01A0010\\1.6
+\M01A0030\\1.6
+\A06B0010\\0.8
+\A06D0020\\0.4
+\A03A0030\\0.32
+\A05AG0020\\0.96
+\|
+~C|D29DCB0230|ud|Rejilla cóncava 400x400 PMR, fund.duct. C250 CÓNCAVA PMR, SAINT-GOBAIN|148.74|091123|0|
+~T|D29DCB0230|Rejilla cóncava cuadrada de 400x400mm, de fundición dúctil para recogida canalizada, CÓNCAVA 400 PMR de SAINT-GOBAIN o equivalente, para instalar sobre cunetas, aceras con circulación, zonas peatonales, áreas de estacionamiento y aparcamiento de vehículos, Clase C250, según UNE-EN 124, paso libre 351x351 mm, exterior de marco 462x462mm, reja 400x400mm, altura de marco 40mm, recibido con mortero industrial M 10, preparación de la superficie y nivelación, instalada.|
+~D|D29DCB0230
+|M01A0030\\0.4
+\M01A0010\\0.4
+\E28BFA0660\\1
+\A02A0100\\0.03
+\|
+~C|E28BFA0660|ud|Rejilla cóncava, marco cuadrado., fund. duct.C250, 400x400, CONCAVA PMR, SAINT-GOBAIN|120|231023|3|
+~T|E28BFA0660|Rejilla cóncava cuadrada 400x400mm de fundición dúctil y recogida canalizada, para instalar sobre cunetas, aceras con circulación, zonas peatonales, áreas de estacionamiento y aparcamiento de vehículos, Clase C250 según Norma Europea de Producto EN 124, cumplimiento del Reglamento Particular de AFNOR Marca NF sobre el proceso de fabricación / comercialización, paso libre 351x351mm, exterior de marco 462x462mm, reja 400x400mm, altura de marco 40mm, superficie de absorción 7,7dm2, marco y reja independientes sin bisagra, reja con sistema de apertura a través de herramientas convencionales (pico o barra) mediante deslizamiento, reja con sistema de apoyo sobre el marco en todo su perímetro que evita la generación de ruidos, marco provisto con patillas de agarre que favorecen el sellado con el hormigón (superficie de apoyo), posibilidad de rotación de la reja 180º, superficie antideslizante de la reja con perfiles que favorecen la rotura de la línea de agua e introducción hacia su interior, versión de marco y reja cóncavos para instalar junto a canales o rigolas de la misma forma (recogida canalizada), ref.- CÓNCAVA CUADRADA, de SAINT-GOBAIN PAM|
+~C|A02A0100|m³|Mortero industrial M 10 / GP CS IV W1|345.39||0|
+~T|A02A0100|Mortero industrial seco M 10 (UNE-EN 998-2) / GP CS IV W1 (UNE-EN 998-1), confeccionado con hormigonera, s/RC-08.|
+~D|A02A0100
+|M01A0030\\2.4
+\E01FG0070\\1600
+\E01E0010\\0.26
+\QAD0010\\0.5
+\|
+~C|E01FG0070|kg|Mortero seco M 10/GP CS IV W1, p/enfosc. capa gruesa y coloc. bloques|0.18||3|
+~T|E01FG0070|Mortero industrial seco M 10 (UNE-EN 998-2) / GP CS IV W1(UNE-EN 998-1) p/uso corriente, conductividad térmica 0,67 W/mK, reacción al fuego Clase A1, con marcado CE, p/enfoscado capa gruesa ó única (1 a 4 cm) y colocación de bloques|
+~C|3#||CIMENTACION Y ESTRUCTURA|20561.05|170524|0|
+~D|3#
+|D03A0010\\61.615
+\D03CC0020\\1.76
+\D03EB0020\\1.54
+\D03CA0060\\0.36
+\D03D0010\\1.331
+\D03EA0010b\\0.437
+\D05BB0010-r\\4.44
+\D05AA0020\\8.4
+\D03CB0010b\\16.185
+\D03CB0010bb\\5.001
+\D03CA0010b\\1.351
+\|
+~C|D03A0010|m²|Hormigón masa limpieza fck 15 N/mm², e=7 cm|14.03||0|
+~T|D03A0010|Hormigón en masa de limpieza y nivelación, con hormigón de fck=15 N/mm², de 10 cm de espesor medio, en base de cimentaciones, incluso elaboración, puesta en obra, curado y nivelación de la superficie. Según C.T.E. DB SE y DB SE-C.|
+~D|D03A0010
+|M01A0030\\0.16
+\A03A0030\\0.075
+\E01E0010\\0.015
+\|
+~C|D03CC0020|m³|Horm.armado zapatas muros HA-25/B/20/XC1, B500SD|339.41||0|
+~T|D03CC0020|Hormigón armado en zapatas de muros, HA-25/B/20/XC1, armado con 40 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 2.5 m²/m³, desencofrado colocación de las armaduras, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03CC0020
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAB0030\\1.02
+\A04A0040\\40
+\A05AA0020\\2.5
+\QBA0010\\0.3
+\E01E0010\\0.045
+\E13DA0040\\10
+\|
+~C|E01HAB0030|m³|Horm prep HA-25/B/20/XC1, bombeado|143.29|280309|3|
+~T|E01HAB0030|Hormigón preparado HA-25/B/20/XC1, bombeado|
+~C|A04A0040|kg|Acero corrugado B 500 SD, elaborado y colocado.|2.14|070422|0|
+~T|A04A0040|Acero corrugado B 500 SD, elaborado y colocado, con parte proporcional de despuntes.|
+~D|A04A0040
+|M01A0010\\0.02
+\M01A0030\\0.02
+\E01AA0220\\1.05
+\E09A0010\\0.02
+\|
+~C|E01AA0220|kg|Acero corrugado B 500 SD (precio medio)|1.13|140507|3|
+~T|E01AA0220|Acero corrugado B 500 SD, UNE 36065 (precio medio)|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|2.06||3|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~C|A05AA0020|m²|Encofrado y desencofrado de zapatas.|32.08||0|
+~T|A05AA0020|Encofrado y desencofrado de zapatas. (8 puestas).|
+~D|A05AA0020
+|M01A0010\\0.665
+\M01A0030\\0.665
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|QBA0010|h|Vibrador eléctrico|7.78||2|
+~T|QBA0010|Vibrador eléctrico|
+~C|E13DA0040|ud|Separ. plást. arm. horiz. D=12-20 r 40 mm|0.2||3|
+~T|E13DA0040|Separador plástico arm. horizontal, D=12-20, recub. 40 mm|
+~C|D03EB0020|m³|Horm.armado muros HA-25/B/20/XC1, B500SD, encof. 2 caras.|469.94||0|
+~T|D03EB0020|Hormigón armado en muros de contención, HA-25/B/20/XC1, armado con 50 kg/m³ de acero B 500 SD, incluso elaboración, encofrado a dos caras (cuantía = 7 m²/m³), desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03EB0020
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAB0030\\1.02
+\A04A0040\\50
+\A05AB0020\\7
+\QBA0010\\0.5
+\E01E0010\\0.045
+\E13DA0110\\26
+\|
+~C|A05AB0020|m²|Encofrado y desencof. en muros a una cara y 3.5 m. alt.|25.55||0|
+~T|A05AB0020|Encofrado y desencofrado en muros a una cara y 3.5 m. alt.(8 puestas) i/desencofrante.|
+~D|A05AB0020
+|M01A0010\\0.52
+\M01A0030\\0.52
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\E01DB0120\\0.02
+\|
+~C|E01DB0120|l|Desencofrante concentrado, D 120, Würth|6.9|110112|3|
+~T|E01DB0120|Desencofrante concentrado a base de aceites sintéticos y emulsionantes especiales para diluir con agua, consumo 80-120 m²/l, D 120, ref.- 0893 109 251, Würth|
+~C|E13DA0110|ud|Separ plást arm vert r 35 mm D acero 10-20|0.42||3|
+~T|E13DA0110|Separador plástico arm. vertical, r 35 mm, D acero 10-20.|
+~C|D03CA0060|m³|Horm.armado zapatas aisladas HA-25/B/20/XC1, B500SD|355.25||0|
+~T|D03CA0060|Hormigón armado en zapatas aisladas, HA-25/B/20/XC1, armado con 40 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 3 m²/m³, desencofrado colocación de las armaduras, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03CA0060
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAB0030\\1.02
+\A04A0040\\40
+\A05AA0020\\3
+\QBA0010\\0.3
+\E01E0010\\0.045
+\E13DA0040\\9
+\|
+~C|D03D0010|m³|Horm.armado vigas riostras HA-25/B/20/X0, B500SD|657.94||0|
+~T|D03D0010|Hormigón armado en vigas riostras o correas de cimentación, HA-25/B/20/X0, armado con 150 kg/m³ acero B 500 SD, incluso elaboración, encofrado con una cuantía de 6 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03D0010
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAB0020\\1.02
+\A04A0040\\150
+\A05AA0030\\6
+\QBA0010\\0.4
+\E01E0010\\0.09
+\E13DA0030\\16
+\|
+~C|E01HAB0020|m³|Horm prep HA-25/B/20/X0, bombeado|160.55|280309|3|
+~T|E01HAB0020|Hormigón preparado HA-25/B/20/X0, bombeado|
+~C|A05AA0030|m²|Encofrado y desencofrado en vigas riostras.|24.04||0|
+~T|A05AA0030|Encofrado y desencofrado en vigas riostras (8 puestas)|
+~D|A05AA0030
+|M01A0010\\0.49
+\M01A0030\\0.49
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E13DA0030|ud|Separ. plást. arm. horiz. D=0-30 r 30 mm|0.16||3|
+~T|E13DA0030|Separador plástico armadura horizontal, D=0-30 tipo mesa, recub. 30 mm.|
+~C|D03EA0010b|m³|Hormigón sin armar en zapatas o muros de contención HA-25/B/20/X0, B500SD, encof. 1 cara.|293.27|070525|0|
+~T|D03EA0010b|Hormigón sin armar en zapatas o muros de contención, HA-25/B/20/X0, armado con fibras de vidrio resistentes a los álcalis (AR) con un contenido de zirconio superior al 17,1% (1 kg/m³), V12-AM de FIBRATEC o equivalente
+incluso elaboración, encofrado a una cara, (cuantía = 3,5 m²/m³), desencofrado, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03EA0010b
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAB0020\\1.02
+\E13CA0050\\1
+\A05AB0020\\3.5
+\QBA0010\\0.5
+\E01E0010\\0.05
+\|
+~C|E13CA0050|Kg|Fibras de vidrio resistentes c/zirconio > 17,1%, p/refuerzo hor, V12-AM FIBRATEC|13.05|111023|3|
+~T|E13CA0050|Filamentos de fibras de vidrio álcali resistentes (AR) con un contenido de zirconio superior al 17,1%, para refuerzo del hormigón aumentando su resistencia a rotura por flexo-tracción así como la reducción y el control sobre la fisuración, pudiendo en muchos casos, sustituir las mallas electrosoldadas,  Resistencia a tracción: 1620 MPa, Límite elástico: 74000 MPa, aplicaciones más frecuentes en soleras, pavimentos peatonales, industriales y parking, hormigones proyectados…, dosificación recomendada en soleras entre 1 y 3 kg/m³ (uso peatonal 1 kg/m³, uso tráfico rodado 2 kg/m³, uso industrial 3 kg/m³), s/UNE-EN 15422, V12-AM de FIBRATEC|
+~C|D05BB0010-r|m²|Reparación de elementos de hormigón armado en vigas o zapatas|96.19|200517|0|
+~T|D05BB0010-r|Reparación de elementos de hormigón armado en vigas o zapatas,mediante la aplicación del siguiente sistema, consistente en: saneamiento del hormigón desprendido y mal adherido, cepillado mecánico de las armaduras(grado St3), aplicación de GEOLITE BASE, preparador de fondo monocomponente, exento de disolventes, mediante brocha o rodillo; y restitución del hormigón mediante la aplicación de 1 o 2 capas de GEOLITE 40, geomortero mineral a base de geoligante para la pasivación, reparación, alisado y protección de estructuras en hormigón, tixotrópico de fraguado semi-rápido, 40 minutos, (e max:40mm por capa), ancho de tratamiento 25/40 cms., espesor medio total 50/60mm., totalmente terminado, incluso elaboración, vertido, vibrado y curado, según condiciones del proveedor. s/EHE-08 y C.T.E. DB SE.|
+~D|D05BB0010-r
+|M01A0010\\0.3
+\M01A0030\\0.3
+\E01FEA0520\\48
+\E01E0010\\0.1
+\|
+~C|E01FEA0520|kg|Geomortero mineral, p/reparación estr. hormigón, GEOLITE 40, KERAKOLL|1.71|231222|3|
+~T|E01FEA0520|Geomortero mineral a base de geoligante para la reparación monolítica del hormigón armado,es un geomortero tixotrópico de clase R4, De fraguado rápido: 40 minutos, para pasivar, reconstruir, alisar y proteger estructuras de hormigón armado, anclar y fijar elementos metálicos, específico para intervenciones con andamios móviles, bajas temperaturas y con necesidad de rápida puesta en servicio, impermeable al agua, para espesores de 2 a 40 mm en una sola mano, rendimiento = 17,0 kg/m² por cm de espesor, GEOLITE 10 de KERAKOLL|
+~C|D05AA0020|m³|Horm. arm pilares, HA-25/F/20/XC2, 170kg/m³ B500SD|957.22||0|
+~T|D05AA0020|Hormigón armado en pilares, HA-25/F/20/XC2, armado con 170 kg/m³ de acero B 500 SD, incluso elaboración, colocación de las armaduras, separadores, encofrado, desencofrado, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE.|
+~D|D05AA0020
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HEB0040\\1.02
+\A04A0040\\170
+\A05AD0030\\12
+\QBA0010\\0.5
+\E01E0010\\0.18
+\E31CD0030\\0.015
+\E13DA0110\\25
+\|
+~C|E01HEB0040|m³|Horm prep HA-25/F/20/XC2, bombeado|166.66|280309|3|
+~T|E01HEB0040|Hormigón preparado HA-25/F/20/XC2, bombeado|
+~C|A05AD0030|m²|Encofrado y desencof. en pilares con paneles metálicos.|32.09||0|
+~T|A05AD0030|Encofrado y desencof. en pilares con paneles metálicos i/desencofrante.|
+~D|A05AD0030
+|M01A0010\\0.665
+\M01A0030\\0.665
+\E31BB0010\\0.67
+\E31BB0020\\0.67
+\E31BB0030\\4
+\E01DB0120\\0.02
+\|
+~C|E31BB0010|ud|Escuadra, 50 usos|0.03||3|
+~T|E31BB0010|Escuadra, 50 usos|
+~C|E31BB0020|ud|Cremallera, 50 usos|0.07||3|
+~T|E31BB0020|Cremallera, 50 usos|
+~C|E31BB0030|ud|Panel metálico 50x50 cm, 50 usos|0.33||3|
+~T|E31BB0030|Panel metálico 50x50 cm, 50 usos|
+~C|E31CD0030|ud|Andamio para interiores verticales.|27.05||3|
+~T|E31CD0030|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|D03CB0010b|m³|Hormigon zapatas continuas HM-20/B/20/X0|319.54|060525|0|
+~T|D03CB0010b|Hormigón en zapatas contínuas, HM-20/B/20/X0, armada con fibras de vidrio resistentes a los álcalis (AR) con un contenido de zirconio superior al 17,1% (3 kg/m³), V12-AM de FIBRATEC o equivalente, incluso elaboración, encofrado con una cuantía de 4 m²/m³ y desencofrado, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C, y documentación gráfica de proyecto|
+~D|D03CB0010b
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAA0010\\1.02
+\E13CA0010\\0.6
+\A05AA0020\\4
+\QBA0010\\0.3
+\E01E0010\\0.045
+\E13DA0140\\10
+\|
+~C|E01HAA0010|m³|Horm prep HM-20/B/20/X0, bombeado|155.22|280309|3|
+~T|E01HAA0010|Hormigón preparado HM-20/B/20/X0, bombeado|
+~C|E13CA0010|ud|Fibra PP (600 g) p/mortero y hormigón, Fiberflex, Würth|8.25|120112|3|
+~T|E13CA0010|Fibra de polipropileno (PP), envase 600 g, para mortero y hormigón, Fiberflex, ref.-0893222008, Würth|
+~C|E13DA0140|ud|Separ fibrocemento r 20-25-30 mm uso universal|0.25||3|
+~T|E13DA0140|Separador de fibrocemento r 20-25-30 mm de uso universal|
+~C|D03CB0010bb|m³|Horm.armado en correa HM-20/B/20/X0|523.12|060525|0|
+~T|D03CB0010bb|Hormigón en correa HM-20/B/20/X0, armada con fibras de vidrio resistentes a los álcalis (AR) con un contenido de zirconio superior al 17,1% (3 kg/m³), V12-AM de FIBRATEC o equivalente, incluso elaboración, encofrado con una cuantía de 10 m²/m³ y desencofrado, alambre de atar y separadores, bastones I de acero de Ø 10 mm dispuestos cada 50 cm, perforación, soplado y anclaje con adhesivo de anclaje Sika AnchorFix-1 con colocación del bastón rigidizador, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C, y documentación gráfica de proyecto.|
+~D|D03CB0010bb
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAA0010\\1.02
+\mt07aco010c\\6
+\E13CA0010\\0.6
+\QBA0010\\0.3
+\A05AA0020\\10
+\E01E0010\\0.045
+\E13DA0140\\10
+\|
+~C|mt07aco010c|kg|Ferralla elaborada en taller industrial con acero en barras corrugadas, UNE-EN 10080 B 500 S, de varios diámetros.|1.85|020823|3|
+~C|D03CA0010b|m³|Horm.HA-HM-20/B/20/X0 en zapatas o dados|288.11|060525|0|
+~T|D03CA0010b|Hormigón en zapatas aisladas, dados, HM-20/B/20/X0, armada con fibras de vidrio resistentes a los álcalis (AR) con un contenido de zirconio superior al 17,1% (3 kg/m³), V12-AM de FIBRATEC o equivalente, incluso elaboración, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C, y documentación gráfica de proyecto.|
+~D|D03CA0010b
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAA0010\\1.02
+\E01E0010\\0.045
+\E13CA0010\\0.6
+\A05AA0020\\3
+\E13DA0150\\9
+\QBA0010\\0.3
+\|
+~C|E13DA0150|ud|Separ hormigón r 40-50 mm uso universal|0.35||3|
+~T|E13DA0150|Separador de hormigón, r 40-50 mm, de uso universal.|
+~C|4#||IMPERMEABILIZACIONES|3095.85|170524|0|
+~D|4#
+|D09E0390\\145.738
+\D09F0120\\8.36
+\|
+~C|D09E0390|m²|Imperm. cimientos o trasdós muros 0,5 kg/m² emulsión bitum. c/caucho, EMUFAL MUR, SOPREMA (MU-01)|19.89||0|
+~T|D09E0390|Impermeabilización con protección de muro por su cara externa, sistema SOPREMA o equivalente, constituida por: capa protectora asfáltica modificada con caucho con una dotación mínima de 1 kg/m2 aplicada en dos o tres capas tipo EMUFAL MUR (1), capa drenante de polietileno de alta densidad (HDPE) con geotextil de polipropileno adherido de 600 gr/m2, 7,5 mm de espesor y resistencia a la compresión >250 kPa tipo DRENTEX PROTECT ECO GARDEN PLUS (2) anclada mecánicamente con FIJACIONES DRENTEX (3) y perfil de arranque tipo DRENTEX PERFIL METALICO (4) para evitar el deslizamiento del sistema durante el compatactado de tierras, colocando el geotextil en contacto con el terreno, lista para verter las tierras por tongadas.|
+~D|D09E0390
+|M01A0010\\0.089
+\M01A0040\\0.089
+\E18LAA0110\\1
+\E18HC0470\\1.05
+\E18LE0360\\2
+\E18LE0390\\1
+\|
+~C|M01A0040|h|Peón especializado|22.46|270112|1|
+~T|M01A0040|Peón especializado|
+~C|E18LAA0110|kg|Emulsión bituminosa tipo EA, EMUFAL MUR, SOPREMA|3.72|270315|3|
+~T|E18LAA0110|Emulsión bituminosa modificada con caucho, tipo EA s/ UNE 104231, p/imprimación, consumo 150 g/m²  y 350 g/m² (según rugosidad soporte), EMUFAL MUR, SOPREMA|
+~C|E18HC0470|m|Membrana drenante HDPE, DRENTEX PROTECT ECO GARDEN PLUS, SOPREMA|6.6|260221|3|
+~T|E18HC0470|Membrana drenante compuesta de una membrana de nódulos de polietileno especial de alta densidad (HDPE) de 7,5 mm de altura y un geotextil de polipropileno en una de sus caras, con resistencia a la compresión >250 kPa, DRENTEX PROTECT ECO GARDEN PLUS, SOPREMA|
+~C|E18LE0360|ud|Fijaciones DRENTEX, SOPREMA|0.14|110412|3|
+~T|E18LE0360|Fijaciones DRENTEX, SOPREMA|
+~C|E18LE0390|m|Perfil metálico de coronación p/ drenajes, DRENTEX, SOPREMA|4.85|121118|3|
+~T|E18LE0390|Perfil metálico de coronación para drenajes, DRENTEX, SOPREMA|
+~C|D09F0120|m²|Protección y drenaje trasdós muro con lámina DRENTEX PROTECT PLUS, SOPREMA|12.74|260416|0|
+~T|D09F0120|Protección y drenaje de trasdós de muro con lámina de polietileno de alta densidad con secciones troncocónicas, DRENTEX PROTECT PLUS de SOPREMA o equivalente, fijada al soporte por medios mecánicos, i/solapes. Totalmente colocada.|
+~D|D09F0120
+|M01A0010\\0.075
+\E18HC0440\\1.1
+\E18HC0390\\5
+\|
+~C|E18HC0440|m²|Membrana drenante HDPE, DRENTEX PROTECT PLUS, SOPREMA|4.6|250315|3|
+~T|E18HC0440|Membrana drenante compuesta de una membrana de nódulos de polietileno especial de alta densidad (HDPE) de 8 mm de altura y un geotextil de polipropileno en una de sus caras, DRENTEX PROTECT PLUS, SOPREMA|
+~C|E18HC0390|ud|Clavos y rosetas|1.18|110412|3|
+~T|E18HC0390|Clavos y rosetas|
+~C|5#||TABIQUERIA Y ALBAÑILERIA|24593.55|170524|0|
+~D|5#
+|D07I0070-caz\\69.2
+\D05J0010\\6.228
+\D07AE0010\\9.9
+\D03CB0010-m0\\1
+\D07I0010\\8.6
+\D07AA0040\\9
+\D07AA0020\\7.2
+\D28IBB0010b\\75.575
+\D07H0030-gr\\15.145
+\D07H0030b\\18
+\|
+~C|D07I0070-caz|m|Conformación de caz realizado con hormigón armado con fibras, dimensiones medias 50x18 cms|52.99|060525|0|
+~T|D07I0070-caz|Conformación de caz realizado con hormigón armado con fibras, piezas prismáticas de dimensiones medias 50x50x18 cms (lxaxh), hormigón HA-25/P/16/X0, armado con fibra de polipropileno, acabado caras vistas al fratás, colocación de anclaje con 1D8 c50cms a correa existente, incluso elaboración, moldes y desmoldeado, vertido, vibrado y curado, ajuste y colocación sobre correa existente previa. S/documentación gráfica de proyecto.
+Nota: la pieza correspondiente a imbornal se adosará|
+~D|D07I0070-caz
+|M01A0010\\0.6
+\M01A0030\\0.6
+\A03A0080\\0.023
+\A04A0040\\2
+\A05AA0010\\0.8
+\QBA0010\\0.07
+\E13CA0010\\0.054
+\E13DA0030\\4
+\|
+~C|A03A0080|m³|Hormigón en masa HM-25/P/16/X0|156||0|
+~T|A03A0080|Hormigón en masa HM-25/P/16/X0, confeccionado hormigonera.|
+~D|A03A0080
+|M01A0030\\2
+\E01BA0070\\0.333
+\E01CA0010\\1.261
+\E01CB0070\\0.532
+\E01E0010\\0.216
+\QAD0010\\0.5
+\|
+~C|E01BA0070|t|Cemento portland, CEM II/A-P 42,5 R, granel|201.19||3|
+~T|E01BA0070|Cemento portland, CEM II/A-P 42,5 R, UNE-EN 197-1, tipo II/A, con puzolana natural (P), clase de resistencia 42,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|A05AA0010|m²|Encofrado y desencof. en zunchos y pilaretes.|19.9||0|
+~T|A05AA0010|Encofrado y desencof. en zunchos y pilaretes albañilería.|
+~D|A05AA0010
+|M01A0010\\0.4
+\M01A0030\\0.4
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|D05J0010|ud|Sumin. y prepar. (kg/m³) aditivo cristalizante p/horm. imperm. PENETRON Admix|30.82|180316|0|
+~T|D05J0010|Suministro y preparación (kg de aditivo por m³ de hormigón) de aditivo cristalizante para hormigón impermeable, PENETRON Admix o equivalente, con capacidad de sellar fisuras de hasta 0,4 mm, para aplicación en en piscinas, depósitos de agua, cimentaciones, muros, forjados, etc., i/vertido.|
+~D|D05J0010
+|E01DG0010\\3
+\M01A0030\\0.01
+\|
+~C|E01DG0010|kg|Aditivo cristalizante p/horm. imperm. PENETRON Admix|10.2|180316|3|
+~T|E01DG0010|Aditivo especial para la elaboración de hormigón impermeable, para aplicación en piscinas, depósitos de agua, cimentaciones bajo nivel freático, etc., capacidad de sellar fisuras de hasta 0,4 mm, dosificación 0,8 a 1% del peso del cemento, con marcado CE s/UNE-EN 934-2, PENETRON Admix.|
+~C|D07AE0010|m2|Parapeto 1.5 m altura bloq. 20cm, correa y pilaretes.|62.29||0|
+~T|D07AE0010|Parapeto o pretil de 1.50 m de altura media formado por bloques huecos de hormigón vibrado de 50x25x20 cm, tomados con mortero 1:6 de cemento y arena, pilaretes de 20x15 cm cada 2 m y correa superior de 20 x 15 cm, ambos de hormigón HA-25/P/16/X0, armado con 4 redondos de 8 mm y estribos de 6 c/ 30 cm, separadores, incluso replanteo, aplomado, nivelado y humedecido del bloque.|
+~D|D07AE0010
+|M01A0010\\0.5
+\M01A0030\\0.4
+\E10AB0020\\9
+\A02A0040\\0.02
+\A03A0080\\0.045
+\A04A0040\\3
+\A05AA0010\\0.45
+\E13DA0110\\2
+\E13DA0030\\4
+\|
+~C|E10AB0020|ud|Bloque de hormigón de áridos de picón 20x25x50 cm, CE cat. I / II|1.64||3|
+~T|E10AB0020|Bloque de hormigón de áridos de picón 20x25x50 cm, con marcado CE, categoría I / II s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|A02A0040|m³|Mortero 1:6 de cemento|144.39||0|
+~T|A02A0040|Mortero 1:6 de cemento y arena, M 5, confeccionado con hormigonera, s/RC-08.|
+~D|A02A0040
+|M01A0030\\2.4
+\E01BA0040\\0.25
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|D03CB0010-m0|ud|Elemento "banco-1" según lo definido en documentación gráfica de proyecto|992.95|070525|0|
+~T|D03CB0010-m0|Elemento "banco-1" según lo definido en documentación gráfica de proyecto; realizado con b.h.v. de 20 cms, primera hilera macizada con HM, con anclaje químico con 1D8 c50cms a solera existente (no incluida) relleno entre paredes de material (hormigón) limpio proveniente de demolición de la obra, lamina de polietileno LPBS-400 y losa de hormigón armado con fibra de polipropileno(cara superior, asiento)de e:10 cms., co paramentos verticales con hueco perimetral macizado y correa coronación 20x15 4d12 ed6c/15; incluso elaboración, encofrado y desencofrado, colocación de las armaduras o esperas en arranque de elemento, separadores, puesta en obra, vertido, vibrado y curado, s/ C.T.E. DB SE y DB SE-C.|
+~D|D03CB0010-m0
+|M01A0010\\12
+\M01A0030\\12
+\E01HAB0020\\0.45
+\A04A0040\\12
+\A05AA0020\\6
+\QBA0010\\0.2
+\E10AB0020\\60
+\A02A0120\\0.122
+\E01E0010\\0.095
+\E13CA0010\\0.02
+\E13DA0140\\22
+\E18E0030\\3.5
+\|
+~C|A02A0120|m³|Mortero industrial M 2,5|363.33|280410|0|
+~T|A02A0120|Mortero industrial seco M 2,5 (UNE-EN 998-2), confeccionado con hormigonera, s/RC-08.|
+~D|A02A0120
+|M01A0030\\2.4
+\E01FG0090\\1700
+\E01E0010\\0.24
+\QAD0010\\0.5
+\|
+~C|E01FG0090|kg|Mortero seco M 2,5 p/albañilería|0.18|280410|3|
+~T|E01FG0090|Mortero industrial seco M 2,5 (UNE-EN 998-2) p/albañilería, conductividad térmica 0,52-0,65 W/mK, reacción al fuego Clase A1, con marcado CE|
+~C|E18E0030|m²|Lámina de polietileno, color negro, galga 600, e=0,15 mm|0.25||3|
+~T|E18E0030|Lámina de polietileno, color negro, como barrera antihumedad, galga 600, e=0,15 mm|
+~C|D07I0010|m|Dintel horm armado 20x25 HA-25/P/16/X0 4D12|68.56||0|
+~T|D07I0010|Dintel de hormigón armado de 20x25 cm, con hormigón HA-25/P/16/X0, armado con 4 D 12, estribos D 6 c/ 20 cm, incluso separadores, encofrado y desencofrado, vertido, vibrado y curado.|
+~D|D07I0010
+|M01A0010\\0.77
+\M01A0030\\0.59
+\A03A0080\\0.05
+\A04A0040\\4.5
+\A05AG0040\\0.7
+\QBA0010\\0.07
+\E13DA0030\\4
+\|
+~C|A05AG0040|m²|Encofrado y desencofrado dinteles|26.53|011013|0|
+~T|A05AG0040|Encofrado y desencofrado dinteles|
+~D|A05AG0040
+|M01A0010\\0.55
+\M01A0030\\0.55
+\E31AB0050\\1
+\E01IB0010\\0.002
+\E01MA0020\\0.02
+\E01DB0120\\0.02
+\|
+~C|E31AB0050|ud|Puntal metál 3 m (50 puestas)|0.35|221013|3|
+~T|E31AB0050|Puntal metálico 3 m (50 puestas).|
+~C|D07AA0040|m²|Fábrica bl.hueco sencillo 12x25x50 cm|30.76||0|
+~T|D07AA0040|Fábrica de bloques huecos de hormigón vibrado de 12 cm de espesor (12x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso replanteo, aplomado, nivelado, humedecido, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de armadura de refuerzo de acero B 500 SD.|
+~D|D07AA0040
+|M01A0010\\0.3
+\M01A0030\\0.3
+\E10AB0040\\8.4
+\A02A0120\\0.014
+\E10CB0010\\0.5
+\A04A0040\\0.15
+\E31CD0030\\0.001
+\|
+~C|E10AB0040|ud|Bloque de hormigón de áridos de picón 12x25x50 cm, CE cat. I / II|1.35||3|
+~T|E10AB0040|Bloque de hormigón de áridos de picón 12x25x50 cm, con marcado CE, categoría I / II s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|E10CB0010|m|Fleje metálico perforado.|0.38||3|
+~T|E10CB0010|Fleje metálico perforado.|
+~C|D07AA0020|m²|Fábrica bl.hueco sencillo 20x25x50 cm|39.97||0|
+~T|D07AA0020|Fábrica de bloques huecos de hormigón vibrado de 20 cm de espesor (20x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso, aplomado, nivelado, replanteo humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo con armaduras de acero B 500 SD en esquinas y cruces.|
+~D|D07AA0020
+|M01A0010\\0.4
+\M01A0030\\0.4
+\E10AB0020\\8.4
+\A02A0120\\0.02
+\E10CB0010\\0.5
+\A04A0040\\0.15
+\E31CD0030\\0.001
+\|
+~C|D28IBB0010b|m²|Aplicación manual de imprimación de inhibidores de corrosión|16.38|070525|0|
+~T|D28IBB0010b|Aplicación manual de imprimación, a base de resinas sintéticas, inhibidores de corrosión y cargas y pigmentos minerales, con 0,6 kg/m² de consumo medio, SIKA Ferrogard-903 Plus o equivalente, aplicado en dos capas, según ficha técnica del producto, incluso limpieza y preparación del soporte. El precio no incluye el mortero de reparación.|
+~D|D28IBB0010b
+|M01A0010\\0.14
+\M01B0100\\0.14
+\E01L0010\\0.5
+\|
+~C|M01B0100|h|Ayudante pintor|22.46||1|
+~T|M01B0100|Ayudante pintor|
+~C|E01L0010|kg|Inhibidor de la corrosión de armaduras de hormigón, SIKA Ferrogard-903 Plus|19.84|080415|3|
+~T|E01L0010|Impregnación inhibidora de la corrosión en superficie, diseñado para actuar sobre las armaduras de hormigón armado, Consumo: Entre 0,300 y 0,500 kg/m², dependiendo del soporte, SIKA Ferrogard-903 Plus|
+~C|D07H0030-gr|m³|Formación de cara superior de graderio de hormigón,|999.57|070525|0|
+~T|D07H0030-gr|Formación de cara superior de graderio, realizada de hormigón HM-20/F con entre 10 y 30 cm de espesor, quedando visto el hormigón de cara superior y lateral exterior, arido de curva granulométrica (12/20mm) para la preparación de morteros y hormigones lavados con retracción compensada, armada con fibra de polipropileno (0.6 kg/m³) Fiberflex de Würth o equivalente, incluso encofrado y desencofrado preciso, montaje y desmontaje, lavado final en fresco por medios manuales (cara superior y lateral exterior). Acabado lavado, s/ documentacion gráfica de proyecto.|
+~D|D07H0030-gr
+|M01A0010\\1.8
+\M01A0030\\1.8
+\A03A0010b\\1.02
+\A05AG0010\\0.25
+\E13CA0010\\0.06
+\|
+~C|A03A0010b|m³|Hormigón en masa de fck= 10 N/mm² lavadov20mm|897.41|080624|0|
+~T|A03A0010b|Hormigón en masa de fck= 10 N/mm², árido machaqueo 20 mm máx., confeccionado con hormigonera.|
+~D|A03A0010b
+|M01A0030\\2
+\E01BA0040\\0.225
+\E01CA0010\\0.6
+\E01CF0300b\\1200
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01CF0300b|kg|Árido selecionado 12/20mm, p/morteros y hormigones lavados|0.66|080624|3|
+~T|E01CF0300b|Árido de curva granulométrica (12/20mm) para la preparación de morteros y hormigones lavados con retracción compensada, capacidad de mezcla,|
+~C|A05AG0010|m²|Confección y amortización encofrado de madera para peldañeado.|3.99||0|
+~T|A05AG0010|Confección y amortización de encofrado de madera para peldañeado.|
+~D|A05AG0010
+|M01A0010\\0.032
+\M01A0030\\0.06
+\E01IB0010\\0.003
+\E01IA0110\\0.002
+\E01MA0020\\0.02
+\|
+~C|D07H0030b|m|Formación peldaño con horm. masa fck 10N/mm² acabado lavado|48.79|080624|0|
+~T|D07H0030b|Formación de peldaño de escalera con hormigón en masa de fck=10 N/mm², árido de curva granulométrica (12/20mm) para la preparación de morteros y hormigones lavados con retracción compensada,incluso encofrado y desencofrado preciso, lavado final en fresco por medios manuales. Acabado lavado|
+~D|D07H0030b
+|M01A0010\\0.17
+\M01A0030\\0.17
+\A03A0010b\\0.045
+\A05AG0010\\0.15
+\|
+~C|6#||REVESTIMIENTOS|5510.53|170524|0|
+~D|6#
+|D07L0050\\173.015
+\|
+~C|D07L0050|m²|Enfosc maestread fratasado hidrofugo vert exter.mort 1:3|30.92||0|
+~T|D07L0050|Enfoscado maestreado fratasado en paramentos verticales, y canto superior, exteriores, con mortero 1:4 de cemento y arena e hidrófugo, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte.|
+~D|D07L0050
+|M01A0010\\0.6
+\M01A0030\\0.6
+\A02E0030cb\\0.015
+\E01E0010\\0.005
+\E37KB0030\\0.2
+\|
+~C|A02E0030cb|m³|Mortero 1:4 de cemento e hidrófugo.|175.27|220524|0|
+~T|A02E0030cb|Mortero 1:4 de cemento, arena y aditivo hidrófugo, M 10, confeccionado con hormigonera, s/RC-08.|
+~D|A02E0030cb
+|M01A0030\\2.4
+\E01BA0040\\0.35
+\E01CA0020\\1.03
+\E01E0010\\0.26
+\E01DF0060\\1.75
+\QAD0010\\0.5
+\|
+~C|E01DF0060|kg|Aditivo hidrofugante, Würth|8.22|100112|3|
+~T|E01DF0060|Aditivo líquido, para fabricación de hormigón y mortero, impermeable al agua, dosificación entre 0,5% y 2% peso del cemento, ref.-0893 578 5, Würth|
+~C|E37KB0030|m²|Malla fibra vidrio impregnada PVC, 10x10 mm (precio medio)|3.5||3|
+~T|E37KB0030|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general (precio medio)|
+~C|7#||SOLADOS Y ALICATADOS|110805.48|170524|0|
+~D|7#
+|D03A0100b\\972.24
+\D03A0110\\27.7
+\D03A0050\\10
+\D03A0080\\6
+\D01E0100-c-2\\262.38
+\D29GA0010-b\\51.54
+\D29FD0110b\\51.54
+\D29GA0190b\\216.515
+\D29GA0460b\\1794.34
+\D01E0100c\\162.02
+\D29GC0010-c\\17.2
+\D09J0020\\1123.25
+\D29GC0010bb\\10.95
+\|
+~C|D03A0100b|m²|Solera (uso peatonal) 20 cm piedra, 10 cm horm. HM-20/B/20/X0, arm. fibra de vidrio, V12-AM FIBRATEC|48.29|121224|0|
+~T|D03A0100b|Solera ligera, para sobrecarga estática no mayor de 10 kN/m², uso peatonal, formada por capa de piedra en rama de 20 cm de espesor medio sobre terreno o base previamente compactado, terminado con solera de hormigón en masa HM-20/B/20/X0, de 10 cm de espesor, armada con fibras de vidrio resistentes a los álcalis (AR) con un contenido de zirconio superior al 17,1% (1 kg/m³), V12-AM de FIBRATEC o equivalente, incluso vertido del hormigón con bomba, extendido, colocación de la piedra, curado y formación de juntas de dilatación con perfil de PVC.|
+~D|D03A0100b
+|M01A0010\\0.2
+\M01A0030\\0.25
+\E01CC0020\\0.2
+\E01HAA0010\\0.11
+\E13CA0050\\1
+\E01E0010\\0.015
+\E18JB0010\\0.5
+\|
+~C|E01CC0020|m³|Piedra en rama tamaño maximo 30 cm|31.97||3|
+~T|E01CC0020|Piedra en rama tamaño maximo 30 cm|
+~C|E18JB0010|m|Perfil PVC|2.83||3|
+~T|E18JB0010|Perfil PVC|
+~C|D03A0110|m²|Solera (uso tráf rodado) 30 cm piedra, 10 cm horm. HM-20/B/20/X0, arm. fibra de vidrio, V12-AM FIBRATEC|64.98|161023|0|
+~T|D03A0110|Solera ligera, para sobrecarga estática no mayor de 10 kN/m², uso tráfico rodado, formada por capa de piedra en rama de 30 cm de espesor sobre terreno previamente compactado, terminado con solera de hormigón en masa HM-20/B/20/X0, de 10 cm de espesor, armada con fibras de vidrio resistentes a los álcalis (AR) con un contenido de zirconio superior al 17,1% (2 kg/m³), V12-AM de FIBRATEC o equivalente, incluso vertido del hormigón con bomba, extendido, colocación de la piedra, curado y formación de juntas de dilatación con perfil de PVC.|
+~D|D03A0110
+|M01A0010\\0.2
+\M01A0030\\0.27
+\E01CC0020\\0.3
+\E01HAA0010\\0.11
+\E13CA0050\\2
+\E01E0010\\0.015
+\E18JB0010\\0.5
+\|
+~C|D03A0050|m²|Solera no armada 10 cm piedra, 10 cm horm. HM-20/B/20/X0|29.51||0|
+~T|D03A0050|Solera ligera, formada por capa de piedra en rama de 10 cm de espesor sobre terreno previamente compactado, terminado con solera de hormigón en masa HM-20/B/20/X0, de 10 cm de espesor, incluso vertido, extendido, colocación de la piedra, curado y formación de juntas de dilatación. S/NTE-RSS.|
+~D|D03A0050
+|M01A0010\\0.2
+\M01A0030\\0.2
+\E01CC0020\\0.1
+\E01HAA0010\\0.11
+\E01E0010\\0.015
+\|
+~C|D03A0080|m²|Solera arm. c/fibras poliprop., 20 cm piedra, 10 cm horm. HM-20/B/20/X0|35.59||0|
+~T|D03A0080|Solera ligera, para sobrecarga estática no mayor de 10 kN/m², formada por capa de piedra en rama de 20 cm de espesor sobre terreno previamente compactado, terminado con solera de hormigón en masa HM-20/B/20/X0, de 10 cm de espesor, armada con fibra de polipropileno (0.6 kg/m³) Fiberflex de Würth o equivalente, incluso colocación de lámina plástica negra e:1mm sobre encachado, vertido del hormigón, extendido, colocación de la piedra, acabado arido visto (lavado), curado y formación de juntas de dilatación con perfil de PVC.|
+~D|D03A0080
+|M01A0010\\0.2
+\M01A0030\\0.3
+\E01CC0020\\0.2
+\E01HCB0010\\0.11
+\E13CA0010\\0.06
+\E01E0010\\0.015
+\E18JB0010\\0.5
+\|
+~C|E01HCB0010|m³|Horm prep HM-25/B/20/X0|143.73|280309|3|
+~T|E01HCB0010|Hormigón preparado HM-25/B/20/X0|
+~C|D01E0100-c-2|m|Corte de junta sobre pav. horm. masa 10 cm espesor|5.63|220524|0|
+~T|D01E0100-c-2|Corte y limpieza de junta sobre pavimento existente de material bituminoso + hormigón en masa con radial, hasta 10 cms de profundidad, incluso acopio de escombros junto al lugar de carga.|
+~D|D01E0100-c-2
+|M01A0030\\0.2
+\QBH0010\\0.2
+\|
+~C|D29GA0010-b|m²|Reparación de pavimento continuo de hormigón HM-25/B/20/X0, e=10 cm|37.93|220524|0|
+~T|D29GA0010-b|Reparación de pavimento continuo de hormigón HM-25/B/20/X0, de 10 cm de espesor, en zonas peatonales, etc., con adición de fibra de polipropileno y corindon, incluso corte de juntas a sección total con disco, acabado al fratás, totalmente terminado y curado.|
+~D|D29GA0010-b
+|E01HCB0010\\0.1
+\E13CA0010\\0.32
+\E01CF0070\\4
+\QBF0010\\0.05
+\M01A0010\\0.2
+\M01A0030\\0.2
+\|
+~C|E01CF0070|kg|Cuarzo, corindón|2.81||3|
+~T|E01CF0070|Cuarzo, corindón|
+~C|QBF0010|h|Fratasadora|9.88||2|
+~T|QBF0010|Fratasadora|
+~C|D29FD0110b|m²|Capa de rodadura de calzada, AC 16 surf D (antiguo D-12) e=5 cm|13.51|070525|0|
+~T|D29FD0110b|Reparación de pavimento exsitente en zonas peatonales y deportivas, por medio de capa (rodadura de calzada), de 5 cm de espesor, realizada con mezcla asfáltica en caliente tipo hormigón bituminoso, densa, AC 16 surf D (antiguo D-12), con  marcado CE según UNE-EN 13108-1, puesta en obra, extendida y compactada. Densidad 2,4 t/m³|
+~D|D29FD0110b
+|A09C0030\\0.12
+\|
+~C|A09C0030|t|Mezcla asfáltica en caliente, AC 16 surf D (antiguo D-12)|112.59||0|
+~T|A09C0030|Mezcla asfáltica en caliente, AC 16 surf D (antiguo D-12), extendida y compactada, incluso fabricación y transporte de planta a obra. Densidad media = 2,40 tm/m³|
+~D|A09C0030
+|E01CB0010\\0.6
+\E01CB0030\\0.25
+\E01CB0050\\0.1
+\E01BA0040\\0.04
+\E01KA0010\\0.07
+\QAF0060\\0.02
+\QAF0050\\0.02
+\QAA0070\\0.02
+\QAF0040\\0.02
+\QAF0070\\0.02
+\QAB0020\\1
+\M01A0030\\0.15
+\M01A0010\\0.15
+\|
+~C|E01CB0010|t|Arido machaqueo 0-4 mm|21.63||3|
+~T|E01CB0010|Arido machaqueo 0-4 mm|
+~C|E01CB0030|t|Arido machaqueo 4-8 mm|20.6||3|
+~T|E01CB0030|Arido machaqueo 4-8 mm|
+~C|E01CB0050|t|Arido machaqueo 8-16 mm|19.57||3|
+~T|E01CB0050|Arido machaqueo 8-16 mm|
+~C|E01KA0010|t|Betún asfáltico B 50/70|854.9||3|
+~T|E01KA0010|Betún asfáltico B 50/70, a granel, s/UNE-EN 12591.|
+~C|QAF0060|h|Planta de mezclas asfálticas en caliente|383.57||2|
+~T|QAF0060|Planta de mezclas asfálticas en caliente|
+~C|QAF0050|h|Extendedora asfálticas de ruedas, 55 kW|78.84||2|
+~T|QAF0050|Extendedora asfálticas de ruedas, 55 kW, peso en orden de trabajo 6600 kg|
+~C|QAF0040|h|Compactador de neumáticos, 98 kW|53.77||2|
+~T|QAF0040|Compactador de neumáticos, 98 kW, peso en orden de trabajo lastre máximo 27000 kg|
+~C|QAF0070|h|Apisonadora estática.|33.44||2|
+~T|QAF0070|Apisonadora estática.|
+~C|QAB0020|ud|Transporte t mezcla asfált. planta-tajo|6.24|310506|2|
+~T|QAB0020|Transporte t mezcla asfált. planta-tajo|
+~C|D29GA0190b|m²|Recrecido sobre pavimento existente, por medio de hormigón Paviland HS25|24.26|230524|0|
+~T|D29GA0190b|Recrecido sobre pavimento existente, por medio de hormigón Paviland HS25, rendimiento medio 36 kgr/m2, en pendiente entre 4 y 10 cms. de espesor compuesto por: mortero Paviland HS 25 gris, incluso limpieza y preparación del soporte, puente de ahderencia TEXTUREFIX 120, maestras vertido, extendido, curado, p.p. juntas y limpieza con agua a presión, totalmente terminado, s/doc. gráfica de proyecto.|
+~D|D29GA0190b
+|E01GG0110\\0.25
+\E33MA0020\\38
+\M01A0010\\0.392
+\M01A0030\\0.287
+\|
+~C|E01GG0110|l|Puente de adherencia revestimientos/pavimentos, TEXTUREFIX 120|5.43|020311|3|
+~T|E01GG0110|Puente de adherencia para revestimientos y pavimentos, TEXTUREFIX 120, Grupopuma.|
+~C|E33MA0020|kg|Hormigón premezclado en seco, PAVILAND HS 25|0.19|010413|3|
+~T|E33MA0020|Hormigón premezclado en seco, para trabajos de albañilería en general, estructuras, pavimentaciones y confección de soleras. Trabajos de rehabilitación. Consumo 22 kg/m² por 1 cm de espesor, PAVILAND HS 25, Grupopuma.|
+~C|D29GA0460b|m²|Pav. urbano antidesl. C3, S/H, sist. SPORTPLUS de COMPOSAN IT|21.08|270524|0|
+~T|D29GA0460b|Revestimiento deportivo acrílico pavimento deportivo o urbano, zonas peatonales, sobre hormigón, con sistema SOPORTPLUS de COMPOSAN INDUSTRIAL Y TECNOLOGÍA o equivalente, de 2 mm de espesor total aproximado, acabado texturado antideslizante, resistencia al deslizamiento Rd>45 según UNE-EN 16165, resbaladicidad clase 3 según CTE, coeficiente de fricción SRT>45, según UNE-EN 1436, reacción al fuego Bfl-s1, según UNE-EN 13501-1, resistencia a la abrasión con factor Taber <0,2 g en seco tras 1000 ciclos y <2,0 g en húmedo tras 100 ciclos; 3 colores, obtenido mediante la aplicación sucesiva de:
+- Una capa de puente de unión y regularización de la superficie, con mortero bicomponente Epoxán Sportseal, a base de resinas epoxi y cargas minerales calibradas (rendimiento aproximado de 0'8 a 1'0 kg/m², según el estado del soporte), sobre superficie soporte de hormigón.
+- Dos capas con mortero Compotex, acabado texturado, a base de resinas acrílicas, cargas minerales calibradas y pigmentos (rendimiento aproximado de 0,5 kg/m² por capa).
+- Y una capa de sellado con pintura al agua Paintex, a base de resinas acrílicas, cargas micronizadas y pigmentos (rendimiento aproximado de 0,3 kg/m²).
+Con aplicación de todas las capas con rastra de goma, dejando secar totalmente cada una de ellas antes de aplicar la siguiente. Incluso p/p de limpieza de la superficie soporte, replanteo de las juntas y paños de trabajo y limpieza final de la superficie acabada. Sin incluir la preparación de la superficie soporte existente, las juntas de construcción, de retracción y de dilatación, ni las juntas perimetrales. Completamente terminado. Instalado según instrucciones del fabricante.
+S/Documentación gráfica de proyecto|
+~D|D29GA0460b
+|E33MD0700b\\1
+\E33MB0390\\1
+\E35HE0150\\0.3
+\M01A0010\\0.14
+\M01A0040\\0.28
+\|
+~C|E33MD0700b|kg|Mortero epoxi bicomponente EPOXÁN SPORTSEAL de COMPOSAN I.T.|5.75|270524|3|
+~T|E33MD0700b|Mortero de dos componentes, color --, a base de resinas epoxi y cargas minerales calibradas; como puente de unión, para aplicar con rastrillo de goma, EPOXÁN SPORTSEAL de COMPOSAN INDUSTRIAL Y TECNOLOGÍA.|
+~C|E33MB0390|kg|Mortero acrílico COMPOTEX de COMPOSAN I.T.|4.22|290124|3|
+~T|E33MB0390|Mortero texturado a base de resinas acrílico-epoxi, cargas calibradas y pigmentos, presentado en dosis de dos componentes de 17 + 2 kg, COMPOTEX de COMPOSAN INDUSTRIAL Y TECNOLOGÍA|
+~C|E35HE0150|kg|Pintura acrílica al agua PAINTEX de COMPOSAN I.T.|5|140618|3|
+~T|E35HE0150|Pintura vía agua, a base de resinas acrílicas, carga micronizadas y pigmentos adecuados, PAINTEX de COMPOSAN INDUSTRIAL Y TECNOLOGÍA.|
+~C|D01E0100c|m|Corte de junta existente en pav. horm. masa 10 cm espesor|7.04|220524|0|
+~T|D01E0100c|Corte marcado y limpieza de junta en pavimento de base de mezcla asfáltica y acabado con HM (tras reparación), con radial, hasta 10 cms de profundidad para posterior rellenado(no incluido), incluso acopio de escombros junto al lugar de carga.|
+~D|D01E0100c
+|M01A0030\\0.25
+\QBH0010\\0.25
+\|
+~C|D29GC0010-c|m²|Pav. loseta hormigón, 40x40 cm podotactil señaliza|70.99|220524|0|
+~T|D29GC0010-c|Pavimento de loseta de hormigón, de 40x40 cm, podotactil de señalización 64 tacos, s/normativa de accesibilidad vigente,     
+colocadas con mortero 1:6 de cemento y arena, incluso solera de hormigón de fck=10 N/mm² de 7 cm de espesor medio, cortes, formación de juntas de dilatación, rejuntado y limpieza.|
+~D|D29GC0010-c
+|M01A0010\\0.7
+\M01A0030\\0.7
+\E33A0010-podo\\1.02
+\A02A0040\\0.02
+\A01B0010\\0.001
+\A03A0010\\0.07
+\E01E0010\\0.001
+\|
+~C|E33A0010-podo|m²|Baldosa de hormigón 40X40X4 cm, señaliza podotactil|26|220524|3|
+~T|E33A0010-podo|Baldosa de hormigón 40X40X4 cm, podotactil señalizador, 64 tacos, s/normativa vigente, color a elegir, gris, negro, amarillo, rojo, marcado CE|
+~C|A01B0010|m³|Pasta de cemento|218.48||0|
+~T|A01B0010|Pasta de cemento, amasada a mano, s/RC-08.|
+~D|A01B0010
+|M01A0030\\2
+\E01BA0040\\0.9
+\E01E0010\\1
+\|
+~C|D09J0020|m|Sellado juntas dilat vert/horiz, con K+D, Würth|7.31||0|
+~T|D09J0020|Sellado de juntas de dilatación horizontales o verticales, totalmente estancas y resistentes al tránsito, con sellador K+D de Würth o equivalente, previa limpieza y colocación de fondo de junta con cordón de espuma de polietileno D=20 mm, Würth o equivalente, para una sección de 20x10 mm. Colocada.|
+~D|D09J0020
+|M01A0010\\0.236
+\E18JB0410\\0.1
+\E18JB0400\\1
+\|
+~C|E18JB0410|ud|Sellador K+D elást PU blanco/gris, cartucho 310 ml, Würth|8.6|231111|3|
+~T|E18JB0410|Sellador KLEBT-DICHT elástico en base poliuretano color blanco o gris, en cartucho 310 ml, Würth|
+~C|E18JB0400|m|Cordón espuma PE p/relleno de juntas, D=20 mm, Würth|0.85|231111|3|
+~T|E18JB0400|Cordón de espuma de polietileno de célula cerrada para relleno de juntas y soportes de sellado, D=20 mm y l=50 m, Würth|
+~C|D29GC0010bb|m²|Pav. loseta hormigón, 25x25 cm sin solera|49.58|101224|0|
+~T|D29GC0010bb|Pavimento de loseta de hormigón, de 25x25 cm, Santo Dpomingo, o equivalente, colocadas con mortero 1:6 de cemento y arena, sobre solera existente, cortes, formación de juntas de dilatación, rejuntado y limpieza.|
+~D|D29GC0010bb
+|M01A0010\\0.6
+\M01A0030\\0.6
+\E33A0010b\\1.05
+\A02A0040\\0.02
+\A01B0010\\0.001
+\E01E0010\\0.001
+\|
+~C|E33A0010b|m²|Baldosa de hormigón 25X25X2.5 cm|18|101224|3|
+~T|E33A0010b|Baldosa de hormigón 25X25X2.5 cm, con marcado CE|
+~C|8#||CARPINTERIA / CERRAJERIA|26695.85|170524|0|
+~D|8#
+|D25IA0020vrje-cch\\73.15
+\D25IA0020vrje-cch-b\\31
+\D25IA0020vrje-cch-150\\23.247
+\D25IA0020vrje-cch-100-25\\16.2
+\D25IA0020vrje-cchb\\1
+\FDD010e\\6.7
+\D25JB0250b\\1
+\D31C0010b\\2
+\D28CA0040\\28.76
+\D28CA0100\\69.56
+\|
+~C|D25IA0020vrje-cch|m|Estructura de vallado V300 en perímetro de canchas exteriores realizada con perfiles rectangulares y pletinas de acero galvanizado|101.23|060525|0|
+~T|D25IA0020vrje-cch|Estructura de vallado V300 en perímetro de canchas exteriores realizado con perfiles cuadrados, rectangulares y pletinas de acero galvanizado, perfil vertical (pie) de Tubo cuadrado TUREC 80x80x4 mm GL en esquinas y 80x40x4 mm GL en pies intermedios, travesaños de Tubo cuadrado TUREC 60x40x4mm GL, perfiles rigidizadores (apoyo y)cada 9 mts aprox.(s/disposción de doc. gráfica de proyecto), y pletinas de anclaje 180x180x8mm en pie extremo y 180x140x8mm en pie intermedio, ambas con anclaje mecanico sobre soporte de hormigón por medio de tornillos de acero inoxidable, M100x90 o equivalente, incluso p.p. pequeño material, tapas de pvc negro en filaización de tubos abiertos, recibido, ajuste y colocación.|
+~D|D25IA0020vrje-cch
+|M01B0010\\1
+\M01B0020\\1
+\E09EEC0040cc\\0.24
+\E09EEC0040cd\\1.12
+\E09EEC0040ce\\2.34
+\E09CA0016\\0.02
+\E01MBBA0070b\\1.42
+\E35LAD0160\\0.1
+\E09F0020\\16
+\M01A0010\\0.3
+\M01A0030\\0.3
+\|
+~C|M01B0010|h|Oficial cerrajero|23.43||1|
+~T|M01B0010|Oficial cerrajero|
+~C|M01B0020|h|Ayudante cerrajero|22.16||1|
+~T|M01B0020|Ayudante cerrajero|
+~C|E09EEC0040cc|m|Tubo cuadrado TUREC 80 3mm GL|9.5|080525|3|
+~T|E09EEC0040cc|Tubo cuadrado TUREC 80 3mm GL, acero galvanizado|
+~C|E09EEC0040cd|m|Tubo rectángulo TUREC 80x40 3mm GL|7.5|080525|3|
+~T|E09EEC0040cd|Tubo rectángulo TUREC 80x40 3mm GL, acero galvanizado|
+~C|E09EEC0040ce|m|Tubo rectángulo TUREC 60x40 2mm GL|5.3|080525|3|
+~T|E09EEC0040ce|Tubo rectángulo TUREC 60x40 2mm GL, acero galvanizado|
+~C|E09CA0016|m²|Chapa de acero lisa 10 mm|132.66|160409|3|
+~T|E09CA0016|Chapa de acero, negra lisa 10 mm|
+~C|E01MBBA0070b|ud|Anclaje A2 M100x90, tipo S, W-HR, Würth|7|080525|3|
+~T|E01MBBA0070b|Anclaje de acero inoxidable, M100x90, tipo S (tornillo exagonal), para cargas medio-altas, para fijación en hormigón y elementos metálicos, W-HR, de Würth.|
+~C|E35LAD0160|l|Imprim. antioxidante fosfocromatante, PALVEROL METAL PRIMER|25||3|
+~T|E35LAD0160|Imprimación fosfocromatante, para superficies férricas y no férricas (galvanizado, acero inox), color gris, acabado semi-mate, con un rendimiento teórico por mano de 14-16 m²/l, PALVEROL METAL PRIMER, de Palcanarias|
+~C|E09F0020|ud|p.p. pequeño material (electrodos, discos)|0.23||3|
+~T|E09F0020|p.p. pequeño material (electrodos, discos ..)|
+~C|D25IA0020vrje-cch-b|m|Estructura de vallado V300b en perímetro de canchas exteriores realizada con perfiles rectangulares y pletinas de acero galvanizado|126.66|080525|0|
+~T|D25IA0020vrje-cch-b|Estructura de vallado V300b en perímetro de canchas exteriores realizado con perfiles cuadrados, rectangulares y pletinas de acero galvanizado, perfil vertical (pie) de Tubo cuadrado TUREC 80x80x4 mm GL en esquinas y 80x40x4 mm GL en pies intermedios, travesaños de Tubo cuadrado TUREC 60x40x4mm GL, barandilla realizada con mismo material, perfiles rigidizadores (apoyo y)cada 9 mts aprox.(s/disposción de doc. gráfica de proyecto), y pletinas de anclaje 180x180x8mm en pie extremo y 180x140x8mm en pie intermedio, ambas con anclaje mecanico sobre soporte de hormigón por medio de tornillos de acero inoxidable, M100x90 o equivalente, incluso p.p. pequeño material, tapas de pvc negro en filaización de tubos abiertos, recibido, ajuste y colocación.|
+~D|D25IA0020vrje-cch-b
+|M01B0010\\1.2
+\M01B0020\\1.2
+\E09EEC0040cc\\0.24
+\E09EEC0040cd\\1.3
+\E09EEC0040ce\\4.72
+\E09CA0016\\0.02
+\E01MBBA0070b\\1.42
+\E35LAD0160\\0.12
+\E09F0020\\24
+\M01A0010\\0.3
+\M01A0030\\0.3
+\|
+~C|D25IA0020vrje-cch-150|m|Estructura de vallado V150 en perímetro de canchas exteriores realizada con perfiles rectangulares y pletinas de acero galvanizado|77.36|080525|0|
+~T|D25IA0020vrje-cch-150|Estructura de vallado V150 en perímetro de canchas exteriores realizado con perfiles cuadrados, rectangulares y pletinas de acero galvanizado, perfil vertical (pie) de Tubo cuadrado TUREC 80x80x4 mm GL en esquinas y 80x40x4 mm GL en pies intermedios, travesaños de Tubo cuadrado TUREC 60x40x4mm GL, y pletinas de anclaje 180x180x8mm en pie extremo y 180x140x8mm en pie intermedio, ambas con anclaje mecanico sobre soporte de hormigón por medio de tornillos de acero inoxidable, M100x90 o equivalente, incluso p.p. pequeño material, tapas de pvc negro en filaización de tubos abiertos, recibido, ajuste y colocación; s/documentación gráfica de proyecto.|
+~D|D25IA0020vrje-cch-150
+|M01B0010\\0.7
+\M01B0020\\0.7
+\E09EEC0040cc\\0.15
+\E09EEC0040cd\\0.5
+\E09EEC0040ce\\2.1
+\E09CA0016\\0.02
+\E01MBBA0070b\\1.72
+\E35LAD0160\\0.1
+\E09F0020\\12
+\M01A0010\\0.2
+\M01A0030\\0.2
+\|
+~C|D25IA0020vrje-cch-100-25|m|Estructura de vallado V100-125 en perímetro de canchas exteriores realizada con perfiles rectangulares y pletinas de acero galvanizado|74.8|080525|0|
+~T|D25IA0020vrje-cch-100-25|Estructura de vallado V100 y V125 en perímetro de canchas exteriores realizado con perfiles cuadrados, rectangulares y pletinas de acero galvanizado, perfil vertical (pie) de Tubo cuadrado TUREC 80x80x4 mm GL en esquinas y 80x40x4 mm GL en pies intermedios, travesaños de Tubo cuadrado TUREC 60x40x4mm GL, y pletinas de anclaje 180x180x8mm en pie extremo y 180x140x8mm en pie intermedio, ambas con anclaje mecanico sobre soporte de hormigón por medio de tornillos de acero inoxidable, M100x90 o equivalente, incluso p.p. pequeño material, tapas de pvc negro en filaización de tubos abiertos, recibido, ajuste y colocación; s/documentación gráfica de proyecto.|
+~D|D25IA0020vrje-cch-100-25
+|M01B0010\\0.66
+\M01B0020\\0.66
+\E09EEC0040cc\\0.125
+\E09EEC0040cd\\0.42
+\E09EEC0040ce\\2.1
+\E09CA0016\\0.02
+\E01MBBA0070b\\1.8
+\E35LAD0160\\0.1
+\E09F0020\\10
+\M01A0010\\0.2
+\M01A0030\\0.2
+\|
+~C|D25IA0020vrje-cchb|ud|Puerta para vallado en perímetro de canchas exteriores realizada con perfiles rectangulares y pletinas de acero galvanizado|511.6|080525|0|
+~T|D25IA0020vrje-cchb|Puerta para vallado en perímetro de canchas exteriores, de dimensiones 400x300 cms, de 2 hojas abatibles, realizada con perfiles rectangulares y pletinas de acero galvanizado, en bastidor, marco y travesaños de hojas de 80x40x4 mm GL perfiles rigidizadores  y pletinas de anclaje 180x180x8mm en pies, con anclaje mecanico sobre soporte por medio de tornillos de acero inoxidable, M100x90 o equivalente, incluso p.p. pequeño material, herrajes de colgar, pasadores  a suelo, escuadras, imprimación con liquido sellador en cortes y taladros, tapas de pvc negro en finalización de tubos abiertos, recibido, ajuste y colocación. S/doc. gráfica de proyecto.|
+~D|D25IA0020vrje-cchb
+|M01B0010\\4
+\M01B0020\\4
+\E09EEC0040cd\\30
+\E09CA0016\\0.08
+\E01MBBA0070b\\8
+\E35LAD0160\\0.2
+\E09F0020\\22
+\M01A0010\\0.6
+\M01A0030\\0.6
+\|
+~C|FDD010e|m|Barandilla de acero galvanizado formada por Ø 40 y balaustres pletina 50.10 mm y placa de 120x120x10 mm. Tipo b2|180.49|090325|0|
+~T|FDD010e|Barandilla formada por: doble pasamanos de Ø 40 mm y 20 mm, de acero galvanizado a dos altura, balaustres en pletina 50.10 mm cada 100 cm, traviesas horizontales con pletinas simulando un perfil LD 50.25.10 mm y elementos de interconexionado en tubo de redondo macizo de Ø 10 mm, llantón a modo de rodapié de 100.10 mm, placas de anclaje a piso a distancia inferior a 1 m, mediante pletina 120.120 de 10 mm de espesor, con esquinas redondeadas y fijación mecánica mediante 4 anclajes químico con varilla roscada de 8 mm, cápsula y resisna tipo Hilti HIT-HY 170, con certificadoS de homologación y ensayos. Todo el conjunto en acero galvanizado y soldadura de todos los contornos de conexión, cierres de cabezas con curva y tratamiento mediante spray de cincado en frío HILTI MZN-400. Tipo b2.
+Incluso: Marcado de los puntos de fijación del bastidor. Presentación del tramo de barandilla de forma que los puntos de anclaje del bastidor se sitúen en los puntos marcados. Aplomado y nivelación. Resolución de las uniones entre tramos de barandilla. Resolución de las uniones al paramento. Montaje de elementos complementarios.
+Criterio de medición: La proyección vertical de la longitud del pasamanos suoerior y conforme a la documentación gráfica de Proyecto y demás indicaciones de la Dirección Técnica.|
+~D|FDD010e
+|mt26aab010ct-1\\8
+\mt26aab010ct-3\\24
+\mt26aab010ct-4\\0.27
+\mt26aaq010a\\4
+\E01MBBC0200\\0.2
+\mq08sol020\\0.101
+\mo018\\0.6
+\mo08\\0.6
+\%\\0.03
+\|
+~C|mt26aab010ct-1|kg|Tubería circular de acero galvanizado distintos diámetrso.|7|090325|3|
+~T|mt26aab010ct-1|Tubería circular de acero galvanizado distintos diámetros.|
+~C|mt26aab010ct-3|kg|Pletina de acero galvanizado distintos espesores.|3|090325|3|
+~T|mt26aab010ct-3|Pletina de acero galvanizado distintos espesores.|
+~C|mt26aab010ct-4|kg|Redondo macizo distintos diámetros.|3|110325|3|
+~T|mt26aab010ct-4|Redondo macizo distintos diámetros.|
+~C|mt26aaq010a|Ud|Anclaje químico compuesto por resina y varilla roscada de acero galvanizado calidad 5.8, según UNE-EN ISO 898-1; con tuerca y arandela, de 8 mm de diámetro.|3.5|090325|3|
+~C|E01MBBC0200|ud|Spray de cincado en frío HILTI MZN-400|22|030325|3|
+~T|E01MBBC0200|Spray de cincado en frío HILTI MZN-400|
+~C|mq08sol020|h|Equipo y elementos auxiliares para soldadura eléctrica.|6.5|030823|2|
+~C|mo018|h|Oficial 1ª cerrajero.|23.43|030823|1|
+~C|mo08|h|Ayudante cerrajero.|22.16|030823|1|
+~C|%|%|Medios Auxiliares y Varios|0||%|
+~C|D25JB0250b|ud|Puerta metálica corredera de 4,25x3,20 m, Tubo cuadrado TUREC, Chapa PEGASO PG1000 GL|8317.45|080525|0|
+~T|D25JB0250b|Puerta metálica corredera de 4,25x3,20 m, formada por marco y pie central de Tubo cuadrado TUREC 80x80x4 mm GL, barrotes transversales Tubo cuadrado TUREC 60x40x4mm GL, soldados, pórtico guía y pórtico cierre de 80x80x3 mm con pletinas soldadas, galvanizado, incluso cerradura cilíndrica de seguridad, sistema de rodamiento integrado de 150 mm de diámetro, y Chapa PEGASO PG1000 GL (acero galvanizado / Espesor 0.8 - 1mm / Ancho 1000mm / Color - Galvanizado) por cara exterior, p.p. de pequeño material, accesorios, recibido, ajuste  y colocación, totalmente isntalada y en uso, según documentación gráfica de proyecto.|
+~D|D25JB0250b
+|M01A0010\\21
+\M01A0030\\21
+\E10GB0520b\\1
+\|
+~C|E10GB0520b|ud|Puerta metálica corredera, 4,25x3,20 m, de ac. galvanizado, Robusta con rail|7352.5|090525|3|
+~T|E10GB0520b|Puerta metálica corredera, 4,25x3,20 m, de ac. galvanizado, Robusta con rail|
+~C|D31C0010b|ud|Restauración de juego canastas de baloncesto existente|353.71|080525|0|
+~T|D31C0010b|Restauración de juego canastas de baloncesto existente, fijas, sustitución de redes de competición y tablero de poliester sobre estructua (existente), fijadas al suelo por medio de lastre, instaladas.|
+~D|D31C0010b
+|M01A0010\\1.8
+\M01A0030\\1.8
+\E32CC0060\\1
+\E32CC0130\\1
+\|
+~C|E32CC0060|ud|Tablero de poliester 2 cm, baloncesto|235|291014|3|
+~T|E32CC0060|Tablero de poliester 180x105x2 cm, para interior o exterior, baloncesto|
+~C|E32CC0130|ud|Juego de redes para aros|36|291014|3|
+~T|E32CC0130|Juego de 2 redes para aros de 7 mm de grosor, sin flecos para aros de 12 ganchos malla de 20 x 20 mm, poliamida|
+~C|D28CA0040|m²|Preparación estruct. metál., mediante rascado c/cepillo metál.|4.96||0|
+~T|D28CA0040|Preparación de estructuras metálicas, manualmente, consistente en rascado de la superficie con cepillo metálico i/limpieza.|
+~D|D28CA0040
+|M01A0030\\0.223
+\|
+~C|D28CA0100|m²|Imprimación Universal anticorrosiva, PALVEROL IMPRIMACIÓN UNIVERSAL|9.89|161220|0|
+~T|D28CA0100|Imprimación anticorrosiva sobre hierro, PALVEROL IMPRIMACIÓN UNIVERSAL (Gis o Roja) de PALCANARIAS o equivalente, aplicado a 2 manos, a brocha, rodillo o pistola, sobre superficies férricas, incluso rascado de óxidos mediante cepillado o lijado, limpieza y desengrasado del soporte.|
+~D|D28CA0100
+|M01A0010\\0.15
+\M01A0030\\0.15
+\E35LAD0140\\0.2
+\|
+~C|E35LAD0140|l|Imprimacion antioxidante PALVEROL IMPRIMAC. UNIVERSAL|15||3|
+~T|E35LAD0140|Imprimación anticorrosiva, basada en resinas alcídicas para metal, colores Gris y Rojo, acabado mate, con un rendimiento teórico por mano de 12-14 m²/l, PALVEROL IMPRIMACIÓN UNIVERSAL, de Palcanarias|
+~C|9#||PINTURAS Y ACABADOS|2974.94|170524|0|
+~D|9#
+|D28BB0120\\173.015
+\D28CB0050\\69.56
+\|
+~C|D28BB0120|m²|Pintura acrílica transpirable e impermeable p/fachadas, SIMILAR LISO, REVETÓN|10.08|260416|0|
+~T|D28BB0120|Pintura mural mate transpirable e impermeable lista al uso SIMILAR de Revetón o equivalente, a base de polímeros acrílicos en emulsión acuosa, con ref. según carta de colores para fachadas, aplicada en dos o tres manos con un consumo total aproximado de 0,25 a 0,3 l/m² según ficha técnica del producto, sobre paramentos a base mortero hidráulico de cemento u hormigón o soporte pintado, incluso limpieza del soporte.|
+~D|D28BB0120
+|M01B0090\\0.15
+\M01B0100\\0.15
+\E35KG0240\\0.3
+\|
+~C|M01B0090|h|Oficial pintor|23.73||1|
+~T|M01B0090|Oficial pintor|
+~C|E35KG0240|l|Revestimiento acrílico impermeable p/fachadas, SIMILAR LISO|10.5|150416|3|
+~T|E35KG0240|Revestimiento acrílico impermeable, especialmente indicado para la protección y decoración de superficies de construcción, rendimiento 6 m²/l en dos capas, euroclase B-s1,d0, (BLANCO), SIMILAR LISO de Revetón|
+~C|D28CB0050|m²|Esmalte sintético liso brillante, antióxido, SINTECIN|16.46||0|
+~T|D28CB0050|Esmalte sintético liso brillante, antióxido, SINTECIN de Cin o equivalente, a dos manos, sobre superficies de hierro, especialmente situadas a la intemperie, incluso limpieza de las mismas.|
+~D|D28CB0050
+|M01B0090\\0.3
+\M01B0100\\0.3
+\E35EC0180\\0.2
+\|
+~C|E35EC0180|l|Esmalte sintético liso brillante, anticorrosivo, SINTECIN|13||3|
+~T|E35EC0180|Esmalte sintético liso brillante, anticorrosivo, especialmente para superficies de hierro a la intemperie, colores: blanco, negro, medios o intensos, SINTECIN de Cin|
+~C|10#||URBANIZACION Y JARDINERIA|1578.04|170524|0|
+~D|10#
+|D29HA0050b\\229.7
+\D29HA0050\\0
+\|
+~C|D29HA0050b|m²|Vertido y extendido de arena seca|6.67|070525|0|
+~T|D29HA0050b|Vertido y extendido de arena seca en terrero o jardines, con un espesor medio de 10 cm, incluso vertido, extendido por medios mecánicos y perfilado a mano.|
+~D|D29HA0050b
+|M01A0030\\0.1
+\QAB0060\\0.1
+\E01CA0020\\0.1
+\|
+~C|D29HA0050|m²|Vertido y extendido de picón en jardines medios mecánicos|5.11||0|
+~T|D29HA0050|Picón fino avitolado, en jardines, con un espesor de 6/8 cm, incluso vertido, extendido por medios mecánicos y perfilado a mano.|
+~D|D29HA0050
+|M01A0030\\0.1
+\QAB0060\\0.1
+\E01CD0010\\0.08
+\|
+~C|E01CD0010|m³|Picón fino avitolado/cribado (p/atezados...)|25.44||3|
+~T|E01CD0010|Picón fino avitolado/cribado (p/atezados...)|
+~C|11#||SEGURIDAD Y SALUD|6723.71|170524|0|
+~D|11#
+|D31.1010\\1
+\|
+~C|D31.1010|ud.|Medios necesarios para el cumplimiento de las condiciones de seguridad y salud en obras de construcción, s/normativa vigente y Estudio de Seguridad y Salud.|6527.874|290421|0|
+~T|D31.1010|Medios necesarios para el cumplimiento de las condiciones de seguridad y salud en obras de construcción, s/normativa vigente y Estudio de Seguridad y Salud anexo en el cual se especifican todas las partidas y mediciones de las mismas.|
+~C|12#||CONTROL DE CALIDAD|943.71|170524|0|
+~D|12#
+|D33A0120\\2
+\D33A0220\\3
+\D33A0380\\3
+\D33BC0020\\4
+\D33D0020\\2
+\D33E0055\\4
+\D33G0010\\2
+\D33G0030\\10
+\|
+~C|D33A0120|ud|Ensayo p/determinación densidad máxima y humedad óptima, Próctor modificado|80.03||0|
+~T|D33A0120|Ensayo para determinación de la densidad máxima y humedad óptima de compactación por el método de Próctor modificado, según UNE 103501.|
+~D|D33A0120
+|E12A0120\\1
+\|
+~C|E12A0120|ud|Ensayo p/determinación densidad máxima y humedad óptima, Próctor modificado|80.03||3|
+~T|E12A0120|Ensayo para determinación de la densidad máxima y humedad óptima de compactación por el método de Próctor modificado, según UNE 103501.|
+~C|D33A0220|ud|Toma de muestras superficiales de suelo de tipo inalterado|9.24||0|
+~T|D33A0220|Toma de muestras superficiales de suelo de tipo inalterado, según UNE 7371.|
+~D|D33A0220
+|E12A0220\\1
+\|
+~C|E12A0220|ud|Toma de muestras superficiales de suelo de tipo inalterado|9.24||3|
+~T|E12A0220|Toma de muestras superficiales de suelo de tipo inalterado, según UNE 7371.|
+~C|D33A0380|ud|Realización de cata de hasta 2,40 m de profundidad|29.76|210409|0|
+~T|D33A0380|Realización de cata con barrena de perforación manual, en cimentación, hasta una profundidad de 2,40 m, incluso traslado entre puntos, retirada y puesta en obra del equipo, con informe descriptivo de la cata.|
+~D|D33A0380
+|E12A0400\\1
+\|
+~C|E12A0400|ud|Realización de cata de hasta 2,40 m de profundidad|29.76|210409|3|
+~T|E12A0400|Realización de cata con barrena de perforación manual, en cimentación, hasta una profundidad de 2,40 m, incluso traslado entre puntos, retirada y puesta en obra del equipo, con informe descriptivo de la cata.|
+~C|D33BC0020|ud|Ensayo para hormigón fresco, fabric. en obra, transp. y rotura de 4 probetas|61.56|150506|0|
+~T|D33BC0020|Ensayo para hormigón fresco, comprendiendo: fabricación en obra, transporte y rotura de una serie de 4 probetas de hormigón, incluyendo curado y refrentado de caras, determinación de la consistencia y resistencia a compresión, según UNE-EN 12350-1 y 2 y  UNE-EN 12390-2 y 3.|
+~D|D33BC0020
+|E12BC0025\\1
+\|
+~C|E12BC0025|ud|Ensayo para hormigón fresco, fabric. en obra, transp. y rotura de 4 probetas|61.56|150506|3|
+~T|E12BC0025|Ensayo para hormigón fresco, comprendiendo: fabricación en obra, transporte y rotura de una serie de 4 probetas de hormigón, incluyendo curado y refrentado de caras, determinación de la consistencia y resistencia a compresión, según Código Estructural, UNE-EN 12350-1 y 2 y  UNE-EN 12390-2 y 3.|
+~C|D33D0020|ud|Ensayo p/determinación de la dureza Shore C vert.|12.83||0|
+~T|D33D0020|Ensayo para determinación de la dureza Shore C "in situ" en paramentos verticales, sin control de humedad,  según  UNE 102039.|
+~D|D33D0020
+|E12D0020\\1
+\|
+~C|E12D0020|ud|Ensayo p/determinación de la dureza Shore C vert.|12.83||3|
+~T|E12D0020|Ensayo para determinación de la dureza Shore C "in situ" en paramentos verticales, sin control de humedad,  según  UNE 102039.|
+~C|D33E0055|ud|Ensayo resistencia desliz./resbalamiento pav. pulidos y sin pulir|20.53|210409|0|
+~T|D33E0055|Ensayo para determinación del valor de la resistencia al deslizamiento/resbalamiento de los pavimentos pulidos y sin pulir, mediante el método del péndulo, según norma UNE-ENV 41901.|
+~D|D33E0055
+|E12E0120\\1
+\|
+~C|E12E0120|ud|Ensayo resistencia desliz./resbalamiento pav. pulidos y sin pulir|20.53|220409|3|
+~T|E12E0120|Ensayo para determinación del valor de la resistencia al deslizamiento/resbalamiento de los pavimentos pulidos y sin pulir, mediante el método del péndulo, según norma UNE-ENV 41901.|
+~C|D33G0010|ud|Ensayo p/determinación de espesor de pintura sobre mortero/yeso|32.32||0|
+~T|D33G0010|Ensayo para determinación del espesor de capa de pintura sobre mortero, yeso o similar, por medios ópticos o rayado, según UNE-EN ISO 2808.|
+~D|D33G0010
+|E12G0010\\1
+\|
+~C|E12G0010|ud|Ensayo p/determinación de espesor de pintura sobre mortero/yeso|32.32||3|
+~T|E12G0010|Ensayo para determinación del espesor de capa de pintura sobre mortero, yeso o similar, por medios ópticos o rayado, según UNE-EN ISO 2808.|
+~C|D33G0030|ud|Determinación del espesor de galvanizado o pintura en perfiles o tuberías|22.05|150506|0|
+~T|D33G0030|Determinación del espesor de galvanizado o pintura en perfiles o tuberías por medios no destructivos, s/UNE-EN ISO 1461 y 37505 para el galvanizado y UNE-EN ISO 2808 para pintura, mediante aparato Forster Monimeter S. 2310 (Facturación mínima de 10 determinaciones por ud)|
+~D|D33G0030
+|E12G0030\\1
+\|
+~C|E12G0030|ud|Determinación del espesor de galvanizado o pintura en perfiles o tuberías|22.05|150506|3|
+~C|13#||GESTION DE RESIDUOS|6702.86|060525|0|
+~D|13#
+|D37A0010\\62.838
+\D37B0060\\62.838
+\D37CA0010\\1.6
+\D37CB0010\\49.702
+\D37CC0020\\43.505
+\D37CB0030\\1.152
+\D37CC0080b\\3
+\D37CC0060\\0.2
+\D37CC0070\\0.1
+\D37CC0080\\0.1
+\D37D0080\\0.1
+\|
+~C|D37A0010|m³|Clasificación en obra de residuos de la construcción|22.22||0|
+~T|D37A0010|Clasificación a pie de obra de residuos de construcción o demolición en fracciones según Real Decreto 105/2008, con medios manuales.|
+~D|D37A0010
+|M01A0030\\1
+\|
+~C|D37B0060|m³|Transporte residuos a instalac. autorizada 30 km.|20.48||0|
+~T|D37B0060|Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión de 15 t, con un recorrido hasta 30 km.|
+~D|D37B0060
+|QAB0030\\0.5
+\|
+~C|D37CA0010|t|Coste vertido de tierras y piedras a instalación de valorización|12|291013|0|
+~T|D37CA0010|Entrega de tierras y piedras sin sustancias peligrosas (tasa vertido), con código 170504 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CA0010
+|E41CA0050\\1
+\|
+~C|E41CA0050|t|Tasa gestor autorizado tierras y piedras sin contaminar, LER 170504|12||3|
+~T|E41CA0050|Tasa de gestor autorizado en tierras y piedras sin materia orgánica o vegetal y sin sustancias peligrosas ni suelo contaminado, LER 170504. (Densidad aproximada 1,50 t/m³)|
+~C|D37CB0010|t|Coste entrega residuos de hormigón a instalación de valorización|13|291013|0|
+~T|D37CB0010|Coste de entrega de residuos de hormigón (tasa vertido), con código 170101 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CB0010
+|E41CA0010\\1
+\|
+~C|E41CA0010|t|Tasa gestor aut. valorización residuos hormigón, LER 170101|13||3|
+~T|E41CA0010|Tasa de gestor autorizado valoración en residuos de hormigón, sin sustancias peligrosas, LER 170101. (Densidad aproximada 1,50 t/m³)|
+~C|D37CC0020|t|Coste entrega residuos de mezclas bituminosas a instalación de valorización|61.8|291013|0|
+~T|D37CC0020|Coste de entrega de residuos de mezclas bituminosas sin contenido en alquitrán de hulla (tasa vertido), con código 170302 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CC0020
+|E41CA0090\\1
+\|
+~C|E41CA0090|t|Tasa gestor aut. valorización resid. mez. bitum. asfalto sin cont. en hulla, LER 170302|61.8||3|
+~T|E41CA0090|Tasa de gestor autorizado valorización en residuos de mezclas bituminosas, asfaltos sin contenido en alquitrán de hulla, LER 170302. (Densidad aproximada entre 1,00 y 1,30 t/m³)|
+~C|D37CB0030|t|Coste entrega residuos de tejas y mat cerám. a instalación de valorización|17.51|291013|0|
+~T|D37CB0030|Coste de entrega de residuos de tejas y materiales cerámicos (tasa vertido), con código 170103 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CB0030
+|E41CA0030\\1
+\|
+~C|E41CA0030|t|Tasa gestor aut. valorización residuos tejas y mat cerám., LER 170103|17.51||3|
+~T|E41CA0030|Tasa de gestor autorizado valorización en residuos de tejas y materiales cerámicos, sin sustancias peligrosas, LER 170103. (Densidad aproximada entre 1,20 y 1,50 t/m³)|
+~C|D37CC0080b|ud|Canon de vertido por entrega de contenedor de 5 m³ con residuos inertes metálicos|85|230524|0|
+~T|D37CC0080b|Canon de vertido por entrega de contenedor de 5 m³ con residuos inertes metálicos producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CC0080b
+|E41CA0150c\\1
+\|
+~C|E41CA0150c|ud|Canon de vertido por entrega de contenedor de 5 m³ con residuos inertes metálicos|85|230524|3|
+~T|E41CA0150c|Canon de vertido por entrega de contenedor de 5 m³ con residuos inertes metálicos producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.|
+~C|D37CC0060|t|Coste entrega residuos de madera a instalación de valorización|154.5|181113|0|
+~T|D37CC0060|Coste de entrega de residuos de madera (tasa vertido), con código 170201 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CC0060
+|E41CA0130\\1
+\|
+~C|E41CA0130|t|Tasa gestor aut. valorización residuos madera, LER 170201|154.5|181113|3|
+~T|E41CA0130|Tasa de gestor autorizado valoración en residuos de madera, LER 170201.(Densidad aproximada entre 0,60 y 0,90 t/m³)|
+~C|D37CC0070|t|Coste entrega residuos de plástico a instalación de valorización|250|181113|0|
+~T|D37CC0070|Coste de entrega de residuos de plástico (tasa vertido), con código 170203 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CC0070
+|E41CA0140\\1
+\|
+~C|E41CA0140|t|Tasa gestor aut. valorización residuos plástico, LER 170203|250|181113|3|
+~T|E41CA0140|Tasa de gestor autorizado valoración en residuos de plástico, LER 170203. (Densidad aproximada entre 0,60 y 0,80 t/m³)|
+~C|D37CC0080|t|Coste entrega residuos de papel y cartón a instalación de valorización|566.5|181113|0|
+~T|D37CC0080|Coste de entrega de residuos de papel y cartón (tasa vertido), con código 200101 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CC0080
+|E41CA0150\\1
+\|
+~C|E41CA0150|t|Tasa gestor aut. valorización residuos papel y cartón, LER 200101|566.5|181113|3|
+~T|E41CA0150|Tasa de gestor autorizado valoración en residuos de papel y cartón, LER 200101. (Densidad aproximada entre 0,60 y 0,80 t/m³)|
+~C|D37D0080|t|Coste entrega resid. pintura y barniz contaminados a gestor autorizado|830.18|120419|0|
+~T|D37D0080|Entrega de residuos de pintura y barniz que contienen disolventes orgánicos u otras sustancias peligrosas, (tasa vertido), con código 080111 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37D0080
+|E41CB0080\\1
+\|
+~C|E41CB0080|t|Tasa gestor aut. resid. pintura y barniz contaminados, LER 080111|830.18|120419|3|
+~T|E41CB0080|Tasa de gestor autorizado de residuos de pintura y barniz que contienen disolventes orgánicos u otras sustancias peligrosas, LER 080111|
+~C|14#||VARIOS|4357.61|060525|0|
+~D|14#
+|D32BA0010-red\\355.805
+\D29JAA0010\\7
+\D29JAA0020\\7
+\D29JBA0020\\1
+\D29JCA0030\\3
+\|
+~C|D32BA0010-red|m²|Red perimetral de chancha CHAMPION o equivalente, hilo PP/polipropileno de alta tenacidad|9.85|080525|0|
+~T|D32BA0010-red|Red perimetral de chancha, CHAMPION o equivalente,  fabricada con hilo PP/polipropileno de alta tenacidad, cosido a máquina, sin nudos, hilo de 3 mm y malla de 40mm, color blanco, resistencia a la abrasión superior, contorno ribeteado con cinta de proteccón textil de 3mm, ecológicas (100% reciclables), incluso cuerda perimetral D 12 mm, y cuerdas de mismo material para su atado superior, inferior y lateral sobre estructura de ac. galvanizado (no incluida), totalmente instalada y tensada.|
+~D|D32BA0010-red
+|M01A0020\\0.1
+\M01A0030\\0.1
+\E38BAB0120b\\1
+\E38BAD0010\\0.1
+\|
+~C|E38BAB0120b|m²|Red de seguridad CHAMPION fabricada con hilo PP/polipropileno de alta tenacidad|4.5|080525|3|
+~T|E38BAB0120b|Red de seguridad CHAMPION  fabricada con hilo PP/polipropileno de alta tenacidad, cosido a máquina, sin nudos, hilo de 3 mm y malla de 40mm, color blanco, resistencia a la abrasión superior, contorno ribeteado con cinta de proteccón textil de 3mm, ecológicas (100% reciclables)|
+~C|E38BAD0010|kg|Cuerda de PP multifilamento, Ø 6 mm, de ANTONIO CASCALES GÓMEZ|8|171023|3|
+~T|E38BAD0010|Cuerda de fibra multifilamento de polipropileno (PP2), de Ø 6 mm, cableado a 3 cordones en Z, color blanco, fomato madeja de 100 m, resistencia 540 daN (1 daN equivale a 1 kg de esfuerzo), peso aprox. 1,8 kg/100 m, para uso como cuerda perimetral de redes de seguridad, fabricada s/UNE-EN ISO 1346, de ANTONIO CASCALES GÓMEZ.|
+~C|D29JAA0010|m|Canalización enterrada B.T. PVC rígido, 1 D 63 mm|20.85||0|
+~T|D29JAA0010|Canalización enterrada de 1 tubo de PVC rígido D 63 mm, para distribución de líneas eléctricas de B.T., incluso alambre guía colocado y protección con hormigón, s/RBT-02.|
+~D|D29JAA0010
+|M01A0010\\0.1
+\M01A0030\\0.2
+\E22CAE0090\\1
+\E22CAF0010\\1
+\A03A0010\\0.03
+\|
+~C|E22CAE0090|m|Tubo PVC rígido D 63 mm, Tuperplas|9.86||3|
+~T|E22CAE0090|Tubo PVC rígido D 63 mm, p/inst. eléctricas, (s/norma UNE-EN 61386-1, UNE-EN 61386-21), categoría 4321, Tuperplas|
+~C|E22CAF0010|m|Alambre guía 2 mm galvanizado|0.24||3|
+~T|E22CAF0010|Alambre guía 2 mm galvanizado|
+~C|D29JAA0020|m|Canalización enterrada B.T. PVC rígido, 1 D 110 mm|18.1||0|
+~T|D29JAA0020|Canalización enterrada de 1 tubo de PVC rígido D 110 mm, para distribución de líneas eléctricas de B.T., incluso alambre guía colocado y protección con hormigón, s/RBT-02.|
+~D|D29JAA0020
+|M01A0010\\0.1
+\M01A0030\\0.2
+\E22CAE0120\\1
+\E22CAF0010\\1
+\A03A0010\\0.03
+\|
+~C|E22CAE0120|m|Tubo PVC rígido D 110 mm G.P. 7|7.11||3|
+~T|E22CAE0120|Tubo PVC rígido D 110 mm, p/inst. eléctricas, G.P. 7|
+~C|D29JBA0020|ud|Base hormigón p/cimentación de báculo o columna de 3<h<5 m|125.35||0|
+~T|D29JBA0020|Base para cimentación de báculo o columna de 3 a 5 m de altura, de 0,50x0,50x0,80 m, realizada con hormigón en masa de fck=17,5 N/mm², incluso encofrado, excavación precisa, recibido de pernos de anclaje y tubo doble pared DN 63 mm colocado.|
+~D|D29JBA0020
+|M01A0010\\0.25
+\M01A0030\\0.25
+\A03A0050\\0.2
+\A06B0020\\0.324
+\A05AA0020\\1.6
+\E22CAF0010\\2
+\E22CAC0010\\1
+\|
+~C|A03A0050|m³|Hormigón en masa de fck= 17.5 N/mm²|147.56||0|
+~T|A03A0050|Hormigón en masa de fck= 17,5 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~D|A03A0050
+|M01A0030\\2
+\E01BA0040\\0.31
+\E01CA0010\\0.64
+\E01CB0070\\1.28
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|A06B0020|m³|Excavación manual en pozos.|94.58||0|
+~T|A06B0020|Excavación manual en pozos en cualquier clase de terreno con acopio de escombros resultantes al borde.|
+~D|A06B0020
+|M01A0030\\3
+\QBB0010\\2
+\|
+~C|E22CAC0010|m|Tubería PE (rojo) doble pared DN 63 mm, p/canal. eléctr.|1.9||3|
+~T|E22CAC0010|Tubo corrugado de doble pared, lisa interior y corrugado exterior, de polietileno de alta densidad, D=63 mm, para conducción de cables en instalaciones eléctricas enterradas, resistencia a la compresión Tipo 450N, resistencia al impacto Normal, s/UNE-EN 61386-24.|
+~C|D29JCA0030|ud|Arqueta registro inst. eléctr., de polipropileno, de 40x40x40 cm|108.82||0|
+~T|D29JCA0030|Arqueta prefabricada de registro de instalaciones eléctricas de 40x40 y 40 cm de profundidad, Gewiss o equivalente, de polipropileno de una sola pieza, con marco en la parte superior y tapa de polipropileno reforzado de 40x40 cm, i/p.p. de material auxiliar, excavación, relleno y compactado de tierra, transporte del sobrante y acometida y remate de tubos.|
+~D|D29JCA0030
+|E22DA0040\\1
+\A06B0010\\0.252
+\M01A0010\\0.5
+\M01A0030\\0.5
+\QBE0010\\0.2
+\|
+~C|E22DA0040|ud|Arqueta poliprop 40x40x40 cm i/tapa PP reforz, Gewiss|80||3|
+~T|E22DA0040|Arqueta de polipropileno 40x40x40 cm, incluso tapa PP reforzado y junta, DX59801 de Gewiss|
+~C|QBE0010|h|Pisón mecánico|11.41||2|
+~T|QBE0010|Pisón mecánico|
+~M|1#\D01F0020-v|1\1\|366.355|
+\cancha inferior\\\\\
+\sur\1\52.300\\3.000\
+\escalera sur-oeste\1\4.850\\1.500\
+\este\1\20.860\\3.000\
+\pretil este\1\1.750\\1.500\
+\\1\3.250\\1.500\
+\cancha superior\\\\\
+\sur\1\8.550\\2.000\
+\este\1\3.000\\2.000\
+\\1\33.100\\2.000\
+\norte\1\21.400\\2.000\|
+~M|1#\D01F0010|1\2\|1|
+\pueerta norte vallado separacion canchas\1\\\\|
+~M|1#\D01B0030|1\3\|80.565|
+\pretil entre canchas\1\32.300\\1.500\
+\apertura hueco acceso obra y mantenimiento-muro E\1\4.900\\5.400\
+\\1\4.350\\1.300\|
+~M|1#\D01E0090-cort|1\4\|41|
+\cancha superior\1\35.000\\\
+\acometida a red (ext)\1\3.000\2.000\\|
+~M|1#\D01E0040|1\5\|439.44|
+\cancha inferior-so-se\1\51.000\4.500\\
+\oeste\1\8.000\1.600\\
+\norte\1\6.000\1.800\\
+\cancha superior\1\33.000\3.600\\
+\\1\10.000\1.600\\
+\reparacion-franjas-cancha superior-longitudinales(O-E)\1\\12.230\\
+\\2\\5.900\\
+\\1\\1.850\\
+\\1\\3.500\\
+\\1\\6.000\\
+\\1\\4.100\\
+\transversales (S-N)\1\\3.960\\
+\\1\\8.100\\|
+~M|1#\D01G0100-can|1\6\|84.2|
+\cancha inferior\\\\\
+\sur\1\47.700\\\
+\cancha superior\\\\\
+\este\\\\\
+\\1\36.500\\\|
+~M|1#\D01E0090b|1\7\|11|
+\escalera grada (n-o)\3\1.500\\\
+\prv-\3\1.500\\\
+\escalera s-0\1\2.000\\\|
+~M|1#\D01E0100b|1\8\|94.339|
+\grada norte\\\\\
+\central\2\18.450\0.520\\
+\\1\18.450\0.770\\
+\oeste\2\3.700\0.520\\
+\\1\3.700\0.770\\
+\este\2\14.900\0.520\\
+\\1\14.900\0.770\\
+\nueva escalera\3\1.460\0.520\\
+\grada oeste\\\\\
+\\2\5.000\0.500\\
+\grada terrero-prv (50%)\\\\\
+\\2\15.000\0.500\\
+\0\1\\\5.000\|
+~M|1#\D01E0010|1\9\|21.58|
+\cancha inferior\\\\\
+\ejecucion nuevos asientos\1\\4.900\\
+\ejecucion recogida pluviales\1\\5.000\\
+\pasillo superior grada cancha inferior-podotactil\1\26.300\0.400\\
+\\2\1.450\0.400\\|
+~M|1#\D01D0070|1\10\|91.235|
+\pretiles existentes\\\\\
+\escalera\1\4.800\0.800\\
+\\1\2.650\0.800\\
+\cancha sup-pretil norte\1\21.450\1.000\\
+\cancha inf-pretil NE\1\3.300\0.800\\
+\pretil terrero\0.5\32.000\1.000\\
+\rellenos cimentacion en muro perimetral N\1\5.000\\1.000\
+\prv-frontal de asientos gradas\\\\\
+\norte\1\14.900\\0.550\
+\\1\18.400\\0.550\
+\oeste\1\23.400\\0.550\
+\prv-final\1\18.000\\0.500\|
+~M|1#\D01A0060c|1\11\|4.44|
+\recalce -restauracion muro cerramiento norte\\\\\
+\cara sup\1\3.300\0.300\\
+\lateral\1\3.000\0.450\\
+\cara sup\1\3.000\0.300\\
+\lateral\1\3.000\0.400\\|
+~M|1#\D01J0010|1\12\|15|
+\prv-muro en demolicion de acceso\4\1.500\\2.500\|
+~M|1#\D02A0010|1\13\|142|
+\cancha inferior.Sureste-Este\0.5\20.000\6.000\\
+\\0.5\14.000\6.000\\
+\otros\20\2.000\1.000\\|
+~M|1#\D02D0030|1\14\|89.055|
+\primer compactado\\\\\
+\cancha inferior-so-se\1\51.000\4.500\0.250\
+\oeste\1\8.000\1.600\0.200\
+\norte\1\6.000\1.800\0.200\
+\cancha superior\1\33.000\3.600\0.200\
+\\1\10.000\1.600\0.200\|
+~M|1#\D02D0040|1\15\|194.448|
+\2º aporte\\\\\
+\cancha inferior (e medio 20 cms)\1\\920.220\0.200\
+\sector SO\1\\52.020\0.200\|
+~M|1#\D02D0020|1\16\|40.3|
+\talud perimetro-sur\1\59.100\2.000\0.250\
+\este\1\21.500\2.000\0.250\|
+~M|1#\D02D0100|1\17\|27.7|
+\acceso mantenimiento-muro este\1\4.000\5.000\\
+\lateral norte de rampa\1\\\7.700\|
+~M|1#\D02D0070|1\18\|4.951|
+\contencion esq SO\1\2.900\0.750\1.500\
+\\1\1.500\0.750\1.500\|
+~M|1#\D02D0010|1\19\|4|
+\prv-rampa\1\4.000\2.000\0.500\|
+~M|1#\D02C0010|1\20\|34.699|
+\correa perimetro-SUR\1\52.800\0.650\0.350\
+\ESTE\1\16.400\0.650\0.350\
+\dados soporte riostras\\\\\
+\sur\5\0.700\0.700\0.300\
+\este\3\0.700\0.700\0.300\
+\muro\\\\\
+\contencion esq SO\1\2.900\1.250\0.800\
+\\1\1.500\1.200\0.800\
+\prv-nuevo banco\1\\4.100\0.200\
+\correas perimetro nueva rampa\2\5.050\0.500\0.400\
+\\2\4.000\0.500\0.400\
+\acometida a red (ext)\1\3.000\2.000\1.500\|
+~M|1#\D02C0030|1\21\|10|
+\terreno NO para recogida pluviales\1\\10.000\\|
+~M|1#\D02G0010|1\22\|6|
+\terreno NO para recogida pluviales\1\12.000\\0.500\|
+~M|1#\D01I0010b|1\23\|35.76|
+\generacion de rampa\1\4.000\5.000\1.500\
+\ajuste\1\5.760\\\|
+~M|1#\D02E0010|1\24\|0.001|
+\zanja, pozos\1\\34.710\\
+\manual zanjas\1\\10.000\\
+\rellenos\-1\\4.950\\
+\\-1\\4.000\\
+\mov. interior terreno\-1\\30.000\\
+\ajuste\-1\\5.759\\|
+~M|1#\D01E0100-t|1\25\|2|
+\\2\\\\|
+~M|1#\D01E0100-t2|1\26\|1|
+\\1\\\\|
+~M|2#\D04AB0070|2\1\|7.01|
+\tramo superior a pozo\1\7.010\\\|
+~M|2#\D04AB0090|2\2\|64.3|
+\2º tramo a traves cancha\1\28.800\\\
+\de caz a arquetas\4\4.500\\\
+\longitudinal terreno sur\1\7.900\\\
+\\1\9.600\\\|
+~M|2#\D04AB0110|2\3\|36.503|
+\longitudinal terreno sur\1\16.500\\\
+\\1\9.600\\\
+\\1.03\3.500\\\
+\conexion a red-ext-\1.03\1.500\\\
+\conexion a red-tramo int-\1.03\1.500\\\
+\\1.03\3.600\\\|
+~M|2#\D04BA0050|2\4\|2|
+\suroeste\2\\\\|
+~M|2#\D04BA0080|2\5\|4|
+\sur-sureste\3\\\\
+\interior-conexionado\1\\\\|
+~M|2#\D29DBA0010|2\6\|1|
+\nueva acometida-ext\1\\\\|
+~M|2#\D29DCA0040|2\7\|1|
+\recogida aguas-terreno NO\1\\\\|
+~M|2#\D29DBB0110|2\8\|3|
+\pozo resalte cancha inferior\1\\\\
+\acometida a red-interior\1\\\\
+\prv- acometida a red(conexión colector)\1\\\\|
+~M|2#\D29DCA0010b|2\9\|4|
+\en caz\4\\\\|
+~M|2#\D29DCB0230|2\10\|4|
+\en caz\4\\\\|
+~M|3#\D03A0010|3\1\|61.615|
+\correa perimetro-SUR\1\52.800\0.600\\
+\ESTE\1\16.400\0.600\\
+\dados soporte riostras\\\\\
+\sur\5\0.600\0.600\\
+\este\3\0.600\0.600\\
+\muro\\\\\
+\contencion esq SO\1\2.900\1.000\\
+\\1\1.500\1.000\\
+\prv-nuevo banco\1\\4.100\\
+\correas perimetro nueva rampa\2\5.050\0.350\\
+\\2\4.000\0.350\\
+\zapatas-pilaretes-jambas puerta acceso mantenimiento\2\0.700\0.700\\
+\riostrajambas puerta acceso mantenimiento\1\4.000\0.350\\|
+~M|3#\D03CC0020|3\2\|1.76|
+\contencion esq SO\1\2.900\0.800\0.500\
+\\1\1.500\0.800\0.500\|
+~M|3#\D03EB0020|3\3\|1.54|
+\contencion esq SO\1\2.900\0.250\1.400\
+\\1\1.500\0.250\1.400\|
+~M|3#\D03CA0060|3\4\|0.36|
+\zapatas-pilaretes-jambas puerta acceso mantenimiento\2\0.600\0.600\0.500\|
+~M|3#\D03D0010|3\5\|1.331|
+\correas perimetro nueva rampa\2\5.050\0.250\0.250\
+\\2\4.000\0.250\0.200\
+\pilaretes-jambas puerta acceso mantenimiento\1\4.000\0.250\0.300\|
+~M|3#\D03EA0010b|3\6\|0.437|
+\recalce zapata continua cimentacion en muro perimetral N\1\3.400\0.300\0.300\
+\inferiores\3\0.700\0.250\0.250\|
+~M|3#\D05BB0010-r|3\7\|4.44|
+\recalce -restauracion muro cerramiento norte\\\\\
+\cara sup\1\3.300\0.300\\
+\lateral\1\3.000\0.450\\
+\cara sup\1\3.000\0.300\\
+\lateral\1\3.000\0.400\\|
+~M|3#\D05AA0020|3\8\|8.4|
+\pilaretes-jambas puerta acceso mantenimiento\2\4.200\\\|
+~M|3#\D03CB0010b|3\9\|16.185|
+\correa perimetro-SUR\1\52.800\0.500\0.450\
+\ESTE\1\16.400\0.500\0.450\
+\correa para guia corredera acc- este\1\4.100\0.200\0.750\|
+~M|3#\D03CB0010bb|3\10\|5.001|
+\recrecido correa exist. perimetro-SUR\1\52.300\0.200\0.350\
+\ESTE\1\16.400\0.200\0.350\
+\\1\0.450\0.200\0.350\
+\rampa-puerta Este\1\4.000\0.200\0.200\|
+~M|3#\D03CA0010b|3\11\|1.351|
+\dados soporte riostras\\\\\
+\sur\5\0.500\0.500\0.500\
+\este\3\0.500\0.500\0.500\
+\dados soporte vallado entre canchas\\\\\
+\prismas\2\0.500\0.300\0.520\
+\triangulo\1\0.500\0.750\0.520\|
+~M|4#\D09E0390|4\1\|145.738|
+\contencion esq SO\1\2.900\0.250\1.400\
+\\1\1.500\0.250\1.400\
+\contencion esq SO\1\2.900\\1.900\
+\\1\1.500\\1.900\
+\correas perimetro nueva rampa\2\5.050\\0.750\
+\\2\4.000\\0.650\
+\perimetro cancha\\\\\
+\correa perimetro-SUR\1\52.800\\0.900\
+\ESTE\1\16.400\\0.900\
+\recrecido correa existente\\\\\
+\recrecido correa exist. perimetro-SUR\1\52.300\\0.750\
+\ESTE\1\16.400\\0.750\
+\\1\0.450\\0.750\
+\rampa-puerta Este\1\4.000\\0.650\
+\zapatas-pilaretes-jambas puerta acceso mantenimiento\2\2.400\\0.500\
+\\2\0.600\0.600\\
+\riostrajambas puerta acceso mantenimiento\1\4.000\\0.800\|
+~M|4#\D09F0120|4\2\|8.36|
+\contencion esq SO\1\2.900\\1.900\
+\\1\1.500\\1.900\|
+~M|5#\D07I0070-caz|5\1\|69.2|
+\correa perimetro-SUR\1\52.800\\\
+\ESTE\1\16.400\\\
+\prv-(desc-imbornal-200 cms)\\\\\|
+~M|5#\D05J0010|5\2\|6.228|
+\correa perimetro-SUR\1\52.800\0.500\0.180\
+\ESTE\1\16.400\0.500\0.180\
+\prv-(desc-imbornal-200 cms)\\\\\|
+~M|5#\D07AE0010|5\3\|9.9|
+\reposicion pretil N-E final grada\1\1.800\\1.500\
+\prv-reposicion pretil S-O escalera\1\4.800\\1.500\|
+~M|5#\D03CB0010-m0|5\4\|1|
+\cancha inf\1\\\\|
+~M|5#\D07I0010|5\5\|8.6|
+\puerta acceso mantenimiento\1\8.600\\\|
+~M|5#\D07AA0040|5\6\|9|
+\prv--incremento pretiles en perimetro canchas-\1\9.000\\1.000\|
+~M|5#\D07AA0020|5\7\|7.2|
+\sobre dintel apertura hueco muro Este\1\9.000\\0.800\|
+~M|5#\D28IBB0010b|5\8\|75.575|
+\grada norte\\\\\
+\central\5\18.450\0.100\\
+\\5\18.450\0.100\\
+\\5\18.450\0.100\\
+\oeste\5\3.700\0.100\\
+\\5\3.700\0.100\\
+\\5\3.700\0.100\\
+\este\5\14.900\0.100\\
+\\5\14.900\0.100\\
+\\5\14.900\0.100\\
+\grada oeste\\\\\
+\\5\5.000\0.100\\
+\\5\5.000\0.100\\
+\grada terrero-prv (50%)\\\\\
+\\10\15.000\0.100\\|
+~M|5#\D07H0030-gr|5\9\|15.145|
+\grada norte\\\\\
+\central\1\18.450\0.520\0.280\
+\\1\18.450\0.520\0.180\
+\\1\18.450\0.770\0.080\
+\oeste\1\3.700\0.520\0.280\
+\\1\3.700\0.520\0.180\
+\\1\3.700\0.770\0.080\
+\este\1\14.900\0.520\0.280\
+\\1\14.900\0.520\0.180\
+\\1\14.900\0.770\0.080\
+\grada oeste\\\\\
+\\1\5.000\0.500\0.250\
+\\1\5.000\0.500\0.150\
+\grada terrero-prv (50%)\\\\\
+\\2\15.000\0.500\0.200\|
+~M|5#\D07H0030b|5\10\|18|
+\escaleras gradas\12\1.500\\\|
+~M|6#\D07L0050|6\1\|173.015|
+\pretiles existentes\\\\\
+\escalera\1\4.800\0.800\\
+\\1\2.650\0.800\\
+\cancha sup-pretil norte\1\21.450\1.000\\
+\cancha inf-pretil NE\1\3.300\0.800\\
+\pretil terrero\0.5\32.000\1.000\\
+\muro perimetral centro\\\\\
+\muro este-prv\1\21.500\1.000\\
+\muro-chaflan-NE\1\9.200\1.000\\
+\muro norte\1\14.000\1.000\\
+\nuevo banco entre canchas\1\13.400\0.500\\
+\\2\1.960\1.000\\
+\\2\0.860\1.000\\
+\\4\0.220\1.000\\
+\\1\0.900\1.500\\
+\superficie banco\1\\\3.550\
+\\1\\\0.560\
+\sobre dintel apertura hueco muro Este\2\9.000\\0.800\
+\\1\9.000\0.220\\
+\pialretes\2\0.650\\5.400\
+\prv-frontal de asientos gradas\\\\\
+\norte\1\14.900\\0.550\
+\\1\18.400\\0.550\
+\oeste\1\23.400\\0.550\
+\prv-final\1\18.000\\0.500\|
+~M|7#\D03A0100b|7\1\|972.24|
+\cancha inferior\1\\920.220\\
+\sector SO\1\\52.020\\|
+~M|7#\D03A0110|7\2\|27.7|
+\acceso mantenimiento-muro este\1\4.000\5.000\\
+\lateral norte de rampa\1\\\7.700\|
+~M|7#\D03A0050|7\3\|10|
+\terreno NO para recogida pluviales\1\\10.000\\|
+~M|7#\D03A0080|7\4\|6|
+\reposicion pavimento--acometida a red ext\1\3.000\2.000\\|
+~M|7#\D01E0100-c-2|7\5\|262.38|
+\reparacion-cancha superior-longitudinales(O-E)\1\61.960\\\
+\\3\30.300\\\
+\\1\9.900\\\
+\\1\18.200\\\
+\\1\20.120\\\
+\transversales (S-N)\1\20.600\\\
+\\1\40.700\\\|
+~M|7#\D29GA0010-b|7\6\|51.54|
+\cancha superior-longitudinales(O-E)\1\\12.230\\
+\\2\\5.900\\
+\\1\\1.850\\
+\\1\\3.500\\
+\\1\\6.000\\
+\\1\\4.100\\
+\transversales (S-N)\1\\3.960\\
+\\1\\8.100\\|
+~M|7#\D29FD0110b|7\7\|51.54|
+\cancha superior-longitudinales(O-E)\1\\12.230\\
+\\2\\5.900\\
+\\1\\1.850\\
+\\1\\3.500\\
+\\1\\6.000\\
+\\1\\4.100\\
+\transversales (S-N)\1\\3.960\\
+\\1\\8.100\\|
+~M|7#\D29GA0190b|7\8\|216.515|
+\cancha superior\\\\\
+\perimetro este\1\35.500\0.850\\
+\reparacion cancha\1\33.000\3.600\\
+\\1\10.000\1.600\\
+\reparacion franjas long-cancha superior-longitudinales(O-E)\1\\12.230\\
+\\2\\5.900\\
+\\1\\1.850\\
+\\1\\3.500\\
+\\1\\6.000\\
+\\1\\4.100\\
+\transversales (S-N)\1\\3.960\\
+\\1\\8.100\\|
+~M|7#\D29GA0460b|7\9\|1794.34|
+\cancha inferior\1\\920.220\\
+\sector SO\1\\52.020\\
+\cancha superior\1\\822.100\\|
+~M|7#\D01E0100c|7\10\|162.02|
+\cancha superior-tras reparacion\\\\\
+\longitudinales\2\7.000\\\
+\\1\12.100\\\
+\\1\6.020\\\
+\\1\7.700\\\
+\\1\22.500\\\
+\\1\7.000\\\
+\\4\1.000\\\
+\transversal\3\21.100\\\
+\\2\6.200\\\
+\\2\4.000\\\
+\\1\5.000\\\|
+~M|7#\D29GC0010-c|7\11\|17.2|
+\escalera SO\2\2.000\0.800\\
+\escalera graderio\2\1.450\0.800\\
+\pasillo superior grada cancha inferior\1\26.300\0.400\\
+\\2\1.450\0.400\\|
+~M|7#\D09J0020|7\12\|1123.25|
+\PAVIMENTOS\\\\\
+\cancha inferior\4\45.750\\\
+\\1\44.500\\\
+\\1\42.000\\\
+\\1\39.700\\\
+\\12\20.500\\\
+\\1\16.600\\\
+\\1\12.350\\\
+\\1\7.500\\\
+\\1\5.100\\\
+\\1\2.500\\\
+\cancha superior\7\21.000\\\
+\\1\6.300\\\
+\\2\4.000\\\
+\\7\38.900\\\
+\JUNTAS VERTICALES ENCUENTROS MUROS\\\\\
+\prv-muros\7\3.000\\\
+\prv-sellado-lima hoya-caz (f)de ejecucion\1\\\0.200\
+\correa perimetro-SUR\1\52.800\\\
+\ESTE\1\16.400\\\
+\prv-(desc-imbornal-200 cms)\\\\\|
+~M|7#\D29GC0010bb|7\13\|10.95|
+\cancha inferior-reposicion\1\\\4.850\
+\prv-banco\1\\\0.800\
+\prv-perimetro podotactil\1\21.200\0.250\\|
+~M|8#\D25IA0020vrje-cch|8\1\|73.15|
+\lado sur\1\52.200\\\
+\lado este\1\16.350\\\
+\\1\0.500\\\
+\puertas lado este\2\2.050\\\|
+~M|8#\D25IA0020vrje-cch-b|8\2\|31|
+\lado este\1\31.000\\\|
+~M|8#\D25IA0020vrje-cch-150|8\3\|23.247|
+\cancha sup-lado norte\1\21.300\\\
+\cancha inf-lado este (N)\1.07\1.820\\\|
+~M|8#\D25IA0020vrje-cch-100-25|8\4\|16.2|
+\cancha sup-lado este\1\2.900\\\
+\cancha sup-lado sur\1\8.650\\\
+\cancha inf-escalera SO\1\4.650\\\|
+~M|8#\D25IA0020vrje-cchb|8\5\|1|
+\vallado E\1\\\\|
+~M|8#\FDD010e|8\6\|6.7|
+\escalreas de grada\2\1.800\\\
+\escalera SO\1\3.100\\\|
+~M|8#\D25JB0250b|8\7\|1|
+\\1\\\\|
+~M|8#\D31C0010b|8\8\|2|
+\soporte estructura de tablero\2\\\\|
+~M|8#\D28CA0040|8\9\|28.76|
+\reparacion juego canastas- estructura\2\24.000\0.320\\
+\\4\1.600\0.400\\
+\\4\1.050\0.400\\
+\lastres\4\1.000\0.720\0.500\
+\báculos de luminarias\\\\\
+\\3\0.360\\6.000\
+\\1\0.360\\3.000\
+\placas\4\0.200\0.200\\|
+~M|8#\D28CA0100|8\10\|69.56|
+\reparacion juego canastas- estructura\2\24.000\0.320\\
+\\4\1.600\0.400\\
+\\4\1.050\0.400\\
+\lastres\4\1.000\0.720\0.500\
+\báculos de luminarias\\\\\
+\\3\0.360\\6.000\
+\\1\0.360\\3.000\
+\placas\4\0.200\0.200\\
+\prv-puerta acc-mantenimiento-Este\3\4.250\\3.200\|
+~M|9#\D28BB0120|9\1\|173.015|
+\pretiles existentes\\\\\
+\escalera\1\4.800\0.800\\
+\\1\2.650\0.800\\
+\cancha sup-pretil norte\1\21.450\1.000\\
+\cancha inf-pretil NE\1\3.300\0.800\\
+\pretil terrero\0.5\32.000\1.000\\
+\muro perimetral centro\\\\\
+\muro este-prv\1\21.500\1.000\\
+\muro-chaflan-NE\1\9.200\1.000\\
+\muro norte\1\14.000\1.000\\
+\nuevo banco entre canchas\1\13.400\0.500\\
+\\2\1.960\1.000\\
+\\2\0.860\1.000\\
+\\4\0.220\1.000\\
+\\1\0.900\1.500\\
+\superficie banco\1\\\3.550\
+\\1\\\0.560\
+\sobre dintel apertura hueco muro Este\2\9.000\\0.800\
+\\1\9.000\0.220\\
+\pialretes\2\0.650\\5.400\
+\prv-frontal de asientos gradas\\\\\
+\norte\1\14.900\\0.550\
+\\1\18.400\\0.550\
+\oeste\1\23.400\\0.550\
+\prv-final\1\18.000\\0.500\|
+~M|9#\D28CB0050|9\2\|69.56|
+\reparacion juego canastas- estructura\2\24.000\0.320\\
+\\4\1.600\0.400\\
+\\4\1.050\0.400\\
+\lastres\4\1.000\0.720\0.500\
+\báculos de luminarias\\\\\
+\\3\0.360\\6.000\
+\\1\0.360\\3.000\
+\placas\4\0.200\0.200\\
+\prv-puerta acc-mantenimiento-Este\3\4.250\\3.200\|
+~M|10#\D29HA0050b|10\1\|229.7|
+\terrero\1\\229.700\\|
+~M|11#\D31.1010|11\1\|1|
+\\1\\\\|
+~M|12#\D33A0120|12\1\|2|
+\cancha inferior\2\\\\|
+~M|12#\D33A0220|12\2\|3|
+\cancha inferior\2\\\\
+\superior\1\\\\|
+~M|12#\D33A0380|12\3\|3|
+\cancha inferior\2\\\\
+\superior\1\\\\|
+~M|12#\D33BC0020|12\4\|4|
+\prv- correa perimetro\2\\\\
+\elementos en puerta acceso (dintel-pilares)\2\\\\|
+~M|12#\D33D0020|12\5\|2|
+\\2\\\\|
+~M|12#\D33E0055|12\6\|4|
+\sobre pavimentos\4\\\\|
+~M|12#\D33G0010|12\7\|2|
+\\2\\\\|
+~M|12#\D33G0030|12\8\|10|
+\vallado perímetro\10\\\\|
+~M|13#\D37A0010|13\1\|62.838|
+\vallado\1\\366.350\0.035\
+\Demolición tabique bloque horm. 15 a 25 cm\1\\80.560\0.200\
+\Demolición con compresor pavimento asfáltico\1\\439.440\0.055\
+\Desmontaje de canal recogida pluviales de hormigón\1\84.200\0.080\0.200\
+\Demolición peldañeado\1\11.000\0.300\0.150\
+\Demolición de asiento de grada\1\\94.340\0.060\
+\Demolición de solado\1\\21.580\0.050\
+\Picado de enfoscado de mortero\1\\51.050\0.020\
+\Picado superficial vigas\1\\4.440\0.030\|
+~M|13#\D37B0060|13\2\|62.838|
+\vallado\1\\366.350\0.035\
+\Demolición tabique bloque horm. 15 a 25 cm\1\\80.560\0.200\
+\Demolición con compresor pavimento asfáltico\1\\439.440\0.055\
+\Desmontaje de canal recogida pluviales de hormigón\1\84.200\0.080\0.200\
+\Demolición peldañeado\1\11.000\0.300\0.150\
+\Demolición de asiento de grada\1\\94.340\0.060\
+\Demolición de solado\1\\21.580\0.050\
+\Picado de enfoscado de mortero\1\\51.050\0.020\
+\Picado superficial vigas\1\\4.440\0.030\|
+~M|13#\D37CA0010|13\3\|1.6|
+\prv-estimado\1\1.000\2.000\0.800\|
+~M|13#\D37CB0010|13\4\|49.702|
+\Demolición tabique bloque horm. 15 a 25 cm\1.8\\80.560\0.200\
+\Desmontaje de canal recogida pluviales de hormigón\1.8\84.200\0.080\0.200\
+\Demolición peldañeado\2.5\11.000\0.300\0.150\
+\Demolición de asiento de grada\2.5\\94.340\0.060\
+\Picado de enfoscado de mortero\2.5\\51.050\0.020\
+\Picado superficial vigas\2.5\\4.440\0.030\|
+~M|13#\D37CC0020|13\5\|43.505|
+\prv-Demolición con compresor pavimento asfáltico\1.8\\439.440\0.055\|
+~M|13#\D37CB0030|13\6\|1.152|
+\prv-estimado\1.8\8.000\2.000\0.040\|
+~M|13#\D37CC0080b|13\7\|3|
+\vallado\3\\\\|
+~M|13#\D37CC0060|13\8\|0.2|
+\prv\1\0.200\\\|
+~M|13#\D37CC0070|13\9\|0.1|
+\prv\1\0.100\\\|
+~M|13#\D37CC0080|13\10\|0.1|
+\prv\1\0.100\\\|
+~M|13#\D37D0080|13\11\|0.1|
+\prv\1\0.100\\\|
+~M|14#\D32BA0010-red|14\1\|355.805|
+\V300\\\\\
+\lado sur\1\52.200\\2.900\
+\lado este\1\16.350\\2.900\
+\\1\0.500\\2.900\
+\puertas lado este\2\2.050\\1.000\
+\V300b\\\\\
+\lado este\1\31.000\\2.900\
+\V150\\\\\
+\cancha sup-lado norte\1\21.300\\1.420\
+\cancha inf-lado este (N)\1\1.820\\1.420\
+\V100-125\\\\\
+\cancha sup-lado este\1\2.900\\1.000\
+\cancha sup-lado sur\1\8.650\\1.000\
+\cancha inf-escalera SO\1\4.650\\1.200\
+\vallado E-puerta\1\4.000\\2.900\|
+~M|14#\D29JAA0010|14\2\|7|
+\reposición-prv\1\7.000\\\|
+~M|14#\D29JAA0020|14\3\|7|
+\reposición-prv\1\7.000\\\|
+~M|14#\D29JBA0020|14\4\|1|
+\reposición-prv\1\\\\|
+~M|14#\D29JCA0030|14\5\|3|
+\reposición-prv\3\\\\|

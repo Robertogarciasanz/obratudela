@@ -1,0 +1,1224 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\2\2\3\2\2\2\2\EUR\|0\13\6\\21|2\2\\3\2\\2\2\2\-9\2\2\2\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|ANGEL___CAMPO_FUTBOL_Y_GIMNASIO__ACT__28_10_25_##||ACTUACIÓN EN CAMPO DE FUTBOL MUNICIPAL DE VILLARGORDO CONSISTENTE EN ACONDICIONAMIENTO DE ESPACIO BAJO GRADA PARA GIMNASIO Y FISIOTERAPIA Y MEJORA DE EFICIENCIA ENERGÉTICA DE LA ILUMINACIÓN DEL TERRENO DE JUEGO.|60958.32|110216|0|
+~D|ANGEL___CAMPO_FUTBOL_Y_GIMNASIO__ACT__28_10_25_##
+|C01#\\1
+\C02#\\1
+\C03#\\1
+\C04#\\1
+\C05#\\1
+\C06#\\1
+\C07#\\1
+\C08#\\1
+\C09#\\1
+\G#\\1
+\|
+~C|C01#||DEMOLICIONES|239.21|150222|0|
+~D|C01#
+|01ADT90004\\26.44
+\01KAP90002\\3.36
+\|
+~C|01ADT90004|m2|DEMOLICIÓN SELECTIVA M. MANUALES DE TABICÓN DE LADRILLO|7.84|150222|0|
+~T|01ADT90004|Demolición selectiva con medios manuales de tabicón de ladrillo. Medida la superficie inicial deduciendo huecos.|
+~D|01ADT90004
+|TP00100\\0.33
+\%006\\0.08
+\|
+~C|TP00100|h|PEÓN ESPECIAL|22.01|051222|1|
+~T|TP00100|Medidas las horas trabajadas|
+~C|%006|%|COSTOS INDIRECTOS|0|150222|%|
+~C|01KAP90002|m2|DEMOLICIÓN SELECTIVA M. MANUALES DE PUERTA DE ACERO|9.5|150222|0|
+~T|01KAP90002|Demolición selectiva con medios manuales de puerta de acero. Medida la superficie de fuera a fuera del cerco.|
+~D|01KAP90002
+|TP00100\\0.4
+\%006\\0.08
+\|
+~C|C02#||ALBAÑILERIA|6345.85|160122|0|
+~D|C02#
+|06DTD00002\\136.94
+\06WWR80000\\13.86
+\06WWR80060\\8.4
+\12WMI800011\\17.92
+\|
+~C|06DTD00002|m2|TABICÓN DE LADRILLO H/D 7 cm|19.13|150222|0|
+~T|06DTD00002|Tabicón de ladrillo cerámico hueco doble 24x11,5x7 cm, recibido con mortero M5 de cemento CEM II/A-L 32,5 N, con plastificante; según CTE. Medido a cinta corrida.|
+~D|06DTD00002
+|TO00100\\0.3
+\TP00100\\0.15
+\AGM00800\\0.014
+\FL00400\\0.037
+\%006\\0.08
+\|
+~C|TO00100|h|OF. 1ª ALBAÑILERÍA|23.17|051222|1|
+~T|TO00100|Medidas las horas trabajadas|
+~C|AGM00800|m3|MORTERO DE CEMENTO M5 (1:6) CEM II/A-L 32,5 N + PLAST.|83.4|051222|0|
+~T|AGM00800|Mortero de cemento CEM II/A-L 32,5 N, tipo M5 (1:6), con adición de plastificante, con una resistencia a compresión de 5 N/mm2, según UNE-EN 998-2:2004.|
+~D|AGM00800
+|TP00100\\1.03
+\AA00300\\1.102
+\GA00200\\1.288
+\GC00200\\0.258
+\GW00100\\0.263
+\|
+~C|AA00300|m3|ARENA GRUESA|13.9|051222|3|
+~T|AA00300|Medido el volumen aparente útil descargado|
+~C|GA00200|l|PLASTIFICANTE|2.72|051222|3|
+~T|GA00200|Medida la cantidad útil descargada|
+~C|GC00200|t|CEMENTO CEM II/A-L 32,5 N EN SACOS|161.24|051222|3|
+~T|GC00200|Medido el peso útil descargado|
+~C|GW00100|m3|AGUA POTABLE|1.16|051222|3|
+~C|FL00400|mu|LADRILLO CERÁM. HUECO DOBLE 24x11,5x7 cm|170|051222|3|
+~T|FL00400|Medida la cantidad útil descargada|
+~C|06WWR80000|m2|RECIBIDO DE CERCOS EN DIVISIONES INT. (TABIQUES Y TABICONES)|18.31|160122|0|
+~T|06WWR80000|Recibido de cercos o precercos de cualquier material en divisiones interiores (tabiques y tabicones), con pasta de yeso negro, incluso aplomado y nivelado. Medida la superficie ejecutada.|
+~D|06WWR80000
+|TA00100\\0.31
+\TO02100\\0.31
+\AGY00100\\0.009
+\WW80010\\0.105
+\%006\\0.08
+\|
+~C|TA00100|h|AYUDANTE|22.36|051222|1|
+~T|TA00100|Medidas las horas trabajadas|
+~C|TO02100|h|OFICIAL 1ª|23.17|051222|1|
+~T|TO02100|Medidas las horas trabajadas|
+~C|AGY00100|m3|PASTA DE YESO NEGRO YG|206.91|051222|0|
+~T|AGY00100|Pasta de yeso negro YG, confeccionada a mano, según UNE-EN 13279-1:2000.|
+~D|AGY00100
+|TP00100\\3
+\GW00100\\0.618
+\GY00200\\0.876
+\|
+~C|GY00200|t|YESO NEGRO YG|160|051222|3|
+~T|GY00200|Medido el peso útil descargado|
+~C|WW80010|kg|PUNTAS 20x100 cm|9.34|160122|3|
+~C|06WWR80060|m2|RECIBIDO DE CERCOS EN CERRAM. EXTERIORES (FAB. REVESTIR)|20.72|160122|0|
+~T|06WWR80060|Recibido de cercos o precercos de cualquier material en muro de cerramiento exterior para revestir, con mortero de cemento M5 (1:6), incluso trabajos complementarios. Medida la superficie ejecutada.|
+~D|06WWR80060
+|TA00100\\0.35
+\TO02100\\0.35
+\AGM00500\\0.03
+\WW80010\\0.09
+\%006\\0.08
+\|
+~C|AGM00500|m3|MORTERO DE CEMENTO M5 (1:6) CEM II/A-L 32,5 N|79.9|051222|0|
+~T|AGM00500|Mortero de cemento CEM II/A-L 32,5 N, tipo M5 (1:6), con una resistencia a compresión de 5 N/mm2, según UNE-EN 998-2:2004.|
+~D|AGM00500
+|TP00100\\1.03
+\AA00300\\1.102
+\GC00200\\0.258
+\GW00100\\0.263
+\|
+~C|12WMI800011|m2|CERRAMIENTO DE FABRICA DE BLOQUE DE VIDRIO MOLDEADO 200X200X80 M|184.06|150222|0|
+~T|12WMI800011|Cerramiento construido con bloques mokdeados de vidrio (pavés), incoloros, de dimensiones 200x200x80 mm, incluso armaduras, encofrado, mortero, relleno elástico, sellado con silicona y repaso de juntas; construido según CTE e instrucciones del fabricante. Medida la superficie total ejecutada comprendida entre los elementos de sustentacion.|
+~D|12WMI800011
+|TO02100\\2.56
+\TP00100\\0.77
+\AGM00200\\0.036
+\CA00220\\2.12
+\VV01600\\25
+\%006\\0.08
+\|
+~C|AGM00200|m3|MORTERO DE CEMENTO M15 (1:3) CEM II/A-L 32,5 N|109.98|051222|0|
+~T|AGM00200|Mortero de cemento CEM II/A-L 32,5 N, tipo M15 (1:3), con una resistencia a compresión de 15 N/mm2, según UNE-EN 998-2:2004.|
+~D|AGM00200
+|TP00100\\1.03
+\AA00300\\1.004
+\GC00200\\0.453
+\GW00100\\0.268
+\|
+~C|CA00220|kg|ACERO B 400 S|0.8|051222|3|
+~T|CA00220|Medido el peso real útil descargado|
+~C|VV01600|u|BLOQUE PAVÉS 200x200x80 mm INCOLORO|3.54|111024|3|
+~T|VV01600|Medida la cantidad útil descargada|
+~C|C03#||INSTALACION DE SANEAMIENTO Y FONTANERIA|3320.01|281221|0|
+~D|C03#
+|08FFP90010M\\40
+\08FVL00005\\4
+\08FSI00001\\3
+\08FSL00002\\2
+\08FSD90005N\\2
+\08FSD90003\\1
+\08FDP00091\\3
+\08FDP00102S\\2
+\08FDP00072\\3
+\08FGL00009\\2
+\08FGD00002\\3
+\|
+~C|08FFP90010M|m|CANALIZACIÓN POLIETILENO RETICULADO, EMPOTRADA, DIÁM. 16x1,8 mm|31.79|281221|0|
+~T|08FFP90010M|Canalización de polietileno retículado, empotrado, de 16 mm de diámetro exterior y 1,80 mm de espesor, apto uso alimentario, PN 10, incluso p.p. de enfundado de protección, piezas especiales, pequeño material y ayudas de albañilería; instalada según CTE. Medida la longitud ejecutada.|
+~D|08FFP90010M
+|ATC00200\\0.6
+\TO01900\\0.06
+\IF92950\\1
+\IF92974\\1
+\%006\\0.08
+\|
+~C|ATC00200|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 2ª Y PEÓN ESP.|44.6|051222|0|
+~T|ATC00200|Cuadrilla albañilería, formada por oficial 2ª y peón especial.|
+~D|ATC00200
+|TO02200\\1
+\TP00100\\1
+\|
+~C|TO02200|h|OFICIAL 2ª|22.59|051222|1|
+~T|TO02200|Medidas las horas trabajadas|
+~C|TO01900|h|OF. 1ª FONTANERO|23.17|051222|1|
+~T|TO01900|Medidas las horas trabajadas|
+~C|IF92950|m|TUBO POLIETILENO RETICULADO DIÁM. 16x1,8 mm|1.07|051222|3|
+~T|IF92950|Medida la longitud útil descargada|
+~C|IF92974|m|TUBO CORRUGADO P/POLIETILENO DIÁM. 25 mm|0.22|281221|3|
+~T|IF92974|Medida la longitud útil descargada|
+~C|08FVL00005|u|LLAVE PASO DIÁM. 3/4" (15/20 mm) CAL. MEDIA|22.57|150222|0|
+~T|08FVL00005|Llave de paso cromada a juego con grifería de calidad media, colocada en canalización de 3/4"(15/20 mm) de diámetro, incluso pequeño material; construida según CTE, e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~D|08FVL00005
+|TO01900\\0.25
+\IF21800\\1
+\%006\\0.08
+\|
+~C|IF21800|u|LLAVE PASO CROMADA 3/4" (15/20 mm) CALIDAD MEDIA|15.11|051222|3|
+~T|IF21800|Medida la cantidad útil descargada|
+~C|08FSI00001|u|INODORO TANQUE BAJO, PORCELANA VITRIFICADA BLANCO|172.55|281221|0|
+~T|08FSI00001|Inodoro de tanque bajo, de porcelana vitrificada de color blanco, formado por taza con salida vertical, tanque con tapa, juego de mecanismos, tornillos de fijación, asiento y tapa y llave de regulación, construido según CTE, e instrucciones del fabricante, incluso colocación, sellado y ayudas de albañilería. Medida la cantidad ejecutada.|
+~D|08FSI00001
+|ATC00100\\0.085
+\TO01900\\1.2
+\IF00600\\1
+\IF15100\\1.02
+\IF17200\\1
+\IF22600\\1
+\%006\\0.08
+\|
+~C|ATC00100|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 1ª Y PEÓN ESP.|45.18|051222|0|
+~T|ATC00100|Cuadrilla albañilería, formada por oficial 1ª y peón especial.|
+~D|ATC00100
+|TO00100\\1
+\TP00100\\1
+\|
+~C|IF00600|u|ASIENTO Y TAPA PVC|9.18|281221|3|
+~T|IF00600|Medida la cantidad útil descargada|
+~C|IF15100|u|INODORO CON TANQUE BAJO C. BLANCO CAL. MEDIA|108.93|051222|3|
+~T|IF15100|Medida la cantidad útil descargada|
+~C|IF17200|u|JUEGO TORNILLOS FIJACIÓN CROMADOS CAL. MEDIA|3.25|281221|3|
+~T|IF17200|Medida la cantidad útil descargada|
+~C|IF22600|u|LLAVE PASO ESCUADRA DIÁM. 1/2"|4.59|051222|3|
+~T|IF22600|Medida la cantidad útil descargada|
+~C|08FSL00002|u|LAVABO PEDESTAL PORC. VITRIF. 0,60x0,50 m BLANCO|82.35|281221|0|
+~T|08FSL00002|Lavabo de pedestal, de porcelana vitrificada de color blanco formado por lavabo de 0,60x0,50 m, pedestal a juego, tornillos de fijación, escuadras de acero inoxidable, rebosadero integral y orificios insinuados para grifería, construido según CTE, e instrucciones del fabricante, incluso colocación, sellado y ayudas de albañilería. Medida la cantidad ejecutada.|
+~D|08FSL00002
+|ATC00100\\0.085
+\TO01900\\0.6
+\IF16800\\1
+\IF19600\\1.02
+\IF23100\\1.02
+\%006\\0.08
+\|
+~C|IF16800|u|JUEGO ESCUADRAS ACERO INOXIDABLE|4.63|281221|3|
+~T|IF16800|Medida la cantidad útil descargada|
+~C|IF19600|u|LAVABO PORCELANA C. BLANCO DE 0,60 m CAL. MEDIA|28.98|051222|3|
+~T|IF19600|Medida la cantidad útil descargada|
+~C|IF23100|u|PEDESTAL PORCELANA C. BLANCO CALIDAD MEDIA|23.84|281221|3|
+~T|IF23100|Medida la cantidad útil descargada|
+~C|08FSD90005N|u|PLATO DUCHA ACRILICO COLOR BLANCO 800x800 mm|106.67|150222|0|
+~T|08FSD90005N|Plato de ducha acrilico, en color blanco de 800x800 mm, incluso colocación, sellado y ayudas de albañilería, construido según CTE e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~D|08FSD90005N
+|ATC00100\\0.25
+\TO01900\\0.15
+\IF24120N\\1
+\%006\\0.08
+\|
+~C|IF24120N|u|PLATO DUCHA ACRILICO C. BLANCO 800x800 mm|83.99|160222|3|
+~T|IF24120N|Medida la cantidad útil descargada|
+~C|08FSD90003|u|PLATO DUCHA PERS CON DISC ABS COLOR BLANCO 900x900 mm|426.12|281221|0|
+~T|08FSD90003|Plato de ducha para revestir accesible para personas con discapacidad, en plástico ABS, en color blanco de 800x800 mm, incluso colocación, sellado y ayudas de albañilería, construido según CTE e intrucciones del fabricante. Medida la cantidad ejecutada.|
+~D|08FSD90003
+|ATC00100\\0.25
+\TO01900\\0.15
+\IF24100\\1.02
+\IF24170\\1
+\%006\\0.08
+\|
+~C|IF24100|u|PLATO DUCHA CHAPA ESMAL. C. BLANCO 70x70 cm|30.08|281221|3|
+~T|IF24100|Medida la cantidad útil descargada|
+~C|IF24170|u|PLATO DUCHA ABS PERS CON DISC BLANCO 900x900 cm|349.09|051222|3|
+~T|IF24170|Medida la cantidad útil descargada|
+~C|08FDP00091|u|DESAGÜE DE INODORO VERTEDERO CON MANGUETÓN PVC 93 mm|33.99|281221|0|
+~T|08FDP00091|Desagüe de inodoro o vertedero, formado por manguetón de PVC de 93 mm de diámetro exterior y 3 mm de espesor, incluso conexiones, contratubo, uniones con piezas especiales, pequeño material y ayudas de albañilería; según CTE. Medida la cantidad ejecutada.|
+~D|08FDP00091
+|ATC00100\\0.25
+\TO01900\\0.35
+\IF22800\\1
+\%006\\0.08
+\|
+~C|IF22800|m|MANGUETÓN PVC DIÁM. 93 mm|12.06|281221|3|
+~T|IF22800|Medida la longitud útil descargada|
+~C|08FDP00102S|u|DESAGÜE LAVABO UN SENO CON SIFÓN IND. CON PVC 35 mm|24.94|150222|0|
+~T|08FDP00102S|Desagüe de lavabo de un seno con sifón individual formado por tubo y sifón de PVC de 35 mm de diámetro exterior, instalado desde la válvula hasta el manguetón o canalización de derivación, incluso conexiones, contratubo, uniones con piezas especiales, pequeño material y ayudas de albañilería; según CTE. Medida la unidad ejecutada.|
+~D|08FDP00102S
+|ATC00100\\0.2
+\TO01900\\0.45
+\IF25000\\1
+\IF29000\\1.818
+\%006\\0.08
+\|
+~C|IF25000|u|SIFÓN BOTELLA INDIVIDUAL DIÁM. 35 mm|1.46|051222|3|
+~T|IF25000|Medida la cantidad útil descargada|
+~C|IF29000|m|TUBO PVC DIÁM. 32x2,4 mm|1.19|051222|3|
+~T|IF29000|Medida la longitud útil descargada|
+~C|08FDP00072|u|DESAGÜE PLATO DE DUCHA, CON SIFÓN IND. CON PVC DIÁM. 40x1,9 mm|24.12|150222|0|
+~T|08FDP00072|Desagüe de plato de ducha, con sifón individual, formado por tubo y sifón de PVC de 40 mm de diámetro exterior y 1,9 mm de espesor, instalado desde la válvula hasta el manguetón o canalización de derivación, incluso conexiones, contratubo, uniones con piezas especiales, pequeño material y ayudas de albañilería; según CTE. Medida la cantidad ejecutada.|
+~D|08FDP00072
+|ATC00100\\0.15
+\TO01900\\0.45
+\IF25100\\1
+\IF29100\\1.515
+\%006\\0.08
+\|
+~C|IF25100|u|SIFÓN BOTELLA INDIVIDUAL DIÁM. 43 mm|2.83|051222|3|
+~T|IF25100|Medida la cantidad útil descargada|
+~C|IF29100|m|TUBO PVC DIÁM. 40x1,9 mm|1.52|051222|3|
+~T|IF29100|Medida la longitud útil descargada|
+~C|08FGL00009|u|EQUIPO GRIFERÍA LAVABO MONOMANDO PRIMERA CALIDAD|79.02|281221|0|
+~T|08FGL00009|Equipo de grifería monomando para lavabo, de latón cromado de primera calidad, mezclador con aireador, desagüe automático, enlaces de alimentación flexibles, y llaves de regulación, construido según CTE e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~D|08FGL00009
+|TO01900\\0.5
+\IF10102\\1
+\IF16700\\1
+\IF22600\\2
+\%006\\0.08
+\|
+~C|IF10102|u|EQUIPO GRIFERIA MONOMANDO LAVABO 1ª CAL.|48.28|281221|3|
+~T|IF10102|Medida la cantidad útil descargada|
+~C|IF16700|u|JUEGO DE RAMALILLOS|4.11|051222|3|
+~T|IF16700|Medida la cantidad útil descargada|
+~C|08FGD00002|u|EQUIPO GRIFERÍA DUCHA CALIDAD MEDIDA|84.69|281221|0|
+~T|08FGD00002|Equipo de grifería para ducha de latón cromado de calidad media, con crucetas cromadas, uniones, soporte de horquilla, maneral-telefono con flexible de 1,50 m y desagüe sifónico; construido según CTE e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~D|08FGD00002
+|TO01900\\0.35
+\IF08100\\1
+\IF08600\\1
+\IF26900\\1
+\%006\\0.08
+\|
+~C|IF08100|u|DESAGUE DUCHA CON REJILLA|4.53|281221|3|
+~T|IF08100|Medida la cantidad útil descargada|
+~C|IF08600|u|DUCHA TELEFONO FLEX. CROMADO CAL. MED. 1,50 m|11.75|051222|3|
+~T|IF08600|Medida la cantidad útil descargada|
+~C|IF26900|u|TRANSFUSOR Y MEZCLADOR DUCHA CALIDAD MEDIA|54.03|281221|3|
+~T|IF26900|Medida la cantidad útil descargada|
+~C|C04#||INSTALACION DE ELECTRICIDAD|4725|110216|0|
+~D|C04#
+|C0401\\1
+\C0402\\1
+\C0403\\1
+\C0404\\1
+\C0405\\3
+\C0406\\14
+\C0407\\9
+\C0408\\12
+\C0409\\7
+\C0410\\8
+\C0411\\1
+\C0412\\1
+\|
+~C|C0401|ud|CAJA CUADRO MANDO Y PROTECCIÓN 5 DIF. + 11 MAGN|1100|291025|0|
+~T|C0401|Cuadro de mando y proteccion instalacion electrica nave bajo gradas compuesto por: 1 Cuadro poliester supercie de 72 elementos, 1 Interruptor automatico 4P 40 A 10 KA, 1 Distribuidor 4P 125 A, 5 Interruptor diferencial 2P 40 A 30 mA, 6 Interruptor magnetotermico 2P 10 A 6 KA, 4 Interruptor magnetotermico 2P 16 A 6 KA, incluso ayudas de albañilería y conexiones; construido según REBT. Medida la cantidad ejecutada.|
+~D|C0401
+|U01FY630\\11.025
+\DC0401\\1
+\DC0402\\1
+\DC0403\\1
+\DC0404\\5
+\DC0405\\6
+\DC0406\\4
+\%CI\\0.07
+\|
+~C|U01FY630|h|Oficial primera electricista|22||1|
+~C|DC0401|ud|Cuadro poliester supercie de 72 elementos|192.93|291025|3|
+~C|DC0402|ud|Interruptor automatico 4P 40 A 10 KA|68.91|291025|3|
+~C|DC0403|ud|Distribuidor 4P 125 A|50.53|291025|3|
+~C|DC0404|ud|Interruptor diferencial 2P 40 A 30 mA|41.34|291025|3|
+~C|DC0405|ud|Interruptor magnetotermico 2P 10 A 6 KA|22.97|291025|3|
+~C|DC0406|ud|Interruptor magnetotermico 2P 16 A 6 KA|32.15|291025|3|
+~C|%CI|%|Costes indirectos..(s/total)|0||%|
+~C|C0402|ud|CALENTADOR IND. ACUMULADOR ELECTRICO 30 l|420|291025|0|
+~T|C0402|Calentador individual acumulador eléctrico, de 30 l de capacidad, con 1500 W de potencia, incluso colocación, conexión y ayudas de albañilería; instalado según CTE, REBT; e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~D|C0402
+|U01FY105\\2.337
+\U27SA057\\1
+\U26AR003\\2
+\U26XA001\\2
+\%CI\\0.07
+\|
+~C|U01FY105|h|Oficial 1ª fontanero|22||1|
+~C|U27SA057|ud|Termo eléctrico 30L|299.51|291025|0|
+~C|U26AR003|ud|Llave de esfera 3/4"|17.37|291025|3|
+~C|U26XA001|ud|Latiguillo flexible de 20 cm|3.43|291025|3|
+~C|C0403|ud|PUNTO DE LUZ TRIPLE DE SUPERFICIE|50|291025|0|
+~T|C0403|Punto de luz triple instalado con cable de cobre H07V-K de 1,5 mm2 de sección nominal, superficie y aislado con tubo de PVC flexible de 13 mm de diámetro, incluso mecanismos de primera calidad empotrados y p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la cantidad ejecutada.|
+~D|C0403
+|U01FY630\\0.223
+\U01FY635\\0.167
+\U30JWC101\\3
+\U30JW0012\\6
+\U30XA9502\\1
+\U30JW5012\\1
+\%CI\\0.07
+\|
+~C|U01FY635|h|Ayudante electricista|19.5||1|
+~C|U30JWC101|m|Tubo de PVC flexible de 13 mm|0.62|291025|0|
+~C|U30JW0012|m|Cable de cobre H07V-K de 1,5 mm2|0.77|291025|3|
+~C|U30XA9502|ud|Mecanismo de primera calidad (triple punto de luz)|28.22|291025|3|
+~C|U30JW5012|ud|Caja de derivación y superficie|3.86|291025|3|
+~C|C0404|ud|PUNTO DE LUZ QUINTUPLE DE SUPERFICIE|70|291025|0|
+~T|C0404|Punto de luz quintuple instalado con cable de cobre H07V-K de 1,5 mm2 de sección nominal, superficie y aislado con tubo de PVC flexible de 13 mm de diámetro, incluso mecanismos de primera calidad empotrados y p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la cantidad ejecutada.|
+~D|C0404
+|U01FY630\\0.343
+\U01FY635\\0.229
+\U30JWC801\\5
+\U30JW900\\10
+\U30JW001\\1
+\U30XA950\\1
+\%CI\\0.07
+\|
+~C|U30JWC801|m|Tubo de PVC flexible de 13 mm|0.61|291025|0|
+~C|U30JW900|ud|Cable de cobre H07V-K de 1,5 mm2|0.76|291025|3|
+~C|U30JW001|m|Mecanismo de primera calidad (quintuple punto de luz)|38.17|291025|3|
+~C|U30XA950|ud|Caja de derivación y superficie|4.58|291025|3|
+~C|C0405|ud|PUNTO DE LUZ CONMUTADO SUPERFICIE|90|301025|0|
+~T|C0405|Punto de luz conmutado instalado con cable de cobre H07V-K de 1,5 mm2 de sección nominal, superficie y aislado con tubo de PVC flexible de 13 mm de diámetro, incluso mecanismos de primera calidad empotrados y p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la cantidad ejecutada.|
+~D|C0405
+|U01FY635\\0.281
+\U01FY630\\0.281
+\U30PVC010\\4
+\U30PVC011\\8
+\U30JCE002\\1
+\U30JCE001\\1
+\%CI\\0.07
+\|
+~C|U30PVC010|m|Tubo de PVC flexible de 13 mm|0.65|301025|3|
+~C|U30PVC011|m|Cable de cobre H07V-K 1,5 mm²|0.8|301025|3|
+~C|U30JCE002|ud|Cajas de derivación y superficie|3.09|301025|3|
+~T|U30JCE002|Cajas de derivación y superficie|
+~C|U30JCE001|ud|Mecanismos de primera calidad (punto de luz conmutado)|60.36|301025|3|
+~T|U30JCE001|Mecanismos de primera calidad (punto de luz conmutado)|
+~C|C0406|ud|TOMA DE CORRIENTE DE SUPERFICIE DE 2P+TT 16 A|30|301025|0|
+~T|C0406|Toma de corriente de superficie de 2P+TT 16 A, totalmente instalada y conectada., incluso mecanismo de primera calidad y p.p. de cajas de derivación y ayudas de albañilería; construido REBT. Medida la cantidad ejecutada.|
+~D|C0406
+|U01FY630\\0.088
+\U01FY635\\0.088
+\K82HF114\\1
+\V09PR456\\1
+\%CI\\0.07
+\|
+~C|K82HF114|ud|Base de enchufe 2P+TT 16 A de superficie (mecanismo de 1ª calidad)|21.76|301025|3|
+~C|V09PR456|ud|Caja de derivación / superficie|2.62|301025|3|
+~C|C0407|ud|LUMINARIA SUPERFICIE LED 36W 3600LM DIF. METACRILATO|55|301025|0|
+~T|C0407|Luminaria de superficie, formada por bandeja portatubos de chapa de acero fosfatada y esmaltada en caliente, difusor de metacrilato, extrusionado piramidal, 2 tubos fluorescentes de 36W 3600 lumenes, equipo eléctrico en A.F. y accesorios, incluso montaje y conexiones; instalado según REBT. Medida la cantidad ejecutada.|
+~D|C0407
+|U01FY635\\0.202
+\U01FY630\\0.202
+\Q47NM210\\1
+\R82DK634\\1
+\%CI\\0.07
+\|
+~C|Q47NM210|ud|Luminaria LED de superficie 36W – 3600 lm con difusor de metacrilato|42.17|301025|3|
+~C|R82DK634|ud|Accesorios de fijación y conexionado eléctrico (bornes, clemas, tornillería)|0.85|301025|3|
+~C|C0408|ud|LUMINARIA DE EMERGENCIA DE 150 LÚMENES NORMALUX|40|301025|0|
+~T|C0408|Suministro e instalación de luminaria de emergencia NORMALUX, con tubo lineal fluorescente, 8 W - G5, flujo luminoso 150 lúmenes, carcasa de 405x 134x 134 mm, clase I, IP 65, con baterías de Ni-Cd de alta temperatura, autonomía de 6 h, alimentación a 230 V, tiempo de carga 24 h. Incluso accesorios, elementos de anclaje y material auxiliar. Totalmente montada, conexionada y probada, sin incluir ayudas de albañilería.
+Instalación:
+ - REBT. Reglamento Electrotécnico para Baja Tensión
+ - CTE. DB SU Seguridad de utilización.
+Incluy e: Replanteo. Fijación en paramento mediante elementos de anclaje. Colocación.
+Criterio de medición de proyecto: Unidad proyectada, según documentación gráfica de Proyecto.|
+~D|C0408
+|U01FY630\\0.156
+\U01FY635\\0.156
+\F63RB928\\1
+\S18LK347\\1
+\%CI\\0.07
+\|
+~C|F63RB928|ud|Luminaria de emergencia NORMALUX 8 W – 150 lm, IP65, Ni-Cd 6 h autonomía|28.59|301025|3|
+~C|S18LK347|ud|Accesorios y elementos de fijación (anclajes, tacos, tornillería, clemas)|2.32|301025|3|
+~C|C0409|u|DOWNLIGHT LED 18W 1600 LUM|35|301025|0|
+~T|C0409|Downlight tipo Led 18W 1600 Lúmenes incluso montaje y conexiones; instalado según REBT. Medida la unidad instalada.|
+~D|C0409
+|U01FY630\\0.119
+\U01FY635\\0.119
+\T29QF581\\1
+\E84JN206\\1
+\%CI\\0.07
+\|
+~C|T29QF581|ud|Downlight LED 18W – 1600 lúmenes, cuerpo aluminio, difusor opal, 230 V|26.18|301025|3|
+~C|E84JN206|ud|Conectores y cableado de conexión (clemas, terminales, pequeños accesorios)|1.59|301025|3|
+~C|C0410|ud|DOWNLIGHT LED 12W 820 LUM|30|301025|0|
+~T|C0410|Downlight tipo Led 12W 820 Lúmenes incluso montaje y conexiones; instalado según REBT. Medida la unidad instalada.|
+~D|C0410
+|U01FY635\\0.096
+\U01FY630\\0.096
+\H57VC314\\1
+\N63TP947\\1
+\%CI\\0.07
+\|
+~C|H57VC314|ud|Downlight LED 12W – 820 lúmenes, cuerpo aluminio, difusor opal, 230 V|22.44|301025|3|
+~C|N63TP947|ud|Conectores y cableado de conexión (clemas, terminales, pequeños accesorios)|1.62|301025|3|
+~C|C0411|ud|TOMA USUARIO TELEFONÍA BASICA (BAT)|35|301025|0|
+~T|C0411|Toma de usuario de telefonia basica (BAT), formada por mecanismo de toma telefonica de 2 contactos y 6 vías, incluso montaje y conexionado; construido según reglamento de ICT. Medida la cantidad ejecutada.|
+~D|C0411
+|U01FY630\\0.202
+\P84ZR120\\1
+\D51KM403\\1
+\%CI\\0.07
+\|
+~C|P84ZR120|ud|Mecanismo toma telefónica BAT 2 contactos / 6 vías (RJ11 o similar)|24.23|301025|3|
+~T|P84ZR120|Mecanismo toma telefónica BAT 2 contactos / 6 vías (RJ11 o similar)|
+~C|D51KM403|ud|Cableado interno y conectores de conexión (par trenzado, clemas, bridas)1|4.04|301025|3|
+~T|D51KM403|Cableado interno y conectores de conexión (par trenzado, clemas, bridas)1|
+~C|C0412|ud|EQUIPO DE AIRE ACONDICIONADO, SISTEMA AIRE-AIRE SPLIT 1x1, GAS|900|301025|0|
+~T|C0412|Suministro e instalación de equipo de aire acondicionado, sistema aire-aire split 1x1, modelo y marca a elegir por dirección facultativa, con potencia frigorífica 3010 (774-3354) Kcal/h - 3500 (900 - 4400) W; potencia calorífica 3440 (774 - 4558) Kcal/h - 4000 (900-5300) W; Ratio de ahorro energético de; frío SEER 7,30; calor SCOP 4,40; clase energética de frío A++; calor A+; consumo eléctrico en frío 0.96 Kw; calor de 0.93Kw; presión sonora unidad interior en frío 40/35/30/20 dB; calor 42/38/33/22 dB; presión sonora unidad exterior frío/calor 50/50 dB; dimensiones unidad interior 270x834x222 mm, dimensiones unidad exterior 541x663x290 mm, gas refrigerante R-32, bomba de calor, con tecnología Inverter, gama doméstica, alimentación monofásica (230V/50Hz), incluso elementos antivibratorios y soportes de pared para apoyo de la unidad exterior, replanteo de las unidades, colocación y fijación de las unidades interior y exterior, tuberías coquillas aislantes, taladros y calos en paramentos de fábrica de ladrillo, ayudas de albañilería, carga de gas refrigerante R32, conexión a las líneas frigoríficas, conexión a la red eléctrica, conexión a la red de desagües, incluyendo la puesta en marcha, totalmente instalado por técnico autorizado por la marca y funcionando. Según CTE y RITE. Previamente a la instalación se deberá recabar por escrito la coformidad de la ubicación de la Dirección Facultativa y usuarios de viviendas afectadas. A la finalización de la instalación se deberá entregar al usuario de la vivienda documento acreditativo de la garantía del equipo. Medida la unidad instalada y comprobada.|
+~D|C0412
+|U01FY105\\5.931
+\U01FY635\\2.224
+\L72FX509\\1
+\B41MN872\\1
+\K09DR236\\1
+\E56JL193\\1
+\R83TP421\\1
+\N25CG658\\1
+\G18KV304\\1
+\C77WM910\\1
+\%CI\\0.07
+\|
+~C|L72FX509|ud|Unidad interior split mural Inverter 3.5 kW (3500 W frío / 4000 W calor)|252.08|301025|3|
+~C|B41MN872|ud|Unidad exterior Inverter R-32 con compresor rotativo, 230 V monofásico|252.07|301025|3|
+~C|K09DR236|ud|Tuberías frigoríficas con coquillas aislantes y conexión R-32|51.9|301025|3|
+~C|E56JL193|ud|Soportes metálicos antivibratorios para unidad exterior|29.65|301025|2|
+~C|R83TP421|ud|Cableado eléctrico y conexión de control (alimentación + interconexión)|25.95|301025|3|
+~C|N25CG658|ud|Línea de desagüe PVC y accesorios de instalación|18.54|301025|3|
+~C|G18KV304|ud|Carga de gas refrigerante R-32 y pruebas de estanqueidad|18.54|301025|3|
+~C|C77WM910|ud|Material auxiliar de montaje (tornillería, bridas, sellante, soportes menores)|18.54|301025|3|
+~C|C05#||MEJORA INSTALACIÓN ALUMBRADO TERRENO CAMPO FUTBOL|19025|141024|0|
+~D|C05#
+|C0501\\1
+\C0502\\2
+\C0503\\2
+\C0504\\20
+\C0505\\75
+\|
+~C|C0501|u|REFORMA DE CUADRO GENERAL MANDOS Y PROTECCIÓN INSTALACIONES DEPORTIVAS.|2000|301025|0|
+~T|C0501|Cuadro general de mando y proteccion campo futbol compuesto por: 1 Armario de poliester modular de 800x600x250 mm con chasis y tapa modular, 1 Interruptor automatico general de 4P 100 A 10 KA, 1 Distribuidor 4P 125 A, 4 Interruptor automatico 4P 40 A 10 KA para alimentación torretas de alumbrado, 1 Interruptor automatico 4P 32 A 10 KA para alimentación nueva nave bajo gradas, 1 Interruptor automatico 4P 25 A 10 KA para alimentación dependencias existentes, 1 protector de sobretensiones 3P+N 40KA, P.A. cableado, bornas, conexionado y etiquetado, asi como mano de obra de montaje.|
+~D|C0501
+|U01FY630\\2.221
+\U01FY635\\2.221
+\A12XZ701\\1
+\B33QW214\\1
+\C55RT908\\1
+\D44YU331\\4
+\E21OP662\\1
+\F77LM509\\1
+\G09VN845\\1
+\H18KB403\\1
+\%CI\\0.07
+\|
+~C|A12XZ701|ud|Armario poliéster modular 800×600×250 mm (con chasis y tapa)|399.82|301025|3|
+~C|B33QW214|ud|Interruptor automático general 4P 100 A 10 kA|266.55|301025|3|
+~C|C55RT908|ud|Distribuidor 4P 125 A (bornes de entrada/salida)|88.87|301025|3|
+~C|D44YU331|ud|Interruptor automático 4P 40 A 10 kA|97.73|301025|3|
+~C|E21OP662|ud|Interruptor automático 4P 32 A 10 kA|79.96|301025|3|
+~C|F77LM509|ud|Interruptor automático 4P 25 A 10 kA|62.2|301025|3|
+~C|G09VN845|ud|Protector de sobretensiones 3P+N 40 kA|177.7|301025|3|
+~C|H18KB403|ud|Cableado P.A., bornas, conexionado y etiquetado (materiales)|310.97|301025|3|
+~C|C0502|u|CUADRO DE MANDO Y PROTECCIÓN 1º TORRETA|1000|301025|0|
+~T|C0502|Cuadro de mando y proteccion luminarias 1ª torreta compuesto por: 1 Armario de poliester modular de 800x600x250 mm con chasis y tapa modular, 1 Interruptor automatico general de 4P 40 A 10 KA, 1 Interruptor automatico 4P 25 A 10 KA para alimentacion segunda torreta, 1 Interruptor diferencial 4P 40 A 30 mA, 4 Interruptor magnetotermico 2P 16 A 6 KA, P.A. cableado, bornas, conexionado y etiquetado, asi como mano de obra de montaje.|
+~D|C0502
+|U01FY630\\2.493
+\U01FY635\\2.493
+\J28KP564\\1
+\K47MN873\\1
+\L16RB902\\1
+\M35XF471\\1
+\N88VJ345\\4
+\P09CZ876\\1
+\%CI\\0.07
+\|
+~C|J28KP564|ud|Armario poliéster modular 800×600×250 mm (con chasis y tapa)|166.22|301025|3|
+~C|K47MN873|ud|Interruptor automático general 4P 40 A 10 kA|83.11|301025|3|
+~C|L16RB902|ud|Interruptor automático 4P 25 A 10 kA (alimentación segunda torreta)|66.49|301025|3|
+~C|M35XF471|ud|Interruptor diferencial 4P 40 A 30 mA|99.73|301025|3|
+~C|N88VJ345|ud|Interruptor magnetotérmico 2P 16 A 6 kA|41.56|301025|3|
+~C|P09CZ876|ud|Cableado P.A., bornas, conexionado y etiquetado (materiales)|249.33|301025|3|
+~C|C0503|u|CUADRO DE MANDO Y PROTECCIÓN 2º TORRETA|950|301025|0|
+~T|C0503|Cuadro de mando y proteccion luminarias 2ª torreta compuesto por: 1 Armario de poliester modular de 800x600x250 mm con chasis y tapa modular, 1 Interruptor diferencial 4P 40 A 30 mA, 4 Interruptor magnetotermico 2P 16 A 6 KA, P.A. cableado, bornas, conexionado y etiquetado, asi como mano de obra de montaje.|
+~D|C0503
+|U01FY630\\2.106
+\U01FY635\\2.106
+\R74JD582\\1
+\S63KF491\\1
+\T88LM364\\4
+\U25NB903\\1
+\%CI\\0.07
+\|
+~C|R74JD582|ud|Armario poliéster modular 800×600×250 mm (con chasis y tapa)|168.51|301025|3|
+~C|S63KF491|ud|Interruptor diferencial 4P 40 A 30 mA|126.38|301025|3|
+~C|T88LM364|ud|Interruptor magnetotérmico 2P 16 A 6 kA|84.26|301025|3|
+~C|U25NB903|ud|Cableado P.A., bornas, conexionado y etiquetado (materiales)|168.52|301025|3|
+~C|C0504|u|PROYECTOR LED DE ALTA CALIDAD|600|301025|0|
+~T|C0504|Proyector led de alta calidad Disano Illuminazione 2190/2191/2194 o similar, realizado en aluminio fundido a presion, con aletas de refrigeración, lentes secundarias de policarbonato transparente de alto rendimiento, Fuente de luz LED de 1046 W de potencia total luminaria y 125572/126113/123828 flujo luminoso, totalmente instalada en torreta de iluminacion, incluso linea de alimentacion de 3x2,5 mm² Cu RZ1-K sobre bandeja metalica rejiband.|
+~D|C0504
+|U01FY635\\2.03
+\U01FY630\\2.03
+\W48ZD710\\1
+\X21MF334\\1
+\%CI\\0.05
+\|
+~C|W48ZD710|ud|Proyector LED alta calidad Disano Illuminazione 1046 W o similar (aluminio fundido, lentes policarbonato, flujo lum. 125.000 lm aprox.)|470.93|301025|3|
+~C|X21MF334|ud|Línea de alimentación 3x2,5 mm² Cu RZ1-K sobre bandeja metálica rejiband|16.25|301025|3|
+~C|C0505|m|LINEA SUBTERRANEA DE 5X10 mm2 Cu RZ1-K|15|301025|0|
+~T|C0505|Mts linea subterranea de 5x10 mm² Cu RZ1-K bajo canaliciòn existente desde cuadro general de mando y proteccion hasta nueva nave bajo gradas.|
+~D|C0505
+|U01FY630\\0.153
+\U01FY635\\0.153
+\Y53LP872\\1
+\Z69QM431\\1
+\%CI\\0.07
+\|
+~C|Y53LP872|m|Cable subterráneo 5x10 mm² Cu RZ1-K|6.39|301025|3|
+~C|Z69QM431|m|Canalización y accesorios (tubo, codos, fijaciones)|1.28|301025|3|
+~C|C06#||REVESTIMIENTOS|14744.84|281221|0|
+~D|C06#
+|10SCS00003\\161.7
+\10SCR00001\\78.56
+\10CGG00008\\313.54
+\10CGG00005\\121.42
+\10AAL90002\\80.44
+\10TET90007\\27.17
+\|
+~C|10SCS00003|m2|SOLADO CON BALDOSAS CERÁMICA|25.93|281221|0|
+~T|10SCS00003|Solado con baldosas cerámicas recibidas con mortero M5 (1:6), incluso nivelado con capa de arena de 2 cm de espesor medio, enlechado y limpieza del pavimento; construido según CTE. Medida la superficie ejecutada.|
+~D|10SCS00003
+|TO01100\\0.35
+\TP00100\\0.18
+\AA00200\\0.02
+\AGL00100\\0.001
+\AGM00500\\0.031
+\RS00800\\6.625
+\%006\\0.08
+\|
+~C|TO01100|h|OF. 1ª SOLADOR|23.17|051222|1|
+~T|TO01100|Medidas las horas trabajadas|
+~C|AA00200|m3|ARENA FINA|17.85|051222|3|
+~T|AA00200|Medido el volumen aparente útil descargado|
+~C|AGL00100|m3|LECHADA DE CEMENTO CEM II/A-L 32,5 N|163.42|051222|0|
+~T|AGL00100|Lechada de cemento CEM II/A-L 32,5 N, envasado, confeccionada a mano, según UNE-EN 197-1:2000.|
+~D|AGL00100
+|TP00100\\3.605
+\GC00200\\0.515
+\GW00100\\0.891
+\|
+~C|RS00800|u|BALDOSA CERÁMICA|1.35|281221|3|
+~T|RS00800|Medida la cantidad útil descargada|
+~C|10SCR00001|m|RODAPIÉ BALDOSAS CERÁMICAS 10x20 cm MORTERO|4.36|281221|0|
+~T|10SCR00001|Rodapié de baldosas cerámicas de 10x20 cm, recibidas con mortero M5 (1:6), incluso repaso del pavimento, enlechado y limpieza; construido según CTE. Medida la longitud ejecutada.|
+~D|10SCR00001
+|TO01100\\0.09
+\TP00100\\0.045
+\AGL00100\\0.001
+\AGM00500\\0.002
+\RS00500\\5.3
+\%006\\0.08
+\|
+~C|RS00500|u|BALDOSA CERÁMICA 10x20 cm|0.12|281221|3|
+~T|RS00500|Medida la cantidad útil descargada|
+~C|10CGG00008|m2|GUARNECIDO Y ENLUCIDO MAESTREADO EN PAREDES, YESO|12.77|150222|0|
+~T|10CGG00008|Guarnecido y enlucido maestrado en paredes, con pasta de yeso YG e YF, incluso limpieza,humedecido del paramento y maestras cada 1,50 m. Medida la superficie a cinta corrida desde la arista superior del rodapié.|
+~D|10CGG00008
+|TO01200\\0.3
+\AGY00100\\0.015
+\AGY00200\\0.005
+\%006\\0.08
+\|
+~C|TO01200|h|OF. 1ª YESERO|23.17|051222|1|
+~T|TO01200|Medidas las horas trabajadas|
+~C|AGY00200|m3|PASTA DE YESO BLANCO YF|355.83|051222|0|
+~T|AGY00200|Pasta de yeso blanco YF, confeccionadaa mano, según UNE-EN 13279-1:2000.|
+~D|AGY00200
+|TP00100\\3
+\GW00100\\0.618
+\GY00100\\0.876
+\|
+~C|GY00100|t|YESO BLANCO YF|330|051222|3|
+~T|GY00100|Medido el peso útil descargado|
+~C|10CGG00005|m2|GUARNECIDO Y ENLUCIDO SIN MAESTREAR EN TECHOS, YESO|15.29|150222|0|
+~T|10CGG00005|Guarnecido y enlucido sin maestrear con acabado con rincón vivo en techos, con pasta de yeso YG e YF, incluso limpieza y humedecido del paramento. Medida la superficie a cinta corrida, con desarrollo de vigas.|
+~D|10CGG00005
+|TO01200\\0.4
+\AGY00100\\0.015
+\AGY00200\\0.005
+\%006\\0.08
+\|
+~C|10AAL90002|m2|ALICATADO AZULEJO COLOR LISO|46.8|281221|0|
+~T|10AAL90002|Alicatado con azulejo de color liso suave, recibido con adhesivo, incluso cortes y p.p. de piezas romas o ingletes, rejuntado y limpieza. Medida la superficie ejecutada.|
+~D|10AAL90002
+|TO00100\\0.28
+\TO00200\\0.56
+\GC00100\\0.001
+\GP00100\\2
+\RA00310\\15
+\%006\\0.08
+\|
+~C|TO00200|h|OF. 1ª ALICATADOR|23.17|051222|1|
+~T|TO00200|Medidas las horas trabajadas|
+~C|GC00100|t|CEMENTO BLANCO BL II/A-L 42,5 R EN SACOS|308.9|051222|3|
+~T|GC00100|Medido el peso útil descargado|
+~C|GP00100|kg|PASTA ADHESIVA|0.23|281221|3|
+~T|GP00100|Medido el peso útil descargado|
+~C|RA00310|u|AZULEJO COLOR LISO SUAVE|1.54|051222|3|
+~T|RA00310|Medida la cantidad útil descargada|
+~C|10TET90007|m2|TECHO PLACAS DE ESCAYOLA, SISTEMA DESMONTABLE Y ENTRAMADO VISTO|21.51|150222|0|
+~T|10TET90007|Techo de plancha de escayola desmontable de medidas 60 x 60 cm, suspendida de elementos metálicos vistos, incluso p.p. de remate con paramentos y accesorios de fijación. Medida la superficie ejecutada.|
+~D|10TET90007
+|TO00500\\0.35
+\TP00100\\0.05
+\RT01550\\1.02
+\%006\\0.08
+\|
+~C|TO00500|h|OF. 1ª ESCAYOLISTA|23.17|051222|1|
+~T|TO00500|Medidas las horas trabajadas|
+~C|RT01550|m2|PLACA ESCAYOLA LISA DESMONTABLE|10.5|111024|3|
+~T|RT01550|Medida la superficie útil descargada|
+~C|C07#||CARPINTERIA|6698.07|030717|0|
+~D|C07#
+|11APA00200\\3.78
+\12NTI80025\\3.78
+\11MPW00101\\8.4
+\11LVF80000\\5.64
+\12LSM80102\\10.68
+\|
+~C|11APA00200|m2|PUERTA ABATIBLE PARA ACRISTALAR CON BARROTES|168.5|281221|0|
+~T|11APA00200|Puerta metálica para acristalar formada por: cerco y bastidor de hojas con tubos de acero laminado en frío de 60.40.2. mm, barrotes de 40.20.1 mm y junquillos de 20.10.1 mm, incluso herrajes de colgar y seguridad, cerradura, pomos o manivela y p.p. de sellado de juntas con masilla elástica; construida según CTE. Medida de fuera a fuera del cerco.|
+~D|11APA00200
+|TP00100\\0.15
+\KA02000\\1
+\RW01900\\2
+\%006\\0.08
+\|
+~C|KA02000|m2|PUERTA ABATIBLE PARA ACRISTALAR CON BARROTES|150|101024|3|
+~T|KA02000|Medida la superficie útil descargada de fuera a fuera del cerco|
+~C|RW01900|m|JUNTA DE SELLADO|1.36|281221|3|
+~T|RW01900|Medida la longitud útil descargada|
+~C|12NTI80025|m2|PUERTA LUNA PULIDA TEMPLADA, INCOLORA 2090x796x10 mm|494.34|281221|0|
+~T|12NTI80025|Puerta de luna pulida flotada y templada, incolora de 10 mm de espesor con dos hojas abatibles, formada por: hojas normalizadas de 2090x796x10 mm con dos cantos largos redondos, dos cantos cortos planos,dos taladros de 14 mm de diámetro, muescas y taquillas para alojamiento de herrajes, piezas de giro superior e inferior, pernios, cerradura en pavimento freno y tirador en acero inoxidable, incluso ayuda de albañilería; construida según CTE e instrucciones del fabricante. Medida la superficie ejecutada según dimensiones normalizadas.|
+~D|12NTI80025
+|ATC00100\\0.2
+\TO01700\\1.7
+\VL02600\\0.59
+\VW00300\\0.3
+\VW00600\\0.59
+\VW01900\\1.18
+\VW02200\\0.59
+\%006\\0.08
+\|
+~C|TO01700|h|OF. 1ª CRISTALERO|23.17|051222|1|
+~T|TO01700|Medidas las horas trabajadas|
+~C|VL02600|u|PUERTA NORMAL. LUNA PULIDA TEMPL. INCOL. 2090x796x10 mm|252.72|281221|3|
+~T|VL02600|Medida la cantidad útil descargada|
+~C|VW00300|u|CERRADURA EN PAVIMENTO AC. INOX.|98.74|160122|3|
+~T|VW00300|Medida la cantidad útil descargada|
+~C|VW00600|u|FRENO ACERO INOXIDABLE|197.49|160122|3|
+~T|VW00600|Medida la cantidad útil descargada|
+~C|VW01900|u|PIEZA DE GIRO ACERO INOXIDABLE CON PERNIO|87.62|160122|3|
+~T|VW01900|Medida la cantidad útil descargada|
+~C|VW02200|u|TIRADOR ACERO INOXIDABLE|18.07|160122|3|
+~T|VW02200|Medida la cantidad útil descargada|
+~C|11MPW00101|m2|PUERTA PASO MELAMINADA, CON H. CIEGA ABATIBLE|173.18|281221|0|
+~T|11MPW00101|Puerta de paso melaminada, con hoja ciega abatible formada por: precerco de 100x30 mm con garras de fijación, cerco de 100x40 mm y tapajuntas de 60x15 mm, en madera de pino flandes, hoja ciega de trillaje macizo de 35 mm con revestimiento a dos caras del tablero aglomerado de 5 mm acabado de melaminado y canteada por los cuatro cantos, herrajes de colgar y seguridad, cierre con pomo o manivela, en latón de primera calidad, incluso colgado. Medida de fuera a fuera del precerco.|
+~D|11MPW00101
+|TO01500\\2.1
+\KM00600\\2.8
+\KM03000\\0.56
+\KM04500\\2.85
+\KM05100\\0.001
+\KM07400\\5.7
+\KW02500\\0.56
+\KW03200\\1.7
+\KW03500\\0.56
+\%006\\0.08
+\|
+~C|TO01500|h|OF. 1ª CARPINTERÍA|23.17|051222|1|
+~T|TO01500|Medidas las horas trabajadas|
+~C|KM00600|m|CERCO PINO FLANDES 100X40 mm|9.83|281221|3|
+~T|KM00600|Medida la longitud capaz útil descargada|
+~C|KM03000|u|HOJA NORMALIZADA MACIZA MELAMINADA 35 mm|83.77|281221|3|
+~C|KM04500|m|LISTÓN PINO FLANDES100X30 mm|4.57|281221|3|
+~T|KM04500|Medida la longitud capaz útil descargada|
+~C|KM05100|m3|MADERA PINO FLANDES|464.95|281221|3|
+~C|KM07400|m|TAPAJUNTAS PINO FLANDES 60X15 mm|1.78|281221|3|
+~T|KM07400|Medida la longitud capaz útil descargada|
+~C|KW02500|u|JUEGO DE POMOS O MANIVELAS DE LATON|10.33|140122|3|
+~C|KW03200|u|PERNIOS DE LATÓN 11 cm|3.4|140122|3|
+~C|KW03500|u|PICAPORTE DE RESBALÓN|3.7|140122|3|
+~C|11LVF80000|m2|VENTANA FIJA ALUM. LACADO BLANCO TIPO III (1,50-3 m2)|294.42|281221|0|
+~T|11LVF80000|Ventana de hojas fijas, ejecutada con perfiles de aleación de aluminio con espesor de 1,5 mm y capa de lacado blanco según normas GSB, espesor mínimo 60 micras, tipo III (1,50-3 m2), incluso precerco de perfil tubular conformado en frío de acero galvanizado con patillas de fijación, junquillos, junta de estanqueidad de neopreno, vierteaguas, y p.p. de sellado de juntas con masilla elástica. La carpintería debe cumplir los parámetros de permeabilidad, estanqueidad y resistencia al viento en las zonas A o B; construida según CTE. Medida de fuera a fuera del cerco.|
+~D|11LVF80000
+|TO01600\\0.15
+\TP00100\\0.17
+\KA01100\\3
+\KL80220\\1
+\RW01900\\3
+\%006\\0.08
+\|
+~C|TO01600|h|OF. 1ª CERRAJERO-CHAPISTA|23.17|051222|1|
+~T|TO01600|Medidas las horas trabajadas|
+~C|KA01100|m|PRECERCO TUBO ACERO GALVANIZADO ABATIBLE O FIJO|3.77|281221|3|
+~T|KA01100|Medida la longitud capaz útil descargada|
+~C|KL80220|m2|VENTANA FIJA ALUMINIO LACADO BLANCO|250|111024|3|
+~T|KL80220|Medida la superficie útil descargada de fuera a fuera del cerco|
+~C|12LSM80102|m2|ACRIST. LAMR. SEG. 2 LUNAS INCOLORAS 6 mm|100.87|030717|0|
+~T|12LSM80102|Acristalamiento laminar de seguridad, formado por dos lunas pulidas incoloras de 6 mm de espesor, unidas por doble lámina de butiral de polivinilo transparente, con un espesor total de 13 mm, clasificacion: ataque manual, nivel B número de homologación DBT-2004 según Mº de I.E., colocado con perfil continuo, incluso perfil en U de neopreno, cortes y colocación de junquillos; construido según CTE e instrucciones del fabricante. Medida la superficie acristalada en multiplos de 30 mm.|
+~D|12LSM80102
+|TO01700\\0.75
+\VL00600\\1
+\VW01500\\4
+\%006\\0.08
+\|
+~C|VL00600|m2|LAMR. SEG. 2 LUNAS, INCOLORAS, 6 mm DOBLE LAM. BUT. INC.|74.42|281221|3|
+~T|VL00600|Medida la superficie útil descargada|
+~C|VW01500|m|PERFIL EN "U" DE NEOPRENO|0.4|030717|3|
+~T|VW01500|Medida la longitud útil descargada|
+~C|C08#||VENTILACION Y PROTECCION DE INCENDIOS|2996.75|281221|0|
+~D|C08#
+|08CVV00011\\2
+\08CAD002601\\49.6
+\08CVR00031\\12
+\08CAD000781\\12
+\08PIE00023\\3
+\|
+~C|08CVV00011|u|EQUIPO VENTIL. CABINA ROD. 240 mm 1/5 CV 500 m3/h 10 mm.c.a.|703.32|281221|0|
+~T|08CVV00011|Equipo de ventilación en cabina, formado por un ventilador centrífugo de transmisión directa con un motor de 1/5 CV, monofásico y un rodete 240x240 mm, capaces para un caudal de aire de 500 m3/h a 800 r.p.m. y una presión est. disponible de 10 mm.c.a., colocado sobre apoyos elásticos y alojado en cabina de chapa galvanizada, de 600x500x500 mm, con aislamiento de conductos o rejillas, cableado interior y conexiones elásticas, elementos de cuelgue o soporte. Medida la cantidad ejecutada.|
+~D|08CVV00011
+|ATC00400\\2
+\IC34900\\1
+\%006\\0.08
+\|
+~C|ATC00400|h|CUADRILLA FORMADA POR OFICIAL 1ª INSTALADOR Y AYUDANTE|45.53|051222|0|
+~T|ATC00400|Cuadrilla formada por un oficial 1ª instalador y ayudante especialista.|
+~D|ATC00400
+|TA00200\\1
+\TO02000\\1
+\|
+~C|TA00200|h|AYUDANTE ESPECIALISTA|22.36|051222|1|
+~T|TA00200|Medidas las horas trabajadas|
+~C|TO02000|h|OF. 1ª INSTALADOR|23.17|051222|1|
+~T|TO02000|Medidas las horas trabajadas|
+~C|IC34900|u|EQUIPO VENTIL. CABINA ROD. 240 mm 1/5 CV 500 m3/h 10 mm.c.a.|560.16|281221|3|
+~T|IC34900|Medida la cantidad útil descargada|
+~C|08CAD002601|m|CONDUCTO CIRCULAR ACERO GALVANIZADO 203 MM|13.08|281221|0|
+~T|08CAD002601|Conducto rígido de sección circular de 203 mm de diámetro interior formado por chaoa de acero galvanizado, incluso unión de tramos mediante manguitos, p.p. de estos y de abrazaderas para soporte y cuelgue. Medida la longitud ejecutada.|
+~D|08CAD002601
+|TA00200\\0.05
+\TO01600\\0.05
+\IC09800\\0.65
+\IC26030\\1
+\%008\\0.08
+\|
+~C|IC09800|u|BRIDA GALV. PARA CONDUCTO CIRCULAR HASTA 250 mm DIÁM.|3.59|281221|3|
+~T|IC09800|Medida la cantidad útil descargada|
+~C|IC26030|m|CONDUCTO CIRCULAR ACERO GALVANIZADO 203 mm DIÁM.|7.5|111024|3|
+~C|%008|%|COSTOS INDORECTOS|0|150222|%|
+~C|08CVR00031|u|DIFUSOR CIRCULAR ALUMINIO ANODIZADO 150 mm DIÁM. CUELLO|31.49|281221|0|
+~T|08CVR00031|Difusor circular de 150 mm (6") diám. de cuello, para ventiilación, construido con aros de aluminio entallado, anodizado, fijado a conducto metálico mediante tornillos o remaches, incluso pequeño material. Medida la cantidad ejecutada.|
+~D|08CVR00031
+|TO01400\\0.2
+\IC27600\\1
+\%008\\0.08
+\|
+~C|TO01400|h|OF. 1ª CALEFACTOR O MECÁNICO|23.17|051222|1|
+~T|TO01400|Medidas las horas trabajadas|
+~C|IC27600|u|DIFUSOR CIRCULAR ALUMINIO ANODIZADO 150 mm DIÁM. CUELLO|24.52|281221|3|
+~T|IC27600|Medida la cantidad útil descargada|
+~C|08CAD000781|u|EMBOC. DIFUSOR CIRCULAR A COND. METÁLICO CIRCULAR|33.26|281221|0|
+~T|08CAD000781|Embocadura de difusor circular a conducto metálico circular, o difusor cuadrado a conducto metálico circular con pieza de acople de chapa galvanizada, incluso pequeño material y montaje. Medida la cantidad ejecutada.|
+~D|08CAD000781
+|TA00200\\0.25
+\TO01600\\0.25
+\IC47500\\1
+\%008\\0.08
+\|
+~C|IC47500|u|PIEZA DE ACOPLE A DIFUSOR, DE CHAPA GALVANIZADA|19.42|281221|3|
+~T|IC47500|Medida la cantidad útil descargada|
+~C|08PIE00023|u|EXTINTOR MÓVIL, DE POLVO ABC, 6 kg|54.78|281221|0|
+~T|08PIE00023|Extintor móvil, de polvo ABC, con 6 kg de capacidad eficacia 13-A, 89-B, formado por recipiente de chapa de acero electrosoldada, con presión incorporada, homologado por el M.I., según rgto. de recipientes a presión, válvula de descarga, de asiento con palanca para interrupción, manómetro, herrajes de cuelgue, placa de timbre, incluso pequeño material, montaje y ayudas de albañilería; instalado según CTE y RIPCI. Medida la cantidad ejecutada.|
+~D|08PIE00023
+|ATC00100\\0.4
+\IP07800\\1
+\%008\\0.08
+\|
+~C|IP07800|u|EXTINTOR MÓVIL, POLVO ABC, 6 kg EFICACIA 8-A, 39-B|32.65|281221|3|
+~T|IP07800|Medida la cantidad útil descargada|
+~C|C09#||PINTURAS|2192.2|281221|0|
+~D|C09#
+|13IPP00001\\434.96
+\|
+~C|13IPP00001|m2|PINTURA PLÁSTICA LISA SOBRE LADRILLO, YESO O CEMENTO|5.04|281221|0|
+~T|13IPP00001|Pintura plastica lisa sobre paramentos horizontales y verticales de ladrillo, yeso o cemento,formada por: lijado y limpieza del soporte, mano de fondo, plastecido, nueva mano de fondo y dos manos de acabado. Medida la superficie ejecutada.|
+~D|13IPP00001
+|TO01000\\0.09
+\PP00100\\0.45
+\PW00300\\0.35
+\%008\\0.08
+\|
+~C|TO01000|h|OF. 1ª PINTOR|23.17|051222|1|
+~T|TO01000|Medidas las horas trabajadas|
+~C|PP00100|kg|PINTURA PLÁSTICA|2.27|051222|3|
+~T|PP00100|Medido el peso útil descargado|
+~C|PW00300|kg|SELLADORA|4.42|281221|3|
+~T|PW00300|Medido el peso útil descargado|
+~C|G#||GESTIÓN DE RESIDUOS|671.39|200224|0|
+~D|G#
+|GR#\\1
+\|
+~C|GR#||G.RESIDUOS|671.39|020424|0|
+~T|GR#|G.RESIDUOS|
+~D|GR#
+|C1701\\23
+\C1702\\5
+\C1703\\5
+\C1704\\5
+\C1705\\3
+\C1706\\2
+\C1707\\3
+\|
+~C|C1701|m³|Clasificación de residuos de la construcción.|15|220224|0|
+~T|C1701|Clasificación y depósito a pie de obra de los residuos de construcción y/o demolición, separándolos en las siguientes fracciones: hormigón, cerámicos, metales, maderas, vidrios, plásticos, papeles o cartones y residuos peligrosos; dentro de la obra en la que se produzcan, con medios manuales, y carga sobre camión.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente clasificado según especificaciones de Proyecto.|
+~C|C1702|m³|Transporte de residuos inertes con camión (escombros).|18.26|031025|0|
+~T|C1702|Transporte con camión de residuos inertes de yeso, producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.|
+~D|C1702
+|mq04cap020aa\\0.312
+\%\\0.02
+\|
+~C|mq04cap020aa|h|Camión de transporte de 10 t con una capacidad de 8 m³ y 2 ejes.|57.36|220224|2|
+~C|%|%|Costes directos complementarios|0||%|
+~C|C1703|m³|Transporte de residuos inertes con camión (hormigón, ladrillo,teja y material cerámico).|18.26|031025|0|
+~T|C1703|Transporte con camión de residuos inertes de ladrillos, tejas y materiales cerámicos, producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.|
+~D|C1703
+|mq04cap020aa\\0.312
+\%\\0.02
+\|
+~C|C1704|m³|Transporte de residuos inertes con camión (papel y cartón).|7.43|031025|0|
+~T|C1704|Transporte con camión de residuos inertes de papel y cartón, producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.|
+~D|C1704
+|mq04cap020aa\\0.127
+\%\\0.02
+\|
+~C|C1705|m³|Transporte de residuos inertes con camión (madera).|8.25|031025|0|
+~T|C1705|Transporte con camión de residuos inertes de madera producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.|
+~D|C1705
+|mq04cap020aa\\0.141
+\%\\0.02
+\|
+~C|C1706|m³|Transporte de residuos inertes con camión (vidrio).|23.05|031025|0|
+~T|C1706|Transporte con camión de residuos inertes vítreos producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.|
+~D|C1706
+|mq04cap020aa\\0.394
+\%\\0.02
+\|
+~C|C1707|m³|Transporte de residuos inertes con camión (plástico).|11.93|220224|0|
+~T|C1707|Transporte con camión de residuos inertes plásticos producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.|
+~D|C1707
+|mq04cap020aa\\0.204
+\%\\0.02
+\|
+~M|C01#\01ADT90004|1\1\|26.44|
+\\2\1.40\\1.50\
+\\3\1.20\\1.20\
+\\4\4.60\\0.64\
+\\4\2.40\\0.64\|
+~M|C01#\01KAP90002|1\2\|3.36|
+\\2\\0.80\2.10\|
+~M|C02#\06DTD00002|2\1\|136.94|
+\\1\10.10\\3.04\
+\\3\1.85\\2.00\
+\\1\4.47\\2.00\
+\\2\1.75\\2.00\
+\\2\0.95\\1.80\
+\\2\21.65\\1.75\|
+~M|C02#\06WWR80000|2\2\|13.86|
+\\4\\0.90\2.10\
+\\2\\0.80\2.10\
+\\2\\0.70\2.10\|
+~M|C02#\06WWR80060|2\3\|8.4|
+\Puertas\2\\1.00\2.10\
+\Vemtanas\2\\1.50\1.40\|
+~M|C02#\12WMI800011|2\4\|17.92|
+\\4\4.60\\0.64\
+\\4\2.40\\0.64\|
+~M|C03#\08FFP90010M|3\1\|40|
+\\1\40.00\\\|
+~M|C03#\08FVL00005|3\2\|4|
+\\4\\\\|
+~M|C03#\08FSI00001|3\3\|3|
+\\3\\\\|
+~M|C03#\08FSL00002|3\4\|2|
+\\2\\\\|
+~M|C03#\08FSD90005N|3\5\|2|
+\\2\\\\|
+~M|C03#\08FSD90003|3\6\|1|
+\\1\\\\|
+~M|C03#\08FDP00091|3\7\|3|
+\\3\\\\|
+~M|C03#\08FDP00102S|3\8\|2|
+\\2\\\\|
+~M|C03#\08FDP00072|3\9\|3|
+\\3\\\\|
+~M|C03#\08FGL00009|3\10\|2|
+\\2\\\\|
+~M|C03#\08FGD00002|3\11\|3|
+\\3\\\\|
+~M|C06#\10SCS00003|6\1\|161.7|
+\\2\21.65\3.30\\
+\\1\5.70\3.30\\|
+~M|C06#\10SCR00001|6\2\|78.56|
+\\2\21.65\\\
+\\6\3.30\\\
+\\2\5.70\\\
+\\2\2.03\\\|
+~M|C06#\10CGG00008|6\3\|313.54|
+\\2\\1.00\3.04\
+\\3\\1.85\2.40\
+\\2\\21.65\3.04\
+\\1\\10.10\3.04\
+\\1\\4.87\3.04\
+\\1\\11.55\3.04\
+\\1\\16.78\3.04\
+\\1\\5.42\2.60\
+\\1\\2.03\1.75\
+\\8\4.60\0.20\\
+\\8\2.40\0.20\\
+\\16\\0.20\0.64\|
+~M|C06#\10CGG00005|6\4\|121.42|
+\\2\21.65\1.17\\
+\\2\21.65\2.47\\
+\\-1\12.12\2.13\\
+\\-1\4.87\2.13\\|
+~M|C06#\10AAL90002|6\5\|80.44|
+\\8\1.75\\2.40\
+\\1\4.47\\2.60\
+\\1\4.77\\2.60\
+\\1\4.47\\1.75\
+\\1\4.77\\1.75\
+\\4\0.95\\1.75\|
+~M|C06#\10TET90007|6\6\|27.17|
+\\1\4.47\1.75\\
+\\1\5.42\2.03\\
+\\1\4.77\1.75\\|
+~M|C07#\11APA00200|7\1\|3.78|
+\Accesos laterales\2\\0.90\2.10\|
+~M|C07#\12NTI80025|7\2\|3.78|
+\Accesos inerior\2\\0.90\2.10\|
+~M|C07#\11MPW00101|7\3\|8.4|
+\\2\\0.90\2.10\
+\\1\\0.80\2.10\
+\\2\\0.70\2.10\|
+~M|C07#\11LVF80000|7\4\|5.64|
+\\2\\1.50\1.40\
+\\1\\1.20\1.20\|
+~M|C07#\12LSM80102|7\5\|10.68|
+\\2\\1.50\1.40\
+\\2\\0.90\2.00\
+\\2\\1.20\1.20\|
+~M|C08#\08CVV00011|8\1\|2|
+\\2\\\\|
+~M|C08#\08CAD002601|8\2\|49.6|
+\\2\17.60\\\
+\\12\1.20\\\|
+~M|C08#\08CVR00031|8\3\|12|
+\Impulsion\6\\\\
+\Retorno\6\\\\|
+~M|C08#\08CAD000781|8\4\|12|
+\\12\\\\|
+~M|C08#\08PIE00023|8\5\|3|
+\\3\\\\|
+~M|C09#\13IPP00001|9\1\|434.96|
+\\2\\1.00\3.04\
+\\3\\1.85\2.40\
+\\2\\21.65\3.04\
+\\1\\10.10\3.04\
+\\1\\4.87\3.04\
+\\1\\11.55\3.04\
+\\1\\16.78\3.04\
+\\1\\5.42\2.60\
+\\1\\2.03\1.75\
+\\8\4.60\0.20\\
+\\8\2.40\0.20\\
+\\16\\0.20\0.64\
+\\2\21.65\1.17\\
+\\2\21.65\2.47\\
+\\-1\12.12\2.13\\
+\\-1\4.87\2.13\\|
+~L||SC00000\Especificación
+\SC00001\Características técnicas
+\SC00002\Condiciones previas
+\SC00003\Ejecución
+\SC00004\Medición
+\SC00005\Control
+\SC00006\Seguridad y salud
+\SC00007\Gestión ambiental
+\SC00008\Normas de aplicación
+\SC00009\Mantenimiento
+\SC00010\Varios
+\SC00011\Texto sin faceta
+\MS\Medidas para asegurar la compatibilidad entre los diferentes productos, elementos y sistemas constructivos que componen la unidad de obra.
+\CT\Características técnicas
+\NA\Normativa de aplicación
+\CMP\Criterio de medición en Proyecto
+\CPS\Condiciones que ha de cumplir el soporte antes de comenzar la ejecución de la unidad de obra
+\CPA\Condiciones ambientales que han de cumplirse durante la ejecución de la unidad de obra
+\CPC\Condiciones a exigir al contratista antes de comenzar la ejecución de la unidad de obra
+\PEF\Fases del proceso de ejecución
+\PEC\Condiciones de terminación del proceso de ejecución
+\PS\Pruebas de servicio
+\EN\Ensayos
+\CM\Conservación y mantenimiento
+\CMO\Criterio de medición en obra y condiciones de abono
+\CVE\Criterio de valoración económica
+\|
+~L|C1701
+|MS\
+\CT\Clasificación y depósito a pie de obra de los residuos de construcción y/o demolición, separándolos en las siguientes fracciones: hormigón, cerámicos, metales, maderas, vidrios, plásticos, papeles o cartones y residuos peligrosos; dentro de la obra en la que se produzcan, con medios manuales, y carga sobre camión.
+\NA\Gestión de residuos: Regulación de la producción y gestión de los residuos de construcción y demolición.
+Clasificación: Decisión 2014/955/UE. Lista europea de residuos.
+\CMP\Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que están perfectamente señalizadas sobre el terreno las zonas de trabajo y vías de circulación, para la organización del tráfico.
+\CPA\
+\CPC\
+\PEF\
+\PEC\Quedarán clasificados en espacios diferentes los residuos inertes no peligrosos, y en bidones los residuos peligrosos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente clasificado según especificaciones de Proyecto.
+\CVE\
+\|
+~L|C1702
+|MS\
+\CT\Transporte con camión de residuos inertes de yeso, producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+\NA\Gestión de residuos: Regulación de la producción y gestión de los residuos de construcción y demolición.
+\CMP\Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que están perfectamente señalizadas sobre el terreno las zonas de trabajo y vías de circulación, para la organización del tráfico.
+\CPA\
+\CPC\
+\PEF\
+\PEC\Las vías de circulación utilizadas durante el transporte quedarán completamente limpias de cualquier tipo de restos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.
+\CVE\El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+\|
+~L|C1703
+|MS\
+\CT\Transporte con camión de residuos inertes de ladrillos, tejas y materiales cerámicos, producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+\NA\Gestión de residuos: Regulación de la producción y gestión de los residuos de construcción y demolición.
+\CMP\Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que están perfectamente señalizadas sobre el terreno las zonas de trabajo y vías de circulación, para la organización del tráfico.
+\CPA\
+\CPC\
+\PEF\
+\PEC\Las vías de circulación utilizadas durante el transporte quedarán completamente limpias de cualquier tipo de restos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.
+\CVE\El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+\|
+~L|C1704
+|MS\
+\CT\Transporte con camión de residuos inertes de papel y cartón, producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+\NA\Gestión de residuos: Regulación de la producción y gestión de los residuos de construcción y demolición.
+\CMP\Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que están perfectamente señalizadas sobre el terreno las zonas de trabajo y vías de circulación, para la organización del tráfico.
+\CPA\
+\CPC\
+\PEF\
+\PEC\Las vías de circulación utilizadas durante el transporte quedarán completamente limpias de cualquier tipo de restos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.
+\CVE\El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+\|
+~L|C1705
+|MS\
+\CT\Transporte con camión de residuos inertes de madera producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+\NA\Gestión de residuos: Regulación de la producción y gestión de los residuos de construcción y demolición.
+\CMP\Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que están perfectamente señalizadas sobre el terreno las zonas de trabajo y vías de circulación, para la organización del tráfico.
+\CPA\
+\CPC\
+\PEF\
+\PEC\Las vías de circulación utilizadas durante el transporte quedarán completamente limpias de cualquier tipo de restos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.
+\CVE\El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+\|
+~L|C1706
+|MS\
+\CT\Transporte con camión de residuos inertes vítreos producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+\NA\Gestión de residuos: Regulación de la producción y gestión de los residuos de construcción y demolición.
+\CMP\Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que están perfectamente señalizadas sobre el terreno las zonas de trabajo y vías de circulación, para la organización del tráfico.
+\CPA\
+\CPC\
+\PEF\
+\PEC\Las vías de circulación utilizadas durante el transporte quedarán completamente limpias de cualquier tipo de restos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.
+\CVE\El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+\|
+~L|C1707
+|MS\
+\CT\Transporte con camión de residuos inertes plásticos producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 30 km de distancia.
+\NA\Gestión de residuos: Regulación de la producción y gestión de los residuos de construcción y demolición.
+\CMP\Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que están perfectamente señalizadas sobre el terreno las zonas de trabajo y vías de circulación, para la organización del tráfico.
+\CPA\
+\CPC\
+\PEF\
+\PEC\Las vías de circulación utilizadas durante el transporte quedarán completamente limpias de cualquier tipo de restos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.
+\CVE\El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+\|

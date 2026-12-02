@@ -1,0 +1,638 @@
+{
+ "expediente": "3315/2026",
+ "organismo": "Alcaldía del Ayuntamiento de Santa Úrsula",
+ "titulo": "Obra de reurbanización de un tramo de Carretera Provincial entre los números 94-96A, así como la dirección facultativa de la obra y el servicio de coordinación de las condiciones de seguridad y salud.",
+ "fecha": "2026-11-24",
+ "importe_anuncio": "251874.21 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rH7fUm1vbDB1bR4K4g5JduQgmVmH%2Bs4xA19Tbwo9z6Iww3TKrM1a5PkpSVNfFvltGJrwqP1WNg%2BqQJ51G1ai02cWAJH8vEd76xPje2j1xyWCx2e6p7hqtlp2aFupgHMr",
+ "provincia": "Santa Cruz de Tenerife",
+ "comunidad": "Canarias",
+ "archivo_origen": "3315_2026_REURBANIZACION_TRAMO_CTRA_PROVINCIAL_ENTRE_LOS_N94_Y_96A_BC3.bc3",
+ "total_bc3": 202471.23,
+ "suma_partidas": 202471.23,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "C01",
+   "resumen": "DEMOLICIONES",
+   "importe": 10429.2
+  },
+  {
+   "codigo": "C02",
+   "resumen": "INSTALACIONES",
+   "importe": 32779.89
+  },
+  {
+   "codigo": "C03",
+   "resumen": "PAVIMENTACIÓN",
+   "importe": 93185.49
+  },
+  {
+   "codigo": "C04",
+   "resumen": "JARDINERÍA",
+   "importe": 23593.26
+  },
+  {
+   "codigo": "C05",
+   "resumen": "MOBILIARIO URBANO",
+   "importe": 21595.47
+  },
+  {
+   "codigo": "C06",
+   "resumen": "VARIOS",
+   "importe": 14095.39
+  },
+  {
+   "codigo": "C07",
+   "resumen": "GESTIÓN DE RESIDUOS",
+   "importe": 2826.15
+  },
+  {
+   "codigo": "C08",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 3966.38
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D67",
+   "unidad": "m³",
+   "resumen": "Demolición de jardineras y coronación de muro",
+   "cantidad": 12.96,
+   "precio": 43.0,
+   "importe": 557.28,
+   "descripcion": "Demolición de jardineras de hormigón, bajando 30 cm en la coronación del muro de contención para posterior ejecución de zuncho ( no incluido en este unitario)"
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01E0010",
+   "unidad": "m²",
+   "resumen": "Demolición solado de baldosas cerám. terrazos ..",
+   "cantidad": 178.5,
+   "precio": 12.94,
+   "importe": 2309.79,
+   "descripcion": "Demolición de solado de baldosa hidráulica, terrazo o cerámica y rodapié, por medios manuales, incluso retirada de atezado, limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01E0110",
+   "unidad": "m",
+   "resumen": "Demolición bordillos de hormig. medios manuales.",
+   "cantidad": 90.0,
+   "precio": 8.63,
+   "importe": 776.7,
+   "descripcion": "Demolición de bordillos de hormigón por medios manuales, incluso acopio de escombros junto al lugar de carga."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01E0100",
+   "unidad": "m²",
+   "resumen": "Demolición pavim. horm. masa 10 cm espesor compresor.",
+   "cantidad": 178.5,
+   "precio": 13.13,
+   "importe": 2343.71,
+   "descripcion": "Demolición de pavimento de hormigón en masa de hasta 10 cms. de espesor con martillo compresor, incluso acopio de escombros junto al lugar de carga."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D69",
+   "unidad": "m",
+   "resumen": "Corte de pavimento asfáltico",
+   "cantidad": 88.5,
+   "precio": 2.5,
+   "importe": 221.25,
+   "descripcion": "Corte de pavimento asfáltico con sierra circular."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01E0050",
+   "unidad": "m²",
+   "resumen": "Demolición mecánica firmes asfálticos.",
+   "cantidad": 442.5,
+   "precio": 4.69,
+   "importe": 2075.33,
+   "descripcion": "Demolición mecánica de firmes asfálticos y carga de escombros sobre camión."
+  },
+  {
+   "capitulo": "DEMOLICIONES",
+   "codigo": "D01I0050",
+   "unidad": "m³",
+   "resumen": "Transporte de escombros en contenedor.",
+   "cantidad": 103.68,
+   "precio": 20.69,
+   "importe": 2145.14,
+   "descripcion": "Transporte de escombros en contenedor, con entrega, cambio o retirada del mismo, a gestor de residuos autorizado. Distancia máx. 20 km."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D02C0030",
+   "unidad": "m³",
+   "resumen": "Excav. manual en zanjas terreno compacto.",
+   "cantidad": 127.52,
+   "precio": 45.16,
+   "importe": 5758.8,
+   "descripcion": "Excavación manual en zanjas en terreno compacto, hasta una profundidad de 1,50 m, con extracción de tierras al borde. La medición se hará sobre perfil."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D01I0050",
+   "unidad": "m³",
+   "resumen": "Transporte de escombros en contenedor.",
+   "cantidad": 65.46,
+   "precio": 20.69,
+   "importe": 1354.37,
+   "descripcion": "Transporte de escombros en contenedor, con entrega, cambio o retirada del mismo, a gestor de residuos autorizado. Distancia máx. 20 km."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29BAB0270",
+   "unidad": "m",
+   "resumen": "Tub. abast. PE-100 AD, DN-63 mm, 25 atm., b. azul, Tuplen",
+   "cantidad": 87.0,
+   "precio": 12.37,
+   "importe": 1076.19,
+   "descripcion": "Tubería de polietileno de alta densidad PE-100, UNE-EN 12201, banda azul, PN-25, Tuplen o equivalente, de D=63 mm, en red de abastecimiento, colocada en fondo de zanja, incluso p.p. de pequeño material, piezas especiales, incluso solera de arena de 15 cm de espesor, nivelación del tubo, sin incluir excavación ni relleno de la zanja. Instalada y probada."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29BCA0020",
+   "unidad": "ud",
+   "resumen": "Arqueta acometida abast. y válv. paso 1\", c/tapa y cerco fund. dúctil EJ-Norinco 195x195 mm",
+   "cantidad": 6.0,
+   "precio": 65.31,
+   "importe": 391.86,
+   "descripcion": "Arqueta de acometida y válvula de paso \"macho\" esférica de 1\", en aceras, constituída por paredes y solera de hormigón de fck=15 N/mm² y registro peatonal B-125 s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, de 250X250 mm, incluso p.p. de excavación, relleno, encofrado, carga y transporte de tierras sobrantes a vertedero."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29BD0010",
+   "unidad": "ud",
+   "resumen": "Acometida a red terciaria abast. con tub. PE AD, DN-20 mm, 16 atm.",
+   "cantidad": 5.0,
+   "precio": 76.09,
+   "importe": 380.45,
+   "descripcion": "Acometida a la red terciaria municipal de agua potable (sin incluir arqueta y válvula) con tubería de polietileno de alta densidad de 20 mm (3/4\") de diámetro y 16 atm. de presión, con collarín de toma y piezas especiales de latón, totalmente terminada y probada, según C.T.E. DB HS-4."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29BBA0010",
+   "unidad": "ud",
+   "resumen": "Válvula registro compuerta D 1 1/4\", de latón, en arqueta acometida abast.",
+   "cantidad": 5.0,
+   "precio": 34.71,
+   "importe": 173.55,
+   "descripcion": "Válvula de registro de compuerta de D 1 1/4\", de latón, alojada en arqueta de acometida y de la red terciaria de abastecimiento, en aceras, roscada o soldada a tubo, i/p.p. pequeño material. Instalada."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D27CC0010",
+   "unidad": "ud",
+   "resumen": "Hidrante enterrado contr incend DN 80 (3\") y registro C250, SAINT-GOBAIN",
+   "cantidad": 1.0,
+   "precio": 848.92,
+   "importe": 848.92,
+   "descripcion": "Hidrante contra incendios, de arqueta, de DN 80 mm (3\") y registro Clase C250 formado por cofre, de fundición dúctil, SAINT-GOBAIN o equivalente, instalado en aceras o plazas, con racor para conexión a manguera, juntas y tornillos, incluso conexión a tubería. Instalada y probada. Según C.T.E. DB SI."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D02D0050",
+   "unidad": "m³",
+   "resumen": "Relleno de zanjas con picón.",
+   "cantidad": 63.76,
+   "precio": 32.05,
+   "importe": 2043.51,
+   "descripcion": "Relleno de zanjas con picón, compactado por capas de 30 cm, al proctor modificado del 95 %, incluso riego."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29JBB0020",
+   "unidad": "ud",
+   "resumen": "Báculo de chapa acero galv., de h=6 m y 1 m de brazo",
+   "cantidad": 4.0,
+   "precio": 538.22,
+   "importe": 2152.88,
+   "descripcion": "Báculo troncocónico de 6 m de altura, de sección circular, con brazo de 1 m, fabricado en un solo tramo, en acero al carbono, acabado galvanizado, s/UNE-EN 40-5, incluso caja de conexión, conductor interior para 0,6/1 kV y pernos de anclaje, montado y conexionado."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29JBA0030",
+   "unidad": "ud",
+   "resumen": "Base hormigón p/cimentación de báculo o columna de 5<=h<8 m",
+   "cantidad": 4.0,
+   "precio": 237.79,
+   "importe": 951.16,
+   "descripcion": "Base para cimentación de báculo o columna de 5 a 8 m de altura, de 0,70x0,70x1,00 m, realizada con hormigón en masa de fck=17,5 N/mm², incluso encofrado, excavación precisa, recibido de pernos de anclaje y tubo doble pared DN 63 mm colocado."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29EAA0220",
+   "unidad": "m",
+   "resumen": "Tubería drenaje PVC color teja, D 200 mm, e= 8,80 mm, MOLECOR",
+   "cantidad": 83.0,
+   "precio": 40.32,
+   "importe": 3346.56,
+   "descripcion": "Tubería de drenaje de PVC corrugada de doble pared ranurada, S-MOLECOR o equivalente, diámetro nominal 200 mm, espesor de 8,80 mm, unión con junta elástica, una sección de drenaje de 60 cm²/m, enterrada en zanja, incluso p.p. de pequeño material, colocada en zanja sobre lecho de arena de 10 cm de espesor, relleno lateral y superior hasta 1 m por encima de la generatriz, excavación y transporte a vertedero de tierras sobrantes. Totalmente instalada y probada."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29EAA0200",
+   "unidad": "m",
+   "resumen": "Tubería drenaje PVC color teja, D 110 mm, e= 4,25 mm, MOLECOR",
+   "cantidad": 25.0,
+   "precio": 22.68,
+   "importe": 567.0,
+   "descripcion": "Tubería de drenaje de PVC corrugada de doble pared ranurada, S-MOLECOR o equivalente, diámetro nominal 110 mm, espesor de 4,5 mm, unión con junta elástica, una sección de drenaje de 60 cm²/m, enterrada en zanja, incluso p.p. de pequeño material, colocada en zanja sobre lecho de arena de 10 cm de espesor, relleno lateral y superior hasta 1 m por encima de la generatriz, excavación y transporte a vertedero de tierras sobrantes. Totalmente instalada y probada."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D18NBC0350",
+   "unidad": "ud",
+   "resumen": "Luminaria vial 12-24 LEDs a 700 mA, 10-51 W, 3000/4000 k, ISARO XS - Thron Lighting",
+   "cantidad": 4.0,
+   "precio": 266.11,
+   "importe": 1064.44,
+   "descripcion": "Luminaria para alumbrado vial, programable Driver LED, conduciendo 12-24 LEDs a 700mA, ISARO XS de Thron Lighting o equivalente, con cuerpo en fundición de aluminio, color gris y cierre con vidrio extra blanco, clase I, IP66, IK08, potencia: 10-51 W, flujo luminoso: 7431 lm, Temperatura de color correlativa: 3000/4000 k, totalmente equipada incluso lámpara, instalación y conexionado, s/REBT-02."
+  },
+  {
+   "capitulo": "INSTALACIONES",
+   "codigo": "D29ED0120",
+   "unidad": "ud",
+   "resumen": "Sumidero hor ref. FV y rejilla fund. Hauraton Sumidero Faserfix Super KS 150",
+   "cantidad": 45.0,
+   "precio": 281.56,
+   "importe": 12670.2,
+   "descripcion": "Sumidero prefabricado de hormigón reforzado con fibra de vidrio, p/canal tipo Hauraton Faserfix Super KS 150 o equivalente, con sistema de fijación Side-Lock sin clavijas ni tornilos, con cestillo colector de PE-HD, largo 500 mm, ancho 210 mm y alto 600 mm, peso 69 kg, incluso rejilla enclavada de fundición dúctil C-250, con sistema de fijación Side-Lock sin clavijas ni tornilos. Colocado y probado, incluso excavación precisa y refuerzo lateral con hormigón, según C.T.E. DB HS-5."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D18",
+   "unidad": "m²",
+   "resumen": "Solera arm. c/malla 15x30x0,5, 20 cm horm. HM-20/B/20/X0",
+   "cantidad": 382.0,
+   "precio": 39.84,
+   "importe": 15218.88,
+   "descripcion": "Solera armada, sobre terreno previamente compactado, con hormigón en masa HM-20/B/20/X0, de 20 cm de espesor, armada con malla electrosoldada # 15x30 cm D 5mm, incluso vertido del hormigón con bomba, extendido, curado y formación de juntas de dilatación. S/NTE-RSS."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D19",
+   "unidad": "m²",
+   "resumen": "Solera arm. c/malla 15x30x0,5, con doble mallazo, 20 cm horm. HM-20/B/20/X0",
+   "cantidad": 380.7,
+   "precio": 43.0,
+   "importe": 16370.1,
+   "descripcion": "Solera armada, sobre terreno previamente compactado, con hormigón en masa HM-20/B/20/X0, de 20 cm de espesor, armada con malla electrosoldada # 15x30 cm D 5mm ,con doble mallazo, incluso vertido del hormigón con bomba, extendido, curado y formación de juntas de dilatación. S/NTE-RSS."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D29GFA0040",
+   "unidad": "m",
+   "resumen": "Bordillo acera hormigón 100x30x17-15 cm",
+   "cantidad": 105.6,
+   "precio": 39.55,
+   "importe": 4176.48,
+   "descripcion": "Bordillo para acera de hormigón, de 100x30x17-15 cm, colocado con mortero de cemento 1:5, incluso base y recalce de hormigón y rejuntado."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D15",
+   "unidad": "m²",
+   "resumen": "Pavim 20x20x8 Breinco Llosa Vulcano Metal o similar",
+   "cantidad": 378.2,
+   "precio": 59.42,
+   "importe": 22472.64,
+   "descripcion": "Pavimento de hormigón prensado de 20x20x8 cm, modelo BREINCO LLOSA VULACANO Metal o similar, recibido con adhesivo cementoso, a tresbolillo o rompe juntas, incluso relleno de juntas con arena fina, compactación del pavimento y remates. Totalmente terminado. Incluido la rígola contra bordillo de jardinera."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D16",
+   "unidad": "m²",
+   "resumen": "Pavim 40x40x4 Breinco Llosa Vulcano Metal o similar",
+   "cantidad": 160.0,
+   "precio": 49.42,
+   "importe": 7907.2,
+   "descripcion": "Pavimento de hormigón BREINCO LLOSA VULCANO METAL de 40x40x4 cm, o equivalente, recibido con adhesivo cementoso, con marcado CE según UNE-EN 12004, sobre soporte preparado (no incluído), incluso rejuntado con mortero preparado flexible y limpieza."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D17",
+   "unidad": "m²",
+   "resumen": "Pavimento 20x20x4 Breinco Llosa Vulcano Metal o similar",
+   "cantidad": 222.0,
+   "precio": 47.81,
+   "importe": 10613.82,
+   "descripcion": "Pavimento de hormigón BREINCO LLOSA VULCANO METAL de 20x20x4 cm, o equivalente, recibido con adhesivo cementoso, con marcado CE según UNE-EN 12004, sobre soporte preparado (no incluído), incluso rejuntado con mortero preparado flexible y limpieza."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D14",
+   "unidad": "m²",
+   "resumen": "Bordillo 15x100x25 cm mod. BREINCO Metal o similar",
+   "cantidad": 206.5,
+   "precio": 42.0,
+   "importe": 8673.0,
+   "descripcion": "Bordillo de hormigón prefabricado de15x100x25 cm, modelo BREINCO Metal o similar,colocado con cemento 1:5, incluso base y recalce de hormigón y rejuntado."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D13",
+   "unidad": "m²",
+   "resumen": "Pavimento señalizador abotonado BREINCO White o similar",
+   "cantidad": 10.8,
+   "precio": 42.0,
+   "importe": 453.6,
+   "descripcion": "Pavimento de acera señalizador abotonado BREINCO White, recibido con adhesivo de cemento, incluso relleno de juntas con arena fina, compactación del pavimento y remates. Totalmente terminado."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D12",
+   "unidad": "m²",
+   "resumen": "Pavimento señalizador direccional BREINCO White o similar",
+   "cantidad": 21.92,
+   "precio": 42.0,
+   "importe": 920.64,
+   "descripcion": "Pavimento de acera señalizador direccional BREINCO White, recibido con adhesivo de cemento, incluso relleno de juntas con arena fina, compactación del pavimento y remates. Totalmente terminado."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D07H0030",
+   "unidad": "m",
+   "resumen": "Formación peldaño con horm. masa fck 10N/mm²",
+   "cantidad": 126.0,
+   "precio": 13.91,
+   "importe": 1752.66,
+   "descripcion": "Formación de peldaño de escalera con hormigón en masa de fck=10 N/mm², incluso encofrado y desencofrado preciso."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D07L0030",
+   "unidad": "m²",
+   "resumen": "Enfosc maestread fratasado vert exter.acabd mort 1:5",
+   "cantidad": 41.3,
+   "precio": 31.38,
+   "importe": 1295.99,
+   "descripcion": "Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D03D0010",
+   "unidad": "m³",
+   "resumen": "Horm.armado vigas riostras HA-25/B/20/X0, B500SD",
+   "cantidad": 1.88,
+   "precio": 642.58,
+   "importe": 1208.05,
+   "descripcion": "Hormigón armado en vigas riostras de cimentación, HA-25/B/20/X0, armado con 150 kg/m³ acero B 500 SD, incluso elaboración, encofrado con una cuantía de 6 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C."
+  },
+  {
+   "capitulo": "PAVIMENTACIÓN",
+   "codigo": "D03EB0010",
+   "unidad": "m³",
+   "resumen": "Horm.armado muros HA-25/B/20/X0, B500SD, encof. 2 caras.",
+   "cantidad": 4.7,
+   "precio": 451.58,
+   "importe": 2122.43,
+   "descripcion": "Hormigón armado en muros de contención, HA-25/B/20/X0, armado con 50 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con paneles fenólicos, a dos caras (cuantía = 3,5 m²/m³ a doble cara), desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D02C0030",
+   "unidad": "m³",
+   "resumen": "Excav. manual en zanjas terreno compacto.",
+   "cantidad": 147.21,
+   "precio": 45.16,
+   "importe": 6648.0,
+   "descripcion": "Excavación manual en zanjas en terreno compacto, hasta una profundidad de 1,50 m, con extracción de tierras al borde. La medición se hará sobre perfil."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29HA0010",
+   "unidad": "m³",
+   "resumen": "Vertido y extendido manual de tierra vegetal",
+   "cantidad": 98.14,
+   "precio": 30.76,
+   "importe": 3018.79,
+   "descripcion": "Tierra vegetal incluso suministro a pie de obra, vertido, extendido y perfilado a mano."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29HA0030",
+   "unidad": "m³",
+   "resumen": "Vertido y extendido manual de tierra vegetal estercolada",
+   "cantidad": 49.07,
+   "precio": 43.88,
+   "importe": 2153.19,
+   "descripcion": "Tierra vegetal estercolada, exenta de terrones y piedras, con un 20% picón, 6 l yeso agrícola y 4% abono de fondo por m³, incluso suministro a pie de obra, vertido, extendido y perfilado a mano."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29HBB0030",
+   "unidad": "ud",
+   "resumen": "Plantación de Flamboyant h=2-2,5 m, contenedor 17 l",
+   "cantidad": 8.0,
+   "precio": 131.02,
+   "importe": 1048.16,
+   "descripcion": "Delonix regia (Flamboyant), de h=2-2,5 m, con un calibre mínimo (perímetro) de 10/12 cm, en contenedor de 17 l, incluso suministro, excavación manual de hoyo de 0,60x0,60x0,60 m, entutorado, aporte de tierra vegetal y plantación."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29HBB0060",
+   "unidad": "ud",
+   "resumen": "Plantación de Cassia spectabilis h=2-2,5 m, contenedor 17 l",
+   "cantidad": 6.0,
+   "precio": 184.75,
+   "importe": 1108.5,
+   "descripcion": "Cassia spectabilis, de h=2-2,5 m, con un calibre mínimo (perímetro) de 10/12 cm, en contenedor de 17 l, incluso suministro, excavación manual de hoyo de 0,60x0,60x0,60 m, entutorado, aporte de tierra vegetal y plantación."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29HBB0050",
+   "unidad": "ud",
+   "resumen": "Plantación de Brassaia a. h=3 m contenedor 120 l",
+   "cantidad": 6.0,
+   "precio": 290.77,
+   "importe": 1744.62,
+   "descripcion": "Schefflera actinophylla (Brassaia a.), de h=3 m, con un mínimo de 3 plantas de esa altura, en contenedor de 120 l, incluso suministro, excavación manual de hoyo de 1,5x1,5x1 m, aporte de tierra vegetal y plantación."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29HBF0030",
+   "unidad": "m²",
+   "resumen": "Plantación de Tapizante tipo Carpobrotus edulis, 8 esq/m²",
+   "cantidad": 179.28,
+   "precio": 12.27,
+   "importe": 2199.77,
+   "descripcion": "Tapizante tipo Carpobrotus edulis, en alveolos, con una densidad de 8 esq/m², incluso suministro, excavación manual de hoyo de 0,40x0,40x0,40 m, aporte de tierra vegetal y plantación."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29HBG0010",
+   "unidad": "ud",
+   "resumen": "Plantación de gitanilla, geranio h=20 cm conten 1 l",
+   "cantidad": 35.0,
+   "precio": 16.07,
+   "importe": 562.45,
+   "descripcion": "Pelargonium peltatum (gitanilla, geranio) de h=20 cm, en contenedor de 1 l, incluso suministro, excavación manual de hoyo de 0,30x0,30x0,30 m, aporte de tierra vegetal y plantación."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29CAA0030",
+   "unidad": "m",
+   "resumen": "Tub. riego PE-40, BD, DN-40 mm, 10 atm., Tuplen, i/excav. y relleno",
+   "cantidad": 160.0,
+   "precio": 16.04,
+   "importe": 2566.4,
+   "descripcion": "Tubería de polietileno de baja densidad PE-40, PN-10, Tuplen o equivalente, de D=40 mm, en red de riego, colocada en fondo de zanja, incluso p.p. de juntas, piezas especiales, nivelación del tubo, excavación con extracción de tierras al borde, posterior relleno con arena volcánica y compactación de la zanja, carga y transporte de tierras a vertedero. Instalada y probada."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29CAB0020",
+   "unidad": "m",
+   "resumen": "Tubería PE BD, DN-20 mm, p/microirrigación, i/goteros c/50 cm",
+   "cantidad": 119.0,
+   "precio": 3.58,
+   "importe": 426.02,
+   "descripcion": "Tubería de polietileno de baja densidad de D=20 mm, Tuplen o equivalente, para microirrigación (riego por goteo), incluso acople de goteros de 4 l/h cada 50 cm, p.p. de accesorios, colocada."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D29CB0010",
+   "unidad": "ud",
+   "resumen": "Boca de riego enterrada, fund. dúctil, DN 40 mm, 10/16 atm, mod. BV-05-63, BELGICAST",
+   "cantidad": 1.0,
+   "precio": 217.36,
+   "importe": 217.36,
+   "descripcion": "Boca de riego enterrada, DN 40 mm, PN 10/16 atm, modelo BV-05-63 de BELGICAST o equivalente, formada por arqueta, cuerpo y tapa de fundición dúctil, resistente al paso de vehículos pesados según EN 124 Clase B125, con entrada brida DN 40 mm y con rosca interior de 1 1/2\" BSP. Salida racor BARCELONA aluminio de 40 mm para conexión a manguera, juntas y tornillos, incluso conexión a red de riego. Instalada y probada, s/ordenanzas municipales."
+  },
+  {
+   "capitulo": "JARDINERÍA",
+   "codigo": "D97",
+   "unidad": "ud",
+   "resumen": "Programador electrónico para riego automático y válvulas",
+   "cantidad": 2.0,
+   "precio": 950.0,
+   "importe": 1900.0,
+   "descripcion": "Programador electrónico para riego automático )V TBOS-II (bluetooth) o similar, para dos vías, instalado en arqueta con electroválvula para riego de 3/4\", con posibilidad de apertura manual y regulador de caudal y presión, filtro caza-piedras 3/4\". Realización de conexiones hidraúlicas de la electroválvula a la tubería de abastecimiento y distribución, con todos los accesorios y pequeño material necesarios."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "D81",
+   "unidad": "ud",
+   "resumen": "Silla NEOBARCINO 700 o similar con respaldo y apoyabrazos",
+   "cantidad": 2.0,
+   "precio": 336.47,
+   "importe": 672.94,
+   "descripcion": "banco unitario o silla NEOBARCINO 700 natural o similar. compuesta por 6 tablones de 110x35 mm de madera tropical tratados con protector lignus. Acabada en imprimación epoxi y pintura poliéster en polvo gris martelé. Instalado"
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "D82",
+   "unidad": "ud",
+   "resumen": "Banco unitario sin respaldo KUBE MAD 500 gris o similar (silla)+banqueta",
+   "cantidad": 3.0,
+   "precio": 646.92,
+   "importe": 1940.76,
+   "descripcion": "Banco unitario sin respaldo o silla KUBE MAD 500 gris +banqueta o similar. Fabricado en hormigón prefabricado color granítico de aspecto liso. Estructura de acero inoxidable con cuatro tablones de madera tropical de 500x110x35 mm, acabados pinturas lignus color caoba. Instalado"
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "D83",
+   "unidad": "ud",
+   "resumen": "Banco NEOBARCINO 1800 o similar",
+   "cantidad": 1.0,
+   "precio": 315.94,
+   "importe": 315.94,
+   "descripcion": "Banco NEOBARCINO 1800 o similar, de 1800mm de largo con asiento según normativa de accesibilidad de 450 mm de alto y con apoyabrazos. Fabricado con pies de fundición dúctil tratados con protector del hierro FERRUS en acabado gris martelé. Seis tablones de madera tropical tratados con recubrimiento de triple capa LIGNUS ( protector fungicida, insecticida e hidrófugo) en acabado natural. Tornillería de acero inoxidable. Anclaje mediante pernos de expansión M10. Instalado."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "D84",
+   "unidad": "ud",
+   "resumen": "Papelera ETERNA polietileno negra o similar",
+   "cantidad": 3.0,
+   "precio": 464.03,
+   "importe": 1392.09,
+   "descripcion": "Papelera ETERNA polietileno negra o similar. Papelera con cubeta interior de 80 litros, diseñada para extracción frontal mediante puerta abatible. Fabricada en polietileno de alta densidad, resistente a los rayos UV, agentes químicos y a los impactos. Cenicero con apagacigarrillos en acero inoxidable. Cerrajería en acero inoxidable. Diseño con sombrero para impedir la entrada de bolsas de basura. Texturizado de inspiración gaudiana, para dificultar la aparición de pintadas o adhesivos. Preparadad para anclaje mediante cuatro pernos de expansión. MS según superficie y proyecto. Instalada."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "D85",
+   "unidad": "m²",
+   "resumen": "Alcorque de acero galvanizado TAULAT de 995 x 995mm",
+   "cantidad": 4.0,
+   "precio": 395.47,
+   "importe": 1581.88,
+   "descripcion": "Alcorque de acero galvanizado de 995 x 995 mm, con 3 aberturas circulares, compuesto por dos piezas , modelo TAULAT o similar. instalada a ras del pavimento definitivo. Incluso marco de alcorque TAULAT o similar de 1000 x 1000 mm."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "D11PE0100",
+   "unidad": "m²",
+   "resumen": "Pavimento contínuo, e-40 mm,(30 mm SBR+ 10 mm ENCAPSULADO), ECO RUBBER",
+   "cantidad": 56.0,
+   "precio": 96.8,
+   "importe": 5420.8,
+   "descripcion": "Pavimento contínuo de absorción de impactos de caída crítica, para una altura máxima de caida 1,00 m, en área de juegos infantiles, ECO RUBBER o equivalente, de 40 mm de espesor total, formado por: capa inferior con mezcla de gránulos de caucho SBR en color negro de 30 mm de espesor con resina en base poliuretanos alifáticos VALPUR 100 en proporción (resina-caucho) 15% y una capa superior con mezcla de caucho ENCAPSULADO en color de 10 mm de espesor con resina en base poliuretanos alifáticos VALPUR 133 en proporción (resina-caucho) 20%. Aplicado según fabricante."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "D39",
+   "unidad": "ud",
+   "resumen": "Juego infantil escalable hexagonal",
+   "cantidad": 1.0,
+   "precio": 8237.73,
+   "importe": 8237.73,
+   "descripcion": "Juego trepa formado por postes de madera de pino tratada en autoclave Nivel IV, con componentes plásticos de4 polietileno de alta densidad con protección UV, trepa de cuerda con alma de acero, tubos de acero inoxidable, componentes metálicos galvanizados y tornillería protegida con tapones de polipropileno. Altura libre de caída 2 metros. Edad recomendada de uso de 3 a 14 años. área de seguridad de 32,15 m². Instalado"
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "D38",
+   "unidad": "ud",
+   "resumen": "Biosaludable bicicleta adulto BIC-02",
+   "cantidad": 1.0,
+   "precio": 2033.33,
+   "importe": 2033.33,
+   "descripcion": "Bicicleta biosaludable de 170x74x104 cm, en un área de seguridad de 470x374 cm. Tubos de acero con recubrimiento en polvo anticorrosión y un segundo recubrimiento en polvo basado en resina poliéster. Paneles fabricados en polietileno de alta densidad con componentes anti-UV, anti estático y anti envejecimiento. Tornillería en acero inox AISI-304. Instalado."
+  },
+  {
+   "capitulo": "VARIOS",
+   "codigo": "D29IB0010",
+   "unidad": "ud",
+   "resumen": "Señal vert. tráfico chapa acero, e=1,8 mm, D=60 cm, no reflexiva",
+   "cantidad": 4.0,
+   "precio": 57.01,
+   "importe": 228.04,
+   "descripcion": "Señal vertical de tráfico de chapa de acero de 1,8 mm de espesor, de 60 cm de diámetro, según norma de M.O.P.U., no reflexiva, incluso herrajes para fijación."
+  },
+  {
+   "capitulo": "VARIOS",
+   "codigo": "D25IA0010",
+   "unidad": "m",
+   "resumen": "Barandilla escalera h=1m, pasamanos y barrotes vert. de tubo galvanizado",
+   "cantidad": 47.0,
+   "precio": 295.05,
+   "importe": 13867.35,
+   "descripcion": "Barandilla escalera de 1 m de altura, formada por pasamanos en tubo galvanizado D 1 1/2\", larguero de tubo D 3/4\" y barrotes verticales de tubo D 1/2\", incluso pequeño material, anclajes, mano de imprimación antioxidante, recibido y colocación."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "D99",
+   "unidad": "ud",
+   "resumen": "Partida alzada de gestion de residuos",
+   "cantidad": 1.0,
+   "precio": 2826.15,
+   "importe": 2826.15,
+   "descripcion": "Partida alzada de gestión de residuos. Clasificación en obra, transporte separado por tipo, con cada vertido en los lugares autorizados, incluso el pago del canon o tasa según tipo de residuo."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "D98",
+   "unidad": "ud",
+   "resumen": "Seguridad y Salud",
+   "cantidad": 1.0,
+   "precio": 3966.38,
+   "importe": 3966.38,
+   "descripcion": "Partida reservada como presupuesto de seguridad y salud, cuyo importe corresponde aproximadamente con el 2% sobre el PEM."
+  }
+ ]
+}

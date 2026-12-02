@@ -1,0 +1,640 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.7||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|3|
+~C|%0200|%|Medios auxiliares|2|200525|0|
+~C|%030|%|Medios auxiliares|3|200317|0|
+~C|%PMA|%|Pequeño material albañilería|1|161124|3|
+~C|%PML|%|Pequeño material de limpieza|2|171124|0|
+~C|%PMR|%|Pequeño material de restauración|1|161124|0|
+~C|A01|l|Biotin T al 3% en agua desionizada|5.53|161124|3|
+~D|A01|O01\1\0.08\MT0013\1\0.03\MT0015\1\1\%PMR\1\0.01\|
+~C|AN001|u|Alquiler mensual torre de andamio 135x250x420|945|251124|3|
+~C|C.1#||TRABAJOS PREVIOS Y DEMOLICIONES|10805|161124|0|
+~D|C.1#|C.1.1\1\148.5\C.1.2\1\1\C.1.3\1\301.67\C.1.4\1\44\|
+~C|C.1.1|m2|Protección mobiliario en sala y elementos no desmontables|28.43|161124|0|
+~D|C.1.1|O01\1\0.5\O05\1\0.5\MT0001\1\1\MT0002\1\0.7\MT0003\1\1.5\MT0004\1\2\|
+~C|C.1.2|Ud|Retirada de mobiliario|1690.88|161124|0|
+~D|C.1.2|O01\1\32\O05\1\32\|
+~C|C.1.3|m²|Protección de solado|12.04|161124|0|
+~D|C.1.3|O05\1\0.25\MT0005\1\1\MT0006\1\2\MT0007\1\0.4\|
+~C|C.1.4|m²|Picado de enfoscados en paredes y techos|21.5|161124|0|
+~D|C.1.4|O04\1\1\%PMA\1\0.01\|
+~C|C.2#||MEDIOS AUXILIARES|34411.09|171124|0|
+~D|C.2#|C.2.1\1\7\C.2.2\1\2\C.2.3\1\1\C.2.4\1\6\C.2.5\1\2\C.2.6\1\2\C.2.7\1\2\|
+~C|C.2.1|u|ALQUILER MES TORRE ANDAMIO|4725|251124|0|
+~D|C.2.1|AN001\1\5\|
+~C|C.2.2|u|MESA DE TRABAJO|17.53|171124|0|
+~D|C.2.2|MTSS034\1\0.2\|
+~C|C.2.3|u|ILUMINACIÓN|86.5|171124|0|
+~D|C.2.3|MTSS035\1\0.5\MTSS036\1\25\O07\1\0.25\|
+~C|C.2.4|u|SILLA DE TRABAJO|16.36|171124|0|
+~D|C.2.4|MTSS037\1\0.2\|
+~C|C.2.5|u|CARRO DE LABORATORIO|20.82|171124|0|
+~D|C.2.5|MTSS038\1\0.2\|
+~C|C.2.6|u|ESTANTERÍA MODULAR|14.88|171124|0|
+~D|C.2.6|MTSS039\1\0.2\|
+~C|C.2.7|u|ESCALERA DE MANO|21.35|231124|0|
+~D|C.2.7|MTSS040\1\0.1\|
+~C|C.3#||REVESTIMIENTOS|85541.13|161124|0|
+~D|C.3#|C.3.1\1\38\C.3.2\1\17.6\C.3.3\1\38\C.3.4\1\44\C.3.5\1\44\C.3.6\1\8.5\C.3.7\1\742.02\C.3.8\1\180\C.3.9\1\785.66\|
+~C|C.3.1|m²|Desalación|436.9|161124|0|
+~D|C.3.1|O01\1\8\O04\1\5\MT0008\1\20\MT0015\1\2\%PMR\1\0.01\|
+~C|C.3.2|m²|Tratamiento biocida|129.82|161124|0|
+~D|C.3.2|O01\1\4\A01\1\0\MT0011\1\0.15\|
+~C|C.3.3|m²|Consolidación del muro|79.43|161124|0|
+~D|C.3.3|mo020\1\1.5\O04\1\0.5\O01\1\1\MT0012\1\0.4\%PMA\1\0.01\|
+~C|C.3.4|m²|Revestimiento cal hidráulica natural 3,5 NHL enfoscado|96.6|161124|0|
+~D|C.3.4|mo020\1\1.5\O04\1\1\MT0013\1\24\MT0015\1\0.33\%PMA\1\0.01\|
+~C|C.3.5|m²|Enlucido de revoco fino trasp, cal hidráulica natural|100.9|161124|0|
+~D|C.3.5|mo020\1\1.5\O01\1\1\O04\1\1\MT0016\1\14\MT0015\1\0.33\%PMA\1\0.01\|
+~C|C.3.6|m²|Realización de dibujo romboidal en bóveda|1151.46|161124|0|
+~D|C.3.6|O01\1\20\mo020\1\18\KB01\1\14\MT0017\1\3\MT0018\1\3\MT0019\1\3\MT0020\1\4\%PMA\1\0.01\|
+~C|C.3.7|m²|Limpieza de revestimientos|7.49|161124|0|
+~D|C.3.7|O04\1\0.25\MT0021\1\0.5\MT0023\1\0.5\%PMR\1\0.01\|
+~C|C.3.8|m|Sellado de grietas y fisuras|44.17|161124|0|
+~D|C.3.8|O01\1\0.5\O04\1\1\MT0024\1\0.3\MT0025\1\0.4\MT0026\1\0.2\%PMA\1\0.01\|
+~C|C.3.9|m2|Pintado de revestimientos|37.12|161124|0|
+~D|C.3.9|mo038\1\1\O05\1\0.5\MT0028\1\0.5\%PMA\1\0.01\|
+~C|C.4#||RESTAURACIÓN|118464.03|161124|0|
+~D|C.4#|C.4.1\1\1\C.4.2\1\1\C.4.3\1\1\|
+~C|C.4.1#||RESTAURACIÓN DE ELEMENTOS ORNAMENTALES DE ESCAYOLA|88467.77|161124|0|
+~D|C.4.1#|C.4.1.1\1\614.62\C.4.1.2\1\45.61\C.4.1.3\1\16.36\C.4.1.4\1\23.5\C.4.1.5\1\10.2\C.4.1.6\1\30.9\C.4.1.7\1\30.9\C.4.1.8\1\3\C.4.1.9\1\16.6\C.4.1.10\1\87.97\|
+~C|C.4.1.1|m|LIMPIEZA DE MOLDURAS DE ESCAYOLA POLICROMADA|18.68|161124|0|
+~D|C.4.1.1|O01\1\0.5\MT0021\1\0.2\MT0029\1\0.2\MT0023\1\0.8\|
+~C|C.4.1.10|m|PINTADO COMPLETO DE MOLDURA DE ESCAYOLA|41.81|161124|0|
+~D|C.4.1.10|mo038\1\0.5\O01\1\0.5\O05\1\0.5\MT0028\1\0.5\%PMA\1\0.01\|
+~C|C.4.1.2|m²|LIMPIEZA DE APLIQUES VEGETALES|393.84|161124|0|
+~D|C.4.1.2|O01\1\12\MT0021\1\1\MT0029\1\0.6\MT0023\1\3\|
+~C|C.4.1.3|m²|CONSOLIDACIÓN DE SOPORTE Y ESTRATO PICTÓRICO|481.5|161124|0|
+~D|C.4.1.3|O01\1\14\MT0031\1\0.5\KB02\1\8\MT0032\1\1\%PMR\1\0.01\|
+~C|C.4.1.4|m²|REINTEGRACIÓN VOLUMÉTRICA|770.57|161124|0|
+~D|C.4.1.4|O01\1\23\MT0033\1\2\MT0035\1\1.5\MT0031\1\1\%PMR\1\0.01\|
+~C|C.4.1.5|m²|REINTEGRACIÓN CROMÁTICA|537.91|161124|0|
+~D|C.4.1.5|O01\1\16\MT0036\1\0.7\%PMR\1\0.01\|
+~C|C.4.1.6|m²|PINTADO DE DORADOS|180.99|161124|0|
+~D|C.4.1.6|O01\1\4\MT0037\1\0.3\%PMR\1\0.01\|
+~C|C.4.1.7|m²|BARNIZADO FINAL DE DORADOS|127.65|161124|0|
+~D|C.4.1.7|O01\1\3\MT0038\1\0.3\%PMR\1\0.01\|
+~C|C.4.1.8|m|REALIZACIÓN DE RÉPLICA DE MOLDURA DE ESCAYOLA|1083.12|161124|0|
+~D|C.4.1.8|O01\1\24\O04\1\4\MT0039\1\6\MT0040\1\0.24\MT0035\1\4\MT0041\1\0.4\MT0033\1\0.1\MT0042\1\2\MT0031\1\0.4\%PMR\1\0.01\|
+~C|C.4.1.9|m2|PINTADO COMPLETO DE APLIQUES DE ESCAYOLA|512.67|161124|0|
+~D|C.4.1.9|O01\1\12\O05\1\6\MT0028\1\0.5\|
+~C|C.4.2#||RESTAURACIÓN DE ELEMENTOS ORNAMENTALES DE MADERA|24650.84|161124|0|
+~D|C.4.2#|C.4.2.1\1\143.11\C.4.2.2\1\7.15\C.4.2.3\1\0.66\C.4.2.4\1\110\C.4.2.5\1\110\C.4.2.6\1\1\C.4.2.7\1\33.11\|
+~C|C.4.2.1|m|LIMPIEZA MOLDURA DORADA Y ZÓCALO|34.68|161124|0|
+~D|C.4.2.1|O01\1\1\MT0021\1\0.2\MT0029\1\0.2\MT0023\1\0.8\|
+~C|C.4.2.2|m|REINTEGRACIÓN VOLUMÉTRICA DE MOLDURA DORADA|1366.66|161124|0|
+~D|C.4.2.2|O01\1\42\MT0033\1\1.2\MT0031\1\0.5\%PMR\1\0.01\|
+~C|C.4.2.3|m|REINTEGRACIÓN VOLUMÉTRICA DE ZÓCALO|1432.84|161124|0|
+~D|C.4.2.3|O01\1\42\MT0043\1\0.5\MT0044\1\0.5\%PMR\1\0.01\|
+~C|C.4.2.4|m|PINTADO DE MOLDURA DORADA|37.49|161124|0|
+~D|C.4.2.4|O01\1\1\MT0037\1\0.03\%PMR\1\0.01\|
+~C|C.4.2.5|m|BARNIZADO FINAL MOLDURA DORADA|18.21|161124|0|
+~D|C.4.2.5|O01\1\0.5\MT0038\1\0.02\%PMR\1\0.01\|
+~C|C.4.2.6|m|REALIZACIÓN DE RÉPLICA MOLDURA DE MADERA|1260.62|161124|0|
+~D|C.4.2.6|O01\1\32\MT0039\1\6\MT0040\1\0.24\MT0043\1\0.2\MT0044\1\0.2\MT0045\1\0.01\MT0036\1\0.35\%PMR\1\0.01\|
+~C|C.4.2.7|m|BARNIZADO FINAL DEL ZÓCALO|26.13|161124|0|
+~D|C.4.2.7|O01\1\0.75\MT0046\1\0.12\%PMR\1\0.01\|
+~C|C.4.3#||RESTAURACIÓN DE PILAROTES DE ESCALERA PRINCIPAL|5345.42|161124|0|
+~D|C.4.3#|C.4.3.1\1\2\C.4.3.2\1\2\C.4.3.3\1\2\C.4.3.4\1\2\C.4.3.5\1\2\C.4.3.6\1\2\|
+~C|C.4.3.1|u|DESMONTAJE PILAROTE DE ESCALERA|688.9|161124|0|
+~D|C.4.3.1|O01\1\16\O05\1\8\MT0002\1\6\MT0004\1\10\%PMR\1\0.01\|
+~C|C.4.3.2|u|SUSTITUCIÓN PERNO CENTRAL|566.83|161124|0|
+~D|C.4.3.2|O01\1\8\O05\1\8\MT0047\1\1\%PMR\1\0.01\|
+~C|C.4.3.3|u|UNIÓN DE PEQUEÑOS FRAGMENTOS|395.52|161124|0|
+~D|C.4.3.3|O01\1\12\MT0048\1\0.5\MT0049\1\0.1\%PMR\1\0.01\|
+~C|C.4.3.4|u|COSIDO DE FRAGMENTOS|407.25|161124|0|
+~D|C.4.3.4|O01\1\12\MT0048\1\0.5\MT0049\1\0.1\MT0050\1\1\MT0051\1\1\KB03\1\2\MT0052\1\0.5\MT0053\1\0.5\%PMR\1\0.01\|
+~C|C.4.3.5|u|SELLADO DE GRIETAS TRAS UNIONES DE FRAGMENTOS|392.23|161124|0|
+~D|C.4.3.5|O01\1\12\MT0033\1\0.4\MT0054\1\0.1\MT0056\1\0.1\%PMR\1\0.01\|
+~C|C.4.3.6|u|PROTECCI'ON DE ELEMENTOS DECORATIVOS DE BRONCE|144.13|161124|0|
+~D|C.4.3.6|O01\1\4\MT0058\1\0.1\MT0029\1\0.4\MT0060\1\0.5\MT0062\1\0.5\%PMR\1\0.01\|
+~C|C.5#||CARPINTERÍA, CERRAJERÍA, VIDRIOS Y PROTECCIONES SOLARES|69822.12|161124|0|
+~D|C.5#|C.5.1\1\1\C.5.2\1\1\|
+~C|C.5.1#||Barandilla|22910.3|161124|0|
+~D|C.5.1#|C.5.1.1\1\145\C.5.1.2\1\300\|
+~C|C.5.1.1|m|Barandilla en el perimetro del muro del patio de 1 metro de altu|132.95|161124|0|
+~D|C.5.1.1|asdf\1\1\mt26aaa025a\1\8\mq08sol020\1\0.117\mo059\1\0.419\mo018\1\0.659\mo020\1\0.471\O05\1\0.474\|
+~C|C.5.1.2|m²|Aplicación manual de dos manos de pintura a la cal color a elegi|9.88|190525|0|
+~D|C.5.1.2|mt27pci010a\1\0.175\mt27pci020b\1\0.32\mo038\1\0.141\mo076\1\0.141\%0200\1\0.02\|
+~C|C.5.2#||Carpinterias fachada|46911.82|161124|0|
+~D|C.5.2#|DLC020\1\61.02\sfsdf\1\2\xcbxc\1\2\dfgdfdfgy\1\3\dfbd\1\1\cgntyh\1\1\fgjfgj\1\1\cgncn\1\1\dfhtrfh\1\2\jnk.jk.\1\1\HED010\1\14\LVC010\1\52.66\RIP030\1\500\|
+~C|C.6#||DOCUMENTACIÓN|7156.23|090625|0|
+~D|C.6#|C.6.1\1\1\C.6.2\1\1\C.6.3\1\1\|
+~C|C.6.1|u|MEMORIA DE INTERVENCIÓN|3178.54|090625|0|
+~C|C.6.2|u|DOCUMENTACIÓN FOTOGRÁFICA|1226.23|090625|0|
+~C|C.6.3|u|DOCUMENTACIÓN PLANIMÉTRICA|2543.02|090625|0|
+~C|C.7#||SEGURIDAD Y SALUD|10314.33|161124|0|
+~D|C.7#|C.7.1\1\1\C.7.2\1\1\C.7.3\1\1\C.7.4\1\1\C.7.5\1\1\|
+~C|C.7.1#||INSTALACIONES DE BIENESTAR|7327.07|161124|0|
+~D|C.7.1#|C.7.1.1\1\7\C.7.1.2\1\7\C.7.1.3\1\1\C.7.1.4\1\1\C.7.1.5\1\5\C.7.1.6\1\1\C.7.1.7\1\1\C.7.1.8\1\7\C.7.1.9\1\1\|
+~C|C.7.1.1|u|MES ALQUILER CASETA PREFABRICADA DE OBRA PARA VESTUARIOS|147.61|171124|0|
+~D|C.7.1.1|MTSS001\1\1\|
+~C|C.7.1.2|u|MES ALQUILER CASETA PREFABRICADA DE OBRA PARA ASEOS|243.07|251124|0|
+~D|C.7.1.2|MTSS041\1\1\|
+~C|C.7.1.3|u|TRANSPORTE DE CASETA PREFABRICADA DE OBRA|203.1|171124|0|
+~D|C.7.1.3|O07\1\0.5\MTSS002\1\1\|
+~C|C.7.1.4|u|10 TAQUILLAS INDIVIDUALES, MOBILIARIO Y ENSERES PARA VESTUARIOS|492.35|171124|0|
+~D|C.7.1.4|MTSS003\1\3.3\MTSS004\1\10\MTSS005\1\1\MTSS006\1\2\MTSS007\1\0.3\MTSS008\1\2\O07\1\3\|
+~C|C.7.1.5|m|ACOMETIDA ELÉCTRICA PARA CASETA|23.96|171124|0|
+~D|C.7.1.5|O08\1\0.75\MTSS009\1\1.5\|
+~C|C.7.1.6|u|ACOMETIDA PROV. FONTANERÍA|106.94|251124|0|
+~D|C.7.1.6|MTSS042\1\1\|
+~C|C.7.1.7|u|ACOMETIDA PROV. SANEAMIENTO|152.58|251124|0|
+~D|C.7.1.7|MTSS043\1\1\|
+~C|C.7.1.8|u|COSTO MENSUAL LIMPIEZA Y DESINFECCIÓN DE CASETA|250.08|171124|0|
+~C|C.7.1.9|u|LIMPIEZA GENERAL FIN DE OBRA|1553.58|161124|0|
+~D|C.7.1.9|O01\1\16\O07\1\24\O05\1\24\%PML\1\0.02\|
+~C|C.7.2#||SEÑALIZACIÓN|69.18|171124|0|
+~D|C.7.2#|C.7.2.1\1\400\C.7.2.2\1\2\C.7.2.3\1\10\|
+~C|C.7.2.1|u|CINTA DE BALIZADO|0.04|171124|0|
+~D|C.7.2.1|MTSS010\1\1\|
+~C|C.7.2.2|u|CARTEL INDCATIVO DE RIESGOS|3.92|171124|0|
+~D|C.7.2.2|MTSS011\1\0.4\|
+~C|C.7.2.3|u|CHALECO DE OBRAS REFLECTANTE|4.38|171124|0|
+~D|C.7.2.3|MTSS012\1\1\|
+~C|C.7.3#||PROTECCIONES COLECTIVAS|227.38|171124|0|
+~D|C.7.3#|C.7.3.1\1\1\C.7.3.2\1\1\C.7.3.3\1\1\|
+~C|C.7.3.1|u|VALLA DE CONTENCIÓN DE PEATONES|22.3|171124|0|
+~D|C.7.3.1|O07\1\0.5\MTSS013\1\0.2\|
+~C|C.7.3.2|u|EXTINTOR POLVO ABC 6KG|52.21|171124|0|
+~D|C.7.3.2|O07\1\0.5\MTSS014\1\1\|
+~C|C.7.3.3|u|AYUDA MANTENIMIENTO Y CONSERVACIÓN DE ANDAMIOS|146.24|171124|0|
+~D|C.7.3.3|MTSS015\1\1\|
+~C|C.7.4#||EQUIPOS DE PROTECCIÓN INDIVIDUAL|2502.05|171124|0|
+~D|C.7.4#|C.7.4.1\1\15\C.7.4.2\1\15\C.7.4.3\1\15\C.7.4.4\1\15\C.7.4.5\1\100\C.7.4.6\1\5\C.7.4.7\1\4\C.7.4.8\1\5\C.7.4.9\1\10\C.7.4.10\1\20\C.7.4.11\1\800\C.7.4.12\1\800\C.7.4.13\1\10\C.7.4.14\1\10\C.7.4.15\1\10\C.7.4.16\1\15\C.7.4.17\1\5\|
+~C|C.7.4.1|u|PANTALÓN DE PROTECIÓN EPI|18.16|171124|0|
+~D|C.7.4.1|MTSS016\1\1\|
+~C|C.7.4.10|u|PAR DE GUANTES USO GENERAL|4.91|171124|0|
+~D|C.7.4.10|MTSS025\1\1\|
+~C|C.7.4.11|u|PAR DE GUANTES DE LATEX|0.09|171124|0|
+~D|C.7.4.11|MTSS026\1\1\|
+~C|C.7.4.12|u|PAR DE GUANTES DE NITRILO|0.07|171124|0|
+~D|C.7.4.12|MTSS027\1\1\|
+~C|C.7.4.13|u|PAR DE BOTAS DE SEGURIDAD|33.66|171124|0|
+~D|C.7.4.13|MTSS028\1\1\|
+~C|C.7.4.14|u|PAR DE RODILERAS|4.5|171124|0|
+~D|C.7.4.14|MTSS029\1\1\|
+~C|C.7.4.15|u|ARNÉS ANTICAÍDA HOMOLOGADO|4.8|171124|0|
+~D|C.7.4.15|MTSS030\1\1\|
+~C|C.7.4.16|u|CAPUCHA PROTECTORA DE TYVEK|9.2|171124|0|
+~D|C.7.4.16|MTSS031\1\1\|
+~C|C.7.4.17|u|ROLLO PAPEL SECAMANOS Y PORTARROLLOS|62.06|171124|0|
+~D|C.7.4.17|MTSS008\1\2\MTSS007\1\0.3\|
+~C|C.7.4.2|u|CHAQUETA DE PROTECIÓN EPI|6.77|171124|0|
+~D|C.7.4.2|MTSS017\1\0.5\|
+~C|C.7.4.3|u|CASCO DE PROTECCIÓN|1.3|171124|0|
+~D|C.7.4.3|MTSS018\1\0.1\|
+~C|C.7.4.4|u|GAFAS DE PROTECCIÓN|7.2|171124|0|
+~D|C.7.4.4|MTSS019\1\1\|
+~C|C.7.4.5|u|MASCARILLA DE CELULOSA DESECHABLE|3.75|171124|0|
+~D|C.7.4.5|MTSS020\1\1\|
+~C|C.7.4.6|u|MÁSCARA ANTIVAPORES CON FILTROS Y RECAMBIOS|56.15|171124|0|
+~D|C.7.4.6|MTSS021\1\1\|
+~C|C.7.4.7|u|CASCOS PROTECTORES AUDITIVOS|5.1|171124|0|
+~D|C.7.4.7|MTSS022\1\1\|
+~C|C.7.4.8|u|FAJA DE PROTECCIÓN LUMBAR|7.02|171124|0|
+~D|C.7.4.8|MTSS023\1\1\|
+~C|C.7.4.9|u|TRAJE IMPERMEABLE|11.63|171124|0|
+~D|C.7.4.9|MTSS024\1\1\|
+~C|C.7.5#||PRIMEROS AUXILIOS|188.65|171124|0|
+~D|C.7.5#|C.7.5.1\1\1\C.7.5.2\1\1\|
+~C|C.7.5.1|u|BOTIQUÍN DE PRIMEROS AUXILIOS|149.12|171124|0|
+~D|C.7.5.1|MTSS032\1\1\O07\1\0.5\|
+~C|C.7.5.2|u|REPOSICIÓN DE MATERIAL DE BOTIQUÍN|34.04|171124|0|
+~D|C.7.5.2|MTSS033\1\1\|
+~C|C.8#||GESTIÓN DE RESIDUOS|7259.94|200317|0|
+~D|C.8#|C.8.1\1\84.67\C.8.2\1\24.86\C.8.3\1\26.72\C.8.4\1\136.25\C.8.5\1\136.25\C.8.6\1\109.53\C.8.7\1\26.72\C.8.8\1\0\|
+~C|C.8.1|m3|GESTION RESIDUOS RCD-NIVEL II-NATURALEZA PÉTREA|24.27|200317|0|
+~D|C.8.1|CR01WS010\1\1\%030\1\0.03\|
+~C|C.8.2|m3|GESTION RESIDUOS RCD-NIVEL II-NATURALEZA NO PÉTREA|24.27|200317|0|
+~D|C.8.2|CR01WS010-NP\1\1\%030\1\0.03\|
+~C|C.8.3|kg|GESTION RESIDUOS ENVASES PELIGROSOS GESTOR-BASURAS-PINTURAS|24.27|200317|0|
+~D|C.8.3|CR01WS040\1\1\%030\1\0.03\|
+~C|C.8.4|m3|SEPARACION DE RESIDUOS EN OBRA|10.97|200317|0|
+~D|C.8.4|O04\1\0.5\%030\1\0.03\|
+~C|C.8.5|m3|PP ALQUILER DE CONTENEDOR RESIDUOS|3.69|200317|0|
+~D|C.8.5|M13O140-\1\0.33\%030\1\0.03\|
+~C|C.8.6|m3|TRANSPORTE RESIDUOS NO PELIGROSOS|12.6|200317|0|
+~D|C.8.6|M02TT010A\1\0.05\%030\1\0.03\|
+~C|C.8.7|m3|TRANSPORTE RESIDUOS PELIGROSOS|13.61|200317|0|
+~D|C.8.7|M02TT015\1\1\%030\1\0.03\|
+~C|C.8.8|m3|GESTION RESIDUOS RCD-NIVEL I-NATURALEZA PÉTREA I/ GESTION Y TRA|24.27|200317|0|
+~D|C.8.8|CR01WS010\1\1\%030\1\0.03\|
+~C|CR01WS010|ud|Gestion de residuos inertes mez val. ext-natu petrea|23.56|080625|3|
+~C|CR01WS010-NP|ud|Gestion de residuos inertes mez val. ext-natu no petrea|23.56|080625|3|
+~C|CR01WS040|kg|Gestion residuos envases peligrosos gestor|23.56|080625|3|
+~C|CVBC|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|3500|190525|3|
+~C|CVNCNV|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|2500|190525|3|
+~C|DLC020|m²|Levantado de carpintería acristalada de madera de cualquier tipo|6.29|161124|0|
+~D|DLC020|O05\1\0.296\%0200\1\0.02\|
+~C|FD|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|1680|190525|3|
+~C|GGHK|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|1600|190525|3|
+~C|HED010|Ud|Recibido de carpintería de madera de hasta 6 m² de superficie.|110.9|161124|0|
+~D|HED010|mt08aaa010a\1\0.01\mt09mif010ia\1\0.056\mo020\1\2.4\O05\1\2.5\%0200\1\0.02\|
+~C|KB01|h|Microtorno|1.05|161124|2|
+~C|KB02|h|Espátula térmica|3.15|171124|2|
+~C|KB03|h|Taladro|1.23|171124|2|
+~C|LVC010|m²|Doble acristalamiento translucido y/o transparente, de baja emis|159.33|190525|0|
+~D|LVC010|mt21veg025dcd\1\1.006\mt21vva015a\1\0.58\mt21vva021\1\1\mo055\1\0.391\mo110\1\0.391\%0200\1\0.02\|
+~C|M02TT010A|m3|TRANSP.VERTED.<10km.CARGA MAN.|244.51|080625|3|
+~D|M02TT010A|M07CB010\1\2.224\M07N060\1\4.447\|
+~A|M02TT010A|tierra\carga\basculante\transporte\mano\medio\camión\auxiliar\vertedero\|
+~C|M02TT015|m3|Transp. verter residuos peligrosos|13.21|080625|3|
+~C|M07CB010|h.|Camión basculante 4x2 10 t.|69.95|080625|2|
+~C|M07N060|m3|Canon de vertedero|20|080625|2|
+~A|M07N060|vertedero\desbroce\|
+~C|M13O140-|ud|pp-alquiler-Entreg. y recog. cont. 6 m3. d<10 km|10.85|080625|2|
+~C|MT0001|m²|Papel tisú de polipropileno 40gr|1.25|290525|3|
+~C|MT0002|m²|Film alveolar|0.36|161124|3|
+~C|MT0003|m²|Plástico polietileno|0.18|290525|3|
+~C|MT0004|m|Cinta adhesiva|0.12|290525|3|
+~C|MT0005|m²|Plancha polipropileno alveolar|4.85|290525|3|
+~C|MT0006|m|Cinta adhesiva PVC doble galga|0.74|161124|3|
+~C|MT0007|m²|Manta de fieltro 180 gr|1.24|290525|3|
+~C|MT0008|kg|Pulpa de papel|3.22|290525|3|
+~C|MT0011|u|Equipo pulverizador|12.15|290525|3|
+~C|MT0012|kg|Consolidante Rasobuild® Eco|4.85|290525|3|
+~C|MT0013|m²|Mortero de cal Hidráulica Natural 3,5 NHL|1.64|290525|3|
+~C|MT0015|m²|Malla de fibra de vidrio antiálcalis 250 g/m2|2.86|290525|3|
+~C|MT0016|kg|Mortero de cal Biocalce® Enfoscado|0.83|280525|3|
+~C|MT0017|u|Punta de amolar de óxido de aluminio 4,8 mm|4.3|280525|3|
+~C|MT0018|u|Punta de amolar de óxido de aluminio 6,4 mm|4.3|280525|3|
+~C|MT0019|u|Punta de amolar de óxido de aluminio 9,5 mm|4|280525|3|
+~C|MT0020|kg|Pasta de cal para acabado|9.74|161124|3|
+~C|MT0021|l|Tween 20 al 1% en agua desionizada|3.57|161124|3|
+~D|MT0021|O01\1\0.08\MT0022\1\0.01\MT0023\1\1\%PMR\1\0.01\|
+~C|MT0022|l|Tween 20|36.2|171124|3|
+~C|MT0023|l|Agua desionizada|0.61|171124|3|
+~C|MT0024|kg|Aguaplast hidratado|4.93|161124|3|
+~D|MT0024|O04\1\0.17\MT0027\1\0.5\MT0023\1\0.5\%PMR\1\0.01\|
+~C|MT0025|kg|Pasta de cal para acabado|9.74|171124|3|
+~C|MT0026|kg|PLM-I|5.3|171124|3|
+~C|MT0027|km|Aguaplast Acabados|1.89|290525|3|
+~C|MT0028|kg|Pintura transpirable base agua EPODEX|7.25|290525|3|
+~C|MT0029|kg|Algodón hidrófilo|7.4|171124|3|
+~C|MT0030|km|Acil 33|6.4|171124|3|
+~C|MT0031|kg|Acril 33 al 1% en agua desionizada|3.85|161124|3|
+~D|MT0031|O01\1\0.08\MT0030\1\0.1\MT0023\1\1\%PMR\1\0.01\|
+~C|MT0032|m²|Melinex|1.6|290525|3|
+~C|MT0033|kg|Estuco Modostuc|6|290525|3|
+~C|MT0034|kg|Yeso odontológico|5.8|290525|3|
+~C|MT0035|kg|Yeso odotontológico hidratado|7.39|161124|3|
+~D|MT0035|O01\1\0.08\MT0034\1\0.8\MT0023\1\0.2\%PMR\1\0.01\|
+~C|MT0036|l|Kit pintura acrílica 7 colores|29.4|171124|3|
+~C|MT0037|l|Dorado líquido L&B|170.65|171124|3|
+~C|MT0038|l|Barniz imprimación dorado Lefranc Bourgeois|101.3|171124|3|
+~C|MT0039|kg|Silical 110|22.8|171124|3|
+~C|MT0040|kg|Silical 116|190|171124|3|
+~C|MT0041|kg|Fibras de estopa|4.6|171124|3|
+~C|MT0042|kg|Adhesivo de yeso|1.65|290525|3|
+~C|MT0043|kg|Araldite SV 427|70.85|171124|3|
+~C|MT0044|kg|Endurecedor HV 427|78.44|171124|3|
+~C|MT0045|kg|Adhesivo nitrocelulósico|158.84|171124|3|
+~C|MT0046|l|Barniz al agua|15.6|171124|3|
+~C|MT0047|u|Perno de acero|138.5|290525|3|
+~C|MT0048|kg|EPO 121|12.6|171124|3|
+~C|MT0049|kg|Endureedor K122|13|171124|3|
+~C|MT0050|u|Varillas de fibra de vidrio corrugadas 8 mm|1|171124|3|
+~C|MT0051|u|Varillas de fibra de vidrio corrugadas 10 mm.|1|171124|3|
+~C|MT0052|u|Broca 8 mm.|6.86|171124|3|
+~C|MT0053|u|Broca 10 mm.|7.46|171124|3|
+~C|MT0054|kg|Pigmentos minelares|10.6|171124|3|
+~C|MT0055|kg|Paraloid B72|28.9|171124|3|
+~C|MT0056|l|Paraloid B72 5% xileno|8.9|161124|3|
+~D|MT0056|O01\1\0.08\MT0055\1\0.05\MT0057\1\1\%PMR\1\0.01\|
+~C|MT0057|kg|Xileno|4.8|290525|3|
+~C|MT0058|l|Alcohol especial FDN 90/10|6.4|290525|3|
+~C|MT0059|kg|Benzotriazol|15.5|171124|3|
+~C|MT0060|l|Benzotriazol al 3% en etanol|6.29|161124|3|
+~D|MT0060|O01\1\0.08\MT0059\1\0.03\MT0061\1\1\%PMR\1\0.01\|
+~C|MT0061|l|Acetona|3.2|171124|3|
+~C|MT0062|l|Incralac|15.9|171124|3|
+~C|MTSS001|u|Caseta de obra para vestuarios|147.61|171124|3|
+~C|MTSS002|u|Transporte caseta hasta 200km|192.45|171124|3|
+~C|MTSS003|u|Taquilla metálica individual con llave amortizable en 3 usos|64.92|171124|3|
+~C|MTSS004|u|Percha para vestuarios|5.51|171124|3|
+~C|MTSS005|u|Banco de madera para 5 personas|76.66|171124|3|
+~C|MTSS006|u|Espejo para vestuario|10.21|171124|3|
+~C|MTSS007|u|Portarrollos industrial acero inoxidable amortizable en 3 usos|29.45|171124|3|
+~C|MTSS008|u|Rollo de papel seca manos de 135 m de longitud, doble capa|26.61|171124|3|
+~C|MTSS009|m|Manguera flex. 750V. 4x6mm2|4.62|171124|3|
+~C|MTSS010|m|Cinta de balizado|0.04|171124|3|
+~C|MTSS011|u|Cartel indicativo de riesgos|9.8|171124|3|
+~C|MTSS012|u|Chaleco reflectante|4.38|171124|3|
+~C|MTSS013|u|Valla de contención de peatones|58.25|171124|3|
+~C|MTSS014|u|Extintor polvo ABC 6Kg|41.56|171124|3|
+~C|MTSS015|u|Ayudas mantenimiento y conservación andamiaje|146.24|171124|3|
+~C|MTSS016|u|Pantalón de protección EPI|18.16|171124|3|
+~C|MTSS017|u|Chaqueta de protección EPI|13.54|171124|3|
+~C|MTSS018|u|Casco de protección|12.96|171124|3|
+~C|MTSS019|u|Gafas de protección antipolvo|7.2|171124|3|
+~C|MTSS020|u|Mascarilla FFP2|3.75|171124|3|
+~C|MTSS021|u|Mascara antivapores con filtros y recambios|56.15|171124|3|
+~C|MTSS022|u|Cascos protectores auditivos|5.1|171124|3|
+~C|MTSS023|u|Faja de protección lumbar|7.02|171124|3|
+~C|MTSS024|u|Traje impermeabe PCV|11.63|171124|3|
+~C|MTSS025|u|Par de guantes|4.91|171124|3|
+~C|MTSS026|u|Par de guantes de látex|0.09|171124|3|
+~C|MTSS027|u|Par de guantes de nitrilo|0.07|171124|3|
+~C|MTSS028|u|Par de botas de seguridad|33.66|171124|3|
+~C|MTSS029|u|Rodilleras|4.5|171124|3|
+~C|MTSS030|u|Arnés|4.8|171124|3|
+~C|MTSS031|u|Capucha de Tyvek|9.2|171124|3|
+~C|MTSS032|u|Botiquín|138.47|171124|3|
+~C|MTSS033|u|Reposición de material de botiquín|34.04|171124|3|
+~C|MTSS034|u|Mesa de trabajo 185x76x74|87.64|171124|3|
+~C|MTSS035|u|Foco LED sobre trípode|69.86|171124|3|
+~C|MTSS036|m|Tira LED IP65|1.85|251124|3|
+~C|MTSS037|u|Silla de trabajo|81.8|171124|3|
+~C|MTSS038|u|Carro de laboratorio|104.12|171124|3|
+~C|MTSS039|u|Estantería modular PVC|74.4|171124|3|
+~C|MTSS040|u|Escalera de mano|213.5|231124|3|
+~C|MTSS041|u|Caseta de obra para aseos|243.07|251124|3|
+~C|MTSS042|1|Acometida prov. fonta a caseta en superficie|106.94|251124|3|
+~C|MTSS043|1|Acometida prov. sane. a caseta e superficie|152.58|251124|3|
+~C|O01|h|Restaurador|32|161124|1|
+~C|O04|h|Peón especializado|21.29|070625|1|
+~C|O05|h|Peón ordinario|20.84|161124|1|
+~C|O07|h|Peón Seguridad y Salud|21.29|171124|1|
+~C|O08|h|Oficial 1ª Seguridad y Salud|22.7|171124|1|
+~C|RESTCAPITANIA##|||343773.87|200317|0|
+~D|RESTCAPITANIA##|C.1\1\1\C.2\1\1\C.3\1\1\C.4\1\1\C.5\1\1\C.6\1\1\C.7\1\1\C.8\1\1\|
+~C|RIP030|m²|Aplicación manual de dos manos de pintura plástica color a elegi|7.09|190525|0|
+~D|RIP030|mt27pfp010b\1\0.125\mt27pir010b\1\0.2\mo038\1\0.128\mo076\1\0.128\%0200\1\0.02\|
+~C|asdf|m|Barandilla en el perimetro del muro del patio de 1 metro de altu|60|190525|3|
+~C|cgncn|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|3828.7|190525|0|
+~D|cgncn|ghkgh\1\1\mt23xpm015a\1\16\mt22www020\1\11.02\mt13blw110a\1\0.1\mt22www010b\1\0.1\mo017\1\7.068\mo058\1\7.068\|
+~C|cgntyh|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|1810.35|190525|0|
+~D|cgntyh|FD\1\1\mt23xpm015a\1\12\mt13blw110a\1\0.1\mt22www010b\1\0.1\mt22www020\1\7.78\mo017\1\2.681\mo058\1\2.681\|
+~C|dfbd|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|3015.23|190525|0|
+~D|dfbd|vbmvbm\1\1\mt23xpm015a\1\16\mt13blw110a\1\0.1\mt22www020\1\10.39\mt22www010b\1\0.1\mo017\1\6.777\mo058\1\6.777\|
+~C|dfgdf|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|1680|190525|3|
+~C|dfgdfdfgy|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|1766.6|190525|0|
+~D|dfgdfdfgy|fgnff\1\1\mt23xpm015a\1\14\mt13blw110a\1\0.1\mt22www020\1\8.05\mt22www010b\1\0.1\mo017\1\3.482\mo058\1\3.482\|
+~C|dfhtrfh|Ud|Carpintería exterior de madera de pino lacada en blanco y marco|1766.6|190525|0|
+~D|dfhtrfh|GGHK\1\1\mt23xpm015a\1\14\mt13blw110a\1\0.1\mt22www020\1\8.05\mt22www010b\1\0.1\mo017\1\3.482\mo058\1\3.482\|
+~C|fgjfgj|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|3828.7|190525|0|
+~D|fgjfgj|CVBC\1\1\mt23xpm015a\1\16\mt13blw110a\1\0.1\mt22www020\1\11.02\mt22www010b\1\0.1\mo017\1\7.068\mo058\1\7.068\|
+~C|fgnff|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|1600|190525|3|
+~C|ghkgh|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|3500|190525|3|
+~C|hgjgh|Ud|Carpintería exterior de madera de pino lacada en blanco, con una|1000|190525|3|
+~C|jnk.jk.|Ud|Carpintería exterior de madera de pino lacada en blanco, con una|1107.76|190525|0|
+~D|jnk.jk.|hgjgh\1\1\mt23xpm015a\1\10\mt13blw110a\1\0.1\mt22www020\1\6.14\mt22www010b\1\0.1\mo017\1\2.217\mo058\1\2.217\|
+~C|mo017|h|Oficial 1ª carpintero.|22.7|280525|1|
+~C|mo018|h|Oficial 1ª cerrajero.|22.7|280525|1|
+~C|mo020|h|Oficial 1ª construcción.|22.7|280525|1|
+~C|mo038|h|Oficial 1ª pintor.|22.7|280525|1|
+~C|mo055|h|Oficial 1ª cristalero.|22.7|280525|1|
+~C|mo058|h|Ayudante carpintero.|21.59|290525|1|
+~C|mo059|h|Ayudante cerrajero.|21.59|290525|1|
+~C|mo076|h|Ayudante pintor.|21.59|290525|1|
+~C|mo110|h|Ayudante cristalero.|21.59|290525|1|
+~C|mq08sol020|h|Equipo y elementos auxiliares para soldadura eléctrica.|3.2|190525|2|
+~C|mt08aaa010a|m³|Agua.|1.5|190525|3|
+~C|mt09mif010ia|t|Mortero industrial para albañilería, de cemento, color gris, con|38.06|190525|3|
+~C|mt13blw110a|Ud|Aerosol de 750 cm³ de espuma de poliuretano, de 22,5 kg/m³ de de|7.2|190525|3|
+~C|mt21veg025dcd|m²|Doble acristalamiento de baja emisividad térmica y seguridad (la|134.66|190525|3|
+~C|mt21vva015a|Ud|Cartucho de 310 ml de silicona sintética incolora (rendimiento a|3.73|190525|3|
+~C|mt21vva021|Ud|Material auxiliar para la colocación de vidrios.|1.26|190525|3|
+~C|mt22www010b|Ud|Cartucho de 290 ml de sellador adhesivo monocomponente, neutro,|5.29|190525|3|
+~C|mt22www020|m|Cinta autoadhesiva, impermeable al vapor de agua, de 70 mm de an|0.93|190525|3|
+~C|mt23xpm015a|Ud|Tornillo de acero galvanizado de cabeza cilíndrica, de 6 mm de d|0.26|190525|3|
+~C|mt26aaa025a|Ud|Anclaje mecánico con taco de expansión de acero galvanizado, de|3.5|190525|3|
+~C|mt27pci010a|l|Imprimación granulosa, translúcida, para mejorar la adherencia d|6.53|190525|3|
+~C|mt27pci020b|l|Pintura a la cal para exterior, compuesta por cal en pasta, carb|7.21|190525|3|
+~C|mt27pfp010b|l|Imprimación a base de copolímeros acrílicos en suspensión acuosa|3.3|190525|3|
+~C|mt27pir010b|l|Pintura plástica ecológica para interior a base de copolímeros a|4.35|190525|3|
+~C|sfsdf|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|1810.35|190525|0|
+~D|sfsdf|dfgdf\1\1\mt23xpm015a\1\12\mt13blw110a\1\0.1\mt22www010b\1\0.1\mt22www020\1\7.78\mo017\1\2.681\mo058\1\2.681\|
+~C|vbmvbm|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|2700|190525|3|
+~C|xcbxc|Ud|Carpintería exterior de madera de pino lacada en blanco, con dos|2815.23|190525|0|
+~D|xcbxc|CVNCNV\1\1\mt23xpm015a\1\16\mt13blw110a\1\0.1\mt22www010b\1\0.1\mt22www020\1\10.39\mo017\1\6.777\mo058\1\6.777\|
+~T|A01|Disolución de Biotin T en agua desionizada en dosificación 3:97, confeccionado en obra y mezclado a mano.|
+~T|C.1.1|Protección de mobiliario en sala y elementos sin posibilidad de retirada, mediante tisú blanco de 40 gr de polipropileno y plástico de polietileno tipo cubretodo y precintado con cinta adhesiva. Incluso empleo de film alveolar en elementos con riesgo de impactos o fragilidad y retirada de protección tras la finalización de la obra.|
+~T|C.1.2|Retirada de mobiliario y enseres existentes para despejar el área de trabajo, realizado por medios manuales, con retirada y almacenamiento en espacio indicado por la dirección, previa protección cuando sea necesaria. Incluso reposición de elementos tras la finalización de la obra.|
+~T|C.1.3|Protección de solados mediante plancha de polipropileno alveolar de 2mm de grosor y 250g/m2, formato rollo. Impermeable, anchura 1 m. Tras su ubicación, precintado de uniones con cinta adhesiva PVC doble galga de 100mm. Incluso corte a medida de las placas para su adaptación a la geometría del solado, mediante cúter (sistema Naiprotec o similar) y uso de manta de fieltro de 180 gr/m2 para proteger plancha polipropileno alveolar durante demoliciones. Incluso retirada de protección tras la finalización de la obra.|
+~T|C.1.4|Picado de enfoscado degradado en paredes y techos. Medida la superficie inicial deduciendo huecos, para la medición de las bóvedas en proyección, se aplica factor de corrección para obtener la medida real. Incluido raspado de pintura sin adhesión al muro (craquelados) y carga manual a contenedor de residuos en obra.|
+~T|C.2.1|Alquiler mensual, montaje de y desmontaje de torre de andamio homologado Europeo de aluminio, en formación de dos cuerpos de altura y quitamiedos, dotada de plataformas antideslizantes, crucetas, rodapiés, trampilla, trampilla plegable y ruedas con frenos. Dimensiones: ancho x largo 135x250 cm; altura 420 cm , para altura de trabajo de 520 cm.|
+~T|C.2.2|Mesa abatible de trabajo, con estructura metálica tubular de 25 mm y tablero fabricado en polietileno de alta densidad y estructura robusta de acero y peso soportado >200 kg. Dimensiones: 185x76x74 cm. Amortizable en 5 usos|
+~T|C.2.3|Iluminación de trabajo mediante focos LED de 200W, cable de alimentación, equipados con carcasa de protección antihumedad, montados sobre trípode plegable y tiras LED de 12V IP65 color blanco frío instaladas de forma provisional alrededor de las paredes y andamiaje, amortizablea en 4 usos.|
+~T|C.2.4|Silla/taburete de laboratorio con base girable con patas provistas de ruedas y respaldo y asiento regulables, amortizable en 5 usos.|
+~T|C.2.5|Carro de laboratorio de acero inoxidable provisto de 2 o 3 repisas y asas de empuje, deslizante sobre ruedas. Amortizable en 5 usos.|
+~T|C.2.6|Estantería modular de resina de PVC y PP, provista de 4 estantes con resistencia de >80 kg/estante. Dimensiones: 80x40x165 cm (amortizable 5 usos)|
+~T|C.2.7|Escalera telescópica articulada de aluminio, 6+5 peldaños, carga de hasta 150 kg. Certificación EN131.|
+~T|C.3.1|Eliminación de sales insolubles en paredes mediante la aplicación de pulpa de papel de un espesor de al menos 2 o 3 cm embebida en agua desmineralizada, cubrimiento de la zona con film de polietileno y retirada de la pasta una vez seca. Mediante test de sales y repetición de otra aplicación más. Eliminación de la pasta con cepillos y brochas suaves incluidos los medios técnicos y auxiliares necesarios. Se efectúa la medición de las bóvedas en proyección, aplicando un factor de corrección para obtener la medida real.|
+~T|C.3.2|Tratamiento biocida de paredes con restos biológicos por humedad con el rociado o pulverizado con pistola a baja presión de sales cuaternarias de amonio al 3% en agua, separadas por 3 días, incluido pruebas previas de los productos y cualquier otro medio técnico o auxiliar necesario para la ejecución. Estimado un 40% de la superficie degradada. Se efectúa la medición de las bóvedas en proyección, aplicando un factor de corrección para obtener la medida real.|
+~T|C.3.3|Consolidante fijador orgánico en base acuosa Rasobuild® Eco Consolidante de Kerakoll o equivalente, aplicado sobre soporte mineral absorbente y de elevada porosidad para la mejora de continuidad en superficies interiores y exteriores de enfoscados muy porosos de cal o cemento, guarnecidos de yeso y obras de fábrica. Aplicado con rodillo de fibra sintética y pelo corto o paletina, en dos manos cruzadas hasta llegar a su saturación, previa limpieza de soporte y sobre la superficie seca. Para un rendimiento de 0,4 kg/m2. Aplicación y preparación del soporte según se especifica en ficha técnica de producto. Se efectúa la medición de las bóvedas en proyección, aplicando un factor de corrección para obtener la medida real.|
+~T|C.3.4|Revestimiento de paramentos verticales con mortero de Cal Hidráulica Natural 3,5 NHL de Holcim, espesor según soporte. Color a elegir por la D.F., aplicado manualmente y regleado, aplicado directamente sobre el soporte. Mortero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Se efectúa la medición de las bóvedas en proyección, aplicando un factor de corrección para obtener la medida real.|
+~T|C.3.5|Enlucido mineral aligerado en capa fina en base cal y áridos seleccionados BIOCALCE REVOCO FINO o similar, sobre soportes preparados con aplicación previa de mortero de base. Aplicado en una única capa de acabado con textura lisa de 3-5 mm de espesor, aplicada sobre soporte firme, limpio, seco, plano y libre de sustancias que mermen la adherencia. Resistencia a la difusión del vapor de agua sd<0.1 m. (R 1,60 kg/m2mm). Incluida realización de relieve en paramento con sillería fingida. Se efectúa la medición de las bóvedas en proyección, aplicando un factor de corrección para obtener la medida real.|
+~T|C.3.6|Realización de dibujo romboidal en bóveda mediante toma de medidas y puntos de referencia necesarios para determinar posición exacta de las líneas. Tras ello, realización de acanaladuras mediante pequeñas espátulas antes del fraguado del producto, y con microtorno de 175 W de potencia y ajuste de velocidad y fresas amoladoras de acero al carburo de tungsteno para retoques tras el fraguado. Tras ello, aplicación de pasta de cal para acabados en las acanaladuras. Incluido lijado posterior de la acanaladura. Se efectúa la medición de las bóvedas en proyección, aplicando un factor de corrección para obtener la medida real.|
+~T|C.3.7|Limpieza de revestimientos en buen estado, paredes y bóvedas, como preparación para la recepción posterior de pintura, mediante agua desionizada y tensioactivo no iónico pH neutro Tween 20 al 1 % y paños de algodón, incluida posterior eliminación de producto mediante aclarado con agua desmineralizada, incluidos medios auxiliares. Medida la superficie deduciendo huecos. Se efectúa la medición de las bóvedas en proyección, aplicando un factor de corrección para obtener la medida real.|
+~T|C.3.8|Sellado de grietas y fisuras inferiores a 2mm mediante plaste en polvo Aguaplast hidratado en agua desionizada, aplicado mediante pequeñas espátulas, incluido limpieza previa y lijado posterior para igualar la superficie. Para mayores de 2 mm se utilizará pasta de cal ecológica para acabado con arena micronizada, misma forma de aplicación. Incluida abertura de la grieta en forma de “V” mediante cincel si es preciso para mejorar la recepción y agarre de la pasta. Se incluye inyección de mortero a base de cales naturales exentas de sales eflorescentes, aditivado con inertes seleccionados y aditivos modificadores de las propiedades reológicas PLM-I en las grietas pertenecientes a separación de elementos, indicado en planos.|
+~T|C.3.9|Pintado de revestimientos tras su saneamiento mediante pintura EPODEX anti-condensación ecológica para interiores al agua, anti-moho, con opacidad alta según norma UNE-EN 13300:2023, resistente a la abrasión, desgaste y fregado. Aplicación según especificaciones del fabricante, mediante brocha y rodillo, comprendiendo: protección de carpinterías, 2 manos de acabado, con un tiempo de espera no inferior al especificad. Medida la superficie ejecutada a cinta corrida en proyección horizontal afectando a todos los elementos contenidos en dicha proyección. Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Medida la superficie deduciendo huecos. Se efectúa la medición de las bóvedas en proyección, aplicando un factor de corrección para obtener la medida real.|
+~T|C.4.1.1|Limpieza de molduras de escayola con algodón hidrófilo e hisopos, agua desionizada y jabón pH neutro Tween 20 al 1%, incluida eliminación de producto con agua desionizada limpia.|
+~T|C.4.1.10|Pintado completo de molduras de escayola, selección de colores similares a los actuales, y aceptados por la dirección, mediante pintura EPODEX anti-condensación ecológica para interiores al agua, anti-moho, con opacidad alta según norma UNE-EN 13300:2023, resistente a la abrasión, desgaste y fregado. Aplicación según especificaciones del fabricante, mediante pinceles y paletinas, comprendiendo: 2 manos de acabado, con un tiempo de espera no inferior al especificad. Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~T|C.4.1.2|Limpieza de elementos decorativos vegetales con algodón hidrófilo e hisopos, agua desionizada y jabón pH neutro Tween 20 al 1%, incluida eliminación de producto con agua desionizada limpia.|
+~T|C.4.1.3|Consolidación de soporte de escayola y estrato pictórico en molduras y apliques con carencia de adhesión mediante resina acrílica pura Acril 33 disuelta al 10% en agua desionizada, aplicada por inyección mediante jeringuillas con diferentes tipos de agujas y pincel suave. Cuando exista riesgo de desprendimiento durante el procedimiento, se utilizá espátula caliente, que aplicará calor y presión para reducir el tiempo de secado del consolidante y adherir el estrato al soporte, con ayuda de film de poliéster monoisiliconado Melinex como capa intermedia entre el estrato pictórico y la espátula térmica. Estimado un 15% de la superficie de molduras y apliques.|
+~T|C.4.1.4|Reintegración de pequeñas faltas en los ornamentos de escayola, tanto molduras como apliques vegetales, mediante estuco Modostuc para necesidades de grosor inferior a 5 mm y yeso natural odontológico para grosores superiores. Incluido tallado y lijado posterior para adaptarlo a la forma faltante. Se aplicará capa de imprimación mediante acril al 5% en agua desionizada a todo el material reintegrado. Estimado un 10% de la superficie de molduras y apliques.|
+~T|C.4.1.5|Reintegración cromática de la superficie de estuco y yeso ya reintegradas, y de las copias de molduras realizadas, mediante pintura acrílica de 7 colores básicos tipo Vallejo Studio, que será mezclada en paleta para ajustar el tono.|
+~T|C.4.1.6|Pintado de las áreas acabadas con purpurina dorada de los elementos de escayola y decoración en red de la bóveda, mediante Dorado Líquido Lefranc & Bourgeois, mezcla de pigmentos metálicos dispersos en una resina al disolvente, color seleccionado por la Dirección, de entre los disponibles en el mercado, que más se asemeje al dorado de los elementos de madera.|
+~T|C.4.1.7|Barnizado de la superficie dorada mediante barniz imprimación dorado Lefranc & Bourgeois, aplicada mediante pequeños pinceles suaves. Estimado un 50% de la superficie de molduras y apliques.|
+~T|C.4.1.8|Realización de réplicas de moldura faltante. Para ello se utilizará goma de silicona plasmable Silical 110 junto a su catalizador Silical 116 para construir los moldes en las molduras de igual tipología a las faltantes. Se seguirán las instrucciones del fabricante para su realización, con grosor suficiente para ofrecer consistencia durante el positivado y no se produzca deformaciones. Tras la curación de la silicona, se procederá al positivado de piezas mediante una primera capa de registro de yeso puro odontológico. Tras ello se engrosará con más producto y fibras de estopa para aportar resistencia. Incluido saneamiento del área del muro, retirada de restos de adhesivo antiguo, retocado de las piezas para corregir imperfecciones y colocación sobre el mismo mediante adhesivo a base de yeso y sellado de juntas mediante Modostuc. Finalmente se aplicará una capa de imprimación mediante Acril 33 al 5% en agua desionizada.|
+~T|C.4.1.9|Pintado completo de apliques de escayola de motivos vegetales, selección de colores similares a los actuales, y aceptados por la dirección, mediante pintura EPODEX anti-condensación ecológica para interiores al agua, anti-moho, con opacidad alta según norma UNE-EN 13300:2023, resistente a la abrasión, desgaste y fregado. Aplicación según especificaciones del fabricante, mediante pinceles y paletinas, comprendiendo: 2 manos de acabado, con un tiempo de espera no inferior al especificado. Materiales con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~T|C.4.2.1|Limpieza de molduras de madera doradas y zócalo con algodón hidrófilo e hisopos, agua desionizada y jabón pH neutro Tween 20 al 1%, incluida eliminación de producto con agua desionizada limpia.|
+~T|C.4.2.2|Reintegración de pequeñas faltas en los ornamentos de madera dorada, mediante estuco Modostuc. Incluido enrasado y lijado posterior para adaptarlo a la forma de la moldura. Se aplicará capa de imprimación mediante acril al 5% en agua desionizada a todo el material reintegrado. Estimado un 5% de la superficie de molduras.|
+~T|C.4.2.3|Reintegración de pequeñas faltas en el zócalo de madera medianteresina Araldite SV 427 y endurecedor HV 427. Incluido enrasado y lijado posterior. Estimado un 2% de la superficie de molduras.|
+~T|C.4.2.4|Pintado de moldura de madera dorado en toda su superficie, mediante Dorado Líquido Lefranc & Bourgeois, mezcla de pigmentos metálicos dispersos en una resina al disolvente, color seleccionado por la Dirección, de entre los disponibles en el mercado.|
+~T|C.4.2.5|Barnizado de la superficie dorada mediante barniz imprimación dorado Lefranc & Bourgeois, aplicada mediante pequeños pinceles suaves.|
+~T|C.4.2.6|Realización de réplica de moldura de madera faltante. Para ello se utilizará goma de silicona plasmable Silical 110 junto a su catalizador Silical 116 para construir los moldes en las molduras de igual tipología a las faltantes. Se seguirán las instrucciones del fabricante para su realización, con grosor suficiente para ofrecer consistencia durante el positivado y no se produzca deformaciones. Tras la curación de la silicona, se procederá al positivado de piezas mediante aplicación de resina epoxídica tixotrópica para trabajos sobre madera ARALDITE® SV 427. Incluido saneamiento del área del muro, retirada de restos de adhesivo antiguo, retocado de las piezas para corregir imperfecciones y colocación sobre el mismo mediante adhesivo nitrocelulósico universal, sellado de juntas mediante la misma resina epoxídica y entonado cromático con pinturas acrílicas.|
+~T|C.4.2.7|Barnizado final del zócalo, mediante aplicación con pequeña brocha de barniz al agua de alta protección, ecológico, impermeable, incoloro, y satinado especialmente indicado para madera.|
+~T|C.4.3.1|Desmontado de pilarote de escalera comenzando por candelabros, incluido siglado de cada pieza para facilitar montaje posterior, siguiendo por elemento decorativo marino de bronce previa protección mediante film alveolar.|
+~T|C.4.3.2|Sustitución de perno central degradado por uno similar de acero inoxidable, manteniendo tipo de anclaje original.|
+~T|C.4.3.3|Pegado de fragmentos de piedra sin pérdidas de masa mediante adhesivo epoxy y Comprendiendo: Saneado de las caras fracturadas, eliminando las zonas pulverulentas y decohesionadas, extendido del adhesivo regularmente por las superficies a unir, posicionado de las piezas.|
+~T|C.4.3.4|Cosido de los fragmentos de mayor tamaño en los que se ha fragmentado la base pétrea, mediante taladrado con taladradora de rotación con coronas de widia o tungsteno, broca específica para piedra, insertando varillas de fibra de vidrio corrugadas de calibre según necesidad, desde 8 mm hasta 10 mm. Las varillas se aseguran con resina epoxi tixotrópica EPO 121, comprendiendo saneado de las caras fracturadas, realización de orificios y soplado de taladros, extendido del adhesivo regularmente por las superficies a unir, inclusión de varillas, posicionado de las piezas, que se aprisionarán con mordazas, limpieza de piezas. Incluido los medios técnicos y auxiliares necesarios.|
+~T|C.4.3.5|Relleno de grietas tras uniones de fragmentos y orificio de entrada de varillas mediante aplicación de estuco profesional en pasta pigmentado en color similar a la piedra, aplicado mediante espátula. Enrasado tras su secado y lijado para conseguir dar continuidad a la superficie. A continuación, se protegerá mediante resina acrílica Paraloid B72 al 5% en xileno, aplicada mediante pequeños pinceles suaves, para proteger e igualar el brillo de la reintegración al de la piedra.|
+~T|C.4.3.6|Limpieza y desengrasado de la superficie del metal mediante mezcla de alcoholes (FDN 90/100) y acetona 1:1 y algodón hidrófilo. A continuación, inhibición del metal mediante benzotriazol al 3% en acetona y, tras su secado, aplicación de Incralac 44 en dos capas.|
+~T|C.5.1#|BARANDILLA|
+~T|C.5.1.1|Barandilla en el perimetro del muro del patio de 1 metro de altura, formada por marco de tubo cuadrado PSD galvanizado, con mallazo de 50x50x4 galvanizado, sujetos a pilastas de cuadrado de 40x40 mm galvanizadas cada 1,5 metros, atornillado a frente de obra, pasamanos de 40mm de diámetro y pletinas de anclaje a frontal de muro salvando instalaciones existentes, todo ello termolacado en RAL 1013 O similar. Incluido recibido y colocación barandilla.|
+~T|C.5.1.2|Aplicación manual de dos manos de pintura a la cal color a elegir, la primera mano diluida con un 20 a 30% de agua y la siguiente diluida con un 20% de agua o sin diluir, (rendimiento: 0,16 l/m² cada mano); previa aplicación de una mano de imprimación granulosa translúcida, sobre paramento exterior de mortero de cal o mortero bastardo de cal.|
+~T|C.5.2#|Carpinterias|
+~T|C.6.1|Memoria final de la intervención con especificación del estado de conservación inicial e intervención realizada.  |
+~T|C.6.2|Documentación fotográfica del estado inicial y final de la obra, así como del proceso de restauración. Para ello se realizará una exhaustiva documentación general y de detalle. Una vez acabados los trabajos se realizará una nueva serie de fotografías con los mismos encuadres para documentar fielmente el estado inicial y final de las distintas zonas tratadas. También se documentará suficientemente todo el proceso de restauración. Se generará un método de garantice una fácil identificación y localización de las diferentes zonas documentadas. Formato digital: Word y PDF.|
+~T|C.6.3|Documentación planimétrica en formato digital que refleje una actualización del estado de conservación de las salas, así como la intervención realizada con especificación de los métodos y técnicas y materiales utilizados.|
+~T|C.7.1.1|Mes de alquiler de caseta prefabricada para vestuarios en obra, de 4,20x2,33x2,30 (9,80 m²), compuesta por: estructura metálica mediante perfiles conformados en frío; cerramiento de chapa nervada y galvanizada con terminación de pintura prelacada; cubierta de chapa galvanizada ondulada reforzada con perfil de acero; aislamiento interior con lana de vidrio combinada con poliestireno expandido; instalación de electricidad y fuerza con toma exterior a 230 V; tubos fluorescentes y punto de luz exterior; ventanas correderas de aluminio anodizado, con luna de 6 mm y rejas; puerta de entrada de chapa galvanizada de 1 mm con cerradura; suelo de aglomerado revestido con PVC continuo de 2 mm y poliestireno de 50 mm con apoyo en base de chapa galvanizada de sección trapezoidal y revestimiento de tablero melaminado en paredes. Según R.D. 1627/1997.
+|
+~T|C.7.1.2|Mes de alquiler de caseta prefabricada para aseos en obra, de 4,10x1,90x2,30 m (7,80 m²), compuesta por: estructura metálica mediante perfiles conformados en frío; cerramiento de chapa nervada y galvanizada con terminación de pintura prelacada; cubierta de chapa galvanizada ondulada reforzada con perfil de acero; aislamiento interior con lana de vidrio combinada con poliestireno expandido; instalaciones de fontanería, saneamiento y electricidad y fuerza con toma exterior a 230 V; tubos fluorescentes y punto de luz exterior; termo eléctrico de 50 litros de capacidad; ventanas correderas de aluminio anodizado, con luna de 6 mm y rejas; puerta de entrada de chapa galvanizada de 1 mm con cerradura; suelo contrachapado hidrófugo con capa fenólica antideslizante; revestimiento de tablero melaminado en paredes; dos inodoros, dos platos de ducha y lavabo de tres grifos, de fibra de vidrio con terminación de gel-coat blanco y pintura antideslizante; puerta de madera en inodoro y cortina en ducha. Según R.D. 1627/1997.|
+~T|C.7.1.3|Transporte de caseta prefabricada de obra, entrega y recogida, hasta una distancia máxima de 200 km.|
+~T|C.7.1.4|Instalaci'on de 10 Taquillas individuales, 10 perchas, 2 bancos para 5 personas, 2 espejos, portarrollos en caseta.|
+~T|C.7.1.5|Acometida provisional de electricidad a caseta de obra, desde el cuadro general formada por manguera flexible de 4x6 mm2 de tensión nominal 750 V., incorporando conductor de tierra color verde y amarillo, fijada sobre apoyos intermedios cada 2,50 m. instalada.|
+~T|C.7.1.6|Acometida provisional de fontanería para obra de la red general municipal de agua potable hasta una longitud máxima de 8 m., realizada con tubo de polietileno de 25 mm. de diámetro, de alta densidad y para 10 atmósferas de presión máxima con collarín de toma de fundición, p.p. de piezas especiales de polietileno y tapón roscado, incluso derechos y permisos para la conexión, terminada y funcionando, y sin incluir la rotura del pavimento. 
+|
+~T|C.7.1.7|Acometida provisional de saneamiento de caseta de obra a la red general municipal (pozo o imbornal), hasta una distancia máxima de 8 m., formada por tubería en superficie de PVC de 110 mm. de diámetro interior, tapado posterior de la acometida con hormigón en masa HM-20/P/20/I, y con p.p. de medios auxiliares. |
+~T|C.7.1.8|Costo mensual de limpieza y desinfección de casetas de obra, considerando tres horas a la semana de un peón ordinario.|
+~T|C.7.1.9|Limpieza general de la obra a su finalización, desprendiendo morteros y pastas adheridas en superficies, incluido barrido, retirada de escombros a pie de carga y p.p de costes indirectos, medios auxiliares y medidas de seguridad. |
+~T|C.7.2.1|Cinta de balizado bicolor rojo/blanco de material plástico, de 10 cm de anchura, impresa por ambas caras, incluso colocación y retirada s/R.D. 485/97.|
+~T|C.7.2.2|Cartel general indicativo de riesgos serigrafiado sobre plancha de PVC blanco de  0,6 mm de espesor nominal. Dimensiones: 700x1000 mm. Válido para incluir hasta 15 símbolos de señales, incluso textos “prohibido el paso a toda persona ajena a la obra”, amortizable en 3 usos incluida instalación y desmontaje s/R.D. 485/97.|
+~T|C.7.2.3|Chaleco de alta visibilidad obras con bandas reflectantes. Amortizable en 1 uso. Certificado CE. s/R.D. 773/97.|
+~T|C.7.3.1|Valla de contención de peatones de polietileno, Dimensiones: 1000x2000 mm., amortizable en 5 usos, incluso colocación y desmontaje. s/R.D. 486/97.|
+~T|C.7.3.2|Extintor de nieve carbónica CO2, de eficacia 89B, con 5 kg. de agente extintor, construido en acero, con soporte y boquilla con difusor, según norma EN-3:1996. Medida la unidad instalada. s/R.D. 486/97.|
+~T|C.7.3.3|Ayudas para la conservación y mantenimiento de los andamios durante la obra.|
+~T|C.7.4.1|Pantalón de protección EPI de categoría I, según UNE-EN 340, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|C.7.4.10|Par de guantes contra riesgos mecánicos, EPI de categoría II, según UNE-EN 420 y UNE-EN 388, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|C.7.4.13|Par de botas de seguridad con plantilla y puntera de acero (amortizables en 1 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92.|
+~T|C.7.4.14|Par de rodilleras con la parte delantera elástica y con esponja de celulosa, EPI de categoría II, según UNE-EN 340, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|C.7.4.15|Arnés anticaídas, con un punto de amarre, EPI de categoría III, según UNE-EN 361, UNE-EN 363, UNE-EN 364 y UNE-EN 365, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|C.7.4.16|Capucha protectora de Tyvek, desechable de un solo uso.|
+~T|C.7.4.17|Rollo de papel seca manos de 135 m de longitud, doble capa y portarrollos industrial de acero inoxidable (amortizable 3 usos), en obra.
+|
+~T|C.7.4.2|Chaqueta de protección, EPI de categoría I, según UNE-EN 340, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425. Amortizable en 2 usos.|
+~T|C.7.4.3|Casco de seguridad con arnés de cabeza ajustable por medio de rueda dentada. Certificado CE. s/R.D. 773/97 y R.D. 1407/92. |
+~T|C.7.4.4|Gafas de protección con montura integral, EPI de categoría II, según UNE-EN 166, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|
+~T|C.7.4.5|Mascarilla autofiltrante contra partículas, fabricada totalmente de material filtrante, que cubre la nariz, la boca y la barbilla, garantizando un ajuste hermético a la cara del trabajador frente a la atmósfera ambiente, FFP2, con válvula de exhalación, amortizable en 1 uso.|
+~T|C.7.4.6|Máscara anti vapores con dos filtros de unión de bayoneta, incluso 2 filtros de recambio, tipo serie 6000 de 3M o similar.|
+~T|C.7.4.7|Protectores auditivos con arnés a la nuca, (amortizables en 3 usos). Certificado CE. s/R.D. 773/97 y R.D. 1407/92.|
+~T|C.7.4.8|Faja protección lumbar (amortizable en 4 usos). Certificado CE EN385. s/R.D. 773/97 y R.D. 1407/92.|
+~T|C.7.4.9|Traje impermeable de trabajo, 2 piezas de PVC, (amortizable en un uso). Certificado CE. s/R.D. 773/97 y R.D. 1407/92.|
+~T|C.7.5.1|Botiquín de urgencia provisto de desinfectantes y antisépticos autorizados, gasas estériles, algodón hidrófilo, venda, esparadrapo, apósitos adhesivos, un par de tijeras, pinzas, guantes desechables, bolsa de goma para agua y hielo, antiespasmódicos, analgésicos, tónicos cardíacos de urgencia, un torniquete, un termómetro clínico y jeringuillas desechables.|
+~T|C.7.5.2|Bolsa de hielo, caja de guantes, caja de apósitos, paquete de algodón, rollo de esparadrapo, caja de analgésico de ácido acetilsalicílico, caja de analgésico de paracetamol, botella de agua oxigenada, botella de alcohol de 96°, frasco de tintura de yodo para el botiquín de urgencia colocado en la caseta de obra, durante el transcurso de la obra.|
+~T|C.8.1|Tasa para el envio directo de residuos inertes mezclados entre sí exentos de materiales reciclables a un gestor final autorizado por la comunidad autónoma correspondiente, para su valorización. Sin incluir carga ni transporte. Según operación enumerada R5 de acuerdo con la orden MAM 304/2002 por la que se publican las operaciones de valorización y eliminación de residuos.
+|
+~T|C.8.2|Tasa para la gestión de residuos mezclados de construcción no peligrosos en un gestor autorizado por la comunidad autónoma correspondiente. Sin incluir carga ni transporte.|
+~T|C.8.3|Precio para la gestión del residuo de envases peligrosos con gestor autorizado por la comunidad autónoma para su recuperación, reutilización, o reciclado. Según operación enumerada R 04 de acuerdo con la orden MAM 304/2002 por la que se publican las operaciones de valorización y eliminación de residuos.|
+~T|C.8.4|Separación manual de residuos en obra por fracciones según normativa vigente. Incluye mano de obra en trabajos de separación y mantenimiento de las instalaciones de separación de la obra.|
+~T|C.8.5|Tasa para el alquiler de un contenedor para el almacenamiento en obra de residuos de construcción y demolición, sin incluir transporte ni gestión.|
+~T|C.8.6|Tasa para el transporte de residuos no peligrosos de construcción y demolcion desde la obra hasta las instalaciones de un gestor autorizado por la comunidad autonoma hasta un máximo de 20 km, sin incluir gestión de los residuos.|
+~T|C.8.7|Tasa para el transporte de residuos peligrosos de construcción y demolición desde la bora hasta las instalaicones de un gestor autorizado por la comunidad autonoma. Sin incluir gestión de residuos.	|
+~T|C.8.8|RESIDUOS DE TIERRAS DE EXCAVACION. RCD-NIVEL I-NATURALEZA PÉTREA Incluyendo transporte y gestión en planta.
+Tasa para el envio directo de residuos  a un gestor final autorizado por la comunidad autónoma correspondiente, para su valorización,  de acuerdo con la orden MAN 304/2002 por la que se publican las operaciones de valorización y eliminación de residuos.|
+~T|CVBC|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. ..... m (modelo P5) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|CVNCNV|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,80x3,40 m (modelo P1) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|DLC020|Levantado de carpintería acristalada de madera de cualquier tipo situada en fachada, con medios manuales, sin deteriorar los elementos constructivos a los que está sujeta, y carga manual sobre camión o contenedor.El precio incluye el levantado de las hojas, de los marcos, de los tapajuntas, de los herrajes.|
+~T|FD|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,70x2.50 m (modelo V2) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|GGHK|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,40x2.40 m (modelo P6) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|HED010|Recibido de carpintería de madera de hasta 6 m² de superficie.|
+~T|LVC010|Doble acristalamiento translucido y/o transparente, de baja emisividad térmica y seguridad (laminar), de color azul 6/8/6+6, conjunto formado por vidrio exterior Float color azul 6 mm cámara de aire deshidratada con perfil separador de aluminio y doble sellado perimetral, de 8 mm, y vidrio interior laminar de baja emisividad térmica 6+6 mm compuesto por dos lunas de vidrio de 6 mm, unidas mediante una lámina incolora de butiral de polivinilo; espesor total 26 mm, fijado sobre carpintería con acuñado mediante calzos de apoyo perimetrales y laterales, sellado en frío con silicona sintética incolora, compatible con el material soporte.|
+~T|M02TT010A|Transporte de tierras al vertedero, a una distancia menor de 10 km., considerando ida y vuelta, con camión basculante cargado a mano o con medios mecanicos  y canon de vertedero y el impuesto de la comunidad autónoma correspondiente de vertidos y con p.p. de medios auxiliares.|
+~T|MT0021|Tween 20 en agua desionizada para limpieza en dosificación 1:99, confeccionado en obra.|
+~T|MT0024|Plaste de aguaplast acabados hidratado en agua desionizada en dosificación 50:50, confeccionado en obra y mezclado a mano.|
+~T|MT0031|Disolución de Acril 33 en agua desionizada en dosificación 10:90, confeccionado en obra.|
+~T|MT0035|Yeso odontológico hidratado en agua desionizada en dosificación 20:80, confeccionado en obra y mezclado a mano.|
+~T|MT0056|Disolución de Paraloid B72 en xileno en dosificación 5:95, confeccionado en obra.|
+~T|MT0060| Benzotriazol en acetona en dosificación 3:97, confeccionado en obra.|
+~T|MTSS033|Bolsa de hielo, caja de guantes, caja de apósitos, paquete de algodón, rollo de esparadrapo, caja de analgésico de ácido acetilsalicílico, caja de analgésico de paracetamol, botella de agua oxigenada, botella de alcohol de 96°, frasco de tintura de yodo para el botiquín de urgencia colocado en la caseta de obra, durante el transcurso de la obra.|
+~T|RIP030|Aplicación manual de dos manos de pintura plástica color a elegir, acabado mate, textura lisa, la primera mano diluida con un 20% de agua y la siguiente sin diluir, (rendimiento: 0,1 l/m² cada mano); previa aplicación de una mano de imprimación a base de copolímeros acrílicos en suspensión acuosa, sobre paramento interior de yeso o escayola, vertical, de más de 3 m de altura.|
+~T|asdf|Barandilla en el perimetro del muro del patio de 1 metro de altura, formada por marco de tubo cuadrado PSD galvanizado, con mallazo de 100x50x4 galvanizado, sujetos a pilastas de cuadrado de 40x40 mm galvanizadas cada metro, atornillado a frente de obra, pasamanos de 40mm de diámetro y pletinas de anclaje a frontal de muro, todo ello termolacado en RAL 1013 O similar.|
+~T|cgncn|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 2,00x3,50m (modelo P5) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|cgntyh|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,80x2,60 m (modelo V2) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|dfbd|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior y marco superior fijo en medio punto, de medidas aprox. 1,90x3,50 m (modelo P3) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|dfgdf|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,70x2,50 m (modelo V1) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla, y premarco.|
+~T|dfgdfdfgy|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,30x2,50 m (modelo P2) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|dfhtrfh|Carpintería exterior de madera de pino lacada en blanco y marco superior fijo curvo, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,40x2.40 m (modelo P6) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|fgjfgj|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 2,00x3,50m (modelo P4) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|fgnff|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,10x2.50 m (modelo P3) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|ghkgh|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. trono 2m (modelo P5) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|hgjgh|Carpintería exterior de madera de pino lacada en blanco, con una hoja abisagrada batientes, de apertura hacia el interior, de medidas aprox. 1,40x2.00 m (modelo V3) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|jnk.jk.|Carpintería exterior de madera de pino lacada en blanco, con una hoja abisagrada batientes, de apertura hacia el interior, de medidas aprox. 1,40x2.00 m (modelo V3) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|sfsdf|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 1,70x2,50 m (modelo V1) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|vbmvbm|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior y marco superior fijo en medio punto, de medidas aprox. 1,80x3.40 m (modelo P4) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~T|xcbxc|Carpintería exterior de madera de pino lacada en blanco, con dos hojas abisagradas batientes, de apertura hacia el interior, de medidas aprox. 2,00x3,50 m (modelo P1) y marco de 10 cm x 10 cm, junquillos, tapajuntas y vierteaguas en el perfil inferior, con capacidad para recibir el acristalamiento y diseño de molduras igual que las existentes; con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E1200, según UNE-EN 12208 y clasificación a la resistencia a la carga del viento clase 5, según UNE-EN 12210; herraje perimetral de cierre y seguridad, sistema de apertura y manilla con premarco.|
+~M|C.1#\C.1.1|1\1\|148.5|\Salón del Trono\1\75\\\\Comedor de Gala\1\54\\\\Recibidor\1\19.5\\\|
+~M|C.1#\C.1.2|1\2\|1|\\1\\\\|
+~M|C.1#\C.1.3|1\3\|301.67|\Salón del Trono\1\129.25\\\\Comedor\1\77.55\\\\Recibidor\1\35.57\\\\Hall de entrada\1\59.3\\\|
+~M|C.1#\C.1.4|1\4\|44|\Salón del Trono\1\19.5\\\\Comedor\1\12.1\\\\Recibidor\1\0.4\\\\Escalera\1\12\\\|
+~M|C.2#\C.2.1|2\1\|7|\\7\\\\|
+~M|C.2#\C.2.2|2\2\|2|\\2\\\\|
+~M|C.2#\C.2.3|2\3\|1|\\1\\\\|
+~M|C.2#\C.2.4|2\4\|6|\\6\\\\|
+~M|C.2#\C.2.5|2\5\|2|\\2\\\\|
+~M|C.2#\C.2.6|2\6\|2|\\2\\\\|
+~M|C.2#\C.2.7|2\7\|2|\\2\\\\|
+~M|C.3#\C.3.1|3\1\|38|\Salón del Trono\1\19.5\\\\Comedor\1\12.1\\\\Recibidor\1\0.4\\\\Hall de entrada\1\6\\\|
+~M|C.3#\C.3.2|3\2\|17.6|\Salón del Trono\1\7.8\\\\Comedor\1\4.84\\\\Recibidor\1\0.16\\\\Hall de entrada\1\4.8\\\|
+~M|C.3#\C.3.3|3\3\|38|\Salón del Trono\1\19.5\\\\Comedor\1\12.1\\\\Recibidor\1\0.4\\\\Hall de entrada\1\6\\\|
+~M|C.3#\C.3.4|3\4\|44|\Salón del Trono\1\19.5\\\\Comedor\1\12.1\\\\Recibidor\1\0.4\\\\Hall de entrada\1\12\\\|
+~M|C.3#\C.3.5|3\5\|44|\Salón del Trono\1\19.5\\\\Comedor\1\12.1\\\\Recibidor\1\0.4\\\\Hall de entada\1\12\\\|
+~M|C.3#\C.3.6|3\6\|8.5|\Salón del trono\1\8.5\\\|
+~M|C.3#\C.3.7|3\7\|742.02|\Salón del Trono\1\356.88\\\\Comedor\1\235.51\\\\Recibidor\1\78\\\\Hall de entada\1\71.63\\\|
+~M|C.3#\C.3.8|3\8\|180|\Salón del Trono\1\85.8\\\\Comedor\1\62.7\\\\Recibidor\1\17.1\\\\Hall de entada\1\14.4\\\|
+~M|C.3#\C.3.9|3\9\|785.66|\Salón del Trono\1\376.38\\\\Comedor\1\247.25\\\\Recibidor\1\78.4\\\\Hall de entada\1\83.63\\\|
+~M|C.4.1#\C.4.1.1|4\1\1\|614.62|\Salón del Trono\1\354.43\\\\Comedor\1\172.22\\\\Recibidor\1\87.97\\\|
+~M|C.4.1#\C.4.1.2|4\1\2\|45.61|\Salón del Trono\1\24.41\\\\Comedor\1\4.6\\\\Recibidor\1\5.5\\\\Hall de entrada\1\11.1\\\|
+~M|C.4.1#\C.4.1.3|4\1\3\|16.36|\Salón del Trono\1\9.3\\\\Comedor\1\3.3\\\\Recibidor\1\2.1\\\\Hall de entrada\1\1.66\\\|
+~M|C.4.1#\C.4.1.4|4\1\4\|23.5|\Salón del Trono\1\6.2\\\\Comedor\1\2.2\\\\Recibidor\1\14\\\\Hall de entada\1\1.1\\\|
+~M|C.4.1#\C.4.1.5|4\1\5\|10.2|\Salón del Trono\1\10\0.62\\\Comedor\1\10\0.26\\\Recibidor\1\10\0.14\\|
+~M|C.4.1#\C.4.1.6|4\1\6\|30.9|\Salón del Trono\1\30.9\\\|
+~M|C.4.1#\C.4.1.7|4\1\7\|30.9|\Salón del Trono\1\30.9\\\|
+~M|C.4.1#\C.4.1.8|4\1\8\|3|\Comedor\1\2\\\\Hall de entrada\1\1\\\|
+~M|C.4.1#\C.4.1.9|4\1\9\|16.6|\Recibidor\1\5.5\\\\Hall de entrada\1\11.1\\\|
+~M|C.4.1#\C.4.1.10|4\1\10\|87.97|\Recibidor\1\87.97\\\|
+~M|C.4.2#\C.4.2.1|4\2\1\|143.11|\Salón del Trono\1\110\\\\Comedor\1\33.11\\\|
+~M|C.4.2#\C.4.2.2|4\2\2\|7.15|\Salón del Trono\1\5.5\\\\Comedor\1\1.65\\\|
+~M|C.4.2#\C.4.2.3|4\2\3\|0.66|\Comedor\1\0.66\\\|
+~M|C.4.2#\C.4.2.4|4\2\4\|110|\Salón del Trono\1\110\\\|
+~M|C.4.2#\C.4.2.5|4\2\5\|110|\Salón del Trono\1\110\\\|
+~M|C.4.2#\C.4.2.6|4\2\6\|1|\Recibidor\1\0.5\\\\Comedor\1\0.5\\\|
+~M|C.4.2#\C.4.2.7|4\2\7\|33.11|\Comedor\1\33.11\\\|
+~M|C.4.3#\C.4.3.1|4\3\1\|2|\Escalera\2\\\\|
+~M|C.4.3#\C.4.3.2|4\3\2\|2|\Escalera\2\\\\|
+~M|C.4.3#\C.4.3.3|4\3\3\|2|\Escalera\2\\\\|
+~M|C.4.3#\C.4.3.4|4\3\4\|2|\Escalera\2\\\\|
+~M|C.4.3#\C.4.3.5|4\3\5\|2|\Escalera\2\\\\|
+~M|C.4.3#\C.4.3.6|4\3\6\|2|\Escalera\2\\\\|
+~M|C.5.1#\C.5.1.1|5\1\1\|145|\\1\145\\\|
+~M|C.5.1#\C.5.1.2|5\1\2\|300|\\1\300\\\|
+~M|C.5.2#\DLC020|5\2\1\|61.02|\V1\2\1.7\2.5\\\P1\2\1.8\3.4\\\P3\3\1.1\2.5\\\P4\1\1.9\3.4\\\V2\1\1.7\2.5\\\TRONO\2\2\3\\\P6\2\1.4\2.4\\\V3\1\1.3\2\\|
+~M|C.5.2#\sfsdf|5\2\2\|2|\\2\\\\|
+~M|C.5.2#\xcbxc|5\2\3\|2|\\2\\\\|
+~M|C.5.2#\dfgdfdfgy|5\2\4\|3|\\3\\\\|
+~M|C.5.2#\dfbd|5\2\5\|1|\\1\\\\|
+~M|C.5.2#\cgntyh|5\2\6\|1|\\1\\\\|
+~M|C.5.2#\fgjfgj|5\2\7\|1|\\1\\\\|
+~M|C.5.2#\cgncn|5\2\8\|1|\\1\\\\|
+~M|C.5.2#\dfhtrfh|5\2\9\|2|\\2\\\\|
+~M|C.5.2#\jnk.jk.|5\2\10\|1|\\1\\\\|
+~M|C.5.2#\HED010|5\2\11\|14|\\14\\\\|
+~M|C.5.2#\LVC010|5\2\12\|52.66|\V1\2\1.7\2.5\\\P1\2\1.8\2.6\\\P3\3\1.1\1.75\\\P4\1\1.9\2.7\\\V2\1\1.7\2.5\\\TRONO\2\2\3\\\P6\2\1.4\1.8\\\V3\1\1.3\2\\|
+~M|C.5.2#\RIP030|5\2\13\|500|\\1\500\\\|
+~M|C.6#\C.6.1|6\1\|1|\\1\\\\|
+~M|C.6#\C.6.2|6\2\|1|\\1\\\\|
+~M|C.6#\C.6.3|6\3\|1|\\1\\\\|
+~M|C.7.1#\C.7.1.1|7\1\1\|7|\\7\\\\|
+~M|C.7.1#\C.7.1.2|7\1\2\|7|\\7\\\\|
+~M|C.7.1#\C.7.1.3|7\1\3\|1|\\1\\\\|
+~M|C.7.1#\C.7.1.4|7\1\4\|1|\\1\\\\|
+~M|C.7.1#\C.7.1.5|7\1\5\|5|\\1\5\\\|
+~M|C.7.1#\C.7.1.6|7\1\6\|1|\\1\\\\|
+~M|C.7.1#\C.7.1.7|7\1\7\|1|\\1\\\\|
+~M|C.7.1#\C.7.1.8|7\1\8\|7|\\7\\\\|
+~M|C.7.1#\C.7.1.9|7\1\9\|1|\\1\\\\|
+~M|C.7.2#\C.7.2.1|7\2\1\|400|\\1\400\\\|
+~M|C.7.2#\C.7.2.2|7\2\2\|2|\\2\\\\|
+~M|C.7.2#\C.7.2.3|7\2\3\|10|\\10\\\\|
+~M|C.7.3#\C.7.3.1|7\3\1\|1|\\1\\\\|
+~M|C.7.3#\C.7.3.2|7\3\2\|1|\\1\\\\|
+~M|C.7.3#\C.7.3.3|7\3\3\|1|\\1\\\\|
+~M|C.7.4#\C.7.4.1|7\4\1\|15|\\15\\\\|
+~M|C.7.4#\C.7.4.2|7\4\2\|15|\\15\\\\|
+~M|C.7.4#\C.7.4.3|7\4\3\|15|\\15\\\\|
+~M|C.7.4#\C.7.4.4|7\4\4\|15|\\15\\\\|
+~M|C.7.4#\C.7.4.5|7\4\5\|100|\\100\\\\|
+~M|C.7.4#\C.7.4.6|7\4\6\|5|\\5\\\\|
+~M|C.7.4#\C.7.4.7|7\4\7\|4|\\4\\\\|
+~M|C.7.4#\C.7.4.8|7\4\8\|5|\\5\\\\|
+~M|C.7.4#\C.7.4.9|7\4\9\|10|\\10\\\\|
+~M|C.7.4#\C.7.4.10|7\4\10\|20|\\20\\\\|
+~M|C.7.4#\C.7.4.11|7\4\11\|800|\\800\\\\|
+~M|C.7.4#\C.7.4.12|7\4\12\|800|\\800\\\\|
+~M|C.7.4#\C.7.4.13|7\4\13\|10|\\10\\\\|
+~M|C.7.4#\C.7.4.14|7\4\14\|10|\\10\\\\|
+~M|C.7.4#\C.7.4.15|7\4\15\|10|\\10\\\\|
+~M|C.7.4#\C.7.4.16|7\4\16\|15|\\15\\\\|
+~M|C.7.4#\C.7.4.17|7\4\17\|5|\\5\\\\|
+~M|C.7.5#\C.7.5.1|7\5\1\|1|\\1\\\\|
+~M|C.7.5#\C.7.5.2|7\5\2\|1|\\1\\\\|
+~M|C.8#\C.8.1|8\1\|84.67|\\1\84.67\\\|
+~M|C.8#\C.8.2|8\2\|24.86|\\1\24.86\\\|
+~M|C.8#\C.8.3|8\3\|26.72|\\1\26.72\\\|
+~M|C.8#\C.8.4|8\4\|136.25|\NIVEL II-PETREO\84.67\\\\\NIVEL II--NO PETREO\24.86\\\\\NIVEL ii-PELIGROSO\26.72\\\\|
+~M|C.8#\C.8.5|8\5\|136.25|\NIVEL II-PETREO\84.67\\\\\NIVEL II--NO PETREO\24.86\\\\\NIVEL ii-PELIGROSO\26.72\\\\|
+~M|C.8#\C.8.6|8\6\|109.53|\NIVEL II-PETREO\84.67\\\\\NIVEL II--NO PETREO\24.86\\\\|
+~M|C.8#\C.8.7|8\7\|26.72|\NIVEL ii-PELIGROSO\26.72\\\\|

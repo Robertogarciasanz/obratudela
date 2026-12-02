@@ -1,0 +1,386 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\2\2\3\2\2\2\2\EUR\|0\13\6\\21|2\2\\3\2\\2\2\2\-9\2\2\2\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|PRESUPUESTO##||INSTALACION SOLAR FOTOVOLTAICA AUTOCONSUMO|70689.12|210205|0|
+~T|PRESUPUESTO##| INSTALACION SOLAR FOTOVOLTAICA PARA AUTOCONSUMO|
+~D|PRESUPUESTO##
+|1#\\1
+\2#\\1
+\3#\\1
+\4#\\1
+\5#\\1
+\6#\\1
+\7#\\1
+\8#\\1
+\9#\\1
+\|
+~C|1#||PLACAS FOTOVOLTAICAS|22807.2|210205|0|
+~D|1#
+|MODULO.FV\\170
+\|
+~C|MODULO.FV|Ud|Módulo solar fotovoltaico de células de silicio monocristalino,Jinko solar modeloTiger Neo 72HL4-V 590W potencia máxima (Wp) 590W, tensión a máxima potencia (Vmp)43.71 V,intensidad a máxima potencia (Imp) 13.5 A, tensión en circuito abierto (Voc) 52.47 o similar|134.16|310725|0|
+~T|MODULO.FV| Módulo solar fotovoltaico de células de silicio monocristalino,Jinko solar modeloTiger Neo 72HL4-V 590W potencia máxima (Wp) 590W, tensión a máxima potencia (Vmp)43.71 V,intensidad a máxima potencia (Imp) 13.5 A, tensión en circuito abierto (Voc) 52.47 o similar  .Incluso accesorios de montaje y material de conexionado eléctrico. Totalmente montado,conexionado y probado.
+Incluye: Colocación y fijación del módulo. Conexionado.|
+~C|2#||ESTRUCTURA|8796.19|210205|0|
+~D|2#
+|soporte.cemento\\1
+\|
+~C|soporte.cemento|u|Soporte cemento|8796.19|211220|0|
+~T|soporte.cemento|El sistema Solarbloc® O SIMILAR permite fijar los módulos solares directamente al soporte sin utilizar
+estructura metálica. Los soportes Solarbloc® 10º
+
+Características de Solarbloc®:
+· Sistema de montaje FV de un sólo componente.
+· Soporte auto-lastrado, fabricado en hormigón.
+· Resistencia y larga durabilidad a los agentes atmosféricos.
+· Fijación del panel mediante carril de hormigón incorporado al soporte.
+· Elimina la estructura metálica.
+· Elimina el proceso de perforado y anclajes a la cubierta.
+· Acorta el tiempo de montaje de las instalaciones FV.|
+~D|soporte.cemento
+|soporte_cemento\\170
+\%\\0.01
+\|
+~C|soporte_cemento|u|Soportecemento|51.23|310725|3|
+~T|soporte_cemento|El sistema Solarbloc® O SIMILAR permite fijar los módulos solares directamente al soporte sin utilizar
+estructura metálica. Los soportes Solarbloc® 15º
+
+Características de Solarbloc®:
+· Sistema de montaje FV de un sólo componente.
+· Soporte auto-lastrado, fabricado en hormigón.
+· Resistencia y larga durabilidad a los agentes atmosféricos.
+· Fijación del panel mediante carril de hormigón incorporado al soporte.
+· Elimina la estructura metálica.
+· Elimina el proceso de perforado y anclajes a la cubierta.
+· Acorta el tiempo de montaje de las instalaciones FV.|
+~C|%|%|Medios auxiliares|0||%|
+~C|3#||INVERSOR|5591.96|210205|0|
+~D|3#
+|INVERSORbB\\1
+\SIST.MONITORIZACION\\1
+\|
+~C|INVERSORbB|Ud|Inversores|5106|211220|0|
+~T|INVERSORbB|
+Suministro e instalación de Inversor trifásico para conexión a red Marca HUAWEI modelo SU2000 100KTL-M0 o similar para conexión a red.
+Incluso Smart Meter que envía la información más completa al sistema de monitorización, consiguiendo además, que el inversor no incluya energía a la red eléctrica.
+Incluso accesorios necesarios para su correcta instalación. Totalmente montado, conexionado y probado.
+Incluye: Montaje, fijación y nivelación. Conexionado, y en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002..
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto|
+~D|INVERSORbB
+|mt35sol020byyb\\1
+\|
+~C|mt35sol020byyb|Ud|Inversor trifásico para conexión a red Marca Inversor Inversor HUAWEI modelo SUN2000-100KTL-M2|5106|310725|3|
+~T|mt35sol020byyb|El Inversor de Conexión a Red Marca Inversor HUAWEI modelo SUN2000-100KTL-M2 o similar 100kW es un inversor trifásico de conexión a red.  incorporan 10 MPPT o seguidores del punto de máxima potencia,can 2 entradas cada seguidor. Es idóneo para instalaciones de autoconsumo de pequeña potencia.
+Totalmente instalada, conectada y en correcto estado de funcionamiento, según NT-IEEV/89 y Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|SIST.MONITORIZACION|Ud|Sistema de monitorización|485.96|310725|0|
+~T|SIST.MONITORIZACION|Lecturas de medidor de alta precisión para monitoreo de producción / consumo
+Importar / Exportar lecturas de medidor para la funcionalidad de limitación de exportación
+Pequeño y fácil de instalar: cabe en un panel eléctrico estándar
+Admite instalaciones residenciales, comerciales y de servicios públicos.
+Admite terminación de línea RS485|
+~C|4#||CUADROS C.C./C.A. + CONTADOR BIDIRECIONAL|2903.15|100203|0|
+~D|4#
+|cicuito.continuab\\1
+\cicuito.alternab\\1
+\Cont_bidirec\\1
+\|
+~C|cicuito.continuab|UD|Cuadro de mando y protección en corriente continua|1023.77|211220|0|
+~T|cicuito.continuab|Suministro y Montaje de Cuadro de mando y protección en corriente continua para alimentación de inversores de 100 KW, compuesto por:
+
+-1 Armario clase II de dimensiones necesarias para albergar los mecanismos de protección
+-16 Fusible 10*38 gG
+-16 PORTAFUSIBLE CARRIL DIN, 32A, 500V de "SCHNEIDER ELECTRIC" o similar, 
+
+Totalmente instalado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|cicuito.continuab
+|PIEM10b\\1
+\fusible\\34
+\portaf\\34
+\|
+~C|PIEM10b|u|Armario metalico|245.17|310725|3|
+~T|PIEM10b|Armario clase II de dimensiones necesarias para albergar los mecanismos de protección, con juntas de goma, puerta frontal reversible y cerradura doble, para fijación de elementos de montaje por espárragos.Accesorios, pequeño material, Totalmente instalado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~A|PIEM10b|armario\cerrajeria\doble\electricidad\instalacion\metal\puerta\|
+~C|fusible|u|fusible 16*38 gG|12.9|310725|3|
+~T|fusible|FUSIBLE CILINDRICO 16A 16*38 Curva gG
+Alto poder de corte. Contactos de cobre plateado. Apto para funcionar con corriente continua y corriente alterna. Construido con tubos cerámicos.Accesorios, pequeño materialTotalmente instalado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~A|fusible|bipolar\conductor\diferencial\electricidad\instalacion\intensidad\|
+~C|portaf|u|PORTAFUSIBLE CARRIL DIN, 32A, 500V|10|310725|3|
+~T|portaf|Porta fusible en Montaje sobre Carril DIN, 32 A, 500V de "SCHNEIDER ELECTRIC" o similar; para tamaño de fusible: 10,3mm x 38mm. Accesorios, pequeño material,Totalmente instalado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~A|portaf|bipolar\conductor\diferencial\electricidad\instalacion\intensidad\|
+~C|cicuito.alternab|UD|Cuadro de mando y protección de alterna|1519.92|031220|0|
+~T|cicuito.alternab|Suministro y montaje de Cuadro de mando y protección de alterna metálico, de superficie, con puerta transparente, grado de protección IP 40, aislamiento clase II, de 1050x650x250 mm, apilable con otros armarios, con techo, suelo y laterales desmontables por deslizamiento (sin tornillos), cierre de seguridad, escamoteable, con llave, acabado con pintura epoxi, microtexturizado. para la siguiente Aparamenta para el Circuito corriente alterna, formado por 
+
+-1 Armario metalico necesario para abarcar lementos de proteccion
+-1 Diferencial tetrapolar 40 A 30mA clase A, modelo iID A9R21440 "SCHNEIDER ELECTRIC", de 72x96x69 mm, montaje sobre carril DIN, con conexión mediante bornes de caja para cables de cobre, según UNE-EN 61008-1;
+-1 Magnetotérmico tetrapolar de 40A 400V poder de corte 6 kA, curva C, modelo iC60N A9F79432 "SCHNEIDER ELECTRIC", de 72x85x78,5 mm, grado de protección IP 20, montaje sobre carril DIN (35 mm), según UNE-EN 60898-1
+-2 Interruptor protector contra las sobretensiones transitorias/temporales, tipo 2 (onda 8/20 µs), con interruptor automático de final de vida útil con poder de corte 25 kA y cartucho extraíble, tetrapolar (3P+N), nivel de protección 1,5 kV, intensidad máxima de descarga 20 kA, modelo iQuick PRD A9L16297 "SCHNEIDER ELECTRIC", con contacto de señalización, de 131,5x103,9x75,9 mm, grado de protección IP 20, montaje sobre carril DIN (35 mm), según IEC 61643-11.
+
+Con  Accesorios, pequeño material, Totalmente instalado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.
+Incluye: Colocación y fijación del elemento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|cicuito.alternab
+|PIEM10bb\\1
+\EIEL.4sfbec\\1
+\EIEL.3dbcaaac\\1
+\EIEL.4qfbbc\\1
+\PIEM14db\\1
+\|
+~C|PIEM10bb|u|Armario metalico|326.58|310725|3|
+~T|PIEM10bb|Armario clase II de dimensiones necesarias para albergar los mecanismos de protección, con juntas de goma, puerta frontal reversible y cerradura doble, para fijación de elementos de montaje por espárragos.Accesorios, pequeño material, Totalmente instalado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~A|PIEM10bb|armario\cerrajeria\doble\electricidad\instalacion\metal\puerta\|
+~C|EIEL.4sfbec|u|Intr mgnt 125A 4p C 25kA|336.02||0|
+~T|EIEL.4sfbec|Suministro e instalación de interruptor magnetotérmico automático gama terciario/industrial, de intensidad nominal 125A tetrapolar, hasta 400V, con curva de disparo tipo C, poder de corte nominal de 25kA y poder de corte de servicio de 18.25kA, totalmente instalado, conectado y en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEL.4sfbec
+|MOOE.8a\\0.4
+\PIED50sfbec\\1
+\%\\0.02
+\|
+~C|MOOE.8a|h|Oficial Seguridad y Salud|15.96|090697|1|
+~T|MOOE.8a|Oficial 1° electricidad.|
+~A|MOOE.8a|electricidad\mano\obra\oficial\|
+~C|PIED50sfbec||Intr mgnt 125A 4p C 25kA|323.05||3|
+~T|PIED50sfbec|Interruptor magnetotérmico automático gama terciario/industrial, de intensidad nominal 125A tetrapolar, hasta 400V, con curva de disparo tipo C, poder de corte nominal de 25kA y poder de corte de servicio de 18.25kA.|
+~C|EIEL.3dbcaaac|u|Intr difl 80A 4p 300mA AC inst man|523.71|310725|0|
+~T|EIEL.3dbcaaac|Suministro e instalación de interruptor diferencial tetrapolar de 80A de intensidad nominal, con intensidad nominal de defecto 300mA, clase AC, para corrientes diferenciales alternas senoidales ordinarias, tiempo de disparo instantáneo, de rearme manual y gama terciario/industrial, totalmente instaladado y en correcto estado de funcionamiento, conectado según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEL.3dbcaaac
+|MOOE.8a\\0.323
+\EIEL.4sfbbc\\1
+\PIED.1dbcaaac\\1
+\%\\0.02
+\|
+~C|EIEL.4sfbbc|u|Intr mgnt 125A 4p C 10kA|311.32||0|
+~T|EIEL.4sfbbc|Suministro e instalación de interruptor magnetotérmico automático gama terciario/industrial, de intensidad nominal 125A tetrapolar, hasta 400V, con curva de disparo tipo C y poder de corte nominal de 10kA , totalmente instalado, conectado y en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEL.4sfbbc
+|MOOE.8a\\0.4
+\PIED50sfbbc\\1
+\%\\0.02
+\|
+~C|PIED50sfbbc||Intr mgnt 125A 4p C 10kA|298.84||3|
+~T|PIED50sfbbc|Interruptor magnetotérmico automático gama terciario/industrial, de intensidad nominal 125A tetrapolar, hasta 400V, con curva de disparo tipo C y poder de corte nominal de 10kA .|
+~C|PIED.1dbcaaac|u|Intr difl 80A tetrap 300mA AC inst man|196.96|310725|3|
+~T|PIED.1dbcaaac|Interruptor diferencial tetrapolar de 80A de intensidad nominal, con intensidad nominal de defecto 300mA, clase AC, para corrientes diferenciales alternas senoidales ordinarias, tiempo de disparo instantáneo, de rearme manual y gama terciario/industrial.|
+~C|EIEL.4qfbbc|u|Intr mgnt 80A 4p C 10kA|234.04|310725|0|
+~T|EIEL.4qfbbc|Suministro e instalación de interruptor magnetotérmico automático gama terciario/industrial, de intensidad nominal 80A tetrapolar, hasta 400V, con curva de disparo tipo C y poder de corte nominal de 10kA , totalmente instalado, conectado y en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEL.4qfbbc
+|MOOE.8a\\0.34
+\PIED50qfbbc\\1
+\%\\0.02
+\|
+~C|PIED50qfbbc||Intr mgnt 80A 4p C 10kA|224.02|310725|3|
+~T|PIED50qfbbc|Interruptor magnetotérmico automático gama terciario/industrial, de intensidad nominal 80A tetrapolar, hasta 400V, con curva de disparo tipo C y poder de corte nominal de 10kA .|
+~C|PIEM14db|u|Interruptor protector contra las sobretensiones transitorias/ temporales|99.57|310725|3|
+~T|PIEM14db| Interruptor protector contra las sobretensiones transitorias/temporales, tipo 2 (onda 8/20 µs), con interruptor automático de final de vida útil con poder de corte 25 kA y cartucho extraíble, tetrapolar (3P+N), nivel de protección 1,5 kV, intensidad máxima de descarga 20 kA, modelo iQuick PRD A9L16297 "SCHNEIDER ELECTRIC", con contacto de señalización, de 131,5x103,9x75,9 mm, grado de protección IP 20, montaje sobre carril DIN (35 mm), según IEC 61643-11, totalmente instalado, conectado y en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~A|PIEM14db|automatico\bipolar\conductor\electricidad\instalacion\intensidad\magnetotermico\trifasico\|
+~C|Cont_bidirec|UD|Seccionador rotacional, Monofásico-Trifásico Directo MAXGE 125A|359.46|310725|0|
+~T|Cont_bidirec|Suministro e instalación de seccionador con mando rotativo, tetrapolar (4P), intensidad nominal 125 A, con fusible T00, de 202x162x190 mm. Totalmente montado, conexionado y probado., Totalmente instalado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.
+
+Incluye: Montaje y conexionado del  elemento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto|
+~C|5#||SUMINISTRO CABLEADO|25012.26|100203|0|
+~T|5#|SUMINISTRO CABLEADO
+- Conduccion 4x 10mm2 Cu
+- Conduccion 2x6mm2 Cu
+- Conductor equipotencial|
+~D|5#
+|EIEL.1daabd\\545
+\EIEC11b\\545
+\EIEE.7abaaf\\5
+\EIEL.1dbabj\\78
+\|
+~C|EIEL.1daabd|m|Línea Cu solar (AS) monf 0.6/1kV 3x6mm2|14.1|310725|0|
+~T|EIEL.1daabd|Suministro y tendido de línea monofásica formada por 3 cables RZ1-K (AS) unipolares (fase+neutro+tierra) no propagadores del incendio y con emisión de humos y opacidad reducida, de 0.6/1kV de tensión nominal, constituidos por conductores de cobre flexible de 6mm2 de sección para las fases y 6mm2 para el cable de tierra, con aislamiento solar de polietileno reticulado y cubierta de poliolefina, instalada bajo tubo, canal protectora o bandeja (no incluidos en el precio), incluso parte proporcional de pequeño material y piezas especiales, totalmente instalada, conectada y en correcto estado de funcionamiento, según Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEL.1daabd
+|MOOE11a\\0.163
+\MOOE.8a\\0.081
+\PIEC.1daabd\\2.1
+\PIEC.1daabd\\1.05
+\%\\0.02
+\|
+~C|MOOE11a|h|Especialista electricidad|16.37||1|
+~T|MOOE11a|Especialista electricidad.|
+~C|PIEC.1daabd|m|Cbl Cu RZ1-K (AS) 0.6/1kV 1x6mm2|3.13|310725|3|
+~T|PIEC.1daabd|Cable unipolar de cobre tipo RZ1-K (AS) no propagador del incendio y con emisión de humos y opacidad reducida, para una tensión de 0.6/1kV formado por 1 condutor de 6mm de sección con aislamiento de polietileno reticulado y cubierta de poliolefina, conforme al Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|EIEC11b|m|Canal de suelo PVC 75X18mm|11.91|310725|0|
+~T|EIEC11b|Canal de suelo de PVC para canalización de todo tipo de cables de señal o baja tensión, con tapa ovalada y dos tabiques separadores, de dimensiones 75X18mm, suministrada en tramos de 2m de longitud, instalada y sin incluir cableado, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEC11b
+|MOOE11a\\0.014
+\PIET11b\\1.05
+\%\\0.02
+\|
+~C|PIET11b||Canal de suelo PVC 75x18|10.9|310725|3|
+~T|PIET11b|Canal de suelo de PVC para canalización de todo tipo de cables de señal o baja tensión, con tapa ovalada y dos tabiques separadores, de dimensiones 75x18mm, suministrada en tramos de 2m de longitud, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|EIEE.7abaaf||Der indv trf cb Cu unipolar 450/750V 5x50mm2|75.87|310725|0|
+~T|EIEE.7abaaf|Suministro e instalación de derivación individual trifásica con una tensión asignada de 450/750V compuesta por 5 cables unipolares de cobre de 50mm2 de sección (3 fases+neutro+tierra) no propagadores del incendio y con emisión de humos y opacidad reducida, instalada bajo tubo, canal protectora o bandeja (no incluidos en el precio), incluso cable de mando rojo de 1.5 mm2 de sección, parte proporcional de elementos de sujeción y piezas especiales, totalmente instalada, conectada y en correcto estado de funcionamiento, según Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEE.7abaaf
+|MOOE11a\\0.065
+\MOOE.8a\\0.032
+\PIEC.1caaai\\5.25
+\PIEC.1caaaa\\1.05
+\%\\0.02
+\|
+~C|PIEC.1caaai|m|Cbl Cu H07Z1-K (AS) 450/750V 1x50mm2|13.79|310725|3|
+~T|PIEC.1caaai|Cable unipolar de cobre tipo H07Z1-K (AS) no propagador del incendio para una tensión de 450/750V formado por 1 condutor de 50mm de sección con aislamiento con aislamiento termoplástico de baja emisión de humos y gases corrosivos (sin cubierta), conforme al Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|PIEC.1caaaa|m|Cbl Cu H07Z1-K (AS) 450/750V 1x1.5mm2|0.39|310725|3|
+~T|PIEC.1caaaa|Cable unipolar de cobre tipo H07Z1-K (AS) no propagador del incendio para una tensión de 450/750V formado por 1 condutor de 1.5mm de sección con aislamiento con aislamiento termoplástico de baja emisión de humos y gases corrosivos (sin cubierta), conforme al Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|EIEL.1dbabj|m|Línea Cu RZ1-K (AS) trif c/N 0.6/1kV 5x70mm2|134.07||0|
+~T|EIEL.1dbabj|Suministro y tendido de línea trifásica con neutro formada por 5 cables RZ1-K (AS) unipolares (3 fases+neutro+tierra) no propagadores del incendio y con emisión de humos y opacidad reducida, de 0.6/1kV de tensión nominal, constituidos por conductores de cobre flexible de 70mm2 de sección para las fases y 35mm2 para el cable de tierra, con aislamiento de polietileno reticulado y cubierta de poliolefina, instalada bajo tubo, canal protectora o bandeja (no incluidos en el precio), incluso parte proporcional de pequeño material y piezas especiales, totalmente instalada, conectada y en correcto estado de funcionamiento, según Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEL.1dbabj
+|MOOE11a\\0.12
+\MOOE.8a\\0.06
+\PIEC.1daabj\\4.2
+\PIEC.1daabh\\1.05
+\%\\0.02
+\|
+~C|PIEC.1daabj|m|Cbl Cu RZ1-K (AS) 0.6/1kV 1x70mm2|27.08||3|
+~T|PIEC.1daabj|Cable unipolar de cobre tipo RZ1-K (AS) no propagador del incendio y con emisión de humos y opacidad reducida, para una tensión de 0.6/1kV formado por 1 condutor de 70mm de sección con aislamiento de polietileno reticulado y cubierta de poliolefina, conforme al Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|PIEC.1daabh|m|Cbl Cu RZ1-K (AS) 0.6/1kV 1x35mm2|14.08||3|
+~T|PIEC.1daabh|Cable unipolar de cobre tipo RZ1-K (AS) no propagador del incendio y con emisión de humos y opacidad reducida, para una tensión de 0.6/1kV formado por 1 condutor de 35mm de sección con aislamiento de polietileno reticulado y cubierta de poliolefina, conforme al Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|6#||TOMA A TIERRA / EQUIPOTENCIALES|339.84|050803|0|
+~T|6#|TOMA A TIERRA / EQUIPOTENCIALES|
+~D|6#
+|equip.16\\1
+\|
+~C|equip.16|UD|Toma a Tierra y equipotenciales|339.84|080121|0|
+~T|equip.16|
+Suministro e instalación de toma de tierra y equipotenciales de la instalacion, compuesta por dos picas de acero cobreado de 2 m  de longitud cada una, hincadas en el terreno, unidas con cable conductor desnudo/aislado PVC  de cobre de 35/16 mm² de sección, conectadas a puente para comprobación. Incluso grapa abarcón para la conexión del electrodo con la línea de enlace y aditivos para disminuir la resistividad del terreno. Asi como la realización de la totalidad de los equipotenciales de la instalación, con las series de strings de cubierta, inversores, etcc...,  y el conexionado al TT del edificio.
+Incluye: Replanteo. Excavación con medios manuales. Eliminación de las tierras sueltas del fondo de la excavación. Hincado de las picas. Colocación de la arqueta de registro. Conexión de los electrodos con la línea de enlace. Relleno del trasdós. Conexionado a la red de tierra. Montaje, conexionado y comprobación de su correcto funcionamiento. Totalmente instalado, megado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.
+Criterio de medición de proyecto: Número de circuito previsto, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de circuito realmente ejecutadas según especificaciones de Proyecto.|
+~D|equip.16
+|16MM2bbd\\6
+\|
+~C|16MM2bbd|Ml|Conductor cobre aislado16 mm2|56.64|310725|3|
+~T|16MM2bbd|Conductor de toama de tierra y equipotencial de cobre aislado  16 mm2.Totalmente instalado,megado, conectado en correcto estado de funcionamiento, según el Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|7#||INSTALACIONES EXISTENTES|1758.94|210205|0|
+~D|7#
+|EIEE.8a\\2
+\EIEE.2bcaaab\\1
+\ACOND\\1
+\|
+~C|EIEE.8a|u|Nicho polígono prefabricado alojamiento CGPM|303.03|310725|0|
+~T|EIEE.8a|Suministro e instalación de hornacina prefabricada de hormigón tipo "nicho polígono" para alojamiento de Caja General de Protección y Medida de dimensiones exteriores 1.00x2.20x0.50m (anchoxaltoxfondo) con puerta de acero galvanizado con mirilla y fibras de refuerzo metálicas y propileno, colocada sobre base de hormigón, incluida la excavación y el relleno, totalmente instalada y comprobada.|
+~D|EIEE.8a
+|MOOA.8a\\0.851
+\MOOA10a\\0.85
+\PIEA.8a\\1
+\%\\0.02
+\|
+~C|MOOA.8a|h|Oficial 1ª construcción|23.58||1|
+~T|MOOA.8a|Oficial 1ª construcción.|
+~C|MOOA10a|h|Ayudante construcción|21.04||1|
+~T|MOOA10a|Ayudante construcción.|
+~C|PIEA.8a|u|Nicho polígono pref p/aloj CPM|259.14|310725|3|
+~T|PIEA.8a|Hornacina prefabricada tipo "nicho polígono" de hormigón para alojamiento de Caja General de Protección y Medida de 1.00m de ancho,  0.50m de fondo y 2.20m de alto de dimensiones exteriores, incluso puerta de acero galvanizado con mirilla, según NT-IEEV/89 y el Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|EIEE.2bcaaab|u|CGPM trif 198kV|590.61|310725|0|
+~T|EIEE.2bcaaab|Suministro e instalación empotrada de caja general de protección y medida individual para un suministro trifásico de 198kV compuesta por un 1 contador, bases cortacircuitos y bloque de comprobación, totalmente instalada, conectada y en correcto estado de funcionamiento, conforme al Reglamento Electrotécnico de Baja Tensión 2002.|
+~D|EIEE.2bcaaab
+|MOOA.8a\\0.851
+\MOOA12a\\0.85
+\MOOE.8a\\1.274
+\PIEA.2bcaaab\\1
+\%\\0.02
+\|
+~C|MOOA12a|h|Peón ordinario construcción|19.8||1|
+~T|MOOA12a|Peón ordinario construcción.|
+~C|PIEA.2bcaaab||CGPM trif 198kV|521.8|310725|3|
+~T|PIEA.2bcaaab|Caja general de protección y medida individual para un suministro trifásico de 198kV de potencia para montajes empotrados en intemperie con 1 contador, bases cortacircuitos y bloque de comprobación, conforme al Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|ACOND|Ud|REACONDICIONAR INSTALACIONES EXISTENTES|562.27|310725|0|
+~T|ACOND| REACONDICIONAR LAS INSTALACIONES EXISTENTES PARA CUMPLIR CON LAS NUEVAS NORMATIVAS Y POSIBILITAR EL VERTIDO A RED SEGUN CONDICIONES TECNOECONOMICAS DE LA EMPRESA DISTRIBUIDORA|
+~C|8#||OBRA CIVIL|1293.39|210205|0|
+~D|8#
+|EIEE.8a1\\1
+\EIED.1ba\\20
+\AMME.3baabb\\4.8
+\AMMR.6aaa\\3.2
+\AMMR.5bb\\1.6
+\|
+~C|EIEE.8a1|u|Armario alojamiento INVERSOR|411.71|310725|0|
+~T|EIEE.8a1|Suministro e instalación armario de obra para alojamiento de dimensiones interiores 1.20x2.20x0.80m (anchoxaltoxfondo) con puerta de acero galvanizado, colocada sobre base de hormigón, totalmente instalada y comprobada.|
+~D|EIEE.8a1
+|MOOA.8a\\3.238
+\MOOA10a\\3.239
+\PIEA.8a\\1
+\%\\0.02
+\|
+~C|EIED.1ba|m|Canalización eléctrica tubo doble pared ente 2xØ160mm|10.14|310725|0|
+~T|EIED.1ba|Suministro y colocación de canalización eléctrica en zanja formada por 2 tubos curvables de doble pared (poliolefina) corrugados de 160mm de diámetro nominal, totalmente instalada y comprobada según normativa de la compañía suministradora y Reglamento Electrotécnico de Baja Tensión 2002, sin incluir excavación y relleno.|
+~D|EIED.1ba
+|MOOE.8a\\0.152
+\MOOE11a\\0.152
+\PIET.4ha\\2.1
+\%\\0.02
+\|
+~C|PIET.4ha|m|Tubo rojo doble pared ente 160mm|2.39|310725|3|
+~T|PIET.4ha|Tubo curvable de doble pared (poliolefina) para canalización enterrada de 160mm de diámetro nominal, según Reglamento Electrotécnico de Baja Tensión 2002.|
+~C|AMME.3baabb|m³|Excv de znj urbana entb mman|78.21|310725|0|
+~T|AMME.3baabb|Excavación de zanja urbana entibada (sin incluir entibación) mediante martillo manual con compresor en tránsito-medio con un ancho de 40 cm y profundidad de 80cm, incluida la demolición del pavimento de hormigón y la retirada de material y sin incluir la carga y transporte.|
+~D|AMME.3baabb
+|MOOA.8a\\0.392
+\MOOA12a\\3.13
+\MMMD.5aa\\0.52
+\MMMI.3ea\\0.26
+\DDDV.1bb\\0.008
+\%\\0.02
+\|
+~C|MMMD.5aa|h|Martll picador 80mm|4.45|310725|2|
+~C|MMMI.3ea|h|Compr diésel 10m3|10.15|310725|2|
+~C|DDDV.1bb|m³|Demolición mecánica firme hormigón|64.76|310725|0|
+~T|DDDV.1bb|Demolición de hormigón en firme realizada con medios mecánicos, incluida la retirada de escombros a contenedor o acopio intermedio y sin incluir la carga y el transporte a gestor de residuos autorizado.|
+~D|DDDV.1bb
+|MOOA.8a\\0.076
+\MOOA12a\\0.15
+\MMME.5gf\\0.2
+\MMME.7a\\0.2
+\%\\0.02
+\|
+~C|MMME.5gf|h|Retro de orugas 247cv 1,9m3|248.78|310725|2|
+~T|MMME.5gf|Retroexcavadora de orugas de potencia 247 caballos de vapor con una capacidad de la cuchara retroexcavadora de 1,9m3.|
+~C|MMME.7a|h|Suplemento por martillo picador|44.84|310725|2|
+~T|MMME.7a|Suplemento por martillo picador en retroexcavadora.|
+~C|AMMR.6aaa|m³|Relleno zanja HL-150/P/40|88.32|310725|0|
+~T|AMMR.6aaa|Relleno de zanja con hormigón HL-150/P/40, vertido directamente desde camión.|
+~D|AMMR.6aaa
+|MOOA.8a\\0.085
+\PBPC15aaa\\1.05
+\%\\0.02
+\|
+~C|PBPC15aaa|m3|HL-150 plástica TM 40|80.56|310725|3|
+~T|PBPC15aaa|Hormigón de limpieza con una dosificación mínima de cemento de 150 kg/m3, de consistencia plástica y tamaño máximo del árido 40 mm, transportado a una distancia máxima de 10 km, contados desde la central suministradora. Se consideran cargas completas de 6 ó 9 m3 y un tiempo máximo de descarga en obra de 45 minutos.|
+~C|AMMR.5bb|m³|Rell znj zahorra|13.03|310725|0|
+~T|AMMR.5bb|Relleno de zanja con zahorra.|
+~D|AMMR.5bb
+|MOOA.8a\\0.034
+\PBRT.1ea\\2
+\MMMR.1de\\0.012
+\%\\0.02
+\|
+~C|PBRT.1ea|t|Zahorra natural|5.47|310725|3|
+~T|PBRT.1ea|Zahorra natural lavada.|
+~C|MMMR.1de|h|Pala crgra de neum 179cv 3,2m3|85.7|310725|2|
+~C|9#||VARIOS|2186.19|210205|0|
+~D|9#
+|OCAb\\1
+\OCAbb\\1
+\OCAbbb\\1
+\OCAbbbb\\1
+\|
+~C|OCAb|Ud|OCA : RESISION Y LEGALIZACION DE LAS INSTALACIONES|303.75|310725|0|
+~T|OCAb|Comprobación de la instalación por Organismo de Control
+Autorizad|
+~C|OCAbb|Ud|LEGALIZACION DE LAS INSTALACIONES|1170.2|310725|0|
+~T|OCAbb|Legalización de la instalación ante el organismo competente
+(elaboración de Certificado instalación eléctrica en Baja
+Tensión con alta en el registro de autoconsumo) y puesta en
+marcha de la instalación. Incluso configuración de cuentas de
+usuario para la visualización de la monitorización en
+dispositivos móviles y ordenadores del ayuntamiento|
+~C|OCAbbb|PA|Seguridad y salud|297.8|310725|0|
+~T|OCAbbb|P.A. Suministro e instalación de conjunto de sistemas de
+protección colectiva, individual, balizamiento y señalización
+necesarios para el cumplimiento de la normativa vigente en
+materia de seguridad y salud.|
+~C|OCAbbbb|PA|Gestion de residuos|414.44|310725|0|
+~T|OCAbbbb|GESTION DE RESIDUOS|

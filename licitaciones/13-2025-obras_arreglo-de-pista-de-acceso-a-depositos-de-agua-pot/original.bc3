@@ -1,0 +1,130 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|6|
+~C|%0.03|%|Medios auxiliares|3|280807|0|
+~C|%01|%|Medios auxiliares|1|171015|0|
+~C|A03A0010|m³|Hormigón en masa de fck= 10 N/mm²|88.67|030712|3|
+~D|A03A0010|M01A0030\1\2\E01BA0040\1\0.225\E01CA0010\1\0.6\E01CB0090\1\1.2\E01E0010\1\0.2\QAD0010\1\0.5\|
+~C|A06B0020|m³|Excavación manual en pozos.|69.24|250321|3|
+~D|A06B0020|M01A0030\1\3\QBB0010\1\2\|
+~C|ACCESORIOS|u|p.p. de accesorios tensores, grapas, tornapuntas, tornillería|0.89|201218|3|
+~C|C1.01|ml|Reposición Vallado|27.09|280807|0|
+~D|C1.01|M01A0010\1\0.25\M01A0030\1\0.25\D25JA0300\1\1\POSTE\1\0.2\ACCESORIOS\1\1\E01MCB0080\1\1\%0.03\1\0.03\|
+~C|CAPITULO 1#||EJECUCIÓN DE LOSA HORMIGÓN|59204.68|280807|0|
+~D|CAPITULO 1#|D03A0040\1\642.5\D02D0030\1\62.3\C1.01\1\50\U06DPR050\1\6\U06VEP050\1\35\|
+~C|CAPÍTULO 2#||GESTIÓN DE RESIDUOS|456.09|130225|0|
+~D|CAPÍTULO 2#|GDR\1\1\|
+~C|CAPÍTULO 3#||SEGURIDAD Y SALUD|327.46|030712|0|
+~D|CAPÍTULO 3#|D32CA0010\1\2\D32CA0030\1\2\D32CB0010\1\50\D32CB0030\1\5\D32E0010\1\1\D27BAA0030\1\1\|
+~C|D02D0030|m³|Relleno medios mecánicos con zahorra artificial|54.12|171015|0|
+~D|D02D0030|M01A0030\1\0.5\QAB0060\1\0.3\E01CG0060\1\1\%01\1\0.01\|
+~C|D03A0040|m²|Solera hormigón masa HA-25/B/20/XC2, e=20 cm|58.72|171015|0|
+~D|D03A0040|M01A0010\1\0.15\M01A0030\1\0.15\E01HCA0010\1\0.21\E01AB0050\1\1\QBF0010\1\0.2\E01E0010\1\0.015\QAB0060\1\0.3\%01\1\0.01\|
+~C|D25JA0300|m|Vallado metál.galv.c/trat.anticorrosión + plastif. h=1,40 m,BETA|16.28|070525|3|
+~D|D25JA0300|E10GA0500\1\1\|
+~C|D27BAA0030|ud|Extintor portátil de polvo polivalente, 9 kg, fuegos ABC|53.59|101014|0|
+~D|D27BAA0030|M01A0030\1\0.2\E26BAA0030\1\1\|
+~C|D32CA0010|ud|Señal de cartel obras, PVC, con soporte metálico|7.19|190715|0|
+~D|D32CA0010|M01A0030\1\0.2\E38CA0030\1\1\|
+~C|D32CA0030|ud|Cartel indicativo de riesgo de PVC, con soporte metálico|46.72|030712|0|
+~D|D32CA0030|M01A0030\1\0.2\E38CA0020\1\1\E38CA0010\1\1\A03A0010\1\0.064\A06B0020\1\0.064\|
+~C|D32CB0010|m|Cinta de balizamiento bicolor|0.84|190715|0|
+~D|D32CB0010|M01A0030\1\0.05\E38CB0020\1\1\|
+~C|D32CB0030|ud|Cono de señalización reflectante|11.13|190715|0|
+~D|D32CB0030|M01A0030\1\0.05\E38CB0060\1\1\|
+~C|D32E0010|ud|Botiquín metálico tipo maletín, con contenido sanitario|49.88|190715|0|
+~D|D32E0010|E38E0010\1\1\|
+~C|E01AB0050|m²|Malla electros. cuadrícula 20x20 cm,ø 6-6 mm|2.02|250321|3|
+~C|E01BA0040|t|Cemento portland, CEM II/B-P 32,5 R, granel|136.25|030712|3|
+~C|E01CA0010|t|Arena seca|20.41|240624|3|
+~C|E01CB0090|t|Arido machaqueo 16-32 mm|10.98|211117|3|
+~C|E01CG0060|m³|Zahorra artificial (todo en uno)trasporte incluido|35.25|120525|3|
+~C|E01E0010|m³|Agua|2.11|250321|3|
+~C|E01HCA0010|m³|Horm prep HA-25/B/20/XC2|185.25|120525|3|
+~C|E01MCB0080|ud|p.p. placa aluminio salva-aves i/material de fijación tot.coloca|0.22|241218|3|
+~C|E10GA0500|m|Vallado metál.galv.c/trat.anticorrosión + plastif. h=1,40 m,BETA|16.28|070525|3|
+~C|E26BAA0030|ud|Extint port polvo poliv 9 kg ABC|50.6|101014|3|
+~C|E38CA0010|ud|Soporte metálico para señal.|31.23|211117|3|
+~C|E38CA0020|ud|Señal obligatoriedad, prohibición y peligro|2.4|211117|3|
+~C|E38CA0030|ud|Señal cartel obras, PVC, 45x30 cm|4.2|190715|3|
+~C|E38CB0020|m|Cinta bicolor rojo-blanco, balizamiento|0.09|190715|3|
+~C|E38CB0060|ud|Cono de señalización reflectante 50 cm|10.38|190715|3|
+~C|E38E0010|ud|Botiquín metál. tipo maletín c/contenido|49.88|190715|3|
+~C|GDR|ud|Gestión de Residuos|430.27|130225|0|
+~C|M01A0010|h|Oficial primera|15.89|080525|1|
+~C|M01A0030|h|Peón|14.96|080525|1|
+~C|O01OA030|h|Oficial primera|15.89|080525|1|
+~C|O01OB170|h|peon fontanería|14.96|080525|1|
+~A|O01OB170|calefactor\fontanería\|
+~C|P17DL070|u|Depósito PE cilíndrico retangular c/tapa 5000 l|1678.25|080525|3|
+~A|P17DL070|depósito\cilindro\|
+~C|P17XCL030|u|Válvula compuerta latón roscar 1"|9.41|020116|3|
+~A|P17XCL030|rosca\compuerta\latón\válvula\|
+~C|P17XEP030|u|Válvula esfera PVC PN-10 roscar 1"|13.37|020116|3|
+~A|P17XEP030|válvula\rosca\esfera\PVC\|
+~C|P26PPP480|u|contador 13mm|60|080525|3|
+~A|P26PPP480|tapón\polipropileno\|
+~C|PISTADEP##||pista Depósitos Huesa Bermeja|59988.23|280807|0|
+~D|PISTADEP##|CAPITULO 1\1\1\CAPÍTULO 2\1\1\CAPÍTULO 3\1\1\|
+~C|POSTE|u|poste galv.por inmersion+plast.poliester al horno,D=48mm,e=1,5mm|6|201218|3|
+~C|QAB0060|h|Dumper 4500 kg 4x4 volquete giratorio|36.15|040924|2|
+~C|QAD0010|h|Hormigonera portátil 250 l|4.48|211117|2|
+~C|QBB0010|h|Compresor caudal 2,5 m³/min 2 martillos.|12.18|250321|2|
+~C|QBF0010|h|Fratasadora|8.62|250321|2|
+~C|U06DPR050|u|DEPÓSITO PREFABRICADO PE RECTANGULAR C/TAPA 5.000 l|1780.36|171015|0|
+~D|U06DPR050|O01OA030\1\2\O01OB170\1\2\P17DL070\1\1\P17XCL030\1\1\P17XEP030\1\1\%01\1\0.01\|
+~A|U06DPR050|regulación\depósito\colocación\poliéster\refuerzo\fibra\vidrio\agua\tapa\prefabricado\compuerta\esfera\montaje\nivel\mortero\cemento\tubería\suministro\llave\abastecer\|
+~C|U06VEP050|u|Instalación contadores 13mm|77.69|280807|0|
+~D|U06VEP050|M01A0010\1\0.5\O01OB170\1\0.5\P26PPP480\1\1\%0.03\1\0.03\|
+~A|U06VEP050|agua\tubería\tapón\polipropileno\colocación\abastecer\anclaje\diámetro\polietileno\|
+~G|U06VEP050|U06VEP050.jpg\|
+~T|A03A0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~T|A06B0020|Excavación manual en pozos en cualquier clase de terreno con acopio de escombros resultantes al borde.|
+~T|C1.01|Trabajos que implican la retirada del vallado existente incluidos sus anclajes, las excavaciones que se presicen y colocación del nuevo vallado 140-12-15 modelo rempart de BETAFENCE o equivalente, de 1,4 m de altura formado por  mallado progresivo color marrón o a definir por la dirección facultativa compuesto por alambres horizontales y vertilales de acero galvanizado plastificado D=3mm y D=3,50 en alambres extremos con una tensión de rotura no menor 400N/mm2, con un gramaje de zinc no menor a 30g/m2 y de una pureza de zinc no menor al 99,5%. Mallado completamente instalado sobre postes galvanizados en caliente por inmersión y plastificados en poliéster al horno color marrón RAL 8000 o a determinar por la D.F de 1800 mm de altura, sección circular D=48mm, e=1,5mm, con resistencia a la corrosión de 1000 horas de niebla salina probada según norma UNE-EN-10245-1 y EN 12206, incluso p.p. de accesorios, tensores, tornapuntas, tapones y abrazaderas PRFV, fijaciones especiales y pins de seguridad completamente integrados e invisibles, recibido y colocación.
+Se colocarán en el mallado, a la altura indicada por la D.F, y cada 100m, placas de aluminio salva aves de dimensiones 20x20, e=1,5mm con fondo en poliéster totalmente marrón o a elegir por la D.F de acuerdo con las especificaciones de la norma EN ISO7010. 
+|
+~T|D02D0030|Trabajos de extensión del paquete de zahorra artificial, previo al vertido del hormigón, trasportada con medios mecánicos y extendida manualmente, compactada, incluso regado y preparación de la base incluso limpieza de márgenes.|
+~T|D03A0040|Solera de hormigón en masa de 20 cm de espesor, con hormigón de HM-25/B/20/XC2, incluso, transporte, elaboración, vertido, extendido, vibrado, fratasado a máquina y ruleteado, curado y formación de juntas de dilatación. Se incluye aditivo retardante 0.6kg/m3 y fibra de vidrio 12m 1kg/m3 de dosificacines respectivas.|
+~T|D25JA0300|Vallado.|
+~T|D27BAA0030|Extintor portátil de polvo químico polivalente contra fuegos A B C, de 9 kg de agente extintor, con soporte, válvula de disparo, difusor y manómetro, incluídas fijaciones a la pared, totalmente instalado. Según C.T.E. DB SI.|
+~T|D32CA0010|Señal de cartel de obras, de PVC, con soporte metálico, (amortización = 100 %), incluso colocación y desmontaje.|
+~T|D32CA0030|Cartel indicativo de riesgo, con soporte metálico de 1,3 m de altura, (amortización = 100 %) incluso colocación, apertura de pozo, hormigón de fijación, y desmontado.|
+~T|D32CB0010|Cinta de balizamiento, bicolor (rojo y blanco), (amortización = 100 %), incluso colocación y desmontaje.|
+~T|D32CB0030|Cono de señalización reflectante de 60 cm de altura, incluso colocación y posterior retirada.|
+~T|D32E0010|Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas.|
+~T|E01AB0050|Malla electrosoldada ME 20x20 ø 6-6 B 500 T 6x2,20, UNE 36092|
+~T|E01BA0040|Cemento portland, CEM II/B-P 32,5 R, UNE-EN 197-1, tipo II/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~T|E01CA0010|Arena seca|
+~T|E01CB0090|Arido machaqueo 16-32 mm|
+~T|E01CG0060|Zahorra artificial (todo en uno)|
+~T|E01E0010|Agua|
+~T|E01HCA0010|Hormigón preparado HM-20/B/20/I|
+~T|E01MCB0080|Abrazadera reforzada de acero zincado con tuerca de sujeción M8/M10, campo de apriete D=107-112 mm, Würth.|
+~T|E10GA0500|Vallado metálico galvanizado + plastificado, h=1,50 m, Barofor Cuadrado, BETAFENCE, inst.|
+~T|E26BAA0030|Extintor portátil de polvo polivalente, 9 kg, fuegos ABC, s/ UNE EN 54|
+~T|E38CA0010|Soporte metálico para señal (trípode portátil)|
+~T|E38CA0020|Señal de obligatoriedad, prohibición y peligro p/señaliz.provisional,PVC, D=30|
+~T|E38CA0030|Señal de cartel de obras, PVC, 45x30 cm|
+~T|E38CB0020|Cinta bicolor rojo-blanco, de balizamiento, en rollos de 250 m.|
+~T|E38CB0060|Cono de señalización reflectante 50 cm|
+~T|E38E0010|Botiquín metálico tipo maletín preparado para colgar en pared, con contenido.|
+~T|GDR|El capítulo relacionado con la gestión de residuos se encuentra especificado en el correspondiente anejo.
+|
+~T|M01A0010|Oficial primera|
+~T|M01A0030|Peón|
+~T|QAB0060|Dumper 1500 kg|
+~T|QAD0010|Hormigonera portátil 250 l|
+~T|QBB0010|Compresor caudal 2,5 m³/min 2 martillos.|
+~T|QBF0010|Fratasadora|
+~T|U06DPR050|Suministro y colocación de depósito aereo tipo cisterna rectangular de PE, con capacidad para 5.000 litros de agua, dotado de tapa, color terracota , interconectado al resto mediante brida de PE, sistema de llenado regulado mediante llave de compuerta de 25 mm y sistema de aliviadero mediante llave de esfera de 1" montado y nivelado con mortero de cemento, instalado y funcionando totalmente colocado en obra incluso conexiones entre sí o a cuadros.|
+~T|U06VEP050|Suministro e instalación de árbol de contadores conectados a red que se dispondrán sobre la rasante del terreno natural por debajo de la cota de solera de los depósitos para futura previsión de enganches de vecinos. Se dispondrán dos filas enfrentadas, paralelas, con similar número de contadores, colocado en tubería de polietileno de abastecimiento de agua, completamente instalado, incluye tuberías para conexionado y demás parte de pequeño material de fontanería.|
+~M|CAPITULO 1#\D03A0040|1\1\|642.5|\Rampa pista Depósitos\1\175\3\\\Solera Depósitos Auxiliares\1\5\7.5\\\sobrenchos Curvas Señaladas Planos\4\5\4\\|
+~M|CAPITULO 1#\D02D0030|1\2\|62.3|\Pista\1\175\3\0.1\\relleno solera depósitos\1\7\7\0.2\|
+~M|CAPITULO 1#\C1.01|1\3\|50|\Reposición Vallado Zona Depósitos\1\50\\\|
+~M|CAPITULO 1#\U06DPR050|1\4\|6|\Depósitos sobre losa\6\\\\|
+~M|CAPITULO 1#\U06VEP050|1\5\|35|\Varios\35\\\\|
+~M|CAPÍTULO 3#\D32CA0010|3\1\|2|\\2\\\\|
+~M|CAPÍTULO 3#\D32CA0030|3\2\|2|\\2\\\\|
+~M|CAPÍTULO 3#\D32CB0010|3\3\|50|\\50\\\\|
+~M|CAPÍTULO 3#\D32CB0030|3\4\|5|\\5\\\\|
+~M|CAPÍTULO 3#\D32E0010|3\5\|1|\\1\\\\|
+~M|CAPÍTULO 3#\D27BAA0030|3\6\|1|\Extintor Móvil\1\\\\|

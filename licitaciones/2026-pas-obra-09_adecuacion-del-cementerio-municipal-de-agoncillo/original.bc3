@@ -1,0 +1,1057 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\2\2\3\2\2\2\2\EUR\|0\13\6\\21|2\2\\3\2\\2\2\2\-9\2\2\2\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|PRESUPUESTO_PROYECTO_MODIFICADO##||MODIFICADO DE PROYECTO BÁSICO Y DE EJECUCIÓN DE  ADECUACIÓN DE CEMENTERIO MUNICIPAL DE AGONCILLO|89287.34|140209|0|
+~D|PRESUPUESTO_PROYECTO_MODIFICADO##
+|CEM01#\\1
+\CEM02#\\1
+\CEM03#\\1
+\CEM04#\\1
+\CEM05#\\1
+\CEM06#\\1
+\CEM07#\\1
+\|
+~C|CEM01#||ACONDICIONAMIENTO DEL TERRENO|3064.11|020116|0|
+~D|CEM01#
+|D02EP061\\100.98
+\D10IG020\\121.51
+\D02TA301\\29.4
+\D03CN041AP\\219.51
+\U01AB050\\62.4
+\U01AA020\\27.6
+\U01AF070\\7.7
+\|
+~C|D02EP061|m³|EXCAV. MINI-RETRO TERRENO FLOJO|8.89|060322|0|
+~T|D02EP061|m³. Excavación a cielo abierto, en terreno de consistencia floja, con mini-retroexcavadora, con extracción de tierra a los bordes, en vaciado, i/p.p. de costes indirectos.|
+~D|D02EP061
+|U01AA010\\0.06
+\-----------\\0.285
+\%CI\\0.01
+\|
+~C|U01AA010|h|Peón especializado|21.15|251026|1|
+~C|-----------|h|Mini retroexcavadora|26.43|251026|3|
+~C|%CI|%|Costes Indirectos 1%|0|010724|%|
+~C|D10IG020|m2|GEOTEXTIL POLIESTER NO TEJIDO 200 gr/m2|2.1|060322|0|
+~T|D10IG020|Suministro y colocación de geotextil de poliester punzonado, con un peso de 200 gr/m2 y <38 mm de apertura en ensayo de perforación dinámica, extendido sobre el terreno con solapes de 10 cm, para posterior relleno con tierras. i/costes indirectos.|
+~D|D10IG020
+|U01AA009\\0.02
+\U01AA010\\0.02
+\U15EG006\\1.05
+\%CI\\0.01
+\|
+~A|D10IG020|colocacion\danosa\ensayo\geotextil\perforacion\peso\poliester\punzon\relleno\solape\suministro\tejido\terreno\tierra\|
+~C|U01AA009|h|Ayudante|21.42|251026|1|
+~C|U15EG006|m²|Geotextil Danofelt PY 200 gr/m²|1.17|251026|3|
+~C|D02TA301|m³|RELLENO BOLOS RECHAZO A CIELO ABIERTO. APISONADO Y RECEBADO|11.11|060322|0|
+~T|D02TA301|m³. Relleno y extendido de bolos a cielo abierto por medios mecánicos, considerando el material a pie de tajo. Incluida parte proporcional de medios auxiliares. Según CTE-DB-SE-C.i/aporte de los mismos y p.p. de costes indirectos.|
+~D|D02TA301
+|U01AA011\\0.04
+\A03CA005\\0.028
+\A03CI010\\0.012
+\A03FB010\\0.032
+\U04AF301\\1
+\%CI\\0.01
+\|
+~C|U01AA011|h|Peón suelto|20.9|251026|1|
+~C|A03CA005|h|CARGADORA S/NEUMÁTICOS C=1,30 m³|67.44|060322|0|
+~T|A03CA005|h. Pala cargadora sobre neumáticos con una potencia de 107 CV (145 kW) con cuchara dentada de capacidad 1,65 m³, con un peso total de 12.600 kg, de la casa Volvo ó similar, con un alcance de descarga de 3.810 mm, carga de basculación recta de 9.290 kg, fuerza de elevación a altura máxima de 162,1 kN, fuerza de arranque 119,9 kN, capacidad colmada 1,65 m³, ángulo máximo de excavación a 58°, fuerza hidraúlica de elevación a nivel del suelo 162,1 kN, longitud total de la máquina 7.120 mm, altura sobre el nivel del suelo de 303 mm, control por palanca única, dirección controlada por la transmisión ó por los frenos, i/ retirada y colocación del lugar de las obras.|
+~D|A03CA005
+|U02FA001\\1
+\%CI\\0.01
+\U01AA015\\1
+\U02SW001\\15
+\|
+~C|U02FA001|h|Pala cargadora 1,30 m³|22.36|251026|3|
+~C|U01AA015|h|Maquinista o conductor|22.36|251026|0|
+~C|U02SW001|L|Gasóleo A|1.5|251026|0|
+~C|A03CI010|h|MOTONIVELADORA C/ESCARIF. 110 CV|66.02|060322|0|
+~T|A03CI010|h. Motoniveladora con una potencia de 110 CV (81kW), equipada con escarificador y topadora delantera, con un peso total de 11.680 kg, de la casa Buquema ó similar, con bastidor de construcción tubular en parte delantera y de caja en la posterior, motor diesel de 4 tiempos y 6,56 lt de cilindrada, con unas características de cuchilla de: alcance fuera de ruedas de 2.320 mm, ángulo de inclinación  vertical de 90°, ángulo de corte 36°/81°, altura libre del suelo 400 mm, longitud 3.660 mm, altura 430 mm Características de la topadora: altura libre del suelo 640 mm, longitud 2.500 mm, altura 830 mm, i/ colocación y retirada del lugar de las obras.|
+~D|A03CI010
+|U02FN005\\1
+\%CI\\0.01
+\U01AA015\\1
+\U02SW001\\12
+\|
+~C|U02FN005|h|Motoniveladora media 110 CV|25.41|251026|3|
+~C|A03FB010|h|CAMIÓN BASCULANTE 10 t|75.11|060322|0|
+~T|A03FB010|h. Camión basculante de dos ejes con una potencia de 138 CV DIN (102kW), y capacidad para un peso total a tierra de 10 t con 4 tiempos y 4 cilindros en línea, de la casa Iveco ó similar, capaz de desarrollar una velocidad máxima cargada de 50 km/h, una carga de 10,9 Tn y una capacidad de caja a ras de 5 m³ y de 9 m³ colmada, con un radio de giro de 5,35 mt, longitud total máxima de 6.125 mm, anchura total máxima de 2.120 mm, distancia entre ejes 3.200 mm, suspensión mediante ballestas parabólicas, barra de torsión estabilizadora de diámetro 45 mm, frenos tipo duplex y duoservo con recuperación automática.|
+~D|A03FB010
+|U02JA003\\1
+\%CI\\0.01
+\U01AA015\\1
+\U02SW001\\16
+\|
+~C|U02JA003|h|Camión 10 t basculante|28.46|251026|3|
+~C|U04AF301|m³|Morro 80/150 mm|5.08|251026|3|
+~C|D03CN041AP|m2|ZAHORRA ARTIFICIAL COMPACTADA, SELECCIONADA PG3, e=25 cm|6.13|060322|0|
+~T|D03CN041AP|m³. Zahorra artificial husos ZN(50)/ZN(20), de 25 cm de espesor en subbase y con índice de plasticidad <6, suelo seleccionado conforme al Pliego de Prescripciones Técnicas Generales para Obras de Carreteras y Puentes (PG-3), compactadas al 98% del próctor modificado, según estudio geotécnico. Puesta en obra, extendida y compactad. y perfilada por medio de motoniveladora, en sub-bases, medida sobre perfil.|
+~D|D03CN041AP
+|U01AA011\\0.03
+\U37EA101\\0.28
+\U04PY001\\0.1
+\A03CI005\\0.015
+\A03CK005\\0.3
+\%CI\\0.01
+\|
+~A|D03CN041AP|asiento\base\circulo\compacto\marco\natural\plasticidad\preparacion\superficie\zahorra\zinc\|
+~C|U37EA101|m³|Zahorra artificial|10.6|251026|3|
+~C|U04PY001|m³|Agua|1.68|251026|3|
+~C|A03CI005|h|MOTONIVELADORA C/ESCARIF. 170 CV|78.67|060322|0|
+~T|A03CI005|h. Motoniveladora con una potencia de 170 CV (125kW), equipada con escarificador y topadora delantera, con un peso total de 14.520 kg, de la casa Buquema ó similar, con bastidor de construcción tubular en parte delantera y de caja en la posterior, motor diesel de 4 tiempos y 9,84 lt de cilindrada, con unas características de cuchilla de: alcance fuera de ruedas de 1.940 mm, ángulo de inclinación  vertical de 90°, ángulo de corte 34°/79°, altura libre del suelo 4.000 mm, longitud 3.660 mm, altura 625 mm Características de la topadora: altura libre del suelo 560 mm, longitud 2.500 mm, altura 830 mm, i/ colocación y retirada del lugar de las obras.|
+~D|A03CI005
+|U02FN001\\1
+\%CI\\0.01
+\U01AA015\\1
+\U02SW001\\17
+\|
+~C|U02FN001|h|Motoniveladora grande 170 CV|30.5|251026|3|
+~C|A03CK005|h|PISÓN MOTOR DE GASOLINA A=30 cm|3.72|060322|0|
+~T|A03CK005|h. Pisón con motor de gasolina, con una superficie de soporte de 300x330 mm, con un peso aproximado de 85 kg, de la casa Lebrero ó similar, equipada con motor de gasolina con engranaje reductor, sistema de transmisión con embrage centrífugo y 2 correas, ciclo de impacto de 550-700/ min, una embolada de impacto de 30-60 mm, altura de cuerpo de 915 mm, altura de mango de 460 mm, rendimientos: elevación máxima del suelo 37 mm, golpe 1,5 libras, energía de compactación 540 pies. Libras/segundos; pies cuadrados/hora compactados 1,95.|
+~D|A03CK005
+|U02FP005\\1
+\U02SW001\\1.03
+\%CI\\0.01
+\|
+~C|U02FP005|h|Apisonadora estática gasolina a=30|2.13|251026|3|
+~C|U01AB050|m|DEMOLICIÓN Y LEVANTADO BORDILLO DE HORMIGÓN a<10 cm CON CIMENTACIÓN A MÁQUINA SIN TRANSPORTE|1.39|020116|0|
+~T|U01AB050|Demolición y levantado a máquina, de bordillo de hormigón de ancho inferior a 10 cm y cimientos de hormigón en masa, de espesor variable, incluso limpieza y retirada de escombros a pie de carga, sin transporte a vertedero o planta de reciclaje y con parte proporcional de medios auxiliares, sin medidas de protección colectivas. Medición de longitud realmente ejecutada. Conforme a ORDEN FOM/1382/2002-PG3-Art.301.|
+~D|U01AB050
+|O01OA020\\0.005
+\O01OA070\\0.015
+\M05EN030\\0.015
+\M06MR230\\0.015
+\%CI\\0.01
+\|
+~A|U01AB050|ancho\bordillo\carga\cimentacion\cimientos\colectivas\conforme\demolicion\ejecutada\escombros\espesor\hormigon\inferior\levantado\limpieza\longitud\maquina\medicion\medidas\medios\orden\parte\planta\proporcional\proteccion\realmente\reciclaje\retirada\transporte\variable\vertedero\|
+~C|O01OA020|h|Capataz|25.69|251026|1|
+~A|O01OA020|capataz\|
+~C|O01OA070|h|Peón ordinario|20.9|251026|1|
+~A|O01OA070|ordinario\|
+~C|M05EN030|h|Retroexcavadora hidráulica neumáticos 100 CV|51.14|251026|2|
+~A|M05EN030|hidraulica\neumaticos\retroexcavadora\|
+~C|M06MR230|h|Martillo rompedor hidráulico 600 kg|11.6|251026|2|
+~A|M06MR230|hidraulico\martillo\rompedor\|
+~C|U01AA020|m2|DEMOLICIÓN Y LEVANTADO ACERA DE BALDOSA HIDRÁULICA A MÁQUINA SIN TRANSPORTE|4.44|020116|0|
+~T|U01AA020|Demolición y levantado de aceras de baldosa hidráulica o equivalente, con solera de hormigón en masa de 10 cm de espesor, a máquina, incluso limpieza y retirada de escombros a pie de carga, sin transporte a vertedero o planta de reciclaje y con parte proporcional de medios auxiliares, sin medidas de protección colectivas. Medición de superficie realmente ejecutada. Conforme a ORDEN FOM/1382/2002-PG3-Art.301.|
+~D|U01AA020
+|O01OA020\\0.008
+\O01OA070\\0.05
+\M05EN030\\0.05
+\M06MR230\\0.05
+\%CI\\0.01
+\|
+~A|U01AA020|acera\aceras\baldosa\carga\colectivas\conforme\demolicion\ejecutada\equivalente\escombros\espesor\hidraulica\hormigon\levantado\limpieza\maquina\medicion\medidas\medios\orden\parte\planta\proporcional\proteccion\realmente\reciclaje\retirada\solera\superficie\transporte\vertedero\|
+~C|U01AF070|m2|DEMOLICIÓN Y LEVANTADO PAVIMENTO HORMIGÓN EN MASA e=15/25 cm SIN TRANSPORTE|3.86|020116|0|
+~T|U01AF070|Demolición y levantado a máquina, de pavimento de hormigón en masa de 15/25 cm de espesor, incluso limpieza y retirada de escombros a pie de carga, sin transporte a vertedero o planta de reciclaje y con parte proporcional de medios auxiliares, sin medidas de protección colectivas. Medición de superficie realmente ejecutada. Conforme a ORDEN FOM/1382/2002-PG3-Art.301.|
+~D|U01AF070
+|O01OA020\\0.01
+\O01OA070\\0.03
+\M05EN030\\0.03
+\M06MR230\\0.03
+\M05RN020\\0.01
+\M07CB030\\0.02
+\%CI\\0.01
+\|
+~A|U01AF070|carga\colectivas\conforme\demolicion\ejecutada\escombros\espesor\hormigon\levantado\limpieza\maquina\medicion\medidas\medios\orden\parte\pavimento\planta\proporcional\proteccion\realmente\reciclaje\retirada\superficie\transporte\vertedero\|
+~C|M05RN020|h|Retrocargadora neumáticos 75 CV|26.3|251026|2|
+~A|M05RN020|neumaticos\retrocargadora\|
+~C|M07CB030|h|Camión basculante 6x4 de 20 t|39.65|251026|2|
+~A|M07CB030|basculante\camion\|
+~C|CEM02#||URBANIZACION|12367.43|010110|0|
+~D|CEM02#
+|03HMM00002\\12.15
+\D04IT350\\50.39
+\C02ARIDO_VISTO\\23.51
+\C02REPARACIÓN_BALDOSA\\27.6
+\|
+~C|03HMM00002|m3|HORMIGÓN EN MASA HM-20/P/40/X0 EN CIMIENTOS|113.31|051222|0|
+~T|03HMM00002|Hormigón en masa HM-20/P/40/X0, consistencia plástica y tamaño máximo del árido 40 mm, en cimientos, suministrado y puesto en obra, incluso p.p. de vibrado; según CodE y CTE. Medido el volumen teórico ejecutado.|
+~D|03HMM00002
+|TP00100\\0.45
+\CH04120\\1.08
+\MV00100\\0.13
+\%CI\\0.01
+\|
+~C|TP00100|h|PEÓN ESPECIAL|21.15|251026|1|
+~T|TP00100|Medidas las horas trabajadas|
+~C|CH04120|m3|HORMIGÓN HM-20/P/40/X0, SUMINISTRADO|94.84|251026|3|
+~T|CH04120|Medido el volumen fresco útil descargado|
+~C|MV00100|h|VIBRADOR|1.85|251026|2|
+~T|MV00100|Medidas las horas trabajadas|
+~C|D04IT350|m³|HORMIGÓN ARM. HA-25/F/20/ XC2 LOSAS CIM. V. G.|189.19|060322|0|
+~T|D04IT350|m³. Hormigón armado HA-25/F/20/ XC2  N/mm², con tamaño máximo del árido de 40 mm, elaborado en central para un desplazamiento máximo a la obra de 10 km, en relleno de losas de cimentación, i/armadura AP-500 S diametro 12 c/30, vertido con pluma-grúa, vibrado y colocado. Según CTE/DB-SE-C y Código Estructural 2021.|
+~D|D04IT350
+|U01AA011\\0.25
+\A03KB010\\0.25
+\A02FA733\\1
+\D04AA201\\60
+\%CI\\0.01
+\|
+~C|A03KB010|h|PLUMA GRÚA DE 30 m|9.25|060322|0|
+~T|A03KB010|h. Grúa torre con una altura máxima bajo gancho de 33,42 m y brazo de 31 m, con carga máxima de 2 t a 13,7 mt y una carga en punta de 750 kg, montada sobre carretón de traslación, realizado con perfiles de estructura ligera de alta resistencia, con tramos unidos por bulones con reductores de ataque directo, motor de 12 CV a 3.000 rpm, con una velocidad de elevación de 0-40 mpm, velocidad de giro 0.8 rpm de traslación de 25 rpm y de trepado hidraúlico de 1,5 mpm, con necesidad de un lastre de base de 38 t, para una altura total máxima de 33,42 m bajo gancho. Potencia necesaria para la acometida de eléctrica de 16,2 kW.|
+~D|A03KB010
+|U02OA010\\1
+\%CI\\0.01
+\U02SW005\\16.2
+\U02OA025\\1
+\|
+~C|U02OA010|h|Pluma grúa de 30 m|4.88|251026|3|
+~C|U02SW005|ud|Kilowatio|0.26|251026|0|
+~C|U02OA025|h|Montaje y desmontaje pluma grúa longitud 30 m|0.11|251026|3|
+~C|A02FA733|m³|HORMIGÓN HA-25/F/20/ XC2 CENTRAL|97.58|060322|0|
+~T|A02FA733|m³. Hormigón para armar de resistencia HA-25/P/40/XC1-4  Nmm², con cemento EN 197-1- CEM II/B-P 42,5 R según RC-16 arena de río y árido rodado tamaño máximo 40 mm, elaborado en central para un desplazamiento máximo a la obra de 10 km para vibrar y consistencia plástica, puesto en obra, con p.p. de mermas y cargas incompletas. Según Código Estructural 2021. CRITERIO DE MEDICIÓN Y PRECIO: El precio incluye el transporte hasta un radio de 10 km de la central (20 km en ida y vuelta). Si la obra estuviera a más distancia de la central habría que incrementar el coste del transporte utilizando la partida A02TA103 y considerando solo la distancia de ida.(El precio incluye el transporte hasta un radio de 10 km de la central. Si la obra estuviera a más distancia de la central habría que incrementar el coste del transporte según partida).|
+~D|A02FA733
+|%CI\\0.01
+\U04MA733\\1
+\|
+~C|U04MA733|m³|Hormigón HA-25/P/40/XC1-4 central (hasta un radio de10 km de la|97.58|251026|3|
+~C|D04AA201|kg|ACERO CORRUGADO AP 500-S|1.37|060322|0|
+~T|D04AA201|kg. Acero corrugado B 500-S incluso cortado, doblado, armado y colocado en obra, i/p.p. de mermas, solapes y despuntes. Según Código Estructural 2021.|
+~D|D04AA201
+|U01FA201\\0.008
+\U01FA204\\0.008
+\U06AA001\\0.005
+\U06GG001\\1.05
+\%CI\\0.01
+\|
+~C|U01FA201|h|Oficial 1ª ferralla|19.31|251026|3|
+~C|U01FA204|h|Ayudante ferralla|18.3|251026|3|
+~C|U06AA001|kg|Alambre atar 1,3 mm|1.98|251026|3|
+~C|U06GG001|kg|Acero corrugado B 500-S en rama barras 6/12 m i/ transporte|1|251026|3|
+~C|C02ARIDO_VISTO|m2|Tratamiento de Losa para acabado con ÁRIDO RODADO e=10 cm|13.73|020116|0|
+~T|C02ARIDO_VISTO|Tratamiento de losa, atacado superficialmente con líquidos desactivantes de fraguado para dejar el árido descubierto de 2/3 mm, i/preparación de la base, extendido, regleado, vibrado, aplicación de aditivos, impresión curado, p.p. de juntas, lavado con agua a presión y aplicación de resinas de acabado, todo ello con productos de calidad, tipo Paviprint o equivalente. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~D|C02ARIDO_VISTO
+|O01OA060\\0.3
+\M11HR010\\0.02
+\P08XVC070\\0.3
+\P08XW030\\1
+\M10AF010\\0.02
+\P08XVC090\\0.3
+\%CI\\0.01
+\|
+~A|C02ARIDO_VISTO|acabado\aditivos\aplicacion\arido\armado\atacado\calidad\central\colocado\componentes\continuo\curado\declaracion\dejar\desactiv\desactivantes\descubierto\equivalente\espesor\extendido\fabricado\fibra\fraguado\hormigon\impresion\juntas\lavado\liquidos\marcado\maximo\pavimento\paviprint\polipropileno\preparacion\presion\prestaciones\productos\razon\reglamento\regleado\resinas\rodado\superficialmente\uniforme\vibrado\|
+~C|O01OA060|h|Peón especializado|21.15|251026|1|
+~A|O01OA060|especializado\|
+~C|M11HR010|h|Regla vibrante eléctrica 230V a=2000 mm|2.29|251026|2|
+~A|M11HR010|electrica\regla\vibrante\|
+~C|P08XVC070|kg|Desactivante de fraguado|15.61|251026|3|
+~A|P08XVC070|desactivante\fraguado\|
+~C|P08XW030|u|Junta dilatación 10 cm/16 m2 pavimento|0.61|251026|3|
+~A|P08XW030|dilatacion\junta\pavimento\|
+~C|M10AF010|h|Sulfatadora mochila|2.03|251026|2|
+~A|M10AF010|mochila\sulfatadora\|
+~C|P08XVC090|l|Resina acabado pavimento hormigón impreso|6.21|251026|3|
+~A|P08XVC090|acabado\hormigon\impreso\pavimento\resina\|
+~C|C02REPARACIÓN_BALDOSA|m2|PAVIMENTO LOSETA CEMENTO COLOR 30x30 cm|41.11|010110|0|
+~T|C02REPARACIÓN_BALDOSA|Pavimento de loseta hidráulica color de 30x30 cm, con resaltos cuadrados tipo pastillas, sobre solera de hormigón HM-20/P/20/I de 10 cm de espesor, sentada con mortero de cemento, i/p.p. de junta de dilatación, enlechado y limpieza. Loseta y componentes del hormigón y mortero con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011.|
+~D|C02REPARACIÓN_BALDOSA
+|O01OA090\\0.42
+\P01HMV220\\0.1
+\P08XVH160\\1
+\A01L030\\0.001
+\A02A080\\0.03
+\P08XW020\\1
+\%CI\\0.01
+\|
+~A|C02REPARACIÓN_BALDOSA|cemento\color\componentes\cuadrados\declaracion\dilatacion\enlechado\espesor\hidraulica\hormigon\junta\limpieza\loseta\marcado\mortero\pastillas\pavimento\prestaciones\reglamento\resaltos\sentada\solera\|
+~C|O01OA090|h|Cuadrilla A|57.47|270318|0|
+~D|O01OA090
+|O01OA030\\1
+\O01OA050\\1
+\%CI\\0.01
+\O01OA070\\0.5
+\|
+~A|O01OA090|cuadrilla\|
+~C|O01OA030|h|Oficial primera|25.13|251026|1|
+~A|O01OA030|oficial\primera\|
+~C|O01OA050|h|Ayudante|21.42|251026|1|
+~A|O01OA050|ayudante\|
+~C|P01HMV220|m3|Hormigón HM-20/P/20/I central|65.98|251026|3|
+~A|P01HMV220|central\hormigon\|
+~C|P08XVH160|m2|Loseta 36 pastillas rojo pulido 30x30 cm|7.06|251026|3|
+~A|P08XVH160|loseta\pastillas\pulido\|
+~C|A01L030|m3|LECHADA CEMENTO 1/3 CEM II/B-P 32,5 N|79.31|270318|0|
+~T|A01L030|Lechada de cemento CEM II/B-P 32,5 N 1/3, amasado a mano, s/RC-16.|
+~D|A01L030
+|P01CC020\\0.36
+\P01DW050\\0.9
+\%CI\\0.01
+\O01OA070\\2
+\|
+~A|A01L030|amasado\cemento\lechada\|
+~C|P01CC020|t|Cemento CEM II/B-P 32,5 N sacos|99.95|251026|3|
+~A|P01CC020|cemento\sacos\|
+~C|P01DW050|m3|Agua|1.29|251026|3|
+~C|A02A080|m3|MORTERO CEMENTO M-5 C/HORMIGONERA|83.84|270318|0|
+~T|A02A080|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-5 para uso corriente (G), con resistencia a compresión a 28 días de 5,0 N/mm2, confeccionado con hormigonera de 200 l, s/RC-08 y UNE-EN 998-2:2004.|
+~D|A02A080
+|O01OA070\\1.7
+\M03HH020\\0.4
+\P01CC020\\0.27
+\P01AA020\\1.09
+\%CI\\0.01
+\P01DW050\\0.255
+\|
+~A|A02A080|arena\cemento\compresion\confeccionado\corriente\hormigonera\mortero\resistencia\|
+~C|M03HH020|h|Hormigonera 200 l gasolina|2.58|251026|2|
+~A|M03HH020|gasolina\hormigonera\|
+~C|P01AA020|m3|Arena de río 0/6 mm|17.55|251026|3|
+~A|P01AA020|arena\|
+~C|P08XW020|u|Junta dilatación/m2 pavimento piezas|0.3|251026|3|
+~A|P08XW020|dilatacion\junta\pavimento\piezas\|
+~C|CEM03#||NICHOS Y COLUMBARIOS|51800.31|060322|0|
+~D|CEM03#
+|D05DP105M\\108
+\D05GC820M\\108
+\D05DP110M\\80
+\D05GC710MM\\112
+\D05DP111M\\80
+\CEM03.04\\6
+\CEM03.05\\17.5
+\|
+~C|D05DP105M|ud|NICHO PREF. HORMIGON MD. FMN-80|232.21|060322|0|
+~T|D05DP105M|UD. de suministro y colocación de nichos prefabricados de hormigón tipo FMN-80 F.H. o equivalente preparados para tres alturas, incluyendo unidades de comienzo, transportados y montados en el lugar incluyendo orificios de evacuación de líquidos y gasess con el 1% de desnivel hacia la parte posterior, rejuntado de las caras delanteras y terminación con pintura especial del mismo acabado que los muros exteriores, incluso tapa prefabricada de hormigón MOD F.H.40 modelo superior y 20 modelo inferior.|
+~D|D05DP105M
+|U01AA007\\0.6
+\U01AA011\\0.6
+\U10XXX1C\\1
+\U000CC1X\\0.5
+\M02GE210M\\0.5
+\%CI\\0.01
+\|
+~C|U01AA007|h|Oficial primera|25.13|251026|1|
+~C|U10XXX1C|Ud|Nicho pref. F.H fmn-80|166.71|251026|3|
+~C|U000CC1X|Kg|Cauchomasilla Sikaflex-1A|25.41|251026|3|
+~C|M02GE210M|h.|Autogrua o camion grua|45.74|251026|3|
+~C|D05GC820M|ud|TAPA NICHO PREFABRICADO FMN-80|27.23|060322|0|
+~T|D05GC820M|Ud. Tapa hormigon prefabricado en nicho de la empresa Francisco Hernanez S.L. o equivalente, para cierre de nicho mod. FMN-80. Totalmente colocada.|
+~D|D05GC820M
+|U01AA007\\0.1
+\U01AA011\\0.1
+\U08JE011MM\\1
+\%CI\\0.01
+\|
+~C|U08JE011MM|ud|Tapa Nicho|22.36|251026|3|
+~C|D05DP110M|ud|COLUMBARIO H. PREFABRICADO MOD. FH|137.08|060322|0|
+~T|D05DP110M|Ud. Coumbario de hormigón  prefabricado de la empresa Francisco Hernanez S.L. Modelo FH o equivalente, colocado a 5 alturas incluyendo los de comienzo y final y el resto centrales transportados y montados en el cementerio. Con dimensiones ancho (total 60cm o 54cm), fondo (total 75cm), altura (total 52cm). Sellado sikaflex. Totalmente colocados. Se realizará con hormigón HA-25/F/20/X0 y armadura de acero corrugado B-500S. El fabricante del prefabricado aportará la homologación del columbario en el Gobierno de La Rioja, sus características constructivas, de armado y de materiales, y justificará la idoneidad del mismo a las solicitaciones previstas.  Según normativa del Reglamento Nacional de Policía Sanitaria Mortuoria (Decreto 2263/1974, del 20 de julio). Incluso sellado interior de nichos con masilla de poliuretano especial para prefabricado de hormigon tipo Sikaflex construccion o similar, para el relleno de juntas machiembradas interiores de los nichos. Totalemnte terminado en pintura epecial rugosa en color gris en cara delantera.|
+~D|D05DP110M
+|U01AA007\\0.6
+\U01AA011\\0.6
+\U09XXX1C\\1
+\U000CC1X\\0.2
+\M02GE210M\\0.2
+\%CI\\0.01
+\|
+~C|U09XXX1C|Ud|Columbario completo s/det mod FH|93.87|251026|3|
+~C|D05GC710MM|m2|CUBIERTA PREF. NICHOS FMN-80|83.97|060322|0|
+~T|D05GC710MM|M². CUBIERTA PREFABRICADA DE HORMIGON ARMADO (MODELO FH-2,81) DE LA EMPRESA FRANCISCO HERNANEZ S.L. O EQUIVALENTE, PIEZAS DE 3,15 M DE LONGITUD PARA DEJAR UN VOLADIZO DE 0,40 M EN ZONA DE PABELLONES ENFRENTADOS PARA UNA CAMARA POSTERIOR SEGUN DOCUMENTACIÓN GRÁFICA. ESPESOR DE LA PIEZA DE 15 A 23 CM, TRANSPORTADOS Y Y TOTALMENTE INSTALADO EN EL CEMENTERIO. INCLUSO REALIZACION DE SELLADO ENTRE LAS PIEZAS DE CUBIERTA Y REALIZACION DE PINTURA ANTIGOTERAS REALIZADO POR EQUIPO DE MONTAJE.|
+~D|D05GC710MM
+|U01AA009\\0.1
+\U08JG020M\\1
+\U13XXX100\\0.4
+\U000CC1X\\0.2
+\M02GE210M\\0.7
+\%CI\\0.03
+\|
+~C|U08JG020M|m²|Cubierta losa hormigón|40.66|251026|3|
+~C|U13XXX100|Kg|Pintura antigoteras|4.06|251026|3|
+~C|D05DP111M|ud|TAPA H. PREFAB. COLUMBARIO|17.41|060322|0|
+~T|D05DP111M|Ud. Tapa hormigon prefabricado en columbario de la empresa Francisco Hernanez S.L. o equivalente, para cierre de columbario. Totalmente colocada.|
+~D|D05DP111M
+|U01AA007\\0.03
+\U01AA011\\0.03
+\U09CC1XX\\1
+\%CI\\0.01
+\|
+~C|U09CC1XX|Ud|Tapa Columbario horm. pref.|15.86|251026|3|
+~C|CEM03.04|ud|VENTILACION CAMARA|301.77|060322|0|
+~T|CEM03.04|Ud. Punto de ventilación de camara de nichos, a base de tubo de PVC con perforaciones laterales en la parte que sobresale de la cubierta y  tapa, con cesta de PVC con rejilla interior relleno de carbon activo tipo CR-400x140, capa de brava y tapa de PVC, con sellado de juntas. Totalmente terminado.|
+~D|CEM03.04
+|U01AA501\\1
+\U02XX110\\1
+\U05AG004M\\1
+\U05AG094M\\1
+\U05AG033M\\1
+\%CI\\0.01
+\|
+~C|U01AA501|h|Cuadrilla A|57|060322|0|
+~T|U01AA501|h. Cuadrilla A de albañilería, cuantificando para su formación 1,00 h de oficial de primera, 1,00 h de ayudante y 0,50 h de peón suelto.|
+~D|U01AA501
+|U01AA007\\1
+\U01AA009\\1
+\U01AA011\\0.5
+\|
+~C|U02XX110|ud|Ventilacion camara nicho|203.3|251026|3|
+~C|U05AG004M|m|Tubería PVC D=200|30.5|251026|3|
+~C|U05AG094M|ud|P.P. piezas especiales D=160|6.51|251026|3|
+~C|U05AG033M|ud|Abrazadera tubo PVC D=160|1.47|251026|3|
+~C|CEM03.05|ml|SOLUCION HIGIEN. FONDO CAMARA|11.79|060322|0|
+~T|CEM03.05|Ml. Realizacion de tratamiento higienico en fondo de camara de ventilacion a base de: Tratamiento de canal mediante aplicación de cemento cola reistente a los yesos, vertido de cal viva a razon de  5-6 kg/ml y relleno de gravailla. Totalmente terminado.|
+~D|CEM03.05
+|U01AA007\\0.15
+\U01AA011\\0.15
+\U04XD100\\1
+\U04XX101\\0.05
+\U04AF101\\0.05
+\%CI\\0.01
+\|
+~C|U04XD100|Kg|Morotero adhesio resistente yeso|4.07|251026|3|
+~C|U04XX101|Tm|Cal viva|10.17|251026|3|
+~C|U04AF101|m³|Gravilla 20/40 mm|3.66|251026|3|
+~C|CEM04#||ALBAÑILERIA|3097.89|140209|0|
+~D|CEM04#
+|D07GE020\\17.43
+\GHJHHJ\\89.75
+\|
+~C|D07GE020|m²|FÁBRICA BLOQUE TERMOARCILLA 30x14x19|47.82|060322|0|
+~T|D07GE020|m². Fábrica de 19 cm de espesor con bloque cerámico de arcilla aligerada machihembrado (Termoarcilla) de medidas 30x19x19 cm, sentado con mortero de cemento Portland EN 197-1- CEM II/B-P 32,5 R y arena de río M7,5 según UNE-EN 998-2 para posteríor terminación, i/p.p. de roturas, replanteo, aplomado y nivelación, i/p.p. de cortes y piezas especiales, según CTE/ DB-SE-F.|
+~D|D07GE020
+|U01AA007\\0.45
+\U01AA009\\0.23
+\U10GE020\\16.6
+\U10GE021\\1
+\A01JF005\\0.015
+\%CI\\0.01
+\|
+~C|U10GE020|ud|Bloque termoarcilla base 30x19x19|1.48|251026|3|
+~C|U10GE021|m²|Piezas especiales bloque 30x19x19|5.31|251026|3|
+~C|A01JF005|m³|MORTERO CEMENTO M7,5|82.1|060322|0|
+~T|A01JF005|m³. Mortero de cemento EN 197-1- CEM II/B-P 32,5 R según RC-16 y arena de río M7,5 con una resistencia a compresión de 7,5 N/mm² según norma UNE-EN 998-2, confeccionado con hormigonera de 250 L.|
+~D|A01JF005
+|U01AA011\\1.2
+\U04CA001\\0.29
+\U04AA001\\1.07
+\%CI\\0.01
+\U04PY001\\0.255
+\A03LA005\\0.8
+\|
+~C|U04CA001|t|Cemento EN 197-1- CEM II/B-P 32,5 R Granel|100.28|251026|3|
+~C|U04AA001|m³|Arena de río (0-5 mm)|23.58|251026|3|
+~C|A03LA005|h|HORMIGONERA ELÉCTRICA 250 L|1.86|060322|0|
+~T|A03LA005|h. Hormigonera eléctrica de 250 L con un motor eléctrico de 3CV, con bastidor y cabina de acero, pala mezcladoras, adecuadas para asegurar una mezcla rápida y homogénea, mecanismos protegidos herméticamente, con un peso en vacío de 290kg y un rendimiento aproximado de 3,4m³.|
+~D|A03LA005
+|U02LA201\\1
+\%CI\\0.01
+\U02SW005\\3.5
+\|
+~C|U02LA201|h|Hormigonera 250 L|0.94|251026|3|
+~C|GHJHHJ|M2|REV. MONOCAPA COTEGRAN "RPL"|25.23|140209|0|
+~T|GHJHHJ|M2. Revestimiento de fachadas con mortero monocapa Cotegran RPL cabado basto, COLOR BLANCO, impermeable al agua de lluvia, aplicado manual o mecánicamente, en un espesor entre 10 y 15 mm., sobre soportes de fábrica de ladrillo, termoarcilla o bloque de hormigón, con textura superficial lisa, similar a la piedra labrada. Incluso parte proporcional de Malla Mortero, en los encuentros de soportes de distinta naturaleza. Medido deduciendo huecos superiores a 2 m2.|
+~D|GHJHHJ
+|U01AA007\\0.465
+\U01AA009\\0.232
+\U13DA003\\20
+\U13KA010\\0.25
+\%CI\\0.01
+\|
+~C|U13DA003|Kg|Mortero monocapa Cotegran RPB|0.39|251026|3|
+~C|U13KA010|M2|Malla fibra vidrio 3x3|2.06|251026|3|
+~C|CEM05#||CUBIERTA TRADICIONAL|15157.45|160226|0|
+~T|CEM05#|CUBIERTA TRADICIONAL|
+~D|CEM05#
+|E09OFC030\\119
+\E09GTC005\\119
+\E20WNA010\\35
+\E09GTN010\\17.5
+\E09GTN030\\12
+\E20WJA020\\10.4
+\|
+~C|E09OFC030|m2|FALDÓN CUBIERTA M-H+3 cm MORTERO ARMADO|69.15|270318|0|
+~T|E09OFC030|Formación de faldón de cubierta a base de tabicones aligerados de ladrillo hueco doble de 24x11,5x8 cm separados entre si 100 cm, recibidos con mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-5, maestra superior del mismo mortero, tablero de rasillón machihembrado de 100x25x4 cm, recibidos con idéntico mortero, capa de compresión de 3 cm de mortero de cemento M-5, y mallazo electrosoldado de 200x300x4 mm, i/replanteo, arriostramiento transversal cada 200 cm aproximadamente según desnivel (para una altura media de 100 cm de cubierta), humedecido de las piezas, regleado, limpieza, medios auxiliares y p.p. de formación de limas con ladrillo hueco doble, según NTE-QTT-28/29/31. Medido en proyección en proyección horizontal.|
+~D|E09OFC030
+|O01OA030\\0.85
+\O01OA050\\0.85
+\O01OA070\\0.85
+\P01LH150\\0.04
+\P01LG910\\4.4
+\P03AME010\\1.2
+\A02A080\\0.05
+\%CI\\0.01
+\|
+~A|E09OFC030|aligerados\altura\aproximadamente\arena\armado\arriostramiento\cemento\compresion\cubierta\desnivel\doble\electrosoldado\faldon\formacion\horizontal\hueco\humedecido\identico\ladrillo\limas\limpieza\machihembrado\maestra\mallazo\media\medido\medios\mismo\mortero\piezas\proyeccion\rasillon\recibidos\regleado\replanteo\separados\superior\tabicones\tablero\transversal\|
+~C|P01LH150|mu|Ladrillo hueco doble 24x11,5x8 cm|55.98|251026|3|
+~A|P01LH150|doble\hueco\ladrillo\|
+~C|P01LG910|u|Rasillón cerámico machihembrado 100x25x4 cm|0.67|251026|3|
+~A|P01LG910|ceramico\machihembrado\rasillon\|
+~C|P03AME010|m2|Malla electrosoldada B500 SD/T #200x300x4 mm - 0,821 kg/m2|1.45|251026|3|
+~A|P03AME010|electrosoldada\malla\|
+~C|E09GTC005|m2|CUBIERTA TEJA CURVA SOBRE ONDULINE|42.12|010110|0|
+~T|E09GTC005|Cubierta de teja cerámica curva roja de 40x19 cm, colocada sobre placa asfáltica DRS (Doble Resina & Solape seguridad) Onduline BT-150 PLUS (Espesor: 2.4 mm - 3 Kg/m2) fijadas mecánicamente al soporte con clavo taco, espiral, hueco o nylon, i/p.p. de piezas especiales, caballetes y limas, medios auxiliares, ayudas de albañilería y elementos de seguridad, s/NTE-QTT-11. Medida en verdadera magnitud.|
+~D|E09GTC005
+|O01OA030\\0.4
+\O01OA050\\0.4
+\P05IO010\\1.1
+\P05IO090\\3
+\P05TCT090\\31.4
+\%CI\\0.01
+\|
+~A|E09GTC005|asfaltica\caballetes\ceramica\clavo\colocada\cubierta\curva\doble\especiales\espesor\espiral\fijadas\hueco\limas\magnitud\mecanicamente\medida\medios\nylon\onduline\piezas\placa\resina\seguridad\solape\soporte\verdadera\|
+~C|P05IO010|m2|Placa asfáltica DRS Onduline Bajo Teja BT-150 PLUS|7.32|251026|3|
+~A|P05IO010|asfaltica\onduline\placa\|
+~C|P05IO090|u|Clavo taco 7 cm Onduline + arandela PVC|0.09|251026|3|
+~A|P05IO090|arandela\clavo\onduline\|
+~C|P05TCT090|u|Teja cerámica curva 40x19 cm|0.47|251026|3|
+~A|P05TCT090|ceramica\curva\envejecida\|
+~C|E20WNA010|m|CANALÓN ALUMINIO CIRCULAR DESARROLLO 250 mm|29.77|020116|0|
+~T|E20WNA010|Canalón visto de chapa de aluminio lacado en bronce de 0,68 mm de espesor, de sección circular, con un desarrollo de 250 mm, fijado al alero mediante soportes lacados en granate colocados cada 50 cm, con una pendiente mínima de 0,5%, conforme UNE-EN 612. Totalmente instalado, conexionado y probado, i/ p.p. de piezas especiales y remates, soladuras, pequeño material y medios auxiliares. Conforme a CTE DB HS-5.|
+~D|E20WNA010
+|O01OB170\\0.175
+\O01OB180\\0.175
+\P17NA010\\1.25
+\P17NA270\\2
+\%CI\\0.01
+\|
+~A|E20WNA010|alero\aluminio\canalon\chapa\circular\colocados\conexionado\conforme\desarrollo\especiales\espesor\fijado\instalado\lacado\lacados\material\medios\minima\pendiente\pequeño\piezas\probado\remates\seccion\soladuras\soportes\totalmente\visto\|
+~C|O01OB170|h|Oficial 1ª fontanero calefactor|25.13|251026|1|
+~A|O01OB170|calefactor\fontanero\oficial\|
+~C|O01OB180|h|Oficial 2ª fontanero calefactor|22.27|251026|1|
+~A|O01OB180|calefactor\fontanero\oficial\|
+~C|P17NA010|m|Canalón aluminio circular 250 mm i/p.p. piezas|13.03|251026|3|
+~A|P17NA010|aluminio\canalon\circular\piezas\|
+~C|P17NA270|u|Soporte canalón aluminio|2.44|251026|3|
+~A|P17NA270|aluminio\canalon\soporte\|
+~C|E09GTN010|m|CUMBRERA/LIMATESA TEJA CERÁMICA CURVA AMORTERADA|23.69|020116|0|
+~T|E09GTN010|Solución de cumbrera/limatesa de teja cerámica curva, recibida con mortero de cemento M-2,5. Totalmente montada; i/p.p. de replanteo y medios auxiliares (excepto elevación, transporte y medidas de seguridad colectivas). Materiales de cobertura con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Conforme a Norma UNE 136020, NTE-QTT y CTE DB HS-1. Medida la logitud en verdadera magnitud.|
+~D|E09GTN010
+|O01OA030\\0.25
+\O01OA070\\0.25
+\P05TCE030\\2.6
+\A02A090\\0.012
+\P05TWV100\\0.11
+\%PM0200\\0.02
+\|
+~A|E09GTN010|amorterada\cemento\ceramica\cobertura\colectivas\conforme\cumbrera\curva\declaracion\elevacion\limatesa\logitud\magnitud\marcado\materiales\medida\medidas\medios\montada\mortero\norma\prestaciones\recibida\reglamento\replanteo\seguridad\solucion\totalmente\transporte\verdadera\|
+~C|P05TCE030|u|Teja cerámica curva de caballete|4.07|251026|3|
+~A|P05TCE030|caballete\ceramica\curva\|
+~C|A02A090|m3|MORTERO CEMENTO M-2,5 C/HORMIGONERA|78.35|270318|0|
+~T|A02A090|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-2,5 para uso corriente (G), con resistencia a compresión a 28 días de 2,5 N/mm2, confeccionado con hormigonera de 200 l, s/RC-16 y UNE-EN 998-2:2004.|
+~D|A02A090
+|O01OA070\\1.7
+\M03HH020\\0.4
+\P01CC020\\0.22
+\P01AA020\\1.11
+\P01DW050\\0.25
+\|
+~A|A02A090|arena\cemento\compresion\confeccionado\corriente\hormigonera\mortero\resistencia\|
+~C|P05TWV100|kg|Colorante mortero rojo|1.78|251026|3|
+~A|P05TWV100|colorante\mortero\|
+~C|%PM0200|%|Pequeño Material|0|270318|%|
+~A|%PM0200|material\pequeño\|
+~C|E09GTN030|m|REMATE LATERAL TEJA CERÁMICA CURVA AMORTERADA|21.39|020116|0|
+~T|E09GTN030|Solución de remate lateral de teja cerámica curva, recibida con mortero de cemento M-2,5. Totalmente montada; i/p.p. de replanteo y medios auxiliares (excepto elevación, transporte y medidas de seguridad colectivas). Materiales de cobertura con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Conforme a Norma UNE 136020, NTE-QTT y CTE DB HS-1. Medida la longitud en verdadera magnitud.|
+~D|E09GTN030
+|O01OA030\\0.18
+\O01OA050\\0.18
+\P05TCE050\\2.7
+\P05TCT100\\1.35
+\A02A090\\0.012
+\P05TWV100\\0.08
+\%PM0200\\0.02
+\|
+~A|E09GTN030|amorterada\cemento\ceramica\cobertura\colectivas\conforme\curva\declaracion\elevacion\lateral\longitud\magnitud\marcado\materiales\medida\medidas\medios\montada\mortero\norma\prestaciones\recibida\reglamento\remate\replanteo\seguridad\solucion\totalmente\transporte\verdadera\|
+~C|P05TCE050|u|Teja cerámica de remate lateral en ángulo|4.02|251026|3|
+~A|P05TCE050|angulo\ceramica\lateral\remate\|
+~C|P05TCT100|u|Teja cerámica curva 40x20 cm rojo|0.49|251026|3|
+~A|P05TCT100|ceramica\curva\|
+~C|E20WJA020|m|BAJANTE ALUMINIO LACADO D=100 mm|19.53|020116|0|
+~T|E20WJA020|Bajante circular de aluminio lacado en granate, de 100 mm de diámetro, con sistema de unión por remaches y sellado con silicona en los empalmes. Totalmente instalada y conexionada, i/ p.p. de piezas especiales, pequeño material y medios auxiliares. Conforme a CTE DB HS-5.|
+~D|E20WJA020
+|O01OB170\\0.1
+\O01OB180\\0.1
+\P17JA020\\1.1
+\%CI\\0.01
+\|
+~A|E20WJA020|aluminio\bajante\circular\conexionada\conforme\diametro\empalmes\especiales\instalada\lacado\material\medios\pequeño\piezas\remaches\sellado\silicona\sistema\totalmente\union\|
+~C|P17JA020|m|Bajante aluminio D=100 mm|13.27|251026|3|
+~A|P17JA020|aluminio\bajante\|
+~C|CEM06#||GESTIÓN DE RESIDUOS|1376.53|180423|0|
+~D|CEM06#
+|17TTT00110\\100
+\17RRR00510N\\15.43
+\17RRR00210\\1.13
+\GEC010\\1
+\|
+~C|17TTT00110|m3|RETIRADA DE TIERRAS INERTES N.P. A VERTEDERO AUTORIZADO 10 km|9.66|281221|0|
+~T|17TTT00110|Retirada de tierras inertes en obra de nueva planta a vertedero autorizado situado a una distancia máxima de 10 km, formada por: selección, carga, transporte, descarga y canon de vertido. Medido el volumen esponjado.|
+~D|17TTT00110
+|ET00100\\1
+\ME00300\\0.02
+\MK00100\\0.2
+\%CI\\0.01
+\|
+~C|ET00100|m3|CANON VERTIDO TIERRAS INERTES|1.09|251026|3|
+~T|ET00100|Medido el volumen aparente descargado en almacén|
+~C|ME00300|h|PALA CARGADORA|36.13|251026|2|
+~T|ME00300|Medidas las horas trabajadas|
+~C|MK00100|h|CAMIÓN BASCULANTE|38.75|251026|2|
+~T|MK00100|Medidas las horas trabajadas|
+~C|17RRR00510N|m³|RETIRADA DE RESIDUOS MIXTOS HORM. Y CERAM N.P. A PLANTA DE VALORIZ. 10 km|19.97|190122|0|
+~T|17RRR00510N|Retirada de residuos mixtos de hormigón y ceramicos en obra de nueva planta a planta de valorización situada a una distancia máxima de 10 km, formada por: transporte interior, carga, transporte a planta, descarga y canon de gestión. Medido el volumen esponjado.|
+~D|17RRR00510N
+|AER00100\\1
+\ME00300\\0.02
+\MK00100\\0.2
+\EH00140N\\1
+\%CI\\0.01
+\|
+~C|AER00100|m3|TRANSPORTE INTERIOR MECANICO DE RESIDUOS MIXTOS A 100 m|3.65|051222|0|
+~T|AER00100|Transporte interior mecánico de residuos mixtos a 100 m.|
+~D|AER00100
+|ME00400\\0.017
+\MK00300\\0.11
+\%CI\\0.01
+\TP00100\\0.1
+\|
+~C|ME00400|h|RETROEXCAVADORA|52.95|251026|2|
+~T|ME00400|Medidas las horas trabajadas|
+~C|MK00300|h|CARRETILLA MECÁNICA BASCULANTE 1 m3|5.53|251026|2|
+~T|MK00300|Medidas las horas trabajadas|
+~C|EH00140N|m³|CANON GESTION DE RESIDUOS HORMIGÓN Y CERÁMICOS|7.65|251026|3|
+~T|EH00140N|Medido el volumen aparente descargado en almacén|
+~C|17RRR00210|m3|RETIRADA DE RESIDUOS MIXTOS N.P. A PLANTA DE VALORIZ. 10 km|26.04|281221|0|
+~T|17RRR00210|Retirada de residuos mixtos en obra de nueva planta a planta de valorización situada a una distancia máxima de 10 km, formada por: transporte interior, carga, transporte a planta, descarga y canon de gestión. Medido el volumen esponjado.|
+~D|17RRR00210
+|AER00100\\1
+\ER00100\\1
+\ME00300\\0.02
+\MK00100\\0.2
+\%CI\\0.01
+\|
+~C|ER00100|m3|CANON GESTION DE RESIDUOS MIXTOS|13.66|251026|3|
+~T|ER00100|Medido el volumen aparente descargado en almacén|
+~C|GEC010|Ud|Canon de vertido por entrega de bidón con residuos peligrosos a gestor autorizado.|72.96||0|
+~T|GEC010|Canon de vertido por entrega a gestor autorizado de residuos peligrosos, de bidón de 60 litros de capacidad con residuos peligrosos procedentes de la construcción o demolición.
+Criterio de valoración económica: El precio no incluye el recipiente ni el transporte.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente entregadas según especificaciones de Proyecto.|
+~D|GEC010
+|mt08grg030oa\\1
+\%CI\\0.01
+\|
+~C|mt08grg030oa|Ud|Canon de vertido por entrega a gestor autorizado de residuos peligrosos de bidón de 60 litros de capacidad, con residuos peligrosos procedentes de la construcción o demolición.|72.24|251026|3|
+~T|mt08grg030oa|Canon de vertido por entrega a gestor autorizado de residuos peligrosos de bidón de 60 litros de capacidad, con residuos peligrosos procedentes de la construcción o demolición.|
+~C|CEM07#||SEGURIDAD Y SALUD|2423.62|140323|0|
+~T|CEM07#|Cumplimiento del decreto 1627/1197, por el que se establecen disposiciones mínimas sobre seguridad y salud en las obras de construccion, incluyendo la redacción del plan de seguridad y todas las medidas de bienestar, señalización, elementos de protección colectiva, elementos de protección individual y mano de obra de formación en seguridad y salud, según ESTUDIO DE SEGURIDAD Y SALUD que completa el presente proyecto.|
+~D|CEM07#
+|SYSPC#\\1
+\SYSPI#\\1
+\SYSMAS#\\1
+\SYSIP#\\1
+\|
+~C|SYSPC#||Protecciones colectivas|1253.3|040526|0|
+~T|SYSPC#|Protecciones colectivas|
+~D|SYSPC#
+|19SSA00051\\40
+\19SSS90302\\1
+\19SSS90202\\1
+\0XA133\\1
+\19SCR90060\\50
+\yx010\\1
+\YCU010\\2
+\|
+~C|19SSA00051|m|VALLA METÁLICA PARA ACOTAMIENTO DE ESPACIOS, ELEM. MET.|1.71|030717|0|
+~T|19SSA00051|Valla metálica para acotamiento de espacios, formada por elementos metálicos autónomos normalizados de 2,50x1,10 m, incluso montaje y desmontaje de los mismos. Medida la longitud ejecutada.|
+~D|19SSA00051
+|TP00100\\0.04
+\HS03400\\0.013
+\%CI\\0.01
+\|
+~C|HS03400|u|VALLA AUTÓNOMA NORMALIZADA METÁLICA|64.33|251026|3|
+~T|HS03400|Medida la cantidad útil descargada|
+~C|19SSS90302|u|SEÑAL PVC. "SEÑALES INDICADORAS" 30x30 cm SIN SOPORTE|4.32|140122|0|
+~T|19SSS90302|Señal de seguridad PVC 2 mm tipo señales indicadoras de 30x30 cm sin soporte, incluso colocación y p.p. de desmontaje de acuerdo con R.D. 485/97. Medida la cantidad ejecutada.|
+~D|19SSS90302
+|TP00100\\0.05
+\HS01300\\1
+\%CI\\0.01
+\|
+~C|HS01300|u|SEÑAL PVC 30x30 cm|3.22|251026|3|
+~T|HS01300|Medida la cantidad útil descargada|
+~C|19SSS90202|u|SEÑAL PVC. "OBLIG. PROH." 30 cm SIN SOPORTE|2.14|140122|0|
+~T|19SSS90202|Señal de seguridad PVC 2 mm tipos obligación o prohibición de 30 cm, sin soporte metálico, incluso colocación, de acuerdo con R.D. 485/97 y p.p. de montaje. Medida la cantidad ejecutada.|
+~D|19SSS90202
+|TP00100\\0.05
+\HS01200\\0.33
+\%CI\\0.01
+\|
+~C|HS01200|u|SEÑAL PVC 30 cm|3.22|251026|3|
+~T|HS01200|Medida la cantidad útil descargada|
+~C|0XA133|Ud|Montaje y desmontaje de torre de trabajo móvil.|452.87||0|
+~T|0XA133|Montaje y desmontaje de torre de trabajo móvil, con plataforma de trabajo de 3x1 m², situada a una altura de 3 m, formada por estructura tubular de acero galvanizado en caliente, preparada para soportar una carga de 2,0 kN/m² uniformemente distribuida sobre la plataforma y una carga puntual de 1,5 kN, clase 3 según UNE-EN 1004, según planos de montaje. Incluso accesorios, sistemas de protección, anclajes y reposiciones.
+Incluye: Replanteo de los apoyos. Limpieza y preparación de la superficie de apoyo y protección de los espacios afectados. Montaje y colocación de los componentes. Colocación de la plataforma de trabajo. Colocación de los elementos de protección, acceso y señalización. Prueba de carga. Desmontaje y retirada del andamio.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.|
+~D|0XA133
+|mq13ats051a\\1
+\mq13ats052a\\1
+\%CI\\0.01
+\|
+~C|mq13ats051a|Ud|Montaje de torre de trabajo móvil, con plataforma de trabajo 3x1 m² de superficie, situada a una altura de 3 m, formada por estructura tubular de acero galvanizado en caliente de 48,3 mm de diámetro y 3,2 mm de espesor, fabricada cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001 y según UNE-EN 12810 y UNE-EN 12811, preparada para soportar una carga de 2,0 kN/m² uniformemente distribuida sobre la plataforma y una carga puntual de 1,5 kN.|263.76|251026|2|
+~T|mq13ats051a|Montaje de torre de trabajo móvil, con plataforma de trabajo 3x1 m² de superficie, situada a una altura de 3 m, formada por estructura tubular de acero galvanizado en caliente de 48,3 mm de diámetro y 3,2 mm de espesor, fabricada cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001 y según UNE-EN 12810 y UNE-EN 12811, preparada para soportar una carga de 2,0 kN/m² uniformemente distribuida sobre la plataforma y una carga puntual de 1,5 kN.|
+~C|mq13ats052a|Ud|Desmontaje de torre de trabajo móvil, con plataforma de trabajo 3x1 m² de superficie, situada a una altura de 3 m, formada por estructura tubular de acero galvanizado en caliente de 48,3 mm de diámetro y 3,2 mm de espesor, fabricada cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001 y según UNE-EN 12810 y UNE-EN 12811, preparada para soportar una carga de 2,0 kN/m² uniformemente distribuida sobre la plataforma y una carga puntual de 1,5 kN.|184.63|251026|2|
+~T|mq13ats052a|Desmontaje de torre de trabajo móvil, con plataforma de trabajo 3x1 m² de superficie, situada a una altura de 3 m, formada por estructura tubular de acero galvanizado en caliente de 48,3 mm de diámetro y 3,2 mm de espesor, fabricada cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001 y según UNE-EN 12810 y UNE-EN 12811, preparada para soportar una carga de 2,0 kN/m² uniformemente distribuida sobre la plataforma y una carga puntual de 1,5 kN.|
+~C|19SCR90060|m|PROTECCIÓN ALERO CUBIERTA INCLINADA RED DE SEGURIDAD VERTICAL|12.29|281221|0|
+~T|19SCR90060|Protección de alero de cubierta con red de seguridad de poliamida (HT) de 4 mm y luz de malla 10x10 cm, asegurada en soporte vertical metálico, incluso p.p. de elementos complementarios para su estabilidad, anclajes de red y cuerdas de sujección, desmontaje y mantenimiento, según R.D. 1627/97. Medida la longitud por el perimetro.|
+~D|19SCR90060
+|TO02200\\0.15
+\TP00100\\0.15
+\CE00200\\0.04
+\HR00200\\2
+\HR00250\\0.02
+\HR00800\\0.55
+\WW00400\\1
+\%CI\\0.01
+\|
+~C|TO02200|h|OFICIAL 2ª|22.27|251026|1|
+~T|TO02200|Medidas las horas trabajadas|
+~C|CE00200|u|PUNTAL METÁLICO DE 3 m|22.23|251026|3|
+~T|CE00200|Medida la cantidad útil descargada|
+~C|HR00200|u|ANCLAJE DE RED|0.83|251026|3|
+~T|HR00200|Medida la cantidad útil descargada|
+~C|HR00250|u|SOPORTE VERTICAL METÁLICO|13.63|251026|3|
+~T|HR00250|Medida la cantidad útil descargada|
+~C|HR00800|m|RED DE SEGURIDAD DE POLIAMIDA 4 mm Y MALLA 10x10 cm|4.54|251026|3|
+~T|HR00800|Medida la longitud útil descargada|
+~C|WW00400|u|PEQUEÑO MATERIAL|0.34|251026|3|
+~C|yx010|Ud|CONJUNTO DE ELEMENTOS DE BALIZAMIENTO Y SEÑALIZACIÓN PROVISIONAL DE OBRAS|82.13|060526|0|
+~T|yx010|Conjunto de elementos de balizamiento y señalización provisional de obras, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo. Incluso mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera, reparación o reposición, cambio de posición y transporte hasta el lugar de almacenaje o retirada a contenedor.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|yx010
+|YSX010\\1
+\%CI\\0.01
+\|
+~C|YSX010|Ud|Conjunto de elementos de balizamiento y señalización provisional de obras.|81.32|251026|0|
+~T|YSX010|Conjunto de elementos de balizamiento y señalización provisional de obras, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo. Incluso mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera, reparación o reposición, cambio de posición y transporte hasta el lugar de almacenaje o retirada a contenedor.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~C|YCU010|Ud|Extintor.|14.47||0|
+~T|YCU010|Extintor portátil de polvo químico ABC polivalente, con presión incorporada con nitrógeno, con 6 kg de agente extintor, de eficacia 27A-183B, con casco de acero con revestimiento interior resistente a la corrosión y acabado exterior con pintura epoxi color rojo, tubo sonda, válvula de palanca, anilla de seguridad, manómetro, base de plástico y manguera con boquilla difusora, amortizable en 3 usos.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|YCU010
+|mt41ixi110v\\0.333
+\mo120\\0.1
+\%CI\\0.01
+\|
+~C|mt41ixi110v|Ud|Extintor portátil de polvo químico ABC polivalente, con presión incorporada con nitrógeno, con 6 kg de agente extintor, de eficacia 27A-183B, con casco de acero con revestimiento interior resistente a la corrosión y acabado exterior con pintura epoxi color rojo, tubo sonda, válvula de palanca, anilla de seguridad, manómetro, base de plástico y manguera con boquilla difusora, con soporte y accesorios de montaje, según UNE-EN 3.|36.68|251026|3|
+~T|mt41ixi110v|Extintor portátil de polvo químico ABC polivalente, con presión incorporada con nitrógeno, con 6 kg de agente extintor, de eficacia 27A-183B, con casco de acero con revestimiento interior resistente a la corrosión y acabado exterior con pintura epoxi color rojo, tubo sonda, válvula de palanca, anilla de seguridad, manómetro, base de plástico y manguera con boquilla difusora, con soporte y accesorios de montaje, según UNE-EN 3.|
+~R|mt41ixi110v|3\150101_e1017\r\0.072\\|
+|
+~C|mo120|h|Peón Seguridad y Salud.|21.15|251026|1|
+~T|mo120|Peón Seguridad y Salud.|
+~C|SYSPI#||Protecciones individuales|154.02|040526|0|
+~T|SYSPI#|Protecciones individuales|
+~D|SYSPI#
+|YIX0111\\3
+\|
+~C|YIX0111||CONJUNTO DE EQUIPOS DE PROTECCIÓN INDIVIDUAL|51.34|060526|0|
+~T|YIX0111|Conjunto de equipos de protección individual, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|YIX0111
+|YIX010\\1
+\%CI\\0.01
+\|
+~C|YIX010|Ud|Conjunto de equipos de protección individual.|50.83|251026|0|
+~C|SYSMAS#||Medio auxiliares de seguridad|190.97|040526|0|
+~T|SYSMAS#|MEDIOS AUXILIARES DE SEGURIDAD|
+~D|SYSMAS#
+|DSFKHER\\1
+\SAEPIU\\1
+\SDG56\\1
+\|
+~C|DSFKHER||MEDICINA PREVENTIVA PRIMEROS AUXILIOS|51.34|060526|0|
+~T|DSFKHER|Medicina preventiva y primeros auxilios, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo.
+Criterio de valoración económica: El precio incluye la reposición del material.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente realizadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|DSFKHER
+|YMX010\\1
+\%CI\\0.01
+\|
+~C|YMX010|Ud|Medicina preventiva y primeros auxilios.|50.83|251026|0|
+~C|SAEPIU||FORMACIÓN PROFESIONAL|36.96|060526|0|
+~T|SAEPIU|Formación del personal, necesaria para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo.
+Criterio de valoración económica: El precio incluye las reuniones del Comité de Seguridad y Salud en el Trabajo.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente realizadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|SAEPIU
+|YFX010\\1
+\%CI\\0.01
+\|
+~C|YFX010|Ud|Formación del personal.|36.59|251026|0|
+~C|SDG56||CONJUNTO DE MEDIOS AUXILIARES DE SEGURIDAD|102.67|060526|0|
+~T|SDG56|Conjunto de medios auxiliares de seguridad., necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo. Incluso mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera, reparación o reposición y transporte hasta el lugar de almacenaje o retirada a contenedor.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|SDG56
+|YCX010\\1
+\%CI\\0.01
+\|
+~C|YCX010|Ud|Conjunto de medios auxiliares de seguridad.|101.65|251026|0|
+~C|SYSIP#||Instalaciones provisionales|825.33|040526|0|
+~T|SYSIP#|Instalaciones provisionales|
+~D|SYSIP#
+|QWEFW\\1
+\YCS020\\1
+\YCS030\\1
+\YCS040\\4
+\|
+~C|QWEFW||CONJUNTO DE INSTALACIONES PROVISIONALES DE HIGIENE Y BIENESTAR|154.01|060526|0|
+~T|QWEFW|Conjunto de instalaciones provisionales de higiene y bienestar, necesarias para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo.
+Criterio de valoración económica: El precio incluye el alquiler, construcción o adaptación de locales para este fin, el mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera y la demolición o retirada final.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Amortización en forma de alquiler mensual, según condiciones definidas en el contrato suscrito con la empresa suministradora.|
+~D|QWEFW
+|YPX010\\1
+\%CI\\0.01
+\|
+~C|YPX010|Ud|Conjunto de instalaciones provisionales de higiene y bienestar.|152.48|251026|0|
+~C|YCS020|Ud|Instalación Cuadro eléctrico provisional de obra.|431.37||0|
+~T|YCS020|Cuadro eléctrico provisional de obra para una potencia máxima de 10 kW, compuesto por armario de distribución con dispositivo de emergencia, tomas y los interruptores automáticos magnetotérmicos y diferenciales necesarios, amortizable en 4 usos. 
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|YCS020
+|mt50spe020b\\0.25
+\mo119\\1
+\mo120\\1
+\%CI\\0.01
+\|
+~C|mt50spe020b|Ud|Cuadro eléctrico provisional de obra para una potencia máxima de 10 kW, compuesto por armario de distribución con dispositivo de emergencia, con grados de protección IP55 e IK07, 3 tomas con dispositivo de bloqueo y los interruptores automáticos magnetotérmicos y diferenciales necesarios, Incluso elementos de fijación y regletas de conexión.|1523.29|251026|3|
+~T|mt50spe020b|Cuadro eléctrico provisional de obra para una potencia máxima de 10 kW, compuesto por armario de distribución con dispositivo de emergencia, con grados de protección IP55 e IK07, 3 tomas con dispositivo de bloqueo y los interruptores automáticos magnetotérmicos y diferenciales necesarios, Incluso elementos de fijación y regletas de conexión.|
+~R|mt50spe020b|3\150101_e1020\r\2.143\\|
+|
+~C|mo119|h|Oficial 1ª Seguridad y Salud.|25.13|251026|1|
+~T|mo119|Oficial 1ª Seguridad y Salud.|
+~C|YCS030|Ud|Toma de tierra independiente para instalación provisional de obra.|161.51||0|
+~T|YCS030|Toma de tierra independiente, para instalación provisional de obra, compuesta por pica de acero cobreado de 1,5 m de longitud, hincada en el terreno, conectada a puente para comprobación, dentro de una arqueta de registro de polipropileno de 30x30 cm, previa excavación con medios manuales y posterior relleno del trasdós con material granular. Incluso grapa abarcón para la conexión del electrodo con la línea de enlace y aditivos para disminuir la resistividad del terreno.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|YCS030
+|mt35tte010a\\1
+\mt35ttc010b\\0.25
+\mt35tta040\\1
+\mt35tta010\\1
+\mt35tta030\\1
+\mt35tta060\\0.333
+\mt35www020\\1
+\mo119\\0.25
+\mo120\\0.534
+\%CI\\0.01
+\|
+~R|YCS030|0\mt35ttc010b\rp\0.0141669\\|
+0\mt35tta040\rp\0.048\\|
+|
+~C|mt35tte010a|Ud|Electrodo para red de toma de tierra cobreado con 300 µm, fabricado en acero, de 14 mm de diámetro y 1,5 m de longitud.|16.26|251026|3|
+~T|mt35tte010a|Electrodo para red de toma de tierra cobreado con 300 µm, fabricado en acero, de 14 mm de diámetro y 1,5 m de longitud.|
+~R|mt35tte010a|3\150101_e1016\r\0.09\\|
+3\170203_e1016\r\0.045\\|
+|
+~C|mt35ttc010b|m|Conductor de cobre desnudo, de 35 mm².|2.86|251026|3|
+~T|mt35ttc010b|Conductor de cobre desnudo, de 35 mm².|
+~R|mt35ttc010b|3\150101_e1015\r\0.071\\|
+|
+~C|mt35tta040|Ud|Grapa abarcón para conexión de pica.|1.02|251026|3|
+~T|mt35tta040|Grapa abarcón para conexión de pica.|
+~R|mt35tta040|3\170203_e1014\r\0.005\\|
+|
+~C|mt35tta010|Ud|Arqueta de polipropileno para toma de tierra, de 300x300 mm, con tapa de registro.|75.22|251026|3|
+~T|mt35tta010|Arqueta de polipropileno para toma de tierra, de 300x300 mm, con tapa de registro.|
+~R|mt35tta010|3\150101_e1013\r\0.072\\|
+|
+~C|mt35tta030|Ud|Puente para comprobación de puesta a tierra de la instalación eléctrica.|46.76|251026|3|
+~T|mt35tta030|Puente para comprobación de puesta a tierra de la instalación eléctrica.|
+~C|mt35tta060|Ud|Saco de 5 kg de sales minerales para la mejora de la conductividad de puestas a tierra.|3.56|251026|3|
+~T|mt35tta060|Saco de 5 kg de sales minerales para la mejora de la conductividad de puestas a tierra.|
+~C|mt35www020|Ud|Material auxiliar para instalaciones de toma de tierra.|1.17|251026|3|
+~T|mt35www020|Material auxiliar para instalaciones de toma de tierra.|
+~C|YCS040|m|Protector de cables.|19.61||0|
+~T|YCS040|Protector de cables, de caucho, en zona de paso de vehículos, de 100x30 mm, color negro, con elementos de fijación al pavimento, amortizable en 3 usos.
+Incluye: Montaje del elemento. Desmontaje del elemento. Transporte hasta el lugar de almacenaje o retirada a contenedor.
+Criterio de medición de proyecto: Longitud medida según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá la longitud realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|YCS040
+|mt50spe030sc\\0.333
+\mo120\\0.1
+\%CI\\0.01
+\|
+~C|mt50spe030sc|m|Protector de cables, de caucho, en zona de paso de vehículos, de 100x30 mm, color negro, con elementos de fijación al pavimento.|51.96|251026|3|
+~T|mt50spe030sc|Protector de cables, de caucho, en zona de paso de vehículos, de 100x30 mm, color negro, con elementos de fijación al pavimento.|
+~M|CEM01#\D02EP061|1\1\|100.98|
+\excavacion ZONA 1\1\17.50\5.60\0.85\
+\excavación ZONA 2\1\5.10\3.10\0.85\
+\excavación ZONA 3\1\7.70\\0.55\|
+~M|CEM01#\D10IG020|1\2\|121.51|
+\ZONA 1\1\17.50\5.60\\
+\ZONA 2\1\5.10\3.10\\
+\ZONA 3\1\7.70\\\|
+~M|CEM01#\D02TA301|1\3\|29.4|
+\relleno ZONA 1\1\17.50\5.60\0.30\|
+~M|CEM01#\D03CN041AP|1\4\|219.51|
+\ZONA 1\2\17.50\5.60\\
+\ZONA 2\1\5.10\3.10\\
+\ZONA 3\1\7.70\\\|
+~M|CEM01#\U01AB050|1\5\|62.4|
+\Borde ZONA 1\1\46.00\\\
+\Borde ZONA 2\1\16.40\\\|
+~M|CEM01#\U01AA020|1\6\|27.6|
+\ZONA 1\1\46.00\0.60\\|
+~M|CEM01#\U01AF070|1\7\|7.7|
+\ZONA 3\1\7.70\\\|
+~M|CEM02#\03HMM00002|2\1\|12.15|
+\H. DE LIMPIEZA ZONA 1\1\17.50\5.60\0.10\
+\H. DE LIMPIEZA   ZONA 2\1\5.10\3.10\0.10\
+\H. DE LIMPIEZA  ZONA 3\1\7.70\\0.10\|
+~M|CEM02#\D04IT350|2\2\|50.39|
+\ZONA 1\1\17.50\5.60\0.40\
+\ZONA 2\1\5.10\3.10\0.30\
+\ZONA 3\1\7.70\\0.30\
+\ARREGLO DE SOLERA ZONA 1\1\46.00\0.60\0.15\|
+~M|CEM02#\C02ARIDO_VISTO|2\3\|23.51|
+\ZONA 2\1\5.10\3.10\\
+\ZONA 3\1\7.70\\\|
+~M|CEM02#\C02REPARACIÓN_BALDOSA|2\4\|27.6|
+\ZONA 1\1\46.00\0.60\\|
+~M|CEM03#\D05DP105M|3\1\|108|
+\Nichos\108\\\\|
+~M|CEM03#\D05GC820M|3\2\|108|
+\Tapa\108\\\\|
+~M|CEM03#\D05DP110M|3\3\|80|
+\\80\\\\|
+~M|CEM03#\D05GC710MM|3\4\|112|
+\Cubierta\1\112.00\\\|
+~M|CEM03#\D05DP111M|3\5\|80|
+\Tapa\80\\\\|
+~M|CEM03#\CEM03.04|3\6\|6|
+\\6\\\\|
+~M|CEM03#\CEM03.05|3\7\|17.5|
+\\1\17.50\\\|
+~M|CEM04#\D07GE020|4\1\|17.43|
+\Nichos\4\\0.80\2.40\
+\TESTEROS DE CUBIERTA\2\0.50\6.50\1.50\|
+~M|CEM04#\GHJHHJ|4\2\|89.75|
+\Muros nichos ZONA 1\4\2.50\\2.60\
+\Nichos ZONA 1\2\17.00\0.50\2.40\
+\Columbarios ZONA 1 1\2\5.50\0.50\2.40\
+\TESTEROS DE CUBIERTA\2\0.50\6.50\1.50\|
+~M|CEM05#\E09OFC030|5\1\|119|
+\Faldón de cubierta\2\17.50\3.40\\|
+~M|CEM05#\E09GTC005|5\2\|119|
+\Faldón de cubierta\2\17.50\3.40\\|
+~M|CEM05#\E20WNA010|5\3\|35|
+\ZONA 1\2\17.50\\\|
+~M|CEM05#\E09GTN010|5\4\|17.5|
+\ZONA 1\1\17.50\\\|
+~M|CEM05#\E09GTN030|5\5\|12|
+\ZONA 1\2\6.00\\\|
+~M|CEM05#\E20WJA020|5\6\|10.4|
+\ZINA 1\4\2.60\\\|
+~M|CEM06#\17TTT00110|6\1\|100|
+\Tierras y pétreos de la excavación\100\\\\|
+~M|CEM06#\17RRR00510N|6\2\|15.43|
+\Naturaleza Pétrea\15.43\\\\|
+~M|CEM06#\17RRR00210|6\3\|1.13|
+\Naturaleza no pétrea\1.13\\\\|
+~M|CEM06#\GEC010|6\4\|1|
+\Residuos de obra\1\\\\|
+~M|SYSPC#\19SSA00051|7\1\1\|40|
+\Vallado provisional de obra\1\40.00\\\|
+~M|SYSPC#\19SSS90302|7\1\2\|1|
+\SEÑALIZACIÓN temporal CEMENTERIO\1\\\\|
+~M|SYSPC#\19SSS90202|7\1\3\|1|
+\Señalización obligatoria de seguridad\1\\\\|
+~M|SYSPC#\0XA133|7\1\4\|1|
+\REALIZACIÓN DE FACHADA Y CUBIERTA\1\\\\|
+~M|SYSPC#\19SCR90060|7\1\5\|50|
+\CUBIERTA\1\50.00\\\|
+~M|SYSPC#\yx010|7\1\6\|1|
+\OBRA CEMENTERIO \1\\\\|
+~M|SYSPC#\YCU010|7\1\7\|2|
+\Extintor en obra\2\\\\|
+~M|SYSPI#\YIX0111|7\2\1\|3|
+\OPERARIOS EN OBRA\3\\\\|
+~M|SYSMAS#\DSFKHER|7\3\1\|1|
+\OBRA CEMENTERIO\1\\\\|
+~M|SYSMAS#\SAEPIU|7\3\2\|1|
+\OBRA CEMENTERIO\1\\\\|
+~M|SYSMAS#\SDG56|7\3\3\|1|
+\OBRA CEMENTERIO\1\\\\|
+~M|SYSIP#\QWEFW|7\4\1\|1|
+\OBRA CEMENTERIO\1\\\\|
+~M|SYSIP#\YCS020|7\4\2\|1|
+\Cementerio\1\\\\|
+~M|SYSIP#\YCS030|7\4\3\|1|
+\Toma tierra\1\\\\|
+~M|SYSIP#\YCS040|7\4\4\|4|
+\paso de vehículos\1\4.00\\\|
+~L||SC00000\Especificación
+\SC00001\Características técnicas
+\SC00002\Condiciones previas
+\SC00003\Ejecución
+\SC00004\Medición
+\SC00005\Control
+\SC00006\Seguridad y salud
+\SC00007\Gestión ambiental
+\SC00008\Normas de aplicación
+\SC00009\Mantenimiento
+\SC00010\Varios
+\SC00011\Texto sin faceta
+\|
+~C|150101_e1011|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1011|ler\15 01 01\m\1\v\0.001333\|
+~C|150101_e1012|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1012|ler\15 01 01\m\1\v\0.001333\|
+~C|150101_e1013|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1013|ler\15 01 01\m\1\v\0.001333\|
+~C|150101_e1015|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1015|ler\15 01 01\m\1\v\0.001333\|
+~C|150101_e1016|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1016|ler\15 01 01\m\1\v\0.001333\|
+~C|150101_e1017|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1017|ler\15 01 01\m\1\v\0.001333\|
+~C|150101_e1020|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1020|ler\15 01 01\m\1\v\0.001333\|
+~C|170101_r1006|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1006|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1008|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1008|ler\17 01 01\m\1\v\0.000666666521739\|
+~C|170201_e1006|kg|Madera.|0||4|
+~X|170201_e1006|ler\17 02 01\m\1\v\0.000909\|
+~C|170201_r1007|kg|Madera.|0||4|
+~X|170201_r1007|ler\17 02 01\m\1\v\0.000909036144578\|
+~C|170201_r1009|kg|Madera.|0||4|
+~X|170201_r1009|ler\17 02 01\m\1\v\0.000909116809117\|
+~C|170201_r1010|kg|Madera.|0||4|
+~X|170201_r1010|ler\17 02 01\m\1\v\0.000908823529412\|
+~C|170201_r1018|kg|Madera.|0||4|
+~X|170201_r1018|ler\17 02 01\m\1\v\0.000909057971014\|
+~C|170203_e1006|kg|Plástico.|0||4|
+~X|170203_e1006|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1007|kg|Plástico.|0||4|
+~X|170203_e1007|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1009|kg|Plástico.|0||4|
+~X|170203_e1009|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1010|kg|Plástico.|0||4|
+~X|170203_e1010|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1011|kg|Plástico.|0||4|
+~X|170203_e1011|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1014|kg|Plástico.|0||4|
+~X|170203_e1014|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1016|kg|Plástico.|0||4|
+~X|170203_e1016|ler\17 02 03\m\1\v\0.001667\|
+~C|170401_r1014|kg|Cobre, bronce, latón.|0||4|
+~X|170401_r1014|ler\17 04 01\m\1\v\0.000668421052632\|
+~C|170405_r1019|kg|Hierro y acero.|0||4|
+~X|170405_r1019|ler\17 04 05\m\1\v\0.000476161616162\|
+~C|170411_r1015|kg|Cables distintos de los especificados en el código 17 04 10.|0||4|
+~X|170411_r1015|ler\17 04 11\m\1\v\0.000667736757624\|
+~E|ENT0001||Ayuntamiento de Agoncillo|C\\\\\\\\\\|\\\|
+~E|ENT0002||Usuario ENT0002|C\\\\\\\\\\|\\\|
+~E|ENT0003||Otro agente de la edificación ENT0003|C\\\\\\\\\\|\\\|
+~E|ENT0004||Constructor ENT0004|C\\\\\\\\\\|\\\|
+~E|ENT0005||Alejandro García Clemente|C\\\\\\\\\\|\\\|
+~E|ENT0006||Director de la obra ENT0006|C\\\\\\\\\\|\\\|
+~E|ENT0007||Director de ejecución de la obra ENT0007|C\\\\\\\\\\|\\\|
+~E|ENT0008||Jefe de obra ENT0008|C\\\\\\\\\\|\\\|
+~E|ENT0009||Gestor de residuos ENT0009|C\\\\\\\\\\|\\\|
+~E|ENT0010||Entidad de control ENT0010|C\\\\\\\\\\|\\\|

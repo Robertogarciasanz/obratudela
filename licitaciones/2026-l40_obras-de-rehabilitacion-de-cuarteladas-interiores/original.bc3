@@ -1,0 +1,457 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|3\13\6\\21|3\2\\3\3\\2\2\2\-9\3\3\3\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|MEDICION_CEMENTERIO_28_10_26##||Trabajos de mejoras en el Cementerio Municipal|126656.12|170926|0|
+~D|MEDICION_CEMENTERIO_28_10_26##
+|D#\\1
+\F#\\1
+\N#\\1
+\R#\\1
+\S#\\1
+\U#\\1
+\G#\\1
+\Y#\\1
+\|
+~C|D#||Demoliciones|6670.8||0|
+~D|D#
+|01RCE90001\\654
+\|
+~C|01RCE90001|m2|DEMOLICIÓN SELECTIVA M. MAN. DE ENFOSCADO DE MORTERO EN PAREDES|9.9|051222|0|
+~T|01RCE90001|Demolición selectiva con medios manuales de enfoscado de mortero en paredes, incluso carga a contenedor. Medida la superficie inicial deduciendo huecos.|
+~D|01RCE90001
+|TP00100\\0.45
+\|
+~C|TP00100|h|PEÓN ESPECIAL|22.01|051222|1|
+~T|TP00100|Medidas las horas trabajadas|
+~C|F#||Fachadas y particiones|11778.54||0|
+~D|F#
+|10CEE00003\\654
+\|
+~C|10CEE00003|m2|ENFOSCADO MAESTREADO Y FRATASADO EN PAREDES|17.49|051222|0|
+~T|10CEE00003|Enfoscado maestreado y fratasado en paredes con mortero M5 (1:6). Medido a cinta corrida.|
+~D|10CEE00003
+|ATC00100\\0.35
+\AGM00500\\0.021
+\|
+~C|ATC00100|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 1ª Y PEÓN ESP.|45.18|051222|0|
+~T|ATC00100|Cuadrilla albañilería, formada por oficial 1ª y peón especial.|
+~D|ATC00100
+|TO00100\\1
+\TP00100\\1
+\|
+~C|TO00100|h|OF. 1ª ALBAÑILERÍA|23.17|051222|1|
+~T|TO00100|Medidas las horas trabajadas|
+~C|AGM00500|m3|MORTERO DE CEMENTO M5 (1:6) CEM II/A-L 32,5 N|79.9|051222|0|
+~T|AGM00500|Mortero de cemento CEM II/A-L 32,5 N, tipo M5 (1:6), con una resistencia a compresión de 5 N/mm2, según UNE-EN 998-2:2004.|
+~D|AGM00500
+|TP00100\\1.03
+\AA00300\\1.102
+\GC00200\\0.258
+\GW00100\\0.263
+\|
+~C|AA00300|m3|ARENA GRUESA|13.9|051222|3|
+~T|AA00300|Medido el volumen aparente útil descargado|
+~C|GC00200|t|CEMENTO CEM II/A-L 32,5 N EN SACOS|161.24|051222|3|
+~T|GC00200|Medido el peso útil descargado|
+~C|GW00100|m3|AGUA POTABLE|1.16|051222|3|
+~C|N#||Aislamientos e impermeabilizaciones|12525.52||0|
+~D|N#
+|07HNF000022\\304.535
+\|
+~C|07HNF000022|M2|IMPERMEABILIZACIÓN CUBIERTA MEDIANTE 2 CAPAS POLIUREA|39.93|170926|0|
+~T|07HNF000022|Impermeabilización de cubierta de ladrillo cerámico formado por: limpia de cubierta, posteriormente se aplicará una imprimación mediante resina epoxi aplicada con airless, posteriormente se aplicará una primera mano de poliurea con altas prestaciones mecánicas, con malla de fibra de vidrio, con una elongación hasta un 400%, y posteriormente otra mano con una dosificación final de 2,5 kg/m2 y con un espesor de 2,5 mm., por último se aplica con airless 0,3 kg/m2 de poliuretano alifático en color a definir por la d.f. para eliminar el sobrecalentamiento,  impermeabilización a base de poliurea y malla, incluso p.p. de solapes. Medido en proyección horizontal deduciendo huecos mayores de 1 m2.|
+~D|07HNF000022
+|TO00700\\0.12
+\QW00800\\1.1
+\XI01800\\1.1
+\|
+~C|TO00700|h|OF. 1ª IMPERMEABILIZADOR|23.17|051222|1|
+~T|TO00700|Medidas las horas trabajadas|
+~C|QW00800|m2|TEJIDO ANTIPUNZONAMIENTO 100 gr/m2|0.97|140122|3|
+~T|QW00800|Medida la superficie útil descargada|
+~C|XI01800|m2|MEMBRANA POLIUREA|32.8|281221|3|
+~T|XI01800|Medida la superficie útil descargada|
+~C|R#||Revestimientos y trasdosados|57536||0|
+~D|R#
+|13EPP00001\\6590.43
+\13IEE00002\\43.54
+\13EEE000061\\213.5
+\|
+~C|13EPP00001|m2|PINTURA PÉTREA LISA AL CEMENTO|8.12|160122|0|
+~T|13EPP00001|Pintura pétrea lisa al cemento sobre paramentos verticales y horizontales de ladrillo o cemento,formada por: limpieza del soporte, mano de fondo y mano de acabado. Medida la superficie ejecutada.|
+~D|13EPP00001
+|TO01000\\0.25
+\PA00200\\0.9
+\WW00400\\0.4
+\|
+~C|TO01000|h|OF. 1ª PINTOR|23.17|051222|1|
+~T|TO01000|Medidas las horas trabajadas|
+~C|PA00200|kg|PASTA PÉTREA LISA|2.44|051222|3|
+~T|PA00200|Medido el peso útil descargado|
+~C|WW00400|u|PEQUEÑO MATERIAL|0.33|160122|3|
+~C|13IEE00002|m2|PINTURA AL ESMALTE GRASO SOBRE CARPINTERIA DE MADERA|10.51|281221|0|
+~T|13IEE00002|Pintura al esmalte graso sobre carpinteria de madera formada por: limpieza del soporte, sellado de nudos, imprimación, plastecido, lijado, mano de fondo y mano de acabado. Medidas dos caras, de fuera a fuera del tapajuntas.|
+~D|13IEE00002
+|TO01000\\0.3
+\PE00100\\0.29
+\PW00100\\0.1
+\PW00300\\0.4
+\WW00400\\0.4
+\|
+~C|PE00100|kg|ESMALTE GRASO|5.03|281221|3|
+~T|PE00100|Medido el peso útil descargado|
+~C|PW00100|l|DISOLVENTE|1.96|051222|3|
+~T|PW00100|Medido el volumen útil descargado|
+~C|PW00300|kg|SELLADORA|4.42|281221|3|
+~T|PW00300|Medido el peso útil descargado|
+~C|13EEE000061|m2|PINTURA ESMALTE SINTÉTICO POLIRETANO S/CERRAJERÍA METÁLICA|8.95|170926|0|
+~T|13EEE000061|Pintura al esmalte sintético al poliuretano sobre cerrajería metálica, formada por: rascado y limpieza de óxidos, imprimación anticorrosiva y dos manos de color. Medidas tres caras.|
+~D|13EEE000061
+|TO01000\\0.24
+\PE00200\\0.17
+\PI00300\\0.099
+\PW00100\\0.033
+\WW00400\\0.266
+\|
+~C|PE00200|kg|ESMALTE SINTÉTICO|12.85|051222|3|
+~T|PE00200|Medido el peso útil descargado|
+~C|PI00300|kg|IMPRIMACIÓN ANTIOXIDANTE|10.75|051222|3|
+~T|PI00300|Medido el peso útil descargado|
+~C|S#||Señalización y equipamiento|29333.8||0|
+~D|S#
+|15WWT90005\\620
+\15WWT90008\\240
+\|
+~C|15WWT90005|Ud|PIEZA DE HORMIGÓN DE 73X60 CM Y 3,00 CM DE ESPESOR|32.15|210926|0|
+~T|15WWT90005|Piezas de hormigón con fibras de polietileno, de tamañan rectangular de 73 x 60 cm, y 3 cm de espesor, con mallazo interior de 15x15x4 mm y acabado fratasado, para colocación hasta 3 m. de altura, incluso posterior recibido en su perímetro. Medida la unidad colocada.|
+~D|15WWT90005
+|TO00100\\0.25
+\TP00100\\0.25
+\UU01510\\2.4
+\|
+~C|UU01510|m2|MALLA GALV. ELECTROSOLDADA EN PANELES RÍGIDOS|8.69|090222|3|
+~T|UU01510|Medida la superficie útil descargada|
+~C|15WWT90008|Ud|PIEZA DE HORMIGÓN DE 75X65 CM Y 3,00 CM DE ESPESOR|35.62|210926|0|
+~T|15WWT90008|Piezas de hormigón con fibras de polietileno, con forma circular de 75 x 65 cm, y 3 cm de espesor, con mallazo interior de 15x15x4 mm y acabado fratasado, para colocación hasta 3 m. de altura, con acabado curvo en la parte superior, incluso posterior recibido en su perímetro. Medida la unidad colocada.|
+~D|15WWT90008
+|TO00100\\0.25
+\TP00100\\0.25
+\UU01510\\2.8
+\|
+~C|U#||Urbanización interior de la parcela y jardinería|7770.21||0|
+~D|U#
+|15ACP000011\\111
+\15ACP000012\\18
+\CDTC02BA\\5
+\IDIA51AA\\100
+\RPAD20C\\1
+\RPAD14AB\\1
+\JLAE06B\\160
+\JLAE04B\\160
+\JLAM06CA\\4.8
+\JPPB10A\\160
+\JPLP13ABD\\1
+\|
+~C|15ACP000011|ml|CANALIZACIÓN DE POLIETILENO DE 32 MM EN AGLOMERADO|38.11|210926|0|
+~T|15ACP000011|Canalización de Polietileno con tubería de alta densidad PE-80 de 32 mm de diámetro exterior, para una presión de trabajo de 6 atm 40 mm de diámetro,  incluso corte de aglomerado, zanja de 30 cm de anchura y excavación en tierras con una profundidad de 50 cm, envoltura de arena con un espesor de 15 cm y tubería de polietileno de 32 mm., y p.p. de piezas especiales y adhesivos, y reposición del aglomerado en caliente. Medida la longitud realizada.|
+~D|15ACP000011
+|ATC00100\\0.25
+\TO01900\\0.2
+\TP00100\\0.2
+\AA00300\\0.15
+\US03800\\1.01
+\UP01400\\0.345
+\MA00300\\0.01
+\MR00400\\0.03
+\WW00400\\1
+\|
+~C|TO01900|h|OF. 1ª FONTANERO|23.17|051222|1|
+~T|TO01900|Medidas las horas trabajadas|
+~C|US03800|m|TUBO POLIETILENO 40 mm DIÁM. ExT. 3,7 mm ESP. 10 ATM.|2.65|281221|3|
+~T|US03800|Medida la longitud útil descargada|
+~C|UP01400|t|MEZCLA ASFÁLTICA TIPO G 25|27.91|160122|3|
+~T|UP01400|Medido el peso útil descargado|
+~C|MA00300|h|BITUMINADORA/EXTENDEDORA|200.55|051222|2|
+~T|MA00300|Medidas las horas trabajables|
+~C|MR00400|h|RULO VIBRATORIO|34.64|051222|2|
+~T|MR00400|Medidas las horas trabajadas|
+~C|15ACP000012|ml|CANALIZACIÓN DE POLIETILENO DE 32 MM EN ADOQUINADO|81.91|210926|0|
+~T|15ACP000012|Canalización de Polietileno con tubería de alta densidad PE-80 de 32 mm de diámetro exterior, para una presión de trabajo de 6 atm 40 mm de diámetro, incluso levantado de adoquinado con recuperación y limpieza para su posterior colocación, zanja de 40 cm de anchura y excavación en tierras con una profundidad de 50 cm, envoltura de arena con un espesor de 15 cm y tubería de polietileno de 32 mm., y p.p. de piezas especiales y adhesivos, y reposición del adoquinado. Medida la longitud realizada.|
+~D|15ACP000012
+|ATC00100\\0.85
+\TO01900\\0.2
+\TP00100\\0.2
+\AA00300\\0.15
+\UP01700\\50
+\AGM00100\\0.031
+\US03800\\1.01
+\MR00400\\0.03
+\WW00400\\1
+\|
+~C|UP01700|u|ADOQUÍN GRANITO|0.45|030717|3|
+~T|UP01700|Medida la cantidad útil descargada|
+~C|AGM00100|m3|MORTERO DE CEMENTO CEM II/A-L 32,5 N (1:1)|188.35|051222|0|
+~T|AGM00100|Mortero de cemento CEM II/A-L 32,5 N (1:1), según UNE-EN 998-2:2004.|
+~D|AGM00100
+|TP00100\\1.03
+\AA00200\\0.7
+\GC00200\\0.948
+\GW00100\\0.278
+\|
+~C|AA00200|m3|ARENA FINA|17.85|051222|3|
+~T|AA00200|Medido el volumen aparente útil descargado|
+~C|CDTC02BA|m³|Vacia.floj.mec <3,5 m sin carg / sin transp|2.51|180926|0|
+~T|CDTC02BA|Excavación en vaciado por medios mecánicos, en terreno flojo, con una profundidad hasta 3,5 m, i/carga de productos en camión y p.p. de medios auxiliares, sin incluir entibaciones ni apuntalamientos necesarios así como el transporte, medido el volumen ejecutado en obra.|
+~D|CDTC02BA
+|MOOC06A\\0.023
+\MAMM11A\\0.043
+\%\\0.034
+\|
+~C|MOOC06A|h|Peón ordinaria construcción|22.47|210926|1|
+~C|MAMM11A|h|Retro-pala excav. 75 CV|44.51|210926|2|
+~C|%|%|Medios Auxiliares|0|180926|%|
+~C|IDIA51AA|m|Tub.got.autcomp. XF 33 cm 2,3 l/h rollo 50 m.|2.92|180926|0|
+~T|IDIA51AA|Tubería de polietileno con goteros integrados XF o equivalente, extraflexible, autocompensantes, termosoldados en el interior de la pared a una equidistancia de 33 cm, para un caudal de 2,3 l/h, suministrada en rollos de 50 m, medida la longitud colocada en obra.|
+~D|IDIA51AA
+|MOOI02A\\0.03
+\PIDR83AA\\1
+\PBWP02A\\0.5
+\%\\0.034
+\|
+~C|MOOI02A|h|Oficial 1ª fontanería|25.22|210926|1|
+~C|PIDR83AA|m|Tub.got.autocomp. XF 33 cm 2,3 l/h rollo 50 m.|1.51|210926|3|
+~C|PBWP02A|u|Acces. y pequeño mater. instal.hidra.|1.1|210926|3|
+~C|RPAD20C|u|Corta arb. aislados D>25 cm|43.32|180926|0|
+~T|RPAD20C|Corta manual de árboles sobrantes aislados, de diámetro >25 cm, mediante motosierra, incluidos desrame, troceado y carga en camión con grúa, para transporte a vertedero (no incluido), medida la unidad ejecutada en obra.|
+~D|RPAD20C
+|MOOP01A\\0.02
+\MOOP03A\\0.1
+\MAHU04A\\0.1
+\MATE07A\\0.6
+\%\\0.034
+\|
+~C|MOOP01A|h|Encargado trabajos paisaje|23.56|210926|1|
+~C|MOOP03A|h|Especialista trabajos paisaje|19.69|210926|1|
+~C|MAHU04A|h|Motosierra gasol 45/50 cm 5,2/7,2 CV|3.5|210926|2|
+~C|MATE07A|h|Camión c/grua <10 t|65.19|210926|2|
+~C|RPAD14AB|u|Arranque med.mec. árbol grande|36.5|180926|0|
+~T|RPAD14AB|Arranque, realizado con medios mecánicos, de árbol grande, sin posterior utilización, incluso eliminación de restos, arranque de la cepa y p.p. de medios auxiliares, medida la unidad ejecutada en obra.|
+~D|RPAD14AB
+|MATE07A\\0.2
+\MAMM11A\\0.5
+\%\\0.034
+\|
+~C|JLAE06B|m²|Fresado c/motocultor suelo medio|0.21|180926|0|
+~T|JLAE06B|Fresado mecanizado en terreno medio realizado mediante 2 pases cruzados de motocultor, alcanzando una profundidad de 10-15 cm de labor, incluido desterronado, medida la superficie ejecutada en obra.|
+~D|JLAE06B
+|MOOJ02A\\0.001
+\MOOJ03A\\0.007
+\MAMV01A\\0.007
+\%\\0.034
+\|
+~C|MOOJ02A|h|Oficial de jardinero|23.83|210926|1|
+~C|MOOJ03A|h|Jardinero|22.57|210926|1|
+~C|MAMV01A|h|Motocultor 60/80 cm|3.12|210926|2|
+~C|JLAE04B|m²|Cava manual suelo medio|0.66|180926|0|
+~T|JLAE04B|Cava manual en terreno medio realizada mediante herramienta manual, hasta una profundidad de 25 cm, incluido desterronado, medida la superficie ejecutada en obra.|
+~D|JLAE04B
+|MOOJ02A\\0.003
+\MOOJ04A\\0.028
+\%\\0.034
+\|
+~C|MOOJ04A|h|Peón jardinería|20.32|210926|1|
+~C|JLAM06CA|m³|Sum y extend. mantillo granel e=3 cm man|44.99|180926|0|
+~T|JLAM06CA|Extendido manual de mantillo suministrado a granel, de forma manual para formar una capa uniforme de espesor 3 cm, medido el volumen extendido.|
+~D|JLAM06CA
+|MOOJ02A\\0.083
+\MOOJ04A\\0.5
+\PTDA06A\\1
+\%\\0.034
+\|
+~C|PTDA06A|m³|Mantillo cribado limpio|31.37|210926|3|
+~C|JPPB10A|m²|Césped sequía <1000 m2|4.09|180926|0|
+~T|JPPB10A|Formación de césped fino de gramíneas, para uso en zonas de sequía, mediante siembra de una mezcla del tipo Sahara o equivalente, formada por 80% de Festuca arundinacea Olympic gold, 10% de Cynodon dactylon y 10% de Lolium perenne Ponderosa, en superficies <1.000 m2, comprendiendo el desbroce, perfilado y fresado del terreno, distribución de fertilizante complejo 9-4-9-2%Mg-15%M.O., pase de rotovator a los 10 cm superficiales, perfilado definitivo, pase de rodillo y preparación para la siembra, siembra de la mezcla indicada, cubrición con mantillo, primer riego, recogida y retirada de sobrantes y limpieza. Medida la superficie ejecutada.|
+~D|JPPB10A
+|MOOJ02A\\0.044
+\MOOJ04A\\0.11
+\MAMV01A\\0.033
+\MAMVA6A\\0.017
+\MAMVA4A\\0.009
+\PTDF09A\\0.1
+\PTMC62A\\0.025
+\PTDA06A\\0.005
+\%\\0.034
+\|
+~C|MAMVA6A|h|Apero rotovator 1,3 m ancho|1.9|210926|2|
+~C|MAMVA4A|h|Rodillo autom.90 cm 1 kg/cm gener.|5.73|210926|2|
+~C|PTDF09A|kg|Fert.compl.cesped NPK-Mg-MO|1.58|210926|3|
+~C|PTMC62A|kg|Mezcla semilla cesped sequía|6.77|210926|3|
+~C|JPLP13ABD|u|Plant.mec.conif.ejemp. 300/400 comp. tv100%|445.24|180926|0|
+~T|JPLP13ABD|Plantación de coníferas de 300/400 cm de altura, en terreno compacto, suministradas en contenedor o cepellón, en hoyo de plantación con forma de cubeta tronco-cónica de dimensiones de base inferior/base superior/altura de 60x80x60 cm, abierto por medios mecánicos, incluido replanteo, presentación de la planta, retirada a acopio intermedio o extendido de la tierra existente según calidad de la misma, relleno y apisonado del fondo del hoyo, en su caso, para evitar asentamientos de la planta, relleno lateral y apisonado moderado con tierra de cabeza seleccionada de la propia excavación, mezclada con tierra vegetal limpia y cribada en una proporción del 100%, formación de alcorque y primer riego, completamente ejecutada. Incluye el precio de la planta.|
+~D|JPLP13ABD
+|MOOJ02A\\0.42
+\MOOJ04A\\1.386
+\MAMM02A\\0.336
+\MATE07A\\0.36
+\MATO03A\\0.112
+\PTDA11A\\0.3
+\PBGA01A\\0.17
+\PTEA66JEA\\1
+\%\\0.034
+\|
+~C|MAMM02A|h|Mini-retro hidra.cad. 1,2 t|34.39|210926|2|
+~C|MATO03A|h|Dumper autocargable 1500 kg|7.13|210926|2|
+~C|PTDA11A|m³|Tierra vegetal|21.12|210926|3|
+~C|PBGA01A|m³|Agua potable en obra|1.54|210926|3|
+~C|PTEA66JEA|u|Cupressus semperv. "Totem" 300/350 ct aisl.|350|210926|3|
+~C|G#||Gestión de residuos|450.93||0|
+~D|G#
+|17HAW00140\\15.8
+\|
+~C|17HAW00140|m3|RETIRADA RESIDUOS ARIDOS Y PIEDRAS N.P. A PLANTA VALORIZ. 15 km|27.71|281221|0|
+~T|17HAW00140|Retirada de residuos de áridos y piedras en obra de nueva planta a planta de valorización situada a una distancia máxima de 15 km, formada por: transporte interior, selección, carga, transporte a planta, descarga y canon de gestión. Medido el volumen esponjado.|
+~D|17HAW00140
+|AEH00100\\1
+\EH00100\\1
+\ME00300\\0.02
+\MK00100\\0.3
+\|
+~C|AEH00100|m3|TRANSPORTE INTERIOR MECANICO DE RESIDUOS PETREOS SELECCIONADOS A|5.89|051222|0|
+~T|AEH00100|Transporte interior mecánico de residuos pétreos seleccionados a 100 m.|
+~D|AEH00100
+|ME00400\\0.017
+\MK00300\\0.11
+\TP00100\\0.2
+\|
+~C|ME00400|h|RETROEXCAVADORA|52.09|051222|2|
+~T|ME00400|Medidas las horas trabajadas|
+~C|MK00300|h|CARRETILLA MECÁNICA BASCULANTE 1 m3|5.44|051222|2|
+~T|MK00300|Medidas las horas trabajadas|
+~C|EH00100|m3|CANON GESTION DE RESIDUOS PETREOS|9.67|281221|3|
+~T|EH00100|Medido el peso real descargado en almacén|
+~C|ME00300|h|PALA CARGADORA|35.54|051222|2|
+~T|ME00300|Medidas las horas trabajadas|
+~C|MK00100|h|CAMIÓN BASCULANTE|38.12|051222|2|
+~T|MK00100|Medidas las horas trabajadas|
+~C|Y#||Seguridad y salud|590.32||0|
+~D|Y#
+|19SIW900201\\1
+\|
+~C|19SIW900201|UD|CONJUNTO DE MEDIDAS DE SEGURIDAD|573.13|090222|0|
+~T|19SIW900201|Conjunto de medidas de seguridad compuestas por equipos de protección individual y colectiva, medidas de señalización, equipamiento y medios auxiliares de seguridad, caseta aseo biológico, cerramientos de obra, pasarelas necesarias, formación y revisiones médicas incluidas, conforme lo establecido en el estudio básico de seguridad. Medida la unidad terminada.|
+~D|19SIW900201
+|19SIC90001\\2
+\HW00400\\2
+\19SSA00100\\16
+\19SIP90007\\2
+\19SSS90102\\3
+\19SSS90212\\3
+\19SSS90202\\3
+\TP00100\\6
+\HW00100\\0.5
+\HS03200\\2
+\HC01610\\3
+\|
+~C|19SIC90001|u|CASCO SEG. CONTRA IMPACTOS POLIETILENO ALTA|1.8|030717|0|
+~T|19SIC90001|Casco de seguridad contra impactos polietileno alta densidad según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra.|
+~D|19SIC90001
+|HC01500\\1
+\|
+~C|HC01500|u|CASCO DE SEGURIDAD ESTANDAR|1.8|090222|3|
+~T|HC01500|Medida la cantidad útil descargada|
+~C|HW00400|u|RECONOCIMIENTO MEDICO ESPECÍFICO ANUAL POR OBRERO|26.36|090222|3|
+~T|HW00400|Medida la cantidad útil descargada|
+~C|19SSA00100|m2|CERRAMIENTO PROV. OBRA, PANEL MALLA GALV. SOPORT. PREFABR.|11.29|090222|0|
+~T|19SSA00100|Cerramiento provisional de obra, realizado con postes cada 3 m de perfiles tubulares galvanizados de 50 mm de diám. interior, panel rígido de malla galvanizada y p.p. de piezas prefabricadas de hormigón moldeado para apoyo y alojamiento de postes y ayudas de albañilería. Medida la superficie ejecutada.|
+~D|19SSA00100
+|TO00100\\0.02
+\TP00100\\0.04
+\CA02500\\0.133
+\HS02150\\0.133
+\UU01510\\1
+\|
+~C|CA02500|kg|ACERO GALVANIZADO EN CALIENTE|4.44|090222|3|
+~T|CA02500|Medido el peso real útil descargado|
+~C|HS02150|u|BASE HORMIGÓN CERRAMIENTO PROV.|5.06|090222|3|
+~T|HS02150|Medida la cantidad útil descargada|
+~C|19SIP90007|u|PAR BOTAS SEGURIDAD PIEL FLOR HIDROF. PLANTILLA Y PUNTERA MET.|26.19|140122|0|
+~T|19SIP90007|Par de botas de seguridad contra riesgos mecánicos, fabricados en piel flor hidrofugada, plantilla y puntera metálica, piso antideslizante, según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra.|
+~D|19SIP90007
+|HC00620\\1
+\|
+~C|HC00620|u|PAR DE BOTAS SEGURIDAD PIEL HID. PUNT. Y PLANT. METAL|26.19|140122|3|
+~T|HC00620|Medida la cantidad útil descargada|
+~C|19SSS90102|u|SEÑAL METÁLICA "OBLIG. PROH." 42 cm, SIN SOPORTE|12.85|030717|0|
+~T|19SSS90102|Señal de seguridad metálica tipo obligación o prohibición de 42 cm, sin soporte metálico, incluso colocación y p.p. de desmontaje de acuerdo con R.D. 485/97. Medida la cantidad ejecutada.|
+~D|19SSS90102
+|TP00100\\0.05
+\HS00800\\0.33
+\|
+~C|HS00800|u|SEÑAL OBLIGACIÓN O PROHIBICIÓN 42 cm|35.6|030717|3|
+~T|HS00800|Medida la cantidad útil descargada|
+~C|19SSS90212|u|SEÑAL PVC. "ADVERTENCIA " 30 cm SIN SOPORTE|2.15|140122|0|
+~T|19SSS90212|Señal de seguridad PVC 2 mm tipo advertencia de 30 cm, sin soporte metálico, incluso colocación, de acuerdo con R.D. 485/97 y p.p. de montaje. Medida la cantidad ejecutada.|
+~D|19SSS90212
+|TP00100\\0.05
+\HS01200\\0.33
+\|
+~C|HS01200|u|SEÑAL PVC 30 cm|3.17|140122|3|
+~T|HS01200|Medida la cantidad útil descargada|
+~C|19SSS90202|u|SEÑAL PVC. "OBLIG. PROH." 30 cm SIN SOPORTE|2.15|140122|0|
+~T|19SSS90202|Señal de seguridad PVC 2 mm tipos obligación o prohibición de 30 cm, sin soporte metálico, incluso colocación, de acuerdo con R.D. 485/97 y p.p. de montaje. Medida la cantidad ejecutada.|
+~D|19SSS90202
+|TP00100\\0.05
+\HS01200\\0.33
+\|
+~C|HW00100|u|BOTIQUÍN REGLAMENTARIO DE OBRA, INSTALADO|137.51|030717|3|
+~T|HW00100|Medida la cantidad útil descargada|
+~C|HS03200|u|PILA PARA LÁMPARA|7.45|090222|3|
+~T|HS03200|Medida la cantidad útil descargada|
+~C|HC01610|u|TRAJE DE PROTECCIÓN LLUVIA|5.54|090222|3|
+~T|HC01610|Medida la cantidad útil descargada|
+~M|D#\01RCE90001|1\1\|654|
+\\1\654.000\\\|
+~M|F#\10CEE00003|2\1\|654|
+\\1\654.000\\\|
+~M|N#\07HNF000022|3\1\|304.535|
+\Cuartelada iquierda\1\23.000\5.650\\
+\Cuartelada derecha\1\30.900\5.650\\|
+~M|R#\13EPP00001|4\1\|6590.43|
+\Interior\1\4167.240\\\
+\Fachadas\1\2423.190\\\|
+~M|R#\13IEE00002|4\2\|43.54|
+\\1\43.540\\\|
+~M|R#\13EEE000061|4\3\|213.5|
+\\1\213.500\\\|
+~M|S#\15WWT90005|5\1\|620|
+\\620\\\\|
+~M|S#\15WWT90008|5\2\|240|
+\\240\\\\|
+~M|U#\15ACP000011|6\1\|111|
+\Entrada\1\57.000\\\
+\\1\54.000\\\|
+~M|U#\15ACP000012|6\2\|18|
+\Entrada\1\6.000\\\
+\Interior a panteón\1\12.000\\\|
+~M|U#\CDTC02BA|6\3\|5|
+\\1\20.000\0.500\0.500\|
+~M|U#\IDIA51AA|6\4\|100|
+\\1\100.000\\\|
+~M|U#\RPAD20C|6\5\|1|
+\\1\\\\|
+~M|U#\RPAD14AB|6\6\|1|
+\\1\\\\|
+~M|U#\JLAE06B|6\7\|160|
+\\2\16.000\5.000\\|
+~M|U#\JLAE04B|6\8\|160|
+\\2\16.000\5.000\\|
+~M|U#\JLAM06CA|6\9\|4.8|
+\\2\16.000\5.000\0.030\|
+~M|U#\JPPB10A|6\10\|160|
+\\2\16.000\5.000\\|
+~M|U#\JPLP13ABD|6\11\|1|
+\\1\\\\|
+~M|G#\17HAW00140|7\1\|15.8|
+\\1\790.000\\0.020\|
+~M|Y#\19SIW900201|8\1\|1|
+\\1\\\\|

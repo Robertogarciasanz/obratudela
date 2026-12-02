@@ -1,0 +1,890 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%0126|%|Material auxiliar|5|130420|0|
+~C|%CI.001|%|Costes indirectos (s/total)|6|070311|3|
+~O|%CI.001|000\6\001\0\002\0\000\6\001\0\002\0\003\2\004\0|
+~C|%COSTIN|%|COSTES INDIRECTOS|6|070311|0|
+~O|%COSTIN|000\6\001\0\002\0\003\2\004\0|
+~C|%CP.001|%|Medios auxiliares|5|070311|0|
+~O|%CP.001|000\5\001\0\002\0\003\2\004\0|
+~C|%CP.002|%|P.P. entibación.|20|070311|0|
+~O|%CP.002|000\20\001\0\002\0\003\2\004\0|
+~C|%CP.005|%|P.P. EPI's (s/mano de obra).|0.5|070311|0|
+~O|%CP.005|000\0.5\001\0\002\0\000\0.5\001\0\002\0|
+~C|%CP.008|%|P.P. resina fijación barras acero|1|090205|0|
+~O|%CP.008|000\1\001\0\002\0|
+~C|%CP.019|%|P.P. de instalación toma de tierra, pérdida materi|20|020920|0|
+~O|%CP.019|000\2\001\0\002\0\003\2\004\0|
+~C|%CP.035|%|P.P. maquinaria y medios auxiliares para encofrados.|15|070311|0|
+~O|%CP.035|000\15\001\0\002\0\003\2\004\0|
+~C|01#||TRABAJOS PRELIMINARES|10342.09|260111|0|
+~D|01#|C300/07\1\2098\C301/04.01\1\180.64\C301/04.02\1\83.28\C305/04\1\66.68\C306/07.01\1\62\C3606-15.04\1\2\C312/08.01\1\6\C312/08.03\1\2\C313/05\1\25\|
+~C|02#||EXCAVACIONES|12579.84|260111|0|
+~D|02#|C320/08.01\1\2307.2\C320/08.03\1\47.5\C321/11.02\1\20\|
+~C|02.01#||RED ILUMINACIÓN|17421.48|260111|0|
+~D|02.01#|C813/11.01\1\681\C815/11.07\1\1\C817/07.02\1\30\C820.01.05\1\1\|
+~C|02.02#||RED TELECOMUNICACIONES|649.53|260111|0|
+~D|02.02#|C813.11.04\1\0.1\C817.07.91\1\0.1\C817.07.93\1\0.1\C817.08.04\1\0.1\C813.12.01\1\0.1\C818/06.01\1\1\|
+~C|02.03#||RED ELÉCTRICA|36359.24|260111|0|
+~D|02.03#|C813/11.07\1\6\C813/11.11\1\351\C817/07.11\1\14\C816.11.05\1\6\|
+~C|03#||RELLENOS Y MUROS DE ESCOLLERA|43951.64|260111|0|
+~D|03#|C331/08.01\1\344.72\C331/08.02\1\344.72\C333/04\1\50.65\C660/08.01\1\267.68\C660/08.02\1\267.68\C661/08.01\1\316.2\C661/08.02\1\316.2\|
+~C|04#||REDES DE SERVICIOS|54430.25|260111|0|
+~D|04#|02.01\1\1\02.02\1\1\02.03\1\1\|
+~C|05#||DRENAJE|45847.27|260111|0|
+~D|05#|C410/11/PCH04\1\12\C411/11.10\1\14\C415/07/PLR02\1\77\C415/07/PER03\1\397\C420.06.30\1\112\C421.04.01\1\215.52\C422.04.01\1\475.6\|
+~C|06#||FIRMES Y PAVIMENTOS|108304.49|250901|0|
+~D|06#|C510/09.04\1\336.3\C542.08.11\1\1101.2\C542/08.12\1\2584\C542.08.13\1\1030\C574/11\1\1031\C570/05/DC950\1\311\C571/10.07\1\512\C571.10.08\1\42\C610.08.03\1\175.5\|
+~C|07#||SEÑALIZACIÓN Y DEFENSAS|11958.53|260111|0|
+~D|07#|C700-11.01\1\1220.5\C700-11.20\1\7\C700-11.22\1\1\C700-11.23\1\2\C700-11.24\1\7\C700-11.25\1\1\C700-11.26\1\3\C700-11.27\1\9\C700-11.28\1\120.1\C701/05/AG.31\1\1\C701/05/AG.13\1\1\C701/05/AG.23\1\2\C704/11.02\1\94\C704/11.54\1\1\C709/11.01\1\20\|
+~C|08#||ILUMINACIÓN|27581.58|260111|0|
+~D|08#|C810/11.03\1\18\C810/11.22\1\6\C812/11.21\1\6\C812.11.22\1\6\C814/11.55\1\801\|
+~C|09#||RESTAURACIÓN PAISAJISTICA|3111.53|260111|0|
+~D|09#|C820/04.02\1\83.8\C822/04.21\1\556\|
+~C|10#||REPOSICIONES Y CIERRES|17740.9|250901|0|
+~D|10#|C610/0501.A25\1\23.04\C654/05.01\1\104.4\C806/04.05\1\50\|
+~C|11#||GESTIÓN DE RESIDUOS|7933.94|271125|0|
+~D|11#|C908.01\1\1\|
+~C|12#||SEGURIDAD Y SALUD|3461.82|271125|0|
+~D|12#|C909.01\1\1\|
+~C|AUX.01|m3|Excavación mecánica en zanjas y pozos.|4.73|260111|3|
+~D|AUX.01|MO.001\1\0.02\MO.005\1\0.04\%CP.005\1\0.005\MQ.111\1\0.02\MQ.152\1\0.02\MQ.545\1\0.01\MQ.550\1\0.01\%CP.002\1\0.2\VAR.01\1\1\|
+~O|AUX.01|000\2.73\001\0\002\0\003\0\004\0\005\0|
+~C|AUX.02|m3|Relleno con productos procedentes de la excavación y/o préstamos|3.65|260111|3|
+~D|AUX.02|MO.001\1\0.003\MO.005\1\0.03\%CP.005\1\0.005\MQ.110\1\0.005\MQ.152\1\0.03\MQ.172\1\0.005\MQ.308\1\0.015\MA.VA001\1\0.1\|
+~O|AUX.02|000\4.21\001\0\002\0\003\0\004\0\005\0|
+~C|AUX.03|m3|Extensión y compactación de zahorra artificial.|23.89|070311|3|
+~D|AUX.03|MO.001\1\0.01\MO.005\1\0.05\%CP.005\1\0.005\MQ.144\1\0.05\MQ.302\1\0.05\MA.AR023\1\2\VAR.06\1\2\|
+~O|AUX.03|000\24.91\001\0\002\0\003\0\004\0\005\0|
+~C|AUX.05|m3|Excavación manual en zanjas y pozos.|30.34|260111|3|
+~D|AUX.05|MO.001\1\0.01\MO.005\1\0.8\%CP.005\1\0.005\MQ.149\1\0.25\MQ.510\1\0.2\VAR.01\1\1\|
+~O|AUX.05|000\31.74\001\0\002\0\003\0\004\0\005\0|
+~C|AUX.13|m3|Suministro, extensión y compactación material drenante 12/25mm.|14.03|070311|3|
+~D|AUX.13|MO.001\1\0.003\MO.005\1\0.015\%CP.005\1\0.005\MA.AR019\1\1.6\VAR.06\1\1.6\MQ.144\1\0.015\MQ.302\1\0.015\|
+~O|AUX.13|000\21.95\001\0\002\0\003\0\004\0\005\0|
+~C|AUX.21|m3|Hormigón HNE-20 a pie de obra.|87|010720|3|
+~D|AUX.21|MA.HM104\1\1\VAR.03\1\1\|
+~O|AUX.21|000\51.45\001\0\002\0\003\0\004\0\005\0|
+~C|AUX.41|m2|Encofrado paramentos rectos.|17.62|260111|3|
+~D|AUX.41|MO.001\1\0.1\MO.002\1\0.25\MO.004\1\0.25\%CP.005\1\0.005\MA.VA372\1\0.011\MA.VA375\1\0.09\%CP.035\1\0.15\|
+~O|AUX.41|000\16.25\001\0\002\0\003\0\004\0\005\0|
+~C|C300/07|m2|Desbroce del terreno.|0.99|260111|0|
+~D|C300/07|MO.001\1\0.001\MO.005\1\0.01\%CP.005\1\0.005\MQ.131\1\0.004\MQ.110\1\0.004\MQ.152\1\0.004\VAR.01\1\0.1\%CI.001\1\0.06\|
+~O|C300/07|000\0.73\001\0\002\0\003\0\004\0\005\0|
+~C|C301/04.01|m3|Demolición con máquina excavadora.|4.52|260111|0|
+~D|C301/04.01|MO.001\1\0.01\MO.005\1\0.02\MO.006\1\0.02\%CP.005\1\0.005\MQ.112\1\0.02\MQ.152\1\0.02\VAR.01\1\1\%CI.001\1\0.06\|
+~O|C301/04.01|000\8.25\001\0\002\0\003\0\004\0\005\0|
+~C|C301/04.02|m3|Demolición por fragmentación mecánica.|18.38|260111|0|
+~D|C301/04.02|MO.001\1\0.04\MO.005\1\0.08\MO.006\1\0.08\%CP.005\1\0.005\MQ.113\1\0.08\MQ.112\1\0.04\MQ.152\1\0.04\VAR.01\1\1\%CI.001\1\0.06\|
+~O|C301/04.02|000\12.74\001\0\002\0\003\0\004\0\005\0|
+~C|C305/04|m3|Demolición de firme mediante fresado en frío.|49.01|260111|0|
+~D|C305/04|MO.001\1\0.12\MO.005\1\0.2\MO.006\1\0.2\%CP.005\1\0.005\MQ.470\1\0.12\MQ.152\1\0.2\VAR.01\1\1\%CI.001\1\0.06\|
+~O|C305/04|000\38.97\001\0\002\0\003\0\004\0\005\0|
+~C|C306/07.01|m|Tala de cierre vegetal con extracción de tocón.|22.92|260111|0|
+~D|C306/07.01|MO.001\1\0.016\MO.002\1\0.08\MO.005\1\0.08\MO.006\1\0.04\%CP.005\1\0.005\MQ.460\1\0.1\MQ.120\1\0.1\MQ.152\1\0.1\AUX.03\1\0.25\VAR.01\1\1\%CI.001\1\0.06\|
+~O|C306/07.01|000\176.01\001\0\002\0\003\0\004\0\005\0|
+~C|C312/08.01|ud|Retirada elementos señalizacion vertical|4.64|260111|0|
+~D|C312/08.01|MO.001\1\0.003\MO.005\1\0.05\MO.006\1\0.025\%CP.005\1\0.005\MQ.144\1\0.025\MQ.152\1\0.025\VAR.01\1\0.5\%CI.001\1\0.06\|
+~O|C312/08.01|000\3.96\001\0\002\0\003\0\004\0\005\0|
+~C|C312/08.03|ud|Retirada de sumidero existente|13.49|260111|0|
+~D|C312/08.03|MO.001\1\0.05\MO.005\1\0.15\MO.006\1\0.15\%CP.005\1\0.005\MQ.508\1\0.1\MQ.149\1\0.1\MQ.512\1\0.1\VAR.01\1\0.5\%CI.001\1\0.06\|
+~O|C312/08.03|000\77.13\001\0\002\0\003\0\004\0\005\0|
+~C|C313/05|m|Retirada de barrera de seguridad.|6.88|260111|0|
+~D|C313/05|MO.001\1\0.007\MO.005\1\0.07\MO.006\1\0.07\%CP.005\1\0.005\MQ.120\1\0.035\MQ.152\1\0.035\VAR.01\1\0.05\%CI.001\1\0.06\|
+~O|C313/05|000\6.36\001\0\002\0\003\0\004\0\005\0|
+~C|C320/08.01|m3|Excavación no clasificada.|4.88|260111|0|
+~D|C320/08.01|MO.001\1\0.03\MO.005\1\0.03\MO.006\1\0.03\%CP.005\1\0.005\MQ.132\1\0.008\MQ.114\1\0.008\MQ.145\1\0.02\VAR.01\1\0.5\%CI.001\1\0.06\|
+~O|C320/08.01|000\2.96\001\0\002\0\003\0\004\0\005\0|
+~C|C320/08.03|m3|Excavación roca con martillo hidráulico acoplado a retroexcavado|25.64|260111|0|
+~D|C320/08.03|MO.001\1\0.005\MO.005\1\0.1\MO.006\1\0.1\%CP.005\1\0.005\MQ.115\1\0.1\MQ.114\1\0.045\MQ.152\1\0.06\VAR.01\1\0.1\%CI.001\1\0.06\|
+~O|C320/08.03|000\18.61\001\0\002\0\003\0\004\0\005\0|
+~C|C321/11.02|m3|Excavación en zanjas y pozos tipo 2|5.14|260111|0|
+~D|C321/11.02|MO.001\1\0.002\MO.005\1\0.023\MO.006\1\0.023\%CP.005\1\0.005\MQ.112\1\0.013\MQ.152\1\0.025\MQ.545\1\0.013\MQ.550\1\0.013\%CP.002\1\0.2\VAR.01\1\1\%CI.001\1\0.06\|
+~O|C321/11.02|000\4.29\001\0\002\0\003\0\004\0\005\0|
+~C|C331/08.01|m3|Material para pedraplén procedente de cantera,  a pie de obra|18.02|070311|0|
+~D|C331/08.01|MA.AR038\1\2\VAR.06\1\2\%CI.001\1\0.06\|
+~O|C331/08.01|000\23.09\001\0\002\0\003\0\004\0\005\0|
+~C|C331/08.02|m3|Formación de pedraplén.|3.42|260111|0|
+~D|C331/08.02|MO.001\1\0.01\MO.005\1\0.08\MO.006\1\0.01\%CP.005\1\0.005\MQ.130\1\0.01\MQ.172\1\0.01\MQ.308\1\0.01\MA.VA001\1\0.1\%CI.001\1\0.06\|
+~O|C331/08.02|000\2.12\001\0\002\0\003\0\004\0\005\0|
+~C|C333/04|m3|Relleno todo-uno.|17.2|260111|0|
+~D|C333/04|MO.001\1\0.002\MO.005\1\0.018\MO.006\1\0.018\%CP.005\1\0.005\MA.AR036\1\1\MQ.112\1\0.005\MQ.152\1\0.014\MQ.131\1\0.009\MQ.172\1\0.004\MQ.308\1\0.009\MA.VA001\1\0.15\VAR.02\1\0.05\%CI.001\1\0.06\|
+~O|C333/04|000\13.35\001\0\002\0\003\0\004\0\005\0|
+~C|C3606-15.04|ud|Tala de árbol grande extracción tocón medidas extraordinarias|501.02|260111|0|
+~D|C3606-15.04|MO.001\1\1\MO.002\1\1\MO.005\1\1\MO.006\1\2.5\%CP.005\1\0.005\MQ.460\1\1\MQ.120\1\1.8\MQ.152\1\1.8\AUX.03\1\7\VAR.01\1\6\%CI.001\1\0.06\|
+~C|C410/11/PCH04|ud|Pozo hormigón 100 cm de diámetro interior, clase D-400 H=1 / 2 m|572.93|260111|0|
+~D|C410/11/PCH04|MO.001\1\0.8\MO.002\1\2.6\MO.005\1\2.6\%CP.005\1\0.005\AUX.01\1\4.5\AUX.02\1\2.8\MA.HM102\1\0.227\VAR.03\1\1.8\MA.HM011\1\0.25\MA.HM104\1\0.15\MA.PF326\1\1\MA.VA399\1\2\MA.VA102\1\1\%CI.001\1\0.06\|
+~O|C410/11/PCH04|000\1340.45\001\0\002\0\003\0\004\0\005\0|
+~C|C411/11.10|ud|Sumidero prefab. 40x40x40 cm3 , con rejilla de 30x30 cm, C-250|164.12|260111|0|
+~D|C411/11.10|MO.001\1\0.5\MO.002\1\1\MO.005\1\1\%CP.005\1\0.005\AUX.01\1\0.37\MA.HM011\1\0.21\MA.PF301\1\1\MA.VA165\1\1\%CI.001\1\0.06\|
+~O|C411/11.10|000\77.65\001\0\002\0\003\0\004\0\005\0|
+~C|C415/07/PER03|m|Tubo de PVC-E-R-H/315 sección reforzada|62.18|260111|0|
+~D|C415/07/PER03|MO.001\1\0.002\MO.002\1\0.008\MO.004\1\0.015\MO.005\1\0.015\%CP.005\1\0.005\AUX.01\1\0.8\MA.HM102\1\0.031\MA.HM104\1\0.288\VAR.03\1\0.319\MA.TU226\1\1\MA.AR023\1\0.825\VAR.06\1\0.825\MQ.144\1\0.1\MQ.352\1\0.01\%CI.001\1\0.06\|
+~O|C415/07/PER03|000\73.13\001\0\002\0\003\0\004\0\005\0|
+~C|C415/07/PLR02|m|Tubo de PVC-L-R-H/200 sección reforzada|41.15|260111|0|
+~D|C415/07/PLR02|MO.001\1\0.002\MO.002\1\0.008\MO.004\1\0.012\MO.005\1\0.012\%CP.005\1\0.005\AUX.01\1\0.18\MA.HM102\1\0.05\MA.HM104\1\0.172\VAR.03\1\0.177\MA.TU103\1\1\MA.AR023\1\0.05\VAR.06\1\0.05\MQ.144\1\0.05\MQ.352\1\0.01\%CI.001\1\0.06\|
+~O|C415/07/PLR02|000\59.24\001\0\002\0\003\0\004\0\005\0|
+~C|C420.06.30|m|Tubo dren de 160 mm de diámetro.|20.81|070311|0|
+~D|C420.06.30|MO.001\1\0.01\MO.004\1\0.25\MO.006\1\0.1\%CP.005\1\0.005\MA.HM104\1\0.05\MA.TU341\1\1\%CI.001\1\0.06\|
+~O|C420.06.30|000\14.53\001\0\002\0\003\0\004\0\005\0|
+~C|C421.04.01|m3|Relleno localizado de material drenante.|15.15|070311|0|
+~D|C421.04.01|MO.006\1\0.015\%CP.005\1\0.005\AUX.13\1\1\%CI.001\1\0.06\|
+~O|C421.04.01|000\23.59\001\0\002\0\003\0\004\0\005\0|
+~C|C422.04.01|m2|Lámina geotextil 330 gr/m2|6.78|070311|0|
+~D|C422.04.01|MO.001\1\0.002\MO.004\1\0.01\MO.006\1\0.01\%CP.005\1\0.005\MA.VA231\1\1\%CI.001\1\0.06\|
+~O|C422.04.01|000\2.34\001\0\002\0\003\0\004\0\005\0|
+~C|C510/09.04|m3|Zahorra de central con extendedora.|25.83|260111|0|
+~D|C510/09.04|MO.001\1\0.001\MO.005\1\0.004\MO.006\1\0.001\%CP.005\1\0.005\MQ.602\1\0.01\MQ.156\1\0.035\MQ.285\1\0.002\MQ.315\1\0.002\MQ.172\1\0.001\MA.VA001\1\0.02\MA.AR010\1\0.86\MA.AR032\1\1.34\%CI.001\1\0.06\|
+~O|C510/09.04|000\26.6\001\0\002\0\003\0\004\0\005\0|
+~C|C542.08.11|m2|Capa regularización AC 22 BIN S e=5 cms áridos calizos|10.1|070311|0|
+~D|C542.08.11|MO.002\1\0.001\MO.004\1\0.004\MO.006\1\0.004\%CP.005\1\0.005\MQ.342\1\0.006\MQ.156\1\0.004\MQ.290\1\0.004\MQ.356\1\0.004\MQ.308\1\0.004\MQ.188\1\0.004\MA.VA604\1\0.001\MA.VA672\1\0.007\MA.AG020\1\0.13\%CI.001\1\0.06\|
+~C|C542.08.13|m2|Capa de rodadura AC 8 SURF D e=5 cms áridos calizos|10.82|070311|0|
+~D|C542.08.13|MO.002\1\0.01\MO.004\1\0.01\MO.006\1\0.01\%CP.005\1\0.005\MQ.342\1\0.005\MQ.156\1\0.005\MQ.290\1\0.005\MQ.356\1\0.005\MQ.308\1\0.005\MQ.188\1\0.005\MA.VA604\1\0.001\MA.VA672\1\0.007\MA.AG090\1\0.13\%CI.001\1\0.06\|
+~C|C542/08.12|m2|Capa de rodadura AC 16 Surf D e=5 cms áridos calizos|10.74|070311|0|
+~D|C542/08.12|MO.002\1\0.005\MO.004\1\0.025\MO.006\1\0.005\%CP.005\1\0.005\MQ.342\1\0.005\MQ.156\1\0.005\MQ.290\1\0.005\MQ.356\1\0.004\MQ.308\1\0.004\MQ.188\1\0.004\MA.VA604\1\0.001\MA.VA672\1\0.007\MA.AG030\1\0.13\%CI.001\1\0.06\|
+~O|C542/08.12|000\81.38\001\0\002\0\003\0\004\0\005\0|
+~C|C570/05/DC950|m|Bordillo de hormigón de doble capa C5-R3,5|17.06|260111|0|
+~D|C570/05/DC950|MO.001\1\0.015\MO.002\1\0.125\MO.005\1\0.125\MO.006\1\0.03\%CP.005\1\0.005\AUX.01\1\0.038\MA.HM104\1\0.025\MA.HM011\1\0.019\MA.PF235\1\1\%CI.001\1\0.06\|
+~O|C570/05/DC950|005\0\004\0\003\0\002\0\001\0\000\17.17|
+~C|C571.10.08|m2|Acera de baldosa terrazo "tipo Ayuntamiento" tráfico ligero|47.85|260111|0|
+~D|C571.10.08|MO.001\1\0.075\MO.002\1\0.1\MO.006\1\0.1\MO.005\1\0.1\%CP.005\1\0.005\AUX.01\1\0.4\AUX.03\1\0.2\MA.HM104\1\0.2\MA.HM011\1\0.025\MA.VA268\1\2.935\MA.VA252\1\0.004\MA.VA765\1\1\%COSTIN\1\0.06\|
+~C|C571/10.07|m2|Acera de baldosa de terrazo tipo Ayuntamiento peatonal|42.74|260111|0|
+~D|C571/10.07|MO.001\1\0.01\MO.002\1\0.1\MO.005\1\0.1\MO.006\1\0.005\%CP.005\1\0.005\AUX.01\1\0.4\AUX.03\1\0.2\MA.HM104\1\0.2\MA.HM011\1\0.025\MA.VA765\1\1\%COSTIN\1\0.06\|
+~O|C571/10.07|000\60.06\001\0\002\0\003\0\004\0\005\0|
+~C|C574/11|m2|Impresión en caliente de pavimento bituminoso|14.73|070311|0|
+~D|C574/11|MO.001\1\0.06\MO.004\1\0.14\MO.006\1\0.14\%CP.005\1\0.005\MQ.978\1\0.16\MQ.481\1\0.002\MA.987\1\1\%CP.001\1\0.05\%CI.001\1\0.06\|
+~O|C574/11|000\7.19\001\0\002\0\003\0\004\0\005\0|
+~C|C610.08.03|m2|Coronación muro escollera en hormigón armado e=10cms|29.71|250901|0|
+~D|C610.08.03|MO.001\1\0.02\MO.002\1\0.1\MO.004\1\0.1\MO.006\1\0.1\%CP.005\1\0.005\AUX.41\1\0.4\MA.VA270\1\4.735\MA.HM120\1\0.1\%CP.008\1\0.01\MQ.570\1\0.05\VAR.03\1\0.2\%CI.001\1\0.06\|
+~C|C610/0501.A25|m3|Hormigón HNE-20 en cimentación de muro|105.3|250901|0|
+~D|C610/0501.A25|MO.001\1\0.05\MO.002\1\0.02\MO.004\1\0.1\MO.006\1\0.25\%CP.005\1\0.005\AUX.21\1\1\%CP.008\1\0.01\MQ.570\1\0.25\VAR.03\1\1\%CI.001\1\0.06\|
+~O|C610/0501.A25|000\71.23\001\0\002\0\003\0\004\0\005\0\000\83.49\001\0\002\0\003\0\004\0\005\0\000\72.3\001\0\002\0\003\0\004\0\005\0\000\84.56\001\0\002\0\003\0\004\0\005\0\000\74.45\001\0\002\0\003\0\004\0\005\0\000\86.7\001\0\002\0\003\0\004\0\005\0\000\75.52\001\0\002\0\003\0\004\0\005\0\000\87.77\001\0\002\0\003\0\004\0\005\0|
+~C|C654/05.01|m3|Mampostería en seco.|145.18|070311|0|
+~D|C654/05.01|MO.001\1\0.25\MO.002\1\2.25\MO.004\1\2.25\%CP.005\1\0.005\MA.AR051\1\1.1\%CI.001\1\0.06\|
+~O|C654/05.01|000\206.45\001\0\002\0\003\0\004\0\005\0|
+~C|C660/08.01|m3|Escollera seleccionada cantera para cimentación a pie de obra|24.17|070311|0|
+~D|C660/08.01|MA.AR068\1\1.9\VAR.06\1\1.9\%CI.001\1\0.06\|
+~O|C660/08.01|000\23.02\001\0\002\0\003\0\004\0\005\0|
+~C|C660/08.02|m3|Formacion cimentación muro escollera con HM20|35|070311|0|
+~D|C660/08.02|MO.001\1\0.1\MO.004\1\0.2\MO.006\1\0.2\%CP.005\1\0.005\MQ.112\1\0.1\MA.HM104\1\0.15\VAR.03\1\1\MQ.308\1\0.008\%CI.001\1\0.06\|
+~O|C660/08.02|000\7.92\001\0\002\0\003\0\004\0\005\0|
+~C|C661/08.01|m3|Escollera seleccionada cantera para alzado muro a pie de obra|26.18|070311|0|
+~D|C661/08.01|MA.AR065\1\1.9\VAR.06\1\1.9\%CI.001\1\0.06\|
+~O|C661/08.01|000\26.34\001\0\002\0\003\0\004\0\005\0|
+~C|C661/08.02|m3|Formación de muro de escollera.|36.6|070311|0|
+~D|C661/08.02|MO.001\1\0.125\MO.002\1\0.25\MO.004\1\0.5\MO.006\1\0.15\%CP.005\1\0.005\MQ.112\1\0.2\%CI.001\1\0.06\|
+~O|C661/08.02|000\17.27\001\0\002\0\003\0\004\0\005\0|
+~C|C700-11.01|m|Marca vial tipo II P-RR  de pintura de 10 cm de anchura.|1.43|260111|0|
+~D|C700-11.01|MO.001\1\0.001\MO.002\1\0.005\MO.004\1\0.002\MO.006\1\0.004\%CP.005\1\0.005\MQ.701\1\0.002\MQ.703\1\0.012\MQ.481\1\0.015\MA.PIN001\1\0.1\MA.SB010\1\0.06\%CI.001\1\0.06\|
+~O|C700-11.01|000\0.38\001\0\002\0\003\0\004\0\005\0|
+~C|C700-11.20|ud|Símbolo "Flecha Frente" S=1,20 m2 con pintura tipo II P-RR|42.94|070311|0|
+~D|C700-11.20|MO.001\1\0.2\MO.002\1\0.2\MO.004\1\0.4\MO.006\1\0.2\%CP.005\1\0.005\MQ.701\1\0.04\MQ.481\1\0.003\MA.SB005\1\1.2\MA.SB010\1\0.8\%CI.001\1\0.06\|
+~O|C700-11.20|000\7.2\001\0\002\0\003\0\004\0\005\0|
+~C|C700-11.22|ud|Símbolo "Flecha Izquierda" S=1,51 m2 con pintura tipo II P-RR|50.44|070311|0|
+~D|C700-11.22|MO.001\1\0.22\MO.002\1\0.22\MO.004\1\0.44\MO.006\1\0.22\%CP.005\1\0.005\MQ.701\1\0.04\MQ.481\1\0.003\MA.SB005\1\1.5\MA.SB010\1\1\%CI.001\1\0.06\|
+~C|C700-11.23|ud|Símbolo "Flecha Izq-Der" S=2,49 m2 con pintura tipo II P-RR|72.93|070311|0|
+~D|C700-11.23|MO.001\1\0.3\MO.002\1\0.3\MO.004\1\0.54\MO.006\1\0.3\%CP.005\1\0.005\MQ.701\1\0.04\MQ.481\1\0.003\MA.SB005\1\2.4\MA.SB010\1\1.2\%CI.001\1\0.06\|
+~C|C700-11.24|ud|Símbolo "Velocidad max 20" con pintura tipo II P-RR|71.53|070311|0|
+~D|C700-11.24|MO.001\1\0.3\MO.002\1\0.3\MO.004\1\0.6\MO.006\1\0.3\%CP.005\1\0.005\MQ.701\1\0.04\MQ.481\1\0.003\MA.SB005\1\2.2\MA.SB010\1\1.6\%CI.001\1\0.06\|
+~C|C700-11.25|ud|Símbolo "STOP" con pintura tipo II P-RR|74.59|070311|0|
+~D|C700-11.25|MO.001\1\0.35\MO.002\1\0.35\MO.004\1\0.6\MO.006\1\0.35\%CP.005\1\0.005\MQ.701\1\0.04\MQ.481\1\0.003\MA.SB005\1\2.2\MA.SB010\1\1.6\%CI.001\1\0.06\|
+~C|C700-11.26|ud|Símbolo "Ceda el paso" con pintura tipo II P-RR|48.6|070311|0|
+~D|C700-11.26|MO.001\1\0.21\MO.002\1\0.21\MO.004\1\0.42\MO.006\1\0.21\%CP.005\1\0.005\MQ.701\1\0.04\MQ.481\1\0.003\MA.SB005\1\1.45\MA.SB010\1\1\%CI.001\1\0.06\|
+~C|C700-11.27|ud|Símbolo "Peatón" con pintura tipo II P-RR|37.97|070311|0|
+~D|C700-11.27|MO.001\1\0.15\MO.002\1\0.15\MO.004\1\0.3\MO.006\1\0.15\%CP.005\1\0.005\MQ.701\1\0.04\MQ.481\1\0.003\MA.SB005\1\1.2\MA.SB010\1\0.8\%CI.001\1\0.06\|
+~C|C700-11.28|m2|Marca vial tipo II P-RR de pintura en símbolos (cebreados)|22.45|070311|0|
+~D|C700-11.28|MO.001\1\0.005\MO.002\1\0.04\MO.004\1\0.04\MO.006\1\0.08\%CP.005\1\0.005\MQ.701\1\0.04\MQ.481\1\0.003\MA.SB005\1\1\MA.SB010\1\0.6\%CI.001\1\0.06\|
+~C|C701/05/AG.13|ud|Señal vertical triangular tipos P y R acero L=90 cm, RA 2|182.07|260111|0|
+~D|C701/05/AG.13|MO.001\1\0.025\MO.002\1\0.25\MO.005\1\0.25\MO.006\1\0.1\%CP.005\1\0.005\AUX.01\1\0.1\MA.SB111\1\1\MA.SB452\1\3.4\MA.HM104\1\0.1\%CI.001\1\0.06\|
+~O|C701/05/AG.13|000\126.48\001\0\002\0\003\0\004\0\005\0|
+~C|C701/05/AG.23|ud|Señal vertical cuadrada tipos R y S acero L=60 cm, RA 2.|152.39|260111|0|
+~D|C701/05/AG.23|MO.001\1\0.025\MO.002\1\0.25\MO.005\1\0.25\MO.006\1\0.1\%CP.005\1\0.005\AUX.01\1\0.1\MA.SB116\1\1\MA.SB452\1\3.4\MA.HM104\1\0.1\%CI.001\1\0.06\|
+~O|C701/05/AG.23|000\128.65\001\0\002\0\003\0\004\0\005\0|
+~C|C701/05/AG.31|ud|Señal vertical octogonal tipo R-2 (STOP) acero 2A=60 cm, RA 2|185.25|260111|0|
+~D|C701/05/AG.31|MO.001\1\0.025\MO.002\1\0.25\MO.005\1\0.25\MO.006\1\0.1\%CP.005\1\0.005\AUX.01\1\0.1\MA.SB133\1\1\MA.SB452\1\3.4\MA.HM104\1\0.1\%CI.001\1\0.06\|
+~O|C701/05/AG.31|000\123.21\001\0\002\0\003\0\004\0\005\0|
+~C|C704/11.02|m|Barrera metálica doble onda, sin separador|39|260111|0|
+~D|C704/11.02|MO.001\1\0.01\MO.002\1\0.1\MO.004\1\0.01\MO.006\1\0.1\%CP.005\1\0.005\MQ.705\1\0.05\MA.HM120\1\0.075\MA.VA270\1\2.2\MA.VA252\1\0.004\MA.SB358\1\1\MA.SB356\1\0.25\%CI.001\1\0.06\|
+~O|C704/11.02|000\33.52\001\0\002\0\003\0\004\0\005\0|
+~C|C704/11.54|ud|Abatimiento tipo H de 4 m.|297.95|260111|0|
+~D|C704/11.54|MO.001\1\0.075\MO.002\1\0.75\MO.004\1\0.75\MO.006\1\1.5\%CP.005\1\0.005\AUX.01\1\0.3\AUX.21\1\0.3\MA.SB351\1\1\%CI.001\1\0.06\|
+~O|C704/11.54|000\232.21\001\0\002\0\003\0\004\0\005\0|
+~C|C709/11.01|ud|Separador de carril tipo 1|66.06|070311|0|
+~D|C709/11.01|MO.001\1\0.017\MO.005\1\0.17\MO.006\1\0.17\%CP.005\1\0.005\MA.SB550\1\1\%CI.001\1\0.06\|
+~O|C709/11.01|000\45.61\001\0\002\0\003\0\004\0\005\0|
+~C|C806/04.05|m2|Reposición cierre tipo Hércules|3.16|070311|0|
+~D|C806/04.05|MO.001\1\0.01\MO.002\1\0.1\MO.004\1\0.05\%CP.005\1\0.005\%CI.001\1\0.06\|
+~O|C806/04.05|000\19.94\001\0\002\0\003\0\004\0\005\0|
+~C|C810/11.03|ud|Columna tipo 1 PRFV 8 m de altura color blanco|753.64|260111|0|
+~D|C810/11.03|MO.001\1\0.05\MO.002\1\0.5\MO.005\1\0.5\MO.006\1\0.1\%CP.005\1\0.005\AUX.01\1\1\MA.HM104\1\0.6\MQ.404\1\0.15\MA.VA539\1\1\MA.VA528\1\8\MA.CA002\1\1\MA.PE023\1\1\%CI.001\1\0.06\|
+~O|C810/11.03|000\602.64\001\0\002\0\003\0\004\0\005\0|
+~C|C810/11.22|ud|Columna tipo 1 PRFV 4 m de altura color blanco|561.9|260111|0|
+~D|C810/11.22|MO.001\1\0.05\MO.002\1\0.5\MO.005\1\1\MO.006\1\0.5\%CP.005\1\0.005\AUX.01\1\1\MA.HM104\1\0.6\MQ.404\1\0.1\MA.VA548\1\1\MA.VA528\1\5\MA.CA002\1\1\MA.PE023\1\1\%CI.001\1\0.06\|
+~O|C810/11.22|000\593.98\001\0\002\0\003\0\004\0\005\0|
+~C|C812.11.22|ud|Luminaria LED vial en columna de 4 m según estudio|449.68|070311|0|
+~D|C812.11.22|MO.001\1\0.035\MO.002\1\0.35\MO.004\1\0.35\MO.006\1\0.35\%CP.005\1\0.005\MQ.400\1\0.1\MA.VA555\1\1\%CI.001\1\0.06\|
+~C|C812/11.21|ud|Luminaria LED vial en columna de 8 m según estudio|437.99|070311|0|
+~D|C812/11.21|MO.001\1\0.035\MO.002\1\0.5\MO.004\1\0.5\MO.006\1\0.35\%CP.005\1\0.005\MQ.400\1\0.2\MA.VA564\1\1\%CI.001\1\0.06\|
+~O|C812/11.21|005\0\004\0\003\0\002\0\001\0\000\775.03|
+~C|C813.11.04|m|Canalización teleco. HM 2 PVC 110 + tritubo PE 50|44.29|260111|0|
+~D|C813.11.04|MO.002\1\0.15\MO.005\1\0.3\MO.006\1\0.15\%CP.005\1\0.005\AUX.01\1\0.387\AUX.02\1\0.18\MA.HM102\1\0.14\MA.TU253\1\1\MA.TE100\1\2\MA.VA478\1\1.25\MA.VA479\1\6\MA.VA977\1\1.5\MA.VA979\1\0.18\%CI.001\1\0.06\|
+~C|C813.12.01|ud|Acometida red telecomunicaciones|190.94|260111|0|
+~D|C813.12.01|MO.001\1\1.8\MO.002\1\3.2\MO.005\1\1.8\%CP.005\1\0.005\AUX.01\1\4.72\AUX.02\1\1.89\MA.HM104\1\0.1\MA.VA478\1\4\MA.TU111\1\8\MA.VA479\1\40\MA.VA979\1\0.18\MA.PF141\1\16\%CI.001\1\0.06\|
+~C|C813/11.01|m|Canalización iluminación 2 PE 90 mm.con prisma HM|18.39|260111|0|
+~D|C813/11.01|MO.002\1\0.01\MO.005\1\0.02\MO.006\1\0.02\%CP.005\1\0.005\AUX.01\1\0.2\AUX.02\1\0.05\MA.HM102\1\0.15\MA.TU251\1\2\MA.VA478\1\1.05\MA.VA479\1\2.05\%CI.001\1\0.06\|
+~O|C813/11.01|000\30.17\001\0\002\0\003\0\004\0\005\0|
+~C|C813/11.07|ud|Acometida red eléctrica|650.63|260111|0|
+~D|C813/11.07|MO.001\1\2\MO.002\1\4\MO.005\1\4\%CP.005\1\0.005\AUX.01\1\4\AUX.02\1\1.5\MA.HM104\1\0.312\MA.TU252\1\10\MA.ELA01\1\1\MA.VA478\1\5\MA.PF141\1\16\%CI.001\1\0.06\|
+~O|C813/11.07|000\47.17\001\0\002\0\003\0\004\0\005\0|
+~C|C813/11.11|m|Canalización eléctrica hormigón 4 tubos 160 mm+ Tritubo PE 50 mm|53.56|260111|0|
+~D|C813/11.11|MO.002\1\0.08\MO.005\1\0.2\MO.006\1\0.2\%CP.005\1\0.005\AUX.01\1\0.58\AUX.02\1\0.24\MA.HM102\1\0.19\MA.TR908\1\1\MA.TU252\1\4\MA.VA478\1\2\MA.VA479\1\2.2\%CI.001\1\0.06\|
+~O|C813/11.11|000\61.85\001\0\002\0\003\0\004\0\005\0|
+~C|C814/11.55|m|Conductor cobre aislamiento RV-K 4 x 6 mm2.|6.64|070311|0|
+~D|C814/11.55|MO.001\1\0.001\MO.004\1\0.005\MO.005\1\0.01\MO.006\1\0.01\%CP.005\1\0.005\MA.VA532\1\1\%CP.019\1\0.2\%CI.001\1\0.06\|
+~O|C814/11.55|000\4.31\001\0\002\0\003\0\004\0\005\0|
+~C|C815/11.07|ud|Transición red alumbrado aérea - subterránea|104.44|260111|0|
+~D|C815/11.07|MO.001\1\0.2\MO.003\1\0.1\MO.004\1\0.1\%CP.005\1\0.005\MA.VA533\1\2\MA.VA589\1\1\MA.VA516\1\1\MA.EL102\1\1\MA.EL105\1\1\MA.VA514\1\1\%0126\1\0.05\%CP.019\1\0.2\%CI.001\1\0.06\|
+~O|C815/11.07|000\4241.13\001\0\002\0\003\0\004\0\005\0|
+~C|C816.11.05|ud|Conexión red eléctrica a viviendas desde punto suministro AV08|706.49|070311|0|
+~D|C816.11.05|MO.001\1\3\MO.004\1\3\MO.005\1\3\MO.006\1\2\%CP.005\1\0.005\MA.EL002\1\1\%CP.019\1\0.2\%CI.001\1\0.06\|
+~O|C816.11.05|000\5.8\001\0\002\0\003\0\004\0\005\0|
+~C|C817.07.91|ud|Arqueta telef. prefabricada H|313.57|260111|0|
+~D|C817.07.91|MO.001\1\0.8\MO.002\1\1.6\MO.005\1\1.6\%CP.005\1\0.005\AUX.02\1\0.2\AUX.05\1\1.45\MQ.152\1\0.166\MA.AR010\1\0.03\MA.HM104\1\0.031\MA.HM011\1\0.05\MA.PF989\1\1\VAR.01\1\1.45\%CI.001\1\0.06\|
+~C|C817.07.93|ud|Arqueta telef. prefabricada M con tapa|174.66|260111|0|
+~D|C817.07.93|MO.001\1\0.5\MO.002\1\0.5\MO.005\1\1.2\%CP.005\1\0.005\AUX.02\1\0.18\AUX.05\1\0.45\MQ.152\1\0.166\MA.AR010\1\0.03\MA.HM104\1\0.031\MA.HM011\1\0.05\MA.PF981\1\1\VAR.01\1\0.45\%CI.001\1\0.06\|
+~C|C817.08.04|ud|Marco y tapa arqueta H|246.28|260111|0|
+~D|C817.08.04|MO.002\1\0.5\MO.005\1\1\%CP.005\1\0.005\MA.HM104\1\0.05\MA.HM011\1\0.02\MA.MT904\1\1\VAR.01\1\0.01\%CI.001\1\0.06\|
+~C|C817/07.02|ud|Arqueta prefabricada servicios 40x40x40 cm3.|133.88|260111|0|
+~D|C817/07.02|MO.001\1\0.028\MO.002\1\0.275\MO.005\1\0.275\%CP.005\1\0.005\AUX.05\1\0.198\MA.AR010\1\0.019\MA.HM104\1\0.012\MA.HM011\1\0.11\MA.PF322\1\1\MA.VA148\1\1\%CI.001\1\0.06\|
+~O|C817/07.02|000\96.45\001\0\002\0\003\0\004\0\005\0|
+~C|C817/07.11|ud|Arqueta red eléctrica homologada con tapa D-400 UNE 124|672.64|260111|0|
+~D|C817/07.11|MO.001\1\0.03\MO.002\1\2\MO.004\1\2\MO.006\1\2\%CP.005\1\0.005\AUX.01\1\5.7\AUX.02\1\3.9\MA.AR010\1\0.078\MA.HM104\1\0.1\MA.PF998\1\1\MA.VA103\1\1\%CI.001\1\0.06\|
+~O|C817/07.11|000\471.22\001\0\002\0\003\0\004\0\005\0|
+~C|C818/06.01|ud|Colocación de poste telecomunicaciones en nueva ubicación.|552.55|260111|0|
+~D|C818/06.01|MO.001\1\3\MO.002\1\3\MO.005\1\3\MO.006\1\3\%CP.005\1\0.005\MA.VA578\1\1\MQ.404\1\0.25\%CI.001\1\0.06\|
+~O|C818/06.01|000\73\001\0\002\0\003\0\004\0\005\0|
+~C|C820.01.05|ud|Desmontaje red de alumbrado existente|777.05|260111|0|
+~D|C820.01.05|MO.001\1\1\MO.003\1\4\MO.004\1\4\%CP.005\1\0.005\AUX.01\1\6\MQ.405\1\6\MQ.152\1\1\VAR.01\1\6\%CI.001\1\0.06\|
+~C|C820/04.02|m3|Suministro y extendido de tierra vegetal 1º|23.33|070311|0|
+~D|C820/04.02|MO.001\1\0.005\MO.005\1\0.1\MO.006\1\0.1\%CP.005\1\0.005\MQ.111\1\0.01\MQ.130\1\0.01\MQ.152\1\0.02\MA.PL003\1\1\%CI.001\1\0.06\|
+~O|C820/04.02|000\12.97\001\0\002\0\003\0\004\0\005\0|
+~C|C822/04.21|m2|Siembra manual a base de gramíneas y herbáceas.|2.08|260111|0|
+~D|C822/04.21|MO.001\1\0.015\MO.004\1\0.03\%CP.005\1\0.005\MA.PL022\1\0.065\MA.VA001\1\0.025\MA.PL010\1\0.035\MQ.170\1\0.002\%CI.001\1\0.06\|
+~O|C822/04.21|000\0.18\001\0\002\0\003\0\004\0\005\0|
+~C|C908.01|PA|GESTIÓN DE RESIDUOS|7933.94|271125|0|
+~O|C908.01|000\15.54\001\0\002\0\003\0\004\0\005\0|
+~C|C909.01|PA|SEGURIDAD Y SALUD|3461.82|271125|0|
+~C|ELPALACIO##|||347243.88|250901|0|
+~D|ELPALACIO##|01\1\1\02\1\1\03\1\1\04\1\1\05\1\1\06\1\1\07\1\1\08\1\1\09\1\1\10\1\1\11\1\1\12\1\1\|
+~C|MA.987|m2|Tratamiento superficial|3.4|010224|3|
+~C|MA.AG020|t|M.B.C. tipo AC22 BIN|21|271125|3|
+~C|MA.AG030|t|M.B.C. tipo AC16 Surf|22|271125|3|
+~O|MA.AG030|000\15.43\001\0\002\0|
+~C|MA.AG090|t|M.B.C. tipo AC 8 Surf|22|271125|3|
+~C|MA.AR010|t|Arena 0/6 mm.|12|271125|3|
+~O|MA.AR010|000\10.71\001\0\002\0|
+~C|MA.AR019|t|Material granular drenante 12/25.|6.04|260815|3|
+~O|MA.AR019|000\8.54\001\0\002\0|
+~C|MA.AR023|t|Zahorra artificial procedente de cantera.|8|271125|3|
+~O|MA.AR023|000\5.81\001\0\002\0|
+~C|MA.AR032|t|Arido clasificado de cantera.|8|271125|3|
+~O|MA.AR032|000\8.78\001\0\002\0|
+~C|MA.AR036|m3|Todo uno .|13|261125|3|
+~O|MA.AR036|000\10.18\001\0\002\0|
+~C|MA.AR038|t|Material para pedraplen|6.5|271125|3|
+~O|MA.AR038|000\6.59\001\0\002\0|
+~C|MA.AR051|m3|Piedra seleccionada para mampostería.|45|271125|3|
+~O|MA.AR051|000\61.05\001\0\002\0|
+~C|MA.AR065|t|Escollera de peso >500 kg.|11|271125|3|
+~O|MA.AR065|000\8.78\001\0\002\0|
+~C|MA.AR068|t|Escollera seleccionada asiento de obras 10-500 kg.|10|271125|3|
+~O|MA.AR068|000\7.13\001\0\002\0|
+~C|MA.CA002|ud|Caja claved con fusibles|14|271125|3|
+~C|MA.EL002|ud|Material conexión|350|200624|3|
+~C|MA.EL102|ud|Pica de TT 200/14|18|130420|3|
+~C|MA.EL105|ud|Grapa de toma de tierra|1.45|130420|3|
+~C|MA.ELA01|ud|Armario según normativa Viesgo (AV08)|323|271125|3|
+~C|MA.HM011|m3|Mortero M-450 de central.|78|271125|3|
+~O|MA.HM011|000\75.71\001\0\002\0|
+~C|MA.HM102|m3|Hormigón HNE-15|72|271125|3|
+~O|MA.HM102|000\78.11\001\0\002\0|
+~C|MA.HM104|m3|Hormigón HNE-20/B/20.|84|271125|3|
+~O|MA.HM104|000\83.5\001\0\002\0|
+~C|MA.HM120|m3|Hormigón HA-25/B/20/IIa.|89|271125|3|
+~O|MA.HM120|000\91.11\001\0\002\0|
+~C|MA.MT904|ud|Marco y tapa arqueta H UNE-124 D-400|200|231122|3|
+~C|MA.PE023|ud|Pernos de anclaje|24|260624|3|
+~C|MA.PF141|ud|Ladrillo perforado 25x12x6 cm|0.15|130420|3|
+~O|MA.PF141|000\10.09\001\0\002\0|
+~C|MA.PF235|m|Bordillo C5- R3,5|6.98|130420|3|
+~O|MA.PF235|002\0\001\0\000\4.89|
+~C|MA.PF301|ud|Sumidero prefabricado 40x40x40 cm3.|34|221125|3|
+~O|MA.PF301|000\18.58\001\0\002\0|
+~C|MA.PF322|ud|Arqueta prefabricada servicios 40x40x40 cm3.|25|221125|3|
+~O|MA.PF322|000\16.82\001\0\002\0|
+~C|MA.PF326|ud|Pozo prefabricado hormigón 100 cm diametro altura entre 1-2 m.|256|031224|3|
+~C|MA.PF981|ud|Arqueta tipo M con tapa homologada compañia suministro|91.76|060420|3|
+~C|MA.PF989|ud|Arqueta tipo H homologada compañia suministro|158|010720|3|
+~C|MA.PF998|ud|Arqueta eléctrica Viesgo prefabricada homologada|200|271125|3|
+~C|MA.PIN001|kg|Pintura acrilica marcas viales|5|271125|3|
+~C|MA.PL003|m3|Tierra vegetal aportación, a granel.|16|310124|3|
+~O|MA.PL003|000\8.99\001\0\002\0|
+~C|MA.PL010|kg|Fertilizante mineral NPK 16/8/16 + MgO|15|031125|3|
+~O|MA.PL010|000\0.24\001\0\002\0|
+~C|MA.PL022|kg|Semillas herbáceas.|8|291025|3|
+~O|MA.PL022|000\2.99\001\0\002\0|
+~C|MA.SB005|kg|Pintura dos componentes para marcas viales.|16|271125|3|
+~O|MA.SB005|000\1.6\001\0\002\0|
+~C|MA.SB010|kg|Microesferas de vidrio para marcas viales.|2|010224|3|
+~O|MA.SB010|000\0.81\001\0\002\0|
+~C|MA.SB111|ud|Señal triangular acero L=90 cm, RA 2.|104|130325|3|
+~O|MA.SB111|000\67.14\001\0\002\0|
+~C|MA.SB116|ud|Señal cuadrada acero L=60 cm, RA 2.|76|300922|3|
+~O|MA.SB116|000\69.19\001\0\002\0|
+~C|MA.SB133|ud|Señal octogonal acero 2A=60 cm, RA 2.|107|130325|3|
+~O|MA.SB133|000\64.06\001\0\002\0|
+~C|MA.SB351|ud|Abatimiento barrera tipo H, 4 m|198|271125|3|
+~O|MA.SB351|000\128\001\0\002\0|
+~C|MA.SB356|ud|Captafaros reflectante para barreras de seguridad.|0.75|200815|3|
+~O|MA.SB356|000\0.94\001\0\002\0|
+~C|MA.SB358|m|Barrera metálica N2|22|271125|3|
+~O|MA.SB358|000\16.3\001\0\002\0|
+~C|MA.SB452|m|Poste de acero galvanizado de 80x40x2 mm.|14|130325|3|
+~O|MA.SB452|000\8.92\001\0\002\0|
+~C|MA.SB550|ud|Separador de carriles tipo 1, i/ anclaje y sujección.|56|271125|3|
+~O|MA.SB550|000\35.88\001\0\002\0|
+~C|MA.TE100|m|Tubo PVC liso 110 mm|7|221125|3|
+~C|MA.TR908|m|Tritubo PE 50 mm|4|271125|3|
+~C|MA.TU103|m|Tubo PVC liso 200 mm|16|271125|3|
+~O|MA.TU103|000\11.15\001\0\002\0|
+~C|MA.TU111|m|Tubo PVC liso 63 mm x1,2mm|0.37|250620|3|
+~O|MA.TU111|000\76.27\001\0\002\0|
+~C|MA.TU226|m|Tubo PVC estructurado tipo B corrugado 315 mm.|14|271125|3|
+~O|MA.TU226|000\24.91\001\0\002\0|
+~C|MA.TU251|m|Tubo de polietileno 90 mm.|2|271125|3|
+~O|MA.TU251|000\2.57\001\0\002\0|
+~C|MA.TU252|m|Tubo de polietileno 160 mm.|5|221125|3|
+~O|MA.TU252|000\3.81\001\0\002\0|
+~C|MA.TU253|m|Tritubo de polietileno 50 mm|3|221125|3|
+~C|MA.TU341|m|Tubo dren PVC de 160 mm.|9|271125|3|
+~O|MA.TU341|000\5.32\001\0\002\0|
+~C|MA.VA001|m3|Agua.|0.71|260111|3|
+~O|MA.VA001|000\0.71\001\0\002\0|
+~C|MA.VA102|ud|Marco y tapa de registro d=60 cm, clase D-400.|76.25|260815|3|
+~O|MA.VA102|000\121.08\001\0\002\0|
+~C|MA.VA103|ud|Marco y tapa de acero D-400 según UNE-124|275|271125|3|
+~C|MA.VA148|ud|Tapa y cerco de fundición de 50x50 cm, clase C-250.|75|221125|3|
+~O|MA.VA148|000\47.95\001\0\002\0|
+~C|MA.VA165|ud|Marco y rejilla de fundición de 30x30 cm, clase C-250.|56|221125|3|
+~O|MA.VA165|000\28.77\001\0\002\0|
+~C|MA.VA231|m2|Lámina geotextil 330 gr/m2|6|271125|3|
+~O|MA.VA231|000\1.76\001\0\002\0|
+~C|MA.VA252|kg|Alambre recocido.|0.93|260111|3|
+~O|MA.VA252|000\0.93\001\0\002\0|
+~C|MA.VA268|kg|Acero B-500-T.|0.59|200815|3|
+~O|MA.VA268|000\0.73\001\0\002\0|
+~C|MA.VA270|kg|Acero B-500-S|1.1|041125|3|
+~O|MA.VA270|000\0.8\001\0\002\0|
+~C|MA.VA372|m3|Madera para encofrados.|350|120721|3|
+~O|MA.VA372|000\188.49\001\0\002\0|
+~C|MA.VA375|l|Desencofrante.|2.11|260111|3|
+~O|MA.VA375|000\2.11\001\0\002\0|
+~C|MA.VA399|ud|Pate de polipropileno.|6.14|260815|3|
+~O|MA.VA399|000\6.14\001\0\002\0|
+~C|MA.VA478|m|Cinta de señalización|0.2|271125|3|
+~O|MA.VA478|000\0.2\001\0\002\0|
+~C|MA.VA479|m|Cuerda plástico guía cables|0.16|030420|3|
+~C|MA.VA514|m|Conductor CU rígido 16 mm2.|5.14|260111|3|
+~O|MA.VA514|000\5.14\001\0\002\0|
+~C|MA.VA516|m|Conductor CU desnudo 35 mm2.|10.78|260111|3|
+~O|MA.VA516|000\10.78\001\0\002\0|
+~C|MA.VA528|m|Conductor cobre aislamiento RV-K de 3 x 2,5|1.76|030724|3|
+~O|MA.VA528|000\0.55\001\0\002\0|
+~C|MA.VA532|m|Conductor cobre aislamiento RV-K de 4 x 6|4.76|271125|3|
+~O|MA.VA532|000\3.27\001\0\002\0|
+~C|MA.VA533|m|Conductor cobre aislamiento RV-K de 4 x 10|5.43|140915|3|
+~O|MA.VA533|000\5.1\001\0\002\0|
+~C|MA.VA539|ud|Columna tipo 1 PRFV 8 m.|573|271125|3|
+~O|MA.VA539|000\483.02\001\0\002\0|
+~C|MA.VA548|ud|Columna tipo 1 PRFV 4 m.|385|271125|3|
+~O|MA.VA548|000\491.49\001\0\002\0|
+~C|MA.VA555|ud|Luminaria tipo KAZU o equivalente|398|271125|3|
+~C|MA.VA564|ud|Luminaria tipo 1 TECEO o equivalente|375|271125|3|
+~O|MA.VA564|002\0\001\0\000\697|
+~C|MA.VA578|ud|Poste telecomunicaciones|279|271125|3|
+~O|MA.VA578|000\922.5\001\0\002\0|
+~C|MA.VA589|m|Tubo acero roscado|24|130420|3|
+~O|MA.VA589|000\3910\001\0\002\0|
+~C|MA.VA604|t|Emulsión bituminosa|402|250925|3|
+~O|MA.VA604|000\290\001\0\002\0|
+~C|MA.VA672|t|Betún de cualquier penetración.|534|271125|3|
+~O|MA.VA672|000\440\001\0\002\0|
+~C|MA.VA765|m2|Baldosa terrazo bicapa tipo ayuntamiento|11|060821|3|
+~O|MA.VA765|000\13.18\001\0\002\0|
+~C|MA.VA977|ud|Soporte separador  2 aloj.|0.03|250620|3|
+~C|MA.VA979|kg|Limpiador-adhesivo unión PVC|1.86|060420|3|
+~C|MO.001|h|Capataz.|21.49|180920|1|
+~O|MO.001|000\22.81\001\0\002\0|
+~C|MO.002|h|Oficial 1ª.|18.56|180920|1|
+~O|MO.002|000\22.72\001\0\002\0\003\11.24|
+~C|MO.003|h|Oficial 1ª.electricista|18.56|180920|1|
+~O|MO.003|000\20.51\001\0\002\0|
+~C|MO.004|h|Ayudante especialista.|17.73|180920|1|
+~O|MO.004|000\19.94\001\0\002\0\003\10.56|
+~C|MO.005|h|Peón ordinario.|17.16|180920|1|
+~O|MO.005|000\19.74\001\0\002\0\003\10.26|
+~C|MO.006|h|Peón señalista.|17.63|180920|1|
+~O|MO.006|000\19.74\001\0\002\0|
+~C|MQ.110|h|Retroexcavadora sobre orugas 15/20 Tn|45.4|110815|2|
+~O|MQ.110|000\53.24\001\0\002\0|
+~C|MQ.111|h|Retroexcavadora sobre orugas 20/25 Tn|49.24|110815|2|
+~O|MQ.111|000\57.74\001\0\002\0|
+~C|MQ.112|h|Retroexcavadora sobre orugas 25/30 Tn|78|010224|2|
+~O|MQ.112|000\77.4\001\0\002\0|
+~C|MQ.113|h|Retroexcavadora sobre orugas 25/30 Tn c/martillo.|93.25|110815|2|
+~O|MQ.113|000\122.41\001\0\002\0|
+~C|MQ.114|h|Retroexcavadora sobre orugas 35/45 Tn|90|271125|2|
+~O|MQ.114|000\130.08\001\0\002\0|
+~C|MQ.115|h|Retroexcavadora sobre orugas 35/45 Tn c/martillo|125.75|110815|2|
+~O|MQ.115|000\175.64\001\0\002\0|
+~C|MQ.120|h|Retroexcavadora sobre neumáticos 12/17 Tn|45.4|110815|2|
+~O|MQ.120|000\53.24\001\0\002\0|
+~C|MQ.130|h|Bulldozer con escarificador 8/12 Tn|61|010224|2|
+~O|MQ.130|000\68.61\001\0\002\0|
+~C|MQ.131|h|Bulldozer con escarificador 13/18 Tn|65|261125|2|
+~O|MQ.131|000\73\001\0\002\0|
+~C|MQ.132|h|Bulldozer con escarificador 30/40 Tn|80|271125|2|
+~O|MQ.132|000\120.92\001\0\002\0|
+~C|MQ.144|h|Pala mixta 9 Tn|45|271125|2|
+~O|MQ.144|000\43.91\001\0\002\0|
+~C|MQ.145|h|Dúmper articulado de 25 Tn|65|310124|2|
+~O|MQ.145|000\49.1\001\0\002\0|
+~C|MQ.149|h|Dumper de obra de 1 m3.|45|310124|2|
+~O|MQ.149|000\26.37\001\0\002\0|
+~C|MQ.152|h|Camión de tres ejes.|65|261125|2|
+~O|MQ.152|000\33.67\001\0\002\0|
+~C|MQ.156|h|Camión bañera de 15 m3.|42|271125|0|
+~O|MQ.156|000\42.39\001\0\002\0|
+~C|MQ.170|h|Cisterna de agua de 6 m3.|18.58|260111|3|
+~O|MQ.170|000\18.58\001\0\002\0|
+~C|MQ.172|h|Camión cisterna de 9 m3.|35|271125|2|
+~O|MQ.172|000\34.65\001\0\002\0|
+~C|MQ.188|h|Camión bituminador con lanza.|47|271125|2|
+~O|MQ.188|000\49.43\001\0\002\0|
+~C|MQ.285|h|Extendedora de zahorra.|75|271125|2|
+~O|MQ.285|000\116.28\001\0\002\0|
+~C|MQ.290|h|Extendedora de aglomerado.|155|271125|2|
+~O|MQ.290|000\77.19\001\0\002\0|
+~C|MQ.302|h|Rodillo vibratorio de 0,80 m de anchura.|11.25|110815|2|
+~O|MQ.302|000\25.12\001\0\002\0|
+~C|MQ.308|h|Rodillo vibratorio autopropulsado de 12 Tn|43|271125|2|
+~O|MQ.308|000\46.51\001\0\002\0|
+~C|MQ.315|h|Rodillo vibratorio mixto de 12 Tn|47.55|260111|2|
+~O|MQ.315|000\47.55\001\0\002\0|
+~C|MQ.342|h|Planta aglomerado 200 Tn/h.|195|271125|2|
+~O|MQ.342|000\251.75\001\0\002\0|
+~C|MQ.352|h|Compactador vibratorio de bandeja.|3.08|260111|2|
+~O|MQ.352|000\3.08\001\0\002\0|
+~C|MQ.356|h|Compactador de neumáticos.|45|271125|2|
+~O|MQ.356|000\58.69\001\0\002\0|
+~C|MQ.400|h|Plataforma autopropulsada.|65|271125|2|
+~O|MQ.400|002\0\001\0\000\32.6|
+~C|MQ.404|h|Grúa autopropulsada 15 Tn|66.53|260111|2|
+~O|MQ.404|000\66.53\001\0\002\0|
+~C|MQ.405|h|Grúa de 20 t con cesta.|78.2|260111|2|
+~O|MQ.405|000\78.2\001\0\002\0|
+~C|MQ.460|h|Sierra mecánica.|1.91|260111|2|
+~O|MQ.460|000\1.91\001\0\002\0|
+~C|MQ.470|h|Máquina fresadora de pavimento.|192.95|260111|2|
+~O|MQ.470|000\192.95\001\0\002\0|
+~C|MQ.481|h|Barredora autopropulsada.|24|271125|2|
+~O|MQ.481|000\6.11\001\0\002\0|
+~C|MQ.508|h|Compresor portátil diesel 10 m3/min.|15.89|260111|2|
+~O|MQ.508|000\15.89\001\0\002\0|
+~C|MQ.510|h|Compresor de 40 CV con 2 martillos neumáticos.|22.91|260111|2|
+~O|MQ.510|000\22.91\001\0\002\0|
+~C|MQ.512|h|Martillo manual perforador neumático.|0.78|260111|2|
+~O|MQ.512|000\0.78\001\0\002\0|
+~C|MQ.545|h|Bomba de achique de 5 CV.|6.38|260111|2|
+~O|MQ.545|000\6.38\001\0\002\0|
+~C|MQ.550|h|Grupo electrógeno 25 KVA.|5.5|110815|2|
+~O|MQ.550|000\11\001\0\002\0|
+~C|MQ.570|h|Vibrador de hormigón.|2.93|250901|2|
+~O|MQ.570|000\2.93\001\0\002\0|
+~C|MQ.602|h|Planta de zahorra.|145|271125|2|
+~O|MQ.602|000\155.84\001\0\002\0|
+~C|MQ.701|h|Máquina pintabandas automotriz.|23|271125|2|
+~O|MQ.701|000\31.52\001\0\002\0|
+~C|MQ.703|h|Marcador automotriz universal.|8.23|260111|2|
+~O|MQ.703|000\8.23\001\0\002\0|
+~C|MQ.705|h|Máquina hincadora de postes.|29.3|260111|2|
+~O|MQ.705|000\29.3\001\0\002\0|
+~C|MQ.978|h|Maquina impresión aglomerado en caliente|22|271125|2|
+~C|VAR.01|m3|Canon de vertido.|0.5|260111|3|
+~O|VAR.01|000\0.5\001\0\002\0|
+~C|VAR.02|m3|Canon de préstamo.|0.65|260111|2|
+~O|VAR.02|000\0.65\001\0\002\0|
+~C|VAR.03|m3|Plus tte hormigón 30-60 km, ida/vuelta.|3|010720|2|
+~O|VAR.03|000\5.2\001\0\002\0|
+~C|VAR.06|t|Plus tte productos de cantera 30-60 km, ida/vuelta.|2|271125|2|
+~O|VAR.06|000\4.3\001\0\002\0|
+~T|%CI.001|Costes indirectos (s/total)|
+~T|%COSTIN|COSTES INDIRECTOS|
+~T|%CP.001|Medios auxiliares|
+~T|%CP.002|P.P. entibación.|
+~T|%CP.005|P.P. Equipos de protección individual (EPI's).|
+~T|%CP.008|Parte proporcional de producto filmógeno de curado para hormigón.|
+~T|%CP.019|P.P. de instalación toma de tierra, pérdida de material por recortes y empalmes.|
+~T|%CP.035|Parte proporcional de maquinaria y medios auxiliares para encofrados.|
+~T|AUX.01|Excavación mecánica en zanjas y pozos.|
+~T|AUX.02|Relleno con productos procedentes de la excavación y/o préstamos.|
+~T|AUX.03|Extensión y compactación de zahorra artificial.|
+~T|AUX.05|Excavación manual en zanjas y pozos.|
+~T|AUX.13|Suministro, extensión y compactación de material drenante de tamaño máximo comprendido entre 12 y 25 mm.|
+~T|AUX.21|Hormigón HM-20 a pie de obra.|
+~T|AUX.41|Encofrado paramentos rectos.|
+~T|C300/07|Desbroce del terreno, retirada de vegetación superficial, incluido carga y transporte de los productos resultantes a Punto de Gestión autorizado.
+|
+~T|C301/04.01|Demolición con máquina excavadora de elementos varios, incluso carga y retirada de los productos resultantes a punto de gestión de residuos autorizado.|
+~T|C301/04.02|Demolición por fragmentación mecánica de elementos constructivos varios, como aceras, muros de cierres, etc..., incluso carga y retirada de los productos resultantes a punto de gestión de residuos autorizado.|
+~T|C305/04|Demolición de firme mediante fresado en frío, para reperfilados, mejora de rasante, preparación de la superficie de aglomerado existente para extensión de nueva capa de firme o formación de uniones, incluida la carga y transporte de los residuos procedentes a punto de gestión o lugar autorizado por la Dirección de obra.|
+~T|C306/07.01|Tala de cierre vegetal con extracción de tocón, incluso retirada de los productos resultantes a punto de gestión autorizado, completamente terminado, incluso extensión de zahorra para dejar la superficie rematada en buen estado.|
+~T|C312/08.01|Retirada de elemento de señalización vertical, incluso retirada de los elementos, carga y transporte a lugar de gestión o reutilización.|
+~T|C312/08.03|Retirada de sumidero existente, con medios manuales, incluso retirada de los elementos, carga y transporte a lugar de gestión o reutilización.
+|
+~T|C313/05|Retirada de barrera de seguridad.|
+~T|C320/08.01|Excavación de la explanación y préstamos. Excavación no clasificada. Incluso retirada de los productos resultantes, carga y transporte a lugar de gestión autorizado o reutilización.
+
+|
+~T|C320/08.03|Excavación de la explanación y préstamos. Excavación en roca con martillo hidráulico acoplado a retroexcavadora.  Incluso retirada de los productos resultantes, carga y transporte a lugar de gestión autorizado o reutilización.|
+~T|C321/11.02|Excavación en zanjas y pozos, tipo 2.  Incluso retirada de los productos resultantes, carga y transporte a lugar de gestión o reutilización.|
+~T|C331/08.01|Material para pedraplén procedente de cantera, puesto a pie de obra, para refuerzo sobre terreno natural excavado y creación de explanada en zonas de ampliación de plataforma.
+
+|
+~T|C331/08.02|Formación de pedraplén, en zonas de ampliación de plataforma según material del terreno natural. Extendido y compactado. Incluidos todos los medios auxiliares necesarios.
+
+|
+~T|C333/04|Relleno todo-uno sobre pedraplén para recebado, debidamente extendido y compactado según condiciones del Pliego de Prescripciones Técnicas.
+
+|
+~T|C3606-15.04|Tala de árbol grande con extracción de tocón con disposición de medidas extraordinarias de protección para evitar daños a bienes o servicios colindantes,  incluso retirada, carga y transporte a lugar de gestión.
+
+
+
+|
+~T|C410/11/PCH04|Pozo de registro de hormigón prefabricado, de 100 cm de diámetro interior, de altura entre 1,00  y 2,00 metros, formado por anillos de hormigón armado de 50 cms de altura  y piezas de tronco de cono de hormigón armado, sobre solera de hormigón HM-20 y tapa de registro de hierro clase D-400, completamente terminado y conexionado. 
+
+
+
+
+|
+~T|C411/11.10|Sumidero prefabricado de hormigón de dimensiones interiores 40x40x40 cm3 , con rejilla de 30x30 cm, clase C-250, completamente terminado, incluso conexiones y carga y retirada de los residuos resultantes.|
+~T|C415/07/PER03|Tubo de PVC estructurado tipo B corrugado de diámetro nominal 315 en sección reforzada con hormigón en lecho de asiento, incluso excavación, lecho de asiento, zahorra artificial y refuerzo con hrmigón HNE-20, completamente termiando.|
+~T|C415/07/PLR02|Tubo de PVC liso de saneamiento sin presión de diámetro nominal 200 en sección reforzada con hormigón en lecho de asiento, incluso excavación, hormigón en lecho de asiento y en refuerzo y zahorra, completamente terminado y conexionado.|
+~T|C420.06.30|Tubo dren de 160 mm de diámetro, colocado en trasdos de muro de escollera, para evacuación de las aguas.|
+~T|C421.04.01|Relleno localizado de material drenante.|
+~T|C422.04.01|Geotextil como elemento separador. Grupo 0.|
+~T|C510/09.04|Zahorra fabricada en central con áridos clasificados, puesta en obra mediante extendedora automotriz, incluido transporte, extensión y compactación.
+
+|
+~T|C542.08.11|Capa de regularización de mezcla bituminosa en caliente de tipo AC 22 BIN, de 5 cms de espesor, con áridos calizos, incluido betún y riego de imprimación.|
+~T|C542.08.13|Suministro y puesta en obra de mezcla bituminosa en caliente, en capa de rodadura de 5 cms de espesor, tipo AC 8 surf D, con áridos calizos, con desgaste de los Ángeles < 25, extendida y compactada, extendida sobre capa de regularización o firme existente, incluido riego de adherencia, betún de cualquier penetración y filler de aportación. 
+|
+~T|C542/08.12|Suministro y puesta en obra de mezcla bituminosa en caliente, en capa de rodadura de 5 cms de espesor, tipo AC 16 surf D, con áridos calizos, con desgaste de los Ángeles < 25, extendida y compactada, extendida sobre capa de regularización a firme existente, incluido riego de adherencia, betún de cualquier penetración y filler de aportación. |
+~T|C570/05/DC950|Bordillo prefabricado de hormigón recto o curvo de doble capa C9-R5 , incluido excavación, hormigón , mortero y todos los trabajos auxiliares necesarias para la completa ejecución de la unidad, totalmente terminado.
+
+
+|
+~T|C571.10.08|Acera de baldosa de terrazo bicapa tipo ayuntamiento de Santa Cruz de Bezana,incluida excavación, extensión y compactación de zahorra en una capa de 20 cms de espesor, hormigón tipo HNE-20 en capa de 20 cms de espesor con mallazo de acero 15x15 cm  y 6 mm de diámetro y colocación de baldosa de terrazo rejunteada con mortero M-450. |
+~T|C571/10.07|Acera de baldosa de terrazo bicapa tipo ayuntamiento de Santa Cruz de Bezana,incluida excavación, extensión y compactación de zahorra en una capa de 20 cms de espesor, hormigón tipo HNE-20 en capa de 20 cms de espesor y colocación de baldosa de terrazo rejunteada con mortero M-450. 
+
+|
+~T|C574/11|Tratamiento de impresión en caliente de aglomerado con acabado tipo adoquinado, completamente terminado, sobre capa bituminosa de rodadura nueva no incluida, con tratamiento superficial en color negro incluido, además de todos los medios auxiliares necesarios para la completa terminación.
+
+|
+~T|C610.08.03|Pavimento continuo  en coronación de muro de escollera de hormigón de 10 cms de espesor, con junta de dilatación y retracción según planos o criterios de la dirección de obra, realizado con HA-25/B/20/IIa, procedente de central puesto en obra mediante vertido, extendido y vibrado manual, con malla electrosoldada de 15x15 cms y 6 mm de diámetro en acero B-500 T según UNE-En 10080, con acabado superficial fratasado según indicaciones de la Dirección de Obra, incluida la parte proporcional de formación de retenidas y encofrados, juntas, ejecutado sobre coronación de muro de escollera, extendido, regleado, vibrado, rayado, curado y parte proporcional de todos los elementos necesarios para su completa ejecución. |
+~T|C610/0501.A25|Hormigón en cimentación de muro de cierre de bloques de mamposteria o bloques|
+~T|C654/05.01|Formación de muro de cierre en mampostería ordinaría de piedra selecionada sin labra y sin mortero, con piedras de varias dimensiones.
+|
+~T|C660/08.01|Escollera seleccionada para formación de base de asiento de obras de fábrica procedente de cantera, puesta a pie de obra.|
+~T|C660/08.02|Formación de base de asiento de obras de fabrica mediante escollera seleccionada.|
+~T|C661/08.01|Escollera seleccionada para formación de muro de escollera procedente de cantera, puesta a pie de obra.|
+~T|C661/08.02|Formación de muro de escollera.|
+~T|C700-11.01|Aplicación mecánica con máquina autopropulsada de pintura a base de resinas acrílicas, color blanco o amarillo, acabado satinado, textura lisa, para marca vial longitudinal continua y discontinua de 15 cms de anchura, para bordes de calzada y delimitacion de zonas o plazas de aparcamiento, Incluso microesferas de vidrio. Se incluye el replanteo, premarcaje, barrido de la superficie y todos los trabajos auxiliares necesarios.
+
+|
+~T|C700-11.20|Marca vial tipo II P-RR  de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo "Flecha Frente," para carreteras con velocidad meno de 60 km/h, de tipo M-5.2, con pintura con pintura de dos componentes y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada.
+
+
+|
+~T|C700-11.22|Marca vial tipo II P-RR  de pintura en símbolos e inscripciones en color amarillo. Pintado de símbolo tipo "Flecha izquierda," para carreteras con velocidad menor de 60 km/h, de tipo M-5.2, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada.
+
+
+|
+~T|C700-11.23|Marca vial tipo II P-RR  de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo "Flecha izquierda-derecha," para carreteras con velocidad menor de 60 km/h, de tipo M-5.2, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada.
+
+|
+~T|C700-11.24|Marca vial tipo II P-RR  de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo "Velocidad max 20 km/h," de dimensiones aproximzdas de 3,5x2,0 metros, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada.
+
+
+
+|
+~T|C700-11.25|Marca vial tipo II P-RR  de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo "STOP," tipo M-6.4, para velocidades de vías menores de 60 km/h, con pintura dos componentes, acabado con llana dentada  y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada.
+
+|
+~T|C700-11.26|Marca vial tipo II P-RR  de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo "Ceda el paso," tipo M-6.5, , de dimensiones 3,80x1,20 metros, para velocidades de vías menores de 60 km/h, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada.
+
+
+|
+~T|C700-11.27|Marca vial tipo II P-RR  de pintura en símbolos e inscripciones en color blanco. Pintado de símbolo tipo "Peatón," de dimensiones aproximzdas de 2,00x1,0 metros, con pintura dos componentes, acabado con llana dentada y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada.
+
+
+|
+~T|C700-11.28|Marca vial tipo II P-RR  de pintura en símbolos e inscripciones en color blanco.Pintado de símbolos de tipo cebreados, con pintura dos componentes, acabado con llana dentada  y aplicación de microesfereas de vidrio, preparación de la superficie, replanteo y marcaje incluidos. Completamente terminada.
+
+
+
+|
+~T|C701/05/AG.13|Señal vertical de circulación triangular tipos P y R de acero galvanizado, de 90 cm de lado, con retrorreflectancia RA 2, competamente colocada.
+
+|
+~T|C701/05/AG.23|Señal vertical de circulación cuadrada tipos R y S de acero galvanizado, de 60x60 cm de lado, con retrorreflectancia RA 2.|
+~T|C701/05/AG.31|Señal vertical de circulación octogonal tipo R-2 (STOP) de acero galvanizado, de 60 cm de doble apotema, con retrorreflectancia RA 2, completamente colocada.
+
+|
+~T|C704/11.02|Barrera de seguridad metálica Normal/N2/W5/A, sin separador, pintada de fábrica en su cara posterior con pintura termolacada, instalada mediante hinca.|
+~T|C704/11.54|Abatimiento de barrera de seguridad metálica, pintada de fábrica en su cara posterior con pintura termolacada, tipo H de 4 m de longitud.|
+~T|C709/11.01|Separador de carril tipo 1|
+~T|C806/04.05|Reposición de cierre de malla electrosoldada tipo Hércules, incluido retirada y reubicación.|
+~T|C810/11.03|Columna troncocónica tipo 1, de poliéster reforzado con fibra de vidrio de 8 m de altura, incluso cimentación de hormigón, con pernos de anclaje, incluido conductor de cobre RV-K de 3x2,5mm desde caja hasta punto conexión a luminaria, completamente instalado, incluido carga y transporte de los productos resultantes a punto de Gestión autorizado.
+|
+~T|C810/11.22|Columna troncocónica tipo 1, de poliéster reforzado con fibra de vidrio de 4 m de altura, incluso cimentación de hormigón, con pernos de anclaje, incluido conductor de cobre RV-K de 3x2,5mm desde caja hasta punto conexión a luminaria, completamente instalado, incluido carga y transporte de los productos resultantes a punto de Gestión autorizado.|
+~T|C812.11.22|Luminaria de Led  tipo 1, modelo KAZU o equivalente, según estudio luminotécnico, colocada en columna troncocónica de poliester de 4 metros de altura, completamente conexionada y regulada. incluso retirada de la existente si se trata de sustitución y piezas auxiliares necesarias.
+|
+~T|C812/11.21|Luminaria de Led  tipo 1, modelo TECEO equivalente, según estudio luminotécnico, colocada en columna troncocónica de poliester de 8 metros de altura, completamente conexionada y regulada. incluso retirada de la existente si se trata de sustitución y piezas auxiliares necesarias.|
+~T|C813.11.04|Canalización telefónica en zanja bajo acera o calzada con prisma de hormigón HNE-15, en una sección total aproximada de 450 x 860 m., con dos (2) tubos de PVC de 110 mm de diámetro + tritubo polietileno D=40 mm, con 10 cms de recubrimiento tanto superior, inferior y lateral, incluso excavación de tierras a máquina en terrenos no rocosos, tubos, soportes distanciadores cada 70 cms, cuerda guia para cables, hormigón y relleno de la capa superior con tierras procedentes de la excavación, en tongadas de menos de 25 cms, compactadas al 95% de P.N, ejecutado según normas compañia suministradora.
+|
+~T|C813.12.01|Acometida de red telecomunicaciones formada canalización de 2 tubos de PVC de 63 mm de diámetro para alojamiento de cables, bajo aceras o calzada, incluso excavación, relleno y reposiciones.Totalmente ejecutado.|
+~T|C813/11.01|Canalización para instalación red de iluminación, en zanja bajo acera o calzada, con prisma de hormigón HNE-15, en una sección total aproximada de 0,3 x 0,80 m., adosado a la zanja de la red de suministro eléctrico o entrazado independiente, con un (2) tubos de Polietileno de 90 mm de diámetro, con 10 cms de recubrimiento  superior, y 5 cms de recubrimiento mínimo inferior y lateral, incluso excavación de tierras a máquina en terrenos no rocosos, tubo, cuerda guia para cables, hormigón y relleno de la capa superior con tierras procedentes de la excavación, en tongadas de menos de 25 cms, compactadas al 95% de P.N. 
+|
+~T|C813/11.07|Acometida de red eléctrica formada canalización de 2 tubos de PE de 160 mm de diámetro para alojamiento de cables de energía eléctrica, incluso armario de tipo AV08 , ya sea sobre hornacina o empotrado en muro de cerramiento, situado en vía pública, según normatIva compañia suministradora, bajo aceras o calzada, incluso excavación, relleno y reposiciones necesarias. Totalmente ejecutado, incluidas demoliciones, excavación necesaria, etc...Incluye todos los trabajos necesarios desde la arqueta de conexión de la red general hasta el punto de conexión particular en AV08.
+
+|
+~T|C813/11.11|Canalización para instalación red eléctrica, en zanja bajo calzada o acera, con prisma de hormigón HNE-15, en una sección total aproximada de 450 x 1150 m., con cuatro (4) tubos de Polietileno de 160 mm de diámetro, con mínimo de 10 cms de recubrimiento superior, y 5 cms de recubrimiento inferior y lateral, incluso excavación de tierras a máquina en terrenos no rocosos, tubos, cuerda guia para cables, hormigón y relleno de la capa superior con tierras procedentes de la excavación, en tongadas de menos de 25 cms, compactadas al 95% de P.N, ejecutado según normas compañia suministradora.|
+~T|C814/11.55|Conductor de cobre con aislamiento RV-K de 4 x 6 mm2 de sección, de 0,6/1 kv instalado en canalización soterrada de red de iluminación y completamente conexionado. con todos los trabajos auxiliares necesarios.|
+~T|C815/11.07|Conjunto de transición de línea de alumbrado en canalización subterránea a sistema de instalación aérea, así como la protección de puesta a tierra de las partes metálicas y el tubo  y sistemas de protección para sobrecargas compuesta por: unidad de pica de acero, abrazadera de bronce, grillete, conductor de cobre de 16 mm2 tornillería de bronce, tubo de acero de 2,50 m a 3,00 m y 30 mm de diámetro para la transición aéreo subterránea, capuchón de sellado, caja plex o para conexiones de la línea de la luminaria con fusible calibrado todo ello totalmente instalado probado y funcionando.|
+~T|C816.11.05|Conexión desde punto de suministro en vía pública en armario AV08, hasta punto de conexión en vivienda particular, para suministro de energia eléctrica una vez conexionada la red soterrada y desmontada la red aérea, garantizando el suministro eléctrico a todas las viviendas afectadas en la nueva situación. Completamente terminada y realizada por empresa autorizada de acuerdo con los parámetros e indicaciones de la compañia suministradora. Incluido canalizaciones y reposiciones necesarias. Completamente terminada y operativa.|
+~T|C817.07.91|Arqueta Telefónica prefabricada tipo H  prefabricada, según planos, con ventanas para entrada de conductos, incluso excavación de zanja en terreno de tipo no rocoso, 10 cms de hormigón de limpieza HM-20 N/mm2, embocadura de conductos, relleno de tierras perimetral y transporte de sobrantes a vertedero, ejecutada según pliego de condiciones o instrucciones compañia suministradora, completamente terminada, no incluidos marco y tapa.
+|
+~T|C817.07.93|Arqueta Tefónica tipo M  prefabricada, según planos., con ventanas para entrada de conductos, incluso excavación de zanja en terreno de tipo no rocoso, 10 cms de hormigón de limpieza HM-20 N/mm2, embocadura de conductos, relleno de tierras perimetral y transporte de sobrantes a vertedero, ejecutada según pliego de condiciones o instrucciones compañia suministradora, completamente terminada, incluida tapa según clase correspondiente UNE-124|
+~T|C817.08.04|Conjunto de marco y tapa para arqueta Telefónica tipo H de clase D-400 según norma UNE-124, recibida en arqueta prefabricada, completamente terminada, para zona de tráfico rodado.|
+~T|C817/07.02|Arqueta prefabricada para canalización de servicio de iluminación, incluso marco y tapa de fundición de clase mínima C-250 según UNE124, sobre base de hormigón, completamente terminada, incluida la excavación necesaria y relleno, incluso carga y transporte de productos resultantes a punto de gestión autorizado
+|
+~T|C817/07.11|Arqueta de hormigón prefabricado homologada Viesgo, según planos, incluso demoliciones, excavaciones, reposiciones y rellenos, solera de HM-20, marco y tapa de fundición de clase D-400 según UNE-124. Totalmente terminada.
+
+|
+~T|C818/06.01|Colocación de poste de red de telecomunicaciones en nueva ubicación, incluso desvio de red aérea.|
+~T|C820.01.05|Desmontaje de apoyo y cableado de red de iluminación, con apeo, retirada, carga y transporte, en su caso, incluyendo la recuperación y desmontaje del material complementario, crucetas, cadenas de amarre o suspensión, aisladores, cableado, etc...
+|
+~T|C820/04.02|Suministro y extendido de tierra vegetal rica en materia orgánica y alta concentración en arena de sílice. entre el 30/40 % en un espesor mínimo de 10 cms para garantizar el correcto desarrollo del cesped.|
+~T|C822/04.21|Siembra manual de festuca arrundinacea en aquellas zonas donde se precise debido a la ejecución de las obras o para restauración ambiental de la parcela, a razón entre la siembra y resiembra de calvas de 50-70 gr/m2, comprendiendo el fresado y reperfilado del terreno, distribución de fertilizante de liberación controlada Scott 2-3 meses, NPK 16-8-16 + MgO a razón de 35 gr/m2 detras de la primera siega. Será necesario para la siembra todas las buenas practicas que indique el el fabricante de la semilla a utilizar. |
+~T|C908.01|Partida alzada de abono integro para gestión de residuos de la construcción, según estudio de gestión de residuos incluido en proyecto.|
+~T|C909.01|Partida alzada de abono integro para Seguridad y Salud durante la ejecución de las obras, según estudio de seguridad y salud incluido en el presente proyecto.
+|
+~T|MA.AG030|Arido clasificado para capa de rodadura, puesto en obra.|
+~T|MA.AR010|Arena 0/6 mm.|
+~T|MA.AR019|Material granular drenante de tamaño máximo comprendido entre 12 y 25 mm.|
+~T|MA.AR023|Zahorra artificial procedente de cantera.|
+~T|MA.AR032|Arido clasificado de cantera.|
+~T|MA.AR036|Todo uno de voladura 0-25 cm.|
+~T|MA.AR038|Material para pedraplen|
+~T|MA.AR051|Piedra seleccionada para mampostería.|
+~T|MA.AR065|Escollera de peso >500 kg.|
+~T|MA.AR068|Escollera seleccionada de peso entre 10 y 500 kg.|
+~T|MA.HM011|Mortero M-450 fabricado en central y puesto en obra.|
+~T|MA.HM102|Hormigón HL-150/B/20.|
+~T|MA.HM104|Hormigón HNE-20/B/20.|
+~T|MA.HM120|Hormigón HA-25/B/20/IIa.|
+~T|MA.PF141|Albardilla tipo 1, color natural.|
+~T|MA.PF235|Bordillo doble capa C9-R5.|
+~T|MA.PF301|Sumidero prefabricado de hormigón de dimensiones interiores 40x40x40 cm3.|
+~T|MA.PF322|Arqueta prefabricada para canalización de servicios 40x40x40 cm3.|
+~T|MA.PF326|Arqueta prefabricada de hormigón para drenaje de 40x40x40 cm3.|
+~T|MA.PL003|Tierra vegetal de aportación, suministrada a granel.|
+~T|MA.PL010|Abono mineral NPK 8/24/16.|
+~T|MA.PL022|Semillas herbáceas.|
+~T|MA.SB005|Pintura convencional para marcas viales.|
+~T|MA.SB010|Microesferas de vidrio para marcas viales.|
+~T|MA.SB111|Señal vertical de circulación triangular tipos P y R de acero galvanizado, de 90 cm de lado, con retrorreflectancia RA 2, incluso elementos de sustentación y anclaje.|
+~T|MA.SB116|Señal vertical de circulación cuadrada tipos R y S de acero galvanizado, de 60x60 cm de lado, con retrorreflectancia RA 2, incluso elementos de sustentación y anclaje.|
+~T|MA.SB133|Señal vertical de circulación octogonal tipo R-2 (STOP) de acero galvanizado, de 60 cm de doble apotema, con retrorreflectancia RA 2, incluso parte proporcional de elementos de sustentación y anclaje.|
+~T|MA.SB351|Abatimiento de barrera de seguridad metálica, pintada en fábrica, tipo H de 4 m de longitud.|
+~T|MA.SB356|Captafaros reflectante para barreras de seguridad.|
+~T|MA.SB358|Barrera de seguridad Normal/N2/W5/A sin separador, postes y demás elementos de sustentación.|
+~T|MA.SB452|Poste de acero galvanizado de 80x40x2 mm.|
+~T|MA.SB550|Separador de carriles tipo 1, incluso elementos de anclaje y sujección.|
+~T|MA.TU103|Tubo de PVC liso de 200 mm para saneamiento sin presión.|
+~T|MA.TU111|Tubo de PVC liso de 500 mm para saneamiento sin presión.|
+~T|MA.TU226|Tubo de PVC estructurado tipo B corrugado de 315 mm.|
+~T|MA.TU251|Tubo corrugado de polietileno para canalizacion de servicios de 125 mm de diametro.|
+~T|MA.TU252|Tubo corrugado de polietileno para canalizacion de servicios de 160 mm de diametro.|
+~T|MA.TU341|Tubo de PVC ranurado de 160 mm para drenaje.|
+~T|MA.VA001|Agua.|
+~T|MA.VA102|Marco y tapa de registro de fundición dúctil d=60 cm, clase C-250.|
+~T|MA.VA148|Tapa y cerco de fundición de 50x50 cm, clase B-125.|
+~T|MA.VA165|Marco y rejilla de fundición de 30x30 cm, clase C-250.|
+~T|MA.VA231|Geotextil como elemento separador. Grupo 0.|
+~T|MA.VA252|Alambre recocido.|
+~T|MA.VA268|Acero B-500-T.|
+~T|MA.VA270|Acero B-500-S.|
+~T|MA.VA372|Madera para encofrados.|
+~T|MA.VA375|Desencofrante.|
+~T|MA.VA399|Pate de polipropileno inyectado reforzado con redondo de 12 mm B 400 S, de 160 mm de vuelo sobre el paramento vertical.|
+~T|MA.VA478|Cinta de señalización para canalización de servicios.|
+~T|MA.VA514|Conductor para línea general de alimentación de 1 x 16 mm2 de sección.|
+~T|MA.VA516|Conductor para línea general de alimentación de 1 x 35 mm2 de sección.|
+~T|MA.VA528|Conductor de cobre con aislamiento RV-K de 3 x 2,5 mm2 de sección.|
+~T|MA.VA532|Conductor de cobre con aislamiento RV-K de 4 x 10 mm2 de sección.|
+~T|MA.VA533|Conductor de cobre con aislamiento RV-K de 4 x 16 mm2 de sección.|
+~T|MA.VA539|Columna troncocónica de tipo 1, de poliéster reforzado con fibra de vidrio de 8 m de altura, incluso elementos de anclaje y sujeción.|
+~T|MA.VA548|Columna tipo 9, de fundición con imprimación antioxidante y acabado en negro, de 4,15 m de altura, incluso elementos de anclaje y sujeción.|
+~T|MA.VA564|Luminaria tipo 4,  en fundición de aluminio de 843 x 268 x 392 mm para lámparas de VSAP de 100 W.|
+~T|MA.VA578|Columna cilíndrica tipo 5, de acero galvanizado de diámetro 140 mm y 7 m de altura, incluso elementos de anclaje y sujeción.|
+~T|MA.VA589|Módulo reductor de flujo luminoso.|
+~T|MA.VA604|Emulsión bituminosa ECI.|
+~T|MA.VA672|Betún de cualquier penetración.|
+~T|MA.VA765|Baldosa de terrazo bicapa de 5 cm de espesor.|
+~T|MO.001|Capataz.|
+~T|MO.002|Oficial 1ª.|
+~T|MO.003|Oficial 2ª.|
+~T|MO.004|Peón especialista.|
+~T|MO.005|Peón ordinario.|
+~T|MO.006|Peón señalista.|
+~T|MQ.110|Retroexcavadora sobre orugas de peso 15/20 Tn|
+~T|MQ.111|Retroexcavadora sobre orugas de peso 20/25 Tn|
+~T|MQ.112|Retroexcavadora sobre orugas de peso 25/30 Tn|
+~T|MQ.113|Retroexcavadora sobre orugas de peso 25/30 Tn con martillo picador.|
+~T|MQ.114|Retroexcavadora sobre orugas de peso 35/45 Tn|
+~T|MQ.115|Retroexcavadora sobre orugas de peso 35/45 Tn con martillo picador|
+~T|MQ.120|Retroexcavadora sobre neumáticos de peso 12/17 Tn|
+~T|MQ.130|Bulldozer con escarificador de peso 8/12 Tn|
+~T|MQ.131|Bulldozer con escarificador de peso 13/18 Tn|
+~T|MQ.132|Bulldozer con escarificador de peso 30/40 Tn|
+~T|MQ.144|Pala mixta de peso 9 Tn|
+~T|MQ.145|Dúmper articulado de 25 Tn.|
+~T|MQ.149|Dumper de obra de 1 m3.|
+~T|MQ.152|Camión de tres ejes.|
+~T|MQ.156|Camión bañera de 15 m3.|
+~T|MQ.170|Cisterna de agua de 6 m3.|
+~T|MQ.172|Camión cisterna de 9 m3.|
+~T|MQ.188|Camión bituminador equipado con lanza.|
+~T|MQ.285|Extendedora automotriz para zahorra.|
+~T|MQ.290|Extendedora automotriz para aglomerado.|
+~T|MQ.302|Rodillo vibratorio de 0,80 m de anchura.|
+~T|MQ.308|Rodillo vibratorio autopropulsado de 12 Tn.|
+~T|MQ.315|Rodillo vibratorio mixto de 12 Tn.|
+~T|MQ.342|Planta de aglomerado bituminoso en caliente, de 200 Tn/h.|
+~T|MQ.352|Compactador vibratorio de bandeja.|
+~T|MQ.356|Compactador de neumáticos.|
+~T|MQ.400|Plataforma autopropulsada para 230 kg y altura de elevación de 22 m.|
+~T|MQ.404|Grúa autopropulsada 15 Tn.|
+~T|MQ.405|Grúa telescópica sobre neumáticos de 20 Tn con cesta homologada.|
+~T|MQ.460|Sierra mecánica.|
+~T|MQ.470|Máquina fresadora de pavimento.|
+~T|MQ.481|Barredora autopropulsada.|
+~T|MQ.508|Compresor portátil diesel 10 m3/min.|
+~T|MQ.510|Compresor de 40 CV con 2 martillos neumáticos.|
+~T|MQ.512|Martillo manual perforador neumático.|
+~T|MQ.545|Bomba de achique de 5 CV.|
+~T|MQ.550|Grupo electrógeno 25 KVA.|
+~T|MQ.570|Vibrador de hormigón.|
+~T|MQ.602|Planta para fabricación de zahorra artificial.|
+~T|MQ.701|Máquina pintabandas automotriz.|
+~T|MQ.703|Marcador automotriz universal.|
+~T|MQ.705|Máquina hincadora de postes.|
+~T|VAR.01|Canon de vertido.|
+~T|VAR.02|Canon de préstamo de material apto para terraplén/pedraplén.|
+~T|VAR.03|Plus transporte de hormigón a una distancia comprendida entre 30 km y 60 km, ida y vuelta.|
+~T|VAR.06|Plus de transporte de productos de cantera a una distancia comprendida entre 30 km y 60 km, ida y vuelta.|
+~E|000|||C\\\\\\\\\\|\\\|
+~E|001|||C\\\\\\\\\\|\\\|
+~E|002|||C\\\\\\\\\\|\\\|
+~E|003|||C\\\\\\\\\\|\\\|
+~E|004|||C\\\\\\\\\\|\\\|
+~E|005|||C\\\\\\\\\\|\\\|
+~M|01#\C300/07|1\1\|2098|\ESTIMACIÓN SEGÚN PLANOS\\\\\\\\\\\\Áreas ampliaciones de plataforma\1\626\\\\\1\102\\\\Zona actuación 2\\\\\\Áreas ampliaciones de plataforma\1\84\\\\\1\646\\\\Mejora zonas verdes y vial peatonal\1\440\\\\Desbroce zonas varias acceso obras\1\200\\\|
+~M|01#\C301/04.01|1\2\|180.64|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA 1 ACTUACIÓN\\\\\\Retirada mampostería  exp.01\1\28\0.7\1\\\1\60\0.7\1\\Retirada mampostería  exp.02\1\44\0.7\0.8\\Elementos varios previo excavaciones\14\\\\\ZONA 2  ACTUACIÓN\\\\\\Retirada mampostería vial entrada exp.05\1\48\0.8\1\\Retirada mampostería vial entrada exp.07\1\30\0.8\1\\Elementos varios previo excavaciones\18\\\\\\\\\\|
+~M|01#\C301/04.02|1\3\|83.28|\ZONA  ACTUACIÓN 1\\\\\\Acera salida izquierda\1\20\2\0.3\\Acera entronque nuevo\1\18\2\0.3\\Acera nuevos rebajes\2\2\2\0.3\\Elementos varios\18\\\\\ZONA  ACTUACIÓN 2\\\\\\Acera\1\59\2\0.3\\Muro exp.05\0.1\48\0.6\1\\Muro exp.07\0.1\30\0.6\1\|
+~M|01#\C305/04|1\4\|66.68|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA  ACTUACIÓN 1\\\\\\Reperfilados y mejora rasante\\\\\\Zona ampliación plataforma salida\0.2\831\\0.05\\Zona ampliación plataforma entrada\1\176\\0.05\\Zona pavimento impreso\0.5\996\\0.05\\\0.5\152\\0.05\\Zona cruce y aglomerado previo  pavimento impreso\0.75\243\\0.05\\ZONA  ACTUACIÓN 2\\\\\\Reperfilados y mejora rasante vial\0.35\224\3\0.05\\\\\\\|
+~M|01#\C306/07.01|1\5\|62|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA  ACTUACIÓN 1\\\\\\Expropiación 1\1\12\\\\Expropiación 1\1\24\\\\ZONA  ACTUACIÓN 2\\\\\\Muro exp.05\1\14\\\\Muro exp.07\1\12\\\|
+~M|01#\C3606-15.04|1\6\|2|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA  ACTUACIÓN 2\\\\\\Exp.05\2\\\\|
+~M|01#\C312/08.01|1\7\|6|\ZONA  ACTUACIÓN 1\4\\\\\ZONA  ACTUACIÓN 2\2\\\\|
+~M|01#\C312/08.03|1\8\|2|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA  ACTUACIÓN 1\2\\\\|
+~M|01#\C313/05|1\9\|25|\ZONA 2\\\\\\Vial acceso rotonda\1\25\\\|
+~M|02#\C320/08.01|2\1\|2307.2|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA 1 ACTUACIÓN\\\\\\Exp.01\1\429.78\\1.45\\Exp.02\1\123.35\\1.35\\Exp.03\1\174.96\\1.25\\Exp.04\1\101\\1\\Elementos varios previo excavaciones\1\20\\\\ZONA 2  ACTUACIÓN\\\\\\Vial Eduardo Fernandez a rotonda\1\1093\\\\Vial peatonal\1\108\\0.6\\Elementos varios previo excavaciones\1\20\\\\\\\\\|
+~M|02#\C320/08.03|2\2\|47.5|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA 1 ACTUACIÓN\\\\\\Exp.01\0.02\429.78\\1.65\\Exp.02\0.02\123.35\\1.35\\Exp.03\0.02\174.96\\1.25\\Exp.04\0.02\101\\1\\ZONA 2  ACTUACIÓN\\\\\\Vial Eduardo Fernandez a rotonda\0.02\1093\\\\Vial peatonal\0.02\108\\0.8\|
+~M|02#\C321/11.02|2\3\|20|\Previsión\20\\\\|
+~M|03#\C331/08.01|3\1\|344.72|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA 1 ACTUACIÓN\\\\\\Exp.01\1\434\\0.4\\(descuento acera)\-1\36\\0.4\\Exp.02\1\125\\0.4\\Exp.03\1\176\\0.4\\(descuento acera)\-1\67\\0.4\\Exp.04\1\101\\0.4\\(descuento acera)\-1\46\\0.4\\ZONA 2  ACTUACIÓN\\\\\\Exp.05\1\116\\0.4\\Exp.06\0.1\168\\0.4\\Exp.07\1\42\\0.4\|
+~M|03#\C331/08.02|3\2\|344.72|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA 1 ACTUACIÓN\\\\\\Exp.01\1\434\\0.4\\(descuento acera)\-1\36\\0.4\\Exp.02\1\125\\0.4\\Exp.03\1\176\\0.4\\(descuento acera)\-1\67\\0.4\\Exp.04\1\101\\0.4\\(descuento acera)\-1\46\\0.4\\ZONA 2  ACTUACIÓN\\\\\\Exp.05\1\116\\0.4\\Exp.06\0.1\168\\0.4\\Exp.07\1\42\\0.4\|
+~M|03#\C333/04|3\3\|50.65|\ESTIMACIÓN SEGÚN PLANOS\\\\\\ZONA 1 ACTUACIÓN\\\\\\Exp.01\1\434\\0.05\\(descuento acera)\-1\36\\0.05\\Exp.02\1\125\\0.05\\Exp.03\1\176\\0.05\\(descuento acera)\-1\67\\0.05\\Exp.04\1\101\\0.05\\(descuento acera)\-1\46\\0.05\\ZONA 2  ACTUACIÓN\\\\\\Exp.05\1\116\\0.05\\Exp.06\1\168\\0.05\\Exp.07\1\42\\0.05\|
+~M|03#\C660/08.01|3\4\|267.68|\Aporte material cimentación\\\\\\ZONA ACTUACIÓN 2\\\\\\Aporte material cimentación\\\\\\pk 0+080 a 0+100\2.39\20\\\\pk 0+100 a 0+192\2.39\92\\\|
+~M|03#\C660/08.02|3\5\|267.68|\ZONA ACTUACIÓN 2\\\\\\Formación cimentación\\\\\\pk 0+080 a 0+100\2.39\20\\\\pk 0+100 a 0+192\2.39\92\\\|
+~M|03#\C661/08.01|3\6\|316.2|\ZONA ACTUACIÓN 2\\\\\\Aporte material alzado escollera\\\\\\pk 0+080 a 0+100\1.55\20\\\\pk 0+100 a 0+192\3.1\92\\\|
+~M|03#\C661/08.02|3\7\|316.2|\ZONA ACTUACIÓN 2\\\\\\Formación alzado escollera\\\\\\pk 0+080 a 0+100\1.55\20\\\\pk 0+100 a 0+192\3.1\92\\\|
+~M|02.01#\C813/11.01|4\1\1\|681|\ZONA 1 ACTUACIÓN\\\\\\Zona entrada\1\28\\\\\1\25\\\\\1\30\\\\\1\7\\\\\1\27\\\\\1\28\\\\Zona pavimento estampado\1\8\\\\\1\25\\\\\1\26\\\\\1\26\\\\\1\25\\\\\1\36\\\\\1\36\\\\\1\35\\\\\1\6\\\\Zona salida\1\10\\\\\1\35\\\\\1\34\\\\ZONA 2  ACTUACIÓN\\\\\\Vial hasta rotonda\1\184\\\\Vial peatonal\1\50\\\|
+~M|02.01#\C815/11.07|4\1\2\|1|\ZONA 1 ACTUACIÓN\1\\\\|
+~M|02.01#\C817/07.02|4\1\3\|30|\ZONA 1 ACTUACIÓN\\\\\\Zona entrada\7\\\\\Zona pavimento estampado\8\\\\\Zona salida\3\\\\\ZONA 2  ACTUACIÓN\\\\\\Vial hasta rotonda\9\\\\\Vial peatonal\3\\\\|
+~M|02.01#\C820.01.05|4\1\4\|1|\ZONA 1\1\\\\|
+~M|02.02#\C813.11.04|4\2\1\|0.1|\Prevision\0.1\\\\|
+~M|02.02#\C817.07.91|4\2\2\|0.1|\Previsión\0.1\\\\|
+~M|02.02#\C817.07.93|4\2\3\|0.1|\Previsión\0.1\\\\|
+~M|02.02#\C817.08.04|4\2\4\|0.1|\Previsión\0.1\\\\|
+~M|02.02#\C813.12.01|4\2\5\|0.1|\Previsión\0.1\\\\|
+~M|02.02#\C818/06.01|4\2\6\|1|\ZONA 1\\\\\\Desvio poste entrada\1\\\\|
+~M|02.03#\C813/11.07|4\3\1\|6|\ZONA 1\6\\\\|
+~M|02.03#\C813/11.11|4\3\2\|351|\ZONA 1\\\\\\Entrada\1\113\\\\Acabado estampado\1\238\\\|
+~M|02.03#\C817/07.11|4\3\3\|14|\ZONA 1\\\\\\Entrada\5\\\\\Acabado estampado\9\\\\|
+~M|02.03#\C816.11.05|4\3\4\|6|\Según planos\6\\\\|
+~M|05#\C410/11/PCH04|5\1\|12|\ZONA 1 ACTUACIÓN\\\\\\Entrada ampliación\2\\\\\Salida ampliación\5\\\\\ZONA 2 ACTUACIÓN\\\\\\Vial rotonda\5\\\\|
+~M|05#\C411/11.10|5\2\|14|\ZONA 1 ACTUACIÓN\\\\\\Entrada ampliación\2\\\\\Salida ampliación\6\\\\\ZONA 2 ACTUACIÓN\\\\\\Vial rotonda\6\\\\|
+~M|05#\C415/07/PLR02|5\3\|77|\ZONA 1 ACTUACIÓN\\\\\\Entrada ampliación\1\10\\\\Salida ampliación\1\45\\\\ZONA 2 ACTUACIÓN\\\\\\Vial rotonda\1\22\\\|
+~M|05#\C415/07/PER03|5\4\|397|\ZONA 1 ACTUACIÓN\\\\\\Entrada ampliación\1\32\\\\Salida ampliación\1\155\\\\ZONA 2 ACTUACIÓN\\\\\\Vial rotonda\1\210\\\|
+~M|05#\C420.06.30|5\5\|112|\ZONA  ACTUACIÓN 2\\\\\\Drenaje subterraneo trasdos muro escollera\\\\\\pk 0+080 a 0+192\1\112\\\|
+~M|05#\C421.04.01|5\6\|215.52|\ZONA ACTUACIÓN 2\\\\\\Relleno trasdos muro escollera\\\\\\pk 0+075 a 0+100\1.07\20\\\\pk 0+100 a 0+192\2.11\92\\\|
+~M|05#\C422.04.01|5\7\|475.6|\ZONA ACTUACIÓN 2\\\\\\Separar y filtro material drenante\\\\\\pk 0+075 a 0+100\3.2\25\\\\pk 0+100 a 0+192\4.3\92\\\|
+~M|06#\C510/09.04|6\1\|336.3|\ZONA 1 ACTUACIÓN\\\\\\Exp.01\1\434\\0.3\\(descuento acera)\-1\36\\0.3\\Exp.02\1\125\\0.3\\Exp.03\1\176\\0.3\\(descuento acera)\-1\67\\0.3\\Exp.04\1\101\\0.3\\(descuento acera)\-1\46\\0.3\\ZONA 2  ACTUACIÓN\\\\\\Exp.05\1\116\\0.3\\Exp.06\1\168\\0.3\\Exp.07\1\42\\0.3\\Vial peatonal\1\108\\0.3\|
+~M|06#\C542.08.11|6\2\|1101.2|\ZONA 1 ACTUACIÓN\\\\\\Exp.01\1\434\\\\(descuento acera)\-1\36\\\\Exp.02\1\125\\\\Exp.03\1\176\\\\(descuento acera)\-1\67\\\\Exp.04\1\101\\\\(descuento acera)\-1\46\\\\Pasos elevados\2.1\42\\\\ZONA 2  ACTUACIÓN\\\\\\Exp.05\1\116\\\\Exp.06\1\168\\\\Exp.07\1\42\\\|
+~M|06#\C542/08.12|6\3\|2584|\ZONA 1\\\\\\Entrada\1\388\\\\Previo estampado\1\204\\\\Salida\1\1318\\\\Descuento zonas aglomeradas\-1\324\\\\Descuento áreas Eduardo Fernadez\-1\170\\\\Pasos elevados\2\42\\\\ZONA 2\\\\\\Vial  rotonda\1\983\\\\Vial peatonal\1\101\\\|
+~M|06#\C542.08.13|6\4\|1030|\ZONA 1 ACTUACIÓN\\\\\\Capa rodadura impresa\1\293\\\\\1\587\\\\\1\150\\\|
+~M|06#\C574/11|6\5\|1031|\ZONA 1 ACTUACIÓN\\\\\\Capa rodadura impresa\1\293\\\\\1\587\\\\\1\151\\\|
+~M|06#\C570/05/DC950|6\6\|311|\ZONA 1\\\\\\Exp.04\1\25\\\\Exp.03\1\40\\\\Salida izquierda\1\38\\\\Salida derecha hasta entrada\1\68\\\\Rebajes\1\4\\\\ZONA 2\\\\\\Nueva acera hasta rotonda\1\136\\\|
+~M|06#\C571/10.07|6\7\|512|\ZONA 1\\\\\\Exp.04\1\46\\\\Exp.03\1\72\\\\Salida izquierda\1\72\\\\Salida derecha hasta entrada\1\103\\\\Rebajes\3\4\\\\Descuento acera tráfico ligero\-1\42\\\\ZONA 2\\\\\\Nueva acera hasta rotonda\1\249\\\|
+~M|06#\C571.10.08|6\8\|42|\ZONA 1\\\\\\En zonas entrada vehículos\1\42\\\|
+~M|06#\C610.08.03|6\9\|175.5|\ZONA ACTUACIÓN 2\\\\\\Formació coronación escollera\\\\\\pk 0+075 a 0+100\1\25\1.5\\\pk 0+100 a 0+192\1\92\1.5\\|
+~M|07#\C700-11.01|7\1\|1220.5|\ZONA 1\\\\\\Entrada\1\166\\\\Zona intermedia sin aglomerar\1\240\\\\Salida\1\203\\\\Linea discontinua margén izquierdo\0.5\151\\\\Lineas amarillas\2\45\\\\ZONA 2\\\\\\Bordes\2\223\\\|
+~M|07#\C700-11.20|7\2\|7|\Flecha frente\7\\\\|
+~M|07#\C700-11.22|7\3\|1|\ZONA 1\\\\\\Flecha izquierda\1\\\\|
+~M|07#\C700-11.23|7\4\|2|\ZONA 1\\\\\\Flecha izquierda-derecha\2\\\\|
+~M|07#\C700-11.24|7\5\|7|\ZONA 1\\\\\\Velocidad max 20\5\\\\\ZONA 2\\\\\\Velocidad max 20\2\\\\|
+~M|07#\C700-11.25|7\6\|1|\ZONA 1\\\\\\STOP\1\\\\|
+~M|07#\C700-11.26|7\7\|3|\ZONA 1\2\\\\\ZONA 2\1\\\\|
+~M|07#\C700-11.27|7\8\|9|\ZONA 1\\\\\\Peatón\5\\\\\ZONA 2\\\\\\Peatón\4\\\\|
+~M|07#\C700-11.28|7\9\|120.1|\ZONA 1\\\\\\Cebreados\1\15\\\\Lomo asno\1\2.1\\\\Pasos peatones\1\19\\\\Pasos elevados\2\42\\\|
+~M|07#\C701/05/AG.31|7\10\|1|\Stop\1\\\\|
+~M|07#\C701/05/AG.13|7\11\|1|\Triangulares\1\\\\|
+~M|07#\C701/05/AG.23|7\12\|2|\S-13 paso peatonal nuevo\2\\\\|
+~M|07#\C704/11.02|7\13\|94|\ZONA 2\\\\\\Barrera en coronación muro escollera\1\94\\\|
+~M|07#\C704/11.54|7\14\|1|\ZONA 2\\\\\\Barrera en coronación muro escollera\1\\\\|
+~M|07#\C709/11.01|7\15\|20|\ZONA 1\\\\\\Entrada\7\\\\\ZONA 2\\\\\\Vial acceso rotonda\13\\\\|
+~M|08#\C810/11.03|8\1\|18|\ZONA 1 ACTUACIÓN\\\\\\Zona entrada\5\\\\\Zona pavimento estampado\6\\\\\Zona salida\2\\\\\ZONA 2  ACTUACIÓN\\\\\\Vial hasta rotonda\5\\\\|
+~M|08#\C810/11.22|8\2\|6|\ZONA 2  ACTUACIÓN\\\\\\Vial hasta rotonda\3\\\\\Vial peatonal\3\\\\|
+~M|08#\C812/11.21|8\3\|6|\ZONA 1 ACTUACIÓN\\\\\\Zona entrada\5\\\\\Zona pavimento estampado\6\\\\\Zona salida\2\\\\\ZONA 2  ACTUACIÓN\\\\\\Vial hasta rotonda\5\\\\\DESCONTADAS INCLUIDAS PROYECTO MUNICIPAL RENOVACIÓN LUMINARIAS\-12\\\\|
+~M|08#\C812.11.22|8\4\|6|\ZONA 2  ACTUACIÓN\\\\\\Vial hasta rotonda\3\\\\\Vial peatonal\3\\\\|
+~M|08#\C814/11.55|8\5\|801|\ZONA 1 ACTUACIÓN\\\\\\Zona entrada\1\28\\\\\1\25\\\\\1\30\\\\\1\7\\\\\1\27\\\\\1\28\\\\Zona pavimento estampado\1\8\\\\\1\25\\\\\1\26\\\\\1\26\\\\\1\25\\\\\1\36\\\\\1\36\\\\\1\35\\\\\1\6\\\\Zona salida\1\10\\\\\1\35\\\\\1\34\\\\ZONA 2  ACTUACIÓN\\\\\\Vial hasta rotonda\1\184\\\\Vial peatonal\1\50\\\\Conexiones\1\120\\\|
+~M|09#\C820/04.02|9\1\|83.8|\Zona actuación 1\1\8\\0.2\\Zona actuación 2\1\174\\0.15\\\1\294\\0.15\\\1\80\\0.15\|
+~M|09#\C822/04.21|9\2\|556|\Zona actuación 1\1\8\\\\Zona actuación 2\1\174\\\\\1\294\\\\\1\80\\\|
+~M|10#\C610/0501.A25|10\1\|23.04|\ZONA 1\1\65\0.6\0.2\\\1\52\0.6\0.2\\ZONA 2\1\50\0.6\0.2\\\1\25\0.6\0.2\|
+~M|10#\C654/05.01|10\2\|104.4|\ZONA 1\1\65\0.6\0.8\\\1\52\0.6\1\\ZONA 2\1\50\0.6\1\\\1\25\0.6\0.8\|
+~M|10#\C806/04.05|10\3\|50|\ZONA 1\\\\\\Exp.04\1\25\2\\|
+~M|11#\C908.01|11\1\|1|\Previsión según volumen de obra\1\\\\|
+~M|12#\C909.01|12\1\|1|\Previsión Seguridad y Salud\1\\\\|

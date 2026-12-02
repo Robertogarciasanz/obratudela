@@ -1,0 +1,1319 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\2\4\4\2\2\2\2\EUR\|0\13\6\\21|4\2\\4\4\\2\2\2\-9\2\4\4\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|PPT_CAMINOS_RURALES_CULLERA##|||2302063.04|160325|0|
+~D|PPT_CAMINOS_RURALES_CULLERA##
+|01#\\1
+\02#\\1
+\03#\\1
+\04#\\1
+\|
+~C|01#||CAMINOS SUR|1413709.75|100626|0|
+~T|01#|CAMINOS NORTE|
+~D|01#
+|1#\\1
+\2#\\1
+\3#\\1
+\5#\\1
+\6#\\1
+\8#\\1
+\10#\\1
+\11A#\\1
+\11B#\\1
+\13#\\1
+\14#\\1
+\15#\\1
+\16#\\1
+\17#\\1
+\18#\\1
+\21#\\1
+\|
+~C|1#||CAMI MOLI CREMAT|151794.19|310325|0|
+~D|1#
+|1.1#\\1
+\1.2#\\1
+\1.3#\\1
+\1.4#\\1
+\|
+~C|1.1#||MARGENES Y CUNETAS|2312.8|020626|0|
+~D|1.1#
+|AMMD.1a\\1180
+\AMMR.3bax\\1180
+\AMDZ10ax\\1180
+\|
+~C|AMMD.1a|m²|Despeje y desbroce terreno|1.11|081026|0|
+~T|AMMD.1a|Despeje, desbroce y refino de terrenos hasta 25cm de profundidad, con vegetación de hasta 2m de altura, incluida la retirada de material, sin incluir la carga y transporte.|
+~D|AMMD.1a
+|MOOA12a\\0.0159
+\MMMR.2c\\0.004
+\%\\0.02
+\|
+~C|MOOA12a|h|Peón ordinario construcción|21.55||1|
+~T|MOOA12a|Peón ordinario construcción.|
+~C|MMMR.2c|h|Pala cargador de orugas 1.50 m3|188.31|081026|2|
+~C|%|%|Costes directos complementarios|0||%|
+~C|AMMR.3bax|m²|Compactación de márgenes 95% PM|0.71|081026|0|
+~T|AMMR.3bax|Compactación de terreno natural por medios mecánicos, hasta conseguir una densidad del 95% del Proctor modificado.|
+~D|AMMR.3bax
+|MOOA12a\\0.0049
+\MMMC12c\\0.004
+\%\\0.02
+\|
+~C|MMMC12c|h|Rodillo compactador autpro 15,5 T|146.43|081026|2|
+~T|MMMC12c|Rodillo compactador autopropulsado de 15,5 toneladas.|
+~C|AMDZ10ax|m²|Perfilado de márgenes en caminos.|0.14||0|
+~T|AMDZ10ax|Perfilado y refino de márgenes en caminos
+ realizado con medios mecánicos.|
+~D|AMDZ10ax
+|MMME.4b\\0.001
+\%\\0.02
+\|
+~C|MMME.4b|h|Retroexcavadora de neumatica 0.40 m3|141.98|081026|2|
+~C|1.2#||EXPLANACIONES|7943.76|020626|0|
+~D|1.2#
+|UPCG.1a\\236
+\|
+~C|UPCG.1a|m3|Extendido y compactado zahorra 20 mm,98% PM|33.66|081026|0|
+~T|UPCG.1a|Extendido y compactado de un volúmen <2300m3 de zahorra artificial hasta alcanzar un espesor de 20 cm y una densidad seca no inferior al 98% de la máxima obtenida en el ensayo Proctor Modificado. Realizado con motoniveladora y rodillo compactador autopropulsado, incluso humectación y/o desecación.|
+~D|UPCG.1a
+|MOOA12a\\0.0059
+\PBRT.1aa\\1.8
+\MMMT.5a\\0.03
+\MMMC.8e\\0.06
+\MMMC12c\\0.025
+\%\\0.02
+\|
+~C|PBRT.1aa|t|Zahorra artificial|8.15|081026|3|
+~T|PBRT.1aa|Zahorra artificial lavada.|
+~C|MMMT.5a|h|Camión cisterna 8 m3|134.02|081026|2|
+~T|MMMT.5a|Camión cisterna de capacidad 8m3.|
+~C|MMMC.8e|h|Motoniveladora 180 CV|175.29|081026|2|
+~C|1.3#||FIRMES ASFÁLTICOS|139006.73|020626|0|
+~D|1.3#
+|DDDV.4a\\1768.75
+\UPCR.1cb\\8255
+\UPCM.1bcaccaaa\\969.9625
+\|
+~C|DDDV.4a|m²|Fresado pavimento bituminoso|1.23|081026|0|
+~T|DDDV.4a|Fresado por cada centímetro de espesor de pavimento bituminoso incluida la retirada de escombros a contenedor o acopio intermedio y sin incluir la carga y el transporte a gestor de residuos autorizado.|
+~D|DDDV.4a
+|MOOA.8a\\0.002
+\MOOA12a\\0.002
+\MMMV.7ad\\0.002
+\MMMR.1c\\0.001
+\%\\0.02
+\|
+~C|MOOA.8a|h|Oficial 1ª construcción|25.9||1|
+~T|MOOA.8a|Oficial 1ª construcción.|
+~C|MMMV.7ad|h|Fresadora Asfalto 150|495.09|081026|2|
+~T|MMMV.7ad|Fresadora de Asfalto con ancho de fresado de 150.|
+~C|MMMR.1c|h|Pala cargadora neumatica 2.5 m3|125.2|081026|2|
+~C|UPCR.1cb|m2|Riego adh C65B2 TER|0.8|081026|0|
+~T|UPCR.1cb|Riego de adherencia realizado con emulsión asfáltica tipo C65B2 TER con una dotación de 0.50kg/m2, incluso barrido y preparación de la superficie.|
+~D|UPCR.1cb
+|MOOA.8a\\0.001
+\MOOA12a\\0.001
+\PUVB.3b\\0.5
+\PUVB.6a\\1
+\MMMV.1e\\0.001
+\MMMT.5a\\0.001
+\%\\0.02
+\|
+~C|PUVB.3b|kg|Emulsión catiónica C65B2|1.01||0|
+~T|PUVB.3b|Emulsión catiónica C65B2, con un 65% de betún puro, menos o igual de 2% de fluidificante y un índice de rotura <50-100|
+~D|PUVB.3b
+|PUVB.2b\\0.001
+\|
+~C|PUVB.2b|t|Emulsión catiónica C65B2|1013.42|081026|3|
+~T|PUVB.2b|Emulsión catiónica C65B2, con un 65% de betún puro, menos o igual de 2% de fluidificante y un índice de rotura <50-100.|
+~C|PUVB.6a|kg|Incremento emulsión termo-adherente|0.02|081026|3|
+~T|PUVB.6a|Incremento emulsión termo-adherente.|
+~C|MMMV.1e|h|Barrdr rotación con aire|74.12|081026|2|
+~C|UPCM.1bcaccaaa|t|Ext mez bit AC 16 SURF B50/70 D porf c/betún|134.26|081026|0|
+~T|UPCM.1bcaccaaa|Suministro, extendido y compactación de mezcla bituminosa en caliente tipo AC 16 SURF B50/70 D con árido porfídico y una dotación de 0.045 t de betún por tonelada de mezcla, sin incluir el transporte de la mezcla, para un tonelaje de aplicación >1000 t/día.|
+~D|UPCM.1bcaccaaa
+|MOOA.8a\\0.0595
+\MOOA12a\\0.0397
+\MMMV.5a\\0.01
+\PUVC.4bcaccaa\\1.05
+\MMMC12a\\0.01
+\MMMC.3a\\0.01
+\%\\0.02
+\|
+~C|MMMV.5a|h|Extendedora de aglomerado|243.82|081026|2|
+~T|MMMV.5a|Extendedora de aglomerado.|
+~C|PUVC.4bcaccaa|t|AC 16 SURF B50/70 D porf c/betún|118.73|081026|0|
+~T|PUVC.4bcaccaa|Fabricación de mezcla bituminosa en caliente tipo AC 16 SURF B50/70 D, con árido porfídico y una dotación de 0.045 t de betún por tonelada de mezcla, sin incluir el transporte de la mezcla.|
+~D|PUVC.4bcaccaa
+|MOOA.8a\\0.0149
+\PUVB.1c\\0.05
+\PBRG24a\\0.539
+\PBRA15a\\0.441
+\PBRW.1c\\0.065
+\MMMR.1b\\0.015
+\MMMV11a\\0.015
+\%\\0.02
+\|
+~C|PUVB.1c|t|Betún asfáltico 50/70|1225.94|081026|3|
+~C|PBRG24a|t|Grava porfídica|36.1|081026|3|
+~T|PBRG24a|Grava porfídica sin incluir transporte.|
+~C|PBRA15a|t|Arena|11.1|081026|3|
+~T|PBRA15a|Arena sin incluir el transporte.|
+~C|PBRW.1c|t|Filler aportación, 20km|103.65|081026|3|
+~C|MMMR.1b|h|Pala cargadora neumatica 1.5 m3|111.18|081026|2|
+~C|MMMV11a|h|Planta asf móvil 60-80tm/h|1462.91|081026|2|
+~T|MMMV11a|Planta asfáltica móvil de 215 CV y 60-80 Tm/h.|
+~C|MMMC12a|h|Rodillo compactador autpro 5 T|101.67|081026|2|
+~T|MMMC12a|Rodillo compactador autopropulsado de 5 toneladas.|
+~C|MMMC.3a|h|Compactador neumático 120CV 25T|109.71|081026|2|
+~T|MMMC.3a|Compactador neumático de 120 C.V. y 25 Tm.|
+~C|1.4#||CAÑOS Y EMBOCADURAS|2530.9|170626|0|
+~T|1.4#|CAÑOS Y EMBOCADURAS|
+~D|1.4#
+|AMME.2bbb\\7
+\DDDI.6a\\7
+\DDDE.1ba\\3.75
+\EISC16eax\\7
+\127004\\2
+\AMMR.6dbbx\\2.8
+\|
+~C|AMME.2bbb|m³|Excv de znj mmec|39.58|081026|0|
+~T|AMME.2bbb|Excavación de zanja en terreno de tránsito realizada mediante medios mecánicos, incluida la carga de material y su acopio intermedio o su transporte a un distancia menor de 10 km.|
+~D|AMME.2bbb
+|MOOA.8a\\0.01
+\MOOA12a\\0.0198
+\MMME.4\\0.18
+\%\\0.02
+\|
+~C|MMME.4|h|Retroexcavadora de neumatica 1.50 m3|211.72|081026|2|
+~T|MMME.4|Retroexcavadora de neumaticos de potencia con una capacidad de la cuchara 1.50 m3.|
+~C|DDDI.6a|m|Levantado colectores horizontales|6.68|081026|0|
+~T|DDDI.6a|Levantado de colectores horizontales, incluida la retirada de escombros a contenedor o acopio intermedio y sin incluir la carga y el transporte.|
+~D|DDDI.6a
+|MOOA12a\\0.3013
+\%\\0.03
+\|
+~C|DDDE.1ba|m³|Demolición elemento HA manual c/martillo|240.89|081026|0|
+~T|DDDE.1ba|Demolición de elemento de hormigón armado mediante martillo neumático y equipo de oxicorte, incluida la retirada de escombros a contenedor o acopio intermedio y sin incluir la carga y el transporte a gestor de residuos autorizado.|
+~D|DDDE.1ba
+|MOOA.8a\\0.0496
+\MOOA12a\\6.5357
+\MMMI.3ba\\5.5
+\MMMD.5aa\\5.5
+\MMMD.2a\\0.2
+\%\\0.02
+\|
+~C|MMMI.3ba|h|Compr diésel 4m3|13.37|081026|2|
+~C|MMMD.5aa|h|Martll picador 80mm|3.29|081026|2|
+~C|MMMD.2a|h|Equipo de oxicorte|12.05|081026|2|
+~T|MMMD.2a|Equipo de oxicorte, con acetileno como combustible y oxígeno como comburente.|
+~C|EISC16eax|m|Caño enterrado PEAD DN400 mm|78.51|081026|0|
+~T|EISC16eax|Colector enterrado, realizado con tubo para saneamiento de polietileno de alta densidad (PEAD) corrugado de diámetro exterior 400 mm, colocado en zanja de ancho 500+400mm sobre lecho de arena / grava de espesor 100+400/100 mm, sin incluir excavación, relleno de la zanja ni compactación final.|
+~D|EISC16eax
+|MOOA.8a\\0.498
+\MOOA12a\\0.4984
+\PISC.6ea\\1.05
+\PBRA.1add\\0.076
+\%\\0.02
+\|
+~C|PISC.6ea|m|Tubo san HDPE DN400mm corrugado|49.46|081026|3|
+~T|PISC.6ea|Tubo para saneamiento de polietileno de alta densidad (PE-AD), para canallización enterrada, de diámetro exterior 400mm e interior 340mm, de doble pared, exterior corrugada negra con resistencia al aplastamiento SN>=8 e interior lisa de color blanco, resistente a la abrasión, según Proyecto Norma europeo pr-EN-13476-1, suministrado en tramos de 6m, con unión mediante junta elástica incluida y montada en cada tubo .|
+~C|PBRA.1add|t|Arena 0/6 triturada lvd 30km|18.41|081026|3|
+~T|PBRA.1add|Arena triturada de naturaleza silícea, lavada, de granulometria 0/6, a pie de obra, considerando transporte con camión de 25 t, a una distancia media de 30km.|
+~C|127004|Ud|Embocadura caño sencillo Ø0,4 m, terreno compacto.|169.87|090626|0|
+~T|127004|Embocadura caño sencillo Ø0,4 m, terreno compacto.|
+~D|127004
+|ECHH.3aabbaaa\\0.453
+\AMME.2bbb\\0.372
+\AMME.2bab\\0.187
+\ECHC.1a\\3.322
+\AMMR.7abx\\0.643
+\|
+~C|ECHH.3aabbaaa|m³|Suministro y vertido HM-20/B/20/X0|146.77|081026|0|
+~T|ECHH.3aabbaaa|Suministro y vertido de hormigón HM-20/B/20/X0 preparado en central para hormigonado, incluido el vertido directo desde camión, vibrado y curado del hormigón según Código Estructural y DB SE-C del CTE.|
+~D|ECHH.3aabbaaa
+|MOOA.8a\\0.0991
+\MOOA11a\\0.3967
+\MMMH15a\\0.07
+\PBPC26abbaaa\\1.05
+\PBAA.1a\\0.2
+\%\\0.02
+\|
+~C|MOOA11a|h|Peón especializado construcción|22.09||1|
+~T|MOOA11a|Peón especializado construcción.|
+~C|MMMH15a|h|Vibrador gasolina aguja ø30-50mm|3.47|081026|2|
+~T|MMMH15a|Vibrador para hormigón de gasolina con aguja de diámetro 30-50mm incluso seguro.|
+~C|PBPC26abbaaa|m3|HM-20/B/20/X0|125.8|081026|3|
+~C|PBAA.1a|m3|Agua|1.13|081026|3|
+~T|PBAA.1a|Agua.|
+~C|AMME.2bab|m³|Excv de znj mman|60.84|081026|0|
+~T|AMME.2bab|Excavación de zanja en terreno de tránsito realizada mediante medios manuales, incluida la carga de material y su acopio intermedio o su transporte a un distancia menor de 10 km.|
+~D|AMME.2bab
+|MOOA.8a\\0.7934
+\MOOA12a\\1.5868
+\MMMD.5aa\\0.267
+\MMMI.3ea\\0.267
+\%\\0.02
+\|
+~C|MMMI.3ea|h|Compr diésel 10m3|15.07|081026|2|
+~C|ECHC.1a|m2|Encofrado zapatas, riostras y encepados|22.49|081026|0|
+~T|ECHC.1a|Montaje de encofrado para zapatas, encepados y vigas riostras, incluso desencofrado, limpieza y almacenamiento.|
+~D|ECHC.1a
+|MOOA.8a\\0.1984
+\MOOA11a\\0.4002
+\PBAD.8a\\0.015
+\PBUC.6a\\0.05
+\PBUW.5a\\0.1
+\MMEM.1ak\\0.08
+\MMEM.4h\\0.24
+\%\\0.02
+\|
+~C|PBAD.8a|l|Desencofrante líquido|2.88|081026|3|
+~T|PBAD.8a|Desencofrante líquido para encofrados de madera, escayola y metálicos.|
+~C|PBUC.6a|kg|Puntas a p/const 17(3) x 70 caja 3kg|3.44|081026|3|
+~T|PBUC.6a|Puntas a p/const 17(3) x 70 caja 3kg|
+~C|PBUW.5a|kg|Alambre reco n.13ø2.0mm mazos5kg|5.65|081026|3|
+~T|PBUW.5a|Alambre recocido N° 13 (diámetro 2.0mm) suministrado en mazos de 5 Kg.|
+~C|MMEM.1ak|m3|Amtz mad tabl 2.6x10-20cm 15 us|17.85|081026|2|
+~C|MMEM.4h|m3|Amtz mad encf tabl 15 us|24.4|081026|2|
+~C|AMMR.7abx|m³|Relleno extendido propias band|3.99|081026|0|
+~T|AMMR.7abx|Relleno y extendido de tierras propias|
+~D|AMMR.7abx
+|MOOA12a\\0.0397
+\MMMR.1d\\0.02
+\%\\0.03
+\|
+~C|MMMR.1d|h|Pala cargadora neumatica 3.5 m3|150.25|081026|2|
+~C|AMMR.6dbbx|m³|Relleno zanja HM-20/B/20/X0 incluso mallazo en cara superior|148.01|081026|0|
+~T|AMMR.6dbbx|Relleno de zanja con hormigón HM-20/B/20/X0, vertido directamente desde camión.|
+~D|AMMR.6dbbx
+|MOOA.8a\\0.0991
+\PEAM.3\\2.5
+\PBPC26abbaaa\\1.05
+\%\\0.02
+\|
+~C|PEAM.3|m2|Mallazo ME 500 SD 15x15 ø 6-6|4.18|081026|3|
+~T|PEAM.3|Mallazo electrosoldado ME 15x15cm, de diámetros 6-6mm y acero B 500 SD.|
+~C|2#||CAMI RACONADA|26240.84|160325|0|
+~D|2#
+|2.1#\\1
+\2.2#\\1
+\2.3#\\1
+\|
+~C|2.1#||MARGENES Y CUNETAS|509.79|020626|0|
+~D|2.1#
+|AMMD.1a\\260.1
+\AMMR.3bax\\260.1
+\AMDZ10ax\\260.1
+\|
+~C|2.2#||EXPLANACIONES|1750.99|020626|0|
+~D|2.2#
+|UPCG.1a\\52.02
+\|
+~C|2.3#||FIRMES ASFÁLTICOS|23980.06|020626|0|
+~D|2.3#
+|DDDV.4a\\291.25
+\UPCR.1cb\\1425.1
+\UPCM.1bcaccaaa\\167.4493
+\|
+~C|3#||ASSAGADOR RACONADA|78310.87|160325|0|
+~D|3#
+|3.1#\\1
+\3.2#\\1
+\3.3#\\1
+\|
+~C|3.1#||MARGENES Y CUNETAS|1635.63|020626|0|
+~D|3.1#
+|AMMD.1a\\834.5
+\AMMR.3bax\\834.5
+\AMDZ10ax\\834.5
+\|
+~C|3.2#||EXPLANACIONES|5617.85|020626|0|
+~D|3.2#
+|UPCG.1a\\166.9
+\|
+~C|3.3#||FIRMES ASFÁLTICOS|71057.39|020626|0|
+~D|3.3#
+|DDDV.4a\\847.375
+\UPCR.1cb\\4224
+\UPCM.1bcaccaaa\\496.32
+\|
+~C|5#||CAMI RAFAL|16644|160325|0|
+~D|5#
+|5.4#\\1
+\|
+~C|5.4#||ESCOLLERA|16644|020626|0|
+~D|5.4#
+|AMPC.3aabbx\\200
+\|
+~C|AMPC.3aabbx|m³|Escollera piedra calcárea HMB 300/1000|83.22|081026|0|
+~T|AMPC.3aabbx|Escollera de bloque de piedra calcárea, con una masa comprendida entre trescientos y mil kilogramos, colocada como protección de taludes con retroexcavadora con pinzas con unas condiciones de movilidad media de transporte interno en obra, incluso preparación de la base y con asiento correcto de los bloques de acuerdo con la especificación técnica.|
+~D|AMPC.3aabbx
+|MOOA.8a\\0.1405
+\MOOA11a\\0.1407
+\PBRT15aa\\2
+\MMME.4e\\0.14
+\MMME.8a\\0.14
+\%\\0.02
+\|
+~C|PBRT15aa|t|Piedra calcárea p/escollera 300/1000|14.87|081026|3|
+~C|MMME.4e|h|Retroexcavadora de neumatica 1.50 m3|211.83|081026|2|
+~T|MMME.4e|Retroexcavadora de neumaticos de potencia con una capacidad de la cuchara 1.50 m3.|
+~C|MMME.8a|h|Suplemento por pinza escollera|110.26|081026|2|
+~T|MMME.8a|Suplemento por pinza para escollera en retroexcavadora.|
+~C|6#||VIA SERVICIO N-332|171450.74|160325|0|
+~D|6#
+|6.1#\\1
+\6.2#\\1
+\6.3#\\1
+\|
+~C|6.1#||MARGENES Y CUNETAS|1822.8|020626|0|
+~D|6.1#
+|AMMD.1a\\930
+\AMMR.3bax\\930
+\AMDZ10ax\\930
+\|
+~C|6.2#||EXPLANACIONES|6597.36|020626|0|
+~D|6.2#
+|UPCG.1a\\196
+\|
+~C|6.3#||FIRMES ASFÁLTICOS|163030.58|020626|0|
+~D|6.3#
+|DDDV.4a\\465
+\UPCR.1cb\\9801.1
+\UPCM.1bcaccaaa\\1151.6293
+\|
+~C|8#||CAMI PLA XIQUET|114275.85|160325|0|
+~D|8#
+|8.1#\\1
+\8.2#\\1
+\8.3#\\1
+\|
+~C|8.1#||MARGENES Y CUNETAS|4129.07|020626|0|
+~D|8.1#
+|AMMD.1a\\1266.4
+\AMMR.3bax\\1266.4
+\AMDZ10ax\\1266.4
+\AMDZ10axx\\50
+\AMDZ.1b\\7.5
+\|
+~C|AMDZ10axx|m|Limpieza de cuneta con motoniveladora|2.97||0|
+~T|AMDZ10axx|Limpieza, perfilado y refino de cuneta realizado con motoniveladora, hasta una profundidad de 50 cm, para caminos con una anchura superior a 3 m.|
+~D|AMDZ10axx
+|MMMC.8c\\0.02
+\%\\0.02
+\|
+~C|MMMC.8c|h|Motoniveladora 140 CV|145.34|081026|2|
+~T|MMMC.8c|Motoniveladora provista de una hoja o cuchilla cortadora utilizada para nivelar suelos con una potencia  de 140 CV.|
+~C|AMDZ.1b|m3|Cuneta in situ HA-25/P/20/X0 c ME500SD 15x15|199.79|081026|0|
+~T|AMDZ.1b|Formación de cuneta realizada con hormigón HA-25/P/20/X0 armado con un mallazo electrosoldado ME 500 SD 15x15 ø6-6, incluida la preparación de la superficie de asiento, compactación del terreno, el encofrado, el fratasado y las juntas.|
+~D|AMDZ.1b
+|MOOA.8a\\0.8935
+\MOOA12a\\1.488
+\MMME.4b\\0.05
+\MMMC.2bb\\0.054
+\PBPC26bbaaaa\\1
+\PEAM.3bac\\0.5
+\%\\0.02
+\|
+~C|MMMC.2bb|h|Band vibr 140kg 660x600 cm|15.53|081026|2|
+~C|PBPC26bbaaaa|m³|HA-25/P/20/X0|130.64|081026|3|
+~T|PBPC26bbaaaa|Hormigón estructural de resistencia característica 25 N/mm², de consistencia plástica, tamaño máximo del árido 20 mm y clase de exposición sin riesgo de corrosión X0, transportado a una distancia máxima de 10 km, contados desde la central suministradora. Se consideran cargas completas de 6 o 9 m³ y un tiempo máximo de descarga en obra de 45 minutos.|
+~C|PEAM.3bac|m2|Mallazo ME 500 SD 15x15 ø 6-6|4.15|081026|3|
+~T|PEAM.3bac|Mallazo electrosoldado ME 15x15cm, de diámetros 6-6mm y acero B 500 SD.|
+~C|8.2#||EXPLANACIONES|8525.4|020626|0|
+~D|8.2#
+|UPCG.1a\\253.28
+\|
+~C|8.3#||FIRMES ASFÁLTICOS|101621.38|020626|0|
+~D|8.3#
+|DDDV.4a\\1193.975
+\UPCR.1cb\\6042.2
+\UPCM.1bcaccaaa\\709.9585
+\|
+~C|10#||ASSAGADOR DEL VALÓ|22907.36|160325|0|
+~D|10#
+|10.1#\\1
+\10.2#\\1
+\10.3#\\1
+\|
+~C|10.1#||MÁRGENES Y CUNETAS|538.03|020626|0|
+~D|10.1#
+|AMMD.1a\\274.5
+\AMDZ10ax\\274.5
+\AMMR.3bax\\274.5
+\|
+~C|10.2#||EXPLANACIONES|1847.93|020626|0|
+~D|10.2#
+|UPCG.1a\\54.9
+\|
+~C|10.3#||FIRMES ASFÁLTICOS|20521.4|020626|0|
+~D|10.3#
+|DDDV.4a\\236.525
+\UPCR.1cb\\1220.5
+\UPCM.1bcaccaaa\\143.4088
+\|
+~C|11A#||CAMI SEQUIA DELS XOPS (1)|104628.36|190825|0|
+~D|11A#
+|11A.1#\\1
+\11A.2#\\1
+\11A.3#\\1
+\11A.4#\\1
+\|
+~C|11A.1#||MARGENES Y CUNETAS|18457.25|020626|0|
+~D|11A.1#
+|AMMD.1ax\\1387.2
+\AMDZ10axx\\554.88
+\AMDZ.1b\\83.232
+\|
+~C|AMMD.1ax|m²|Desyerbe de caminos para su conservación|0.13|100626|0|
+~T|AMMD.1ax|Desyerbe de caminos para su conservación|
+~D|AMMD.1ax
+|MMMC.8d\\0.0008
+\%\\0.02
+\|
+~C|MMMC.8d|h|Motoniveladora 155 CV|163.27|081026|2|
+~T|MMMC.8d|Motoniveladora provista de una hoja o cuchilla cortadora utilizada para nivelar suelos con una potencia  de 155 CV.|
+~C|11A.2#||EXPLANACIONES|4669.32|020626|0|
+~D|11A.2#
+|UPCG.1a\\138.72
+\|
+~C|11A.3#||FIRMES ASFÁLTICOS|78970.89|020626|0|
+~D|11A.3#
+|DDDV.4a\\974.43
+\UPCR.1cb\\3941.7
+\UPCM.1bcaccaaa\\555.7797
+\|
+~C|11A.4#||CAÑOS Y EMBOCADURAS|2530.9|170626|0|
+~T|11A.4#|CAÑOS Y EMBOCADURAS|
+~D|11A.4#
+|AMME.2bbb\\7
+\DDDI.6a\\7
+\DDDE.1ba\\3.75
+\EISC16eax\\7
+\127004\\2
+\AMMR.6dbbx\\2.8
+\|
+~C|11B#||CAMI SEQUIA DELS XOPS (2)|168663.55|190825|0|
+~D|11B#
+|11B.1#\\1
+\11B.2#\\1
+\11B.3#\\1
+\11B.4#\\1
+\|
+~C|11B.1#||MARGENES Y CUNETAS|7433.51|020626|0|
+~D|11B.1#
+|AMMD.1a\\1271.8
+\AMMR.3bax\\1271.8
+\AMDZ10ax\\1271.8
+\AMDZ10axx\\150
+\AMDZ.1b\\22.5
+\|
+~C|11B.2#||EXPLANACIONES|8561.76|020626|0|
+~D|11B.2#
+|UPCG.1a\\254.36
+\|
+~C|11B.3#||FIRMES ASFÁLTICOS|145075.6|020626|0|
+~D|11B.3#
+|UPCR.1cb\\7352.8
+\UPCM.1bcaccaaa\\1036.7448
+\|
+~C|11B.4#||CAÑOS Y EMBOCADURAS|7592.68|020626|0|
+~D|11B.4#
+|AMME.2bbb\\21
+\DDDI.6a\\21
+\DDDE.1ba\\11.25
+\EISC16eax\\21
+\127004\\6
+\AMMR.6dbbx\\8.4
+\|
+~C|13#||VEREDA BARQUES (BARRANQUETS)|130072|160325|0|
+~D|13#
+|13.1#\\1
+\13.2#\\1
+\13.3#\\1
+\13.4#\\1
+\|
+~C|13.1#||MARGENES Y CUNETAS|253.4|020626|0|
+~D|13.1#
+|AMMD.1ax\\1949.2
+\|
+~C|13.2#||FIRMES ASFÁLTICOS|105778.48|020626|0|
+~D|13.2#
+|DDDV.4a\\1578.81
+\UPCR.1cb\\5262.7
+\UPCM.1bcaccaaa\\742.0407
+\|
+~C|13.3#||ESCOLLERA|18978.32|020626|0|
+~D|13.3#
+|AMPC.3aabbx\\228.05
+\|
+~C|13.4#||CAÑOS Y EMBOCADURAS|5061.8|020626|0|
+~D|13.4#
+|AMME.2bbb\\14
+\DDDI.6a\\14
+\DDDE.1ba\\7.5
+\EISC16eax\\14
+\127004\\4
+\AMMR.6dbbx\\5.6
+\|
+~C|14#||CAMI VELL FAVARA|98285.76|160325|0|
+~D|14#
+|14.1#\\1
+\14.2#\\1
+\14.3#\\1
+\14.4#\\1
+\|
+~C|14.1#||MÁRGENES Y CUNETAS|1799.86|020626|0|
+~D|14.1#
+|AMMD.1a\\918.3
+\AMDZ10ax\\918.3
+\AMMR.3bax\\918.3
+\|
+~C|14.2#||EXPLANACIONES|25500.73|020626|0|
+~D|14.2#
+|UPCG.1a\\757.5975
+\|
+~C|14.3#||FIRMES ASFÁLTICOS|68758.7|020626|0|
+~D|14.3#
+|UPCR.1cb\\4148.2
+\UPCM.1bcaccaaa\\487.4135
+\|
+~C|14.4#||CAÑOS Y EMBOCADURAS|2226.47|020626|0|
+~D|14.4#
+|AMME.2bbb\\6
+\DDDI.6a\\6
+\DDDE.1ba\\3.25
+\EISC16eax\\6
+\127004\\2
+\AMMR.6dbbx\\2.4
+\|
+~C|15#||CONEXIÓN BOLINXES-VALÓ|45592.96|160325|0|
+~D|15#
+|15.1#\\1
+\15.2#\\1
+\|
+~C|15.1#||MARGENES Y CUNETAS|162.73|020626|0|
+~D|15.1#
+|AMMD.1ax\\1251.8
+\|
+~C|15.2#||FIRMES ASFÁLTICOS|45430.23|020626|0|
+~D|15.2#
+|DDDV.4a\\671.6
+\UPCR.2b\\180
+\UPCR.1cb\\2506.4
+\UPCM.1bcaccaaa\\315.652
+\|
+~C|UPCR.2b|m2|Riego impr C50BF4|1.22|081026|0|
+~T|UPCR.2b|Riego de imprimación realizado con emulsión asfáltica tipo C50BF4 con una dotación de 1kg/m2, incluso barrido y preparación de la superficie.|
+~D|UPCR.2b
+|MOOA.8a\\0.001
+\MOOA12a\\0.001
+\PUVB.3g\\1
+\MMMV.1e\\0.001
+\MMMT.5a\\0.001
+\%\\0.02
+\|
+~C|PUVB.3g|kg|Emulsión catiónica C50BF4|0.95||0|
+~T|PUVB.3g|Emulsión catiónica C50BF4, con un 50% de betún con fluidificantes, menos o igual de 5-15% de fluidificante y un índice de rotura <120-180|
+~D|PUVB.3g
+|PUVB.2g\\0.001
+\|
+~C|PUVB.2g|t|Emulsión catiónica C50BF4|948.63|081026|3|
+~T|PUVB.2g|Emulsión catiónica C50BF4, con un 50% de betún con fluidificantes, menos o igual de 5-15% de fluidificante y un índice de rotura <120-180.|
+~C|16#||CAMI MOLETA|140632.21|160325|0|
+~D|16#
+|16.1#\\1
+\16.2#\\1
+\16.3#\\1
+\|
+~C|16.1#||MARGENES Y CUNETAS|3663.24|020626|0|
+~D|16.1#
+|AMMD.1a\\1869
+\AMMR.3bax\\1869
+\AMDZ10ax\\1869
+\|
+~C|16.2#||EXPLANACIONES|12582.11|020626|0|
+~D|16.2#
+|UPCG.1a\\373.8
+\|
+~C|16.3#||FIRMES ASFÁLTICOS|124386.86|020626|0|
+~D|16.3#
+|DDDV.4a\\1383.15
+\UPCR.1cb\\7401.6
+\UPCM.1bcaccaaa\\869.688
+\|
+~C|17#||ASSEGADOR TORRE (RABASSADES)|79388.04|160325|0|
+~D|17#
+|17.1#\\1
+\17.2#\\1
+\17.3#\\1
+\|
+~C|17.1#||MARGENES Y CUNETAS|1722.06|020626|0|
+~D|17.1#
+|AMMD.1a\\878.6
+\AMMR.3bax\\878.6
+\AMDZ10ax\\878.6
+\|
+~C|17.2#||EXPLANACIONES|5914.74|020626|0|
+~D|17.2#
+|UPCG.1a\\175.72
+\|
+~C|17.3#||FIRMES ASFÁLTICOS|71751.24|020626|0|
+~D|17.3#
+|DDDV.4a\\846.8175
+\UPCR.1cb\\4265.9
+\UPCM.1bcaccaaa\\501.2433
+\|
+~C|18#||EL PEIRAT|20939.59|160325|0|
+~D|18#
+|18.1#\\1
+\18.2#\\1
+\18.3#\\1
+\|
+~C|18.1#||MARGENES Y CUNETAS|59.12|020626|0|
+~D|18.1#
+|AMMD.1ax\\454.8
+\|
+~C|18.2#||FIRMES ASFÁLTICOS|14109.11|020626|0|
+~D|18.2#
+|UPCR.1cb\\851.2
+\UPCM.1bcaccaaa\\100.016
+\|
+~C|18.3#||REPOSICIÓN ACCESOS|6771.36|020626|0|
+~D|18.3#
+|DDDE.4ca\\20.5
+\EEFH.5cbacaa\\20.5
+\|
+~C|DDDE.4ca|m³|Demolición losa manual c/martillo|241.09|081026|0|
+~T|DDDE.4ca|Demolición de losa maciza de hormigón armado mediante martillo neumático y equipo de oxicorte, incluida la retirada de escombros a contenedor o acopio intermedio y sin incluir la carga y el transporte a gestor de residuos autorizado.|
+~D|DDDE.4ca
+|MOOA12a\\6.6037
+\MMMI.3ba\\5.5
+\MMMD.5aa\\5.5
+\MMMD.2a\\0.2
+\%\\0.02
+\|
+~C|EEFH.5cbacaa|m2|Forj hrz placa alveolar 25+5 cm|89.22|081026|0|
+~T|EEFH.5cbacaa|Forjado unidireccional horizontal ejecutado con placas alveolares de 25 cm de canto y una capa de compresión de 5 cm, hormigonado mediante cubilote con hormigón  HA-25/F/20/XC2 sobre un mallazo ME 15x30 AØ 5-5 B500 T y una cuantía media de 6.35 kg/m2 de acero B500S en vigas planas, zunchos y negativos, incluido el apuntalado; el vertido, vibrado y curado del hormigón, y el desapuntalado, según Código Estructural.|
+~D|EEFH.5cbacaa
+|MOOA.8a\\0.125
+\MOOA10a\\0.125
+\MOOA12a\\0.0625
+\MOOB.7a\\0.0863
+\MOOB12a\\0.0863
+\MMMH15a\\0.14
+\PEPP.1b\\1.05
+\PEAA.2c\\4.5
+\PBPC28abcaaa\\0.086
+\PBAA.1a\\0.05
+\PEAM.3abb\\1.2
+\%\\0.04
+\EEHF.2a\\0.5
+\|
+~C|MOOA10a|h|Ayudante construcción|22.09||1|
+~T|MOOA10a|Ayudante construcción.|
+~C|MOOB.7a|h|Oficial montador ferralla|29.1||1|
+~T|MOOB.7a|Oficial montador ferralla.|
+~C|MOOB12a|h|Peón ordinario ferralla|22.85||1|
+~T|MOOB12a|Peón ordinario ferralla.|
+~C|PEPP.1b|m2|Placa alv H pret 120X20cm|42.37|081026|3|
+~T|PEPP.1b|Placa alveolar de hormigón pretensado de 120X20cm para luces máximas de 8.50m.|
+~C|PEAA.2c|kg|Acero B 500 S elaborado|1.78|081026|3|
+~C|PBPC28abcaaa|m³|HA-25/F/20/XC2|136.7|081026|3|
+~T|PBPC28abcaaa|Hormigón estructural de resistencia característica 25 N/mm², de consistencia fluida, tamaño máximo del árido 20 mm y clase de exposición con corrosión inducida por carbonatación en entorno húmedo raramente seco XC2,, transportado a una distancia máxima de 10 km, contados desde la central suministradora. Se consideran cargas completas de 6 o 9 m³ y un tiempo máximo de descarga en obra de 45 minutos.|
+~C|PEAM.3abb|m2|Mallazo ME 500 T 15x30 ø 5-5|2.07|081026|3|
+~T|PEAM.3abb|Mallazo electrosoldado ME 15x30cm, de diámetros 5-5mm y acero B 500 T.|
+~C|EEHF.2a|m|Sopandado forjado|13.88|081026|0|
+~T|EEHF.2a|Apuntalamiento de forjado con sopandas, durmientes y puntales métalicos arriostrados, incluso desapuntalamiento, limpieza y almacenamiento.|
+~D|EEHF.2a
+|MOOA.8a\\0.0991
+\MOOA11a\\0.0991
+\MMEM.4a\\0.002
+\MMET.1be\\0.75
+\MMET.8a\\0.007
+\%\\0.02
+\MOOA.8a\\0.0991
+\MOOA11a\\0.0991
+\MMEM.4a\\0.002
+\MMET.1be\\0.75
+\MMET.8a\\0.007
+\%\\0.02
+\|
+~C|MMEM.4a|m3|Mad encf tabl|361.21|081026|2|
+~C|MMET.1be|u|Amtz puntal met 3.50m 100 us|0.27|081026|2|
+~C|MMET.8a|u|Trípode zincado peso aprox 9.3kg|150.91|081026|2|
+~T|MMET.8a|Trípode zincado de peso 9,3 Kg, plegable para base de puntal.|
+~C|21#||CAMI XAFARINES|43883.43|310325|0|
+~D|21#
+|21.1#\\1
+\21.2#\\1
+\|
+~C|21.1#||MARGENES|182.16|020626|0|
+~D|21.1#
+|AMMD.1ax\\1401.2
+\|
+~C|21.2#||FIRMES ASFÁLTICOS|43701.27|020626|0|
+~D|21.2#
+|UPCR.1cb\\2636.49
+\UPCM.1bcaccaaa\\309.7876
+\|
+~C|02#||CAMINOS NORTE|782477.5|100626|0|
+~T|02#|CAMINOS SUR|
+~D|02#
+|22#\\1
+\23#\\1
+\25#\\1
+\26#\\1
+\28#\\1
+\29#\\1
+\30#\\1
+\|
+~C|22#||CAMI DEL RAFOL|30494.39|310325|0|
+~D|22#
+|22.1#\\1
+\22.2#\\1
+\|
+~C|22.1#||MARGENES|2052.4|020626|0|
+~D|22.1#
+|AMMD.1ax\\585.3
+\AMDZ10axx\\60
+\AMDZ.1b\\9
+\|
+~C|22.2#||FIRMES ASFÁLTICOS|28441.99|020626|0|
+~D|22.2#
+|UPCR.1cb\\1715.9
+\UPCM.1bcaccaaa\\201.6183
+\|
+~C|23#||CAMI VELL DE SUECA|190947.73|310325|0|
+~D|23#
+|23.1#\\1
+\23.2#\\1
+\|
+~C|23.1#||MARGENES|614.1|020626|0|
+~D|23.1#
+|AMMD.1ax\\4723.82
+\|
+~C|23.2#||FIRMES ASFÁLTICOS|190333.63|020626|0|
+~D|23.2#
+|DDDV.4a\\2807.125
+\UPCR.2b\\1815
+\UPCR.1cb\\9413.5
+\UPCM.1bcaccaaa\\1319.3488
+\|
+~C|25#||CAMI N332a-FFCC|6326.74|310325|0|
+~T|25#|ca|
+~D|25#
+|25.1#\\1
+\25.2#\\1
+\|
+~C|25.1#||MARGENES|104.35|020626|0|
+~D|25.1#
+|AMMD.1ax\\802.7
+\|
+~C|25.2#||EXPLANACIONES|6222.39|020626|0|
+~D|25.2#
+|UPCG.1a\\184.86
+\|
+~C|26#||CAMI SANT SALVADOR|157454.73|180825|0|
+~D|26#
+|26.1#\\1
+\26.2#\\1
+\26.3#\\1
+\26.4#\\1
+\|
+~C|26.1#||MARGENES|3046.08|020626|0|
+~D|26.1#
+|AMMD.1a\\1554.12
+\AMMR.3bax\\1554.12
+\AMDZ10ax\\1554.12
+\|
+~C|26.2#||EXPLANACIONES|10462.34|020626|0|
+~D|26.2#
+|UPCG.1a\\310.824
+\|
+~C|26.3#||FIRMES ASFÁLTICOS|116163.12|020626|0|
+~D|26.3#
+|UPCR.1cb\\7008.1
+\UPCM.1bcaccaaa\\823.4518
+\|
+~C|26.4#||CAÑOS Y EMBOCADURAS|27783.19|020626|0|
+~D|26.4#
+|AMME.2bbb\\75.5
+\DDDI.6a\\75.5
+\DDDE.1ba\\40.75
+\EISC16eax\\75.5
+\127004\\24
+\AMMR.6dbbx\\30.2
+\|
+~C|28#||CAMI DE LES MALLADETES|74768.91|180825|0|
+~D|28#
+|28.1#\\1
+\28.2#\\1
+\28.3#\\1
+\28.4#\\1
+\|
+~C|28.1#||MARGENES|1313.01|020626|0|
+~D|28.1#
+|AMMD.1a\\669.9
+\AMMR.3bax\\669.9
+\AMDZ10ax\\669.9
+\|
+~C|28.2#||EXPLANACIONES|4509.77|020626|0|
+~D|28.2#
+|UPCG.1a\\133.98
+\|
+~C|28.3#||FIRMES ASFÁLTICOS|48698.97|020626|0|
+~D|28.3#
+|UPCR.1cb\\2938
+\UPCM.1bcaccaaa\\345.215
+\|
+~C|28.4#||CAÑOS Y EMBOCADURAS|20247.16|020626|0|
+~D|28.4#
+|AMME.2bbb\\56
+\DDDI.6a\\56
+\DDDE.1ba\\30
+\EISC16eax\\56
+\127004\\16
+\AMMR.6dbbx\\22.4
+\|
+~C|29#||CAMI GRAMENAR|64669.54|310325|0|
+~D|29#
+|29.1#\\1
+\29.2#\\1
+\29.3#\\1
+\|
+~C|29.1#||MARGENES|178.41|020626|0|
+~D|29.1#
+|AMMD.1ax\\1372.4
+\|
+~C|29.2#||FIRMES ASFÁLTICOS|47181.37|020626|0|
+~D|29.2#
+|DDDV.4a\\698.65
+\UPCR.1cb\\2794.6
+\UPCM.1bcaccaaa\\328.3655
+\|
+~C|29.3#||ESCOLLERA|17309.76|020626|0|
+~D|29.3#
+|AMPC.3aabbx\\208
+\|
+~C|30#||CAMI MAGRANERETS|257815.46|310325|0|
+~D|30#
+|30.1#\\1
+\30.2#\\1
+\30.3#\\1
+\30.4#\\1
+\|
+~C|30.1#||MARGENES|256.28|020626|0|
+~D|30.1#
+|AMMD.1ax\\1971.4
+\|
+~C|30.2#||FIRMES ASFÁLTICOS|78224.24|020626|0|
+~D|30.2#
+|DDDV.4a\\1158.325
+\UPCR.1cb\\4633.3
+\UPCM.1bcaccaaa\\544.4128
+\|
+~C|30.3#||ESCOLLERA|131247.93|020626|0|
+~D|30.3#
+|AMPC.3aabbx\\1577.12
+\|
+~C|30.4#||CAÑOS Y EMBOCADURAS|48087.01|020626|0|
+~D|30.4#
+|AMME.2bbb\\133
+\DDDI.6a\\133
+\DDDE.1ba\\71.25
+\EISC16eax\\133
+\127004\\38
+\AMMR.6dbbx\\53.2
+\|
+~C|03#||GESTIÓN DE RESIDUOS|57610.58|100626|0|
+~T|03#|GESTIÓN DE RESIDUOS|
+~D|03#
+|GR\\1
+\|
+~C|GR||GESTIÓN DE RESIDUOS|57610.58|100626|0|
+~T|GR|Partida de alzada correspondiente al coste de Gestión de Residuos cuya descripción y desglose se encuentra en el Anejo correspondiente|
+~C|04#||SEGURIDAD Y SALUD|48265.21|100626|0|
+~T|04#|SEGURIDAD Y SALUD|
+~D|04#
+|SYS\\1
+\|
+~C|SYS||SEGURIDAD Y SALUD|48265.21|110626|0|
+~T|SYS|SEGURIDAD Y SALUD|
+~M|1.1#\AMMD.1a|1\1\1\1\|1180|
+\\1\1180.00\1.00\\|
+~M|1.1#\AMMR.3bax|1\1\1\2\|1180|
+\\1\1180.00\1.00\\|
+~M|1.1#\AMDZ10ax|1\1\1\3\|1180|
+\\1\1180.00\1.00\\|
+~M|1.2#\UPCG.1a|1\1\2\1\|236|
+\\2\1180.00\0.50\0.20\|
+~M|1.3#\DDDV.4a|1\1\3\1\|1768.75|
+\\5\7075.00\\0.05\|
+~M|1.3#\UPCR.1cb|1\1\3\2\|8255|
+\\1\8255.00\\\|
+~M|1.3#\UPCM.1bcaccaaa|1\1\3\3\|969.9625|
+\\2.35\8255.00\\0.05\|
+~M|1.4#\AMME.2bbb|1\1\4\1\|7|
+\\1\7.00\1.00\1.00\|
+~M|1.4#\DDDI.6a|1\1\4\2\|7|
+\\1\7.00\\\|
+~M|1.4#\DDDE.1ba|1\1\4\3\|3.75|
+\RELLENO SOBRE CAÑO\1\7.00\1.00\0.50\
+\EMBOCADURA\2\0.50\0.50\0.50\|
+~M|1.4#\EISC16eax|1\1\4\4\|7|
+\\1\7.00\\\|
+~M|1.4#\127004|1\1\4\5\|2|
+\\2\\\\|
+~M|1.4#\AMMR.6dbbx|1\1\4\6\|2.8|
+\\1\7.00\1.00\0.40\|
+~M|2.1#\AMMD.1a|1\2\1\1\|260.1|
+\\1\260.10\1.00\\|
+~M|2.1#\AMMR.3bax|1\2\1\2\|260.1|
+\\1\260.10\1.00\\|
+~M|2.1#\AMDZ10ax|1\2\1\3\|260.1|
+\\1\260.10\1.00\\|
+~M|2.2#\UPCG.1a|1\2\2\1\|52.02|
+\\2\260.10\0.50\0.20\|
+~M|2.3#\DDDV.4a|1\2\3\1\|291.25|
+\\5\1165.00\\0.05\|
+~M|2.3#\UPCR.1cb|1\2\3\2\|1425.1|
+\\1\1425.10\\\|
+~M|2.3#\UPCM.1bcaccaaa|1\2\3\3\|167.4493|
+\\2.35\1425.10\\0.05\|
+~M|3.1#\AMMD.1a|1\3\1\1\|834.5|
+\\1\834.50\1.00\\|
+~M|3.1#\AMMR.3bax|1\3\1\2\|834.5|
+\\1\834.50\1.00\\|
+~M|3.1#\AMDZ10ax|1\3\1\3\|834.5|
+\\1\834.50\1.00\\|
+~M|3.2#\UPCG.1a|1\3\2\1\|166.9|
+\\2\834.50\0.50\0.20\|
+~M|3.3#\DDDV.4a|1\3\3\1\|847.375|
+\\5\3389.50\\0.05\|
+~M|3.3#\UPCR.1cb|1\3\3\2\|4224|
+\\1\4224.00\\\|
+~M|3.3#\UPCM.1bcaccaaa|1\3\3\3\|496.32|
+\\2.35\4224.00\\0.05\|
+~M|5.4#\AMPC.3aabbx|1\4\1\1\|200|
+\\1\80.00\1.00\2.50\|
+~M|6.1#\AMMD.1a|1\5\1\1\|930|
+\\1\1860.00\0.50\\|
+~M|6.1#\AMMR.3bax|1\5\1\2\|930|
+\\1\1860.00\0.50\\|
+~M|6.1#\AMDZ10ax|1\5\1\3\|930|
+\\1\1860.00\0.50\\|
+~M|6.2#\UPCG.1a|1\5\2\1\|196|
+\\1\1860.00\0.50\0.20\
+\Socavón\1\10.00\\\|
+~M|6.3#\DDDV.4a|1\5\3\1\|465|
+\\5\1860.00\\0.05\|
+~M|6.3#\UPCR.1cb|1\5\3\2\|9801.1|
+\\1\9801.10\\\|
+~M|6.3#\UPCM.1bcaccaaa|1\5\3\3\|1151.6293|
+\\2.35\9801.10\\0.05\|
+~M|8.1#\AMMD.1a|1\6\1\1\|1266.4|
+\\1\1266.40\1.00\\|
+~M|8.1#\AMMR.3bax|1\6\1\2\|1266.4|
+\\1\1266.40\1.00\\|
+~M|8.1#\AMDZ10ax|1\6\1\3\|1266.4|
+\\1\1266.40\1.00\\|
+~M|8.1#\AMDZ10axx|1\6\1\4\|50|
+\\1\50.00\\\|
+~M|8.1#\AMDZ.1b|1\6\1\5\|7.5|
+\\2\50.00\0.50\0.15\|
+~M|8.2#\UPCG.1a|1\6\2\1\|253.28|
+\\1\1266.40\1.00\0.20\|
+~M|8.3#\DDDV.4a|1\6\3\1\|1193.975|
+\\5\4775.90\\0.05\|
+~M|8.3#\UPCR.1cb|1\6\3\2\|6042.2|
+\\1\6042.20\\\|
+~M|8.3#\UPCM.1bcaccaaa|1\6\3\3\|709.9585|
+\\2.35\6042.20\\0.05\|
+~M|10.1#\AMMD.1a|1\7\1\1\|274.5|
+\\1\274.50\1.00\\|
+~M|10.1#\AMDZ10ax|1\7\1\2\|274.5|
+\\1\274.50\1.00\\|
+~M|10.1#\AMMR.3bax|1\7\1\3\|274.5|
+\\1\274.50\1.00\\|
+~M|10.2#\UPCG.1a|1\7\2\1\|54.9|
+\\1\274.50\1.00\0.20\|
+~M|10.3#\DDDV.4a|1\7\3\1\|236.525|
+\\5\946.10\\0.05\|
+~M|10.3#\UPCR.1cb|1\7\3\2\|1220.5|
+\\1\1220.50\\\|
+~M|10.3#\UPCM.1bcaccaaa|1\7\3\3\|143.4088|
+\\2.35\1220.50\\0.05\|
+~M|11A.1#\AMMD.1ax|1\8\1\1\|1387.2|
+\\2\693.60\1.00\\|
+~M|11A.1#\AMDZ10axx|1\8\1\2\|554.88|
+\80%\0.8\693.60\\\|
+~M|11A.1#\AMDZ.1b|1\8\1\3\|83.232|
+\80%\0.8\693.60\1.00\0.15\|
+~M|11A.2#\UPCG.1a|1\8\2\1\|138.72|
+\\1\693.60\1.00\0.20\|
+~M|11A.3#\DDDV.4a|1\8\3\1\|974.43|
+\\6\3248.10\\0.05\|
+~M|11A.3#\UPCR.1cb|1\8\3\2\|3941.7|
+\\1\3941.70\\\|
+~M|11A.3#\UPCM.1bcaccaaa|1\8\3\3\|555.7797|
+\\2.35\3941.70\\0.06\|
+~M|11A.4#\AMME.2bbb|1\8\4\1\|7|
+\\1\7.00\1.00\1.00\|
+~M|11A.4#\DDDI.6a|1\8\4\2\|7|
+\\1\7.00\\\|
+~M|11A.4#\DDDE.1ba|1\8\4\3\|3.75|
+\RELLENO SOBRE CAÑO\1\7.00\1.00\0.50\
+\EMBOCADURA\2\0.50\0.50\0.50\|
+~M|11A.4#\EISC16eax|1\8\4\4\|7|
+\\1\7.00\\\|
+~M|11A.4#\127004|1\8\4\5\|2|
+\\2\\\\|
+~M|11A.4#\AMMR.6dbbx|1\8\4\6\|2.8|
+\\1\7.00\1.00\0.40\|
+~M|11B.1#\AMMD.1a|1\9\1\1\|1271.8|
+\\1\1271.80\1.00\\|
+~M|11B.1#\AMMR.3bax|1\9\1\2\|1271.8|
+\\1\1271.80\1.00\\|
+~M|11B.1#\AMDZ10ax|1\9\1\3\|1271.8|
+\\1\1271.80\1.00\\|
+~M|11B.1#\AMDZ10axx|1\9\1\4\|150|
+\\1\150.00\\\|
+~M|11B.1#\AMDZ.1b|1\9\1\5\|22.5|
+\\1\150.00\1.00\0.15\|
+~M|11B.2#\UPCG.1a|1\9\2\1\|254.36|
+\\1\1271.80\1.00\0.20\|
+~M|11B.3#\UPCR.1cb|1\9\3\1\|7352.8|
+\\1\7352.80\\\|
+~M|11B.3#\UPCM.1bcaccaaa|1\9\3\2\|1036.7448|
+\\2.35\7352.80\\0.06\|
+~M|11B.4#\AMME.2bbb|1\9\4\1\|21|
+\\3\7.00\1.00\1.00\|
+~M|11B.4#\DDDI.6a|1\9\4\2\|21|
+\\3\7.00\\\|
+~M|11B.4#\DDDE.1ba|1\9\4\3\|11.25|
+\RELLENO SOBRE CAÑO\3\7.00\1.00\0.50\
+\EMBOCADURA\6\0.50\0.50\0.50\|
+~M|11B.4#\EISC16eax|1\9\4\4\|21|
+\\3\7.00\\\|
+~M|11B.4#\127004|1\9\4\5\|6|
+\\6\\\\|
+~M|11B.4#\AMMR.6dbbx|1\9\4\6\|8.4|
+\\3\7.00\1.00\0.40\|
+~M|13.1#\AMMD.1ax|1\10\1\1\|1949.2|
+\\2\974.60\\\|
+~M|13.2#\DDDV.4a|1\10\2\1\|1578.81|
+\\6\5262.70\\0.05\|
+~M|13.2#\UPCR.1cb|1\10\2\2\|5262.7|
+\\1\5262.70\\\|
+~M|13.2#\UPCM.1bcaccaaa|1\10\2\3\|742.0407|
+\\2.35\5262.70\\0.06\|
+~M|13.3#\AMPC.3aabbx|1\10\3\1\|228.05|
+\\1\91.22\1.00\2.50\|
+~M|13.4#\AMME.2bbb|1\10\4\1\|14|
+\\2\7.00\1.00\1.00\|
+~M|13.4#\DDDI.6a|1\10\4\2\|14|
+\\2\7.00\\\|
+~M|13.4#\DDDE.1ba|1\10\4\3\|7.5|
+\RELLENO SOBRE CAÑO\2\7.00\1.00\0.50\
+\EMBOCADURA\4\0.50\0.50\0.50\|
+~M|13.4#\EISC16eax|1\10\4\4\|14|
+\\2\7.00\\\|
+~M|13.4#\127004|1\10\4\5\|4|
+\\4\\\\|
+~M|13.4#\AMMR.6dbbx|1\10\4\6\|5.6|
+\\2\7.00\1.00\0.40\|
+~M|14.1#\AMMD.1a|1\11\1\1\|918.3|
+\\1\918.30\1.00\\|
+~M|14.1#\AMDZ10ax|1\11\1\2\|918.3|
+\\1\918.30\1.00\\|
+~M|14.1#\AMMR.3bax|1\11\1\3\|918.3|
+\\1\918.30\1.00\\|
+~M|14.2#\UPCG.1a|1\11\2\1\|757.5975|
+\\1\918.30\5.50\0.15\|
+~M|14.3#\UPCR.1cb|1\11\3\1\|4148.2|
+\\1\4148.20\\\|
+~M|14.3#\UPCM.1bcaccaaa|1\11\3\2\|487.4135|
+\\2.35\4148.20\\0.05\|
+~M|14.4#\AMME.2bbb|1\11\4\1\|6|
+\\1\6.00\1.00\1.00\|
+~M|14.4#\DDDI.6a|1\11\4\2\|6|
+\\1\6.00\\\|
+~M|14.4#\DDDE.1ba|1\11\4\3\|3.25|
+\RELLENO SOBRE CAÑO\1\6.00\1.00\0.50\
+\EMBOCADURA\2\0.50\0.50\0.50\|
+~M|14.4#\EISC16eax|1\11\4\4\|6|
+\\1\6.00\\\|
+~M|14.4#\127004|1\11\4\5\|2|
+\\2\\\\|
+~M|14.4#\AMMR.6dbbx|1\11\4\6\|2.4|
+\\1\6.00\1.00\0.40\|
+~M|15.1#\AMMD.1ax|1\12\1\1\|1251.8|
+\\2\625.90\\\|
+~M|15.2#\DDDV.4a|1\12\2\1\|671.6|
+\\5\2686.40\\0.05\|
+~M|15.2#\UPCR.2b|1\12\2\2\|180|
+\\1\180.00\\\|
+~M|15.2#\UPCR.1cb|1\12\2\3\|2506.4|
+\\1\2506.40\\\|
+~M|15.2#\UPCM.1bcaccaaa|1\12\2\4\|315.652|
+\\2.35\2686.40\\0.05\|
+~M|16.1#\AMMD.1a|1\13\1\1\|1869|
+\\1\1869.00\1.00\\|
+~M|16.1#\AMMR.3bax|1\13\1\2\|1869|
+\\1\1869.00\1.00\\|
+~M|16.1#\AMDZ10ax|1\13\1\3\|1869|
+\\1\1869.00\1.00\\|
+~M|16.2#\UPCG.1a|1\13\2\1\|373.8|
+\\1\1869.00\1.00\0.20\|
+~M|16.3#\DDDV.4a|1\13\3\1\|1383.15|
+\\5\5532.60\\0.05\|
+~M|16.3#\UPCR.1cb|1\13\3\2\|7401.6|
+\\1\7401.60\\\|
+~M|16.3#\UPCM.1bcaccaaa|1\13\3\3\|869.688|
+\\2.35\7401.60\\0.05\|
+~M|17.1#\AMMD.1a|1\14\1\1\|878.6|
+\\1\878.60\1.00\\|
+~M|17.1#\AMMR.3bax|1\14\1\2\|878.6|
+\\1\878.60\1.00\\|
+~M|17.1#\AMDZ10ax|1\14\1\3\|878.6|
+\\1\878.60\1.00\\|
+~M|17.2#\UPCG.1a|1\14\2\1\|175.72|
+\\1\878.60\1.00\0.20\|
+~M|17.3#\DDDV.4a|1\14\3\1\|846.8175|
+\\5\3387.27\\0.05\|
+~M|17.3#\UPCR.1cb|1\14\3\2\|4265.9|
+\\1\4265.90\\\|
+~M|17.3#\UPCM.1bcaccaaa|1\14\3\3\|501.2433|
+\\2.35\4265.90\\0.05\|
+~M|18.1#\AMMD.1ax|1\15\1\1\|454.8|
+\\2\227.40\\\|
+~M|18.2#\UPCR.1cb|1\15\2\1\|851.2|
+\\1\851.20\\\|
+~M|18.2#\UPCM.1bcaccaaa|1\15\2\2\|100.016|
+\\2.35\851.20\\0.05\|
+~M|18.3#\DDDE.4ca|1\15\3\1\|20.5|
+\\1\5.00\2.50\\
+\\1\4.00\2.00\\|
+~M|18.3#\EEFH.5cbacaa|1\15\3\2\|20.5|
+\\1\5.00\2.50\\
+\\1\4.00\2.00\\|
+~M|21.1#\AMMD.1ax|1\16\1\1\|1401.2|
+\\2\700.60\1.00\\|
+~M|21.2#\UPCR.1cb|1\16\2\1\|2636.49|
+\\1\2636.49\\\|
+~M|21.2#\UPCM.1bcaccaaa|1\16\2\2\|309.7876|
+\\2.35\2636.49\\0.05\|
+~M|22.1#\AMMD.1ax|2\1\1\1\|585.3|
+\\2\292.65\\\|
+~M|22.1#\AMDZ10axx|2\1\1\2\|60|
+\\1\60.00\\\|
+~M|22.1#\AMDZ.1b|2\1\1\3\|9|
+\\2\60.00\0.50\0.15\|
+~M|22.2#\UPCR.1cb|2\1\2\1\|1715.9|
+\\1\1715.90\\\|
+~M|22.2#\UPCM.1bcaccaaa|2\1\2\2\|201.6183|
+\\2.35\1715.90\\0.05\|
+~M|23.1#\AMMD.1ax|2\2\1\1\|4723.82|
+\\2\2361.91\\\|
+~M|23.2#\DDDV.4a|2\2\2\1\|2807.125|
+\\5\11228.50\\0.05\|
+~M|23.2#\UPCR.2b|2\2\2\2\|1815|
+\\1\1815.00\\\|
+~M|23.2#\UPCR.1cb|2\2\2\3\|9413.5|
+\\1\9413.50\\\|
+~M|23.2#\UPCM.1bcaccaaa|2\2\2\4\|1319.3488|
+\\2.35\11228.50\\0.05\|
+~M|25.1#\AMMD.1ax|2\3\1\1\|802.7|
+\\2\401.35\\\|
+~M|25.2#\UPCG.1a|2\3\2\1\|184.86|
+\\1\1232.40\\0.15\|
+~M|26.1#\AMMD.1a|2\4\1\1\|1554.12|
+\\1\1554.12\1.00\\|
+~M|26.1#\AMMR.3bax|2\4\1\2\|1554.12|
+\\1\1554.12\1.00\\|
+~M|26.1#\AMDZ10ax|2\4\1\3\|1554.12|
+\\1\1554.12\1.00\\|
+~M|26.2#\UPCG.1a|2\4\2\1\|310.824|
+\\1\1554.12\\0.20\|
+~M|26.3#\UPCR.1cb|2\4\3\1\|7008.1|
+\\1\7008.10\\\|
+~M|26.3#\UPCM.1bcaccaaa|2\4\3\2\|823.4518|
+\\2.35\7008.10\\0.05\|
+~M|26.4#\AMME.2bbb|2\4\4\1\|75.5|
+\\5\6.00\1.00\1.00\
+\\7\6.50\1.00\1.00\|
+~M|26.4#\DDDI.6a|2\4\4\2\|75.5|
+\\5\6.00\\\
+\\7\6.50\\\|
+~M|26.4#\DDDE.1ba|2\4\4\3\|40.75|
+\RELLENO SOBRE CAÑO (6 m longitud)\5\6.00\1.00\0.50\
+\RELLENO SOBRE CAÑO (6,5 m longitud)\7\6.50\1.00\0.50\
+\EMBOCADURA\24\0.50\0.50\0.50\|
+~M|26.4#\EISC16eax|2\4\4\4\|75.5|
+\\5\6.00\\\
+\\7\6.50\\\|
+~M|26.4#\127004|2\4\4\5\|24|
+\\24\\\\|
+~M|26.4#\AMMR.6dbbx|2\4\4\6\|30.2|
+\\5\6.00\1.00\0.40\
+\\7\6.50\1.00\0.40\|
+~M|28.1#\AMMD.1a|2\5\1\1\|669.9|
+\\1\669.90\1.00\\|
+~M|28.1#\AMMR.3bax|2\5\1\2\|669.9|
+\\1\669.90\1.00\\|
+~M|28.1#\AMDZ10ax|2\5\1\3\|669.9|
+\\1\669.90\1.00\\|
+~M|28.2#\UPCG.1a|2\5\2\1\|133.98|
+\\1\669.90\\0.20\|
+~M|28.3#\UPCR.1cb|2\5\3\1\|2938|
+\\1\2938.00\\\|
+~M|28.3#\UPCM.1bcaccaaa|2\5\3\2\|345.215|
+\\2.35\2938.00\\0.05\|
+~M|28.4#\AMME.2bbb|2\5\4\1\|56|
+\\8\7.00\1.00\1.00\|
+~M|28.4#\DDDI.6a|2\5\4\2\|56|
+\\8\7.00\\\|
+~M|28.4#\DDDE.1ba|2\5\4\3\|30|
+\RELLENO SOBRE CAÑO\8\7.00\1.00\0.50\
+\EMBOCADURA\16\0.50\0.50\0.50\|
+~M|28.4#\EISC16eax|2\5\4\4\|56|
+\\8\7.00\\\|
+~M|28.4#\127004|2\5\4\5\|16|
+\\16\\\\|
+~M|28.4#\AMMR.6dbbx|2\5\4\6\|22.4|
+\\8\7.00\1.00\0.40\|
+~M|29.1#\AMMD.1ax|2\6\1\1\|1372.4|
+\\2\686.20\\\|
+~M|29.2#\DDDV.4a|2\6\2\1\|698.65|
+\\5\2794.60\\0.05\|
+~M|29.2#\UPCR.1cb|2\6\2\2\|2794.6|
+\\1\2794.60\\\|
+~M|29.2#\UPCM.1bcaccaaa|2\6\2\3\|328.3655|
+\\2.35\2794.60\\0.05\|
+~M|29.3#\AMPC.3aabbx|2\6\3\1\|208|
+\\0.8\260.00\1.00\1.00\|
+~M|30.1#\AMMD.1ax|2\7\1\1\|1971.4|
+\\2\985.70\\\|
+~M|30.2#\DDDV.4a|2\7\2\1\|1158.325|
+\\5\4633.30\\0.05\|
+~M|30.2#\UPCR.1cb|2\7\2\2\|4633.3|
+\\1\4633.30\\\|
+~M|30.2#\UPCM.1bcaccaaa|2\7\2\3\|544.4128|
+\\2.35\4633.30\\0.05\|
+~M|30.3#\AMPC.3aabbx|2\7\3\1\|1577.12|
+\\2\985.70\0.80\1.00\|
+~M|30.4#\AMME.2bbb|2\7\4\1\|133|
+\\19\7.00\1.00\1.00\|
+~M|30.4#\DDDI.6a|2\7\4\2\|133|
+\\19\7.00\\\|
+~M|30.4#\DDDE.1ba|2\7\4\3\|71.25|
+\RELLENO SOBRE CAÑO\19\7.00\1.00\0.50\
+\EMBOCADURA\38\0.50\0.50\0.50\|
+~M|30.4#\EISC16eax|2\7\4\4\|133|
+\\19\7.00\\\|
+~M|30.4#\127004|2\7\4\5\|38|
+\\38\\\\|
+~M|30.4#\AMMR.6dbbx|2\7\4\6\|53.2|
+\\19\7.00\1.00\0.40\|

@@ -1,0 +1,548 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|6|
+~C|%01|%|Medios auxiliares|1|171015|0|
+~C|01.02|m²|Fresado de pavimento|6.01|270807|0|
+~D|01.02|M015\1\0.1\M001\1\0.02\O004\1\0.1\QAB0030\1\0.01\%01\1\0.01\|
+~C|02.05|m|Corte firme asfáltico.|1.79|171015|0|
+~D|02.05|O010040\1\0.1\QBH0020\1\0.02\%01\1\0.01\|
+~C|02.06|m³|Hormigón masa HM-20/F/20/X0|134.61|220415|0|
+~D|02.06|T01FAA0010\1\1\U060030\1\0.15\T01E0010\1\0.015\%01\1\0.01\|
+~C|4563|m²|Baldosa hidraúlica acera|57.78|171015|0|
+~D|4563|M01A0010\1\0.4\M01A0030\1\0.4\E33C0010\1\1.05\E01CA0010\1\0.05\E01E0010\1\0.01\%01\1\0.01\|
+~C|A02A0120|m³|Mortero industrial M 2,5|178.28|280410|3|
+~D|A02A0120|M01A0030\1\2.4\E01FG0090\1\1700\E01E0010\1\0.24\QAD0010\1\0.5\|
+~C|A05AB0020|m²|Encofrado y desencof. en losa y formación peldaños|19.35|110112|3|
+~D|A05AB0020|M01A0010\1\0.52\M01A0030\1\0.52\E01IB0010\1\0.003\E01IA0110\1\0.001\E01MA0020\1\0.02\E01DB0120\1\0.02\|
+~C|A05AG0020|m²|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|20.98|240624|3|
+~D|A05AG0020|M01A0010\1\0.47\M01A0030\1\0.47\E01IB0010\1\0.013\E01IA0110\1\0.001\E01MA0020\1\0.02\|
+~C|A06B0010|m³|Excavación en zanjas y pozos.|12.23|110325|3|
+~D|A06B0010|M01A0030\1\0.1\QAA0020\1\0.3\|
+~C|A06B0020|m³|Excavación manual en pozos.|49.5|200525|3|
+~D|A06B0020|M01A0030\1\3\|
+~C|A06D0020|m³|Carga mecánica, transporte tierras vertedero, camión, máx. 10 km|6.66|211117|3|
+~D|A06D0020|QAA0070\1\0.015\QAB0030\1\0.12\|
+~C|ACCESOELVERIL##||MODIFICACIÓN DE LA INCORPORACIÓN A LA AVD. DE LA UNIÓN EUROPEA|191512.18|270807|0|
+~D|ACCESOELVERIL##|CAPÍTULO 1\1\1\CAPÍTULO 2\1\1\CAPITULO 3\1\1\CAPITULO 4\1\1\CAPÍTULO 5\1\1\CAPÍTULO 6\1\1\|
+~C|ARQROTON|u|Arqueta distribución|367.16|101214|0|
+~D|ARQROTON|O002\1\1\O004\1\1\P26QA030\1\1\P26SV010\1\1\A05AG0020\1\1.3\P26SP070\1\1\P26PPL180\1\1\E15KC0010\1\1\E41B0010\1\1\%01\1\0.01\|
+~C|ASF001|m²|Barrido Pavimento|1.22|220415|0|
+~D|ASF001|O010040\1\0.05\M091\1\0.01\U030010\1\0.002\%01\1\0.01\|
+~C|BORACER|ml|Bordillo encintado aceras|47.98|171015|0|
+~D|BORACER|O010020\1\0.4\O010040\1\0.4\P29\1\1\%01\1\0.01\|
+~C|BORDMED|ml|Reposición Bordillos jardinera|37.1|171015|0|
+~D|BORDMED|O010020\1\0.5\O010040\1\0.5\E33LB0010\1\2.1\E01FB0090\1\0.3\%01\1\0.01\|
+~C|C03CB0010|t|Emulsión bituminosa en riego de adherencia, C60B3 ADH (ECR-1)|1010.13|290411|0|
+~D|C03CB0010|O010040\1\0.01\U030050\1\0.016\T01HB0030\1\1\%01\1\0.01\|
+~C|C03DB0010|t|Hormigón asfáltico AC 16 surf D (antiguo D-12)|33.18|101012|0|
+~D|C03DB0010|O010020\1\0.064\O010040\1\0.064\T01CB0010\1\0.6\T01CB0030\1\0.25\T01CB0050\1\0.1\U04C0010\1\0.019\U04A0020\1\0.032\U04B0040\1\0.019\U04B0035\1\0.019\U030020\1\0.007\%01\1\0.01\|
+~C|C03DB0100|t|Betún asfáltico B 50/70|925.25|310125|0|
+~D|C03DB0100|T01HA0030\1\1\|
+~C|C03DB0120|t|Filler cemento|185.35|310125|0|
+~D|C03DB0120|T01BA0010\1\1\|
+~C|C05A0010|m|Marca vial tráfico c/línea blanca o amaril a=0,10 m, reflectante|1.69|171015|0|
+~D|C05A0010|T06A0010\1\0.04\T06A0030\1\0.037\U060050\1\0.01\U030080\1\0.001\O010020\1\0.01\O010040\1\0.01\%01\1\0.01\|
+~C|C05A0070|m²|Marca vial tráfico, reflectante, p/signos: cebreado, islotes...|19.65|171015|0|
+~D|C05A0070|T06A0010\1\0.4\T06A0030\1\0.48\U060060\1\0.09\U030080\1\0.002\O010020\1\0.2\O010040\1\0.25\%01\1\0.01\|
+~C|C05BAB0060|ud|Reposición señal vertical zona afectada, clase RA 3|235.37|240511|0|
+~D|C05BAB0060|T06BAB0060\1\1\T06BC0050\1\1\T06BC0010\1\3\O010020\1\0.2\O010040\1\0.2\%01\1\0.01\|
+~C|C05CABA0020|ud|Baliza cilíndrica de h=750 mm|39.81|171015|0|
+~D|C05CABA0020|T06CAA0020\1\1\O010020\1\0.08\O010040\1\0.05\%01\1\0.01\|
+~C|CAPITULO 3#||ASFALTO|57786.08|290411|0|
+~D|CAPITULO 3#|C03DB0010\1\542.4\C03DB0100\1\29.83\C03DB0120\1\35.8\C03CB0010\1\2.26\|
+~C|CAPITULO 4#||JARDINERÍA|10293.21|010110|0|
+~D|CAPITULO 4#|D29HA0020\1\165\D29HA0050\1\450\D29HBB0030\1\1\U13EE005\1\40\D29CAB0010\1\200\D29HBA0050\1\3\D29HBC0010\1\25\D29HBE0010\1\15\ARQROTON\1\1\U12Q020\1\4\|
+~C|CAPÍTULO 1#||DEMOLICIONES|10683.01|270807|0|
+~D|CAPÍTULO 1#|D01E0050\1\700\01.02\1\462\D02C0010\1\24.8\RETIRADACÉSPE\1\60\D01D0090\1\30\LIMPIEZA SUEL\1\446.4\02.05\1\405\ASF001\1\462\RETIVALLA\1\149\|
+~C|CAPÍTULO 2#||REPOSICIONES|110270.64|280410|0|
+~D|CAPÍTULO 2#|D29DAB0050\1\30\D02D0020\1\18\02.06\1\76.34\C05A0010\1\1020\C05A0070\1\47\4563\1\525\BORDMED\1\240\BORACER\1\270\D29DCA0040\1\2\TRASLA\1\3\C05BAB0060\1\15\DIB\1\4\D14GB0010\1\30\D07AA0070\1\2\E27SD060\1\225\D12BAD0030\1\72\SUSTITAPA\1\1\SUSTITAP2\1\1\SUSTITAP3\1\1\FORMURO\1\125\R05AD0030\1\8\C05CABA0020\1\10\|
+~C|CAPÍTULO 5#||GESTIÓN DE RESIDUOS|1607.16|220425|0|
+~D|CAPÍTULO 5#|D37CC0080\1\7.5\D37CC0020\1\198\D37CB0010\1\150\D37B0060\1\10\U20CO020\1\2\|
+~C|CAPÍTULO 6#||SEGURIDAD Y SALUD|872.08|190715|0|
+~D|CAPÍTULO 6#|D32CA0010\1\5\D32CA0030\1\5\D32CB0010\1\100\D32CB0030\1\10\D32E0010\1\1\D27BAA0030\1\1\D32BB0040\1\20\D32CB0040\1\3\|
+~C|D01D0090|m|Retirada manual caz adoquín|17.2|171015|0|
+~D|D01D0090|M01A0030\1\1\QBC0010\1\0.1\%01\1\0.01\|
+~C|D01E0050|m²|Demolición mecánica pavimentos.|4.4|171015|0|
+~D|D01E0050|M01A0010\1\0.12\QAA0020\1\0.05\QAB0030\1\0.01\%01\1\0.01\|
+~C|D02C0010|m³|Excav. en zanjas, pozos cualquier terreno, medios mecánicos|17.4|171015|0|
+~D|D02C0010|M01A0030\1\0.1\QAA0020\1\0.3\QAB0030\1\0.1\%01\1\0.01\|
+~C|D02D0020|m³|Relleno medios mecánicos zahorra atificial|24.18|171015|0|
+~D|D02D0020|M01A0030\1\0.01\QAA0070\1\0.03\QBD0020\1\0.2\QAF0010\1\0.01\E01CG0060\1\1\%01\1\0.01\|
+~C|D07AA0070|u|Conexión/entronque de cuneta a arquetas de desagüe|124.4|280410|0|
+~D|D07AA0070|M01A0010\1\1\M01A0030\1\1\A02A0120\1\0.5\%01\1\0.01\|
+~C|D12BAD0030|m²|Forrado muro existente piedra natural|106.65|110112|0|
+~D|D12BAD0030|M01A0010\1\1.25\M01A0030\1\1.25\E34AAA0010\1\0.7\E01FA0140\1\6\E01FB0090\1\0.8\E01E0010\1\0.001\A05AB0020\1\1\%01\1\0.01\|
+~C|D14GB0010|m|Tubería corrugada camisa|5.82|171015|0|
+~D|D14GB0010|E22CAC0040\1\1\M01B0050\1\0.1\M01B0060\1\0.1\%01\1\0.01\|
+~C|D27BAA0030|ud|Extintor portátil de polvo polivalente, 9 kg, fuegos ABC|68.53|200525|0|
+~D|D27BAA0030|M01A0030\1\0.2\E26BAA0030\1\1\|
+~C|D29CAB0010|m|Tubería PE BD, DN-16 mm, p/microirrigación, i/goteros c/50 cm|3.96|171015|0|
+~D|D29CAB0010|M01B0050\1\0.1\E24BAA0100\1\1\E27B0010\1\0.2\E27B0030\1\0.2\%01\1\0.01\|
+~C|D29DAB0050|m|Tub. saneam. PEAD D250 Condusan (T.P.P.)|29.52|171015|0|
+~D|D29DAB0050|M01A0010\1\0.04\M01A0030\1\0.06\E28EC0050\1\1\E01CA0020\1\0.7\QAC0010\1\0.01\%01\1\0.01\|
+~C|D29DCA0040|m|Imbornal aguas pluviales horm., a=0,45 m y h=0,30 m, reja fund.|385.75|171015|0|
+~D|D29DCA0040|M01A0030\1\2\M01A0010\1\1.5\A06B0010\1\0.55\A06D0020\1\0.33\A05AG0020\1\1.3\E28BFA0015\1\1.43\%01\1\0.01\|
+~C|D29HA0020|m³|Vertido y extendido de tierra vegetal medios mecánicos|20.58|171015|0|
+~D|D29HA0020|M01A0030\1\0.1\QAA0070\1\0.15\E30AA0010\1\1\%01\1\0.01\|
+~C|D29HA0050|m²|Vertido y extendido de picón en jardines medios mecánicos|3.51|171015|0|
+~D|D29HA0050|M01A0030\1\0.1\QAB0060\1\0.1\E01CD0010\1\0.08\%01\1\0.01\|
+~C|D29HBA0050|ud|Plantación de palmera BUDETIA h=2 m m30|194.07|171015|0|
+~D|D29HBA0050|M01A0010\1\0.3\M01A0030\1\0.3\E30BC0010\1\1\E30AA0010\1\0.22\%01\1\0.01\|
+~C|D29HBB0030|ud|Plantación de Flamboyant h=2-2,5 m, contenedor 17 l|107.81|171015|0|
+~D|D29HBB0030|M01A0010\1\1\M01A0030\1\1\E30BA0030\1\1\E30CA0010\1\1\E30AA0010\1\0.22\%01\1\0.01\|
+~C|D29HBC0010|ud|Plantación de Metrosideros h=40/60 cm|27.35|171015|0|
+~D|D29HBC0010|M01A0010\1\0.1\M01A0030\1\0.2\E30BB0010\1\1\E30AA0010\1\0.06\%01\1\0.01\|
+~C|D29HBE0010|ud|Plantación de chamaerops humilis|67.73|171015|0|
+~D|D29HBE0010|M01A0010\1\0.1\M01A0030\1\0.2\E30BD0010\1\1\E30AA0010\1\0.06\%01\1\0.01\|
+~C|D32BB0040|ud|Valla metálica modular, tipo Ayuntamiento, de 2,50x1,10 m|8.28|200525|0|
+~D|D32BB0040|M01A0030\1\0.1\E38BB0010\1\0.1\|
+~C|D32CA0010|ud|Señal de cartel obras, PVC, con soporte metálico|7.5|190715|0|
+~D|D32CA0010|M01A0030\1\0.2\E38CA0030\1\1\|
+~C|D32CA0030|ud|Cartel indicativo de riesgo de PVC, con soporte metálico|41.88|211117|0|
+~D|D32CA0030|M01A0030\1\0.2\E38CA0020\1\1\E38CA0010\1\1\A06B0020\1\0.1\|
+~C|D32CB0010|m|Cinta de balizamiento bicolor|0.92|190715|0|
+~D|D32CB0010|M01A0030\1\0.05\E38CB0020\1\1\|
+~C|D32CB0030|ud|Cono de señalización reflectante|11.21|190715|0|
+~D|D32CB0030|M01A0030\1\0.05\E38CB0060\1\1\|
+~C|D32CB0040|ud|Lámpara para señalización de obras con soporte metálico|26.48|200525|0|
+~D|D32CB0040|M01A0030\1\0.05\E38CB0050\1\1\|
+~C|D32E0010|ud|Botiquín metálico tipo maletín, con contenido sanitario|57.67|210525|0|
+~D|D32E0010|E38E0010\1\1\|
+~C|D37B0060|u|Transporte residuos a instalac. autorizada|49.97|220425|0|
+~D|D37B0060|QAB0120\1\1\|
+~C|D37CB0010|t|Coste entrega residuos de hormigón a instalación de valorización|2|220425|0|
+~D|D37CB0010|E41CA0010\1\1\|
+~C|D37CC0020|t|Coste entrega residuos de mezclas bituminosas a instalación de v|2|220425|0|
+~D|D37CC0020|E41CA0090\1\1\|
+~C|D37CC0080|t|Coste entrega residuos de metálicos a instalación de valori|2|220425|0|
+~D|D37CC0080|E41CA0150\1\1\|
+~C|DIB|m²|Termoplásticos direccionales|460.4|171015|0|
+~D|DIB|PICT\1\1\O010040\1\0.05\%01\1\0.01\|
+~C|E01CA0010|m3|Arena seca|36.23|110425|3|
+~C|E01CA0020|m³|Polvillo lecho tubos|12.87|020124|3|
+~C|E01CD0010|m³|Picón fino avitolado/cribado (p/atezados...)|15|200525|3|
+~C|E01CG0060|m³|Zahorra artificial (todo en uno)|21.45|160424|3|
+~C|E01DB0120|l|Desencofrante concentrado, D 120, Würth|8.27|110112|3|
+~C|E01E0010|m³|Agua|1.84|211117|3|
+~C|E01FA0140|kg|Adhesivo cementoso C 2TE S1, gris, p/rev y pav int/ext, PEGOLAND|0.54|070420|3|
+~C|E01FB0090|kg|Mortero de rejuntado cementoso mejorado, CG 2, color, juntas 2-1|0.81|250321|3|
+~C|E01FG0090|kg|Mortero seco M 2,5 p/albañilería|0.08|280410|3|
+~C|E01IA0110|m³|Madera pino gallego|375|240624|3|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350|240624|3|
+~C|E01MA0020|kg|Clavos 2"|2.5|240624|3|
+~C|E15KC0010|ud|Llave de paso|9.04|250321|3|
+~C|E22CAC0040|m|Tubería PE (rojo) doble pared DN 110 mm, p/canal. eléctr.|2.36|040225|3|
+~C|E24BAA0100|m|Tubería PE-40, B.D. PN 6 D=32mm Tuplen|2.09|150425|3|
+~C|E26BAA0030|ud|Extint port polvo poliv 9 kg ABC|65.23|210525|3|
+~C|E27B0010|m|Tubería PE B.D. p/microirrigación D=16 mm, Tuplen|0.24|250321|3|
+~C|E27B0030|ud|Gotero de 4 l/h, Key clip|0.16|250321|3|
+~C|E27SD060|m2|Pintado Rojo suelo pasarela|23.82|171015|0|
+~D|E27SD060|O01OB230\1\0.2\O01OB240\1\0.2\P25RO160\1\2\P25WW220\1\0.08\%01\1\0.01\|
+~A|E27SD060|capa\marco\producción\técnica\soporte\tanque\contenedor\envase\espátula\aplicación\potable\círculo\preparación\componente\alimentar\industrial\disolución\limpieza\resina\anticorrosivo\esmalte\juno\satinado\agua\epoxi\disolvente\protección\interior\base\pintura\|
+~C|E28BBB0030|ud|Tapa/rejilla dimensión igual existent, Composite C-250, NIXMUR21|217|121120|3|
+~C|E28BC0110|ud|Tapa saneamiento Norinco Twino SR 600CL|305.28|070425|3|
+~C|E28BCA0055|ud|Tapa cuatrada 400x400 mm fund dúctil, D-400, TRUCK 400, EJ-NORIN|183.69|070425|3|
+~C|E28BCA0060|ud|Tapa cuatrada 500x500 mm fund dúctil, D-400, TRUCK 500, EJ-NORIN|242.36|070425|3|
+~C|E28BFA0015|ud|Reja articulada plana y marco rectangular, fundición dúctil, C-2|200.3|240317|3|
+~C|E28EC0050|m|Tubería saneam. PEAD SN8 D 250 mm, Condusan (T.P.P.)|18.21|110325|3|
+~C|E30AA0010|m³|Tierra vegetal|12.1|200525|3|
+~C|E30BA0030|ud|Delonix regia (Flamboyant) h=2-2,5 m, contenedor 17 l|58.35|110325|3|
+~C|E30BB0010|ud|Metrosideros h=40/60 cm, contenedor 4 l|21.3|130325|3|
+~C|E30BC0010|ud|Livistona Chinesis h=2 m conten. M30|179.28|130325|3|
+~C|E30BD0010|ud|Chamaerops Humilis|61.28|200525|3|
+~C|E30CA0010|ud|Tutor madera tratada p/ext l=3 m i/acces sujec|11.7|250321|3|
+~C|E33C0010|m²|losa graniblock 60*40*5 ecogranic|39.78|110425|3|
+~C|E33LB0010|ud|Bordillo jardín de hormigón 45x45x30cm|9.27|310325|3|
+~C|E34AAA0010|m³|Piedra natural lugar oscura, lado < 300 mm (precio medio)|56.87|150425|3|
+~C|E34AAC0010|m|Albardillla basalto gris al corte,2cantos biselados 60*4*40largo|72.26|070425|3|
+~C|E38BB0010|ud|Valla metálica amarilla de 2,50x1 m|66.28|210525|3|
+~C|E38CA0010|ud|Soporte metálico para señal.|31.23|211117|3|
+~C|E38CA0020|ud|Señal obligatoriedad, prohibición y peligro|2.4|211117|3|
+~C|E38CA0030|ud|Señal cartel obras, PVC, 45x30 cm|4.2|190715|3|
+~C|E38CB0020|m|Cinta bicolor rojo-blanco, balizamiento|0.09|190715|3|
+~C|E38CB0050|ud|Lámpara intermitente p/señaliz. obras|25.65|210525|3|
+~C|E38CB0060|ud|Cono de señalización reflectante 50 cm|10.38|190715|3|
+~C|E38E0010|ud|Botiquín metál. tipo maletín c/contenido|57.67|210525|3|
+~C|E41B0010|ud|p.p. pequeño material, niple latón, tapón etc|9.85|190123|3|
+~C|E41CA0010|t|Tasa gestor aut. valorización residuos hormigón, LER 170107|2|220425|3|
+~C|E41CA0090|t|Tasa gestor aut. valorización resid. mez. bitum. asfalto sin con|2|220425|3|
+~C|E41CA0150|t|Tasa gestor aut. valorización residuos metálicos, LER 170405|2|220425|3|
+~C|FORMURO|m|Formación murete piedra del lugar|122.2|110112|0|
+~D|FORMURO|M01A0010\1\0.7\M01A0030\1\0.7\E34AAA0010\1\0.15\A05AB0020\1\0.75\E34AAC0010\1\1\E01FA0140\1\3\QAB0030\1\0.005\%01\1\0.01\|
+~C|LIMPIEZA SUEL|m²|Limpieza pasarela|1.97|171015|0|
+~D|LIMPIEZA SUEL|M01A0030\1\0.08\QBG0010\1\0.06\%01\1\0.01\|
+~C|M001|h|Pala cargadora|34.33|270807|2|
+~C|M015|h|Fresadora de pavimentos|31.09|040220|2|
+~C|M01A0010|h|Oficial primera|17.53|200525|1|
+~C|M01A0030|h|Peón|16.5|200525|1|
+~C|M01B0050|h|Oficial|17.53|200525|1|
+~C|M01B0060|h|Ayudante|16.5|200525|1|
+~C|M091|h.|Barredora mecánica|31|010220|2|
+~G|M091|M091.png\|
+~C|M13O470|mes|Alquiler contenedor RCD 8 m3|152.74|220425|2|
+~A|M13O470|alquiler\contenedor\|
+~C|O002|h|Oficial de 1ª|17.53|200525|1|
+~C|O004|h|Peón|16.5|200525|1|
+~C|O010020|h|Oficial primera|17.53|200525|1|
+~C|O010040|h|Peón|16.5|200525|1|
+~C|O01A0010|h|Oficial primera|17.53|200525|1|
+~C|O01A0030|h|Peón|16.5|200525|1|
+~C|O01OA070|h|Peón ordinario|16.5|200525|1|
+~A|O01OA070|ordinario\|
+~C|O01OB230|h|Oficial 1ª pintura|17.53|200525|1|
+~A|O01OB230|pintura\|
+~C|O01OB240|h|Ayudante pintura|16.5|200525|1|
+~A|O01OB240|ayudante\pintura\|
+~C|O01OB270|h|Oficial 1ª|17.53|200525|1|
+~A|O01OB270|jardinería\|
+~C|O01OB280|h|Peón|16.5|200525|1|
+~A|O01OB280|jardinería\|
+~C|P01DW050|m3|Agua|1.27|010110|3|
+~A|P01DW050|agua\|
+~C|P25RO160|kg|Mortero acrílico Synthesport 495 Track, 2 manos|8.35|030225|3|
+~A|P25RO160|juno\agua\esmalte\epoxi\|
+~G|P25RO160|P25RO160.jpg\|
+~C|P25WW220|u|Pequeño material|0.91|270317|3|
+~A|P25WW220|material\|
+~C|P26PPL180|u|Collarín hierro D=110 mm|25.28|190123|3|
+~A|P26PPL180|collarín\polipropileno\|
+~C|P26QA010|u|Arqueta rectangular plástico 1 válvula c/tapa|38.98|150425|3|
+~A|P26QA010|arqueta\plástico\válvula\|
+~C|P26QA030|u|Arqueta rectangular plástico mod. JUMBO 70*53.2*31.6|107.28|190123|3|
+~A|P26QA030|plástico\arqueta\estándar\|
+~C|P26SP070|u|Programador TBOS 4 estaciones BT-LT|108.98|190123|3|
+~A|P26SP070|programador\electrónico\|
+~C|P26SV010|u|Electroválvula PGA 2" 9V|41.79|101214|3|
+~A|P26SV010|electroválvula\|
+~C|P28DA130|kg|Substrato vegetal fertilizado|0.91|020116|3|
+~A|P28DA130|vegetal\|
+~C|P28EE005|u|Adelfa Enana 0,4-0,6 m contenedor|14|050325|3|
+~A|P28EE005|contenedor\|
+~C|P29|ud|bordillo ecogranic 100*20*25 veteado tierra|33.89|110425|3|
+~C|PICT|ud|Pictograma|455.01|210525|3|
+~C|QAA0020|h|Retroexcavadora 72 kW|35.27|110325|2|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 114 kW|44.23|211117|2|
+~C|QAB0030|h|Camión|49.97|220425|2|
+~C|QAB0060|h|Dumper 1500 kg|6.15|250321|2|
+~C|QAB0120|ud|Transporte camión bañera|49.97|220425|2|
+~C|QAC0010|h|Camión grúa 20 t|32.48|211117|2|
+~C|QAD0010|h|Hormigonera portátil 250 l|4.48|211117|2|
+~C|QAF0010|h|Camión caja fija con cisterna/agua de 10 t|42.33|211117|2|
+~C|QBC0010|h|Martillo eléctrico manual picador.|5.25|250321|2|
+~C|QBD0020|h|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|2.84|070420|2|
+~C|QBG0010|h|Hidrolimpiadora portatil|10.45|210525|2|
+~C|QBH0020|h|Cortadora Pavimento|6|310325|2|
+~C|R05AD0030|m²|Reparación estruct. hormigón en muros/pilares i/saneam. armadura|65.31|171015|0|
+~D|R05AD0030|O01A0010\1\1\O01A0030\1\1\U35LAD0020\1\0.6\U01GG0010\1\0.5\U01FEA0020\1\1.8\%01\1\0.01\|
+~C|RETIRADACÉSPE|m2|Retirada de césped y traslado|10.05|171015|0|
+~D|RETIRADACÉSPE|M01A0030\1\0.3\QAB0030\1\0.1\%01\1\0.01\|
+~C|RETIVALLA|ml|Retirada barrera segurida existente|3.4|270807|0|
+~D|RETIVALLA|O010040\1\0.1\QBC0010\1\0.1\M001\1\0.02\QAB0030\1\0.01\%01\1\0.01\|
+~C|SUSTITAP2|ud|Sustitución tapa/marco por rotura de las existentes|279.23|171015|0|
+~D|SUSTITAP2|M01A0010\1\1\M01A0030\1\1\E28BCA0060\1\1\P25WW220\1\0.08\%01\1\0.01\|
+~C|SUSTITAP3|ud|Sustitución tapa/marco por rotura de las existentes|219.97|171015|0|
+~D|SUSTITAP3|M01A0010\1\1\M01A0030\1\1\E28BCA0055\1\1\P25WW220\1\0.08\%01\1\0.01\|
+~C|SUSTITAPA|ud|Susitución tapa/marco por rotura de las existentes|342.77|171015|0|
+~D|SUSTITAPA|M01A0010\1\1\M01A0030\1\1\E28BC0110\1\1\P25WW220\1\0.08\%01\1\0.01\|
+~C|T01BA0010|t|Filler cemento|185.35|310125|3|
+~C|T01CB0010|t|Arido machaqueo 0-4 mm|16.28|150425|3|
+~C|T01CB0030|t|Arido machaqueo 4-8 mm|15.28|150425|3|
+~C|T01CB0050|t|Arido machaqueo 8-16 mm|14.39|150425|3|
+~C|T01E0010|m³|Agua|1.84|211117|3|
+~C|T01FAA0010|m³|Horm prep HM-20/F/20/X0|132.28|150425|3|
+~C|T01HA0030|t|Betún asfáltico B 50/70|925.25|310125|3|
+~C|T01HB0030|t|Emulsión bituminosa catiónica tipo C60B3 ADH (ECR-1)|999.25|150425|3|
+~C|T06A0010|l|Pintura p/señalización horizontal de viales, PALVEROL|21.38|200924|3|
+~C|T06A0030|kg|Microesferas vidrio|3.9|160424|3|
+~C|T06BAB0060|ud|Señal, clase RA3|185|200525|3|
+~C|T06BC0010|m|Poste 80 x 40 x 2 mm acero galv.|12.84|240511|3|
+~C|T06BC0050|ud|Tornillería y piezas especiales|2.71|240511|3|
+~C|T06CAA0020|ud|Baliza cilíndrica de h=750 mm|37.19|280425|3|
+~C|TRASLA|ud|Traslado de arquetas afectadas existentes|315.63|171015|0|
+~D|TRASLA|M01A0030\1\2\M01A0010\1\1.5\A06B0010\1\0.55\A06D0020\1\0.33\A05AG0020\1\1.3\E28BBB0030\1\1\%01\1\0.01\|
+~C|U01FEA0020|kg|Mortero p/reparación estruct hormig., Sika MonoTop-612|3.2|280425|3|
+~C|U01GG0010|kg|Adhesivo unión hormigón fresco/endurecido, Sikadur-32 EF.|31.28|280425|3|
+~C|U030010|h|Camión basculante 15 t|33.07|220415|2|
+~C|U030020|h|Camión basculante 20 t|40.39|101012|2|
+~C|U030050|h|Camión bituminador|44.28|290411|2|
+~C|U030080|h|Furgón de 3,5 t|15.16|211117|2|
+~C|U04A0020|h|Extendedora asfálticas de cadenas, 129 kW|105.29|030225|2|
+~C|U04B0035|h|Compactador de aglomerado asfáltico vibratorio, 97 kW|48.29|030225|2|
+~C|U04B0040|h|Compactador de neumáticos, 98 kW|57.28|030225|2|
+~C|U04C0010|h|Planta de mezclas asfálticas en caliente|525.36|310125|2|
+~C|U060030|h|Vibrador eléctrico|6.45|220415|2|
+~C|U060050|h|Máquina pintabandas autopropuls airless|30.31|211117|2|
+~C|U060060|h|Máquina pintabandas no autoprop airless|15.16|211117|2|
+~C|U12Q020|u|ARQUETA PLÁSTICO 3 ELECTROVÁLVULAS C/TAPA|83.58|171015|0|
+~D|U12Q020|O01OA070\1\1\P26QA010\1\1\A05AG0020\1\1.3\%01\1\0.01\|
+~A|U12Q020|riego\planta\accesorio\arqueta\electroválvula\tierra\plástico\|
+~G|U12Q020|U12Q020.jpg\|
+~C|U13EE005|u|Adelfa Enana 0,40-0,60 m|21.32|010110|0|
+~D|U13EE005|O01OB270\1\0.2\O01OB280\1\0.2\P28EE005\1\1\P28DA130\1\0.3\P01DW050\1\0.02\%01\1\0.01\|
+~A|U13EE005|medio\riego\contenedor\suministro\alcorque\plantación\|
+~G|U13EE005|U13EE005.jpg\|
+~C|U20CO020|mes|ALQUILER CONTENEDOR RCD 8|152.74|220425|0|
+~D|U20CO020|M13O470\1\1\|
+~A|U20CO020|contenedor\residuo\medio\ambiente\alquiler\demolición\regulación\producción\construcción\permiso\|
+~C|U35LAD0020|kg|Revestimiento protección armadura, SikaTop Armatec-110 EpoCem|15.39|280425|3|
+~T|01.02|Fresado de pavimento asfáltico mediante medios mecánicos, en un espesor variable, máximo de 15 cm, según necesidades exigidas en el replanteo de obra incluyendo fresado, limpieza y carga de escombros, y transporte a vertedero, dejando la superficie totalmente preparada para ejecutar el nuevo asfalto.
+|
+~T|02.05|Corte completo del firme asfáltico existente incluso tierras, nivelación, humectación y compactación de la superficie resultante, según artículo 302 del PG-3.  Retirada y carga de residuos de cualquier origen sobre camión y retirada a vertedero con canón.|
+~T|02.06|Vertido y moldeado de hormigón en masa para formación de solera o en muros, con hormigón HM-20/F/20/X0, incluso elaboración, puesta en obra, vibrado, curado, nivelación y prepación de la superficie y formación de juntas de dilatación, según EHE-08. 
+
+|
+~T|4563|Reposición de Piezas modulares de hormigón de alta resistencia 60*40*5 ecogranic o equivalente, con certificado de producto Applus. Fabricadas con áridos silicios, graníticos o basálticos, utilizando en su fabricación hasta un 20% de material reciclado y con capacidad descontaminante del aire de Óxidos Nitrosos y otros contaminantes, siendo Clase 3 según Norma UNE 127197-1 2013. La tecnología patentada ecoGranic se aplica en masa a la capa superior de las baldosas (de 7 a 12 mm de espesor) garantizando una máxima y permanente efectividad descontaminante durante más de 25 años, a pesar de los habituales procesos de abrasión. La cara vista, además, contiene aditivos sellantes de tono e impermeabilizantes en profundidad, mejorando su envejecimiento y limpieza. La densidad media de estas piezas es de 2,25g/cm3. Las tolerancias dimensionales de estas piezas son: Espesor ±3 mm - Anchura ±1,0 mm - Longitud ±1,5 mm. 
+Las losas ecoGranic tienen una absorción total de agua . 6 % otorgándole una clase 2/B. Su resistencia al desgaste por abrasión es clase 4/I. El valor USRV de la resistencia al deslizamiento/resbalamiento depende del acabado de la cara vista, por lo que oscila entre el 68 USRV (Liso) y el 120 USRV (Árido visto). acabados:  Veteado, color: arena 
+ Se incluye preparación de terreno, solera con hormigón en masa HM-20, y colocación y recibido de losetas sobre capa de 0.05 cm arena, totalmente terminado. El precio que se fija para la baldosa es el mismo para la lisa, como para la de botones como para la direccional. El color de las baldosas de pavimento táctil o direccional será veteado color oceáno.|
+~T|A02A0120|Mortero industrial seco M 2,5 (UNE-EN 998-2), confeccionado con hormigonera, s/RC-08.|
+~T|A05AB0020|Encofrado y desencofrado en muros a una cara y 3.5 m. alt.(8 puestas) i/desencofrante.|
+~T|A05AG0020|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|
+~T|A06B0010|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~T|A06B0020|Excavación manual en pozos en cualquier clase de terreno con acopio de escombros resultantes al borde.|
+~T|A06D0020|Carga mecánica y transporte de tierras a vertedero, con camión de 18 Tn, con un recorrido máximo de 10 Km.|
+~T|ARQROTON|Colocación de arqueta prefabriada rectangular de plástico modelo VB JUMBO de dimensiones 70*53.2*31.6  con cierre, incluida la excavación para su colocación, instalación y conexionado de dos electroválvulas 2 pulgada 9V modelo PGA, un programador modelo TBOS 4 BT-LT, y sus elementos accesorios que resultaren necesario para su conexionado y total funcionamiento incluso formación de solera y paredes para su sustento de 0,1m de espesor en hormigón. O modelos equivalentes a los comentados.
+|
+~T|ASF001|Tratamiento de choque, por medios mecánicos y/o manuales, que incluye:
+a)  Barrido  de la capa de rodaura existente previa aplicación de la emulsión termoadherente.
+b) Personal, medios auxiliares, maquinaria pesada, ligera, útiles, herramientas, y todos los materiales y operaciones necesarias para su acabado y costes indirectos.
+|
+~T|BORACER|Reposición de Piezas modulares de hormigón de alta resistencia 100*20*25 ecogranic o equivalente, con certificado de producto Applus. Fabricadas con áridos silicios, graníticos o basálticos, utilizando en su fabricación hasta un 20% de material reciclado y con capacidad descontaminante del aire de Óxidos Nitrosos y otros contaminantes, siendo Clase 3 según Norma UNE 127197-1 2013. La tecnología patentada ecoGranic se aplica en masa a la capa superior de las baldosas (de 7 a 12 mm de espesor) garantizando una máxima y permanente efectividad descontaminante durante más de 25 años, a pesar de los habituales procesos de abrasión. La cara vista, además, contiene aditivos sellantes de tono e impermeabilizantes en profundidad, mejorando su envejecimiento y limpieza. La densidad media de estas piezas es de 2,25g/cm3. Las tolerancias dimensionales de estas piezas son: Espesor ±3 mm - Anchura ±1,0 mm - Longitud ±1,5 mm. 
+Las losas ecoGranic tienen una absorción total de agua . 6 % otorgándole una clase 2/B. Su resistencia al desgaste por abrasión es clase 4/I. El valor USRV de la resistencia al deslizamiento/resbalamiento depende del acabado de la cara vista, por lo que oscila entre el 68 USRV (Liso) y el 120 USRV (Árido visto). acabados:  Veteado, color: tierra 
+ Se incluye preparación de terreno, solera con hormigón en masa HM-20, y colocación a hueso (sin rejuntado), totalmente terminado.|
+~T|BORDMED|Colocación de bordillo en parterre de jardinera, totalmente terminado incluso rejuntado con cemento propio para rejuntado. |
+~T|C03CB0010|Emulsión bituminosa tipo C60B3 ADH (antigua ECR-1), empleada en riego de adherencia, totalmente colocada, según artículos 531 y 532, respectivamente, del PG-3.|
+~T|C03DB0010|Mezcla bituminosa en caliente tipo hormigón bituminoso, densa, AC 16 surf D (antiguo D-12), con  marcado CE según UNE-EN 13108-1, excepto ligante y filler de aportación, para capa de rodadura, incluso fabricación, transporte, extendido, compactado y nivelado, totalmente colocada, según artículo 542 del PG-3.|
+~T|C03DB0100|Betún asfáltico B 50/70, con  marcado CE según UNE-EN 12591, a emplear en mezclas asfálticas, según artículo 211 del PG-3.|
+~T|C03DB0120|Filler de aportación compuesto por cemento, empleado en mezclas bituminosas en caliente.|
+~T|C05A0010|Marca vial para tráfico, con línea blanca o amarilla de 0,10 m de ancho, reflectante, aplicada con máquina pintabandas, incluso premarcaje, según artículo 700 del PG-3. La disposición última de las marcas y señales viales las determinará en última instancia la D.F según necesidades de ejecución.
+|
+~T|C05A0070|Marca vial para tráfico, reflectante, para signos: cebreado, islotes,stops, cedas... aplicada con máquina pintabandas, incluso premarcaje, según artículo 700 del PG-3. La disposición última de las marcas y señales viales las determinará en última instancia la D.F según necesidades de ejecución.|
+~T|C05BAB0060|Señal vertical circular/triangular/octogonal incluso panel complementario S-860 de chapa de acero de 1,8 mm de espesor, de diámetro 900 mm en caso de ser circular, sino las medidas según norma de la señal trianular u otraque corresponda, retrorreflectante de clase RA 3 según norma 8.1-IC, incluso poste de acero galvanizado de 80 x 40 x 2 mm, accesorios de unión y dado de cimentación. Colocada, según artículo 701 del PG-3. Se contemplan trabajos de retirada de las señales viejas si resultara necesario.|
+~T|C05CABA0020|Baliza cilíndrica de 750 mm de altura, retroreflectante, según artículo 703 PG-3. Colocada. Delante acceso murete|
+~T|D01D0090|Retirada, traslado y reposición del caz , mediante medios manuales y herramientas ligeras, con martillo eléctrico manual, preparación del terreno, incluso limpieza y acopio de escombros a pie de obra.|
+~T|D01E0050|Demolición mecánica de pavimentos y carga de escombros sobre camión.|
+~T|D02C0010|Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado.|
+~T|D02D0020|Relleno con medios mecánicos, con productos de préstamo, compactado por capas de 30 cm mediante medios mecanicos, al 95% del Proctor modificado, incluso regado según el artículo 332 del PG-3.|
+~T|D07AA0070|Trabajos de conexión de las arquetas a trasladar con el punto de vertido . Consistirá en la ejecución de todos los trabajos necesarios que aseguren el vertido de las aguas en las arquetas existentes. |
+~T|D12BAD0030|Forrado con piedra natural del lugar, recibida con mortero de cemento cola sobre muro existente previamente elminado el enfoscado mediante picado del mismo y  cortes, rejuntado con mortero preparado flexible y limpieza, incluso la coronación.|
+~T|D14GB0010|Nueva Tubo corrugado de doble pared, lisa interior y corrugado exterior, de polietileno de alta densidad, D=110 mm, para conducción de cables en instalaciones enterradas, resistencia a la compresión Tipo 450N, resistencia al impacto Normal, s/UNE-EN 61386-24 con p.p. de piezas especiales, totalmente instalada. A utilizar en caso de rotura de la existente o por mayores necesidades de la misma debido a su traslado. |
+~T|D27BAA0030|Extintor portátil de polvo químico polivalente contra fuegos A B C, de 9 kg de agente extintor, con soporte, válvula de disparo, difusor y manómetro, incluídas fijaciones a la pared, totalmente instalado. Según C.T.E. DB SI.|
+~T|D29CAB0010|Tubería de polietileno de baja densidad de D=32 mm, Tuplen o equivalente, para red riego ppal incluso la parte proporcional de microirrigación (riego por goteo), incluso acople de goteros de 4 l/h cada 50 cm, p.p. de accesorios, colocada. Se incluyen trabajos de localizaciónde arquetas de riego existente y su conexión a la red existente. |
+~T|D29DAB0050|Canalización bajo caz si existe mediante Tubería de saneamiento de polietileno de alta densidad, SN-8 (rigidez anular nominal 8 kN/m²), según UNE-EN 13476, Condusan (T.P.P. Tuberías y perfiles plásticos) o equivalente, de D 250 mm, compuesta de dos capas: una exterior en color negro y corrugada y una interior lisa y en color blanco, con junta elástica, enterrada en zanja, con p.p. de pequeño material, incluso solera de polvilio de 10 cm de espesor, nivelación del tubo, sin incluir excavación ni relleno de la zanja. Totalmente instalada y probada.
+Conexiones imbornales puntuales en caz existente al trasladarlos.|
+~T|D29DCA0040|Imbornal de recogida de aguas pluviales, en calzadas, de dimensiones interiores: ancho 0,45 m y h=0,30 m, ejecutado con paredes y solera de hormigón en masa de fck=15 N/mm² de 15 cm de espesor, con marco y reja reforzada, C 250, s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos y recubrimiento de hormigón en los 4 últimos metros del tubo, s/ordenanzas municipales.
+|
+~T|D29HA0020|Tierra vegetal incluso suministro a pie de obra, vertido, extendido con pala cargadora y perfilado a mano.|
+~T|D29HA0050|Picón fino avitolado, en jardines, con un espesor de 6/8 cm, incluso vertido, extendido por medios mecánicos y perfilado a mano.|
+~T|D29HBA0050|Livistona Buddetia  de h=2 m O SIMILAR, en contenedor de 17 l, incluso suministro, excavación manual de hoyo de 0,60x0,60x0,60 m, aporte de tierra vegetal y plantación.|
+~T|D29HBB0030|Delonix regia (Flamboyant), de h=2-2,5 m, con un calibre mínimo (perímetro) de 10/12 cm, en contenedor de 17 l, incluso suministro, excavación manual de hoyo de 0,60x0,60x0,60 m, entutorado, aporte de tierra vegetal y plantación.|
+~T|D29HBC0010|Metrosideros tommasi M-20 O SIMILAR  de h=40/60 cm, incluso suministro, excavación manual de hoyo de 0,40x0,40x0,40 m, situados a 2 metros entre sí y a 1m del bordillo, aporte de tierra vegetal y plantación.|
+~T|D29HBE0010|Chamaerops humilis o similar de h=1m M20 , en contenedor, incluso suministro, excavación manual de hoyo de 0,6x0,60x0,60 m, aporte de tierra vegetal y plantación.|
+~T|D32BB0040|Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada.|
+~T|D32CA0010|Señal de cartel de obras, de PVC, con soporte metálico, (amortización = 100 %), incluso colocación y desmontaje.|
+~T|D32CA0030|Cartel indicativo de riesgo, con soporte metálico de 1,3 m de altura, (amortización = 100 %) incluso colocación, apertura de pozo, hormigón de fijación, y desmontado.|
+~T|D32CB0010|Cinta de balizamiento, bicolor (rojo y blanco), (amortización = 100 %), incluso colocación y desmontaje.|
+~T|D32CB0030|Cono de señalización reflectante de 60 cm de altura, incluso colocación y posterior retirada.|
+~T|D32CB0040|Lámpara para señalización de obras con soporte metálico y pilas, i/colocación y desmontaje.|
+~T|D32E0010|Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas.|
+~T|D37B0060|Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión bañera o similar. |
+~T|D37CB0010|Coste de entrega de residuos de hormigón limpios (tasa vertido), con código 170107 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011.|
+~T|D37CC0020|Coste de entrega de residuos de mezclas bituminosas sin contenido en alquitrán de hulla (tasa vertido), con código 170302 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011.|
+~T|D37CC0080|Coste de entrega de residuos metálicos (tasa vertido), con código 170405 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011.|
+~T|DIB|Sistema suministro y marcado de pavimento con señales y pictogramas direccionales de las zonas de bus, tickets..... donde las  termoplásticos, leyendas y símbolos se aplican con  pre-corte y se instalan con equipo especializado. 
+Compuesto  de polímero modificado  termoplástico elástico (alquílica, sin hidrocarburos) y resina éster con perlas de vidrio uniformemente distribuidas a lo largo de toda su sección transversal.
+El material debe ser resistente al deterioro debido a la exposición a la luz del sol, agua, sal o a las condiciones atmosféricas adversas e a la degradación por los combustibles de los motores, lubricantes etc.
+Los materiales deberán ser aplicados utilizando el método de la antorcha de propano y / o infrarojos recomendada por el fabricante.
+El material deberá poder ser aplicado sin los requisitos mínimos de temperaturas ambientales y de las carreteras y sin ningún precalentamiento del pavimento a una temperatura específica. El material deberá poder ser aplicado sin el uso de un termómetro.
+El pavimento deberá estar limpio, seco y libre de escombros.
+Sobre hormigon de cemento portland: el mismo procedimiento de aplicación deberá ser utilizado según lo descrito bajo sección sin embargo, deberá ser aplicado un imprimacion compatible antes de la aplicación para asegurar la adherencia apropiada.
+El material cumplira con la normativa vigente en cuanto al CT E en todos sus aspectos.
+Logotipo maspalomas M+, a color
+|
+~T|E01CA0010|Arena seca|
+~T|E01CA0020|Arena seca|
+~T|E01CD0010|Picón fino avitolado/cribado (p/atezados...)|
+~T|E01CG0060|Zahorra artificial (todo en uno)|
+~T|E01DB0120|Desencofrante concentrado a base de aceites sintéticos y emulsionantes especiales para diluir con agua, consumo 80-120 m²/l, D 120, Würth|
+~T|E01E0010|Agua|
+~T|E01FA0140|Adhesivo cementoso C 2TE S1 (UNE-EN 12004), para la colocación de aplacados y pavimentos, int/ext, especial para fachadas (4 kg/m²), gris, adherencia mejorada, desliz. reducido, tiempo abierto ampliado y deformable, con marcado CE, PEGOLAND FLEX, Grupopuma.|
+~T|E01FB0090|Mortero de rejuntado cementoso CG 2 (UNE-EN 13888), coloreado p/relleno de juntas de 2 a 15 mm, en interior y exterior, MORCEMCOLOR JUNTA UNIVERSAL, Grupopuma.|
+~T|E01FG0090|Mortero industrial seco M 2,5 (UNE-EN 998-2) p/albañilería, conductividad térmica 0,52-0,65 W/mK, reacción al fuego Clase A1, con marcado CE|
+~T|E01IA0110|Madera pino gallego|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~T|E01MA0020|Clavos 2"|
+~T|E15KC0010|Llave de paso Cisal 30 TR con maneta F cromada.|
+~T|E22CAC0040|Tubo corrugado de doble pared, lisa interior y corrugado exterior, de polietileno de alta densidad, D=110 mm, para conducción de cables en instalaciones eléctricas enterradas, resistencia a la compresión Tipo 450N, resistencia al impacto Normal, s/UNE-EN 61386-24.|
+~T|E24BAA0100|Tubería polietileno B.D. PE-40, 6 atm, DN(exterior)32 mm, e=3,0 mm, UNE EN 12201-2, Tuplen|
+~T|E26BAA0030|Extintor portátil de polvo polivalente, 9 kg, fuegos ABC, s/ UNE EN 54|
+~T|E27B0010|Tubería de polietileno de baja densidad para microirrigación de D=16 mm, Tuplen|
+~T|E27B0030|Gotero de 4 l/h, Key clip|
+~T|E27SD060|Dos manos de mortero acrílico enriquecido con resina de metacrilato en emulsión acuosa, sistema SyntheSport 495 Track o equivalente, homogénea de alta estabilidad a la radiación ultravioleta, flexible de alta resistencia mecánica, cuarzo de sílice sincronizado seleccionado, aplicado en dos manos. Alta resistencia a los rayos U.V.  Aplicar dos capas sobre superficie previamente limpiada. Aplicación con rastrel de goma sobre asfalto nuevo.  |
+~T|E28BBB0030|Tapa cuadrada y marco monobloque de Composite, resistente a la corrosión por los agentes químicos y atmosféricos, clase C-250, con medidas exteriores de marco 500x500x50 mm y hueco libre de 450x450 mm, certificado AENOR, peso del conjunto tapa y marco de 28.1 Kg, en relieve antideslizante, s/ norma EN-124-5, de NIXMUR21|
+~T|E28BC0110|Tapa redonda articulada y marco octogonal de fundición dúctil para calzada, soporte elástico de polietileno clipado sobre el marco anti-ruido y anti-desplazamiento, bloqueo de seguridad a 90º y extraíble en posición vertical, autocentrada en su marco por 5 guías, con medidas exteriores de marco ø 850x100 mm y hueco libre de ø 600 mm, clase D-400, certificado AENOR, peso del conjunto tapa y marco de 52 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref TWINO SR, de EJ-NORINCO|
+~T|E28BCA0055|Tapa y marco cuadrado de fundición dúctil, soporte elástico de polietileno clipado sobre el marco anti-ruido y anti-desplazamiento, marco con perfil sifónico para evitar salida de olores, con medidas exteriores de marco 540x540x75 mm y hueco libre de 400x400 mm, clase D-400, certificado NF, peso del conjunto tapa y marco de 40 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref TRUCK 400, de EJ-NORINCO|
+~T|E28BCA0060|Tapa y marco cuadrado de fundición dúctil, soporte elástico de polietileno clipado sobre el marco anti-ruido y anti-desplazamiento, marco con perfil sifónico para evitar salida de olores, con medidas exteriores de marco 640x640x75 mm y hueco libre de 500x500 mm, clase D-400, certificado NF, peso del conjunto tapa y marco de 53 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref TRUCK 500, de EJ-NORINCO|
+~T|E28BFA0015|Reja articulada plana y marco rectangular de fundición dúctil, articulada de barrotes rectos con un eje de articulación cautivo paralelo a la acera con ángulo de apertura 100º, articulacion anti-robo despues del sellado, fuerza de resistencia de 400 kN, con medidas exteriores de 725x400x80 mm y hueco libre de 530x300 mm, clase C-250, certificado Aenor y NF, peso del conjunto rejilla y marco de 40 Kg, superficie tragante 1100 cm², s/ norma EN-124, ref GC055030A, de EJ-NORINCO|
+~T|E28EC0050|Tubería saneamiento PEAD SN8 D 400 mm, PNE-prEN 13476-1, Condusan (T.P.P.)|
+~T|E30AA0010|Tierra vegetal|
+~T|E30BA0030|Delonix regia (Flamboyant) h=2-2,5 m, calibre mín. (perímetro) 10/12 cm, contenedor 17 l|
+~T|E30BB0010|Acalypha wilkesiana h=40/60 cm, contenedor 4 l|
+~T|E30BC0010|Archontophoenix alexandra (palmera elegante) h=1,5 m en contenedor de 17 l|
+~T|E30BD0010|Euphorbia canariensis (cardón) h=20/30 cm, contenedor 4 l|
+~T|E30CA0010|Tutor de madera tratada p/exteriores l=3 m i/accesorios sujeción|
+~T|E33C0010|Baldosa de terrazo interior micrograno 33x33x3 cm, con marcado CE|
+~T|E33LB0010|Bordillo jardín de hormigón 100x25x10 cm, con marcado CE|
+~T|E34AAA0010|Piedra natural, lado < 300 mm p/aplacado exterior, con marcado CE s/UNE-EN 1469 (precio medio)|
+~T|E34AAC0010|Piedra Canaria Basáltica Molinera LLx30x2, cm al corte, ROCASA|
+~T|E38BB0010|Valla metálica amarilla de 2,50x1 m|
+~T|E38CA0010|Soporte metálico para señal (trípode portátil)|
+~T|E38CA0020|Señal de obligatoriedad, prohibición y peligro p/señaliz.provisional,PVC, D=30|
+~T|E38CA0030|Señal de cartel de obras, PVC, 45x30 cm|
+~T|E38CB0020|Cinta bicolor rojo-blanco, de balizamiento, en rollos de 250 m.|
+~T|E38CB0050|Lámpara intermitente p/señalización de obras i/pilas y soporte metálico|
+~T|E38CB0060|Cono de señalización reflectante 50 cm|
+~T|E38E0010|Botiquín metálico tipo maletín preparado para colgar en pared, con contenido.|
+~T|E41B0010|p.p. pequeño material|
+~T|E41CA0010|Tasa de gestor autorizado valoración en residuos de hormigón (escombro limpio a granel), sin sustancias peligrosas, (el tamaño de las piezas no podrá ser mayor de 0,5 m² o lados <50 cm), LER 170101.|
+~T|E41CA0090|Tasa de gestor autorizado valorización en residuos de mezclas bituminosas, asfaltos sin contenido en alquitrán de hulla, LER 170302.|
+~T|E41CA0150|Tasa de gestor autorizado valoración en residuos de papel y cartón, LER 200101|
+~T|FORMURO|Formación de muro de mampostería de 60 alto visto, 10cm enterrado, por 50cm de ancho + la albardilla basalto gris, con pidera vista natural color oscuro del lugar y coronado con albardilla de basalto tipo sudáfrica gris occuro de 60*4cms y largo libre en los sitios grafiados en los planos. |
+~T|LIMPIEZA SUEL|Limpieza suelo y barandillas de pasarela mediante hidrolimpiadora incluso apertura tapas de desagüe para su limpieza. |
+~T|M01A0010|Oficial primera|
+~T|M01A0030|Peón|
+~T|M01B0050|Oficial fontanero|
+~T|M01B0060|Ayudante fontanero|
+~T|M091|35|
+~T|O010020|Oficial primera|
+~T|O010040|Peón|
+~T|O01A0010|Oficial primera|
+~T|O01A0030|Peón|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~T|QAA0070|Pala cargadora sobre neumáticos, 114 kW, peso en orden de trabajo 13050 kg|
+~T|QAB0030|Camión basculante 15 t|
+~T|QAB0060|Dumper 1500 kg|
+~T|QAB0120|Entrega de contenedor de 7 m³, con cambio o retirada de residuos clasificados procedentes de obras, incluso transporte a gestor de residuos autorizado. Distancia máx. 20 km.|
+~T|QAC0010|Camión grúa de 20 t, pluma de 23 m|
+~T|QAD0010|Hormigonera portátil 250 l|
+~T|QAF0010|Camión de caja fija con cisterna para agua con carga máxima autorizada de 10 t|
+~T|QBC0010|Martillo eléctrico manual picador.|
+~T|QBD0020|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|
+~T|QBG0010|Máquina pulidora pavimentos|
+~T|QBH0020|Rozadora eléctrica con aspiradora, 220 V|
+~T|R05AD0030|Reparación de estructuras de hormigón, en muros o pilares, consistente en saneamiento y limpieza de armaduras con imprimación anticorrosiva, puente de unión con adhesivo epoxi, relleno con mortero cementoso de polímeros y fibras y acabado con mortero de reparación de soportes de hormigón. Arreglo base pila pasarela hierros al descubierto|
+~T|RETIRADACÉSPE|Retirada tapetes de césped afectados por la construcción del paseo según indicaciones de la dirección facultativa y traslado mediante medios furgón a ubicación próxima a la retirada no más distante de 20km de la misma. El objetivo es que el césped retirado continúe en las mismas condiciones en la nueva ubicación por lo que se retirará y transportará con la debida cautela exigida por tal especie vegetal. |
+~T|SUSTITAP2|Tapa y marco cuadrado de fundición dúctil, soporte elástico de polietileno clipado sobre el marco anti-ruido y anti-desplazamiento, marco con perfil sifónico para evitar salida de olores, con medidas exteriores de marco 640x640x75 mm y hueco libre de 500x500 mm, clase D-400, certificado NF, peso del conjunto tapa y marco de 53 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref TRUCK 500, de EJ-NORINCO o equivalente. 
+|
+~T|SUSTITAP3|Tapa y marco cuadrado de fundición dúctil, soporte elástico de polietileno clipado sobre el marco anti-ruido y anti-desplazamiento, marco con perfil sifónico para evitar salida de olores, con medidas exteriores de marco 540x540x75 mm y hueco libre de 400x400 mm, clase D-400, certificado NF, peso del conjunto tapa y marco de 40 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref TRUCK 400, de EJ-NORINCO o equivalente. 
+|
+~T|SUSTITAPA|TAPA
+DISPOSITIVO DE FUNDICIÓN DÚCTIL SEGÚN ISO 1083 (TIPO 500-7) Y
+EN1563, CONFORME A LA CLASE D-400 DE LA NORMA EN 124-2: 2015,
+FUERZADE ENSAYO: 400 kN., CON CERTIFICADO AENOR, TAPA
+ARTICULADA EXTRAÍBLE ENPOSICIÓN VERTICAL, AUTOCENTRADA EN
+SU MARCO POR 5 GUÍAS. LOS ASIENTOS TIENE UN SOPORTE ELÁSTICO DE
+POLIETILENO CLIPADO SOBRE EL MARCO PERMITIENDO ESTABILIDAD Y
+AUSENCIA DE RUIDO. EL DISPOSITIVO ESTA ASEGURADO POR CIERRE
+GRACIAS A 2 DEDOS ELÁSTICOS PARALELOS. LA TAPA VA EQUIPADA CON
+UN ORIFICIO DE LLAVE PARA MANIPULAR CON AYUDA DE UN PICO O UN
+GANCHO, CON PINTURA HIDROSOLUBLE NEGRA, NO TOXICA, NO
+INFLAMABLE Y NO CONTAMINANTE SEGÚN BS 2416, CON SERVICIO DE
+SANEAMIENTO FUNDIDO EN RELIEVE Y ANTIDESLIZANTE SEGUN NORMA
+EN-124-2:2015. O TAPA EQUIVALENTE.
+D. EXTERIORES (AxA´) = 850mm
+D. INTERIORES (0x0´) = 600mm
+H = 100mm
+DIMENSIONES (C)= 650mm
+PESO TAPA= 31 kg
+PESO TOTAL TAPA Y MARCO 52 KG
+|
+~T|T01BA0010|Filler cemento|
+~T|T01CB0010|Arido machaqueo 0-4 mm|
+~T|T01CB0030|Arido machaqueo 4-8 mm|
+~T|T01CB0050|Arido machaqueo 8-16 mm|
+~T|T01E0010|Agua|
+~T|T01FAA0010|Hormigón preparado en central HM-20/B/20/I|
+~T|T01HA0030|Betún asfáltico B 50/70, a granel, s/UNE-EN 12591.|
+~T|T01HB0030|Emulsión bituminosa catiónica tipo C60B3 ADH (antigua ECR-1), a granel, para riegos de adherencia y curado, s/UNE-EN 13808.|
+~T|T06A0010|Esmalte para señalización vial, blanca o amarilla, 6-8 m²/l, PALVEROL SEÑALIZACIÓN TRÁFICO de Palcanarias. La disposición última de las marcas y señales viales las determinará en última instancia la D.F según necesidades de ejecución.
+|
+~T|T06A0030|Microesferas vidrio|
+~T|T06BAB0060|Señal circular de chapa de acero de 1,8 mm de espesor, de diámetro 900 mm, retrorreflectante de clase RA3.|
+~T|T06BC0010|Poste 80 x 40 x 2 mm de acero galvanizado.|
+~T|T06BC0050|Tornillería y piezas especiales especiales para señales circulares, cuadradas, rectangulares, octogonales y paneles de lamas|
+~T|T06CAA0020|Baliza cilíndrica de 750 mm de altura, retroreflectante.|
+~T|TRASLA|Unidad de traslado de arquetas existentes que interfieran con el itinerario peatonal o la obra en su conjunto y precisen de su traslado bajo la indicación de la dirección facultativa. Las dimensiones de las arquetas a ejecutar nuevas serán idénticas a la arqueta a existente o que se pretende trasladar, así como la de su tapa, marco o reja. Totalmente terminada y enrasada en su nueva ubicación. Las características deberán ser equivalentes a la descrita. |
+~T|U01FEA0020|Mortero monocomponente reforzado con fibras y humo de sílice para reparaciones de estructuras de hormigón, consumo 1,8 Kg/m²/mm, Sika MonoTop-612|
+~T|U01GG0010|Adhesivo epoxi para unión de hormigón fresco (nuevo) y endurecido (viejo), consumo 1,2 a 1,4 Kg/m²/mm, Sikadur-32 EF.|
+~T|U030010|Camión basculante 15 t|
+~T|U030020|Camión basculante 20 t|
+~T|U030050|Camión bituminador|
+~T|U030080|Furgón de 3,5 t|
+~T|U04A0020|Extendedora asfálticas de cadenas, 129 kW, peso en orden de trabajo 13845 kg|
+~T|U04B0035|Compactador de aglomerado asfáltico vibratorio, 97 kW, peso en orden de trabajo 11740 kg|
+~T|U04B0040|Compactador de neumáticos, 98 kW, peso en orden de trabajo lastre máximo 27000 kg|
+~T|U04C0010|Planta de mezclas asfálticas en caliente|
+~T|U060030|Vibrador eléctrico|
+~T|U060050|Máquina pintabandas autopropuls. airless|
+~T|U060060|Máquina pintabandas no autoprop. airless|
+~T|U12Q020|Arqueta de plástico de planta rectangular en cambios de dirección para la instalación de 3 electroválvulas y/o accesorios de riego, i/arreglo de las tierras, instalada incluso formación de solera y paredes para su sustentode 0,1 m de espesorde HM.|
+~T|U13EE005|Adelfa NERIUM OLEANDER M-15 de 0,40 a 0,60 m de altura, suministrado en contenedor y plantación en hoyo de 0,40x0,40x0,40 m, cada 1,5m, incluso apertura del mismo con los medios indicados, abonado, formación de alcorque y primer riego.|
+~T|U20CO020|Coste del alquiler de contenedor de 8 m3 de capacidad para RCD, sólo permitido éste tipo de residuo en el contenedor por el gestor de residuos no peligrosos (autorizado por la Consejería de Medio Ambiente). Según Real Decreto 105/2008, de 1 de febrero por el que se regula la producción y gestión de los residuos de construcción y demolición.|
+~T|U35LAD0020|Revestimiento a base de cemento y resinas epoxi modificadas, para protección e inhibidor de la corrosión en armaduras, consumo entre 1,5 y 2,0 Kg/m²/mm, SikaTop Armatec-110 EpoCem|
+~M|CAPÍTULO 1#\D01E0050|1\1\|700|\Formación Jardínes zona pavimentada\1\200\\\\Aceras y pavimentos\1\175\2\\\Estación transformadora\1\150\\\|
+~M|CAPÍTULO 1#\01.02|1\2\|462|\calles Hannover y continuación\2.4\350\11\0.05\\\\\\\|
+~M|CAPÍTULO 1#\D02C0010|1\3\|24.8|\Excavación Paquete Firmes a reponer en zona ajardinada\1\60\\0.3\\Excavación nueva zanja traslado de canalizaciones afectadas\1\30\0.4\0.5\\Excavación zanja llevar riego desde toma hasta jardineras\1\20\0.2\0.2\|
+~M|CAPÍTULO 1#\RETIRADACÉSPE|1\4\|60|\Césped Zona ajardinada\1\60\\\|
+~M|CAPÍTULO 1#\D01D0090|1\5\|30|\Caz Adoquín\1\30\\\|
+~M|CAPÍTULO 1#\LIMPIEZA SUEL|1\6\|446.4|\Pasarela suelo y barandillas\2\124\\0.9\\\1\124\1.8\\|
+~M|CAPÍTULO 1#\02.05|1\7\|405|\Bordillos, murete, canalizaciones\1\230\\\\ampliación acera\1\175\\\|
+~M|CAPÍTULO 1#\ASF001|1\8\|462|\calles Hannover y continuación\2.4\350\11\0.05\|
+~M|CAPÍTULO 1#\RETIVALLA|1\9\|149|\Barrera\1\149\\\|
+~M|CAPÍTULO 2#\D29DAB0050|2\1\|30|\Canalización bajo caz si existe\1\30\\\|
+~M|CAPÍTULO 2#\D02D0020|2\2\|18|\Zanja Césped Retirado\1\60\1\0.3\|
+~M|CAPÍTULO 2#\02.06|2\3\|76.34|\Coronación Zanja Pasatubos\2\8\0.5\0.15\\Bordillos ACERA y parterres\1\240\0.3\0.1\\Trabajos de entronque nueva cuneta en ptos de vertido\2\0.5\\\\Solera Aceras\1\170\2\0.1\\Señales verticales cimiento y de señalización obras\16\0.4\0.4\0.6\\Hormigón formación murete\125\\0.22\\\arquetas riego solera y paredes\5\0.3\\\\Traslado arquetas imbornales, ...\5\0.3\\\\Reposición caz sobre solera hormigón\30\0.1\0.3\\|
+~M|CAPÍTULO 2#\C05A0010|2\4\|1020|\aparcamiento\2\90\\\\Carril nuevo\3\30\\\\calles asfaltadas\3\250\\\|
+~M|CAPÍTULO 2#\C05A0070|2\5\|47|\Varios\2\11.75\0.5\4\|
+~M|CAPÍTULO 2#\4563|2\6\|525|\Aceras y pavimentos\1\170\2\\\Estación transformadora\1\185\\\|
+~M|CAPÍTULO 2#\BORDMED|2\7\|240|\Bordillos Jardinera\1\240\\\|
+~M|CAPÍTULO 2#\BORACER|2\8\|270|\Bordillo encintado aceras\1\270\\\|
+~M|CAPÍTULO 2#\D29DCA0040|2\9\|2|\Imbornal caz trasladado\2\\\\|
+~M|CAPÍTULO 2#\TRASLA|2\10\|3|\Varios\3\\\\|
+~M|CAPÍTULO 2#\C05BAB0060|2\11\|15|\Varias\15\\\\|
+~M|CAPÍTULO 2#\DIB|2\12\|4|\Varios pasarela,acera\4\1\\\|
+~M|CAPÍTULO 2#\D14GB0010|2\13\|30|\Canalizaciones aumbrado a trasladar\1\30\\\|
+~M|CAPÍTULO 2#\D07AA0070|2\14\|2|\Varios\2\\\\|
+~M|CAPÍTULO 2#\E27SD060|2\15\|225|\Suelo pasarela Pintado\1\125\1.8\\|
+~M|CAPÍTULO 2#\D12BAD0030|2\16\|72|\Muro existene\1\60\1.2\\|
+~M|CAPÍTULO 2#\SUSTITAPA|2\17\|1|\Varios\1\\\\|
+~M|CAPÍTULO 2#\SUSTITAP2|2\18\|1|\Varias\1\\\\|
+~M|CAPÍTULO 2#\SUSTITAP3|2\19\|1|\Varias\1\\\\|
+~M|CAPÍTULO 2#\FORMURO|2\20\|125|\Murete\1\125\\\|
+~M|CAPÍTULO 2#\R05AD0030|2\21\|8|\Base Pila Pasarela\1\8\\\|
+~M|CAPÍTULO 2#\C05CABA0020|2\22\|10|\Varias\10\\\\|
+~M|CAPITULO 3#\C03DB0010|3\1\|542.4|\Cuña interior\2.4\560\1\0.05\\calles Hannover y continuación\2.4\360\11\0.05\\\\\\\|
+~M|CAPITULO 3#\C03DB0100|3\2\|29.83|\Asfalto\1\542.4\0.55\0.1\|
+~M|CAPITULO 3#\C03DB0120|3\3\|35.8|\Asfalto\1\542.4\0.66\0.1\|
+~M|CAPITULO 3#\C03CB0010|3\4\|2.26|3\0.5\0.1\560\\0.01\3\0.5\0.1\360\11\0.01\\\\\\\|
+~M|CAPITULO 4#\D29HA0020|4\1\|165|\Jardineras\1\550\0.3\\|
+~M|CAPITULO 4#\D29HA0050|4\2\|450|\Nueva Jardinera\1\250\\\\Jardinera existente lateral muro\1\200\\\|
+~M|CAPITULO 4#\D29HBB0030|4\3\|1|\Jardinera nueva\1\\\\|
+~M|CAPITULO 4#\U13EE005|4\4\|40|\Jardineras\40\\\\|
+~M|CAPITULO 4#\D29CAB0010|4\5\|200|\Instalación riego jardineras\1\200\\\|
+~M|CAPITULO 4#\D29HBA0050|4\6\|3|\Varias\3\\\\|
+~M|CAPITULO 4#\D29HBC0010|4\7\|25|\Parterre\25\\\\|
+~M|CAPITULO 4#\D29HBE0010|4\8\|15|\Varios\15\\\\|
+~M|CAPITULO 4#\ARQROTON|4\9\|1|\ppal de reparto\1\\\\|
+~M|CAPITULO 4#\U12Q020|4\10\|4|\Varias\4\\\\|
+~M|CAPÍTULO 5#\D37CC0080|5\1\|7.5|\Barrera metálica\1\7.5\\\|
+~M|CAPÍTULO 5#\D37CC0020|5\2\|198|\Varios\198\\\\|
+~M|CAPÍTULO 5#\D37CB0010|5\3\|150|\Posibles restos\150\\\\|
+~M|CAPÍTULO 5#\D37B0060|5\4\|10|\Transporte\10\\\\|
+~M|CAPÍTULO 5#\U20CO020|5\5\|2|\Meses\2\\\\|
+~M|CAPÍTULO 6#\D32CA0010|6\1\|5|\varios\5\\\\|
+~M|CAPÍTULO 6#\D32CA0030|6\2\|5|\varios\5\\\\|
+~M|CAPÍTULO 6#\D32CB0010|6\3\|100|\Varios\100\\\\|
+~M|CAPÍTULO 6#\D32CB0030|6\4\|10|\Varios\10\\\\|
+~M|CAPÍTULO 6#\D32E0010|6\5\|1|\\1\\\\|
+~M|CAPÍTULO 6#\D27BAA0030|6\6\|1|\Extintor Móvil\1\\\\|
+~M|CAPÍTULO 6#\D32BB0040|6\7\|20|\Varios\1\20\\\|
+~M|CAPÍTULO 6#\D32CB0040|6\8\|3|\Varios\3\\\\|

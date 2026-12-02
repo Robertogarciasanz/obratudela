@@ -1,0 +1,419 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2004|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|3\13\6\\21|\2\\\3\\2\2\3\-9\3\3\EUR\||
+~C|PROJ_RENOVA_XARXA_APOT_SAMURTERA_ITS_2025##||Renovació Xarxa Distribució Aigua Potable Anexa al Dipòsit de Sa Murtera de Campanet|56026.04|060318|0|
+~D|PROJ_RENOVA_XARXA_APOT_SAMURTERA_ITS_2025##
+|10#\\1
+\11#\\1
+\12#\\1
+\20#\\1
+\30#\\1
+\40#\\1
+\|
+~C|10#||Red Agua Potable: Demoliciones|2722.72||0|
+~D|10#
+|DMX021\\112
+\DMS030_v2\\280
+\DCM010_v2\\0
+\|
+~C|DMX021|m²|Demolición de solera, pavimento de hormigón en masa de hasta 15cm, con martillo neumático, y carga manual sobre camión o contenedor.|10.35||0|
+~T|DMX021|Demolición de solera, pavimento de hormigón en masa o pavimento asfáltico hasta 15cm de espesor, con martillo neumático, y carga manual sobre camión o contenedor.
+Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Limpieza de los restos de obra. Retirada y carga manual de escombros sobre camión o contenedor.|
+~D|DMX021
+|mq05mai030\\0.162
+\mq05pdm010a\\0.162
+\mo112\\0.272
+\mo113\\0.181
+\%\\0.02
+\|
+~C|mq05mai030|h|Martillo neumático.|4.12||2|
+~C|mq05pdm010a|h|Compresor portátil eléctrico 2m³/min de caudal.|3.85||2|
+~C|mo112|h|Peón especializado construcción.|19.81||1|
+~C|mo113|h|Peón ordinario construcción.|19.15||1|
+~C|%|%|Costes directos complementarios|6||%|
+~C|DMS030_v2|m²|Fresado de pavimento de aglomerado asfáltico 5cm espesor, mediante fresadora para minicargadora compacta, barrido y carga de residuos sobre camión.|5.3||0|
+~T|DMS030_v2|Fresado de pavimento de aglomerado asfáltico de 5cm de espesor medio, mediante fresadora en frío para minicargadora compacta, barrido de la superficie fresada y carga de residuos sobre camión.
+Incluye: Replanteo. Fresado del pavimento. Barrido mediante barredora mecánica. Limpieza de los restos de obra. Carga de escombros sobre camión o contenedor.|
+~D|DMS030_v2
+|mq06fre010\\0.06
+\mq11bar010\\0.03
+\mq04dua020a\\0.09
+\mo087\\0.09
+\%\\0.02
+\|
+~C|mq06fre010|h|Mini pala cargadora equipada con accesorio de fresado.|32||2|
+~T|mq06fre010|Mini pala cargadora equipada con accesorio de fresado.|
+~C|mq11bar010|h|Mini pala cargadora con equipo de barrido.|32||2|
+~T|mq11bar010|Mini pala cargadora equipada con equipo accesorio de barrido.|
+~C|mq04dua020a|h|Dumper descarga frontal 1,5Tn de carga útil.|5.31||2|
+~T|mq04dua020a|Dumper de descarga frontal de 1,5 t de carga útil.|
+~C|mo087|h|Ayudante construcción de obra civil.|20.47||1|
+~C|DCM010_v2|m|Corte de pavimento de aglomerado asfáltico u hormigón, mediante máquina cortadora de pavimento.|3.64|060318|0|
+~T|DCM010_v2|Corte de pavimento de aglomerado asfáltico u hormigón, mediante máquina cortadora de pavimento,|
+~C|11#||Red Agua Potable: Excavaciones y rellenos|10539.39||0|
+~D|11#
+|ACE040\\39.2
+\ACE040b\\39.2
+\ACE040c\\39.2
+\ADR010_envol\\44.8
+\ADR010_ppal_Z\\28
+\ADR010_ppal_T\\28
+\CHH005_v2\\19.23
+\|
+~C|ACE040|m³|Excavación en zanjas en roca, de hasta 1,25 m de profundidad máxima, con medios mecánicos, retirada de los materiales excavados y carga a camión.|73.72|021026|0|
+~T|ACE040|Excavación en zanjas en roca, de hasta 1,25 m de profundidad máxima, con medios mecánicos. Incluso retirada de los materiales excavados y carga a camión.
+Incluye: Replanteo en el terreno. Situación de los puntos topográficos. Excavación en sucesivas franjas horizontales y extracción de tierras. Carga mecánica a camión de las tierras excavadas.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra.|
+~D|ACE040
+|mq01ret030b\\0.648
+\mq01exn020a\\0.33
+\mo087\\1.1
+\%\\0.02
+\|
+~C|mq01ret030b|h|Retrocargadora sobre neumáticos, de 55 kW, con martillo rompedor.|52.63|021026|2|
+~C|mq01exn020a|h|Retroexcavadora hidráulica sobre neumáticos, de 105 kW.|47.41|021026|2|
+~C|ACE040b|m³|Excavación en zanjas en terreno de tránsito duro, de hasta 1,25 m de profundidad máxima, con medios mecánicos, retirada de los materiales excavados y carga a camión.|55.67|021026|0|
+~T|ACE040b|Excavación en zanjas en terreno de tránsito duro, de hasta 1,25 m de profundidad máxima, con medios mecánicos. Incluso retirada de los materiales excavados y carga a camión.
+Incluye: Replanteo en el terreno. Situación de los puntos topográficos. Excavación en sucesivas franjas horizontales y extracción de tierras. Carga mecánica a camión de las tierras excavadas.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra.|
+~D|ACE040b
+|mq01ret030b\\0.495
+\mq01exn020a\\0.236
+\mo087\\0.847
+\%\\0.02
+\|
+~C|ACE040c|m³|Excavación en zanjas en terreno de tránsito compacto, de hasta 1,25 m de profundidad máxima, con medios mecánicos, retirada de los materiales excavados y carga a camión.|20.67|021026|0|
+~T|ACE040c|Excavación en zanjas en terreno de tránsito compacto, de hasta 1,25 m de profundidad máxima, con medios mecánicos. Incluso retirada de los materiales excavados y carga a camión.
+Incluye: Replanteo en el terreno. Situación de los puntos topográficos. Excavación en sucesivas franjas horizontales y extracción de tierras. Carga mecánica a camión de las tierras excavadas.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra.|
+~D|ACE040c
+|mq01ret020b\\0.408
+\mo087\\0.245
+\%\\0.02
+\|
+~C|mq01ret020b|h|Retrocargadora sobre neumáticos, de 70 kW.|37.35|070121|2|
+~C|ADR010_envol|m³|Relleno envolvente de las instalaciones en zanjas, con arena 0/5mm, y compactación al 95% del EPM con bandeja vibrante de guiado manual.|25.13||0|
+~T|ADR010_envol|Formación de relleno envolvente de las instalaciones en zanjas, con arena de 0 a 5mm de diámetro y compactación en tongadas sucesivas de 20cm de espesor máximo con bandeja vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 95% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501 (ensayo no incluido en este precio). Incluso carga, transporte y descarga a pie de tajo de los áridos a utilizar en los trabajos de relleno y humectación de los mismos.
+Incluye: Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Compactación.
+Criterio medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR010_envol
+|mt01ara030\\1.8
+\mq04dua020b\\0.106
+\mq02rod010d\\0.155
+\mq02cia020j\\0.01
+\mo113\\0.228
+\%\\0.02
+\|
+~A|ADR010_envol|autorizados\|
+~C|mt01ara030|t|Arena 0 a 5mm de diámetro, para relleno de zanjas.|9.7||3|
+~C|mq04dua020b|h|Dumper descarga frontal 2Tn de carga útil.|9.48||2|
+~C|mq02rod010d|h|Bandeja vibrante guiado manual 300kg, 70cm ancho trabajo, reversible.|6.54||2|
+~T|mq02rod010d|Bandeja vibrante de guiado manual, de 300 kg, anchura de trabajo 70cm, reversible.|
+~C|mq02cia020j|h|Camión cuba 8m³ de capacidad.|80||2|
+~C|ADR010_ppal_Z|m³|Relleno principal de zanjas para instalaciones, con zahorra natural caliza, y compactación al 98% del EPM con bandeja vibrante de guiado manual.|26.79||0|
+~T|ADR010_ppal_Z|Formación de relleno principal de zanjas para instalaciones, con zahorra natural caliza y compactación en tongadas sucesivas de 20 cm de espesor máximo con bandeja vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 98% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501 (ensayo no incluido en este precio). Incluso cinta o distintivo indicador de la instalación, carga, transporte y descarga a pie de tajo de los áridos a utilizar en los trabajos de relleno y humectación de los mismos.
+Incluye: Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Colocación de cinta o distintivo indicador de la instalación. Compactación.
+Criterio medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR010_ppal_Z
+|mt01zah010a\\2.2
+\mq04dua020b\\0.119
+\mq02rod010d\\0.181
+\mq02cia020j\\0.012
+\mo113\\0.295
+\%\\0.02
+\|
+~C|mt01zah010a|t|Zahorra natural caliza.|7.88||3|
+~C|ADR010_ppal_T|m³|Relleno principal de zanjas para instalaciones, con tierra de la propia excavación, y compactación al 95% del EPM con bandeja vibrante de guiado manual.|8.13|261019|0|
+~T|ADR010_ppal_T|Formación de relleno principal de zanjas para instalaciones, con tierra seleccionada procedente de la propia excavación y compactación en tongadas sucesivas de 20 cm de espesor máximo con bandeja vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 95% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501 (ensayo no incluido en este precio). Incluso cinta o distintivo indicador de la instalación, carga, transporte y descarga a pie de tajo de los áridos a utilizar en los trabajos de relleno y humectación de los mismos.
+Incluye: Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Colocación de cinta o distintivo indicador de la instalación. Compactación.
+Criterio medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR010_ppal_T
+|mt01var010\\1.1
+\mq04dua020b\\0.106
+\mq02rod010d\\0.155
+\mq02cia020j\\0.01
+\mq04cab010c\\0.016
+\mo113\\0.228
+\%\\0.02
+\|
+~C|mt01var010|m|Cinta plastificada.|0.14||3|
+~C|mq04cab010c|h|Camión basculante 12Tn de carga, 162 kW.|40.17||2|
+~C|CHH005_v2|m³|Suministro, vertido, vibrado y curado de hormigón HM-15/P/20/II, para protección de conducciones enterradas y sellado de zanjas.|116.84|070318|0|
+~T|CHH005_v2|Suministro, vertido, vibrado y curado de hormigón HM-15/P/20/II, para protección de conducciones enterradas y sellado de zanjas.
+Incluye: Replanteo. Colocación de toques y/o formación de maestras. Vertido y compactación del hormigón. Coronación y enrase del hormigón.|
+~D|CHH005_v2
+|mt10hmf011fb\\1.05
+\mo045\\0.091
+\mo092\\0.181
+\%\\0.02
+\|
+~C|mt10hmf011fb|m³|Hormigón en masa HM-15/B/20, fabricado en central.|103.5||3|
+~C|mo045|h|Oficial 1ª estructurista, en trabajos de puesta en obra del hormigón.|23.79||1|
+~C|mo092|h|Ayudante estructurista, en trabajos de puesta en obra del hormigón.|20.47||1|
+~C|12#||Red Agua Potable: Instalación conducciones|27980.04|070121|0|
+~T|12#|Red Agua Potable|
+~D|12#
+|IUA_PE10016180\\280
+\IUA_PE10016125\\0
+\UIA_Cinta_Identif\\280
+\UIA_ValDN150\\3
+\UIA_Aco180025_01\\27
+\IUT010d\\27
+\IUT010c\\3
+\UIA_AcoPE025_Prov\\27
+\|
+~C|IUA_PE10016180|m|Tubo PE100, 16Bar, D.180mm, banda azul, según UNE-EN-12201, certificada AENOR, en barras.|67.01|021026|0|
+~T|IUA_PE10016180|Suministro y montaje de tubo de polietileno PE100, de color negro con bandas azules, de 180mm de diámetro exterior, SDR11, 16Bar, fabricada según norma UNE-EN-12201, con marca de calidad AENOR, en barras, incluso accesorios p.p. accesrios (T, codos, etc.)
+Incluye: Replanteo del recorrido de la tubería. Descenso y colocación de los tubos en el fondo de la zanja. Montaje con sodadura a tope o mediante manguitos EF, conexionado y prueba de presión. Equipos y maquinaria necesarios para el desplazamiento y la disposición en obra de los elementos.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.
+Criterio de valoración económica: El precio incluye los equipos y la maquinaria necesarios para el desplazamiento y la disposición en obra de los elementos.|
+~D|IUA_PE10016180
+|mt37tpa020cma\\1
+\mq04cag010a\\0.035
+\mo008\\0.106
+\mo107\\0.106
+\%\\0.02
+\|
+~C|mt37tpa020cma|m|Tubo PE100 16Bar D.180, negro banda azul, según UNE-EN 12201-2, en barra.|59.24|021026|3|
+~C|mq04cag010a|h|Camión grúa de hasta 6Tn.|50.58||2|
+~C|mo008|h|Oficial 1ª fontanero.|23.79||1|
+~C|mo107|h|Ayudante fontanero.|20.47||1|
+~C|IUA_PE10016125|m|Tubo PE100, 16Bar, D.125mm, banda azul, según UNE-EN-12201, certificada AENOR, en barras.|34.46|301024|0|
+~T|IUA_PE10016125|Suministro y montaje de tubo de polietileno PE100, de color negro con bandas azules, de 125mm de diámetro exterior, SDR11, 16Bar, fabricada según la norma UNE-EN-12201, con marca de calidad AENOR, en barras, incluso p.p. accesorios de PE100 (T, Codos, Reducciones, etc.) 
+Incluye: Replanteo del recorrido de la tubería. Descenso y colocación de los tubos en el fondo de la zanja. Montaje con sodadura a tope o mediante manguitos EF, conexionado y prueba de presión. El precio incluye equipos y maquinaria necesarios para el desplazamiento y la disposición en obra de los elementos.|
+~D|IUA_PE10016125
+|mt37tpa020cja\\1
+\mq04cag010a\\0.023
+\mo008\\0.084
+\mo107\\0.084
+\%\\0.02
+\|
+~C|mt37tpa020cja|m|Tubo PE100 16Bar D.125, negro banda azul, según UNE-EN 12201-2, en barra.|28.9|301024|3|
+~C|UIA_Cinta_Identif|m|Cinta plástica de color blanco y azul, señalización presencia conducción AGUA POTABLE.|0.24|151018|0|
+~T|UIA_Cinta_Identif|Suministro y colocación en zanja de cinta plástica de color azul, de 30cm de ancho, con logo ATENCIÓN, AGUA POTABLE, para señalizar la presencia de tuberia de agua potable.|
+~D|UIA_Cinta_Identif
+|mt35www030b\\1
+\mo107\\0.005
+\|
+~C|mt35www030b|m|Cinta plástica de color blanco y azul, de 30cm de ancho, con logo AGUA POTABLE, para señalizacion existencia tubería.|0.14|151018|3|
+~C|UIA_ValDN150|ud|Válvula de compuerta de asiento elástico DN150, bridas PN16, de fundición dúctil GGG400, epoxi 150µm.|389.98|151018|0|
+~T|UIA_ValDN150|Suministro y montaje de válvula de compuerta de asiento elástico DN150, con bridas PN10/16 según EN 1092-2 y longitud F14 segun EN 558, con cuerpo, tapa y compuerta en fundición dúctil EN-GJS-500 (GGG-50), con REVESTIMIENTO CERAMICO INTERIOR (recomendada para aguas residuales), compuerta vulcanizada interior y exteriormente con EPDM, eje de acero inoxidable AISI 316L, empaquetadura mediante 4 juntas tóricas, cojinete de nylon y manguito inferior en EPDM, con recubrimiento en pintura epoxi espesor mínimo 200micras aplicada electrostáticamente calidad GSK, probada hidráulicamente según UNE EN 1074 y EN 12266, y garantizada ante cualquier defecto de fabricación por 10años, tipo Serie 26/35 de la marca AVK o equivalente de igual o superior calidad. Incluye juntas y tornillería DIN934 M16 de inox. A2.|
+~D|UIA_ValDN150
+|PAVK061503001-V\\1
+\DIN931M20x80_A4\\8
+\DIN125M20_A2\\16
+\DIN934M20_A2\\8
+\JPG150\\1
+\mo008\\0.3
+\mo107\\0.3
+\%\\0.02
+\|
+~C|PAVK061503001-V|u|Vál. compuerta DN150 PN10/16, F4, mod.06/30 con volante.|314|080920|3|
+~T|PAVK061503001-V|Válvula de compuerta embridada de cierre elástico de la serie 06/30, marca AVK o similar, DN150 PN10/16, distancia entre caras según EN 558 tabla 2 serie básica 14 con bridas y orificios según EN1092-2 (ISO 7005-2). Compuerta para agua potable y líquidos neutros hasta una temperatura máxima de 70ºC, diseñada según la norma EN 1074 parte 1 y 2 y según EN 1171, acreditado mediante certificado de producto por entidad externa, que evita el crecimiento microbiológico. Cuerpo, tapa y compuerta en fundición dúctil EN-GJS-500 (GGG-50), según la UNE-EN 1563, completamente vulcanizada interior y exteriormente con EPDM certificado para agua potable por entidad externa, que evita el crecimiento microbiológico. EPDM de dureza 70 Shore y resistencia a la tracción de 13.0 Mpa. Caucho vulcanizado al núcleo con un mínimo de 1,5 mm en toda la superficie y de 4 mm en todas las zonas de sellado lo que proporciona una protección contra la corrosión óptima y una capacidad de compresión de 8-12%, según la norma EN-UNE 681-1. Guías con zapatas de poliamida vulcanizadas que garantizan una fricción baja y un funcionamiento correcto. Tuerca de latón naval (CW626N, RDZ) resistente a la descinficación, acreditada para agua potable por entidad externa, integrada y encastrada en la compuerta evitando vibraciones, corrosiones y asegurando una mayor durabilidad. Eje mecanizado en frío de acero inoxidable1.4104 (AISI430F), según la norma UNE-EN 10088, con anillo de paro y rosca laminada, con un gran orificio liso y cónico en el eje que previene el agua estancada y la acumulación de impurezas. Empaquetadura de triple seguridad con sellado superior de NBR, cojinete de poliamida con cuatro juntas tóricas de NBR y manguito inferior de EPDM, revestimiento epoxi mínimo de 250 micras según EN14901 y DIN3476-1 calidad GSK. Tornillos de acero inoxidable 1.4301 (AISI 304), según la norma UNE-EN 10088, sellados con silicona y protegidos por la junta de la tapa y probada hidráulicamente según EN 1074. Garantía de 10 años frente a cualquier defecto de fabricación respaldada mediante seguro, accionamiento mediante volante.|
+~F|PAVK061503001-V|0\1Za3JA8W_FEFALN2UjDtb0Yy.htm;\informacion-tecnica-1\|
+~C|DIN931M20x80_A4|ud|Tornillo métr. cabeza hexag. DIN931 M20x80 inox.A4|4.57|151018|3|
+~T|DIN931M20x80_A4|Tornillo métrico con cabeza hexagonal DIN931 M16x80 inox.A4|
+~C|DIN125M20_A2|ud|Arandela plana biselada DIN125 M20 inox. A2|0.302|151018|3|
+~T|DIN125M20_A2|Arandela plana biselada DIN125 M20 inox. A2|
+~C|DIN934M20_A2|ud|Tuerca métrica hexagonal DIN934 M20 A2|1.38|151018|3|
+~T|DIN934M20_A2|Tuerca métrica hexagonal DIN934 M20 A2|
+~C|JPG150|ud|Junta plana de goma DN150|2.62|151018|3|
+~T|JPG150|Junta plana de goma DN150|
+~C|UIA_Aco180025_01|ud|Acometida a red agua potable PE D.180. Incluye collarín toma 3/4", enlace mixto M PE 25x3/4" (2uds) y tubo PE100 D.25 16Bar.|136.68|151018|0|
+~T|UIA_Aco180025_01|Suministro y montaje de acometida enterrada a red general de agua potable de PE de D.180mm hasta 4m de longitud, formada por collarín toma de fundición dúctil con salida rosca 3/4" tipo 389/P de HUOT o similar, enlace recto mixto macho PE 25x3/4" de latón (2uds), hasta 4m de tubo PE100 D.25 16Bar, vaina de protección de tubo PE corrugado de doble pared D.63 y válvula de registro de bola mixta H PE 25x3/4" de latón, com mando de cuadradillo.|
+~D|UIA_Aco180025_01
+|mt37tpa020cba\\5
+\mt35aia080ah\\5
+\mtFEctPE180034\\1
+\mtLLermmPE025078\\1
+\mt37sve030c\\1
+\mtLLc90mhPE025034\\1
+\mo008\\1.25
+\mo107\\1.25
+\%\\0.02
+\|
+~C|mt37tpa020cba|m|Tubo PE100 16Bar D.25, negro banda azul, según UNE-EN 12201-2, en barra.|1.19||3|
+~T|mt37tpa020cba|Tubo PE100, de color negro con bandas azules, de 25 mm de diámetro exterior y 2,3 mm de espesor, SDR11, PN=16 atm, según UNE-EN 12201-2.|
+~C|mt35aia080ah|m|Tubo PE corrugado curvable de doble pared D.63, en rollo, color rojo, con hilo guía.|2.595||3|
+~T|mt35aia080ah|Tubo de polietileno corrugado curvable de doble pared (interior lisa y exterior corrugada). de 63mm de diámetro nominal, suministrado en rollo, de color rojo, para canalización enterrada, resistencia a la compresión 250N, con grado de protección IP 549 según UNE 20324, con hilo guía incorporado. Según UNE-EN 61386-1, UNE-EN 61386-22 y UNE-EN 50086-2-4.|
+~C|mtFEctPE180034|ud|Collarín toma tubo PE D.180, salida 3/4", de fundición dúctil.|40.7|151018|3|
+~T|mtFEctPE180034|Collarín de toma para tubo PE D.180, con salida rosca 3/4", de fundición dúctil, tipo 389/P de HUOT.|
+~C|mtLLermmPE025078|ud|Enlace recto mixto M PE25X3/4" latón|6.67|151018|3|
+~T|mtLLermmPE025078|Enlace recto mixto M PE25X3/4" latón|
+~C|mt37sve030c|Ud|Vál. de bola mixta H PE 25x3/4" de latón, con mando de cuadradillo.|5.7||3|
+~C|mtLLc90mhPE025034|ud|Codo 90º mixto F PE25X3/4" latón|6.67|151018|3|
+~T|mtLLc90mhPE025034|Codo 90º mixto M PE25X3/4" latón|
+~C|IUT010d|ud|Arqueta registro 40x40x25cm en acera, marco y tapa de fundición dúctil EN124 B125.|68.51|151018|0|
+~T|IUT010d|Construcción arqueta registro en acera de 40x40x25cm a partir de piezas de columna de hormigón prefabricadas, con marco y tapa registro de fundición dúctil EN124 D125, tipo TH40 de BENITO o similar. Totalmente acabada sin incluir excavación. Incluye replanteo, eliminación de tierras sueltas del fondo de la excavación, hormigón en formación de solera, encofrado, vertido y vibrado de hormigón de las paredes y relleno perimetral posterior.|
+~D|IUT010d
+|CHH005\\0.144
+\ACR020c\\0.256
+\mtFDTH40\\1
+\mt02bhg404020\\1
+\mo041\\0.4
+\mo087\\0.6
+\%\\0.02
+\|
+~C|CHH005|m³|Hormigón HL-150/B/20, fabricado en central y vertido desde camión, para formación de capa de hormigón de limpieza y nivelado de fondos de cimentación.|116.84||0|
+~T|CHH005|Suministro de hormigón HL-150/B/20, fabricado en central y vertido desde camión, para formación de capa de hormigón de limpieza y nivelado de fondos de cimentación, en el fondo de la excavación previamente realizada.
+Incluye: Replanteo. Colocación de toques y/o formación de maestras. Vertido y compactación del hormigón. Coronación y enrase del hormigón.
+Criterio de medición de proyecto: Volumen teórico, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|CHH005
+|mt10hmf011fb\\1.05
+\mo045\\0.091
+\mo092\\0.181
+\%\\0.02
+\|
+~C|ACR020c|m³|Relleno de zanja con material seleccionado de la propia excavación y compactado al 90% del EPM con medios mecánicos.|8.95|151018|0|
+~T|ACR020c|Formación de relleno de zanja con material seleccionado de la propia excavación o de préstamo, compactado por capas de 20cm de espesor, hasta alcanzar una densidad seca no inferior al 90% de la máxima obtenida en el ensayo Proctor Modificado (EPM), realizado según UNE 103501 (ensayo no incluido en este precio). Incluso carga, transporte y descarga a pie de tajo de los áridos a utilizar en los trabajos de relleno y humectación de los mismos.
+Incluye: Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Compactación.|
+~D|ACR020c
+|mq02cia020j\\0.005
+\mq11bar010b\\0.1
+\mq02rod010d\\0.15
+\mo113\\0.219
+\%\\0.02
+\|
+~C|mq11bar010b|h|Mini pala cargadora sobre neumáticos de 0,5m3|32|151018|2|
+~C|mtFDTH40|ud|Tapa registro 40x40mm, de FD EN124 B125|23.5|151018|3|
+~T|mtFDTH40|Marco y tapa registro 40x40mm de fundición dúctil EN124 D400, tipo TH40D4 de BENITO.|
+~C|mt02bhg404020|ud|Columna hormigón prefab. 40x40x20|2.76|151018|3|
+~T|mt02bhg404020|Columna hormigón prefab. 40x40x20|
+~C|mo041|h|Oficial 1ª construcción de obra civil.|23.79||1|
+~C|IUT010c|ud|Arqueta registro 40x40x80cm en calzada, marco y tapa de fundición dúctil EN124 D400.|152.49|151018|0|
+~T|IUT010c|Construcción arqueta registro en calzada de 40x40x80cm a partir de piezas de columna de hormigón prefabricadas, con marco y tapa registro de fundición dúctil EN124 D400, tipo TH40D4 de BENITO o similar. Totalmente acabada sin incluir excavación. Incluye replanteo, eliminación de tierras sueltas del fondo de la excavación, hormigón en formación de solera, encofrado, vertido y vibrado de hormigón de las paredes y relleno perimetral posterior.|
+~D|IUT010c
+|CHH005\\0.144
+\ACR020c\\0.256
+\mtFDTH40D4\\1
+\mt02bhg404020\\4
+\mo041\\1
+\mo087\\1.5
+\%\\0.02
+\|
+~C|mtFDTH40D4|ud|Tapa registro 40x40mm, de FD EN124 D400|64.85|151018|3|
+~T|mtFDTH40D4|Marco y tapa registro 40x40mm de fundición dúctil EN124 D400, tipo TH40D4 de BENITO.|
+~C|UIA_AcoPE025_Prov|ud|Instalación provisional en superficie de tubo PE D.25 suministro agua potable a contador durante la obra.|43.21|151018|0|
+~T|UIA_AcoPE025_Prov|Instalación provisional en superficie de tubo PE D.25 para suministro provisional agua potable a contador durante la obra, incluso anulación acometida existente i retirada posterior del provisional. Incluye tubo, tacos fijación i todo el pequeño material de fontaneria 1/2" 3/4" necesario (te, codo, tapón, etc) i mano de obra.|
+~D|UIA_AcoPE025_Prov
+|mt37tpa020cba\\10
+\mtLLc90mhPE025034\\1
+\PLA100400025\\1
+\PLA1041200020\\1
+\mo008\\0.25
+\mo107\\0.25
+\%\\0.02
+\|
+~C|PLA100400025|ud|T igual PE-PE-PE D.25 de PP tipo Push-Fit|9.76|300821|3|
+~T|PLA100400025|T igual PE-PE-PE D.25 de PP tipo Push-Fit|
+~C|PLA1041200020||Tapón ciego PE D.20 de PP tipo Push-Fit|2.96|300821|3|
+~T|PLA1041200020|Tapón ciego|
+~C|20#||Firmes y pavimentos|11843.71|060318|0|
+~T|20#|Firmes y pavimentos|
+~D|20#
+|MPB010_v2\\883.2
+\|
+~C|MPB010_v2|m²|Pavimento asfáltico de 6cm de espesor, de mezcla bituminosa continua en caliente AC16 surf D, para capa de rodadura, incluso pp riego de adherencia de emulsión bituminosa.|13.02|060318|0|
+~T|MPB010_v2|Formación de pavimento asfáltico de 6cm de espesor, realizado con mezcla bituminosa continua en caliente AC16 surf D, para capa de rodadura, de composición densa, con árido calcáreo de 16mm de tamaño máximo y betún asfáltico de penetración. Incluso p/p de comprobación de la nivelación de la superficie soporte, replanteo del espesor del pavimento y limpieza final. Sin incluir la preparación de la capa base existente.
+Incluye: Transporte de la mezcla bituminosa. Extensión de la mezcla bituminosa. Compactación de la capa de mezcla bituminosa. Ejecución de juntas transversales y longitudinales en la capa de mezcla bituminosa.|
+~D|MPB010_v2
+|mt47aag020ba\\0.115
+\mq11ext030\\0.01
+\mq02ron010a\\0.01
+\mq11com010\\0.01
+\mo041\\0.01
+\mo087\\0.01
+\%\\0.02
+\|
+~C|mt47aag020ba|t|Mezcla bituminosa continua en caliente AC16 surf D, para capa de rodadura, de composición densa, con árido calcáreo de 16 mm de tamaño máximo y betún asfáltico de penetración, según UNE-EN 13108-1.|93.5|060318|3|
+~C|mq11ext030|h|Extendedora asfáltica de cadenas, de 81 kW.|81.37||2|
+~C|mq02ron010a|h|Rodillo vibrante tándem autopropulsado, de 24,8 kW, de 2450 kg, anchura de trabajo 100 cm.|16.79||2|
+~C|mq11com010|h|Compactador de neumáticos autopropulsado, de 12/22 t.|58.94||2|
+~C|30#||Gestión de residuos|1663.38||0|
+~D|30#
+|GRA020_v2\\91.56
+\GRA020_v3\\5.6
+\|
+~C|GRA020_v2|m³|Transporte con camión de residuos inertes procedentes de excavación, a vertedero específico o cantera con plan de restauración autorizado.|16.62||0|
+~T|GRA020_v2|Transporte con camión de residuos inertes procedentes de excavación, a vertedero específico o cantera con plan de restauración autorizado, situado a 40 km de distancia, considerando el tiempo de espera para la carga a máquina en obra, ida, descarga y vuelta.|
+~D|GRA020_v2
+|mq04cap020aa\\0.462
+\%\\0.02
+\|
+~C|mq04cap020aa|h|Camión de transporte de 10 t con una capacidad de 8 m³ y 2 ejes.|35.25||2|
+~C|GRA020_v3|m³|Transporte con camión de residuos de la construcción y/o demolición a planta de tratamiento RCD.|16.62|280124|0|
+~T|GRA020_v3|Transporte con camión de residuos de hormigones, morteros y prefabricados producidos en obras de construcción y/o demolición, a planta de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 40km de distancia, considerando el tiempo de espera para la carga a máquina en obra, ida, descarga y vuelta.|
+~D|GRA020_v3
+|mq04cap020aa\\0.462
+\%\\0.02
+\|
+~C|40#||Seguridad y salud|1276.8||0|
+~D|40#
+|Y00001\\1
+\|
+~C|Y00001|ud|Ejecución Plan de Seguridad y Salud|1239.612|070318|0|
+~T|Y00001|Ejecución Plan de Seguridad y Salud|
+~M|10#\DMX021|1\1\|112|
+\Camí Vell d'Alcúdia\1\114.000\0.400\\
+\Camí Vell d'Alcudia\1\166.000\0.400\\|
+~M|10#\DMS030_v2|1\2\|280|
+\Camí Vell d'Alcúdia\2\114.000\0.500\\
+\Camí Vell d'Alcudia\2\166.000\0.500\\|
+~M|10#\DCM010_v2|1\3\|0|
+3\0\2\44.000\\\
+3\0\2\114.000\\\
+3\0\2\166.000\\\|
+~M|11#\ACE040|2\1\|39.2|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.350\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.350\|
+~M|11#\ACE040b|2\2\|39.2|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.350\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.350\|
+~M|11#\ACE040c|2\3\|39.2|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.350\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.350\|
+~M|11#\ADR010_envol|2\4\|44.8|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.400\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.400\|
+~M|11#\ADR010_ppal_Z|2\5\|28|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.250\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.250\|
+~M|11#\ADR010_ppal_T|2\6\|28|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.250\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.250\|
+~M|11#\CHH005_v2|2\7\|19.23|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.150\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.150\
+\Acometidas agua potable\27\3.000\0.200\0.150\|
+~M|12#\IUA_PE10016180|3\1\|280|
+\Camí Vell d'Alcúdia\1\114.000\\\
+\Camí Vell d'Alcudia\1\166.000\\\|
+~M|12#\UIA_Cinta_Identif|3\3\|280|
+\Camí Vell d'Alcúdia\1\114.000\\\
+\Camí Vell d'Alcudia\1\166.000\\\|
+~M|12#\UIA_ValDN150|3\4\|3|
+\\3\\\\|
+~M|12#\UIA_Aco180025_01|3\5\|27|
+\\27\\\\|
+~M|12#\IUT010d|3\6\|27|
+\Arqueta vál. reg. acometida\27\\\\|
+~M|12#\IUT010c|3\7\|3|
+\Registro vàl. compuerta DN150\3\\\\|
+~M|12#\UIA_AcoPE025_Prov|3\8\|27|
+\\27\\\\|
+~M|20#\MPB010_v2|4\1\|883.2|
+\Camí Vell d'Alcúdia\1\114.000\3.000\\
+\Camí Vell d'Alcudia\1\166.000\3.000\\
+\Acometidas agua potable\27\4.000\0.400\\|
+~M|30#\GRA020_v2|5\1\|91.56|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.750\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.750\
+\Acometidas agua potable\27\4.000\0.200\0.350\|
+~M|30#\GRA020_v3|5\2\|5.6|
+\Camí Vell d'Alcúdia\1\114.000\0.400\0.050\
+\Camí Vell d'Alcudia\1\166.000\0.400\0.050\
+\\\\\\|

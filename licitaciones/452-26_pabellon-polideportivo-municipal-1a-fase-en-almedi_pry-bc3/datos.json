@@ -1,0 +1,824 @@
+{
+ "expediente": "452/26",
+ "organismo": "Junta de Gobierno de la Diputación Provincial de Córdoba",
+ "titulo": "PRY-BC3 · Pabellón polideportivo municipal 1ª fase en Almedinilla, Córdoba, obra incluida en el Plan Provincial de Obras y Servicios 2024-2027",
+ "fecha": "2026-11-20",
+ "importe_anuncio": "359954.55 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=dmQNuyT9paRD2lH4gmTFycaqd0MtVM6eekKQ8wYJAtK165bk/UXmBOVepmR4PsIuwZS3leeaW0o9kkACtVAMmhNwWe5vpr3QOkK7hKo5w9D6CYyL7SIrUOBFfNf52ZqA",
+ "provincia": "Córdoba",
+ "comunidad": "Andalucía",
+ "parte": "PRY-BC3",
+ "archivo_origen": "452_26_AM-PABDEPM1_PRY-BC3.bc3",
+ "total_bc3": 292645.97,
+ "suma_partidas": 292645.97,
+ "costes_indirectos_pct": 3.0,
+ "capitulos": [
+  {
+   "codigo": "F1_CAPO-01",
+   "resumen": "TRABAJOS PREVIOS Y DEMOLICIONES.",
+   "importe": 8913.45
+  },
+  {
+   "codigo": "F1_CAPO-02",
+   "resumen": "MOVIMIENTO DE TIERRAS.",
+   "importe": 34010.71
+  },
+  {
+   "codigo": "F1_CAPO-03",
+   "resumen": "CIMENTACIÓN Y CONTENCIÓN.",
+   "importe": 115228.96
+  },
+  {
+   "codigo": "F1_CAPO-04",
+   "resumen": "ESTRUCTURA.",
+   "importe": 107741.15
+  },
+  {
+   "codigo": "F1_CAPI-01",
+   "resumen": "INSTALACIÓN DE ABASTECIMIENTO.",
+   "importe": 3130.49
+  },
+  {
+   "codigo": "F1_CAPI-02",
+   "resumen": "INSTALACIÓN DE SANEAMIENTO ENTERRADO.",
+   "importe": 3249.95
+  },
+  {
+   "codigo": "F1_CAPI-03",
+   "resumen": "INSTALACIÓN DE PUESTA A TIERRA.",
+   "importe": 4453.0
+  },
+  {
+   "codigo": "F1_CAP-GDR",
+   "resumen": "GESTIÓN DE RESIDUOS.",
+   "importe": 9021.97
+  },
+  {
+   "codigo": "F1_CAP-SYS",
+   "resumen": "SEGURIDAD Y SALUD.",
+   "importe": 6896.29
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "TRABAJOS PREVIOS Y DEMOLICIONES.",
+   "codigo": "ADL010",
+   "unidad": "m²",
+   "resumen": "DESBROCE Y LIMPIEZA DEL TERRENO CON ARBUSTOS.",
+   "cantidad": 1280.0,
+   "precio": 1.26,
+   "importe": 1612.8,
+   "descripcion": "Desbroce y limpieza del terreno con arbustos, con medios mecánicos. Comprende los trabajos necesarios para retirar de las zonas previstas para la edificación o urbanización: arbustos, pequeñas plantas, tocones, maleza, broza, maderas caídas, escombros, basuras o cualquier otro material existente, hasta una profundidad no menor que el espesor de la capa de tierra vegetal, considerando como mínima 25 cm; y carga a camión. Criterio de valoración económica: El precio no incluye la tala de árboles ni el transporte de los materiales retirados. Incluye: Replanteo en el terreno. Corte de arbustos. Remoción mecánica de los materiales de desbroce. Retirada y disposición mecánica de los materiales objeto de desbroce. Carga a camión. Criterio de medición de proyecto: Superficie medida en proyección horizontal, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, en proyección horizontal, la superficie realmente ejecutada según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS Y DEMOLICIONES.",
+   "codigo": "ADL015",
+   "unidad": "Ud",
+   "resumen": "TALADO DE ÁRBOL DE HASTA 5 M DE ALTURA, DE 15 A 30 CM DE DIÁMETRO DE TRONCO.",
+   "cantidad": 20.0,
+   "precio": 41.8,
+   "importe": 836.0,
+   "descripcion": "Talado de árbol de hasta 5 m de altura, de 15 a 30 cm de diámetro de tronco y copa poco frondosa, con motosierra, con extracción del tocón, y carga manual a camión. Criterio de valoración económica: El precio no incluye el transporte de los materiales retirados. Incluye: Corte del tronco del árbol cerca de la base. Extracción del tocón y las raíces. Troceado del tronco, las ramas y las raíces. Retirada de restos y desechos. Carga a camión. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS Y DEMOLICIONES.",
+   "codigo": "DDC010",
+   "unidad": "m³",
+   "resumen": "DEMOLICIÓN DE MURO DE CONTENCIÓN DE MAMPOSTERÍA.",
+   "cantidad": 55.24,
+   "precio": 44.3,
+   "importe": 2447.13,
+   "descripcion": "Demolición de muro de contención de mampostería, con martillo neumático, y carga mecánica sobre camión o contenedor. Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga mecánica de escombros sobre camión o contenedor. Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente demolido según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS Y DEMOLICIONES.",
+   "codigo": "DDS030_CARM",
+   "unidad": "m³",
+   "resumen": "DEMOLICIÓN DE CIMENTACIÓN ZAPATA CORRIDA DE HORMIGÓN ARMNADO CON RETROEXCAVADORA CON MARTILLO Y CARGA MECÁNICA.",
+   "cantidad": 25.15,
+   "precio": 56.87,
+   "importe": 1430.28,
+   "descripcion": "Demolición de zapata corrida de hormigón armado, de hasta 1,5 m de profundidad máxima, con retroexcavadora con martillo rompedor y equipo de oxicorte, y carga mecánica sobre camión o contenedor. Incluye: Demolición del elemento. Corte de las armaduras con equipo de oxicorte. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga mecánica de escombros sobre camión o contenedor. Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente demolido, medido como diferencia entre los perfiles levantados antes de empezar la demolición y los levantados al finalizarla, aprobados por el director de la ejecución de la obra, según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS Y DEMOLICIONES.",
+   "codigo": "DMX021",
+   "unidad": "m²",
+   "resumen": "DEMOLICIÓN DE SOLERA O PAVIMENTO DE HORMIGÓN ARMADO HASTA 15 CM ESPESOR, CON RETROEXCAVADORA CON MARTILLO ROMPEDOR, CARGA MECÁN.",
+   "cantidad": 54.0,
+   "precio": 7.66,
+   "importe": 413.64,
+   "descripcion": "Demolición de solera o pavimento de hormigón armado de hasta 15 cm de espesor, mediante retroexcavadora con martillo rompedor, y carga mecánica sobre camión o contenedor. Criterio de valoración económica: El precio no incluye la demolición de la base soporte. Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga mecánica de escombros sobre camión o contenedor. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "TRABAJOS PREVIOS Y DEMOLICIONES.",
+   "codigo": "UVT010",
+   "unidad": "m",
+   "resumen": "VALLADO DE PARCELA, DE MALLA DE SIMPLE TORSIÓN 40 MM Y 1,8 MM DIÁMETRO. ACABADO GALVANIZADO.",
+   "cantidad": 95.0,
+   "precio": 22.88,
+   "importe": 2173.6,
+   "descripcion": "Vallado de parcela formado por malla de simple torsión, de 40 mm de paso de malla y 1,8 mm de diámetro, acabado galvanizado y postes de acero galvanizado de 48 mm de diámetro y 2,4 m de altura, empotrados en dados de hormigón. Incluso accesorios para la fijación de la malla de simple torsión a los postes metálicos. Criterio de valoración económica: El precio no incluye la excavación. Incluye: Replanteo. Colocación de los postes en los pozos. Vertido del hormigón. Aplomado y alineación de los postes y tornapuntas. Colocación de la malla. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, deduciendo los huecos de longitud mayor de 1 m. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, deduciendo los huecos de longitud mayor de 1 m."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS.",
+   "codigo": "ADD010_CTT",
+   "unidad": "m³",
+   "resumen": "DESMONTE Y EXCAVACIÓN A CIELO ABIERTO EN TERRENO DE TRÁNSITO CON MEDIOS MECÁNICOS, Y CARGA A CAMIÓN.",
+   "cantidad": 3455.0,
+   "precio": 3.56,
+   "importe": 12299.8,
+   "descripcion": "Desmonte y excavación a cielo abierto en terreno de tránsito, para dar al terreno la rasante de explanación prevista, con empleo de medios mecánicos, y carga a camión. Criterio de valoración económica: El precio no incluye el transporte de los materiales excavados. Incluye: Replanteo general y fijación de los puntos y niveles de referencia. Trazado de los bordes de la base del terraplén. Desmonte en sucesivas franjas horizontales. Redondeado de perfil en bordes ataluzados en las aristas de pie, quiebros y coronación. Refino de taludes. Carga a camión de los materiales excavados. Criterio de medición de proyecto: Volumen medido sobre los perfiles de los planos topográficos de Proyecto, que definen el movimiento de tierras a realizar en obra. Criterio de medición de obra: Se medirá el volumen excavado sobre los perfiles transversales del terreno, una vez comprobado que dichos perfiles son los correctos según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS.",
+   "codigo": "ADE010-ZCXC",
+   "unidad": "m³",
+   "resumen": "EXCAVACIÓN DE ZANJAS PARA CIMENTACIONES HASTA 2 M. PROFUNDIFAD, MEDIOS MECÁNICOS, Y CARGA A CAMIÓN.",
+   "cantidad": 89.8,
+   "precio": 21.36,
+   "importe": 1918.13,
+   "descripcion": "Excavación de zanjas para cimentaciones hasta una profundidad de 2 m, en suelo de arcilla semidura, con medios mecánicos, y carga a camión. Criterio de valoración económica: El precio no incluye el transporte de los materiales excavados. Incluye: Replanteo general y fijación de los puntos y niveles de referencia. Colocación de las camillas en las esquinas y extremos de las alineaciones. Excavación en sucesivas franjas horizontales y extracción de tierras. Refinado de fondos y laterales a mano, con extracción de las tierras. Carga a camión de los materiales excavados. Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros. Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin duplicar esquinas ni encuentros y sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS.",
+   "codigo": "ADE010-PCXC",
+   "unidad": "m³",
+   "resumen": "EXCAVACIÓN DE POZOS PARA CIMENTACIONES. HASTA 2 M. PROFUNDIDAD, MEDIOS MECÁNICOS, Y CARGA A CAMIÓN.",
+   "cantidad": 39.5,
+   "precio": 19.04,
+   "importe": 752.08,
+   "descripcion": "Excavación de pozos para cimentaciones hasta una profundidad de 2 m, en suelo de arcilla semidura, con medios mecánicos, y carga a camión. Criterio de valoración económica: El precio no incluye el transporte de los materiales excavados. Incluye: Replanteo general y fijación de los puntos y niveles de referencia. Colocación de las camillas en las esquinas y extremos de las alineaciones. Excavación en sucesivas franjas horizontales y extracción de tierras. Refinado de fondos y laterales a mano, con extracción de las tierras. Carga a camión de los materiales excavados. Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros. Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin duplicar esquinas ni encuentros y sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS.",
+   "codigo": "ADE010-ZIXB",
+   "unidad": "m³",
+   "resumen": "EXCAVACIÓN DE ZANJAS PARA INSTALACIONES. HASTA 2 M. PROFUNDIDAD, MEDIOS MECÁNICOS, Y ACOPIO BORDES.",
+   "cantidad": 60.03,
+   "precio": 17.89,
+   "importe": 1073.94,
+   "descripcion": "Excavación de zanjas para instalaciones hasta una profundidad de 2 m, en suelo de arcilla semidura, con medios mecánicos, y acopio en los bordes de la excavación. Criterio de valoración económica: El precio no incluye el transporte de los materiales excavados. Incluye: Replanteo general y fijación de los puntos y niveles de referencia. Colocación de las camillas en las esquinas y extremos de las alineaciones. Excavación en sucesivas franjas horizontales y extracción de tierras. Refinado de fondos con extracción de las tierras. Acopio de los materiales excavados en los bordes de la excavación. Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros. Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin duplicar esquinas ni encuentros y sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS.",
+   "codigo": "ADR010-TEXBV",
+   "unidad": "m³",
+   "resumen": "RELLENO DE ZANJAS PARA INSTALACIONES CON TIERRA SELECCIONADA PROPIA EXCAVACIÓN, COMPACTACIÓN BANDEJA VIBRANTE.",
+   "cantidad": 60.03,
+   "precio": 9.8,
+   "importe": 588.29,
+   "descripcion": "Relleno envolvente y principal de zanjas para instalaciones, con tierra seleccionada procedente de la propia excavación y compactación en tongadas sucesivas de 20 cm de espesor máximo con bandeja vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 95% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501. Incluso cinta o distintivo indicador de la instalación. Criterio de valoración económica: El precio no incluye la realización del ensayo Proctor Modificado. Incluye: Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Colocación de cinta o distintivo indicador de la instalación. Compactación. Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS.",
+   "codigo": "ADR020-GRVR",
+   "unidad": "m³",
+   "resumen": "RELLENO EN TRASDÓS DE MURO DE HORMIGÓN, GRAVA 20/30.",
+   "cantidad": 248.0,
+   "precio": 31.11,
+   "importe": 7715.28,
+   "descripcion": "Relleno en trasdós de muro de hormigón, con grava de 20 a 30 mm de diámetro. Incluye: Transporte y descarga del material de relleno a pie de tajo. Extendido del material de relleno en tongadas de espesor uniforme. Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS.",
+   "codigo": "ADR030-ZACR",
+   "unidad": "m³",
+   "resumen": "RELLENO PARA BASE DE PAVIMENTO. ZAHORRA ARTIFICIAL CALIZA. COMPACTACIÓN CON RODILLO VIBRANTE 95%.",
+   "cantidad": 296.69,
+   "precio": 32.57,
+   "importe": 9663.19,
+   "descripcion": "Base de pavimento realizada mediante relleno a cielo abierto, con zahorra artificial caliza, y compactación en tongadas sucesivas de 30 cm de espesor máximo con rodillo vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 95% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501. Criterio de valoración económica: El precio no incluye la realización del ensayo Proctor Modificado. Incluye: Transporte y descarga del material de relleno a pie de tajo. Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Compactación. Criterio de medición de proyecto: Volumen medido sobre los planos de perfiles transversales del Proyecto, que definen el movimiento de tierras a realizar en obra. Criterio de medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHH005-20B20B",
+   "unidad": "m³",
+   "resumen": "HORMIGÓN DE LIMPIEZA. HL-200/B/20. VERTIDO CON BOMBA.",
+   "cantidad": 33.79,
+   "precio": 113.4,
+   "importe": 3831.79,
+   "descripcion": "Hormigón HL-200/B/20, fabricado en central y vertido con bomba, para formación de capa de hormigón de limpieza y nivelado de fondos de cimentación, en el fondo de la excavación previamente realizada. Incluye: Replanteo. Colocación de toques y/o formación de maestras. Vertido y compactación del hormigón. Coronación y enrase del hormigón. Criterio de medición de proyecto: Volumen teórico, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHE010-VZ_MD",
+   "unidad": "m²",
+   "resumen": "SISTEMA DE ENCOFRADO RECUPERABLE PARA VIGA ENTRE ZAPATAS, TABLONES DE MADERA.",
+   "cantidad": 125.55,
+   "precio": 29.38,
+   "importe": 3688.66,
+   "descripcion": "Montaje de sistema de encofrado recuperable de madera, para viga entre zapatas, formado por tablones de madera, amortizables en 10 usos, y posterior desmontaje del sistema de encofrado. Incluso elementos de sustentación, fijación y acodalamientos necesarios para su estabilidad y líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Incluye: Limpieza y preparación del plano de apoyo. Replanteo. Aplicación del líquido desencofrante. Montaje del sistema de encofrado. Colocación de elementos de sustentación, fijación y acodalamiento. Aplomado y nivelación del encofrado. Humectación del encofrado. Desmontaje del sistema de encofrado. Limpieza y almacenamiento del encofrado. Criterio de medición de proyecto: Superficie de encofrado en contacto con el hormigón, medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie de encofrado en contacto con el hormigón realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHE010-ZA_MD",
+   "unidad": "m²",
+   "resumen": "SISTEMA DE ENCOFRADO RECUPERABLE PARA ZAPATA AISLADA DE CIMENTACIÓN, TABLONES DE MADERA.",
+   "cantidad": 68.7,
+   "precio": 22.98,
+   "importe": 1578.73,
+   "descripcion": "Montaje de sistema de encofrado recuperable de madera, para zapata de cimentación, formado por tablones de madera, amortizables en 10 usos, y posterior desmontaje del sistema de encofrado. Incluso elementos de sustentación, fijación y acodalamientos necesarios para su estabilidad y líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Incluye: Limpieza y preparación del plano de apoyo. Replanteo. Aplicación del líquido desencofrante. Montaje del sistema de encofrado. Colocación de elementos de sustentación, fijación y acodalamiento. Aplomado y nivelación del encofrado. Humectación del encofrado. Desmontaje del sistema de encofrado. Limpieza y almacenamiento del encofrado. Criterio de medición de proyecto: Superficie de encofrado en contacto con el hormigón, medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie de encofrado en contacto con el hormigón realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHE010-ZC_MD",
+   "unidad": "m²",
+   "resumen": "SISTEMA DE ENCOFRADO RECUPERABLE PARA ZAPATA CORRIDA, TABLONES DE MADERA.",
+   "cantidad": 38.84,
+   "precio": 21.39,
+   "importe": 830.79,
+   "descripcion": "Montaje de sistema de encofrado recuperable de madera, para zapata corrida de cimentación, formado por tablones de madera, amortizables en 10 usos, y posterior desmontaje del sistema de encofrado. Incluso elementos de sustentación, fijación y acodalamientos necesarios para su estabilidad y líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Incluye: Limpieza y preparación del plano de apoyo. Replanteo. Aplicación del líquido desencofrante. Montaje del sistema de encofrado. Colocación de elementos de sustentación, fijación y acodalamiento. Aplomado y nivelación del encofrado. Humectación del encofrado. Desmontaje del sistema de encofrado. Limpieza y almacenamiento del encofrado. Criterio de medición de proyecto: Superficie de encofrado en contacto con el hormigón, medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie de encofrado en contacto con el hormigón realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHA010-ZA5S",
+   "unidad": "kg",
+   "resumen": "ACERO B 500 S PARA HORMIGÓN EN ZAPATA. ELABORACIÓN EN TALLER INDUSATRIAL Y MONTAJE EN OBRA.",
+   "cantidad": 6541.5,
+   "precio": 1.77,
+   "importe": 11578.46,
+   "descripcion": "Acero UNE-EN 10080 B 500 S para elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y montaje en zapata de cimentación. Incluso alambre de atar y separadores. Incluye: Corte y doblado de la armadura. Montaje y colocación de la armadura con separadores homologados. Sujeción de la armadura. Criterio de medición de proyecto: Peso teórico calculado según documentación gráfica de Proyecto. Criterio de medición de obra: Se calculará el peso teórico de la armadura ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHA010-VZ5S",
+   "unidad": "kg",
+   "resumen": "ACERO B 500 S PARA HORMIGÓN EN VIGA ENTRE ZAPATAS. ELABORACIÓN EN TALLER INDUSTRIAL Y MONTAJE EN OBRA.",
+   "cantidad": 4604.25,
+   "precio": 1.9,
+   "importe": 8748.08,
+   "descripcion": "Acero UNE-EN 10080 B 500 S para elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y montaje en viga entre zapatas. Incluso alambre de atar y separadores. Incluye: Corte y doblado de la armadura. Montaje y colocación de la armadura con separadores homologados. Sujeción de la armadura. Criterio de medición de proyecto: Peso teórico calculado según documentación gráfica de Proyecto. Criterio de medición de obra: Se calculará el peso teórico de la armadura ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHA010-EC5S",
+   "unidad": "kg",
+   "resumen": "ACERO B 500 S PARA HORMIGÓN EN ARRANQUE PILARES/MUROS. ELABORACIÓN EN TALLER INDUSTRIAL Y MONTAJE EN OBRA.",
+   "cantidad": 2188.2,
+   "precio": 2.04,
+   "importe": 4463.93,
+   "descripcion": "Acero UNE-EN 10080 B 500 S para elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y montaje en enano de cimentación. Incluso alambre de atar y separadores. Incluye: Corte y doblado de la armadura. Montaje y colocación de la armadura con separadores homologados. Sujeción de la armadura. Criterio de medición de proyecto: Peso teórico calculado según documentación gráfica de Proyecto. Criterio de medición de obra: Se calculará el peso teórico de la armadura ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHH035-B30B20",
+   "unidad": "m³",
+   "resumen": "HORMIGÓN HA-30/B/20/XC2 PARA ARMAR EN ZAPATAS. FABRICADO EN CENTRAL, Y VERTIDO CON BOMBA.",
+   "cantidad": 129.88,
+   "precio": 120.22,
+   "importe": 15614.17,
+   "descripcion": "Hormigón para armar en zapatas de cimentación, HA-30/B/20/XC2, fabricado en central, y vertido con bomba. Incluye: Vertido y compactación del hormigón. Curado del hormigón. Criterio de medición de proyecto: Volumen teórico, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CHH045-B30B20",
+   "unidad": "m³",
+   "resumen": "HORMIGÓN HA-30/B/20/XC2 PARA ARMAR EN VIGAS, FABRICADO EN CENTRAL, Y VERTIDO CON BOMBA.",
+   "cantidad": 33.2,
+   "precio": 113.62,
+   "importe": 3772.18,
+   "descripcion": "Hormigón para armar en vigas entre zapatas, HA-30/B/20/XC2, fabricado en central, y vertido con bomba. Incluye: Vertido y compactación del hormigón. Curado del hormigón. Criterio de medición de proyecto: Volumen teórico, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CIMENTACIÓN",
+   "codigo": "CVF010",
+   "unidad": "m³",
+   "resumen": "FOSO DE ASCENSOR A NIVEL DE CIMENTACIÓN, MEDIANTE VASO DE HORMIGÓN HA-30/B/20/XC2 ARMADO B 500 S CUANTÍA APROXIMADA DE 50 KG/M³.",
+   "cantidad": 3.25,
+   "precio": 329.45,
+   "importe": 1070.71,
+   "descripcion": "Foso de ascensor a nivel de cimentación, mediante vaso de hormigón armado, realizado con hormigón HA-30/B/20/XC2 fabricado en central, y vertido con bomba, y acero UNE-EN 10080 B 500 S, con una cuantía aproximada de 50 kg/m³. Incluso armaduras para formación de zunchos de borde y refuerzos, armaduras de espera, alambre de atar, separadores y líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Criterio de valoración económica: El precio incluye el montaje y desmontaje del sistema de encofrado, la elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y el montaje en el lugar definitivo de su colocación en obra. Incluye: Replanteo y trazado de los elementos. Colocación de separadores y fijación de las armaduras. Montaje del sistema de encofrado. Vertido y compactación del hormigón. Desmontaje del sistema de encofrado. Curado del hormigón. Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de cálculo, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CONTENCIÓN",
+   "codigo": "CHE010-M2_36",
+   "unidad": "m²",
+   "resumen": "SISTEMA DE ENCOFRADO PARA MURO A DOS CARAS REVESTIR 3<H<6 M.",
+   "cantidad": 709.5,
+   "precio": 26.17,
+   "importe": 18567.62,
+   "descripcion": "Montaje y desmontaje en una cara del muro, de sistema de encofrado a dos caras con acabado tipo industrial para revestir, realizado con paneles metálicos modulares, amortizables en 150 usos, para formación de muro de hormigón armado, de entre 3 y 6 m de altura y superficie plana, para contención de tierras. Incluso tubos de PVC y tablones de madera para formación de mechinales; pasamuros para paso de los tensores; elementos de sustentación, fijación y apuntalamiento necesarios para su estabilidad; y líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Incluye: Limpieza y preparación del plano de apoyo. Replanteo del encofrado sobre la cimentación. Colocación de tubos para formación de mechinales. Colocación de pasamuros para paso de los tensores. Aplicación del líquido desencofrante. Montaje del sistema de encofrado. Colocación de elementos de sustentación, fijación y acodalamiento. Aplomado y nivelación del encofrado. Desmontaje del sistema de encofrado. Limpieza y almacenamiento del encofrado. Criterio de medición de proyecto: Superficie de encofrado en contacto con el hormigón, medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie de encofrado en contacto con el hormigón realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CONTENCIÓN",
+   "codigo": "CHA010-MC5S",
+   "unidad": "kg",
+   "resumen": "ACERO B 500 S PARA HORMIGÓN EN MUROS. ELABORACIÓN EN TALLER INDUSTRIAL Y MONTAJE EN OBRA. 3<H<6 M.",
+   "cantidad": 7460.25,
+   "precio": 1.87,
+   "importe": 13950.67,
+   "descripcion": "Acero UNE-EN 10080 B 500 S para elaboración y montaje de la ferralla en muro de contención 3<H<6 m. Incluso alambre de atar y separadores. Incluye: Corte y doblado de la armadura. Montaje y colocación de la armadura con separadores homologados. Sujeción de la armadura. Criterio de medición de proyecto: Peso teórico calculado según documentación gráfica de Proyecto. Criterio de medición de obra: Se calculará el peso teórico de la armadura ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CONTENCIÓN",
+   "codigo": "CHH040-B30B20",
+   "unidad": "m³",
+   "resumen": "HORMIGÓN HA-30/B/20/XC2 PARA ARMAR EN MUROS DE CONTENCIÓN 3<H<6 M. FABRICADO EN CENTRAL, VERTIDO CON BOMBA.",
+   "cantidad": 123.3,
+   "precio": 121.31,
+   "importe": 14957.52,
+   "descripcion": "Hormigón para armar en muros de contención 3<H<6 m a través de tubo Tremie, HA-30/F/20/XC2, fabricado en central, y vertido con bomba. Incluye: Vertido y compactación del hormigón. Curado del hormigón. Criterio de medición de proyecto: Volumen teórico, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CONTENCIÓN",
+   "codigo": "AUZ015",
+   "unidad": "m",
+   "resumen": "ZANJA DRENANTE EN PERÍMETRO DE MURO EN CONTACTO CON EL TERRENO.",
+   "cantidad": 102.0,
+   "precio": 39.97,
+   "importe": 4076.94,
+   "descripcion": "Zanja drenante en perímetro de muro en contacto con el terreno, de 41 cm de altura y 66 cm de anchura, con una pendiente mínima del 0,50%, para captación de las aguas que se filtran a través de la superficie del terreno, en cuyo fondo se dispone un tubo flexible de polietileno de alta densidad (PEAD/HDPE) ranurado corrugado, circular, de doble pared, para drenaje, enterrado, de 160 mm de diámetro nominal interior, según UNE 53994, colocado sobre solera de hormigón en masa HM-20/B/20/X0, de 10 cm de espesor, en forma de cuna para recibir el tubo y formar las pendientes, con relleno de 25 cm a cada lado del tubo y relleno superior de 25 cm por encima de la generatriz superior del tubo con grava filtrante sin clasificar, todo ello envuelto en un geotextil no tejido compuesto por fibras de poliéster unidas por agujeteado, con una resistencia a la tracción longitudinal de 1,63 kN/m, una resistencia a la tracción transversal de 2,08 kN/m, una apertura de cono al ensayo de perforación dinámica según UNE-EN ISO 13433 inferior a 27 mm, resistencia CBR a punzonamiento 0,4 kN y una masa superficial de 200 g/m². Incluso juntas y piezas complementarias. Criterio de valoración económica: El precio no incluye la excavación ni el relleno principal. Incluye: Replanteo y trazado del conducto en planta y pendientes. Formación de la solera de hormigón. Colocación del geotextil. Descenso y colocación de los tubos en el fondo de la zanja. Montaje, conexionado y comprobación de su correcto funcionamiento. Ejecución del relleno envolvente. Cierre de doble solapa del paquete filtrante realizado con el propio geotextil. Realización de pruebas de servicio. Criterio de medición de proyecto: Longitud medida en proyección horizontal, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, en proyección horizontal, la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CONTENCIÓN",
+   "codigo": "NIM009",
+   "unidad": "m²",
+   "resumen": "IMPERMEABILIZACIÓN DE MURO DE HORMIGÓN EN CONTACTO CON EL TERRENO, POR SU CARA EXTERIOR, CON EMULSIONES ASFÁLTICAS.",
+   "cantidad": 319.5,
+   "precio": 10.79,
+   "importe": 3447.41,
+   "descripcion": "Impermeabilización de muro de hormigón en contacto con el terreno, por su cara exterior, con emulsión asfáltica de base acuosa, aplicada en dos manos, (rendimiento: 1 kg/m² cada mano). Incluye: Preparación de la superficie soporte. Aplicación de la primera mano. Aplicación de la segunda mano. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "CIMENTACIÓN Y CONTENCIÓN. > CONTENCIÓN",
+   "codigo": "NDM020",
+   "unidad": "m²",
+   "resumen": "DRENAJE DE MURO DE HORMIGÓN EN CONTACTO CON EL TERRENO, POR SU CARA EXTERIOR, CON LÁMINAS NODULARES CON GEOTEXTIL.",
+   "cantidad": 319.5,
+   "precio": 15.81,
+   "importe": 5051.3,
+   "descripcion": "Drenaje de muro de hormigón en contacto con el terreno, por su cara exterior, con lámina drenante de estructura nodular de polietileno de alta densidad (PEAD/HDPE), con nódulos de 7,5 mm de altura, con geotextil de polipropileno incorporado, resistencia a la compresión 150 kN/m² según UNE-EN ISO 604, capacidad de drenaje 5 l/(s·m) y masa nominal 0,7 kg/m². Colocación en obra: con solapes, con los nódulos contra el muro previamente impermeabilizado, con clavos de acero de 62 mm de longitud, con arandela blanda de polietileno de 36 mm de diámetro (2 ud/m²). Incluso perfil metálico para remate superior y. Incluye: Realización de trabajos auxiliares en la superficie soporte (conformado de ángulos, paso de tubos, etc.). Limpieza y preparación de la superficie. Colocación de la lámina drenante y filtrante. Resolución de puntos singulares. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas y los solapes."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHS010_30BB30",
+   "unidad": "m³",
+   "resumen": "PILAR CUADRADO DE 30X30 CM. REVESTIR DE HORMIGÓN HA-30/B/20/XC2 ARMADO B 500 S, CUANTÍA APROXIMADA DE 140 KG/M³.",
+   "cantidad": 6.21,
+   "precio": 603.95,
+   "importe": 3750.53,
+   "descripcion": "Pilar de sección rectangular o cuadrada de hormigón armado, de 30x30 cm de sección media, realizado con hormigón HA-30/B/20/XC2 fabricado en central, y vertido con cubilote, y acero UNE-EN 10080 B 500 S, con una cuantía aproximada de 140 kg/m³; montaje y desmontaje de sistema de encofrado, con acabado tipo industrial para revestir, en planta de entre 3 y 4 m de altura libre, formado por: superficie encofrante de chapas metálicas, amortizables en 50 usos y estructura soporte vertical de puntales metálicos, amortizables en 150 usos. Incluso alambre de atar, separadores y líquido desencofrante para evitar la adherencia del hormigón al encofrado. Criterio de valoración económica: El precio incluye la elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y el montaje en el lugar definitivo de su colocación en obra. Incluye: Replanteo. Colocación de las armaduras con separadores homologados. Montaje del sistema de encofrado. Vertido y compactación del hormigón. Desmontaje del sistema de encofrado. Curado del hormigón. Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente ejecutado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHS010_30BC34",
+   "unidad": "m³",
+   "resumen": "PILAR RECTANGULAR DE 30X40 CM. REVESTIR DE HORMIGÓN HA-30/B/20/XC2 ARMADO B 500 S, CUANTÍA APROXIMADA DE 140 KG/M³.",
+   "cantidad": 10.01,
+   "precio": 558.92,
+   "importe": 5594.79,
+   "descripcion": "Pilar de sección rectangular o cuadrada de hormigón armado, de 30x40 cm de sección media, realizado con hormigón HA-30/B/20/XC2 fabricado en central, y vertido con cubilote, y acero UNE-EN 10080 B 500 S, con una cuantía aproximada de 140 kg/m³; montaje y desmontaje de sistema de encofrado, con acabado tipo industrial para revestir, en planta de entre 3 y 4 m de altura libre, formado por: superficie encofrante de chapas metálicas, amortizables en 50 usos y estructura soporte vertical de puntales metálicos, amortizables en 150 usos. Incluso alambre de atar, separadores y líquido desencofrante para evitar la adherencia del hormigón al encofrado. Criterio de valoración económica: El precio incluye la elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y el montaje en el lugar definitivo de su colocación en obra. Incluye: Replanteo. Colocación de las armaduras con separadores homologados. Montaje del sistema de encofrado. Vertido y compactación del hormigón. Desmontaje del sistema de encofrado. Curado del hormigón. Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente ejecutado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHS010_30BC40",
+   "unidad": "m³",
+   "resumen": "PILAR CUADRADO DE 40X40 CM. REVESTIR DE HORMIGÓN HA-30/B/20/XC2 ARMADO B 500 S, CUANTÍA APROXIMADA DE 140 KG/M³.",
+   "cantidad": 8.34,
+   "precio": 535.15,
+   "importe": 4463.15,
+   "descripcion": "Pilar de sección rectangular o cuadrada de hormigón armado, de 40x40 cm de sección media, realizado con hormigón HA-30/B/20/XC2 fabricado en central, y vertido con cubilote, y acero UNE-EN 10080 B 500 S, con una cuantía aproximada de 140 kg/m³; montaje y desmontaje de sistema de encofrado, con acabado tipo industrial para revestir, en planta de entre 3 y 4 m de altura libre, formado por: superficie encofrante de chapas metálicas, amortizables en 50 usos y estructura soporte vertical de puntales metálicos, amortizables en 150 usos. Incluso alambre de atar, separadores y líquido desencofrante para evitar la adherencia del hormigón al encofrado. Criterio de valoración económica: El precio incluye la elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y el montaje en el lugar definitivo de su colocación en obra. Incluye: Replanteo. Colocación de las armaduras con separadores homologados. Montaje del sistema de encofrado. Vertido y compactación del hormigón. Desmontaje del sistema de encofrado. Curado del hormigón. Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente ejecutado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHS011_30BC50",
+   "unidad": "m³",
+   "resumen": "PILAR CIRCULAR DE 50 CM. VISTO DE HORMIGÓN HA-30/B/20/XC2 ARMADO B 500 S, CUANTÍA APROXIMADA DE 140 KG/M³.",
+   "cantidad": 0.68,
+   "precio": 741.33,
+   "importe": 504.1,
+   "descripcion": "Pilar de sección circular de hormigón armado, de 50 cm de diámetro medio, realizado con hormigón HA-30/B/20/XC2 fabricado en central, y vertido con cubilote, y acero UNE-EN 10080 B 500 S, con una cuantía aproximada de 140 kg/m³; montaje y desmontaje de sistema de encofrado, con acabado visto con textura lisa, en planta de entre 3 y 4 m de altura libre, formado por: superficie encofrante de moldes cilíndricos de bandas de papel kraft, aluminio y polietileno, de un solo uso y estructura soporte vertical de puntales metálicos, amortizables en 150 usos. Incluso alambre de atar y separadores. Criterio de valoración económica: El precio incluye la elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y el montaje en el lugar definitivo de su colocación en obra. Incluye: Replanteo. Colocación de las armaduras con separadores homologados. Montaje del sistema de encofrado. Vertido y compactación del hormigón. Desmontaje del sistema de encofrado. Curado del hormigón. Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente ejecutado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "CHA010-EC5S",
+   "unidad": "kg",
+   "resumen": "ACERO B 500 S PARA HORMIGÓN EN ARRANQUE PILARES/MUROS. ELABORACIÓN EN TALLER INDUSTRIAL Y MONTAJE EN OBRA.",
+   "cantidad": 874.16,
+   "precio": 2.04,
+   "importe": 1783.29,
+   "descripcion": "Acero UNE-EN 10080 B 500 S para elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y montaje en enano de cimentación. Incluso alambre de atar y separadores. Incluye: Corte y doblado de la armadura. Montaje y colocación de la armadura con separadores homologados. Sujeción de la armadura. Criterio de medición de proyecto: Peso teórico calculado según documentación gráfica de Proyecto. Criterio de medición de obra: Se calculará el peso teórico de la armadura ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHR010",
+   "unidad": "m²",
+   "resumen": "FORJADO RETICULAR CON CASETÓN PERDIDO CANTO 30=25+5 CM, NERVIO 10 CM, INTEREJE 80CM, ALTURA 3 Y 4 M. HA-30/B/20/XC2",
+   "cantidad": 700.0,
+   "precio": 103.98,
+   "importe": 72786.0,
+   "descripcion": "Forjado reticular de hormigón armado con casetón perdido, horizontal, con 15% de zonas macizas, con altura libre de planta de entre 3 y 4 m, canto total 30 = 25+5 cm, realizado con hormigón HA-30/B/20/XC2 fabricado en central, y vertido con bomba, volumen 0,184 m³/m², y acero UNE-EN 10080 B 500 S en zona de ábacos, nervios y zunchos, cuantía 15.1 kg/m²; nervios de hormigón \"in situ\" de 10 cm de espesor, intereje 80 cm; bloque de hormigón, 70x23x25 cm; capa de compresión de 5 cm de espesor, con armadura de reparto formada por malla electrosoldada ME 20x20 Ø 6-6 B 500 T 6x2,20 UNE-EN 10080; montaje y desmontaje de sistema de encofrado continuo, con acabado tipo industrial para revestir, formado por: superficie encofrante de tableros de madera tratada, reforzados con varillas y perfiles, amortizables en 25 usos; estructura soporte horizontal de sopandas metálicas y accesorios de montaje, amortizables en 150 usos y estructura soporte vertical de puntales metálicos, amortizables en 150 usos. Incluso alambre de atar, separadores, líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Criterio de valoración económica: El precio incluye la elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y el montaje en el lugar definitivo de su colocación en obra, pero no incluye los pilares. Incluye: Replanteo del sistema de encofrado. Montaje del sistema de encofrado. Replanteo de la geometría de la planta sobre el encofrado. Colocación de los casetones perdidos. Colocación de las armaduras con separadores homologados. Vertido y compactación del hormigón. Regleado y nivelación de la capa de compresión. Curado del hormigón. Desmontaje del sistema de encofrado. Criterio de medición de proyecto: Superficie medida en verdadera magnitud desde las caras interiores de los zunchos del perímetro, según documentación gráfica de Proyecto, deduciendo los huecos de superficie mayor de 6 m². Criterio de medición de obra: Se medirá, en verdadera magnitud, desde las caras interiores de los zunchos del perímetro, la superficie realmente ejecutada según especificaciones de Proyecto, deduciendo los huecos de superficie mayor de 6 m². Se consideran incluidos todos los elementos integrantes de la estructura señalados en los planos y detalles del Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHV011-P34R",
+   "unidad": "m²",
+   "resumen": "SISTEMA DE ENCOFRADO PARA VIGA PLANA RECTA, REVESTIR, 3 Y 4 M DE ALTURA LIBRE.",
+   "cantidad": 146.95,
+   "precio": 18.74,
+   "importe": 2753.84,
+   "descripcion": "Montaje y desmontaje de sistema de encofrado para formación de viga plana, recta, de hormigón armado, con acabado tipo industrial para revestir en planta de entre 3 y 4 m de altura libre, formado por: superficie encofrante de tableros de madera tratada, reforzados con varillas y perfiles, amortizables en 20 usos; estructura soporte horizontal de sopandas metálicas y accesorios de montaje, amortizables en 100 usos y estructura soporte vertical de puntales metálicos, amortizables en 100 usos. Incluso líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Incluye: Replanteo. Montaje del sistema de encofrado. Colocación de elementos de sustentación, fijación y apuntalamiento. Aplomado y nivelación del encofrado. Humectación del encofrado. Desmontaje del sistema de encofrado. Limpieza y almacenamiento del encofrado. Criterio de medición de proyecto: Superficie de encofrado en contacto con el hormigón, medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie de encofrado en contacto con el hormigón realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHV011-D34R",
+   "unidad": "m²",
+   "resumen": "SISTEMA DE ENCOFRADO PARA VIGA DESCOLGADA RECTA, REVESTIR, 3 Y 4 M DE ALTURA LIBRE.",
+   "cantidad": 9.79,
+   "precio": 42.7,
+   "importe": 418.03,
+   "descripcion": "Montaje y desmontaje de sistema de encofrado para formación de viga descolgada, recta, de hormigón armado, con acabado tipo industrial para revestir en planta de entre 3 y 4 m de altura libre, formado por: superficie encofrante de tableros de madera tratada, reforzados con varillas y perfiles, amortizables en 20 usos; estructura soporte horizontal de sopandas metálicas y accesorios de montaje, amortizables en 100 usos y estructura soporte vertical de puntales metálicos, amortizables en 100 usos. Incluso líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Incluye: Replanteo. Montaje del sistema de encofrado. Colocación de elementos de sustentación, fijación y apuntalamiento. Aplomado y nivelación del encofrado. Humectación del encofrado. Desmontaje del sistema de encofrado. Limpieza y almacenamiento del encofrado. Criterio de medición de proyecto: Superficie de encofrado en contacto con el hormigón, medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie de encofrado en contacto con el hormigón realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHV011-D34I",
+   "unidad": "m²",
+   "resumen": "SISTEMA DE ENCOFRADO PARA VIGA DESCOLGADA INCLINADA, REVESTIR, 3 Y 4 M DE ALTURA LIBRE.",
+   "cantidad": 37.44,
+   "precio": 59.05,
+   "importe": 2210.83,
+   "descripcion": "Montaje y desmontaje de sistema de encofrado para formación de viga descolgada, inclinada con formación de peldaños para gradas, de hormigón armado, con acabado tipo industrial para revestir en planta de entre 3 y 4 m de altura libre, formado por: superficie encofrante de tableros de madera tratada, reforzados con varillas y perfiles, amortizables en 20 usos; estructura soporte horizontal de sopandas metálicas y accesorios de montaje, amortizables en 100 usos y estructura soporte vertical de puntales metálicos, amortizables en 100 usos. Incluso líquido desencofrante, para evitar la adherencia del hormigón al encofrado. Incluye: Replanteo. Montaje del sistema de encofrado. Colocación de elementos de sustentación, fijación y apuntalamiento. Aplomado y nivelación del encofrado. Humectación del encofrado. Desmontaje del sistema de encofrado. Limpieza y almacenamiento del encofrado. Criterio de medición de proyecto: Superficie de encofrado en contacto con el hormigón, medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie de encofrado en contacto con el hormigón realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA DE HORMIGÓN",
+   "codigo": "EHV010-30BB",
+   "unidad": "m³",
+   "resumen": "HORMIGÓN ARMADO EN VIGA, HA-30/B/20/XC2 CENTRAL, VERTIDO CON BOMBA, ACERO B 500 S, CUANTÍA APROX. 100KG/M3.",
+   "cantidad": 27.97,
+   "precio": 346.38,
+   "importe": 9688.25,
+   "descripcion": "Hormigón armado en viga de estructura, realizada con hormigón HA-30/B/20/XC2 fabricado en central, y vertido con bomba, y acero UNE-EN 10080 B 500 S, con una cuantía aproximada de 100 kg/m³; . Criterio de valoración económica: El precio incluye la elaboración de la ferralla (corte, doblado y conformado de elementos) en taller industrial y el montaje en el lugar definitivo de su colocación en obra. Incluye: Replanteo. Colocación de las armaduras con separadores homologados. Vertido y compactación del hormigón. Curado del hormigón. Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el volumen realmente ejecutado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA METÁLICA",
+   "codigo": "EAS005-40403",
+   "unidad": "Ud",
+   "resumen": "PLACA DE ANCLAJE DE ACERO 400X400 MM Y ESPESOR 30 MM, CON 8 PERNOS SOLDADOS 16 MM.",
+   "cantidad": 16.0,
+   "precio": 155.55,
+   "importe": 2488.8,
+   "descripcion": "Placa de anclaje de acero UNE-EN 10025 S275JR en perfil plano, con taladro central biselado, de 400x400 mm y espesor 30 mm, con 8 pernos soldados, de acero corrugado UNE-EN 10080 B 500 S de 16 mm de diámetro y 50 cm de longitud total. Criterio de valoración económica: El precio incluye los cortes, los despuntes, la preparación de bordes, las pletinas, las piezas especiales y los elementos auxiliares de montaje. Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional de la placa. Aplomado y nivelación. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA METÁLICA",
+   "codigo": "EAS005-403030",
+   "unidad": "Ud",
+   "resumen": "PLACA DE ANCLAJE DE ACERO 400X300 MM Y ESPESOR 30 MM, CON 8 PERNOS SOLDADOS 16 MM.",
+   "cantidad": 4.0,
+   "precio": 120.81,
+   "importe": 483.24,
+   "descripcion": "Placa de anclaje de acero UNE-EN 10025 S275JR en perfil plano, con taladro central biselado, de 400x300 mm y espesor 30 mm, con 8 pernos soldados, de acero corrugado UNE-EN 10080 B 500 S de 16 mm de diámetro y 50 cm de longitud total. Criterio de valoración económica: El precio incluye los cortes, los despuntes, la preparación de bordes, las pletinas, las piezas especiales y los elementos auxiliares de montaje. Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional de la placa. Aplomado y nivelación. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ESTRUCTURA. > ESTRUCTURA METÁLICA",
+   "codigo": "EAS005-403020",
+   "unidad": "Ud",
+   "resumen": "PLACA DE ANCLAJE DE ACERO 400X300 MM Y ESPESOR 20 MM, CON 8 PERNOS SOLDADOS 16 MM.",
+   "cantidad": 10.0,
+   "precio": 81.63,
+   "importe": 816.3,
+   "descripcion": "Placa de anclaje de acero UNE-EN 10025 S275JR en perfil plano, con taladro central biselado, de 400x300 mm y espesor 20 mm, con 8 pernos soldados, de acero corrugado UNE-EN 10080 B 500 S de 16 mm de diámetro y 50 cm de longitud total. Criterio de valoración económica: El precio incluye los cortes, los despuntes, la preparación de bordes, las pletinas, las piezas especiales y los elementos auxiliares de montaje. Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional de la placa. Aplomado y nivelación. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE ABASTECIMIENTO.",
+   "codigo": "IUA020",
+   "unidad": "m",
+   "resumen": "TUBO DE POLIETILENO PE 100 PN=16 ATM, 90 MM DE DIÁMETRO EXT.",
+   "cantidad": 109.0,
+   "precio": 18.93,
+   "importe": 2063.37,
+   "descripcion": "Tubo de polietileno PE 100, de color negro con bandas de color azul, de 90 mm de diámetro exterior y 8,2 mm de espesor, SDR11, PN=16 atm. Criterio de valoración económica: El precio incluye los equipos y la maquinaria necesarios para el desplazamiento y la disposición en obra de los elementos. Incluye: Replanteo del recorrido de la tubería. Descenso y colocación de los tubos en el fondo de la zanja. Montaje, conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE ABASTECIMIENTO.",
+   "codigo": "IUA026-C90D90",
+   "unidad": "Ud",
+   "resumen": "ACCESORIO DE FUSIÓN PARA TUBO DE POLIETILENO. CODO 90º D90 PN=16 ATM",
+   "cantidad": 4.0,
+   "precio": 60.68,
+   "importe": 242.72,
+   "descripcion": "Codo 90° de polietileno, para unión por electrofusión, de 90 mm de diámetro nominal, PN=16 atm. Incluido macizado con dado de hormigón 50x50x50 Incluye: Replanteo. Montaje y conexionado. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE ABASTECIMIENTO.",
+   "codigo": "IUA101",
+   "unidad": "Ud",
+   "resumen": "VÁLVULA DE CORTE DE COMPUERTA DE FUNDICIÓN, DN 100.",
+   "cantidad": 2.0,
+   "precio": 228.57,
+   "importe": 457.14,
+   "descripcion": "Válvula de compuerta de fundición, con pletina, DN 100 mm. Incluso elementos de montaje y accesorios necesarios para su correcto funcionamiento. Incluye: Replanteo. Colocación. Conexionado. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE ABASTECIMIENTO.",
+   "codigo": "ASA012-H60MTF",
+   "unidad": "Ud",
+   "resumen": "ARQUETA PREFABRICADA DE HORMIGÓN, DE 60X60X60 CM. MARCO Y TAPA FUNDICIÓN.",
+   "cantidad": 2.0,
+   "precio": 183.63,
+   "importe": 367.26,
+   "descripcion": "Arqueta de paso enterrada, prefabricada de hormigón, de dimensiones interiores 60x60x60 cm, sobre solera de hormigón en masa HM-20/B/20/X0 de 20 cm de espesor, Marco y tapa de fundición, 60x60 cm, para arqueta registrable, clase B-125 según UNE-EN 124. y cierre hermético al paso de los olores mefíticos. Criterio de valoración económica: El precio no incluye la excavación ni el relleno del trasdós. Incluye: Replanteo. Vertido y compactación del hormigón en formación de solera. Colocación de la arqueta prefabricada. Ejecución de taladros para el conexionado de los colectores a la arqueta. Empalme y rejuntado de los colectores a la arqueta. Colocación de la tapa y los accesorios. Comprobación de su correcto funcionamiento. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE SANEAMIENTO ENTERRADO.",
+   "codigo": "UAC010-PVCL12",
+   "unidad": "m",
+   "resumen": "COLECTOR ENTERRADO. PVC LISO, SERIE SN-4. 125 MM 4 KN/M²",
+   "cantidad": 15.0,
+   "precio": 22.8,
+   "importe": 342.0,
+   "descripcion": "Colector enterrado en terreno no agresivo, formado por tubo de PVC liso, serie SN-4, rigidez anular nominal 4 kN/m², de 125 mm de diámetro exterior y sección circular, con una pendiente mínima del 0,50%, para conducción de saneamiento sin presión, colocado sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 30 cm por encima de la generatriz superior. Incluso, juntas de goma, lubricante para montaje, accesorios y piezas especiales. Criterio de valoración económica: El precio incluye los equipos y la maquinaria necesarios para el desplazamiento y la disposición en obra de los elementos, pero no incluye la excavación ni el relleno principal. Incluye: Replanteo del recorrido del colector. Presentación en seco de los tubos. Vertido de la arena en el fondo de la zanja. Descenso y colocación de los tubos en el fondo de la zanja. Montaje, conexionado y comprobación de su correcto funcionamiento. Ejecución del relleno envolvente. Realización de pruebas de servicio. Criterio de medición de proyecto: Longitud medida en proyección horizontal, entre caras interiores de arquetas u otros elementos de unión, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, en proyección horizontal, la longitud realmente ejecutada según especificaciones de Proyecto, entre caras interiores de arquetas u otros elementos de unión, incluyendo los tramos ocupados por piezas especiales."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE SANEAMIENTO ENTERRADO.",
+   "codigo": "UAC010-PVCD16",
+   "unidad": "m",
+   "resumen": "COLECTOR ENTERRADO. PVC DE DOBLE PARED. 160 MM, 8 KN/M²",
+   "cantidad": 49.5,
+   "precio": 30.51,
+   "importe": 1510.25,
+   "descripcion": "Colector enterrado en terreno no agresivo, formado por tubo de PVC de doble pared, la exterior corrugada y la interior lisa, color teja RAL 8023, diámetro nominal 160 mm, rigidez anular nominal 8 kN/m², y sección circular, con una pendiente mínima del 0,50%, para conducción de saneamiento sin presión, colocado sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 30 cm por encima de la generatriz superior. Incluso, juntas de goma, lubricante para montaje, accesorios y piezas especiales. Criterio de valoración económica: El precio incluye los equipos y la maquinaria necesarios para el desplazamiento y la disposición en obra de los elementos, pero no incluye la excavación ni el relleno principal. Incluye: Replanteo del recorrido del colector. Presentación en seco de los tubos. Vertido de la arena en el fondo de la zanja. Descenso y colocación de los tubos en el fondo de la zanja. Montaje, conexionado y comprobación de su correcto funcionamiento. Ejecución del relleno envolvente. Realización de pruebas de servicio. Criterio de medición de proyecto: Longitud medida en proyección horizontal, entre caras interiores de arquetas u otros elementos de unión, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, en proyección horizontal, la longitud realmente ejecutada según especificaciones de Proyecto, entre caras interiores de arquetas u otros elementos de unión, incluyendo los tramos ocupados por piezas especiales."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE SANEAMIENTO ENTERRADO.",
+   "codigo": "UAA012-PPH40",
+   "unidad": "Ud",
+   "resumen": "ARQUETA DE PASO ENTERRADA, PREFABRICADA DE HORMIGÓN. 40X40X50 CM",
+   "cantidad": 4.0,
+   "precio": 85.09,
+   "importe": 340.36,
+   "descripcion": "Arqueta de paso enterrada, prefabricada de hormigón, de dimensiones interiores 40x40x50 cm, sobre solera de hormigón en masa HM-20/B/20/X0 de 20 cm de espesor, con marco y tapa prefabricados de hormigón armado y cierre hermético al paso de los olores mefíticos. Criterio de valoración económica: El precio no incluye la excavación ni el relleno del trasdós. Incluye: Replanteo. Vertido y compactación del hormigón en formación de solera. Colocación de la arqueta prefabricada. Ejecución de taladros para el conexionado de los colectores a la arqueta. Conexionado de los colectores a la arqueta. Colocación de la tapa y los accesorios. Comprobación de su correcto funcionamiento. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE SANEAMIENTO ENTERRADO.",
+   "codigo": "UAA012-PPH50",
+   "unidad": "Ud",
+   "resumen": "ARQUETA DE PASO ENTERRADA, PREFABRICADA DE HORMIGÓN. 50X50X50 CM",
+   "cantidad": 2.0,
+   "precio": 123.9,
+   "importe": 247.8,
+   "descripcion": "Arqueta de paso enterrada, prefabricada de hormigón, de dimensiones interiores 50x50x50 cm, sobre solera de hormigón en masa HM-20/B/20/X0 de 20 cm de espesor, con marco y tapa prefabricados de hormigón armado y cierre hermético al paso de los olores mefíticos. Criterio de valoración económica: El precio no incluye la excavación ni el relleno del trasdós. Incluye: Replanteo. Vertido y compactación del hormigón en formación de solera. Colocación de la arqueta prefabricada. Ejecución de taladros para el conexionado de los colectores a la arqueta. Conexionado de los colectores a la arqueta. Colocación de la tapa y los accesorios. Comprobación de su correcto funcionamiento. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE SANEAMIENTO ENTERRADO.",
+   "codigo": "UAA012-PPH60",
+   "unidad": "Ud",
+   "resumen": "ARQUETA DE PASO ENTERRADA, PREFABRICADA DE HORMIGÓN. 60X60X60 CM",
+   "cantidad": 4.0,
+   "precio": 159.85,
+   "importe": 639.4,
+   "descripcion": "Arqueta de paso enterrada, prefabricada de hormigón, de dimensiones interiores 60x60x60 cm, sobre solera de hormigón en masa HM-20/B/20/X0 de 20 cm de espesor, con marco y tapa prefabricados de hormigón armado y cierre hermético al paso de los olores mefíticos. Criterio de valoración económica: El precio no incluye la excavación ni el relleno del trasdós. Incluye: Replanteo. Vertido y compactación del hormigón en formación de solera. Colocación de la arqueta prefabricada. Ejecución de taladros para el conexionado de los colectores a la arqueta. Conexionado de los colectores a la arqueta. Colocación de la tapa y los accesorios. Comprobación de su correcto funcionamiento. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE SANEAMIENTO ENTERRADO.",
+   "codigo": "UAA012-SPH60",
+   "unidad": "Ud",
+   "resumen": "ARQUETA SIFÓNICA ENTERRADA, PREFABRICADA DE HORMIGÓN. 60X60X60 CM",
+   "cantidad": 1.0,
+   "precio": 170.14,
+   "importe": 170.14,
+   "descripcion": "Arqueta sifónica enterrada, prefabricada de hormigón, de dimensiones interiores 60x60x60 cm, sobre solera de hormigón en masa HM-20/B/20/X0 de 20 cm de espesor, con marco, tapa y placa para sifonar prefabricados de hormigón armado y cierre hermético al paso de los olores mefíticos. Criterio de valoración económica: El precio no incluye la excavación ni el relleno del trasdós. Incluye: Replanteo. Vertido y compactación del hormigón en formación de solera. Colocación de la arqueta prefabricada. Ejecución de taladros para el conexionado de los colectores a la arqueta. Conexionado de los colectores a la arqueta. Colocación de la tapa y los accesorios. Comprobación de su correcto funcionamiento. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE PUESTA A TIERRA.",
+   "codigo": "IEP025-SAL35",
+   "unidad": "m",
+   "resumen": "CONDUCTOR DE TIERRA DESNUDO DE COBRE TRENZADO, DE 50 MM², 35 UNIONES REALIZADAS CON SOLDADURA ALUMINOTÉRMICA.",
+   "cantidad": 220.0,
+   "precio": 15.76,
+   "importe": 3467.2,
+   "descripcion": "Conductor de tierra formado por cable rígido desnudo de cobre trenzado, de 50 mm² de sección. Incluso uniones realizadas con soldadura aluminotérmica (35), grapas y bornes de unión. Totalmente montado, conexionado y probado. Incluye: Replanteo del recorrido. Tendido del conductor de tierra. Conexionado del conductor de tierra mediante soldaduras y bornes de unión. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE PUESTA A TIERRA.",
+   "codigo": "IEP021",
+   "unidad": "Ud",
+   "resumen": "TOMA DE TIERRA CON PICA DE ACERO COBREADO DE 2 M DE LONGITUD, ARQUETA DE REGISTRO 30X30 CM.",
+   "cantidad": 5.0,
+   "precio": 169.8,
+   "importe": 849.0,
+   "descripcion": "Toma de tierra compuesta por pica de acero cobreado de 2 m de longitud, hincada en el terreno, conectada a puente para comprobación, dentro de una arqueta de registro de polipropileno de 30x30 cm. Incluso grapa abarcón para la conexión del electrodo con la línea de enlace y aditivos para disminuir la resistividad del terreno. Criterio de valoración económica: El precio no incluye la excavación ni el relleno del trasdós. Incluye: Replanteo. Hincado de la pica. Colocación de la arqueta de registro. Conexión del electrodo con la línea de enlace. Conexión a la red de tierra. Montaje, conexionado y comprobación de su correcto funcionamiento. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN DE PUESTA A TIERRA.",
+   "codigo": "IEO010-63",
+   "unidad": "m",
+   "resumen": "CANALIZACIÓN DE TUBO CURVABLE POLIETILENO DE DOBLE PARED 63 MM.",
+   "cantidad": 15.0,
+   "precio": 9.12,
+   "importe": 136.8,
+   "descripcion": "Canalización de tubo curvable, suministrado en rollo, de polietileno de doble pared (interior lisa y exterior corrugada), de color naranja, de 63 mm de diámetro nominal, resistencia a la compresión 450 N, colocado sobre lecho de arena de 5 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 10 cm por encima de la generatriz superior de la tubería. Instalación enterrada. Incluso cinta de señalización. Criterio de valoración económica: El precio incluye los equipos y la maquinaria necesarios para el desplazamiento y la disposición en obra de los elementos, pero no incluye la excavación ni el relleno principal. Incluye: Replanteo. Ejecución del lecho de arena para asiento del tubo. Colocación del tubo. Colocación de la cinta de señalización. Ejecución del relleno envolvente de arena. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS.",
+   "codigo": "GVA020-10",
+   "unidad": "m³",
+   "resumen": "TRANSPORTE DE RESIDUOS VEGETALES CON CAMIÓN. 10 KM.",
+   "cantidad": 79.92,
+   "precio": 9.0,
+   "importe": 719.28,
+   "descripcion": "Transporte con camión de residuos vegetales producidos durante los trabajos de limpieza de solares, poda y tala de árboles, a vertedero específico, situado a 10 km de distancia. Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra. Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS.",
+   "codigo": "GVB020",
+   "unidad": "m³",
+   "resumen": "CANON DE VERTIDO POR ENTREGA DE RESIDUOS VEGETALES A GESTOR AUTORIZADO.",
+   "cantidad": 79.92,
+   "precio": 8.12,
+   "importe": 648.95,
+   "descripcion": "Canon de vertido por entrega de residuos vegetales producidos durante los trabajos de limpieza de solares, poda y tala de árboles, en vertedero específico. Criterio de valoración económica: El precio no incluye el transporte. Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente entregado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS.",
+   "codigo": "GRA020-HMP10",
+   "unidad": "m³",
+   "resumen": "TRANSPORTE DE RESIDUOS INERTES ( HORMIGONES, MORTEROS Y PREFABRICADOS) CON CAMIÓN. 10 KM",
+   "cantidad": 104.51,
+   "precio": 8.08,
+   "importe": 844.44,
+   "descripcion": "Transporte con camión de residuos inertes de hormigones, morteros y prefabricados producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 10 km de distancia. Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra. Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS.",
+   "codigo": "GRB020-HMP10",
+   "unidad": "m³",
+   "resumen": "CANON DE VERTIDO POR ENTREGA DE RESIDUOS INERTES (HORMIGONES, MORTEROS Y PREFABRICADOS ) A GESTOR AUTORIZADO.",
+   "cantidad": 104.51,
+   "precio": 8.36,
+   "importe": 873.7,
+   "descripcion": "Canon de vertido por entrega de residuos inertes de hormigones, morteros y prefabricados producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Criterio de valoración económica: El precio no incluye el transporte. Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente entregado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS.",
+   "codigo": "GTA020-02",
+   "unidad": "m³",
+   "resumen": "TRANSPORTE DE TIERRAS PROCEDENTES DE LA EXCAVACIÓN CON CAMIÓN A VERTEDERO. 2 KM.",
+   "cantidad": 4301.16,
+   "precio": 1.38,
+   "importe": 5935.6,
+   "descripcion": "Transporte de tierras con camión de los productos procedentes de la excavación de cualquier tipo de terreno a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a una distancia máxima de 2 km. Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra. Incluye: Transporte de tierras a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, con protección de las mismas mediante su cubrición con lonas o toldos. Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de las excavaciones, incrementadas cada una de ellas por su correspondiente coeficiente de esponjamiento, de acuerdo con el tipo de terreno considerado. Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de tierras realmente transportado según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > LOCALES Y SERVICIOS",
+   "codigo": "YPC050-A14",
+   "unidad": "Ud",
+   "resumen": "ALQUILER DE CASETA PREFABRICADA PARA DESPACHO DE OFICINA CON ASEO. 6,00X2,33X2,50 M (14,00 M²)",
+   "cantidad": 10.0,
+   "precio": 210.12,
+   "importe": 2101.2,
+   "descripcion": "Mes de alquiler de caseta prefabricada para despacho de oficina con aseo (lavabo e inodoro) en obra, de dimensiones 6,00x2,33x2,50 m (14,00 m²), compuesta por: estructura metálica, cerramiento de chapa con terminación de pintura prelacada, cubierta de chapa, aislamiento interior, instalaciones de fontanería, saneamiento y electricidad, tubos fluorescentes y punto de luz exterior, ventanas de aluminio con luna y rejas, puerta de entrada de chapa, suelo de aglomerado revestido con PVC continuo y poliestireno con apoyo en base de chapa y revestimiento de tablero en paredes. Criterio de valoración económica: El precio incluye la limpieza y el mantenimiento de la caseta durante el periodo de alquiler. Incluye: Montaje, instalación y comprobación. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Amortización en forma de alquiler mensual, según condiciones definidas en el contrato suscrito con la empresa suministradora."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > LOCALES Y SERVICIOS",
+   "codigo": "YPC060",
+   "unidad": "Ud",
+   "resumen": "TRANSPORTE DE CASETA PREFABRICADA.",
+   "cantidad": 1.0,
+   "precio": 331.21,
+   "importe": 331.21,
+   "descripcion": "Transporte de caseta prefabricada de obra, hasta una distancia máxima de 200 km. Incluye: Descarga y posterior recogida del módulo con camión grúa. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente transportadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > LOCALES Y SERVICIOS",
+   "codigo": "YMM010",
+   "unidad": "Ud",
+   "resumen": "BOTIQUÍN DE URGENCIA PARA CASETA DE OBRA.",
+   "cantidad": 1.0,
+   "precio": 154.34,
+   "importe": 154.34,
+   "descripcion": "Botiquín de urgencia para caseta de obra, provisto de desinfectantes y antisépticos autorizados, gasas estériles, algodón hidrófilo, venda, esparadrapo, apósitos adhesivos, un par de tijeras, pinzas, guantes desechables, bolsa de goma para agua y hielo, antiespasmódicos, analgésicos, tónicos cardíacos de urgencia, un torniquete, un termómetro clínico y jeringuillas desechables, fijado al paramento con tornillos y tacos. Incluye: Replanteo en el paramento. Colocación y fijación mediante tornillos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES COLECTIVAS",
+   "codigo": "YCR030",
+   "unidad": "m",
+   "resumen": "VALLADO PROVISIONAL DE SOLAR CON VALLAS TRASLADABLES 3,50X2,00 M.",
+   "cantidad": 66.0,
+   "precio": 9.64,
+   "importe": 636.24,
+   "descripcion": "Vallado provisional de solar compuesto por vallas trasladables de 3,50x2,00 m, formadas por panel de malla electrosoldada con pliegues de refuerzo, de 200x100 mm de paso de malla, con alambres horizontales de 5 mm de diámetro y verticales de 4 mm, soldados en los extremos a postes verticales de 40 mm de diámetro, acabado galvanizado, amortizables en 5 usos y bases prefabricadas de hormigón, de 65x24x12 cm, con 8 orificios, para soporte de los postes, amortizables en 5 usos. Cinta reflectante para balizamiento, de material plástico, de 10 cm de anchura, impresa por ambas caras en franjas de color amarillo y negro, colocada sobre las vallas. (QUEDARÁ COLOCADA EN OBRA HASTA FINALIZACIÓN DE PERIODO DE GARANTÍA O NUEVA FASE) Criterio de medición de obra: Se medirá la longitud realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES COLECTIVAS",
+   "codigo": "YCI030",
+   "unidad": "m²",
+   "resumen": "RED DE SEGURIDAD BAJO FORJADO CON SISTEMA DE ENCOFRADO CONTINUO.",
+   "cantidad": 900.0,
+   "precio": 1.98,
+   "importe": 1782.0,
+   "descripcion": "Red de seguridad UNE-EN 1263-1 S A2 M100 Q M, de poliamida de alta tenacidad, anudada, de color blanco, bajo forjado unidireccional o reticular con sistema de encofrado continuo, para una altura máxima de caída de 1 m, amortizable en 10 puestas, sujeta a los puntales que soportan el encofrado mediante ganchos tipo S de acero galvanizado, amortizables en 8 usos. Incluso cuerda de unión de polipropileno, para unir las redes. Criterio de medición de proyecto: Superficie medida según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá la superficie realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES COLECTIVAS",
+   "codigo": "YCF011",
+   "unidad": "m",
+   "resumen": "SISTEMA PROVISIONAL DE PROTECCIÓN DE BORDE DE FORJADO, CLASE A,",
+   "cantidad": 394.0,
+   "precio": 2.99,
+   "importe": 1178.06,
+   "descripcion": "Sistema provisional de protección de borde de forjado, clase A, en estructuras, de 1 m de altura, que proporciona resistencia sólo para cargas estáticas, para superficies de trabajo con un ángulo de inclinación máximo de 10° y que se ajusta a distintos perfiles metálicos, formado por: barandilla principal de tubo de acero de 25 mm de diámetro y 2500 mm de longitud, amortizable en 150 usos; barandilla intermedia de tubo de acero de 25 mm de diámetro y 2500 mm de longitud, dispuesta de manera que una esfera de 470 mm no pase a través de cualquier apertura, amortizable en 150 usos; rodapié metálico de 3 m de longitud, que tenga el borde superior al menos 15 cm por encima de la superficie de trabajo, amortizable en 150 usos y guardacuerpos telescópicos de seguridad fabricados en acero de primera calidad pintado al horno en epoxi-poliéster, de 35x35 mm y 1500 mm de longitud, separados entre sí una distancia máxima de 2,5 m y fijados al forjado/encofrado por apriete, amortizables en 20 usos. Criterio de medición de proyecto: Longitud medida según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá la longitud realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES COLECTIVAS",
+   "codigo": "YCJ010",
+   "unidad": "Ud",
+   "resumen": "TAPÓN DE PLÁSTICO PARA PROTECCIÓN DE EXTREMO DE ARMADURA.",
+   "cantidad": 500.0,
+   "precio": 0.27,
+   "importe": 135.0,
+   "descripcion": "Protección de extremo de armadura de 12 a 32 mm de diámetro, mediante colocación de tapón protector de PVC, tipo seta, de color rojo, amortizable en 10 usos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES COLECTIVAS",
+   "codigo": "YCH030",
+   "unidad": "m²",
+   "resumen": "ENTABLADO DE MADERA PARA PROTECCIÓN DE PEQUEÑO HUECO HORIZONTAL DE FORJADO.",
+   "cantidad": 6.63,
+   "precio": 16.9,
+   "importe": 112.05,
+   "descripcion": "Protección de hueco horizontal de forjado de superficie comprendida entre 1 y 2 m² mediante tabloncillos de madera de pino de 15x5,2 cm, colocados uno junto a otro hasta cubrir la totalidad del hueco, reforzados en su parte inferior por tabloncillos clavados en sentido contrario, quedando el conjunto con la suficiente resistencia para soportar los esfuerzos a los que se le va a someter y sujeto al forjado con puntas planas de acero de modo que se impida su movimiento horizontal. Amortizable en 4 usos. Criterio de medición de proyecto: Superficie del hueco horizontal, medida según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá la superficie realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES INDIVIDUALES",
+   "codigo": "YIC010",
+   "unidad": "Ud",
+   "resumen": "CASCO CONTRA GOLPES.",
+   "cantidad": 5.0,
+   "precio": 0.36,
+   "importe": 1.8,
+   "descripcion": "Casco contra golpes, destinado a proteger al usuario de los efectos de golpes de su cabeza contra objetos duros e inmóviles, amortizable en 10 usos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES INDIVIDUALES",
+   "codigo": "YID010",
+   "unidad": "Ud",
+   "resumen": "SISTEMA ANTICAÍDAS.",
+   "cantidad": 2.0,
+   "precio": 110.22,
+   "importe": 220.44,
+   "descripcion": "Sistema anticaídas compuesto por un conector básico (clase B) que permite ensamblar el sistema con un dispositivo de anclaje, amortizable en 4 usos; un dispositivo anticaídas deslizante sobre línea de anclaje flexible con función de bloqueo automático y un sistema de guía, amortizable en 4 usos; una cuerda de fibra de longitud fija como elemento de amarre, amortizable en 4 usos; un absorbedor de energía encargado de disipar la energía cinética desarrollada durante una caída desde una altura determinada, amortizable en 4 usos y un arnés anticaídas con un punto de amarre constituido por bandas, elementos de ajuste y hebillas, dispuestos y ajustados de forma adecuada sobre el cuerpo de una persona para sujetarla durante una caída y después de la parada de ésta, amortizable en 4 usos. Criterio de valoración económica: El precio no incluye el dispositivo de anclaje para ensamblar el sistema anticaídas. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES INDIVIDUALES",
+   "codigo": "YIJ010",
+   "unidad": "Ud",
+   "resumen": "GAFAS DE PROTECCIÓN CON MONTURA INTEGRAL. POLVO GRUESO",
+   "cantidad": 2.0,
+   "precio": 5.45,
+   "importe": 10.9,
+   "descripcion": "Gafas de protección con montura integral, con resistencia a polvo grueso, con ocular único sobre una montura flexible y cinta elástica, amortizable en 5 usos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES INDIVIDUALES",
+   "codigo": "YIM010",
+   "unidad": "Ud",
+   "resumen": "PAR DE GUANTES CONTRA RIESGOS MECÁNICOS.",
+   "cantidad": 5.0,
+   "precio": 5.19,
+   "importe": 25.95,
+   "descripcion": "Par de guantes contra riesgos mecánicos, de algodón con refuerzo de serraje vacuno en la palma, resistente a la abrasión, al corte por cuchilla, al rasgado y a la perforación, amortizable en 4 usos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES INDIVIDUALES",
+   "codigo": "YIO010",
+   "unidad": "Ud",
+   "resumen": "JUEGO DE OREJERAS.",
+   "cantidad": 2.0,
+   "precio": 1.55,
+   "importe": 3.1,
+   "descripcion": "Juego de orejeras, estándar, compuesto por un casquete diseñado para producir presión sobre la cabeza mediante un arnés y ajuste con almohadillado central, con atenuación acústica de 15 dB, amortizable en 10 usos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES INDIVIDUALES",
+   "codigo": "YIP010",
+   "unidad": "Ud",
+   "resumen": "CALZADO DE SEGURIDAD, PROTECCIÓN Y TRABAJO.",
+   "cantidad": 5.0,
+   "precio": 31.83,
+   "importe": 159.15,
+   "descripcion": "Par de botas bajas de seguridad, con puntera resistente a un impacto de hasta 200 J y a una compresión de hasta 15 kN, con resistencia al deslizamiento, con código de designación SB, amortizable en 2 usos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES INDIVIDUALES",
+   "codigo": "YIU020",
+   "unidad": "Ud",
+   "resumen": "ROPA DE PROTECCIÓN PARA TRABAJOS EXPUESTOS AL FRÍO O A LA LLUVIA.",
+   "cantidad": 5.0,
+   "precio": 4.52,
+   "importe": 22.6,
+   "descripcion": "Chaqueta de protección para trabajos expuestos a la lluvia, amortizable en 5 usos. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD. > PROTECCIONES INDIVIDUALES",
+   "codigo": "YIV020",
+   "unidad": "Ud",
+   "resumen": "MASCARILLA AUTOFILTRANTE.",
+   "cantidad": 5.0,
+   "precio": 4.45,
+   "importe": 22.25,
+   "descripcion": "Mascarilla autofiltrante contra partículas, fabricada totalmente de material filtrante, que cubre la nariz, la boca y la barbilla, garantizando un ajuste hermético a la cara del trabajador frente a la atmósfera ambiente, FFP1, con válvula de exhalación, amortizable en 1 uso. Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud. Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud."
+  }
+ ]
+}

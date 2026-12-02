@@ -1,0 +1,266 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\2\2\2\2\2\2\2\EUR\|3\13\6\\7|2\2\\2\2\\2\2\2\-9\2\2\2\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|EXP-2025_3745##||PINTURA FACHADAS Y MUROS  5 COLEGIOS DE TEGUISE|240245.36|191125|0|
+~D|EXP-2025_3745##
+|CAP01#\\1
+\CAP02#\\1
+\CAP03#\\1
+\CAP04#\\1
+\CAP05#\\1
+\CAP06#\\1
+\CAP07#\\1
+\|
+~C|CAP01#||COLEGIO CEIP DOCTOR ALFONSO SPINOLA|57293.46|191125|0|
+~D|CAP01#
+|SUB01#\\1
+\SUB02#\\1
+\SUB03#\\1
+\|
+~C|SUB01#||ACTUACIONES PREVIAS|1312|191125|0|
+~T|SUB01#|ACTUACIONES PREVIAS|
+~D|SUB01#
+|D01D0070\\100
+\|
+~C|D01D0070|m²|Eliminación de enfoscado en paramento exterior.|12.74||0|
+~T|D01D0070|Eliminación de enfoscado de cemento suelto o embolsado aplicado sobre paramento vertical exterior de hasta 3mts de altura, con medios manuales, sin deteriorar la superficie soporte, que quedará al descubierto y preparada para su posterior revestimiento, y vcarga manual sobre camión o contenedor (Saneado de partes sueltas o embolsadas).|
+~D|D01D0070
+|M01A0030\\0.62
+\|
+~C|M01A0030|h|Peón|20.55||1|
+~T|M01A0030|Peón|
+~C|SUB02#||ALBAÑILERIA|1795|191125|0|
+~D|SUB02#
+|D07L0200\\100
+\|
+~C|D07L0200|m²|Enfoscado de mortero color gris sobre paramento exterior.|17.43|130308|0|
+~T|D07L0200|Capa de terminación de mortero de cemento, con marcado CE, tipo GP CS III W2, según UNE-EN 998-1 color gris, de 5 mm de espesor, con acabado liso, aplicado manualmente, sobre superficies deterioradas,en paramentos exterioresverticales.(Saneado de desperfectos antes de la aplicación de pintura)|
+~D|D07L0200
+|M01A0010\\0.44
+\M01A0030\\0.31
+\A02A0130\\0.02
+\E37KB0030\\0.35
+\E01E0010\\0.01
+\|
+~C|M01A0010|h|Oficial primera|21.7||1|
+~T|M01A0010|Oficial primera|
+~C|A02A0130|m³|Mortero industrial GP CS III W2|47.2|130308|0|
+~T|A02A0130|Mortero industrial seco GP CS III W2 (UNE-EN 998-1), confeccionado con hormigonera, s/RC-08.|
+~C|E37KB0030|m²|Malla fibra vidrio impregnada PVC, 10x10 mm (precio medio)|1.55||3|
+~T|E37KB0030|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general (precio medio)|
+~C|E01E0010|m³|Agua|2.5||3|
+~T|E01E0010|Agua|
+~C|SUB03#||PINTURAS|54186.46|191125|0|
+~D|SUB03#
+|D28BB0130\\6572.4
+\D28CA0130\\120
+\|
+~C|D28BB0130|m²|Pintura plástica sobre paramento exterior|7.71|260416|0|
+~T|D28BB0130|Aplicación manual de dos manos de pintura plástica, color blanca, acabado mate, textura lisa,la primera manodiluida con un 15% a 20% de agua y la siguiente diluida con un 5 a 10% de agua o sin diluir,(rendimiento:0.1 l/m2 cada mano);previa aplicación de una mano de imprimación acrílica, reguladora de la absorción, sobre paramento exterior de mortero de cemento.|
+~D|D28BB0130
+|M01B0090\\0.17
+\M01B0100\\0.18
+\E35KF0110\\0.2
+\|
+~C|M01B0090|h|Oficial pintor|16||1|
+~T|M01B0090|Oficial pintor|
+~C|M01B0100|h|Ayudante pintor|14||1|
+~T|M01B0100|Ayudante pintor|
+~C|E35KF0110|l|Pintura plástica a base de polímeros acrílicos.|12.33|150416|3|
+~T|E35KF0110|Pintura exterior a base de polímeros acrílicos en emulsión acuosa, color blanco, acabado mate, textura lisa.|
+~C|D28CA0130|m²|M2 pintura intumescente, en emulsión acuosa mono componente, color blanco.|16.19|161220|0|
+~T|D28CA0130|Pintura intumescente, en emulsión acuosa momocomponente,, color blanco, acabado mate liso, para aplicar con pistola de alta presión o con brocha.|
+~D|D28CA0130
+|M01A0010\\0.4
+\M01A0030\\0.2
+\E35LAD0150\\0.2
+\|
+~C|E35LAD0150|l|Pintura intumescente  El 15 (299 micras)|17||3|
+~T|E35LAD0150|Pintura intumescente, en emulsión acuosa monocomponente, color blanco, acabado mate liso, para aplicar con pistola de alta presión o brocha.|
+~C|CAP02#||COLEGIO CEIP COSTA TEGUISE|43270.42|191125|0|
+~D|CAP02#
+|SUB01b#\\1
+\SUB02b#\\1
+\SUB03b#\\1
+\|
+~C|SUB01b#||ACTUACIONES PREVIAS|3752.32|191125|0|
+~T|SUB01b#|ACTUACIONES PREVIAS|
+~D|SUB01b#
+|D01D0070\\286
+\|
+~C|SUB02b#||ALBAÑILERIA|5133.7|191125|0|
+~D|SUB02b#
+|D07L0200\\286
+\|
+~C|SUB03b#||PINTURAS|34384.4|191125|0|
+~D|SUB03b#
+|D28BB0130\\2860
+\D28CA0130\\700
+\|
+~C|CAP03#||COLEGIO CESAR MANRIQUE|67234.07|191125|0|
+~D|CAP03#
+|SUB01bb#\\1
+\SUB02bb#\\1
+\SUB03bb#\\1
+\|
+~C|SUB01bb#||ACTUACIONES PREVIAS|3415.14|191125|0|
+~T|SUB01bb#|ACTUACIONES PREVIAS|
+~D|SUB01bb#
+|D01D0070\\260.3
+\|
+~C|SUB02bb#||ALBAÑILERIA|4672.39|191125|0|
+~D|SUB02bb#
+|D07L0200\\260.3
+\|
+~C|SUB03bb#||PINTURAS|59146.54|191125|0|
+~D|SUB03bb#
+|D28BB0130\\5206
+\D28CA0130\\1067.8
+\|
+~C|CAP04#||COLEGIO DE GUATIZA|25444.94|191125|0|
+~D|CAP04#
+|SUB01bbb#\\1
+\SUB02bbb#\\1
+\SUB03bbb#\\1
+\|
+~C|SUB01bbb#||ACTUACIONES PREVIAS|1470.1|191125|0|
+~T|SUB01bbb#|ACTUACIONES PREVIAS|
+~D|SUB01bbb#
+|D01D0070\\112.05
+\|
+~C|SUB02bbb#||ALBAÑILERIA|2011.3|191125|0|
+~D|SUB02bbb#
+|D07L0200\\112.05
+\|
+~C|SUB03bbb#||PINTURAS|21963.54|191125|0|
+~D|SUB03bbb#
+|D28BB0130\\2241
+\D28CA0130\\250
+\|
+~C|CAP05#||COLEGIO LA GRACIOSA|41209.4|191125|0|
+~D|CAP05#
+|SUB01bbbb#\\1
+\SUB02bbbb#\\1
+\SUB03bbbb#\\1
+\|
+~C|SUB01bbbb#||ACTUACIONES PREVIAS|7872|191125|0|
+~T|SUB01bbbb#|ACTUACIONES PREVIAS|
+~D|SUB01bbbb#
+|D01D0070\\600
+\|
+~C|SUB02bbbb#||ALBAÑILERIA|10770|191125|0|
+~D|SUB02bbbb#
+|D07L0200\\600
+\|
+~C|SUB03bbbb#||PINTURAS|22567.4|191125|0|
+~D|SUB03bbbb#
+|D28BB0130\\2170
+\D28CA0130\\320
+\|
+~C|CAP06#||SEGURIDAD Y SALUD EN LOS 5 COLEGIOS|1297.5|191125|0|
+~D|CAP06#
+|D32AA0040\\6
+\D32AB0010\\7
+\D32AC0010\\7
+\D32AD0030\\3
+\D32AE0010\\3
+\D32BB0040\\20
+\D32CA0010\\5
+\D32CA0020\\5
+\D32E0010\\2
+\D32F0010\\10
+\|
+~C|D32AA0040|ud|Casco seguridad SH 4, Würth|10.71|231111|0|
+~T|D32AA0040|Casco seguridad SH 4, Würth o equivalente, con marcado CE.|
+~C|D32AB0010|ud|Guantes protección nitrilo amarillo, Würth|3.69|231111|0|
+~T|D32AB0010|Guantes protección amarillo, Würth o equivalente, con marcado CE.|
+~D|D32AB0010
+|E38AB0200\\1
+\|
+~C|E38AB0200|ud|Guantes protección nitrilo amarillo, 0899 410 xx, Würth|3.69|161111|3|
+~T|E38AB0200|Guantes protección nitrilo amarillo, 4111 s/EN388, con marcado CE, ref. 0899 410 xx, Würth.|
+~C|D32AC0010|ud|Botas Hercules S3, Würth|38.17|231111|0|
+~T|D32AC0010|Botas Hercules S3 (par), Würth o equivalente, con puntera y plantilla metálica, con marcado CE.|
+~D|D32AC0010
+|E38AC0110\\1
+\|
+~C|E38AC0110|ud|Botas Hercules S3, M422 149 XXX, Würth|38.17|161111|3|
+~T|E38AC0110|Par de botas Hercules S3, con puntera y plantilla metálica, con marcado CE, ref. M422 149 XXX, Würth|
+~C|D32AD0030|ud|Cinturón antilumbago, con velcro|18.91||0|
+~T|D32AD0030|Cinturón antilumbago, con velcro, homologado CE, s/normativa vigente.|
+~C|D32AE0010|ud|Arnés anticaídas Basic, Würth|63.15|231111|0|
+~T|D32AE0010|Arnés anticaídas Basic, Würth o equivalente, con marcado CE.|
+~C|D32BB0040|ud|Valla metálica modular, tipo Ayuntamiento, de 2,50x1,10 m|6.78||0|
+~T|D32BB0040|Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada.|
+~C|D32CA0010|ud|Señal de cartel obras, PVC, sin soporte metálico|10.63||0|
+~T|D32CA0010|Señal de cartel de obras, de PVC, sin soporte metálico, (amortización = 100 %), incluso colocación y desmontaje.|
+~C|D32CA0020|ud|Cartel indicativo de riesgo de PVC, sin soporte metálico|3.99||0|
+~T|D32CA0020|Cartel indicativo de riesgo, de PVC, sin soporte metálico, (amortización = 100 %), incluso colocación y desmontado.|
+~C|D32E0010|ud|Botiquín metálico tipo maletín, con contenido sanitario|52.92||0|
+~T|D32E0010|Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas.|
+~C|D32F0010|h|Hora de cuadrilla p/conservación y mantenimiento protecciones|34.17||0|
+~T|D32F0010|Hora de cuadrilla de seguridad formada por un oficial de 1ª y un peón, para conservación y mantenimiento de protecciones.|
+~C|CAP07#||GESTIÓN DE RESIDUOS DE LOS 5 COLEGIOS|4495.57|191125|0|
+~D|CAP07#
+|D37B0060\\10
+\D37D0080\\32
+\D37CC0080\\17
+\D37CC0070\\9
+\D37CC0020\\32
+\D37CB0040\\17
+\D37D0070\\9
+\|
+~C|D37B0060|m³|Transporte residuos a instalac. autorizada 20 km.|9.32||0|
+~T|D37B0060|Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión de 15 t, con un recorrido hasta 20 km.|
+~C|D37D0080|t|KG Residuos código LER080101. Carga manual y transporte...|32.28|120419|0|
+~T|D37D0080|Kg Residuos código LER 080101.Carga manual y transporte (camión) a vertedero autorizado residuos de pintura y barniz que contengan disolventes orgánicos u otras sustancias peligrosas.|
+~C|D37CC0080|t|KG Residuos código LER 150101.|4.57|181113|0|
+~T|D37CC0080|Kg residuos código LER 150101.Carga manual y transporte (camión) a vertedero autorizado residuos de envase de papel y cartón.|
+~C|D37CC0070|t|Residuos código LER 17 02 03.|7.42|181113|0|
+~T|D37CC0070|Kg Residuos código LER 170203.Carga manual y transporte (camión) a vertedero autorizado de residuos de plástico|
+~C|D37CC0020|t|Kg Residuos codigo LER 080101|61.85|291013|0|
+~T|D37CC0020|Tasa para la deposición de residuos de pintura y barniz que contienen disolventes orgánicos u otras sustancias peligrosas.|
+~C|D37CB0040|t|Kg Residuos código LER 150101|31.83|291013|0|
+~T|D37CB0040|KG Residuos código LER 150101.Tasa para la deposición de residuos de envases de papel y cartón|
+~C|D37D0070|t|Kg Residuos código LER170203.Tasa para la deposición de residuos de plástico|63.73|120419|0|
+~T|D37D0070|Kg Residuos código LER 170203 Tasa para la deposición de residuos de plástico.|
+~M|SUB01#\D01D0070|1\1\1\|100|
+\\100\\\\|
+~M|SUB02#\D07L0200|1\2\1\|100|
+\\100\\\\|
+~M|SUB03#\D28BB0130|1\3\1\|6572.4|
+\\1\6572.40\\\|
+~M|SUB03#\D28CA0130|1\3\2\|120|
+\\1\120.00\\\|
+~M|SUB01b#\D01D0070|2\1\1\|286|
+\\286\\\\|
+~M|SUB02b#\D07L0200|2\2\1\|286|
+\\286\\\\|
+~M|SUB03b#\D28BB0130|2\3\1\|2860|
+\\2860\\\\|
+~M|SUB03b#\D28CA0130|2\3\2\|700|
+\\700\\\\|
+~M|SUB01bb#\D01D0070|3\1\1\|260.3|
+\\1\260.30\\\|
+~M|SUB02bb#\D07L0200|3\2\1\|260.3|
+\\1\260.30\\\|
+~M|SUB03bb#\D28BB0130|3\3\1\|5206|
+\\5206\\\\|
+~M|SUB03bb#\D28CA0130|3\3\2\|1067.8|
+\\1\1067.80\\\|
+~M|SUB01bbb#\D01D0070|4\1\1\|112.05|
+\\1\112.05\\\|
+~M|SUB02bbb#\D07L0200|4\2\1\|112.05|
+\\1\112.05\\\|
+~M|SUB03bbb#\D28BB0130|4\3\1\|2241|
+\\2241\\\\|
+~M|SUB03bbb#\D28CA0130|4\3\2\|250|
+\\250\\\\|
+~M|SUB01bbbb#\D01D0070|5\1\1\|600|
+\\600\\\\|
+~M|SUB02bbbb#\D07L0200|5\2\1\|600|
+\\600\\\\|
+~M|SUB03bbbb#\D28BB0130|5\3\1\|2170|
+\\2170\\\\|
+~M|SUB03bbbb#\D28CA0130|5\3\2\|320|
+\\320\\\\|

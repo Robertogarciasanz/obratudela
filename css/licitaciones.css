@@ -95,8 +95,6 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   padding: 9px 12px;
 }
 .campo input:focus, .campo select:focus { border-color: var(--orange); }
-.campo-check { display: flex; align-items: center; gap: 8px; font-size: .92rem; padding-bottom: 9px; cursor: pointer; }
-.campo-check input { accent-color: var(--orange); width: 18px; height: 18px; }
 
 /* Lista */
 .lic-lista { list-style: none; }

@@ -1,0 +1,208 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\3\2\3\2\2\2\2\EUR\|0|
+~C|%CI|%|Costes indirectos|3|011012|0|
+~C|A02A0010|m³|Mortero 1:3 de cemento|137.86|030712|3|
+~D|A02A0010|M01A0030\1\2.4\E01BA0040\1\0.44\E01CA0020\1\0.98\E01E0010\1\0.26\QAD0010\1\0.5\|
+~C|A03A0060|m³|Hormigón en masa HM-20/P/16/I|119.72|030712|3|
+~D|A03A0060|M01A0030\1\2\E01BA0040\1\0.35\E01CA0010\1\0.65\E01CB0070\1\1.3\E01E0010\1\0.2\QAD0010\1\0.5\|
+~C|C03CB0010|TN|Emulsión bituminosa termoadherente en riego de adherencia|1175.54|011012|0|
+~D|C03CB0010|O010010\1\0.001\O010020\1\0.01\O010040\1\0.01\U030050\1\0.48\U04E0030\1\0.24\T01HB0040\1\1\%CI\1\0.03\|
+~C|C03DB0010|TN|Mezcla bituminosa AC 16 surf D (antiguo D-12)|55.43|261110|0|
+~D|C03DB0010|O010010\1\0.12\O010020\1\0.15\O010040\1\0.15\T01CB0045\1\0.54\T01CB0050\1\0.3\T01CB0070\1\0.11\T01BA0010\1\0.06\U01C0030\1\0.013\U04C0010\1\0.013\U030020\1\0.1\U04A0020\1\0.013\U04B0035\1\0.013\U04B0040\1\0.013\QAB0050\1\0.04\SHMAX00\1\0.01\%CI\1\0.03\|
+~C|C03DB0100|TN|Betún asfáltico B 50/70|983.65|011012|0|
+~D|C03DB0100|T01HA0030\1\1\%CI\1\0.03\|
+~C|CAP. 1#||REPAVIMENTACIÓN DE VIALES|135785.84|011105|0|
+~D|CAP. 1#|U01AR010\1\252.7\C03DB0010\1\950.17\C03DB0100\1\52.26\C03CB0010\1\4.85\REC_TAPA\1\9\INST_TAPA\1\4\DESP_ASF\1\1\|
+~C|CAP. 2#||SEÑALIZACIÓN|2703.07|011012|0|
+~D|CAP. 2#|D29IA0020\1\234\D29IA0130\1\130\PLAZAAP\1\33\PLAZAPMR\1\1\|
+~C|CAP. 3#||GESTIÓN DE RESIDUOS|2223.76|011012|0|
+~D|CAP. 3#|D37CC0020\1\555.94\|
+~C|CAP. 4#||SEGURIDAD Y SALUD|2636.73|221111|0|
+~D|CAP. 4#|D32AA0040\1\8\D32CC0010\1\8\D32BB0040\1\20\D32CB0010\1\250\D32CB0030\1\12\D32E0020\1\1\D32F0020-1\1\66\D32F0010\1\1\D32F0020\1\1\D32DA0040\1\1\D32DA0060\1\1\D32DA0060-1\1\1\|
+~C|CIR_AVDA_TJNA##||REPAVIMENTACIÓN DE VIALES EN SANTA LUCÍA CASCO|143349.4|011105|0|
+~D|CIR_AVDA_TJNA##|CAP. 1\1\1\CAP. 2\1\1\CAP. 3\1\1\CAP. 4\1\1\|
+~C|D29IA0020|M|Señaliz. horiz. c/raya blanca o amarilla a=0,15 m, no reflectant|1.3|011012|0|
+~D|D29IA0020|E35HD0040\1\0.048\QAF0080\1\0.003\QAB0050\1\0.005\M01A0010\1\0.009\M01A0030\1\0.014\M01B0130\1\0.002\%CI\1\0.03\|
+~C|D29IA0130|M2|Señaliz. horiz. c/pintura en cualquier color, no reflectante|14.96|011012|0|
+~D|D29IA0130|E35HD0040\1\0.323\QAF0090\1\0.08\QAB0050\1\0.045\M01A0010\1\0.11\M01A0030\1\0.18\M01B0130\1\0.1\%CI\1\0.03\|
+~C|D32AA0040|ud|Casco seguridad SH 6, Würth|18.51|221111|0|
+~D|D32AA0040|E38AA0370\1\1\%CI\1\0.03\|
+~C|D32BB0040|ud|Valla metálica modular, tipo Ayuntamiento, de 2,50x1,10 m|6.83|011012|0|
+~D|D32BB0040|M01A0030\1\0.1\E38BB0010\1\0.1\%CI\1\0.03\|
+~C|D32CB0010|m|Cinta de balizamiento bicolor|0.9|011012|0|
+~D|D32CB0010|M01A0030\1\0.036\E38CB0020\1\1\%CI\1\0.03\|
+~C|D32CB0030|ud|Cono de señalización reflectante|11.81|011012|0|
+~D|D32CB0030|M01A0030\1\0.05\E38CB0060\1\1\%CI\1\0.03\|
+~C|D32CC0010|ud|Chaleco reflectante|6.17|011012|0|
+~D|D32CC0010|E38CC0020\1\1\%CI\1\0.03\|
+~C|D32DA0040|ud|Alquiler mensual de caseta prefabricada para oficina de obra|103|011012|0|
+~D|D32DA0040|E38DA0040\1\1\%CI\1\0.03\|
+~C|D32DA0060|ud|Alquiler mensual de caseta prefabricada para almacén de obra|100.94|011012|0|
+~D|D32DA0060|E38DA0060\1\1\%CI\1\0.03\|
+~C|D32DA0060-1|ud|Alquiler mensual de baño químico|154.5|011012|0|
+~D|D32DA0060-1|E38DA0060-1\1\1\%CI\1\0.03\|
+~C|D32E0020|ud|Botiquín tipo bolso con correa, con contenido sanitario|43.27|011012|0|
+~D|D32E0020|E38E0020\1\1\%CI\1\0.03\|
+~C|D32F0010|h|Hora de cuadrilla p/conservación y mantenimiento protecciones|45.52|011012|0|
+~D|D32F0010|M01A0020\1\1\M01A0030\1\1\%CI\1\0.03\|
+~C|D32F0020|h|Hora de peón, p/conservación y limpieza de inst. personal|22.22|011012|0|
+~D|D32F0020|M01A0030\1\1\%CI\1\0.03\|
+~C|D32F0020-1|h|Hora de peón señalero|22.22|011012|0|
+~D|D32F0020-1|M01A0030\1\1\%CI\1\0.03\|
+~C|D37CC0020|TN|Coste entrega residuos mezclas bituminosas (código LER 170302)|4|011012|0|
+~D|D37CC0020|E41CA0090\1\1\%CI\1\0.03\|
+~C|DESP_ASF|UD|Desplazamiento de maquinaria firme asfáltico|3000|291025|0|
+~C|E01BA0040|t|Cemento portland, CEM II/B-P 32,5 R, granel|130|030712|3|
+~C|E01CA0010|t|Arena seca|17.8|190715|3|
+~C|E01CA0020|m³|Arena seca|26.7|190715|3|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|13|190715|3|
+~C|E01E0010|m³|Agua|1.84|190715|3|
+~C|E35HD0040|l|Pintura de señalización vial, PALVEROL|10.7|070420|3|
+~C|E38AA0370|ud|Casco seguridad SH 6, Würth|17.97|221111|3|
+~C|E38BB0010|ud|Valla metálica amarilla de 2,50x1 m|44.7|190715|3|
+~C|E38CB0020|m|Cinta bicolor rojo-blanco, balizamiento|0.09|240522|3|
+~C|E38CB0060|ud|Cono de señalización reflectante 50 cm|10.38|190715|3|
+~C|E38CC0020|ud|Chaleco reflectante|5.99|190715|3|
+~C|E38DA0040|ud|Alquiler mensual de caseta tipo oficina, 6,0 x 2,4 x 2,4m.|100|190515|3|
+~C|E38DA0060|ud|Alquiler mensual de caseta tipo almacén de obra, 6x2,4x2,4 m|98|190515|3|
+~C|E38DA0060-1|ud|Alquiler mensual de baño químico|150|211119|3|
+~C|E38E0020|ud|Botiquín tipo bolso c/correa, c/contenido|42.01|220617|3|
+~C|E41CA0090|t|Tasa gestor aut. valorización resid. mez. bitum. asfalto sin con|3.88|280526|3|
+~C|INST_TAPA|UD|Instalación de tapas de pozo de registro D-400|285.61|030712|0|
+~D|INST_TAPA|M01A0010\1\0.5\O010040\1\1\maq0030\1\0.1\MATSH88\1\1\A03A0060\1\0.1\A02A0010\1\0.05\U030020\1\0.01\%CI\1\0.03\|
+~C|M01A0010|h|Oficial primera|23.04|280526|1|
+~C|M01A0020|h|Oficial segunda|22.62|280526|1|
+~C|M01A0030|h|Peón|21.57|280526|1|
+~C|M01B0130|h|Encargado señalización.|24.45|280526|1|
+~C|M05FP020|h.|FRESADORA PAVIMENTO EN FRÍO A=1000 MM.|380|011105|2|
+~A|M05FP020|pavimentación\frío\|
+~C|MATSH88|Ud|Reg. Rexess MRNV D400 Saneamiento|222.98|270322|3|
+~C|O010010|h|Capataz|24.45|280526|1|
+~C|O010020|h|Oficial primera|23.04|200526|1|
+~C|O010040|h|Peón|21.57|280526|1|
+~C|PLAZAAP|UD|Plaza aparcamiento vehículos, pintura blanca acrílica|10.67|011012|0|
+~D|PLAZAAP|SV00\1\1\%CI\1\0.03\|
+~C|PLAZAPMR|UD|Plaza aparcamiento PMR, pintura acrílica|101.96|011012|0|
+~D|PLAZAPMR|SV03\1\1\%CI\1\0.03\|
+~C|QAB0050|h|Furgón de 3,5 t|19.81|280526|2|
+~C|QAD0010|h|Hormigonera portátil 250 l|4.48|190715|2|
+~C|QAF0080|h|Máquina pintabandas autopropuls airless|31.53|070420|2|
+~C|QAF0090|h|Máquina pintabandas no autoprop airless|16.38|070420|2|
+~C|QBB0010|h|Compresor caudal 2,5 m³/m 2 martillos.|13.55|280526|2|
+~C|REC_TAPA|UD|Recrecido de tapas de registro y rejillas|130.27|030712|0|
+~D|REC_TAPA|M01A0010\1\1\O010040\1\2\QBB0010\1\2\maq0030\1\0.1\A03A0060\1\0.2\A02A0010\1\0.05\U030020\1\0.01\%CI\1\0.03\|
+~C|SHMAX00|d|Cortadora de asfalto y disco|130|261221|2|
+~C|SV00|ud|Plaza aparcamiento vehiculos, pintura blanca acrílica|10.36|010322|3|
+~C|SV03|Ud|Plaza aparcamiento PMR, pintura acrílica|98.99|010322|3|
+~C|T01BA0010|t|Filler cemento|166.35|280526|3|
+~C|T01CB0045|t|Arido machaqueo 0-6 mm|21|060526|3|
+~C|T01CB0050|t|Arido machaqueo 8-16 mm|19|280526|3|
+~C|T01CB0070|t|Arido machaqueo 12-20 mm|19|140526|3|
+~C|T01HA0030|t|Betún asfáltico B 50/70|955|280526|3|
+~C|T01HB0040|t|Emulsión bituminosa termoadherente tipo C60B3 TER|1090|210526|3|
+~C|U01AR010|M3|Fresado firme mezcla bituminosa en caliente|81.9|011105|0|
+~D|U01AR010|O010040\1\0.84\M05FP020\1\0.1\U030020\1\0.505\%CI\1\0.03\|
+~A|U01AR010|caliente\betún\carga\transporte\vertedero\firme\mezcla\|
+~C|U01C0030|h|Pala cargadora sobre neumáticos, 145 kW|60.04|261110|2|
+~C|U030020|h|Camión basculante 20 t|46.31|280526|2|
+~C|U030050|h|Camión bituminador|50.64|280526|2|
+~C|U04A0020|h|Extendedora asfálticas de cadenas, 129 kW|112.83|280526|2|
+~C|U04B0035|h|Compactador de aglomerado asfáltico vibratorio, 97 kW|43.2|280526|2|
+~C|U04B0040|h|Compactador de neumáticos, 98 kW|54.4|280526|2|
+~C|U04C0010|h|Planta de mezclas asfálticas en caliente|372.4|280526|2|
+~C|U04E0030|h|Barredora y aspirador de polvo, autopropulsada 9 m³|110.5|270522|2|
+~C|maq0030|H.|Cortadora de hormigón de doble disco|19|221116|2|
+~T|A02A0010|Mortero 1:3 de cemento y arena, M 15, confeccionado con hormigonera, s/RC-08.|
+~T|A03A0060|Hormigón en masa HM-20/P/16/I, confeccionado con hormigonera.|
+~T|C03CB0010|Emulsión bituminosa termoadherente, empleada en riego de adherencia, totalmente colocada, según artículos 531 y 532, respectivamente, del PG-3.|
+~T|C03DB0010|Tn. de mezcla bituminosa en caliente tipo hormigón bituminoso, densa, AC 16 surf D (antiguo D-12), con  marcado CE según UNE-EN 13108-1, excepto ligante, para capa de rodadura, incluso fabricación, transporte, extendido, compactado y nivelado, totalmente colocada, según artículo 542 del PG-3. Incluye la parte proporcional de corte de pavimento asfáltico con máquina cortadora de asfalto, de 5 cm. de espesor, demolición y reposición de rampas de garaje con medios manuales y retirada de vegetación existente en los márgenes de la calzada.
+|
+~T|C03DB0100|Betún asfáltico B 50/70, con  marcado CE según UNE-EN 12591, a emplear en mezclas asfálticas, según artículo 211 del PG-3.|
+~T|D29IA0020|Señalización horizontal con raya blanca o amarilla de 0,15 m de ancho, no reflectante, aplicada con máquina pintabandas, incluso premarcaje.|
+~T|D29IA0130|Señalización horizontal con pintura en cualquier color, no reflectante, aplicada con máquina pintabandas, incluso premarcaje.|
+~T|D32AA0040|Casco seguridad SH 6, Würth o equivalente, con marcado CE.|
+~T|D32BB0040|Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada.|
+~T|D32CB0010|Cinta de balizamiento, bicolor (rojo y blanco), (amortización = 100 %), incluso colocación y desmontaje.|
+~T|D32CB0030|Cono de señalización reflectante de 60 cm de altura, incluso colocación y posterior retirada.|
+~T|D32CC0010|Chaleco reflectante CE s/normativa vigente.|
+~T|D32DA0040|Alquiler mensual de caseta prefabricada para oficina de obra equipada con aseo, de 6,00 x 2,40 x 2,40 m. con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de paneles sandwich de 35 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, 1 ud de puerta de aluminio de apertura exterior con cerradura, incluso instalación eléctrica interior con dos tomas de corriente, dos pantallas con dos tubos fluorescentes y cuadro de corte.|
+~T|D32DA0060|Alquiler mensual de caseta prefabricada para almacén de obra, de 6,00 x 2,40 x 2,40 m. con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de chapa greca de 23 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, y 1 ud de puerta de perfilería soldada de apertura exterior con cerradura.|
+~T|D32DA0060-1|Alquiler mensual de caseta prefabricada para baño químico, incluidas las limpiezas periódicas.|
+~T|D32E0020|Botiquín tipo bolso con correa, con contenido sanitario completo según ordenanzas.|
+~T|D32F0010|Hora de cuadrilla de seguridad formada por un oficial de 1ª y un peón, para conservación y mantenimiento de protecciones.|
+~T|D32F0020|Hora de peón, para conservación y limpieza de instalaciones de personal.|
+~T|D32F0020-1|Hora de peón señalero.|
+~T|D37CC0020|Coste de entrega de residuos de mezclas bituminosas sin contenido en alquitrán de hulla (tasa vertido), con código 170302 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011.|
+~T|DESP_ASF|Ud de desplazamiento de toda la maquinaria para la ejecución de firme asfáltico.|
+~T|E01BA0040|Cemento portland, CEM II/B-P 32,5 R, UNE-EN 197-1, tipo II/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~T|E01CA0010|Arena seca|
+~T|E01CA0020|Arena seca|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~T|E01E0010|Agua|
+~T|E35HD0040|Esmalte para señalización vial, blanca o amarilla, 6-8 m²/l, PALVEROL SEÑALIZACIÓN TRÁFICO de Palcanarias|
+~T|E38AA0370|Casco seguridad SH 6, con marcado CE, Würth|
+~T|E38BB0010|Valla metálica amarilla de 2,50x1 m|
+~T|E38CB0020|Cinta bicolor rojo-blanco, de balizamiento, en rollos de 250 m.|
+~T|E38CB0060|Cono de señalización reflectante 50 cm|
+~T|E38CC0020|Chaleco reflectante|
+~T|E38DA0040|Alquiler mensual de caseta tipo oficina de 6,0 x 2,4 x 2,4m.|
+~T|E38DA0060|Alquiler mensual de caseta tipo almacén de obra de 6,0 x 2,4 x 2,4 m.|
+~T|E38DA0060-1|Alquiler mensual de caseta tipo almacén de obra de 6,0 x 2,4 x 2,4 m.|
+~T|E38E0020|Botiquín tipo bolso con correa, con contenido completo.|
+~T|E41CA0090|Tasa de gestor autorizado valorización en residuos de mezclas bituminosas, asfaltos sin contenido en alquitrán de hulla, LER 170302.|
+~T|INST_TAPA|Ud de instalación de tapa de pozo registro D-400, marca EJ, modelo Twino, marca PAM, modelo Rexess MRNV, ó similar, consistente en corte de asfalto con máquina radial, colocación de marco y tapa, nivelada con la nueva rasante de capa de rodadura terminada, recibido con mortero de la marca Kerakoll, modelo Geolite Asfalto ó similar, totalmente terminado, incluso carga y transporte de productos sobrantes a gestor de residuos autorizado.|
+~T|M01A0010|Oficial primera|
+~T|M01A0020|Oficial segunda|
+~T|M01A0030|Peón|
+~T|M01B0130|Encargado señalización.|
+~T|O010010|Capataz|
+~T|O010020|Oficial primera|
+~T|O010040|Peón|
+~T|PLAZAAP|Ud de marca vial en plaza de aparcamiento (5,00x2,50) con pintura blanca acrílica, aplicada con máquina pintabandas o manualmente, incluso premarcaje.
+|
+~T|PLAZAPMR|Ud de marca vial en plaza de aparcamiento PMR (5x3.7m), con pintura acrílica azul, aplicada con máquina pintabandas o manualmente incluido simbología y premarcaje.|
+~T|QAB0050|Furgón de 3,5 t|
+~T|QAD0010|Hormigonera portátil 250 l|
+~T|QAF0080|Máquina pintabandas autopropuls. airless|
+~T|QAF0090|Máquina pintabandas no autoprop. airless|
+~T|QBB0010|Compresor caudal 2,5 m³/m 2 martillos.|
+~T|REC_TAPA|Ud de recrecido de tapas de registro de pozos, arquetas, rejillas, etc. en calzada, consistente en corte de asfalto con máquina radial, demolición, arranque y nueva colocación de marco y tapa, nivelada con la nueva rasante de capa de rodadura terminada, formación de bandeja en rejillas, ejecutado con recibido con mortero de la marca Kerakoll, modelo Geolite Asfalto ó similar, totalmente terminado, incluso carga y transporte de productos sobrantes a gestor de residuos autorizado.|
+~T|T01BA0010|Filler cemento|
+~T|T01CB0045|Arido machaqueo 0-6 mm|
+~T|T01CB0050|Arido machaqueo 8-16 mm|
+~T|T01CB0070|Arido machaqueo 12-20 mm|
+~T|T01HA0030|Betún asfáltico B 50/70, a granel, s/UNE-EN 12591.|
+~T|T01HB0040|Emulsión termoadherente tipo C60B3 TER a granel, para riegos de adherencia, s/UNE-EN 13808.|
+~T|U01AR010|M3 de fresado de firme de mezcla bituminosa en caliente, incluso barrido, carga y transporte a gestor de residuos autorizado. Incluye la parte proporcional de demolición, con medios manuales, de rampas de acceso a garajes.|
+~T|U01C0030|Pala cargadora sobre neumáticos, 145 kW, peso en orden de trabajo 18500 kg|
+~T|U030020|Camión basculante 20 t|
+~T|U030050|Camión bituminador|
+~T|U04A0020|Extendedora asfálticas de cadenas, 129 kW, peso en orden de trabajo 13845 kg|
+~T|U04B0035|Compactador de aglomerado asfáltico vibratorio, 97 kW, peso en orden de trabajo 11740 kg|
+~T|U04B0040|Compactador de neumáticos, 98 kW, peso en orden de trabajo lastre máximo 27000 kg|
+~T|U04C0010|Planta de mezclas asfálticas en caliente|
+~T|U04E0030|Barredora y aspirador de polvo, autopropulsada de 9 m³|
+~M|CAP. 1#\U01AR010|1\1\|252.7|\SLC: El Rincón\1\1442\\0.05\\SLC: Juan del Río Ayala\1\716\\0.05\\SLC: Doctor Salvador Gil - Esposos Caparrós - Buenavista\1\1976\\0.05\\SLC: Parral Grande\\\\\\SLC: Las Lagunas\1\522\\0.05\\SLC: El Ingenio\1\83\\0.05\\.\1\63\5\0.05\|
+~M|CAP. 1#\C03DB0010|1\2\|950.17|\SLC: El Rincón\2.35\1442\\0.05\\SLC: Juan del Río Ayala\2.35\716\\0.05\\SLC: Doctor Salvador Gil - Esposos Caparrós - Buenavista\2.35\1976\\0.05\3\.5\2.35\645\\0.05\\SLC: Parral Grande\2.35\645\\0.05\\SLC: Las Lagunas\2.35\2135\\0.05\\SLC: El Ingenio\2.35\535\\0.05\\.\2.35\63\5\0.05\\\\\\\|
+~M|CAP. 1#\C03DB0100|1\3\|52.26|\55 kg / Tn M.B.C.\52.25935\\\\|
+~M|CAP. 1#\C03CB0010|1\4\|4.85|\DOTACIÓN: 0,6 kg / m2\\\\\\SLC: El Rincón\0.0006\1442\\\\SLC: Juan del Río Ayala\0.0006\716\\\\SLC: Doctor Salvador Gil - Esposos Caparrós - Buenavista\0.0006\1976\\\3\.5\0.0006\645\\\\SLC: Parral Grande\0.0006\645\\\\SLC: Las Lagunas\0.0006\2135\\\\SLC: El Ingenio\0.0006\535\\\\.\0.0006\63\5\\|
+~M|CAP. 1#\REC_TAPA|1\5\|9|\\9\\\\|
+~M|CAP. 1#\INST_TAPA|1\6\|4|\\4\\\\|
+~M|CAP. 1#\DESP_ASF|1\7\|1|\\1\\\\|
+~M|CAP. 2#\D29IA0020|2\1\|234|\Según mediciones auxiliares\1\234\\\|
+~M|CAP. 2#\D29IA0130|2\2\|130|\Según mediciones auxiliares\\\\\\Línea detención + STOP\1\6\\\\Línea detención + CEDA\1\\\\\Franja paso de peatón\1\50\\\\Flecha de frente o dcha.\1\15\\\\Limitación velocidad\1\2\\\\Cebreado\1\56\\\|
+~M|CAP. 2#\PLAZAAP|2\3\|33|\Según mediciones auxiliares\33\\\\|
+~M|CAP. 2#\PLAZAPMR|2\4\|1|\Según mediciones auxiliares\1\\\\|
+~M|CAP. 3#\D37CC0020|3\1\|555.94|\Ud. 1.02 Fresado firme asfáltico\555.94\\\\|
+~M|CAP. 4#\D32AA0040|4\1\|8|\\8\\\\|
+~M|CAP. 4#\D32CC0010|4\2\|8|\\8\\\\|
+~M|CAP. 4#\D32BB0040|4\3\|20|\\20\\\\|
+~M|CAP. 4#\D32CB0010|4\4\|250|\\1\250\\\|
+~M|CAP. 4#\D32CB0030|4\5\|12|\\12\\\\|
+~M|CAP. 4#\D32E0020|4\6\|1|\\1\\\\|
+~M|CAP. 4#\D32F0020-1|4\7\|66|\\66\\\\|
+~M|CAP. 4#\D32F0010|4\8\|1|\\1\\\\|
+~M|CAP. 4#\D32F0020|4\9\|1|\\1\\\\|
+~M|CAP. 4#\D32DA0040|4\10\|1|\\1\\\\|
+~M|CAP. 4#\D32DA0060|4\11\|1|\\1\\\\|
+~M|CAP. 4#\D32DA0060-1|4\12\|1|\\1\\\\|

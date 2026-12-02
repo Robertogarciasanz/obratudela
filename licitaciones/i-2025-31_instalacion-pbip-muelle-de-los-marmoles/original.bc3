@@ -1,0 +1,307 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%0.02%|%|Medios auxiliares|2|240522|0|
+~C|%C.IND6%|%.|Costes indirectos|6|180225|0|
+~C|%M3|%|Material auxiliar|3|090524|0|
+~C|%S.S3%|%.|PP de Seguridad y Salud|3|021025|0|
+~C|09.01.04_LZ|ml.|Corte de pavimento de asfalto u hormigón con cortadora|5.73|180225|0|
+~D|09.01.04_LZ|M01A0030_LZ\1\0.08\MAQ_LZ\1\0.08\DISCO_LZ\1\0.007\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~C|A01B0010_LZ|m³|Pasta de cemento|218.71|050525|3|
+~D|A01B0010_LZ|M01A0030_LZ\1\2\E01BA0040_LZ\1\0.9\E01E0010_LZ\1\1\|
+~C|A02A0010_LZ|m³|Mortero 1:3 de cemento|171.09|050525|3|
+~D|A02A0010_LZ|M01A0030_LZ\1\2.4\E01BA0040_LZ\1\0.44\E01CA0020_LZ\1\0.98\E01E0010_LZ\1\0.26\QAD0010_LZ\1\0.5\|
+~C|A02A0030_LZ|m³|Mortero 1:5 de cemento|147.47|050525|3|
+~D|A02A0030_LZ|M01A0030_LZ\1\2.4\E01BA0040_LZ\1\0.3\E01CA0020_LZ\1\1.1\E01E0010_LZ\1\0.25\QAD0010_LZ\1\0.5\|
+~C|A02A0040_LZ|m³|Mortero 1:6 de cemento|137.52|050525|3|
+~D|A02A0040_LZ|M01A0030_LZ\1\2.4\E01BA0040_LZ\1\0.25\E01CA0020_LZ\1\1.1\E01E0010_LZ\1\0.25\QAD0010_LZ\1\0.5\|
+~C|A03A0030_LZ|m³|Hormigón en masa de fck= 15 N/mm²|135.11|050525|3|
+~D|A03A0030_LZ|M01A0030_LZ\1\2\E01BA0040_LZ\1\0.27\E01CA0010_LZ\1\0.62\E01CB0070_LZ\1\1.25\E01E0010_LZ\1\0.2\QAD0010_LZ\1\0.5\|
+~C|A04A0040_LZ|kg|Acero corrugado B 500 SD, elaborado y colocado.|2.1|050525|3|
+~D|A04A0040_LZ|M01A0010_LZ\1\0.02\M01A0030_LZ\1\0.02\E01AA0220_LZ\1\1.05\E09A0010_LZ\1\0.02\|
+~C|A05AG0020_LZ|m²|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|23.5|050525|3|
+~D|A05AG0020_LZ|M01A0010_LZ\1\0.47\M01A0030_LZ\1\0.47\E01IB0010_LZ\1\0.013\E01IA0110_LZ\1\0.001\E01MA0020_LZ\1\0.02\|
+~C|A06B0010_LZ|m³|Excavación en zanjas y pozos.|14.57|050525|3|
+~D|A06B0010_LZ|M01A0030_LZ\1\0.1\QAA0020_LZ\1\0.3\|
+~C|A09C0030|t|Mezcla asfáltica en caliente, AC 16 surf D (antiguo D-12)|112.87|050525|3|
+~D|A09C0030|E01CB0010_LZ\1\0.6\E01CB0030_LZ\1\0.25\E01CB0050_LZ\1\0.1\E01BA0040_LZ\1\0.04\E01KA0010_LZ\1\0.07\QAF0060_LZ\1\0.02\QAF0050_LZ\1\0.02\QAA0070_LZ\1\0.02\QAF0040_LZ\1\0.02\QAF0070_LZ\1\0.02\QAB0020_LZ\1\1\M01A0030_LZ\1\0.15\M01A0010_LZ\1\0.15\|
+~C|ARQ|m²|Ejecución de arqueta|952.82|240522|0|
+~D|ARQ|M01A0030_LZ\1\1.5\M01A0010_LZ\1\1.5\ARQ-FUND_\1\1\E01HFA0010_LZ\1\0.12\E01CA0010_LZ\1\0.038\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|ARQ-FUND_|m²|Arqueta de fundición dúctil|780|291025|3|
+~C|C01#||PBIP 1|19780.43|240522|0|
+~D|C01#|C01.1\1\1\C01.2\1\1\C01.3\1\1\|
+~C|C01.1#||DEMOLICIONES Y MOVIMIENTO DE TIERRAS|1671.81|240522|0|
+~D|C01.1#|09.01.04_LZ\1\125.52\D01E0050_LZ\1\32.38\D02C0010L_LZ\1\29.97\|
+~C|C01.2#||INSTALACIONES|15502.69|240522|0|
+~D|C01.2#|ROZAS_LZ\1\8\D29JAA0300_LZ\1\16.9\D29JCB0040_LZ\1\4\D29JAA0290_LZ\1\15.9\D29KB0020_LZ\1\4\D29JAA0210_LZ\1\60\VALLADO_LZ\1\5\D03A0020_LZ\1\0.31\ARQ\1\1\N_D29JG0080\1\150\N_D34JA0010\1\50\PINTURA_LZ\1\1\|
+~C|C01.3#||PAVIMENTOS|2605.93|240522|0|
+~D|C01.3#|D29GFA0040_LZ\1\30\D03A0040_LZ\1\10\D29FD0110_LZ\1\22.38\|
+~C|C02#||PBIP 2|24737.82|240522|0|
+~D|C02#|C02.1\1\1\C02.2\1\1\C02.3\1\1\|
+~C|C02.1#||DEMOLICIONES Y MOVIMIENTO DE TIERRAS|2587.31|240522|0|
+~D|C02.1#|09.01.04_LZ\1\129.52\D01E0050_LZ\1\63.9\D02C0010L_LZ\1\57.5\|
+~C|C02.2#||INSTALACIONES|18622.26|240522|0|
+~D|C02.2#|D29JAA0300_LZ\1\25\D29JAA0300._L\1\2.5\D29JCB0040_LZ\1\4\D29JAA0290_LZ\1\25\D29JAA0290._L\1\3.5\D29KB0020_LZ\1\4\D29JAA0210_LZ\1\78\D03A0020_LZ\1\0.31\ARQ\1\1\N_D29JG0080\1\150\N_D34JA0010\1\50\PINTURA_LZ\1\1\|
+~C|C02.3#||PAVIMENTOS|3528.25|240522|0|
+~D|C02.3#|D29GFA0040_LZ\1\30\D03A0040_LZ\1\25\D29FD0110_LZ\1\29.98\|
+~C|C03#||GESTIÓN DE RESIDUOS|6379.79|181113|0|
+~D|C03#|D37CA0010_LZ\1\157.45\D37CB0010_LZ\1\3.08\D37CB0030_LZ\1\0.96\D37CC0020_LZ\1\231.07\D37CC0070\1\0.05\D37CC0080\1\0.05\|
+~C|C04#||SERVICIOS AFECTADOS E IMPREVISTOS|5459|180225|0|
+~D|C04#|SA12548\1\1\|
+~C|D01E0050_LZ|m²|Demolición mecánica firmes asfálticos.|9.88|240522|0|
+~D|D01E0050_LZ|M01A0010_LZ\1\0.12\QAA0020_LZ\1\0.05\QAB0030_LZ\1\0.1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D02C0010L_LZ|m³|Excav. en zanjas, pozos cualquier terreno, medios mecánicos|21.11|240522|0|
+~D|D02C0010L_LZ|M01A0030_LZ\1\0.1\QAA0020_LZ\1\0.3\QAB0030_LZ\1\0.1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D03A0020_LZ|m³|Hormigón masa HM-20/F/20/X0 para ejecución de bases|228.55|240522|0|
+~D|D03A0020_LZ|M01A0030_LZ\1\3.2\E01HFA0010_LZ\1\1\E01E0010_LZ\1\0.015\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D03A0040_LZ|m²|Solera hormigón masa HM-20/B/20/X0, e=20 cm|48.75|240522|0|
+~D|D03A0040_LZ|M01A0010_LZ\1\0.14\M01A0030_LZ\1\0.3\E01HAA0010_LZ\1\0.21\QBF0010_LZ\1\0.2\E01E0010_LZ\1\0.015\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29FD0110_LZ|m²|Capa de rodadura de calzada, AC 16 surf D (antiguo D-12) e=5 cm|25.14|240522|0|
+~D|D29FD0110_LZ|A09C0030\1\0.2\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29GFA0040_LZ|m|Bordillo acera hormigón 100x30x17-15 cm|51.86|240522|0|
+~D|D29GFA0040_LZ|M01A0010_LZ\1\0.65\M01A0030_LZ\1\0.65\E33LA0010_LZ\1\1\A03A0030_LZ\1\0.05\A02A0030_LZ\1\0.01\A01B0010_LZ\1\0.001\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29JAA0210_LZ|m|Canalización con 1 tubo de PVC D 63 mm|25.92|240522|0|
+~D|D29JAA0210_LZ|M01A0010_LZ\1\0.1\M01A0030_LZ\1\0.1\E22CAE0090_LZ\1\1\E22CAF0010_LZ\1\1\E01HFA0010_LZ\1\0.05\E22CAF0020_LZ\1\1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29JAA0290._L|m|Canalización con 8 tubos de PVC D 110 mm|234.16|240522|0|
+~D|D29JAA0290._L|M01A0010_LZ\1\0.2\M01A0030_LZ\1\0.2\E22CAE0120_LZ\1\8\E22CAF0010_LZ\1\8\E01HFA0010_LZ\1\0.92\E22CAF0020_LZ\1\1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29JAA0290_LZ|m|Canalización con 4 tubos de PVC D 110 mm|128.12|240522|0|
+~D|D29JAA0290_LZ|M01A0010_LZ\1\0.2\M01A0030_LZ\1\0.2\E22CAE0120_LZ\1\4\E22CAF0010_LZ\1\4\E01HFA0010_LZ\1\0.5\E22CAF0020_LZ\1\1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29JAA0300._L|m|Canalización con 8 tubos de PVC D 160 mm|257.12|240522|0|
+~D|D29JAA0300._L|M01A0010_LZ\1\0.22\M01A0030_LZ\1\0.22\E22CAE0150_LZ\1\8\E22CAF0010_LZ\1\8\E01HFA0010_LZ\1\0.92\E22CAF0020_LZ\1\1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29JAA0300_LZ|m|Canalización con 4 tubos de PVC D 160 mm|140.02|240522|0|
+~D|D29JAA0300_LZ|M01A0010_LZ\1\0.22\M01A0030_LZ\1\0.22\E22CAE0150_LZ\1\4\E22CAF0010_LZ\1\4\E01HFA0010_LZ\1\0.5\E22CAF0020_LZ\1\1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29JCB0040_LZ|ud|Arqueta de bloque tipo A1 registrable (90x90 cm interiores)|623.78|240522|0|
+~D|D29JCB0040_LZ|M01A0010_LZ\1\4\M01A0030_LZ\1\4\E22EA0200_LZ\1\1\E10AB0040_LZ\1\40\A06B0010_LZ\1\2.535\A02A0040_LZ\1\0.124\A02A0010_LZ\1\0.178\E01CA0020_LZ\1\0.081\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D29KB0020_LZ|ud|Arqueta de registro de telecomunicaciones D-400|853.39|240522|0|
+~D|D29KB0020_LZ|M01A0010_LZ\1\1.5\M01A0030_LZ\1\1.5\E28BCA0065\1\1\E01HFA0010_LZ\1\0.608\A04A0040_LZ\1\133.66\A05AG0020_LZ\1\2.46\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|D37CA0010_LZ|tn.|Coste vertido de tierras y piedras a instalación de valorización|14.67|180225|0|
+~D|D37CA0010_LZ|E41CA0050_LZ\1\1\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~C|D37CB0010_LZ|tn.|Coste entrega residuos de hormigón a instalación de valorización|16.38|180225|0|
+~D|D37CB0010_LZ|E41CA0010\1\1\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~C|D37CB0030_LZ|tn.|Coste entrega residuos de tejas y mat cerám. a instalación de va|20.79|180225|0|
+~D|D37CB0030_LZ|E41CA0030_LZ\1\1\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~C|D37CC0020_LZ|tn.|Coste entrega residuos de mezclas bituminosas a instalación de v|17.12|180225|0|
+~D|D37CC0020_LZ|E41CA0090\1\1\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~C|D37CC0070|tn.|Coste entrega residuos de plástico a instalación de valorización|272.95|181113|0|
+~D|D37CC0070|E41CA0140\1\1\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~C|D37CC0080|tn.|Coste entrega residuos de papel y cartón a instalación de valori|600.49|181113|0|
+~D|D37CC0080|E41CA0150\1\1\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~C|DISCO_LZ|ud.|Disco de corte|53.76|050525|2|
+~C|E01AA0220_LZ|kg|Acero corrugado B 500 SD (precio medio)|1.24|180925|3|
+~C|E01BA0040_LZ|t|Cemento puzolánico, CEM VI/B (P) 32,5 R, granel|199.04|270525|3|
+~C|E01CA0010_LZ|t|Arena seca|23.78|270525|3|
+~C|E01CA0020|m³|Arena seca|31.85|260325|3|
+~C|E01CA0020_LZ|m³|Arena seca|35.67|200825|3|
+~C|E01CB0010_LZ|t|Arido machaqueo 0-4 mm|22.74|190925|3|
+~C|E01CB0030_LZ|t|Arido machaqueo 4-8 mm|21.62|190925|3|
+~C|E01CB0050_LZ|t|Arido machaqueo 8-16 mm|20.5|190925|3|
+~C|E01CB0070_LZ|t|Arido machaqueo 4-16 mm|20.5|270525|3|
+~C|E01E0010_LZ|m³|Agua|2.61|270525|3|
+~C|E01HAA0010_LZ|m³|Horm prep HM-20/B/20/X0, bombeado|159.67|240925|3|
+~C|E01HFA0010_LZ|m³|Horm prep HM-20/F/20/X0|146.04|220925|3|
+~C|E01IA0110_LZ|m³|Madera pino gallego|420|180925|3|
+~C|E01IB0010_LZ|m³|Madera pino gallego en tablas 25 mm|392|180925|3|
+~C|E01KA0010|t|Betún asfáltico B 50/70|753.63|260325|3|
+~C|E01KA0010_LZ|t|Betún asfáltico B 50/70|844.07|190925|3|
+~C|E01MA0020_LZ|kg|Clavos 2"|2.8|180925|3|
+~C|E09A0010_LZ|kg|Alambre de atar de 1,2 mm|2.24|180925|3|
+~C|E10AB0040_LZ|ud|Bloque de hormigón de áridos de picón 12x25x50 cm, CE cat. I / I|1.24|180925|3|
+~C|E19CAB0021N|m|Cable dieléctrico de 24 fibras ópticas monomodo G657A2 en microm|4.88|191224|3|
+~C|E22CAE0090_LZ|m|Tubo PVC rígido D 63 mm, Tuperplas|11.36|180925|3|
+~C|E22CAE0120_LZ|m|Tubo PVC rígido D 110 mm G.P. 7|8.19|180925|3|
+~C|E22CAE0150_LZ|m|Tubo PVC rígido D 160 mm G.P. 7|10.67|180925|3|
+~C|E22CAF0010_LZ|m|Alambre guía 2 mm galvanizado|0.28|180925|3|
+~C|E22CAF0020_LZ|m|Cinta señalizadora línea eléctrica|0.52|180925|3|
+~C|E22EA0200_LZ|ud|Tapa y marco 720x620x80 mm, fund dúctil A1 E-DISTRIBUCIÓN, COFUN|270.77|180925|3|
+~C|E28BCA0065|ud|Tapa articul. triangular y marco monobloque cuadrado 600x600 mm,|281.84|071025|3|
+~C|E33LA0010_LZ|ud|Bordill acera de hormigón 100x30x17-15 cm|13.35|180925|3|
+~C|E41CA0010|t|Tasa gestor aut. valorización residuos hormigón, LER 170101|15|170625|3|
+~C|E41CA0030_LZ|t|Tasa gestor aut. valorización residuos tejas y mat cerám., LER 1|19.04|200825|3|
+~C|E41CA0050_LZ|t|Tasa gestor autorizado tierras y piedras sin contaminar, LER 170|13.44|200825|3|
+~C|E41CA0090|t|Tasa gestor aut. valorización resid. mez. bitum. asfalto sin con|15.68|260825|3|
+~C|E41CA0140|t|Tasa gestor aut. valorización residuos plástico, LER 170203|250|181113|3|
+~C|E41CA0150|t|Tasa gestor aut. valorización residuos papel y cartón, LER 20010|550|181113|3|
+~C|M01A0010_LZ|h|Oficial primera|19.63|270525|1|
+~C|M01A0030_LZ|h.|Peón|18.48|050525|1|
+~C|M01B0070_LZ|h|Oficial electricista|19.78|291025|1|
+~C|M01B0080_LZ|h|Ayudante electricista|18.75|291025|1|
+~C|M01B0160|h|Oficial instalador telecomunicaciones|17.66|090424|1|
+~C|M01B0170|h|Ayudante instalador telecomunicaciones|16.74|090424|1|
+~C|MAQ_LZ|h.|maquina de corte de asfalto|42.34|050525|2|
+~C|MINI_RETRO_LZ|h|Mini-excavadora|60|220925|2|
+~C|N_D29JG0080|m|Colocación de Línea RZ1-k, 0,6/1kV. 1x10 mm²|4.96|240522|0|
+~D|N_D29JG0080|M01B0070_LZ\1\0.025\M01B0080_LZ\1\0.025\N_E22IB0040\1\1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|N_D34JA0010|m|Colocación de Cable de fibra 24 pares|8.15|240522|0|
+~D|N_D34JA0010|M01B0160\1\0.025\M01B0170\1\0.025\E19CAB0021N\1\1.05\N_E19BBC0010\1\0.01\N_E19BBC0040\1\0.01\%M3\1\0.03\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|N_E19BBC0010|ud|Pigtail FO set 12 uds|19|191224|3|
+~C|N_E19BBC0040|ud|Caja empalme FO ext/int Digitus DN-96330/4|94.19|191224|3|
+~C|N_E22IB0040|m|Cable Cu 0,6/1kV de 1x10 mm², RZ1-k 0,6/1 kV, CPR Eca|3.49|291025|3|
+~C|PBIP_MARMOLES##|||56357.04|181113|0|
+~D|PBIP_MARMOLES##|C01\1\1\C02\1\1\C03\1\1\C04\1\1\|
+~C|PINTADO|pa|Pintado de marcas viales|315|011025|0|
+~C|PINTURA_LZ|ud|Pintado de marcas viales|350.79|240522|0|
+~D|PINTURA_LZ|PINTADO\1\1\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|QAA0020|h|Retroexcavadora 72 kW|37.87|260325|2|
+~C|QAA0020_LZ|h|Retroexcavadora 72 kW|42.41|050525|2|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 96 kW|44.83|260325|2|
+~C|QAA0070_LZ|h|Pala cargadora sobre neumáticos, 96 kW|50.21|050525|2|
+~C|QAB0020_LZ|ud|Transporte t mezcla asfált. planta-tajo|6.08|190925|2|
+~C|QAB0030_LZ|h.|Camión basculante 15 t|43.85|050525|2|
+~C|QAC0010_LZ|h|Camión grúa 20 t|43.06|190925|2|
+~C|QAD0010_LZ|h|Hormigonera portátil 250 l|7.03|270525|2|
+~C|QAF0040_LZ|h|Compactador de neumáticos, 98 kW|60.22|190925|2|
+~C|QAF0050_LZ|h|Extendedora asfálticas de ruedas, 55 kW|85.02|190925|2|
+~C|QAF0060_LZ|h|Planta de mezclas asfálticas en caliente|416.38|190925|2|
+~C|QAF0070_LZ|h|Apisonadora estática.|35.66|190925|2|
+~C|QBC0010_LZ|h|Martillo eléctrico manual picador.|6.54|220925|2|
+~C|QBF0010|h|Fratasadora|9.59|260325|2|
+~C|QBF0010_LZ|h|Fratasadora|9.59|260325|2|
+~C|ROZAS_LZ|m|Apertura y tapado de rozas para conexión con Red General|105.5|240522|0|
+~D|ROZAS_LZ|M01A0030_LZ\1\0.4\M01A0010_LZ\1\0.25\E01E0010_LZ\1\0.04\DISCO_LZ\1\0.01\QBC0010_LZ\1\0.05\E22CAE0150_LZ\1\4\MINI_RETRO_LZ\1\0.05\QAB0030_LZ\1\0.15\E01HFA0010_LZ\1\0.2\%S.S3%\1\0.03\%0.02%\1\0.02\%C.IND6%\1\0.06\|
+~C|SA12548|UD.|Partida alzada a justificar en servicios afectados e imprevistos|5459|180225|0|
+~D|SA12548|SA12548_\1\1\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~C|SA12548_|PA.|Partida alzada a justificar en Servicios afectados e imprevistos|5000|240625|3|
+~C|VALLADO_LZ|ml|Colocación vallado|53.08|180225|0|
+~D|VALLADO_LZ|M01A0030_LZ\1\0.65\QAC0010_LZ\1\0.85\%S.S3%\1\0.03\%C.IND6%\1\0.06\|
+~T|%0.02%|2% Costes directos complementarios |
+~T|09.01.04_LZ|Corte de pavimento asfáltico u hormigón con máquina cortadora de disco refrigerada por agua, con una profundidad media de 15cm.  |
+~T|A01B0010_LZ|Pasta de cemento, amasada a mano, s/RC-16.|
+~T|A02A0010_LZ|Mortero 1:3 de cemento y arena, M 15, confeccionado con hormigonera, s/RC-16.|
+~T|A02A0030_LZ|Mortero 1:5 de cemento y arena, M-7,5, confeccionado con hormigonera, s/RC-16
+.|
+~T|A02A0040_LZ|Mortero 1:6 de cemento y arena, M 5, confeccionado con hormigonera, s/RC-16.|
+~T|A04A0040_LZ|Acero corrugado B 500 SD, elaborado y colocado, con parte proporcional de despuntes.|
+~T|A05AG0020_LZ|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|
+~T|A06B0010_LZ|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~T|A09C0030|Mezcla asfáltica en caliente, AC 16 surf D (antiguo D-12), extendida y compactada, incluso fabricación y transporte de planta a obra. Densidad media = 2,40 tm/m³|
+~T|ARQ|Arqueta de registro para conducciones, de fundición dúctil,formada por paredes de hormigón HM-20, toda ella según indicaciones de instalación del fabricante, planos, totalmente terminada y colocada en su ubicación definitiva.
+|
+~T|D01E0050_LZ|Demolición mecánica de firmes asfálticos y carga de escombros sobre camión y transporte a gestor de residuos autorizado.|
+~T|D02C0010L_LZ|Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado.|
+~T|D03A0020_LZ|Hormigón en masa HM-20/F/20/X0, de 10 cm de espesor medio, en base de cimentaciones, incluso elaboración, puesta en obra, curado y nivelación de la superficie. Según C.T.E. DB SE y DB SE-C.|
+~T|D03A0040_LZ|Solera de hormigón en masa de 20 cm de espesor, con hormigón de HM-20/B/20/X0, incluso elaboración, vertido con bomba, extendido, vibrado, fratasado a máquina y ruleteado, curado y formación de juntas de dilatación.|
+~T|D29FD0110_LZ|Capa de rodadura de calzada, de 6 cm de espesor, realizada con mezcla asfáltica en caliente tipo hormigón bituminoso, densa, AC 16 surf D (antiguo D-12), con  marcado CE según UNE-EN 13108-1, puesta en obra, extendida y compactada. Densidad 2,4 t/m³|
+~T|D29GFA0040_LZ|Bordillo para acera de hormigón, de 100x30x17-15 cm, colocado con mortero de cemento 1:5, incluso base y recalce de hormigón y rejuntado.|
+~T|D29JAA0210_LZ|Canalización eléctrica formada por 1 tubo de PVC D 63 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización.|
+~T|D29JAA0290._L|Canalización eléctrica formada por 8 tubos de PVC D 110 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización.
+|
+~T|D29JAA0290_LZ|Canalización eléctrica formada por 4 tubos de PVC D 110 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización.|
+~T|D29JAA0300._L|Canalización eléctrica formada por 7 tubos de PVC D 160 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización.
+|
+~T|D29JAA0300_LZ|Canalización eléctrica formada por 4 tubos de PVC D 160 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización.|
+~T|D29JCB0040_LZ|Arqueta de bloque cambio de sentido tipo A1 registrable (90x90 cm interiores) con paredes de bloque de 20x25x50 cm, con tapa y marco de fundición dúctil D-400, de dimensiones 620 x 720 mm, según norma, Modelo A1, E-DISTRIBUCIÓN de Cofunco o equivalente, incluso excavación, sellado de tubos de PE y transporte de escombros a vertedero autorizado. Totalmente ejecutado y acabado según norma NRZ002 de la compañía distribuidora.|
+~T|D29KB0020_LZ|Arqueta de registro de telecomunicaciones, de dimensiones interiores 0,80x0,80x0,80 m, con paredes y solera de hormigón HA-25, con armadura B 400 S, de 15 cm de espesor, tapa triangular articulada (2 hojas) y marco monobloque cuadrado de fundición dúctil, cierre por solapamiento sucesivo y con sistema de apertura mediante llave de seguridad, bloqueo de seguridad a 90º, con ángulo de apertura de 110º, clase D-400,, EJ-NORINCO o equivalente, incluso desagüe, regletas y soporte de poleas, totalmente terminada.|
+~T|D37CA0010_LZ|Entrega de tierras y piedras sin sustancias peligrosas (tasa vertido), con código 170504 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~T|D37CB0010_LZ|Coste de entrega de residuos de hormigón (tasa vertido), con código 170101 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~T|D37CB0030_LZ|Coste de entrega de residuos de tejas y materiales cerámicos (tasa vertido), con código 170103 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~T|D37CC0020_LZ|Coste de entrega de residuos de mezclas bituminosas sin contenido en alquitrán de hulla (tasa vertido), con código 170302 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~T|D37CC0070|Coste de entrega de residuos de plástico (tasa vertido), con código 170203 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~T|D37CC0080|Coste de entrega de residuos de papel y cartón (tasa vertido), con código 200101 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~T|DISCO_LZ|  |
+~T|E01AA0220_LZ|Acero corrugado B 500 SD, UNE 36065 (precio medio)|
+~T|E01BA0040_LZ|Cemento puzolánico, CEM VI/B (P) 32,5 R, UNE-EN 197-1, tipo VI/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~T|E01CA0010_LZ|Arena seca|
+~T|E01CA0020|Arena seca|
+~T|E01CA0020_LZ|Arena seca|
+~T|E01CB0010_LZ|Arido machaqueo 0-4 mm|
+~T|E01CB0030_LZ|Arido machaqueo 4-8 mm|
+~T|E01CB0050_LZ|Arido machaqueo 8-16 mm|
+~T|E01CB0070_LZ|Arido machaqueo 4-16 mm|
+~T|E01E0010_LZ|Agua|
+~T|E01HAA0010_LZ|Hormigón preparado HM-20/B/20/X0, bombeado|
+~T|E01HFA0010_LZ|Hormigón preparado HM-20/F/20/X0|
+~T|E01IA0110_LZ|Madera pino gallego|
+~T|E01IB0010_LZ|Madera pino gallego en tablas 25 mm|
+~T|E01KA0010|Betún asfáltico B 50/70, a granel, s/UNE-EN 12591.|
+~T|E01KA0010_LZ|Betún asfáltico B 50/70, a granel, s/UNE-EN 12591.|
+~T|E01MA0020_LZ|Clavos 2"|
+~T|E09A0010_LZ|Alambre de atar de 1,2 mm|
+~T|E10AB0040_LZ|Bloque de hormigón de áridos de picón 12x25x50 cm, con marcado CE, categoría I / II s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~T|E22CAE0090_LZ|Tubo PVC rígido D 63 mm, p/inst. eléctricas, (s/norma UNE-EN 61386-1, UNE-EN 61386-21), categoría 4321, Tuperplas|
+~T|E22CAE0120_LZ|Tubo PVC rígido D 110 mm, p/inst. eléctricas, G.P. 7|
+~T|E22CAE0150_LZ|Tubo PVC rígido D 160 mm, p/inst. eléctricas, G.P. 7|
+~T|E22CAF0010_LZ|Alambre guía 2 mm galvanizado|
+~T|E22CAF0020_LZ|Cinta señalizadora línea eléctrica|
+~T|E22EA0200_LZ|Registro para instalaciones eléctricas A1, de 720x620x80 mm, con indice de carga D-400, formado por tapa y marco provisto con junta, con superficie con grabado antideslizante, personalizado con anagrama E-DISTRIBUCIÓN (ENDESA), para calzada y acera, según especificaciones técnicas de Compañía Suministradora, ref.3192, COFUNCO.|
+~T|E28BCA0065|Tapa triangular articulada (2 hojas) y marco monobloque cuadrado de fundición dúctil, cierre por solapamiento sucesivo y con sistema de apertura mediante llave de seguridad, bloqueo de seguridad a 90º, con ángulo de apertura de 110º, clase D-400, asientos trípodes fundición/fundición anti-ruído y anti-desplazamiento, con medidas exteriores de marco 770x745x100 mm y hueco libre de 600x600 mm, certificado NF, peso del conjunto tapa y marco de 81 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref TI4S060060AV, de EJ-NORINCO.|
+~T|E33LA0010_LZ|Bordillo acera de hormigón 100x30x17-15 cm, con marcado CE|
+~T|E41CA0010|Tasa de gestor autorizado valoración en residuos de hormigón, sin sustancias peligrosas, LER 170101. (Densidad aproximada 1,50 t/m³)|
+~T|E41CA0030_LZ|Tasa de gestor autorizado valorización en residuos de tejas y materiales cerámicos, sin sustancias peligrosas, LER 170103. (Densidad aproximada entre 1,20 y 1,50 t/m³)|
+~T|E41CA0050_LZ|Tasa de gestor autorizado en tierras y piedras sin materia orgánica o vegetal y sin sustancias peligrosas ni suelo contaminado, LER 170504. (Densidad aproximada 1,50 t/m³)|
+~T|E41CA0090|Tasa de gestor autorizado valorización en residuos de mezclas bituminosas, asfaltos sin contenido en alquitrán de hulla, LER 170302. (Densidad aproximada entre 1,00 y 1,30 t/m³)|
+~T|E41CA0140|Tasa de gestor autorizado valoración en residuos de plástico, LER 170203. (Densidad aproximada entre 0,60 y 0,80 t/m³)|
+~T|E41CA0150|Tasa de gestor autorizado valoración en residuos de papel y cartón, LER 200101. (Densidad aproximada entre 0,60 y 0,80 t/m³)|
+~T|M01A0010_LZ|Oficial primera|
+~T|M01A0030_LZ|Peón|
+~T|M01B0070_LZ|Oficial electricista|
+~T|M01B0080_LZ|Ayudante electricista|
+~T|M01B0160|Oficial instalador telecomunicaciones|
+~T|M01B0170|Ayudante instalador telecomunicaciones|
+~T|MAQ_LZ|h. maquina de corte de asfalto  |
+~T|N_D29JG0080|Línea de B.T. realizada con cable de cobre RZ1-k 1x10 mm² con aislamiento de polietileno reticulado XLPE CPR Eca 0,6/1 kV, canalizados bajo tubo enterrado. Instalada y comprobado su funcionamiento, s/RBT-02. (Sólo cableado y conexionado).|
+~T|N_D34JA0010|Cable dieléctrico de 24 fibras ópticas monomodo G657A2 en micromódulos de material termoplástico ignífugo, libre de halógenos, lo que le confiere una alta resistencia a las inclemencias atmosféricas y lo hace especialmente adecuado para su uso en exterior.
+De 0,95 mm de diámetro, rellenos con gel bloqueante del agua, refuerzo de fibras de aramida y cubierta exterior de material termoplástico ignífugo resistente a los rayos UV, libre de halógenos de 7,6 mm de diámetro, de baja atenuación, reacción al fuego clase Dca-s2,d2,a2 según UNE-EN 50575. Ideal para instalaciones directas hasta cuadro de abonado, perfecto para ser ingresado por conductos eléctricos o de difícil inserción, puede ser grapado en pared.
+Completamente montado, instalado, funcionando.|
+~T|N_E22IB0040|Cable Cu 0,6/1kV de 1x10 mm², aislamiento de polietileno reticulado XLPE, cubierta de PVC, CPR Eca, 0,6/1 kV|
+~T|PINTURA_LZ|Colocación de nueva señalización adaptada al puesto de control con  raya blanca o amarilla de 0,10 m de ancho, reflectante, Palverol señalización tráfico de Palcanarias o equivalente, aplicada con máquina pintabandas, incluso premarcaje, incluye borrado previo de las líneas anteriores y marcaje de señalización temporal.
+|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~T|QAA0020_LZ|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~T|QAA0070|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~T|QAA0070_LZ|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~T|QAB0020_LZ|Transporte t mezcla asfált. planta-tajo|
+~T|QAB0030_LZ|Camión basculante 15 t|
+~T|QAC0010_LZ|Camión grúa de 20 t, pluma de 23 m|
+~T|QAD0010_LZ|Hormigonera portátil 250 l|
+~T|QAF0040_LZ|Compactador de neumáticos, 98 kW, peso en orden de trabajo lastre máximo 27000 kg|
+~T|QAF0050_LZ|Extendedora asfálticas de ruedas, 55 kW, peso en orden de trabajo 6600 kg|
+~T|QAF0060_LZ|Planta de mezclas asfálticas en caliente|
+~T|QAF0070_LZ|Apisonadora estática.|
+~T|QBC0010_LZ|Martillo eléctrico manual picador.|
+~T|QBF0010|Fratasadora|
+~T|QBF0010_LZ|Fratasadora|
+~T|ROZAS_LZ|Apertura de roza en espaldón de muelle, para colocación de conexión a la Red General, mediante corte/rozado mecánico o manual según situación, con dimensiones aproximadas 0,40 m ancho x 0,40 m profundidad (ancho suficiente para alojar 4 tubos Ø160 en paralelo). Colocación de 4 tubos corrugados Ø160 mm por m lineal con separación adecuada y relleno con arena de granulometría controlada, compactación por capas, restitución de revestimiento superficial (hormigón) y limpieza final. Incluye materiales, mano de obra, pequeñas fijaciones, y protección temporal de la obra, carga sobre camión y transoprte a gestor de residuos autorizado.|
+~T|SA12548|Partida alzada a justificar en servicios afectados e imprevistos.|
+~T|VALLADO_LZ|Colocación de vallado cedido por la Autoridad Portuaria compuesto por muro de hormigón de dimensiones 0,80x2,50x0,60 metros y cerramiento metálico de 2 metros de altura. Incluye carga sobre camión, transporte desde lugar de almacenamiento hasta lugar indicado por la Autoridad Portuaria, descarga y colocación.|
+~M|C01.1#\09.01.04_LZ|1\1\1\|125.52|\Corte perimetral para isletas\2\12\\\\Corte para ejecución de canalizaciones\\\\\\   Canalización de Baja Tensión\2\20\\\\   Canalización de Telecomunicaciones\2\19\\\\Ejecución de arquetas\\\\\\   Arquetas de Baja Tensión\4\2.68\\\\   Arquetas de Telecomunicaciones\4\3.2\\\|
+~M|C01.1#\D01E0050_LZ|1\1\2\|32.38|\Zona aceras\2\5\1\\\Canalización de BT\\\\\\  Desde Punto conexión hasta Arqueta previa al arnario\1\6.4\0.6\\\  Desde arqueta previa hasta armario\1\1\0.6\\\  Desde armario hasta arqueta de la isleta 2\1\9.5\0.6\\\Canalizaciones hasta isleta 1\1\0.5\0.6\\\ Canalizaciones hasta la isleta 2\1\2\0.6\\\Canalización de Telecomunicaciones\\\\\\  Desde punto de conexión hasta arqueta previa al armario\1\6.4\0.6\\\  Desde arqueta previa hasta armario\1\1\0.6\\\  Desde armario hasta arqueta de la isleta 2\1\8.5\0.6\\\  Canalizaciones hasta la isleta 1\1\0.5\0.6\\\  Canalizaciones hasta la isleta 2\1\1.5\0.6\\|
+~M|C01.1#\D02C0010L_LZ|1\1\3\|29.97|\Zona aceras\2\5\1\0.5\\Canalización de BT\\\\\\  Desde Punto conexión hasta Arqueta previa al arnario\1\6.4\0.6\1.2\\  Desde arqueta previa hasta armario\1\1\0.6\1.2\\  Desde armario hasta arqueta de la isleta 2\1\9.5\0.6\1.2\\ Canalizaciones hasta isleta 1\1\0.5\0.6\0.5\\ Canalizaciones hasta la isleta 2\1\2\0.6\0.5\\Canalización de Telecomunicaciones\\\\\\  Desde punto de conexión hasta arqueta previa al armario\1\6.4\0.6\1.2\\  Desde arqueta previa hasta armario\1\1\0.6\1.2\\  Desde armario hasta arqueta de la isleta 2\1\8.5\0.6\1.2\\  Canalizaciones hasta la isleta 1\1\0.5\0.6\0.5\\  Canalizaciones hasta la isleta 2\1\1.5\0.6\0.5\|
+~M|C01.2#\ROZAS_LZ|1\2\1\|8|\Apertura en espaldón para linea de BT\1\4\\\\Apertura en espaldón para línea de telecomunicaciones\1\4\\\|
+~M|C01.2#\D29JAA0300_LZ|1\2\2\|16.9|\Canalización de BT\\\\\\  Desde Punto conexión hasta Arqueta previa al arnario\1\6.4\\\\  Desde arqueta previa hasta armario\1\1\\\\  Desde armario hasta arqueta de la isleta 2\1\9.5\\\|
+~M|C01.2#\D29JCB0040_LZ|1\2\3\|4|\Total arquetas\4\\\\|
+~M|C01.2#\D29JAA0290_LZ|1\2\4\|15.9|\Canalización de Telecomunicaciones\\\\\\  Desde punto de conexión hasta arqueta previa al armario\1\6.4\\\\  Desde arqueta previa hasta armario\1\1\\\\  Desde armario hasta arqueta de la isleta 2\1\8.5\\\|
+~M|C01.2#\D29KB0020_LZ|1\2\5\|4|\Total arquetas\4\\\\|
+~M|C01.2#\D29JAA0210_LZ|1\2\6\|60|\Baja tensión\\\\\\Isleta 1\3\5.5\\\\Isleta 2\3\5\\\\Telecomunicaciones\\\\\\Isleta 1\3\5\\\\Isleta 2\3\4.5\\\|
+~M|C01.2#\VALLADO_LZ|1\2\7\|5|\Total\1\5\\\|
+~M|C01.2#\D03A0020_LZ|1\2\8\|0.31|\Total elementos\\\\\\  Isleta 1\2\0.5\0.5\0.15\\  Isleta 2\2\0.5\0.5\0.15\\  Armario\1\1\1\0.15\|
+~M|C01.2#\ARQ|1\2\9\|1|\Total Baja Tensión\2\0.5\0.5\\\Total Telecomunicaciones\2\0.5\0.5\\|
+~M|C01.2#\N_D29JG0080|1\2\10\|150|\Alimentación equipos monofásica\3\50\\\1\\\\\\|
+~M|C01.2#\N_D34JA0010|1\2\11\|50|\Alimentación equipos\1\50\\\1\\\\\\|
+~M|C01.2#\PINTURA_LZ|1\2\12\|1|\Total\1\\\\|
+~M|C01.3#\D29GFA0040_LZ|1\3\1\|30|\Isleta 1\1\15\\\\Isleta 2\1\15\\\|
+~M|C01.3#\D03A0040_LZ|1\3\2\|10|\Pavimento de las aceras\\\\\\Isleta 1\1\5\1\\\Isleta 2\1\5\1\\|
+~M|C01.3#\D29FD0110_LZ|1\3\3\|22.38|\Canalización de BT\\\\\\  Desde Punto conexión hasta Arqueta previa al arnario\1\6.4\0.6\\\  Desde arqueta previa hasta armario\1\1\0.6\\\  Desde armario hasta arqueta de la isleta 2\1\9.5\0.6\\\Canalizaciones hasta isleta 1\1\0.5\0.6\\\ Canalizaciones hasta la isleta 2\1\2\0.6\\\Canalización de Telecomunicaciones\\\\\\  Desde punto de conexión hasta arqueta previa al armario\1\6.4\0.6\\\  Desde arqueta previa hasta armario\1\1\0.6\\\  Desde armario hasta arqueta de la isleta 2\1\8.5\0.6\\\  Canalizaciones hasta la isleta 1\1\0.5\0.6\\\  Canalizaciones hasta la isleta 2\1\1.5\0.6\\|
+~M|C02.1#\09.01.04_LZ|2\1\1\|129.52|\Corte perimetral para isletas\2\15\\\\Corte para ejecución de canalizaciones\\\\\\   Canalización de Baja Tensión\2\18\\\\   Canalización de Telecomunicaciones\2\20\\\\Ejecución de arquetas\\\\\\   Arquetas de Baja Tensión\4\2.68\\\\   Arquetas de Telecomunicaciones\4\3.2\\\|
+~M|C02.1#\D01E0050_LZ|2\1\2\|63.9|\Zona aceras\2\5\2.5\\\Canalización de BT\\\\\\ Desde Punto conexión hasta armario\1\15\0.6\\\ Desde armario hasta arqueta de armario\1\1\1\\\ Desde arqueta de armario hasta arqueta de la isleta 1\1\2\1\\\ Desde arqueta de isleta 1 hasta arqueta de la isleta 2\1\10\0.6\\\ Canalizaciones hasta isleta 1\1\0.5\0.6\\\ Canalizaciones hasta la isleta 2\1\0.5\0.6\\\Canalización de Telecomunicaciones\\\\\\ Desde Punto conexión hasta armario\1\15\0.6\\\ Desde armario hasta arqueta de armario\1\1.5\1\\\ Desde arqueta de armario hasta arqueta de la isleta 1\1\2\1\\\ Desde arqueta de isleta 1 hasta arqueta de la isleta 2\1\10\0.6\\\ Canalizaciones hasta isleta 1\1\1.5\0.6\\\ Canalizaciones hasta la isleta 2\1\1.5\0.6\\|
+~M|C02.1#\D02C0010L_LZ|2\1\3\|57.5|\Zona aceras\2\5\2.5\0.5\\Canalización de BT\\\\\\ Desde Punto conexión hasta armario\1\15\0.6\1.2\\ Desde armario hasta arqueta de armario\1\1\1\1.2\\ Desde arqueta de armario hasta arqueta de la isleta 1\1\2\1\1.2\\ Desde arqueta de isleta 1 hasta arqueta de la isleta 2\1\10\0.6\1.2\\ Canalizaciones hasta isleta 1\1\0.5\0.6\0.5\\ Canalizaciones hasta la isleta 2\1\0.5\0.6\0.5\\Canalización de Telecomunicaciones\\\\\\ Desde Punto conexión hasta armario\1\15\0.6\1.2\\ Desde armario hasta arqueta de armario\1\1.5\1\1.2\\ Desde arqueta de armario hasta arqueta de la isleta 1\1\2\1\1.2\\ Desde arqueta de isleta 1 hasta arqueta de la isleta 2\1\10\0.6\1.2\\ Canalizaciones hasta isleta 1\1\1.5\0.6\0.5\\ Canalizaciones hasta la isleta 2\1\1.5\0.6\0.5\|
+~M|C02.2#\D29JAA0300_LZ|2\2\1\|25|\Canalización de BT\\\\\\  Desde Punto conexión hasta armario\1\15\\\\  Desde Ileta 1 hasta isleta 2\1\10\\\|
+~M|C02.2#\D29JAA0300._L|2\2\2\|2.5|\Canalización de BT\\\\\\Desde armario hasta arqueta de armario\1\0.5\\\\Desde arqueta de armario hasta arqueta de la isleta 1\1\2\\\|
+~M|C02.2#\D29JCB0040_LZ|2\2\3\|4|\Total arquetas\4\\\\|
+~M|C02.2#\D29JAA0290_LZ|2\2\4\|25|\Canalización de Telecomunicaciones\\\\\\  Desde Punto conexión hasta armario\1\15\\\\  Desde Ileta 1 hasta isleta 2\1\10\\\|
+~M|C02.2#\D29JAA0290._L|2\2\5\|3.5|\Canalización de telecomunicaciones\\\\\\  Desde armario hasta arqueta de armario\1\1.5\\\\  Desde arqueta de armario hasta arqueta de isleta 1\1\2\\\|
+~M|C02.2#\D29KB0020_LZ|2\2\6\|4|\Total arquetas\4\\\\|
+~M|C02.2#\D29JAA0210_LZ|2\2\7\|78|\Baja tensión\\\\\\Isleta 1\3\6\\\\Isleta 2\3\6\\\\Telecomunicaciones\\\\\\Isleta 1\3\7\\\\Isleta 2\3\7\\\|
+~M|C02.2#\D03A0020_LZ|2\2\8\|0.31|\Total elementos\\\\\\  Isleta 1\2\0.5\0.5\0.15\\  Isleta 2\2\0.5\0.5\0.15\\  Armario\1\1\1\0.15\|
+~M|C02.2#\ARQ|2\2\9\|1|\Total Baja Tensión\2\0.5\0.5\\\Total Telecomunicaciones\2\0.5\0.5\\|
+~M|C02.2#\N_D29JG0080|2\2\10\|150|\Alimentación equipos monofásica\3\50\\\1\\\\\\|
+~M|C02.2#\N_D34JA0010|2\2\11\|50|\Alimentación equipos\1\50\\\1\\\\\\|
+~M|C02.2#\PINTURA_LZ|2\2\12\|1|\Total\1\\\\|
+~M|C02.3#\D29GFA0040_LZ|2\3\1\|30|\Isleta 1\1\15\\\\Isleta 2\1\15\\\|
+~M|C02.3#\D03A0040_LZ|2\3\2\|25|\Pavimento de las aceras\\\\\\Isleta 1\1\5\2.5\\\Isleta 2\1\5\2.5\\|
+~M|C02.3#\D29FD0110_LZ|2\3\3\|29.98|\Canalización de BT\\\\\\  Desde Punto conexión hasta Arqueta previa al arnario\1\6.4\0.6\\\  Desde arqueta previa hasta armario\1\1\0.6\\\  Desde armario hasta arqueta de la isleta 2\1\9.5\1\\\ Canalizaciones hasta isleta 1\1\0.5\1\\\ Canalizaciones hasta la isleta 2\1\2\0.6\\\Canalización de Telecomunicaciones\\\\\\  Desde punto de conexión hasta arqueta previa al armario\1\6.4\0.6\\\  Desde arqueta previa hasta armario\1\1\0.6\\\  Desde armario hasta arqueta de la isleta 2\1\8.5\1\\\  Canalizaciones hasta la isleta 1\1\0.5\1\\\  Canalizaciones hasta la isleta 2\1\1.5\0.6\\|
+~M|C03#\D37CA0010_LZ|3\1\|157.45|\PBIP 1\53.946\\\\\PBIP 2\103.5\\\\|
+~M|C03#\D37CB0010_LZ|3\2\|3.08|\Demolición espaldón\\\\\\  BT\2.4\4\0.4\0.4\\  Telecomunicaciones\2.4\4\0.4\0.4\|
+~M|C03#\D37CB0030_LZ|3\3\|0.96|\Acera\2.4\8\\0.05\|
+~M|C03#\D37CC0020_LZ|3\4\|231.07|\PBIP 1\77.712\\\\\PBIP 2\153.36\\\\|
+~M|C03#\D37CC0070|3\5\|0.05|\Total\0.05\\\\|
+~M|C03#\D37CC0080|3\6\|0.05|\Total\0.05\\\\|
+~M|C04#\SA12548|4\1\|1|\\1\\\\|

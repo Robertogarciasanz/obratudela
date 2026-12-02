@@ -1,0 +1,356 @@
+~V|RIB Spain|FIEBDC-3/2020\07082025|Presto 24.00||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\3\3\2\2\2\2\EUR\|3\13\6\0\21|3\2\\3\3\\2\2\2\2\2\3\2\2\EUR\|
+~X||ler\Código LER\\ce\Coste energético\MJ\v\Volumen\m3\eCO2\Emisión de CO2\kg\m\Masa del elemento\kg\|
+~C|%|%|Costes directos complementarios|0||0|
+~T|%|Costes directos complementarios|
+~C|%0200|%|Costes directos complementarios|2||0|
+~X|%0200|ce\0\eCO2\0\|
+~C|1.10|ud|Seguridad y salud|1699.47|010825|0|
+~T|1.10|Mano de obra y elementos necesarios para llevar a cabo las disposiciones que se detallan en el anexo de Estudio de Seguridad y Salud, en virtud de cumplir las disposiciones mínimas del RD1627/97|
+~C|1.11|ud|Gestion de residuos|1740.99|010825|0|
+~A|1.11|acero\carton\ceramicos\cobre\contruido\coste\demolido\edificacion\estimacion\estructura\fabrica\hormigon\incluyendo\ladrillo\ladrillos\madera\metales\muros\nacional\papel\petreos\plasticos\porcentajes\residuos\tejas\vivienda\|
+~T|1.11|Gestion de residuos segun Plan Nacional de Residuos de 2001-2006. Incluyendo residuos pétreos y no pétreos: Hormigón, ladrillos, tejas, cerámicos, metales (acero y cobre), madera, plásticos, papel y cartón.|
+~C|1.12|ud|Control de calidad|350|010825|0|
+~T|1.12|Costes asociados con las actividades de control de calidad para los trabajos a realizar.|
+~C|2.1.1|h|Desmontaje de maquinaria|27.84|010825|0|
+~D|2.1.1|mo005\1\0.25\mo104\1\1\|
+~T|2.1.1|Desmontaje de maquinaria existente por personal cualificado para ello y acopio de las mismas para su posterior bajada de cubierta.|
+~C|2.1.2|h|Montaje de maquinaria acopiada|29.02|010825|0|
+~D|2.1.2|mo005\1\0.3\mo104\1\1\|
+~T|2.1.2|Montaje de maquinaria acopiada por personal cualificado para ello  sobre banacadas ejecutadas para cada una de ellas.|
+~C|Bancada|m2|Bancada de 15 cms tosco+enfoscado|79.35|010825|0|
+~D|Bancada|mo020\1\1.107\mo113\1\1.107\P01LT040\1\0.08\mt16pea020a\1\0.15\mt09mor010e\1\0.12\mq06hor010\1\0.1\|
+~A|Bancada|aplomado\arena\cargaderos\cemento\central\declaracion\enjarjes\espesor\esquinas\fabrica\huecos\humedecido\interior\ladrillo\limpieza\marcado\materiales\medida\medios\mermas\mochetas\mortero\nivelacion\perforado\piezas\plaquetas\preparado\prestaciones\recibido\reglamento\rejuntado\replanteo\revestir\roturas\suministrado\superiores\tosco\|
+~X|Bancada|ce\451.37\eCO2\38.92\|
+~T|Bancada|Bancada de ladrillo perforado tosco de 24x11,5x7 cm, de 15cms de altura, recibido con mortero de cemento CEM II/B-P 32,5 N y arena de río tipo M-5, preparado en obra, enfoscada con mortero de cemento m-10 de 1,5-2 cms de grosor en toda su superficie y laterales, i/replanteo, nivelación y aplomado, p.p. de enjarjes, mermas, roturas, humedecido de las piezas, rejuntado, limpieza y medios auxiliares.|
+~C|CAP01#||DEMOLICIONES Y DESMONTAJES|9235.11||0|
+~D|CAP01#|DQP030\1\119.27\DQN010\1\380.775\DQN010_\1\451.675\|
+~X|CAP01|ce\0\eCO2\0\|
+~C|CAP02#||ALBAÑILERÍA|4528.97||0|
+~D|CAP02#|RSB010_m15\1\340.78\|
+~X|CAP02|ce\53863.69\eCO2\4644.83\|
+~C|CAP03#||IMPERMEABILIZACIÓN|22228.22||0|
+~D|CAP03#|QAW060REP\1\792.45\|
+~X|CAP03|ce\467268.14\eCO2\13178.44\|
+~C|CAP04#||SOLUCIÓN A ELEMENTOS SINGULARES|8210.89|270624|0|
+~D|CAP04#|c2_1\1\1\c2_2\1\1\c2_3\1\1\c2_4\1\1\c2_5\1\1\c2_6\1\1\c2_7\1\1\c2_8\1\1\c2_9\1\1\c2_10\1\1\c2_11\1\1\c2_12\1\1\c2_13\1\1\c2_14\1\1\c2_15\1\1\c2_16\1\1\|
+~X|CAP04|ce\44708.57\eCO2\2144.61\|
+~C|CAP05#||PAVIMENTOS Y ACABADOS|19014.35|010825|0|
+~D|CAP05#|QDB100\1\544.2\|
+~X|CAP05|ce\0\eCO2\0\|
+~C|CAP06#||SEGURIDAD Y SALUD|1750.45|010825|0|
+~D|CAP06#|1.10\1\1\|
+~C|CAP07#||GESTIÓN DE RESIDUOS|1793.22|010825|0|
+~D|CAP07#|1.11\1\1\|
+~C|CAP08#||CONTROL DE CALIDAD|360.5|010825|0|
+~D|CAP08#|1.12\1\1\|
+~C|CM1M02GMH050|h|Camión-grúa articulada telescópica 60 t|94.63|270624|2|
+~C|DQN010|m²|Retirada de capa de impermeabilización en cubierta.|13.27||0|
+~D|DQN010|mo113\1\0.6\%0200\1\0.02\|
+~X|DQN010|ce\0\eCO2\0\|
+~T|DQN010|Levantado de lámina de impermeabilización de tela asfáltica, con o sin aislamiento inferior en paramentos verticales y horizontales, de forma manual/mecánica, capas separadoras, zócalos, perfiles, remate metálico de borde anclado mecánicamente, sumideros y resto de elementos que integren la impermeabilización, eliminándolo en su totalidad y dejando el soporte al descubierto, incluso limpieza y retirada de escombros a pie de carga, con parte proporcional de medios auxiliares.
+Incluye: Retirada del elemento. Acopio del material retirado. Limpieza de los restos de obra. Carga manual del material retirado y restos de obra sobre camión o contenedor.|
+~C|DQN010_|m²|Limpieza de la cubierta y preparación de superficie.|7.3||0|
+~D|DQN010_|mo113\1\0.33\%0200\1\0.02\|
+~X|DQN010_|ce\0\eCO2\0\|
+~T|DQN010_|Limpieza de la cubierta, incluye barrido y aspirado de la cubierta y limpieza con hidrolimpiadora de la misma, incluso limpieza y retirada de escombros a pie de carga, con parte proporcional de medios auxiliares.|
+~C|DQP030|m²|Demolición de pavimento flotante en cubierta plana sin recuperación.|5.16||0|
+~D|DQP030|mo020\1\0.05\mo113\1\0.18\%0200\1\0.02\|
+~X|DQP030|ce\0\eCO2\0\|
+~T|DQP030|Demolición de pavimento flotante de baldosas apoyadas sobre soportes en cubierta plana, con medios manuales, y carga manual sobre camión o contenedor.|
+~C|P01LT040|mu|Ladrillo perforado tosco 24x11,5x7 cm|166.06|010825|3|
+~A|P01LT040|ladrillo\perforado\tosco\|
+~C|P2171_LAM_ASF_CUB_ALMACN##\0||SANEADO Y REPOSICIÓN DE IMPERMEABILIZACIÓN BICAPA AUTOPROTEGIDA EN CUBIERTA DEL EDIFICIO DE ALMACÉN GENERAL CIEMAT-MONCLOA P2171|67121.71|270624|0|
+~D|P2171_LAM_ASF_CUB_ALMACN##|CAP01\1\1\CAP02\1\1\CAP03\1\1\CAP04\1\1\CAP05\1\1\CAP06\1\1\CAP07\1\1\CAP08\1\1\|
+~X|P2171_LAM_ASF_CUB_ALMACN|ce\565840.4\eCO2\19967.88\|
+~C|QAW060REP|m²|Impermeabilización bicapa autoprotegida, en cubierta plana, no transitable, autoprotegida, por lámina asfáltica.|27.23||0|
+~D|QAW060REP|mt14lga010zd\1\1.2\mt14lba010B\1\1.2\mo029\1\0.25\mo067\1\0.125\%0200\1\0.02\|
+~X|QAW060REP|ce\572.48\eCO2\16.15\|
+~T|QAW060REP|Suministro y reposición de capa de impermeabilización deteriorada, en cubierta plana, no transitable, autoprotegida, por impermeabilización bicapa adherida, compuesta por una lámina de betún modificado con elastómero SBS, LBM(SBS)-30-FP, POLITABER COMBI 30 "CHOVA" o similar, con armadura de fieltro de poliéster reforzado y estabilizado de 150 g/m², de superficie no protegida, y una lámina de betún modificado con elastómero SBS, LBM(SBS)-50/G-FP, POLITABER NATURE COMBI 50/G "CHOVA" o similar, con armadura de fieltro de poliéster reforzado y estabilizado de 150 g/m², con autoprotección mineral fotocatalítica, con efecto descontaminante, bactericida y fungicida de color blanco, totalmente adheridas con soplete, sin coincidir sus juntas.
+Incluye: Replanteo. Colocación de la impermeabilización. Limpieza de los restos de obra. Carga manual del material retirado y restos de obra sobre camión o contenedor.|
+~C|QAW060_|m²|Impermeabilización bicapa autoprotegida, en cubierta plana, no transitable, autoprotegida, por lámina asfáltica.|27.23||0|
+~D|QAW060_|mt14lga010zd\1\1.2\mt14lba010B\1\1.2\mo029\1\0.25\mo067\1\0.125\%0200\1\0.02\|
+~X|QAW060_|ce\572.48\eCO2\16.15\|
+~T|QAW060_|Reposición de capa de impermeabilización deteriorada, en cubierta plana, no transitable, autoprotegida, por impermeabilización bicapa adherida, compuesta por una lámina de betún modificado con elastómero SBS, LBM(SBS)-30-FP, POLITABER COMBI 30 "CHOVA", con armadura de fieltro de poliéster reforzado y estabilizado de 150 g/m², de superficie no protegida, y una lámina de betún modificado con elastómero SBS, LBM(SBS)-50/G-FP, POLITABER NATURE COMBI 50/G "CHOVA", con armadura de fieltro de poliéster reforzado y estabilizado de 150 g/m², con autoprotección mineral fotocatalítica, con efecto descontaminante, bactericida y fungicida de color blanco, totalmente adheridas con soplete, sin coincidir sus juntas.
+Incluye: Replanteo. Colocación de la impermeabilización. Limpieza de los restos de obra. Carga manual del material retirado y restos de obra sobre camión o contenedor.|
+~C|QDB100|m²|Suministro y colocación de pavimento de baldosas aislantes, en cubierta plana no transitable, con grava.|33.92|010825|0|
+~D|QDB100|mt15lfs010a\1\1.05\mo020\1\0.25\mo113\1\0.25\%0200\1\0.02\|
+~X|QDB100|ce\0\eCO2\0\|
+~T|QDB100|Pavimento flotante de baldosas aislantes, formadas por 35 mm de mortero y 40 mm de poliestireno extruido, de 600x600 mm, color gris, acabado poroso, colocadas directamente sobre la capa separadora, en cubierta plana no transitable, con grava.
+Criterio de valoración económica: El precio no incluye la capa separadora.
+Incluye: Replanteo y corte de las baldosas. Colocación de las baldosas.|
+~C|RSB010|m²|Base de mortero de cemento.|5.61||0|
+~D|RSB010|mo020\1\0.05\mo113\1\0.2\%0200\1\0.02\|
+~X|RSB010|ce\0\eCO2\0\|
+~T|RSB010|Base para pavimento, de 4 cm de espesor, de mortero de cemento CEM II/B-P 32,5 N tipo M-10, maestreada y fratasada. Incluso banda de panel rígido de poliestireno expandido para la preparación de las juntas perimetrales de dilatación.
+Incluye: Replanteo y marcado de niveles. Preparación de las juntas perimetrales de dilatación. Puesta en obra del mortero. Formación de juntas de retracción. Ejecución del fratasado. Curado del mortero.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin deducir la superficie ocupada por los pilares situados dentro de su perímetro.|
+~C|RSB010_m15|m²|Reparación de superficie a base de mortero de cemento.|12.9||0|
+~D|RSB010_m15|mt16pea020a\1\0.05\mt09mor010f\1\0.04\mq06hor010\1\0.032\mo020\1\0.059\mo113\1\0.238\%0200\1\0.02\|
+~X|RSB010_m15|ce\153.46\eCO2\13.23\|
+~T|RSB010_m15|Base para pavimento, de 3 cm de espesor medio, de mortero de cemento CEM II/B-P 32,5 N tipo M-15, maestreada y fratasada. Incluso banda de panel rígido de poliestireno expandido para la preparación de las juntas perimetrales de dilatación.
+Incluye: Replanteo y marcado de niveles. Preparación de las juntas perimetrales de dilatación. Puesta en obra del mortero. Formación de juntas de retracción. Ejecución del fratasado. Curado del mortero.|
+~C|RSB011|m²|Base de mortero ligero de cemento.|26.4||0|
+~D|RSB011|mt16pea020a\1\0.1\mt09mcp200g\1\47.25\mq06hor010\1\0.006\mo020\1\0.143\mo113\1\0.143\%0200\1\0.02\|
+~X|RSB011|ce\118.24\eCO2\9.27\|
+~T|RSB011|Base para pavimento interior, de 35 mm de espesor, de mortero ligero, CT - C12 - F3 según UNE-EN 13813, aplicado manualmente, formación de suelo flotante. Incluso banda de panel rígido de poliestireno expandido para la preparación de las juntas perimetrales de dilatación.
+Criterio de valoración económica: El precio no incluye la lámina de aislamiento.
+Incluye: Replanteo y marcado de niveles. Preparación de las juntas perimetrales de dilatación. Formación de maestras. Vertido y extendido del mortero. Regleado del mortero. Curado del mortero.|
+~C|c2_1|ud|Elemento singular 01 (maquina)|1185.06|270624|0|
+~D|c2_1|2.1.1\1\6\2.1.2\1\6\Bancada\1\8.25\CM1M02GMH050\1\2\|
+~X|c2_1|ce\3723.8\eCO2\321.09\|
+~T|c2_1|Esta partida incluye los trabajos necesarios para la correcta solución del encuentro y remate de la impermeabilización de la cubierta en el perímetro de elementos singulares, como máquinas de climatización, asegurando la estanqueidad y durabilidad del sistema.
+Trabajos Incluidos:
+- Desmontaje y acopio de la maquinaria de climatización existente por personal cualificado.
+- Ejecución de bancadas de ladrillo perforado de 24x11,5x7 cm y 15 cm de altura, recibidas con mortero de cemento CEM II/B-P 32,5 N y arena de río M-5, enfoscadas con mortero M-10. Se incluye replanteo, nivelación y acabados.
+- Montaje de la maquinaria sobre las nuevas bancadas por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica de 60 toneladas.|
+~C|c2_10|ud|Elemento singular 10 (2 máquinas,1 depósito y 1 chimenea)|2489.14|270624|0|
+~D|c2_10|2.1.1\1\12\2.1.2\1\12\Bancada\1\18\CM1M02GMH050\1\4\|
+~X|c2_10|ce\8124.66\eCO2\700.56\|
+~T|c2_10|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con dos máquinas, un depósito y una chimenea.
+Trabajos Incluidos:
+- Desmontaje y acopio de las máquinas, depósito y componentes de la chimenea.
+- Ejecución de bancadas de ladrillo perforado (24x11,5x7 cm y 15 cm de altura) con mortero de cemento y enfoscado, incluyendo replanteo y acabados.
+- Remate de impermeabilización alrededor de cada elemento, con retirada de la capa existente y aplicación de nueva impermeabilización bicapa autoprotegida.
+- Montaje de las máquinas y el depósito sobre las bancadas, y reinstalación de la chimenea.
+- Medios auxiliares con camión grúa articulada telescópica.|
+~C|c2_11|ud|Elemento singular 11 (bancada)|283.5||0|
+~D|c2_11|DQN010\1\7\QAW060REP\1\7\|
+~X|c2_11|ce\4007.36\eCO2\113.05\|
+~T|c2_11|Esta partida incluye los trabajos para asegurar la estanqueidad de la impermeabilización en una bancada existente en cubierta, mediante la sustitución de la capa actual por una nueva.
+Trabajos Incluidos:
+- Levantamiento de la impermeabilización existente: Retirada cuidadosa de la capa de impermeabilización actual alrededor y sobre la bancada, incluyendo cualquier material de agarre o remate defectuoso.
+- Preparación de la superficie: Limpieza y preparación del soporte de la bancada y el área circundante para asegurar la correcta adherencia de la nueva impermeabilización.
+- Aplicación de nueva impermeabilización: Instalación de un nuevo sistema de impermeabilización, que garantice la completa estanqueidad y durabilidad en la bancada y su encuentro con el resto de la cubierta. Se especificarán los materiales (ej., láminas asfálticas, membranas líquidas, etc.) y el número de capas según las necesidades del proyecto.
+- Remates y acabados: Ejecución de todos los remates perimetrales y detalles necesarios para asegurar la continuidad de la impermeabilización en la bancada, incluyendo sellados y protecciones adicionales si fuera necesario.|
+~C|c2_12|ud|Elemento singular 12 (bancada con dos chimeneas) rehacer bancada|362.03|010825|0|
+~D|c2_12|Bancada\1\1.5\DQN010\1\6\QAW060REP\1\6\|
+~X|c2_12|ce\4111.94\eCO2\155.28\|
+~T|c2_12|Esta partida comprende los trabajos necesarios para la reconstrucción de una bancada existente con dos chimeneas y la renovación completa de su impermeabilización, asegurando la estanqueidad y durabilidad en la cubierta.
+Trabajos Incluidos:
+- Levantamiento de impermeabilización existente: Retirada de la capa de impermeabilización actual alrededor y sobre la bancada y las bases de las chimeneas.
+- Reconstrucción de bancada: Demolición parcial o total de la bancada existente (según sea necesario) y su posterior reconstrucción. Se detallará el tipo de material (ej., ladrillo, hormigón) y las dimensiones de la nueva bancada, asegurando la correcta base para las dos chimeneas. Se incluyen los trabajos de replanteo, nivelación, aplomado y acabados.
+- Preparación de la superficie: Limpieza y preparación del soporte de la bancada reconstruida y el área circundante para asegurar la correcta adherencia de la nueva impermeabilización.
+- Impermeabilización: Aplicación de un nuevo sistema de impermeabilización, que garantice la completa estanqueidad en la bancada y en los encuentros con las dos chimeneas. Se especificarán los materiales (ej., láminas asfálticas, membranas líquidas, etc.) y el número de capas.
+- Remates y acabados: Ejecución de todos los remates perimetrales y detalles necesarios para asegurar la continuidad de la impermeabilización en la bancada y alrededor de las chimeneas, incluyendo sellados y protecciones adicionales si fuera necesario.
+- Medios auxiliares: Incluye cualquier equipo o herramienta necesaria para la correcta ejecución de los trabajos.|
+~C|c2_13|ud|Elemento singular 13 (chimenea)|185.18|270624|0|
+~D|c2_13|2.1.1\1\1\2.1.2\1\1\DQN010\1\2\QAW060REP\1\2\CM1M02GMH050\1\0.5\|
+~X|c2_13|ce\1144.96\eCO2\32.3\|
+~T|c2_13|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con elementos singulares, como una chimenea, garantizando la durabilidad del sistema.
+rabajos Incluidos:
+- Desmontaje y acopio de cualquier elemento de maquinaria o componente asociado a la chimenea existente, realizado por personal cualificado, para su posterior retirada de la cubierta.
+- Retirada de la capa de impermeabilización existente en la zona afectada alrededor de la chimenea.
+- Impermeabilización bicapa autoprotegida: Ejecución de una nueva impermeabilización en la cubierta plana no transitable, utilizando un sistema de láminas asfálticas autoprotegidas para asegurar la estanqueidad alrededor de la chimenea.
+- Montaje de los componentes o maquinaria acopiados sobre las bancadas o bases existentes/renovadas, realizado por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica, necesarios para la correcta ejecución de los trabajos.|
+~C|c2_14|ud|Elemento singular 14 (bancada con extractor)|266.18|270624|0|
+~D|c2_14|2.1.1\1\1\2.1.2\1\1\DQN010\1\4\QAW060REP\1\4\CM1M02GMH050\1\0.5\|
+~X|c2_14|ce\2289.92\eCO2\64.6\|
+~T|c2_14|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con elementos singulares, como una bancada con extractor, garantizando la durabilidad del sistema.
+rabajos Incluidos:
+- Desmontaje y acopio de cualquier elemento de maquinaria o componente asociado al extractor existente, realizado por personal cualificado, para su posterior retirada de la cubierta.
+- Retirada de la capa de impermeabilización existente en la zona afectada alrededor del extractor.
+- Impermeabilización bicapa autoprotegida: Ejecución de una nueva impermeabilización en la cubierta plana no transitable, utilizando un sistema de láminas asfálticas autoprotegidas para asegurar la estanqueidad alrededor del extractor.
+- Montaje de los componentes o maquinaria acopiados sobre las bancadas o bases existentes/renovadas, realizado por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica, necesarios para la correcta ejecución de los trabajos.|
+~C|c2_15|ud|Elemento singular 15 (bancada con extractor)|266.18|270624|0|
+~D|c2_15|2.1.1\1\1\2.1.2\1\1\DQN010\1\4\QAW060REP\1\4\CM1M02GMH050\1\0.5\|
+~X|c2_15|ce\2289.92\eCO2\64.6\|
+~T|c2_15|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con elementos singulares, como una bancada con extractor, garantizando la durabilidad del sistema.
+rabajos Incluidos:
+- Desmontaje y acopio de cualquier elemento de maquinaria o componente asociado al extractor existente, realizado por personal cualificado, para su posterior retirada de la cubierta.
+- Retirada de la capa de impermeabilización existente en la zona afectada alrededor del extractor.
+- Impermeabilización bicapa autoprotegida: Ejecución de una nueva impermeabilización en la cubierta plana no transitable, utilizando un sistema de láminas asfálticas autoprotegidas para asegurar la estanqueidad alrededor del extractor.
+- Montaje de los componentes o maquinaria acopiados sobre las bancadas o bases existentes/renovadas, realizado por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica, necesarios para la correcta ejecución de los trabajos.|
+~C|c2_16|ud|Elemento singular 16 (bancada con extractor)|266.18|270624|0|
+~D|c2_16|2.1.1\1\1\2.1.2\1\1\DQN010\1\4\QAW060REP\1\4\CM1M02GMH050\1\0.5\|
+~X|c2_16|ce\2289.92\eCO2\64.6\|
+~T|c2_16|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con elementos singulares, como una bancada con extractor, garantizando la durabilidad del sistema.
+rabajos Incluidos:
+- Desmontaje y acopio de cualquier elemento de maquinaria o componente asociado al extractor existente, realizado por personal cualificado, para su posterior retirada de la cubierta.
+- Retirada de la capa de impermeabilización existente en la zona afectada alrededor del extractor.
+- Impermeabilización bicapa autoprotegida: Ejecución de una nueva impermeabilización en la cubierta plana no transitable, utilizando un sistema de láminas asfálticas autoprotegidas para asegurar la estanqueidad alrededor del extractor.
+- Montaje de los componentes o maquinaria acopiados sobre las bancadas o bases existentes/renovadas, realizado por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica, necesarios para la correcta ejecución de los trabajos.|
+~C|c2_2|ud|Elemento singular 02 (maquina)|518.54|270624|0|
+~D|c2_2|2.1.1\1\3\2.1.2\1\3\Bancada\1\2\CM1M02GMH050\1\2\|
+~X|c2_2|ce\902.74\eCO2\77.84\|
+~T|c2_2|Esta partida incluye los trabajos necesarios para la correcta solución del encuentro y remate de la impermeabilización de la cubierta en el perímetro de elementos singulares, como máquinas de climatización, asegurando la estanqueidad y durabilidad del sistema.
+Trabajos Incluidos:
+- Desmontaje y acopio de la maquinaria de climatización existente por personal cualificado.
+- Ejecución de bancadas de ladrillo perforado de 24x11,5x7 cm y 15 cm de altura, recibidas con mortero de cemento CEM II/B-P 32,5 N y arena de río M-5, enfoscadas con mortero M-10. Se incluye replanteo, nivelación y acabados.
+- Montaje de la maquinaria sobre las nuevas bancadas por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica de 60 toneladas.|
+~C|c2_3|ud|Elemento singular 03 (maquina)|654.75|270624|0|
+~D|c2_3|2.1.1\1\4\2.1.2\1\4\Bancada\1\3\CM1M02GMH050\1\2\|
+~X|c2_3|ce\1354.11\eCO2\116.76\|
+~T|c2_3|Esta partida incluye los trabajos necesarios para la correcta solución del encuentro y remate de la impermeabilización de la cubierta en el perímetro de elementos singulares, como máquinas de climatización, asegurando la estanqueidad y durabilidad del sistema.
+Trabajos Incluidos:
+- Desmontaje y acopio de la maquinaria de climatización existente por personal cualificado.
+- Ejecución de bancadas de ladrillo perforado de 24x11,5x7 cm y 15 cm de altura, recibidas con mortero de cemento CEM II/B-P 32,5 N y arena de río M-5, enfoscadas con mortero M-10. Se incluye replanteo, nivelación y acabados.
+- Montaje de la maquinaria sobre las nuevas bancadas por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica de 60 toneladas.|
+~C|c2_4|ud|Elemento singular 04 (chimenea)|199.37|270624|0|
+~D|c2_4|2.1.1\1\1\2.1.2\1\1\DQN010\1\2\QAW060REP\1\2\CM1M02GMH050\1\0.65\|
+~X|c2_4|ce\1144.96\eCO2\32.3\|
+~T|c2_4|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con elementos singulares, como una chimenea, garantizando la durabilidad del sistema.
+rabajos Incluidos:
+- Desmontaje y acopio de cualquier elemento de maquinaria o componente asociado a la chimenea existente, realizado por personal cualificado, para su posterior retirada de la cubierta.
+- Retirada de la capa de impermeabilización existente en la zona afectada alrededor de la chimenea.
+- Impermeabilización bicapa autoprotegida: Ejecución de una nueva impermeabilización en la cubierta plana no transitable, utilizando un sistema de láminas asfálticas autoprotegidas para asegurar la estanqueidad alrededor de la chimenea.
+- Montaje de los componentes o maquinaria acopiados sobre las bancadas o bases existentes/renovadas, realizado por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica, necesarios para la correcta ejecución de los trabajos.|
+~C|c2_5|ud|Elemento singular 05 (bancada)|202.5||0|
+~D|c2_5|DQN010\1\5\QAW060REP\1\5\|
+~X|c2_5|ce\2862.4\eCO2\80.75\|
+~T|c2_5|Esta partida incluye los trabajos para asegurar la estanqueidad de la impermeabilización en una bancada existente en cubierta, mediante la sustitución de la capa actual por una nueva.
+Trabajos Incluidos:
+- Levantamiento de la impermeabilización existente: Retirada cuidadosa de la capa de impermeabilización actual alrededor y sobre la bancada, incluyendo cualquier material de agarre o remate defectuoso.
+- Preparación de la superficie: Limpieza y preparación del soporte de la bancada y el área circundante para asegurar la correcta adherencia de la nueva impermeabilización.
+- Aplicación de nueva impermeabilización: Instalación de un nuevo sistema de impermeabilización, que garantice la completa estanqueidad y durabilidad en la bancada y su encuentro con el resto de la cubierta. Se especificarán los materiales (ej., láminas asfálticas, membranas líquidas, etc.) y el número de capas según las necesidades del proyecto.
+- Remates y acabados: Ejecución de todos los remates perimetrales y detalles necesarios para asegurar la continuidad de la impermeabilización en la bancada, incluyendo sellados y protecciones adicionales si fuera necesario.|
+~C|c2_6|ud|Elemento singular 06 (bancada con chimeneas)|266.18|270624|0|
+~D|c2_6|2.1.1\1\1\2.1.2\1\1\DQN010\1\4\QAW060REP\1\4\CM1M02GMH050\1\0.5\|
+~X|c2_6|ce\2289.92\eCO2\64.6\|
+~T|c2_6|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con elementos singulares, como una bancada con chimenea, garantizando la durabilidad del sistema.
+rabajos Incluidos:
+- Desmontaje y acopio de cualquier elemento de maquinaria o componente asociado a la chimenea existente, realizado por personal cualificado, para su posterior retirada de la cubierta.
+- Retirada de la capa de impermeabilización existente en la zona afectada alrededor de la chimenea.
+- Impermeabilización bicapa autoprotegida: Ejecución de una nueva impermeabilización en la cubierta plana no transitable, utilizando un sistema de láminas asfálticas autoprotegidas para asegurar la estanqueidad alrededor de la chimenea.
+- Montaje de los componentes o maquinaria acopiados sobre las bancadas o bases existentes/renovadas, realizado por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica, necesarios para la correcta ejecución de los trabajos.|
+~C|c2_7|ud|Elemento singular 07 (bancada con tubo salida)|162||0|
+~D|c2_7|DQN010\1\4\QAW060REP\1\4\|
+~X|c2_7|ce\2289.92\eCO2\64.6\|
+~T|c2_7|Esta partida incluye los trabajos para asegurar la estanqueidad de la impermeabilización en una bancada existente en cubierta, mediante la sustitución de la capa actual por una nueva.
+Trabajos Incluidos:
+- Levantamiento de la impermeabilización existente: Retirada cuidadosa de la capa de impermeabilización actual alrededor y sobre la bancada, incluyendo cualquier material de agarre o remate defectuoso.
+- Preparación de la superficie: Limpieza y preparación del soporte de la bancada y el área circundante para asegurar la correcta adherencia de la nueva impermeabilización.
+- Aplicación de nueva impermeabilización: Instalación de un nuevo sistema de impermeabilización, que garantice la completa estanqueidad y durabilidad en la bancada y su encuentro con el resto de la cubierta. Se especificarán los materiales (ej., láminas asfálticas, membranas líquidas, etc.) y el número de capas según las necesidades del proyecto.
+- Remates y acabados: Ejecución de todos los remates perimetrales y detalles necesarios para asegurar la continuidad de la impermeabilización en la bancada, incluyendo sellados y protecciones adicionales si fuera necesario.|
+~C|c2_8|ud|Elemento singular 08 (bancada con extractor)|266.18|270624|0|
+~D|c2_8|2.1.1\1\1\2.1.2\1\1\DQN010\1\4\QAW060REP\1\4\CM1M02GMH050\1\0.5\|
+~X|c2_8|ce\2289.92\eCO2\64.6\|
+~T|c2_8|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con elementos singulares, como una bancada con extractor, garantizando la durabilidad del sistema.
+rabajos Incluidos:
+- Desmontaje y acopio de cualquier elemento de maquinaria o componente asociado al extractor existente, realizado por personal cualificado, para su posterior retirada de la cubierta.
+- Retirada de la capa de impermeabilización existente en la zona afectada alrededor del extractor.
+- Impermeabilización bicapa autoprotegida: Ejecución de una nueva impermeabilización en la cubierta plana no transitable, utilizando un sistema de láminas asfálticas autoprotegidas para asegurar la estanqueidad alrededor del extractor.
+- Montaje de los componentes o maquinaria acopiados sobre las bancadas o bases existentes/renovadas, realizado por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica, necesarios para la correcta ejecución de los trabajos.|
+~C|c2_9|ud|Elemento singular 09 (bancada con 2 extractores)|398.74|270624|0|
+~D|c2_9|2.1.1\1\2\2.1.2\1\2\DQN010\1\4\QAW060REP\1\4\CM1M02GMH050\1\1.3\|
+~X|c2_9|ce\2289.92\eCO2\64.6\|
+~T|c2_9|Esta partida incluye los trabajos necesarios para asegurar la estanqueidad de la impermeabilización de la cubierta en el encuentro con elementos singulares, como una bancada con extractor, garantizando la durabilidad del sistema.
+rabajos Incluidos:
+- Desmontaje y acopio de cualquier elemento de maquinaria o componente asociado al extractor existente, realizado por personal cualificado, para su posterior retirada de la cubierta.
+- Retirada de la capa de impermeabilización existente en la zona afectada alrededor del extractor.
+- Impermeabilización bicapa autoprotegida: Ejecución de una nueva impermeabilización en la cubierta plana no transitable, utilizando un sistema de láminas asfálticas autoprotegidas para asegurar la estanqueidad alrededor del extractor.
+- Montaje de los componentes o maquinaria acopiados sobre las bancadas o bases existentes/renovadas, realizado por personal cualificado.
+- Medios auxiliares como camión grúa articulada telescópica, necesarios para la correcta ejecución de los trabajos.|
+~C|mo005|h|Oficial 1ª instalador de climatización|23.74|010825|1|
+~C|mo020|h|Oficial 1ª construcción.|23.1||1|
+~T|mo020|Oficial 1ª construcción.|
+~C|mo029|h|Oficial 1ª aplicador de láminas impermeabilizantes.|23.1||1|
+~T|mo029|Oficial 1ª aplicador de láminas impermeabilizantes.|
+~C|mo067|h|Ayudante aplicador de láminas impermeabilizantes.|21.94||1|
+~T|mo067|Ayudante aplicador de láminas impermeabilizantes.|
+~C|mo104|h|Ayudante instalador de climatización|21.9|010825|1|
+~C|mo113|h|Peón ordinario construcción.|21.69||1|
+~T|mo113|Peón ordinario construcción.|
+~C|mq06hor010|h|Hormigonera eléctrica con una capacidad de amasado de 160 l.|3.45||2|
+~T|mq06hor010|Hormigonera eléctrica con una capacidad de amasado de 160 l.|
+~C|mt09mcp200g|kg|Mortero ligero, CT - C12 - F3 según UNE-EN 13813, compuesto por cementos, aditivos, áridos y granulados de corcho seleccionados,|0.41||3|
+~X|mt09mcp200g|ce\2.394\eCO2\0.194\ler\17 01 01\m\1\v\0.000667\|
+~T|mt09mcp200g|Mortero ligero, CT - C12 - F3 según UNE-EN 13813, compuesto por cementos, aditivos, áridos y granulados de corcho seleccionados, densidad 1500 kg/m³, para espesores hasta 5 cm, usado en nivelación de pavimentos.|
+~C|mt09mor010e|m³|Mortero de cemento CEM II/B-P 32,5 N tipo M-10, confeccionado en obra con 380 kg/m³ de cemento y una proporción en volumen 1/4.|133.3||3|
+~X|mt09mor010e|ce\3724\eCO2\323\ler\17 01 01\m\1900\v\1.266667\|
+~T|mt09mor010e|Mortero de cemento CEM II/B-P 32,5 N tipo M-10, confeccionado en obra con 380 kg/m³ de cemento y una proporción en volumen 1/4.|
+~C|mt09mor010f|m³|Mortero de cemento CEM II/B-P 32,5 N tipo M-15, confeccionado en obra con 450 kg/m³ de cemento y una proporción en volumen 1/3.|149.3||3|
+~X|mt09mor010f|ce\3724\eCO2\323\ler\17 01 01\m\1900\v\1.266667\|
+~T|mt09mor010f|Mortero de cemento CEM II/B-P 32,5 N tipo M-15, confeccionado en obra con 450 kg/m³ de cemento y una proporción en volumen 1/3.|
+~C|mt14lba010B|m²|Lámina de betún modificado con elastómero SBS, LBM(SBS)-30-FP, POLITABER COMBI 30 "CHOVA", masa nominal 3 kg/m², con armadura de|4.44||3|
+~X|mt14lba010B|ce\176.114\eCO2\4.981\ler\17 03 02\m\3\v\0.003\|
+~T|mt14lba010B|Lámina de betún modificado con elastómero SBS, LBM(SBS)-30-FP, POLITABER COMBI 30 "CHOVA", masa nominal 3 kg/m², con armadura de fieltro de poliéster reforzado y estabilizado de 150 g/m², de superficie no protegida. Según UNE-EN 13707.|
+~C|mt14lga010zd|m²|Lámina de betún modificado con elastómero SBS, LBM(SBS)-50/G-FP, POLITABER NATURE COMBI 50/G "CHOVA", masa nominal 5 kg/m², con|10.71||3|
+~X|mt14lga010zd|ce\291.607\eCO2\8.206\ler\17 03 02\m\5\v\0.005\|
+~T|mt14lga010zd|Lámina de betún modificado con elastómero SBS, LBM(SBS)-50/G-FP, POLITABER NATURE COMBI 50/G "CHOVA", masa nominal 5 kg/m², con armadura de fieltro de poliéster reforzado y estabilizado de 150 g/m², con autoprotección mineral fotocatalítica, con efecto descontaminante, bactericida y fungicida de color blanco. Según UNE-EN 13707.|
+~C|mt15lfs010a|m²|Baldosa aislante, formada por 35 mm de mortero y 40 mm de poliestireno extruido, conductividad térmica 0,033 W/(mK).|21|010825|3|
+~T|mt15lfs010a|Baldosa aislante, formada por 35 mm de mortero y 40 mm de poliestireno extruido, conductividad térmica 0,033 W/(mK).|
+~C|mt16pea020a|m²|Panel rígido de poliestireno expandido, según UNE-EN 13163, mecanizado lateral recto, de 10 mm de espesor, resistencia térmica 0|0.92||3|
+~X|mt16pea020a|ce\29.913\eCO2\1.057\ler\17 06 04\m\0.3\v\0.0005\|
+~T|mt16pea020a|Panel rígido de poliestireno expandido, según UNE-EN 13163, mecanizado lateral recto, de 10 mm de espesor, resistencia térmica 0,25 m²K/W, conductividad térmica 0,036 W/(mK), para junta de dilatación.|
+~C|re150101|kg|Envases de papel y cartón.|0||0|
+~X|re150101|ler\15 01 01\m\1\v\0.001333\|
+~T|re150101|Envases de papel y cartón.|
+~C|re150104|kg|Envases metálicos.|0||0|
+~X|re150104|ler\15 01 04\m\1\v\0.001667\|
+~T|re150104|Envases metálicos.|
+~C|re170201|kg|Madera.|0||0|
+~X|re170201|ler\17 02 01\m\1\v\0.000909\|
+~T|re170201|Madera.|
+~C|re170203|kg|Plástico.|0||0|
+~X|re170203|ler\17 02 03\m\1\v\0.001667\|
+~T|re170203|Plástico.|
+~C|re170604|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||0|
+~X|re170604|ler\17 06 04\m\1\v\0.001667\|
+~T|re170604|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|
+~M|CAP01\DQP030|1\1\|119.27|\Pasillos técnicos:\\\\\\Cubierta C7\1\18.57\\\\Cubierta C6\1\24.14\\\\Cubierta C5\1\7.72\\\\Cubierta C4\1\68.84\\\1\\\\\\|
+~M|CAP01\DQN010|1\2\|380.775|\cubierta C7\1\159.225\\\\cubierta C6\1\148.5\\\\petos cubierta C7\1\62.5\\0.5\\petos cubierta C6\1\6\\0.3\\estimación bancadas\1\40\\\1\\\\\\|
+~M|CAP01\DQN010_|1\3\|451.675|\cubierta C5\1\160.875\\\\cubierta C4\1\228.75\\\\petos cubierta C5\1\62.5\\0.5\\petos cubierta C4\1\61.6\\0.5\1\\\\\\|
+~M|CAP02\RSB010_m15|2\1\|340.78|\cubierta C6\1\148.5\\\\petos cubierta C6\1\6\\0.3\\cubierta C7\1\159.23\\\\petos cubierta C7\1\62.5\\0.5\1\\\\\\|
+~M|CAP03\QAW060REP|3\1\|792.45|\cubierta C7\1\159.225\\\\cubierta C6\1\148.5\\\\cubierta C5\1\160.875\\\\cubierta C4\1\228.75\\\\petos cubierta C7\1\62.5\\0.5\\petos cubierta C6\1\6\\0.3\\petos cubierta C5\1\62.5\\0.5\\petos cubierta C4\1\61.6\\0.5\1\\\\\\|
+~M|CAP04\c2_1|4\1\|1|\\1\\\\1\\\\\\|
+~M|c2_1\Bancada|4\1\3\|8.25|\elemento singular 01\1\2.5\2.5\\\elemento singular 02\1\2\1\\1\\\\\\|
+~M|CAP04\c2_2|4\2\|1|\\1\\\\1\\\\\\|
+~M|c2_2\Bancada|4\2\3\|2|\elemento singular 02\1\2\1\\1\\\\\\|
+~M|CAP04\c2_3|4\3\|1|\\1\\\\1\\\\\\|
+~M|c2_3\Bancada|4\3\3\|3|\elemento singular 03\1\2\1.5\\1\\\\\\|
+~M|CAP04\c2_4|4\4\|1|\\1\\\\1\\\\\\|
+~M|c2_4\DQN010|4\4\3\|2|\elemento singular 4\1\2\\1\1\\\\\\|
+~M|c2_4\QAW060REP|4\4\4\|2|\elemento singular 4\1\2\\1\1\\\\\\|
+~M|CAP04\c2_5|4\5\|1|\\1\\\\1\\\\\\|
+~M|c2_5\DQN010|4\5\1\|5|\elemento singular 05\1\10\\0.5\1\\\\\\|
+~M|c2_5\QAW060REP|4\5\2\|5|\elemento singular 05\1\10\\0.5\1\\\\\\|
+~M|CAP04\c2_6|4\6\|1|\\1\\\\1\\\\\\|
+~M|c2_6\DQN010|4\6\3\|4|\elemento singular 6\1\4\\1\1\\\\\\|
+~M|c2_6\QAW060REP|4\6\4\|4|\elemento singular 6\1\4\\1\1\\\\\\|
+~M|CAP04\c2_7|4\7\|1|\\1\\\\1\\\\\\|
+~M|c2_7\DQN010|4\7\1\|4|\elemento singular 05\1\4\\1\1\\\\\\|
+~M|c2_7\QAW060REP|4\7\2\|4|\elemento singular 05\1\4\\1\1\\\\\\|
+~M|CAP04\c2_8|4\8\|1|\\1\\\\1\\\\\\|
+~M|c2_8\DQN010|4\8\3\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|c2_8\QAW060REP|4\8\4\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|CAP04\c2_9|4\9\|1|\\1\\\\1\\\\\\|
+~M|c2_9\DQN010|4\9\3\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|c2_9\QAW060REP|4\9\4\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|CAP04\c2_10|4\10\|1|\\1\\\\1\\\\\\|
+~M|c2_10\Bancada|4\10\3\|18|\elemento singular 10\1\6\3\\1\\\\\\|
+~M|CAP04\c2_11|4\11\|1|\\1\\\\1\\\\\\|
+~M|c2_11\DQN010|4\11\1\|7|\elemento singular 05\1\14\\0.5\1\\\\\\|
+~M|c2_11\QAW060REP|4\11\2\|7|\elemento singular 05\1\14\\0.5\1\\\\\\|
+~M|CAP04\c2_12|4\12\|1|\\1\\\\1\\\\\\|
+~M|c2_12\Bancada|4\12\1\|1.5|\elemento singular 03\1\1.5\1\\1\\\\\\|
+~M|c2_12\DQN010|4\12\2\|6|\elemento singular 12\1\6\\1\1\\\\\\|
+~M|c2_12\QAW060REP|4\12\3\|6|\elemento singular 12\1\6\\1\1\\\\\\|
+~M|CAP04\c2_13|4\13\|1|\\1\\\\1\\\\\\|
+~M|c2_13\DQN010|4\13\3\|2|\elemento singular 4\1\2\\1\1\\\\\\|
+~M|c2_13\QAW060REP|4\13\4\|2|\elemento singular 4\1\2\\1\1\\\\\\|
+~M|CAP04\c2_14|4\14\|1|\\1\\\\1\\\\\\|
+~M|c2_14\DQN010|4\14\3\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|c2_14\QAW060REP|4\14\4\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|CAP04\c2_15|4\15\|1|\\1\\\\1\\\\\\|
+~M|c2_15\DQN010|4\15\3\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|c2_15\QAW060REP|4\15\4\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|CAP04\c2_16|4\16\|1|\\1\\\\1\\\\\\|
+~M|c2_16\DQN010|4\16\3\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|c2_16\QAW060REP|4\16\4\|4|\elemento singular 4\1\4\\1\1\\\\\\|
+~M|CAP05\QDB100|5\1\|544.2|\cubierta C7\1\159.23\\\\cubierta C6\1\148.5\\\\Pasillo técnico cubierta C5\1\7.72\\\\cubierta C4\1\228.75\\\1\\\\\\|
+~M|CAP06\1.10|6\1\|1|\\1\\\\1\\\\\\|
+~M|CAP07\1.11|7\1\|1|\\1\\\\1\\\\\\|
+~M|CAP08\1.12|8\1\|1|\\1\\\\1\\\\\\|

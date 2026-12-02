@@ -1,11 +1,11 @@
 // Página de licitaciones públicas: lee licitaciones/indice.json (lo genera
 // scripts/generar-licitaciones.py) y pinta la lista con buscador, orden y
-// filtro de Valladolid / Castilla y León.
+// desplegable de provincia (agrupado por comunidad, Castilla y León primero).
 (function () {
   'use strict';
 
   const INDICE = '../licitaciones/indice.json';
-  // Palabras para marcar las obras de la zona (en título u organismo)
+  // Las que no traen provincia en el índice se marcan como de la zona por estas palabras
   const ZONA = /\b(valladolid|castilla y le[oó]n|junta de castilla|tudela de duero|palencia|segovia|burgos|zamora|salamanca|soria|le[oó]n)\b/i;
 
   const lista = document.getElementById('lista');
@@ -13,7 +13,8 @@
   const resumen = document.getElementById('resumen');
   const buscar = document.getElementById('buscar');
   const orden = document.getElementById('orden');
-  const soloCerca = document.getElementById('solo-cerca');
+  const provincia = document.getElementById('provincia');
+  const NUESTRA = 'Castilla y León';
 
   let licitaciones = [];
 
@@ -51,7 +52,7 @@
       .replace(/"/g, '&quot;');
   }
 
-  // Los BC3 muy grandes (más de 45 MB) no se suben a la web: en el índice
+  // Los BC3 muy grandes (más de 10 MB) no se suben a la web: en el índice
   // llevan "bc3": false y, si lo hay, "enlace_documento" con el original oficial.
   function enlaceBC3(l, base) {
     if (l.bc3 !== false) return `<a href="${base}original.bc3" download>Descargar BC3</a>`;
@@ -66,16 +67,54 @@
     return isNaN(d) ? iso : fmtFecha.format(d);
   }
 
+  // Valor del desplegable: '' (todas), 'c:<comunidad>', 'p:<provincia>' o '-' (sin provincia)
+  function enProvincia(l, valor) {
+    if (!valor) return true;
+    if (valor === '-') return !l.provincia;
+    if (valor.startsWith('c:')) return l.comunidad === valor.slice(2);
+    return l.provincia === valor.slice(2);
+  }
+
+  // Rellena el desplegable con las provincias que tienen licitaciones, agrupadas
+  // por comunidad (Castilla y León la primera) y con cuántas hay en cada una
+  function rellenarProvincias() {
+    const comunidades = new Map();
+    let sinProvincia = 0;
+    licitaciones.forEach(l => {
+      if (!l.provincia) { sinProvincia++; return; }
+      if (!comunidades.has(l.comunidad)) comunidades.set(l.comunidad, new Map());
+      const provs = comunidades.get(l.comunidad);
+      provs.set(l.provincia, (provs.get(l.provincia) || 0) + 1);
+    });
+    const nombres = [...comunidades.keys()].sort((a, b) =>
+      (b === NUESTRA) - (a === NUESTRA) || a.localeCompare(b, 'es'));
+    let html = `<option value="">Todas las provincias (${licitaciones.length})</option>`;
+    nombres.forEach(c => {
+      const provs = comunidades.get(c);
+      const total = [...provs.values()].reduce((s, n) => s + n, 0);
+      html += `<optgroup label="${escapar(c)}">`;
+      // La comunidad entera solo si tiene más de una provincia
+      if (provs.size > 1) html += `<option value="c:${escapar(c)}">Toda ${escapar(c)} (${total})</option>`;
+      [...provs.keys()].sort((a, b) => a.localeCompare(b, 'es')).forEach(p => {
+        html += `<option value="p:${escapar(p)}">${escapar(p)} (${provs.get(p)})</option>`;
+      });
+      html += '</optgroup>';
+    });
+    if (sinProvincia) html += `<option value="-">Sin provincia (${sinProvincia})</option>`;
+    provincia.innerHTML = html;
+  }
+
   function pintar() {
     const q = normalizar(buscar.value.trim());
     let filas = licitaciones.filter(l =>
-      (!q || l._texto.includes(q)) && (!soloCerca.checked || l._cerca));
+      (!q || l._texto.includes(q)) && enProvincia(l, provincia.value));
 
     const criterio = orden.value;
     filas = filas.slice().sort((a, b) => {
       if (criterio === 'importe-asc') return a.total - b.total;
       if (criterio === 'partidas-desc') return b.partidas - a.partidas;
       if (criterio === 'titulo') return a.titulo.localeCompare(b.titulo, 'es');
+      if (criterio === 'fecha-desc') return (b.fecha || '').localeCompare(a.fecha || '');
       return b.total - a.total;
     });
     // Las de la zona, siempre primero
@@ -91,6 +130,7 @@
           <h2 class="lic-titulo">${escapar(l.titulo)}</h2>
           <p class="lic-organismo">${escapar(l.organismo)}</p>
           <p class="lic-datos">
+            ${l.provincia ? `<span>${escapar(l.provincia)}</span>` : ''}
             <span>Expediente ${escapar(l.expediente)}</span>
             <span>Publicada el ${escapar(fecha(l.fecha))}</span>
             <span>${fmtEuros.format(l.partidas)} partidas</span>
@@ -136,9 +176,10 @@
         total: Number(l.total) || 0,
         partidas: Number(l.partidas) || 0,
         _carpeta: carpeta(l.url),
-        _cerca: ZONA.test(l.titulo + ' ' + l.organismo),
-        _texto: normalizar([l.titulo, l.organismo, l.expediente].join(' '))
+        _cerca: l.comunidad ? l.comunidad === NUESTRA : ZONA.test(l.titulo + ' ' + l.organismo),
+        _texto: normalizar([l.titulo, l.organismo, l.expediente, l.provincia].join(' '))
       }));
+      rellenarProvincias();
       pintar();
     })
     .catch(() => {
@@ -148,5 +189,5 @@
 
   buscar.addEventListener('input', pintar);
   orden.addEventListener('change', pintar);
-  soloCerca.addEventListener('change', pintar);
+  provincia.addEventListener('change', pintar);
 })();

@@ -1,0 +1,3142 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|3\13\6\\7|3\2\\3\3\\2\2\2\-9\3\3\3\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|TOMAS_IRIARTE##||MANTENIMIENTO Y REFORMAS LOCAL DE ASOCIACIÓN DE VECINOS TOMÁS DE IRIARTE|75087.86|020925|0|
+~D|TOMAS_IRIARTE##
+|D01#\\1
+\D07#\\1
+\D07F#\\1
+\D11#\\1
+\D13#\\1
+\D15#\\1
+\D22#\\1
+\D23#\\1
+\D25#\\1
+\D28#\\1
+\VAR#\\1
+\PCI#\\1
+\D18#\\1
+\D14#\\1
+\D37#\\1
+\1D33b#\\1
+\1D32#\\1
+\|
+~C|D01#||DEMOLICIONES Y EXCAVACIONES|2281.62|260320|0|
+~D|D01#
+|D01F0020m\\21.852
+\D01E0010\\7.94
+\F01E0030b\\68.52
+\D01D0100\\15.774
+\DF01F0010\\4
+\DF01F0010b\\2
+\D01F0020\\5.03
+\DF01F0071\\5.535
+\F01D0077\\27.88
+\DF01G0191\\1
+\DF01G0192\\1
+\D01G0030\\1
+\D01G0040\\1
+\DIC030\\1
+\DF01D021\\6.4
+\D02C0030m\\2.235
+\D02D090m\\1.49
+\DESmob\\108
+\|
+~C|D01F0020m|m²|Demolición tabique bloque horm. hasta 12cm|10.1||0|
+~T|D01F0020m|Demolición tabique de bloque hueco de hormigón, de espesor hasta 12 cm, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01F0020m
+|M01A0030\\0.5
+\QBC0010\\0.3
+\%CD y MAux\\0.01
+\|
+~C|M01A0030|h|Peón|16.5||1|
+~T|M01A0030|Peón|
+~C|QBC0010|h|Martillo eléctrico manual picador.|5.84||2|
+~T|QBC0010|Martillo eléctrico manual picador.|
+~C|%CD y MAux|%|Medios Aux y Costes Directos|0|051217|%|
+~T|%CD y MAux|Medios Aux y Costes Indirectos|
+~C|D01E0010|m²|Demolición solado de baldosas cerám. terrazos ..|10||0|
+~T|D01E0010|Demolición de solado de baldosa hidráulica, terrazo o cerámica y rodapié, por medios manuales, incluso retirada de atezado, limpieza y acopio de escombros a pie de obra.|
+~D|D01E0010
+|M01A0030\\0.6
+\%CD y MAux\\0.01
+\|
+~C|F01E0030b|m|Demolicion zócalo.|5.89||0|
+~T|F01E0030b|Demolicion zócalo de mármol, terrazo o cerámica con martillo eléctrico manual, incluso limpieza y acopio de escombros a pie de obra.|
+~D|F01E0030b
+|M01A0030\\0.3
+\QBC0010\\0.15
+\%CD y MAux\\0.01
+\|
+~C|D01D0100|m²|Demolición alicatado de azulejos.|6.66||0|
+~T|D01D0100|Demolición de alicatado de paramentos, con martillo eléctrico manual, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01D0100
+|M01A0030\\0.35
+\QBC0010\\0.15
+\|
+~C|DF01F0010|ud|Arranque carpintería de cualquier tipo < 5,0 m²|11.9||0|
+~T|DF01F0010|Arranque carpintería de cualquier tipo en tabiques, con o sin recuperación, incluso cerco, hojas y tapajuntas, con superficie de hueco < 5,0 m², por medios manuales, incluso limpieza, apilado y acopio de material a pie de carga, p.p. de medios auxiliares y de seguridad.|
+~D|DF01F0010
+|M01A0030\\0.5
+\M01A0020\\0.2
+\%CD y MAux\\0.02
+\|
+~C|M01A0020|h|Oficial segunda|17.11||1|
+~T|M01A0020|Oficial segunda|
+~C|DF01F0010b|ud|Arranque carpintería de cualquier tipo > 5,0 m²|23.81|090625|0|
+~T|DF01F0010b|Arranque carpintería de cualquier tipo en tabiques, con o sin recuperación, incluso cerco, hojas y tapajuntas, con superficie de hueco > 5,0 m², por medios manuales, incluso limpieza, apilado y acopio de material a pie de carga, p.p. de medios auxiliares y de seguridad.|
+~D|DF01F0010b
+|M01A0030\\1
+\M01A0020\\0.4
+\%CD y MAux\\0.02
+\|
+~C|D01F0020|m²|Arranque reja en muros.|11.67||0|
+~T|D01F0020|Arranque de reja en muros, por medios manuales, con o sin recuperación, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01F0020
+|M01A0030\\0.5
+\M01A0020\\0.2
+\|
+~C|DF01F0071|m²|Desmontaje de mamparas|18.76|260717|0|
+~T|DF01F0071|Desmontaje de mamparas, con todos sus elementos (paneles y vidrios), sin recuperación, incluso estructura soporte, anclajes y elementos de sujeción, por medios manuales, incluso limpieza, apilado y acopio de material a pie de carga, p.p. de medios auxiliares y de seguridad.|
+~D|DF01F0071
+|M01A0030\\0.7
+\M01A0020\\0.4
+\%CD y MAux\\0.02
+\|
+~C|F01D0077|m²|Picado enfoscado mortero cemento/yeso en vertical.|9.9||0|
+~T|F01D0077|Picado de enfoscado de mortero de cemento/yeso en paramentos verticales, con martillo eléctrico manual, dejando el soporte al descubierto, incluso limpieza y acopio de escombros a pie de obra.|
+~D|F01D0077
+|M01A0030\\0.5
+\QBC0010\\0.25
+\%CD y MAux\\0.02
+\|
+~C|DF01G0191|ud|Levantado de instalacion eléctrica y de alumbrado|244.48|290623|0|
+~T|DF01G0191|Levantado de instalacion eléctrica y de alumbrado, incluyendo canalizaciones, cableados, cajas de registro y luminarias, por medios manuales, incluso desconexionado y desmontaje de lineas y mecanismos, limpieza y acopio de escombros a pie de obra.|
+~D|DF01G0191
+|M01A0010\\3
+\M01A0030\\3
+\M01B0070\\4
+\M01B0080\\4
+\%CD y MAux\\0.02
+\|
+~C|M01A0010|h|Oficial primera|17.53||1|
+~T|M01A0010|Oficial primera|
+~C|M01B0070|h|Oficial electricista|17.66||1|
+~T|M01B0070|Oficial electricista|
+~C|M01B0080|h|Ayudante electricista|16.74||1|
+~T|M01B0080|Ayudante electricista|
+~C|DF01G0192|ud|Levantado de instalaciones hidraulicas de en baños|104.51|290623|0|
+~T|DF01G0192|Levantado de instalaciones hidraulicas en baño, incluyendo canalizaciones de fontaneria, desagues y ventilación, asi como piezas especiales (botes, sumideros, llaves de corte...), por medios manuales, incluso limpieza y acopio de escombros a pie de obra.|
+~D|DF01G0192
+|M01A0010\\2
+\M01A0030\\2
+\M01B0050\\1
+\M01B0060\\1
+\%CD y MAux\\0.02
+\|
+~C|M01B0050|h|Oficial fontanero|17.66||1|
+~T|M01B0050|Oficial fontanero|
+~C|M01B0060|h|Ayudante fontanero|16.74||1|
+~T|M01B0060|Ayudante fontanero|
+~C|D01G0030|ud|Levantado de inodoro.|12.08||0|
+~T|D01G0030|Levantado de inodoro, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01G0030
+|M01A0030\\0.4
+\M01A0020\\0.3
+\%CD y MAux\\0.03
+\|
+~C|D01G0040|ud|Levantado de lavabo y grifería.|12.08||0|
+~T|D01G0040|Levantado de lavabo y equipo de grifería, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01G0040
+|M01A0030\\0.4
+\M01A0020\\0.3
+\%CD y MAux\\0.03
+\|
+~C|DIC030|Ud|Desmontaje de unidad de aire acondicionado.|69.24||0|
+~T|DIC030|Desmontaje de unidad exterior de sistema de aire acondicionado, de 50 kg de peso máximo, con medios manuales, y carga manual sobre camión o contenedor.
+Criterio de valoración económica: El precio incluye el desmontaje de los accesorios y de los soportes de fijación y la obturación de las conducciones conectadas al elemento.
+Incluye: Desmontaje del elemento. Obturación de las conducciones conectadas al elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor.|
+~D|DIC030
+|M01A0030\\2
+\M01A0020\\2
+\%CD y MAux\\0.03
+\|
+~R|DIC030|1\170407_r1010\r\45\\|
+1\170904_r1010\r\5\\|
+|
+~C|DF01D021|m|Levantado de pasamanos.|3.4||0|
+~T|DF01D021|Levantado con medios manuales de pasamanos de escalera, fijado mediante recibido en obra de fábrica, con medios manuales, sin deteriorar los elementos constructivos a los que está sujeto, y carga manual sobre camión o contenedor.
+Criterio de valoración económica: El precio incluye el desmontaje de los accesorios y de los elementos de fijación.
+Incluye: Levantado del elemento. Retirada y acopio del material levantado. Limpieza de los restos de obra. Carga manual del material levantado y restos de obra sobre camión o contenedor.|
+~D|DF01D021
+|M01A0030\\0.2
+\%CD y MAux\\0.03
+\|
+~R|DF01D021|1\170407_r1007\r\0.334\\|
+|
+~C|D02C0030m|m³|Excav. manual en zanjas terreno compacto.|61.9|220725|0|
+~T|D02C0030m|Excavación manual en zanjas en terreno compacto, hasta una profundidad de 1,50 m, con extracción de tierras al borde. Carga y transporte a contenedor de escombros|
+~D|D02C0030m
+|M01A0030\\2
+\QBB0010\\2
+\%CD y MAux\\0.03
+\|
+~C|QBB0010|h|Compresor caudal 2,5 m³/min 2 martillos.|13.55||2|
+~T|QBB0010|Compresor caudal 2,5 m³/min 2 martillos.|
+~C|D02D090m|m³|Relleno para base de pavimento.|36.19||0|
+~T|D02D090m|Base de pavimento realizada mediante relleno con grava de 20 a 30 mm de diámetro.
+Incluido Transporte y descarga del material de relleno a pie de tajo. Extendido del material de relleno en tongadas de espesor uniforme. compactado manual|
+~D|D02D090m
+|E01CB0100\\1.1
+\M01A0030\\0.2
+\%\\0.02
+\|
+~C|E01CB0100|m³|Arido machaqueo 16-32 mm|29.25||3|
+~T|E01CB0100|Arido machaqueo 16-32 mm|
+~C|%|%|Costes directos complementarios y med auxiliares|0||%|
+~C|DESmob|m²|Desalojo de mobiliario|2|080518|0|
+~T|DESmob|Desalojo de mobiliario y enseres a punto de la obra indicada por personal del Ayuntamiento o DF, o a contenedor de residuos, dejando el ambito de intervención libre para ejecutar las obras|
+~D|DESmob
+|M01A0030\\0.12
+\%CD y MAux\\0.01
+\|
+~C|D07#||ALBAÑILERIA Y CERRAMIENTOS|841.11|270320|0|
+~D|D07#
+|D07I_19\\3.47
+\D07JA0040\\1
+\D07JA0060\\4
+\ROZAS\\45.5
+\F07N_03\\2
+\|
+~C|D07I_19|m|Correa horm armado para empotramiento de barandilla de vidrio, HA-25/P/16/I 4D12|62.52|240913|0|
+~T|D07I_19|Correa de hormigón armado, para empotramiento de barandilla de vidrio (correa doble), con hormigón HA-25/P/16/I, armado con 6 D 12, estribos D 6 c/ 20 cm, incluso p.p. conectores a elemento estructural, separadores, encofrado y desencofrado, vertido, vibrado y curado.|
+~D|D07I_19
+|M01A0010\\1
+\M01A0030\\1
+\A03A0060\\0.088
+\E13DA0030\\2
+\A04A0020\\1.6
+\E01IB0010\\0.033
+\E01MA0020\\0.02
+\%CD y MAux\\0.03
+\|
+~C|A03A0060|m³|Hormigón en masa HM-20/P/16/X0|133.43||0|
+~T|A03A0060|Hormigón en masa HM-20/P/16/X0, confeccionado con hormigonera.|
+~D|A03A0060
+|M01A0030\\2
+\E01BA0040\\0.35
+\E01CA0010\\0.65
+\E01CB0070\\1.3
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01BA0040|t|Cemento puzolánico, CEM VI/B (P) 32,5 R, granel|173.71|030712|3|
+~T|E01BA0040|Cemento puzolánico, CEM VI/B (P) 32,5 R, UNE-EN 197-1, tipo VI/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CA0010|t|Arena seca|20.41||3|
+~T|E01CA0010|Arena seca|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|17.5||3|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~C|E01E0010|m³|Agua|2.33||3|
+~T|E01E0010|Agua|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.28||2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|E13DA0030|ud|Separ. plást. arm. horiz. D=0-30 r 30 mm|0.16||3|
+~T|E13DA0030|Separador plástico armadura horizontal, D=0-30 tipo mesa, recub. 30 mm.|
+~C|A04A0020|kg|Acero corrugado B 500 S, elaborado y colocado.|1.88||0|
+~T|A04A0020|Acero corrugado B 500 S, elaborado y colocado, con parte proporcional de despuntes.|
+~D|A04A0020
+|M01A0010\\0.02
+\M01A0030\\0.02
+\E01AA0020\\1.05
+\E09A0010\\0.02
+\|
+~C|E01AA0020|kg|Acero corrugado B 500 S (precio medio)|1.1||3|
+~T|E01AA0020|Acero corrugado B 500 S, UNE 36068 (precio medio)|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|2||3|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350||3|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~C|E01MA0020|kg|Clavos 2"|2.5||3|
+~T|E01MA0020|Clavos 2"|
+~C|D07JA0040|ud|Recibido precerco exterior <2,0 m²|34.93|021013|0|
+~T|D07JA0040|Recibido de precercos exteriores menores de 2 m², con mortero de cemento 1:5, incluso anclajes, cajeado de la fábrica y aplomado.|
+~D|D07JA0040
+|M01A0010\\0.75
+\M01A0030\\0.75
+\A02A0030\\0.01
+\E01MA0010\\0.09
+\E18JA0305\\0.43
+\%CD y MAux\\0.06
+\|
+~C|A02A0030|m³|Mortero 1:5 de cemento|129.11||0|
+~T|A02A0030|Mortero 1:5 de cemento y arena, M-7,5, confeccionado con hormigonera, s/RC-08
+.|
+~D|A02A0030
+|M01A0030\\2.4
+\E01BA0040\\0.3
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|E01CA0020|m³|Arena seca|30.62||3|
+~T|E01CA0020|Arena seca|
+~C|E01MA0010|kg|Clavos 3"|2.82||3|
+~T|E01MA0010|Clavos 3"|
+~C|E18JA0305|l|Masilla poliuretano, PUMALASTIC-PU|13.67|240414|3|
+~T|E18JA0305|Masilla monocomponente en base poliuretano para sellar y pegar, de 600 ml, PUMALASTIC-PU, Grupopuma|
+~C|D07JA0060|ud|Recibido precerco exterior >4 m²|60.93|021013|0|
+~T|D07JA0060|Recibido de precercos exteriores mayores de 4 m², con mortero de cemento 1:5, incluso anclajes, cajeado de la fábrica y aplomado.|
+~D|D07JA0060
+|M01A0010\\1.35
+\M01A0030\\1.35
+\A02A0030\\0.02
+\E01MA0010\\0.12
+\E18JA0305\\0.63
+\%CD y MAux\\0.06
+\|
+~C|ROZAS|ml|Apertura de rozas y sellado|4.58|190725|0|
+~T|ROZAS|Apertura de rozas  con rozadora eléctrica, incluso limpieza y acopio de escombros a pié de carga, sellado con mortero 1:5 de cemento y arena y p.p. de pequeño material.|
+~D|ROZAS
+|A07B0010\\1
+\%CD y MAux\\0.03
+\|
+~C|A07B0010|m|Apertura y sellado de rozas en fábricas de bloques de hormigón|4.45||0|
+~T|A07B0010|Apertura de rozas en fábricas de bloques de hormigón, con rozadora eléctrica, incluso limpieza y acopio de escombros a pié de carga, sellado con mortero 1:5 de cemento y arena y p.p. de pequeño material.|
+~D|A07B0010
+|M01A0030\\0.17
+\QBH0010\\0.06
+\A02A0030\\0.01
+\|
+~C|QBH0010|h|Rozadora eléctrica 220 V|5.76||2|
+~T|QBH0010|Rozadora eléctrica 220 V|
+~C|F07N_03|ud|Extracción trépano de 50/75 mm mm para paso de instalaciones|56.24|140917|0|
+~T|F07N_03|Extracción trépano de 50-75 mm de diámetro en elementos de hormigón, para paso de instalaciones, con maquinaria específica, incluso detección de armaduras con aparato específico (Pachómetro), dispositivo de recogida de agua y replanteo|
+~D|F07N_03
+|M01A0030\\0.4
+\C12BC0074\\1
+\%CI y MA\\0.03
+\|
+~C|C12BC0074|ud|Extracción trépano de 50-75 mm de diámetro para paso de instalaciones.|48|140917|3|
+~T|C12BC0074|Extracción trépano de 50-75 mm de diámetro para paso de instalaciones.|
+~C|%CI y MA|%|Medios Aux y Costes Directos|0|051217|%|
+~T|%CI y MA|Medios Aux y Costes directos|
+~C|D07F#||TABIQUERÍA Y FALSOS TECHOS|6370.69|151105|0|
+~D|D07F#
+|D07C0050b\\1.08
+\RRY022\\52.337
+\FBY015b\\7.458
+\RRY010\\3.936
+\RRY015b\\1.257
+\RTC017\\5.71
+\RTC016\\9.34
+\D10D0110\\20.52
+\DF10BA01T\\0.73
+\LPM020\\1
+\FBY021\\2
+\|
+~C|D07C0050b|m²|Fábrica de tablero de rasillón 100x25x3 cm|59.89||0|
+~T|D07C0050b|Fábrica de de tablero de rasillón 100x25x3 cm cm tomado con mortero 1:6 de cemento y arena, incluso replanteo, aplomado, nivelado, humedecido del ladrillo y grapas metálicas de anclaje a la estructura.|
+~D|D07C0050b
+|M01A0010\\1.5
+\M01A0030\\1.5
+\E11LA0010\\4
+\A02A0040\\0.01
+\E10CB0010\\0.5
+\E31CD0030\\0.001
+\%CD y MAux\\0.03
+\|
+~C|E11LA0010|ud|Rasillón cerámico 100x25x3 cm|1.42||3|
+~T|E11LA0010|Rasillón cerámico 100x25x3 cm|
+~C|A02A0040|m³|Mortero 1:6 de cemento|120.43||0|
+~T|A02A0040|Mortero 1:6 de cemento y arena, M 5, confeccionado con hormigonera, s/RC-08.|
+~D|A02A0040
+|M01A0030\\2.4
+\E01BA0040\\0.25
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|E10CB0010|m|Fleje metálico perforado.|0.37||3|
+~T|E10CB0010|Fleje metálico perforado.|
+~C|E31CD0030|ud|Andamio para interiores verticales.|27.05||3|
+~T|E31CD0030|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|RRY022|m²|Trasdosado autoportante de placas de yeso laminado, de alta resistencia a la humedad. Sistema "KNAUF".|69.48||0|
+~T|RRY022|Trasdosado autoportante libre, sistema W626.es Drystar "KNAUF", de 100 mm de espesor total, con nivel de calidad del acabado Q2, formado por placa de yeso laminado tipo Drystar (GM-FH1IR) de 12,5 mm de espesor, formando sándwich con una placa tipo Drystar (GM-FH1IR) de 12,5 mm de espesor, atornilladas directamente a una estructura autoportante de acero galvanizado formada por canales horizontales, sólidamente fijados al suelo y al techo y montantes verticales de 75 mm y 0,7 mm de espesor con una modulación de 400 mm y con disposición normal "N", montados sobre canales junto al paramento vertical. Incluso banda desolidarizadora; fijaciones para el anclaje de canales y montantes metálicos; tornillería para la fijación de las placas; cinta de papel con refuerzo metálico "KNAUF" y pasta de juntas Drystar Filler "KNAUF", cinta de juntas Drystar Tape "KNAUF".
+Incluye: Replanteo y trazado en el forjado inferior y en el superior de los perfiles. Colocación de banda de estanqueidad y canales inferiores, sobre solado terminado o base de asiento. Colocación de banda de estanqueidad y canales superiores, bajo forjados. Colocación y fijación de los montantes sobre los elementos horizontales. Corte de las placas. Fijación de las placas. Replanteo de las cajas para alojamiento de mecanismos eléctricos y de paso de instalaciones, y posterior perforación de las placas. Tratamiento de juntas. Con p.p. de rejilla de aluminio extruido, pintado en color a elegir de la carta RAL, de 225x125 mm, con lamas horizontales fijas en forma de V.|
+~D|RRY022
+|mt12drk020b\\0.8
+\mt12drk030j\\2.75
+\mt12pck020c\\1.2
+\mt12drk010a\\2.1
+\mt12drk014e\\8
+\mt12drk014f\\19
+\mt12drk012a\\0.81
+\mt12drk013\\1.6
+\mt12pck010d\\0.15
+\mt42trx045aafa\\0.25
+\M01A0010\\0.35
+\M01A0030\\0.35
+\%CD y MAux\\0.03
+\|
+~R|RRY022|0\mt12drk020b\rp\0.0107795\\|
+0\mt12drk030j\rp\0.00875435\\|
+0\mt12drk010a\rp\0.01692\\|
+0\mt12drk012a\rp\0.022425\\|
+0\mt12drk013\rp\0.044\\|
+0\mt12pck010d\rp\0.044\\|
+|
+~C|mt12drk020b|m|Canal 75/40/0,7 mm "KNAUF" de acero Z4 (Z450) galvanizado especial, para sistema Drystar. Según UNE-EN 14195.|3.32||3|
+~T|mt12drk020b|Canal 75/40/0,7 mm "KNAUF" de acero Z4 (Z450) galvanizado especial, para sistema Drystar. Según UNE-EN 14195.|
+~R|mt12drk020b|3\170203_e1034\r\0.007\\|
+|
+~C|mt12drk030j|m|Montante 75/50/0,7 mm "KNAUF" de acero Z4 (Z450) galvanizado especial, para sistema Drystar. Según UNE-EN 14195.|3.83||3|
+~T|mt12drk030j|Montante 75/50/0,7 mm "KNAUF" de acero Z4 (Z450) galvanizado especial, para sistema Drystar. Según UNE-EN 14195.|
+~R|mt12drk030j|3\170203_e1035\r\0.007\\|
+|
+~C|mt12pck020c|m|Banda acústica de dilatación, autoadhesiva, de espuma de poliuretano de celdas cerradas "KNAUF", de 3,2 mm de espesor y 70 mm de anchura, resistencia térmica 0,10 m²K/W, conductividad térmica 0,032 W/(mK).|0.35||3|
+~T|mt12pck020c|Banda acústica de dilatación, autoadhesiva, de espuma de poliuretano de celdas cerradas "KNAUF", de 3,2 mm de espesor y 70 mm de anchura, resistencia térmica 0,10 m²K/W, conductividad térmica 0,032 W/(mK).|
+~R|mt12pck020c|3\170203_e1039\r\0.001\\|
+|
+~C|mt12drk010a|m²|Placa de yeso laminado reforzada con tejido de fibra UNE-EN 15283-1 GM-FH1IR / 1200 / 2600 / 12,5 / con los bordes longitudinales cuadrados, especial Drystar "KNAUF" con alma de yeso y caras revestidas con una lámina de fibra de vidrio; Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1.|15.12||3|
+~T|mt12drk010a|Placa de yeso laminado reforzada con tejido de fibra UNE-EN 15283-1 GM-FH1IR / 1200 / 2600 / 12,5 / con los bordes longitudinales cuadrados, especial Drystar "KNAUF" con alma de yeso y caras revestidas con una lámina de fibra de vidrio; Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1.|
+~R|mt12drk010a|3\170203_e1029\r\0.005\\|
+|
+~C|mt12drk014e|Ud|Tornillo autoperforante Drystar XTN "KNAUF" 3,9x23; con revestimiento anticorrosivo.|0.02||3|
+~T|mt12drk014e|Tornillo autoperforante Drystar XTN "KNAUF" 3,9x23; con revestimiento anticorrosivo.|
+~R|mt12drk014e|3\150101_e1032\r\0.001\\|
+|
+~C|mt12drk014f|Ud|Tornillo autoperforante Drystar XTN "KNAUF" 3,9x38; con revestimiento anticorrosivo.|0.03||3|
+~T|mt12drk014f|Tornillo autoperforante Drystar XTN "KNAUF" 3,9x38; con revestimiento anticorrosivo.|
+~R|mt12drk014f|3\150101_e1033\r\0.001\\|
+|
+~C|mt12drk012a|kg|Pasta de juntas Drystar Filler "KNAUF", con aditivo hidrófugo, Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1, rango de temperatura de trabajo de 10 a 35°C, para aplicación manual o mecánica con cinta de juntas, según UNE-EN 13963.|1.3||3|
+~T|mt12drk012a|Pasta de juntas Drystar Filler "KNAUF", con aditivo hidrófugo, Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1, rango de temperatura de trabajo de 10 a 35°C, para aplicación manual o mecánica con cinta de juntas, según UNE-EN 13963.|
+~R|mt12drk012a|3\170203_e1030\r\0.023\\|
+|
+~C|mt12drk013|m|Cinta de juntas Drystar Tape "KNAUF".|0.07||3|
+~T|mt12drk013|Cinta de juntas Drystar Tape "KNAUF".|
+~R|mt12drk013|3\170201_e1031\r\0.04\\|
+|
+~C|mt12pck010d|m|Cinta de papel con refuerzo metálico "KNAUF" de 52 mm de anchura, según UNE-EN 14353.|0.41||3|
+~T|mt12pck010d|Cinta de papel con refuerzo metálico "KNAUF" de 52 mm de anchura, según UNE-EN 14353.|
+~C|mt42trx045aafa|Ud|Rejilla de aluminio extruido, pintado en color a elegir de la carta RAL, de 225x125 mm, con lamas horizontales fijas en forma de V, con sujeción mediante tornillos vistos.|32.91||3|
+~R|mt42trx045aafa|3\150101_e1064\r\0.072\\|
+|
+~X|mt42trx045aafa|ce\22.42888\eCO2\1.7092\|
+~C|FBY015b|m²|Tabique de placas de yeso laminado. Sistema "KNAUF" (15+70+15).|41.6||0|
+~T|FBY015b|Tabique sencillo W111.es "KNAUF" (15+70+15)/400 (70) (2 impregnada (H1)), de 100 mm de espesor total, con nivel de calidad del acabado Q2, formado por una estructura simple de perfiles de chapa de acero galvanizado de 70 mm de anchura, a base de montantes (elementos verticales) separados 400 mm entre sí, con disposición normal "N" y canales (elementos horizontales), a la que se atornillan dos placas en total (una placa tipo impregnada (H1) en cada cara, de 15 mm de espesor cada placa). Incluso banda acústica de dilatación autoadhesiva "KNAUF"; tornillería para la fijación de las placas; cinta de papel con refuerzo metálico "KNAUF" y pasta de juntas Jointfiller 24H "KNAUF", cinta microperforada de papel "KNAUF".
+Criterio de valoración económica: El precio incluye la resolución de encuentros y puntos singulares, pero no incluye el aislamiento a colocar entre los montantes.
+Incluye: Replanteo y trazado en el forjado inferior y en el superior de los tabiques a realizar. Colocación de banda de estanqueidad y canales inferiores, sobre solado terminado o base de asiento. Colocación de banda de estanqueidad y canales superiores, bajo forjados. Colocación y fijación de los montantes sobre los elementos horizontales. Corte de las placas. Fijación de las placas para el cierre de una de las caras del tabique. Fijación de las placas para el cierre de la segunda cara del tabique. Replanteo de las cajas para alojamiento de mecanismos eléctricos y de paso de instalaciones, y posterior perforación de las placas. Tratamiento de juntas.|
+~D|FBY015b
+|mt12pck020c\\1.2
+\mt12pfk020c\\0.7
+\mt12pfk010c\\2.75
+\mt12ppk010gb\\2.1
+\mt12ptk010cc\\38
+\mt12psg220\\1.6
+\mt12pik010e\\1.212
+\mt12pck010a\\3.2
+\mt12pck010d\\0.3
+\M01A0010\\0.34
+\M01A0030\\0.34
+\%CD y MAux\\0.03
+\|
+~R|FBY015b|0\mt12pfk020c\rp\0.017291428571429\\|
+0\mt12pfk010c\rp\0.015742857142857\\|
+0\mt12ppk010gb\rp\0.018\\|
+0\mt12ptk010cc\rp\0.005333333333333\\|
+0\mt12pik010e\rp\0.03\\|
+0\mt12pck010a\rp\0.044029850746269\\|
+0\mt12pck010d\rp\0.044\\|
+|
+~C|mt12pfk020c|m|Canal 70/30 "KNAUF" de acero galvanizado, según UNE-EN 14195.|1.94||3|
+~R|mt12pfk020c|3\170203_e1048\r\0.005\\|
+|
+~X|mt12pfk020c|ler\17 04 05\m\0.7\v\0.000333333333333\ce\93.3228548\eCO2\2.86066135\|
+~C|mt12pfk010c|m|Montante 70/38 "KNAUF" de acero galvanizado, según UNE-EN 14195.|2.39||3|
+~R|mt12pfk010c|3\170203_e1044\r\0.006\\|
+|
+~X|mt12pfk010c|ler\17 04 05\m\0.7\v\0.000333333333333\ce\93.35618152\eCO2\2.86231599\|
+~C|mt12ppk010gb|m²|Placa de yeso laminado H1 / UNE-EN 520 - 1200 / longitud / 15 / con los bordes longitudinales afinados, impregnada "KNAUF"; Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1.|8.78||3|
+~R|mt12ppk010gb|3\170203_e1054\r\0.004\\|
+|
+~X|mt12ppk010gb|ler\17 08 02\m\11\v\0.011\ce\136.78752\eCO2\2.10924\|
+~C|mt12ptk010cc|Ud|Tornillo autoperforante TN "KNAUF" 3,5x25.|0.01||3|
+~R|mt12ptk010cc|3\150101_e1057\r\0.001\\|
+|
+~X|mt12ptk010cc|ler\17 04 05\m\0.0015\v\0.000000714285714\ce\0.015285\eCO2\0.001615\|
+~C|mt12psg220|Ud|Fijación compuesta por taco y tornillo 5x27.|0.06||3|
+~C|mt12pik010e|kg|Pasta de juntas Jointfiller 24H "KNAUF", Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1, rango de temperatura de trabajo de 5 a 30°C, para aplicación manual con cinta de juntas, según UNE-EN 13963.|1.07||3|
+~R|mt12pik010e|3\170203_e1049\r\0.02\\|
+|
+~X|mt12pik010e|ler\17 08 02\m\1\v\0.001\ce\12.7976\eCO2\0.4362\|
+~C|mt12pck010a|m|Cinta microperforada de papel "KNAUF" de 50 mm de anchura, según UNE-EN 13963.|0.04||3|
+~X|mt12pck010a|ler\20 01 01\m\0.0067\v\0.000008933333333\ce\0.003618\eCO2\0.005695\|
+~C|RRY010|m²|Trasdosado directo de placas de yeso laminado. Sistema "KNAUF".|15.24||0|
+~T|RRY010|Trasdosado directo, sistema W611.es "KNAUF", de 30 mm de espesor total, con nivel de calidad del acabado Q2, formado por placa de yeso laminado tipo Standard (A) de 15 mm de espesor, recibida directamente sobre el paramento vertical con pasta de agarre Perlfix. Incluso pasta de juntas Jointfiller 24H "KNAUF", cinta microperforada de papel "KNAUF".
+Incluye: Replanteo y trazado en el forjado inferior y en el superior de la línea de paramento acabado. Colocación sucesiva en el paramento de las pelladas de pasta de agarre correspondientes a cada una de las placas. Colocación sucesiva e independiente de cada una de las placas mediante pañeado. Corte de las placas. Replanteo de las cajas para alojamiento de mecanismos eléctricos y de paso de instalaciones, y posterior perforación de las placas. Tratamiento de juntas.|
+~D|RRY010
+|mt12pik015d\\3.5
+\mt12ppk010ab\\1.05
+\mt12pik010e\\0.505
+\mt12pck010a\\1.6
+\M01A0010\\0.2
+\M01A0030\\0.2
+\%CD y MAux\\0.03
+\|
+~R|RRY010|0\mt12pik015d\rp\0.03\\|
+0\mt12ppk010ab\rp\0.018\\|
+0\mt12pik010e\rp\0.03\\|
+0\mt12pck010a\rp\0.044029850746269\\|
+|
+~C|mt12pik015d|kg|Pasta de agarre Perlfix "KNAUF", de fraguado rápido (30 minutos), Euroclase A1 de reacción al fuego, según UNE-EN 13501-1, rango de temperatura de trabajo de 5 a 30°C, para aplicación manual, según UNE-EN 13963.|0.52||3|
+~R|mt12pik015d|3\170203_e1051\r\0.02\\|
+|
+~X|mt12pik015d|ler\17 08 02\m\1\v\0.001\ce\5.1376\eCO2\0.2462\|
+~C|mt12ppk010ab|m²|Placa de yeso laminado A / UNE-EN 520 - 1200 / longitud / 15 / con los bordes longitudinales afinados, Standard "KNAUF"; Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1.|5.3||3|
+~R|mt12ppk010ab|3\170203_e1052\r\0.004\\|
+|
+~X|mt12ppk010ab|ler\17 08 02\m\10.6\v\0.0106\ce\30.49152\eCO2\1.50324\|
+~C|RRY015b|m²|Trasdosado autoportante de placas de yeso laminado. Sistema "KNAUF" (15+48).|24.11||0|
+~T|RRY015b|Trasdosado autoportante libre, sistema W625.es "KNAUF", de 63 mm de espesor, con nivel de calidad del acabado Q1, formado por placa de yeso laminado tipo impregnada (H1) de 15 mm de espesor, atornillada directamente a una estructura autoportante de acero galvanizado formada por canales horizontales, sólidamente fijados al suelo y al techo y montantes verticales de 48 mm y 0,6 mm de espesor con una modulación de 400 mm y con disposición normal "N", montados sobre canales junto al paramento vertical. Incluso banda desolidarizadora; fijaciones para el anclaje de canales y montantes metálicos; tornillería para la fijación de las placas; cinta de papel con refuerzo metálico "KNAUF" y pasta de juntas Jointfiller F-1 GLS "KNAUF", cinta microperforada de papel "KNAUF".
+Incluye: Replanteo y trazado en el forjado inferior y en el superior de los perfiles. Colocación de banda de estanqueidad y canales inferiores, sobre solado terminado o base de asiento. Colocación de banda de estanqueidad y canales superiores, bajo forjados. Colocación y fijación de los montantes sobre los elementos horizontales. Corte de las placas. Fijación de las placas. Replanteo de las cajas para alojamiento de mecanismos eléctricos y de paso de instalaciones, y posterior perforación de las placas. Tratamiento de juntas.|
+~D|RRY015b
+|mt12pfk020b\\0.8
+\mt12pfk010b\\2.75
+\mt12pck020b\\1.2
+\mt12ppk010gb\\1.05
+\mt12ptk010cc\\18.62
+\mt12pik010f\\0.291
+\mt12pck010a\\1.6
+\mt12pck010d\\0.15
+\M01A0010\\0.2
+\M01A0030\\0.2
+\%CD y MAux\\0.03
+\|
+~R|RRY015b|0\mt12pfk020b\rp\0.018601724137931\\|
+0\mt12pfk010b\rp\0.017489655172414\\|
+0\mt12pck020b\rp\0.06\\|
+0\mt12ppk010gb\rp\0.018\\|
+0\mt12ptk010cc\rp\0.005333333333333\\|
+0\mt12pik010f\rp\0.03\\|
+0\mt12pck010a\rp\0.044029850746269\\|
+0\mt12pck010d\rp\0.044\\|
+|
+~C|mt12pfk020b|m|Canal 48/30 "KNAUF" de acero galvanizado, según UNE-EN 14195.|1.56||3|
+~R|mt12pfk020b|3\170203_e1047\r\0.005\\|
+|
+~X|mt12pfk020b|ler\17 04 05\m\0.58\v\0.00027619047619\ce\77.38506272\eCO2\2.37326164\|
+~C|mt12pfk010b|m|Montante 48/35 "KNAUF" de acero galvanizado, según UNE-EN 14195.|1.89||3|
+~R|mt12pfk010b|3\170203_e1043\r\0.005\\|
+|
+~X|mt12pfk010b|ler\17 04 05\m\0.58\v\0.00027619047619\ce\77.40899208\eCO2\2.37444971\|
+~C|mt12pck020b|m|Banda acústica de dilatación, autoadhesiva, de espuma de poliuretano de celdas cerradas "KNAUF", de 3,2 mm de espesor y 50 mm de anchura, resistencia térmica 0,10 m²K/W, conductividad térmica 0,032 W/(mK).|0.26||3|
+~R|mt12pck020b|3\170203_e1038\r\0.001\\|
+|
+~X|mt12pck020b|ler\17 06 04\m\0.0112\v\0.000018666666667\ce\1.711696\eCO2\0.08321\|
+~C|mt12pik010f|kg|Pasta de juntas Jointfiller F-1 GLS "KNAUF", Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1, rango de temperatura de trabajo de 5 a 30°C, para aplicación manual con cinta de juntas, según UNE-EN 13963.|1.07||3|
+~R|mt12pik010f|3\170203_e1050\r\0.02\\|
+|
+~X|mt12pik010f|ler\17 08 02\m\1\v\0.001\ce\12.7976\eCO2\0.4362\|
+~C|RTC017|m²|Falso techo continuo de placas de yeso laminado impregnada. Sistema "KNAUF".|23.61||0|
+~T|RTC017|Falso techo continuo suspendido, liso, situado a una altura menor de 4 m, con nivel de calidad del acabado Q2. Sistema D47.es "KNAUF" (12,5+17), constituido por: ESTRUCTURA: estructura metálica de acero galvanizado de maestras primarias 60/27 mm con una modulación de 500 mm y suspendidas del forjado o elemento soporte de hormigón con anclajes directos de 125 mm, para maestra 47/17, "KNAUF", y varillas cada 1200 mm; PLACAS: una capa de placas de yeso laminado H1 / UNE-EN 520 - 1200 / longitud / 12,5 / con los bordes longitudinales afinados, impregnada "KNAUF". Incluso banda acústica de dilatación, autoadhesiva, "KNAUF", perfiles U 30/30 "KNAUF", fijaciones para el anclaje de los perfiles, tornillería para la fijación de las placas, pasta de juntas Jointfiller 24H "KNAUF", cinta microperforada de papel "KNAUF" y accesorios de montaje.
+Incluye: Replanteo de los ejes de la estructura metálica. Nivelación y fijación de los perfiles perimetrales. Señalización de los puntos de anclaje al forjado o elemento soporte. Nivelación y suspensión de los perfiles primarios de la estructura. Corte de las placas. Fijación de las placas. Resolución de encuentros y puntos singulares. Tratamiento de juntas.|
+~D|RTC017
+|mt12pfk012a\\0.4
+\mt12psg220\\1.3
+\mt12pek020tb\\1.52
+\mt12pek030\\1.3
+\mt12pfk011b\\1.9
+\mt12pek020pb\\0.4
+\mt12ppk010ga\\1.05
+\mt12ptk010cc\\12
+\mt12pck020b\\0.4
+\mt12pik010e\\0.81
+\mt12pck010a\\1.2
+\M01A0010\\0.25
+\M01A0030\\0.25
+\%CD y MAux\\0.03
+\|
+~R|RTC017|0\mt12pfk012a\rp\0.0188\\|
+0\mt12pek020tb\rp\0.02\\|
+0\mt12pek030\rp\0.02\\|
+0\mt12pfk011b\rp\0.0188\\|
+0\mt12pek020pb\rp\0.02\\|
+0\mt12ppk010ga\rp\0.018\\|
+0\mt12ptk010cc\rp\0.005333333333333\\|
+0\mt12pck020b\rp\0.06\\|
+0\mt12pik010e\rp\0.03\\|
+0\mt12pck010a\rp\0.044029850746269\\|
+|
+~C|mt12pfk012a|m|Perfil U 30/30 de chapa de acero galvanizado, "KNAUF", espesor 0,55 mm.|1.37||3|
+~R|mt12pfk012a|3\170203_e1046\r\0.005\\|
+|
+~X|mt12pfk012a|ler\17 04 05\m\0.39\v\0.000185714285714\ce\52.1906\eCO2\1.60355\|
+~C|mt12pek020tb|Ud|Anclaje directo de 125 mm, para maestra 47/17, "KNAUF".|0.52||3|
+~R|mt12pek020tb|3\170203_e1041\r\0.025\\|
+|
+~X|mt12pek020tb|ler\17 04 05\m\0.235\v\0.000111904761905\ce\4.73205\eCO2\0.2401\|
+~C|mt12pek030|Ud|Varilla de cuelgue "KNAUF" de 100 cm.|0.4||3|
+~R|mt12pek030|3\170203_e1042\r\0.025\\|
+|
+~X|mt12pek030|ler\17 04 05\m\0.3\v\0.000142857142857\ce\5.371\eCO2\0.27325\|
+~C|mt12pfk011b|m|Maestra 47/17 "KNAUF", de chapa de acero galvanizado.|1.5||3|
+~R|mt12pfk011b|3\170203_e1045\r\0.005\\|
+|
+~X|mt12pfk011b|ler\17 04 05\m\0.5\v\0.000238095238095\ce\66.7744\eCO2\2.04905\|
+~C|mt12pek020pb|Ud|Empalme F-47, para maestra 47/17, "KNAUF".|0.21||3|
+~R|mt12pek020pb|3\170203_e1040\r\0.025\\|
+|
+~X|mt12pek020pb|ler\17 04 05\m\0.05\v\0.00002380952381\ce\2.9135\eCO2\0.14575\|
+~C|mt12ppk010ga|m²|Placa de yeso laminado H1 / UNE-EN 520 - 1200 / longitud / 12,5 / con los bordes longitudinales afinados, impregnada "KNAUF"; Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1.|8||3|
+~R|mt12ppk010ga|3\170203_e1053\r\0.004\\|
+|
+~X|mt12ppk010ga|ler\17 08 02\m\9\v\0.009\ce\119.27752\eCO2\1.72924\|
+~C|RTC016|m²|Falso techo sistema Knauf Lightboard Horizon A|21.86||0|
+~T|RTC016|Falso techo continuo suspendido, liso, situado a una altura menor de 4 m, con nivel de calidad del acabado Q2. Sistema D47.es "KNAUF" (12,5+17), constituido por: ESTRUCTURA: estructura metálica de acero galvanizado de maestras primarias 60/27 mm con una modulación de 500 mm y suspendidas del forjado o elemento soporte de hormigón con anclajes directos de 125 mm, para maestra 47/17, "KNAUF", y varillas cada 1200 mm; PLACAS: una capa de placas de yeso laminado A / UNE-EN 520 - 1200 / longitud / 12,5 / con los bordes afinados, Lightboard Horizon 4BA "KNAUF". Incluso banda acústica de dilatación, autoadhesiva, "KNAUF", perfiles U 30/30 "KNAUF", fijaciones para el anclaje de los perfiles, tornillería para la fijación de las placas, pasta de juntas Jointfiller 24H "KNAUF", cinta microperforada de papel "KNAUF" y accesorios de montaje.
+Incluye: Replanteo de los ejes de la estructura metálica. Nivelación y fijación de los perfiles perimetrales. Señalización de los puntos de anclaje al forjado o elemento soporte. Nivelación y suspensión de los perfiles primarios de la estructura. Corte de las placas. Fijación de las placas. Resolución de encuentros y puntos singulares. Tratamiento de juntas.|
+~D|RTC016
+|mt12pfk012a\\0.4
+\mt12psg220\\1.3
+\mt12pek020tb\\1.52
+\mt12pek030\\1.3
+\mt12pfk011b\\1.9
+\mt12pek020pb\\0.4
+\mt12ppk010na\\1.05
+\mt12ptk010cc\\12
+\mt12pck020b\\0.4
+\mt12pik010e\\0.808
+\mt12pck010a\\1.2
+\M01A0010\\0.25
+\M01A0030\\0.25
+\%CD y MAux\\0.03
+\|
+~R|RTC016|0\mt12pfk012a\rp\0.0188\\|
+0\mt12pek020tb\rp\0.02\\|
+0\mt12pek030\rp\0.02\\|
+0\mt12pfk011b\rp\0.0188\\|
+0\mt12pek020pb\rp\0.02\\|
+0\mt12ppk010na\rp\0.018\\|
+0\mt12ptk010cc\rp\0.005333333333333\\|
+0\mt12pck020b\rp\0.06\\|
+0\mt12pik010e\rp\0.03\\|
+0\mt12pck010a\rp\0.044029850746269\\|
+|
+~C|mt12ppk010na|m²|Placa de yeso laminado A / UNE-EN 520 - 1200 / longitud / 12,5 / con los bordes afinados, Lightboard Horizon 4BA "KNAUF"; Euroclase A2-s1, d0 de reacción al fuego, según UNE-EN 13501-1.|6.39||3|
+~R|mt12ppk010na|3\170203_e1055\r\0.004\\|
+|
+~X|mt12ppk010na|ler\17 08 02\m\6.5\v\0.0065\ce\25.47752\eCO2\1.18924\|
+~C|D10D0110|m²|Techo metálico fonosteel serie steel-extramicro, gris acero, butech|63.54||0|
+~T|D10D0110|Falso techo modular de placas acústicas registrables y autoportantes de 600 x600 x 17 mm de acero electrogalvanizado según EN 10152, serie steel-extramicro de butech (Porcelanosa) o equivalente, color a elegir por la DF, reacción al fuego A1, con aislamiento acústico del sistema 42 dB, incluso elementos metálicos roscados regulables cada 1,20 m² máximo, perfilería semioculta en ambas direcciones de aluminio lacado de color blanco de 24 mm de anchura, p.p. de elementos de remate, perfiles primarios, secundarios y cercos de elementos de instalaciones. Instalado.|
+~D|D10D0110
+|E14EA0510\\1
+\M01A0030\\0.219
+\M01A0010\\0.19
+\%CD y MAux\\0.03
+\|
+~C|E14EA0510|m²|Techo metálico, fonosteel, serie steel-extramicro, gris acero, butech|54.75||3|
+~T|E14EA0510|Techo metálico 60x60 cm, fonosteel serie steel-extramicro, acabado gris acero, butech de Porcelanosa|
+~C|DF10BA01T|ml|Tabica vertical de falso techo sistema Knauf, >45 cm|18.13|270323|0|
+~T|DF10BA01T|Tabica vertical de falso techo sistema Knauf, >45 cm de altura, formado por una placa de yeso laminado Kanuf Lightboard Horizon A de 12,5 mm, atornillando a una estructura metálica de acero galvanizado con marca N. Parte proporcional de pasta y cinta de juntas, tornillería, fijaciones. Nivel de acabado de tratamiento de juntas Q2.  Instalado según la documentación actual de Knauf. Incluso p.p. de cortes y remates para elementos de instalaciones. Totalmente terminado.|
+~D|DF10BA01T
+|mt12ppk010ab\\0.5
+\E14AA0160\\0.35
+\E10IAAA0210\\0.25
+\M01A0010\\0.35
+\M01A0040\\0.35
+\%CD y MAux\\0.03
+\|
+~R|DF10BA01T|0\mt12ppk010ab\rp\0.018\\|
+|
+~C|E14AA0160|m²|Estructura portante, Sistema F-530, Placo|8.23|270323|3|
+~T|E14AA0160|Estructura portante de acero galvanizado, Sistema F-530 para falso techo continuo no fonoabsorbentes, compuesta por: Perfilería y tornillería, Placo|
+~C|E10IAAA0210|m²|Tratamiento de juntas, sistema PYL, Placo|0.42|270323|3|
+~T|E10IAAA0210|Tratamiento de juntas para m² de sistema, cinta, pasta de relleno y acabado SN, PYL, Placo|
+~C|M01A0040|h|Peón especializado|16.64|270112|1|
+~T|M01A0040|Peón especializado|
+~C|LPM020|Ud|Armazón metálico de chapa ondulada y travesaños metálicos, Orchidea PYL "MAYDISA", 1 hoja|308||0|
+~T|LPM020|Armazón metálico de chapa ondulada y travesaños metálicos, Orchidea PYL "MAYDISA", preparado para alojar la hoja de una puerta corredera simple, de madera, de 100x205 cm y 4 cm de espesor máximo de hoja; colocación en entramado autoportante de placas de yeso, de 10 cm de espesor total, incluyendo el entramado autoportante y las placas.
+Incluye: Montaje y colocación del armazón con los distanciadores en sus alojamientos. Nivelación y fijación a la pared con pelladas de mortero o yeso. Fijación sobre el pavimento mediante atornillado. Rejuntado.|
+~D|LPM020
+|mt22amy030gda\\1
+\M01A0010\\1.1
+\M01A0030\\1.1
+\%CD y MAux\\0.03
+\|
+~C|mt22amy030gda|Ud|Armazón metálico de chapa ondulada y travesaños metálicos, Orchidea PYL "MAYDISA", preparado para alojar la hoja de una puerta corredera simple, de madera de 100x205 cm y 4 cm de espesor máximo de hoja; para colocar en entramado autoportante de placas de yeso, de 10 cm de espesor total, incluyendo el entramado autoportante y las placas; con raíl superior, guía inferior y accesorios.|261.6||3|
+~C|FBY021|Ud|Trampilla para tabique de placas de yeso laminado. Sistema "KNAUF".|59.77||0|
+~T|FBY021|Trampilla de registro gama Básica, Basic 12,5, sistema E102.a "KNAUF", de 500x500 mm, formada por marco de aluminio y puerta de placa de yeso laminado (1 impregnada (H1), de 12,5 mm de espesor), para tabique de placas de yeso laminado. Incluso accesorios de montaje. Totalmente terminada y lista para imprimar y revestir. Incluso marcado y corte de la placa de yeso laminado, colocación del marco, colocación y atornillado de la puerta. Con certificado de control de ejecución por parte del fabricante.|
+~D|FBY021
+|mt12ppk060acdfbd\\1
+\M01A0010\\0.346
+\M01A0040\\0.346
+\%CD y MAux\\0.03
+\|
+~C|mt12ppk060acdfbd|Ud|Trampilla de registro gama Básica, Basic 12,5, sistema E102.a "KNAUF", de 500x500 mm, formada por marco de aluminio y puerta de placa de yeso laminado (1 impregnada (H1), de 12,5 mm de espesor).|46.2||3|
+~R|mt12ppk060acdfbd|3\150101_e1056\r\0.072\\|
+|
+~X|mt12ppk060acdfbd|ce\132.007918\eCO2\7.884385\|
+~C|D11#||PAVIMENTOS, PELDAÑOS|9610.9|270320|0|
+~D|D11#
+|DF09E001\\8.94
+\D03A0030\\7.45
+\NIVELAND5\\98.75
+\F11LAA001\\98.75
+\ZOC_VinLin\\68.52
+\TRANS_VinLin\\1
+\D11IBAB0251\\7.45
+\D11DBC0030\\4.38
+\D11DAC0090\\2.05
+\D11EF0010m\\1
+\DF11QB0021\\2
+\|
+~C|DF09E001|m²|Lámina separadora de Film de polietileno|2.78|260619|0|
+~T|DF09E001|Lámina separadora de Film de polietileno de baja densidad (LDPE), VApor Flag 0,30 de Danosa, color negro de 300 gr/m² y 0,3 mm de espesor s/UNE 53328. Con solape en paramentos verticales  hasta 15 cm de altura. Colocada, incluso p.p. de solapes|
+~D|DF09E001
+|JS.01.012\\2.2
+\M01A0030\\0.05
+\%CD y MAux\\0.03
+\|
+~C|JS.01.012|m²|Vapor flag 0.2 negro 400|0.85|260619|3|
+~C|D03A0030|m²|Solera hormigón masa HM-20/B/20/X0, e=10 cm armada con malla 20x20 D5mm|22.58||0|
+~T|D03A0030|Solera de hormigón en masa de 10 cm de espesor con hormigón de HM-20/B/20/X0, armada con malla ME 20x20 ø 5-5 B 500 T 6x2,20 UNE 36092, incluso elaboración, vertido, vibrado, nivelación y curado.|
+~D|D03A0030
+|M01A0010\\0.08
+\M01A0030\\0.16
+\E01HAA0010\\0.11
+\QBA0010\\0.09
+\E01E0010\\0.015
+\E01AB0030\\1.1
+\%CD y MAux\\0.03
+\|
+~C|E01HAA0010|m³|Horm prep HM-20/B/20/X0, bombeado|137.59|280309|3|
+~T|E01HAA0010|Hormigón preparado HM-20/B/20/X0, bombeado|
+~C|QBA0010|h|Vibrador eléctrico|7.55||2|
+~T|QBA0010|Vibrador eléctrico|
+~C|E01AB0030|m²|Malla electros. cuadrícula 20x20 cm, ø 5-5 mm|1.85||3|
+~T|E01AB0030|Malla electrosoldada ME 20x20 ø 5-5 B 500 T 6x2,20, UNE 36092|
+~C|NIVELAND5|m²|Aplicación de mortero autonivelante|6.66|270323|0|
+~T|NIVELAND5|Capa fina de pasta niveladora de suelos Niveland 5 GRUPO PUMA o equivalente, CT - C20 - F6 según UNE-EN 13813, de 3 mm de espesor medio, aplicada mecánicamente, para la regularización y nivelación de la superficie soporte interior de hormigón o mortero, previa aplicación de imprimación a base de copolímeros acrílicos en emulsión acuosa, Paviland Primer R "GRUPO PUMA", preparada para recibir pavimento cerámico, de corcho, de madera, laminado, flexible o textil. Incluso banda de panel rígido de poliestireno expandido para la preparación de las juntas perimetrales de dilatación. Incluido replanteo y marcado de niveles de acabado, preparación de las juntas perimetrales de dilatación, aplicación de la imprimación, vertido y extendido de la mezcla y curado del mortero.|
+~D|NIVELAND5
+|M01A0010\\0.12
+\cNIVELAND5\\3
+\cPAVIPRIMER\\0.15
+\C02AA091\\0.1
+\QQBI001\\0.05
+\%CD y MAux\\0.03
+\|
+~C|cNIVELAND5|kg|Pasta niveladora de suelos Niveland 5 "GRUPO PUMA", CT - C20 - F6 según UNE-EN 13813, compuesta por cementos especiales, áridos seleccionados y aditivos, para espesores de 2 a 5 mm, usada en nivelación de pavimentos.|1|270323|3|
+~T|cNIVELAND5|Pasta niveladora de suelos Niveland 5 "GRUPO PUMA", CT - C20 - F6 según UNE-EN 13813, compuesta por cementos especiales, áridos seleccionados y aditivos, para espesores de 2 a 5 mm, usada en nivelación de pavimentos.|
+~C|cPAVIPRIMER|l|Imprimación a base de copolímeros acrílicos en emulsión acuosa, Paviland Primer R "GRUPO PUMA", como puente de unión.|4.93|270323|3|
+~C|C02AA091|m²|Panel rígido de poliestireno expandido, según UNE-EN 13163, mecanizado lateral recto, de 10 mm de espesor, resistencia térmica 0,25 m²K/W, conductividad térmica 0,036 W/(mK), para junta de dilatación.|0.8|270323|3|
+~C|QQBI001|h|Mezcladora-bombeadora para morteros autonivelantes.|11.09|270323|2|
+~C|F11LAA001|m²|Pavimento vinílico PVC modelo Elegance Rigid 55 de Tarkett.|48.75|150612|0|
+~T|F11LAA001|Pavimento vinílico PVC Elegance Rigid 55 de Tarkett, lama 1200 x 200,5mm, espesor total 5,5 mm, espesor capa de uso 0,55 mm. Clasificación capa de uso Tipo 1, con sistema de instalación de Click.
+Características Técnicas:
+Estabilidad dimensional EN ISO 23999 Valor medio obtenido : = 0.15 %
+Abarquillamiento EN ISO 23999 = /1/ mm
+Comportamiento al fuego EN 13501-1 Bfl-s1
+Punzonamiento estático EN ISO 24343-1 = 0.10 mm
+Aislamiento ruidos de impacto - ?Lw EN ISO 717-2 19 dB
+Reverberación del sonido NF S31-074 Clase C (= 85 dB)
+Resistencia Térmica EN ISO 10456 0,05 m²•K/W
+Solidez colores - Luz EN ISO 105-B02 = 6
+Resistencia a productos químicos EN ISO 26987 Buena Resistencia
+Resbaladicidad DIN 51130 R10
+Resbaladicidad EN 13893 Clase DS (µ = 0,30)
+Resistencia a la tracción EN ISO 24345 = 50N/50mm
+Calefacción radiante Sí (máximo 27°C)
+Instalado, incluso remates a elementos singulares y limpieza|
+~D|F11LAA001
+|C33HAA0590\\1.03
+\M01A0010\\0.53
+\M01A0030\\0.37
+\%CD y MAux\\0.03
+\|
+~C|C33HAA0590|m²|Pavimento vinílico PVC modelo Elegance Rigid 55 de Tarkett.|31|150612|3|
+~T|C33HAA0590|Pavimento vinílico PVC modelo Elegance Rigid 55 de Tarkett.|
+~C|ZOC_VinLin|ml|Rodapie flexible de 60 mm, de PVC|10.26|270323|0|
+~T|ZOC_VinLin|Zócalo de pavimento vinílico/linoleo mod. PL6 de TARKETT o equivalente, de 6 cm de altura, color a elegir, rematado con cordón de soldadura del mismo material, con media caña inferior de 12 mm, instalado con cola a base de poliuretano bicomponente. Incluso limpieza. La instalación se realizará siguiendo las normas del fabricante.|
+~D|ZOC_VinLin
+|PL6_ZOC\\1.02
+\M01A0010\\0.1
+\%CD y MAux\\0.02
+\|
+~C|PL6_ZOC|ml|Zócalo de pavimento vinílico/linoleo mod. PL6|8.15|270323|3|
+~T|PL6_ZOC|Zócalo de pavimento vinílico/linoleo mod. PL6|
+~C|TRANS_VinLin|ml|Perfil de transición en zonas húmedas|17.86|270323|0|
+~T|TRANS_VinLin|Perfil de transición en zonas húmedas, para unión de pavimentos de caucho y vinilo, de TARKETT o equivalente, color a elegir, rematado con cordón de soldadura del mismo material, instalado con cola a base de poliuretano bicomponente. Incluso limpieza. La instalación se realizará siguiendo las normas del fabricante.|
+~D|TRANS_VinLin
+|TRANSC\\0.35
+\M01A0010\\0.1
+\%CD y MAux\\0.02
+\|
+~C|TRANSC|ud|pieza de transcion zona humeda/seca, linoleum/vinilo; tarkett L=3 m|45.03|270323|3|
+~T|TRANSC|pieza de transcion zona humeda/seca, linoleum/vinilo; tarkett L=3 m|
+~C|D11IBAB0251|m²|Pav. gres porcel prens, BIa, clase 2, 60x60 cm, serie Stonework, Marazzi|63.49|050218|0|
+~T|D11IBAB0251|Pavimento de gres porcelánico prensado, grupo BIa (absorción de agua E<=5%) según UNE-EN-14411, clase 2 según C.T.E. DB SUA-1, serie Stonework, Marazzi o equivalente, de 60x60 cm, color a elegir por la D.F., recibido con adhesivo cementoso, con marcado CE según UNE-EN 12004, incluso atezado de hormigón aligerado de 13 cm de espesor medio, p.p. de rodapié del mismo material, rejuntado con mortero preparado flexible y limpieza.|
+~D|D11IBAB0251
+|M01A0010\\0.7
+\M01A0030\\0.5
+\E33EBAB0251\\1.05
+\E01FA0170\\4
+\E01FB0090\\0.14
+\E01E0010\\0.01
+\A03B0010\\0.13
+\%CD y MAux\\0.03
+\|
+~C|E33EBAB0251|m²|Baldosa gres porcel prens rectif, BIa, clase 2, 60x60 cm, serie Stonework, Marazzi|27.1|150317|3|
+~T|E33EBAB0251|Baldosa de gres porcelánico prensado, rectificado, grupo BIa, UNE-EN-14411, absorción de agua E<=0,5%, clase 2, de 60x60 cm, con marcado CE, serie Stonework  Naturale C2, Marazzi|
+~C|E01FA0170|kg|Adhesivo cementoso C1, p/coloc alicat y pav absorc media alta int/ext PEGOLAND PLUS|0.27||3|
+~T|E01FA0170|Adhesivo cementoso C1 (UNE-EN 12004), para la colocación de piezas de absorción media alta, en alicatados y pav. int y pav. ext, (4 kg/m²), gris, adherencia normal, con marcado CE, PEGOLAND PLUS, Grupopuma.|
+~C|E01FB0090|kg|Mortero de rejuntado cementoso mejorado, CG 2 W A, color, juntas 2-15 mm, MORCEMCOLOR PLUS FLEXIBLE|1.5||3|
+~T|E01FB0090|Mortero de rejuntado cementoso CG 2 W A(UNE-EN 13888), coloreado p/relleno de juntas de 2 a 15 mm, en interior y exterior, MORCEMCOLOR PLUS FLEXIBLE, Grupopuma.|
+~C|A03B0010|m³|Hormigón aligerado de cemento y picón.|87.33||0|
+~T|A03B0010|Hormigón aligerado de cemento y picón, con 115 kg de cemento, confeccionado con hormigonera.|
+~D|A03B0010
+|M01A0030\\2
+\E01BA0040\\0.12
+\E01CD0010\\0.94
+\E01CA0020\\0.3
+\E01E0010\\0.16
+\QAD0010\\0.5
+\|
+~C|E01CD0010|m³|Picón fino avitolado/cribado (p/atezados...)|22.11||3|
+~T|E01CD0010|Picón fino avitolado/cribado (p/atezados...)|
+~C|D11DBC0030|m|Peldaño p. Canaria Basált. Molinera 2 p. H-33x4 CH 15x2 cm al corte, ROCASA|79.25|250319|0|
+~T|D11DBC0030|Peldaño piedra Canaria Basáltica Molinera, huella de 33x4 cm y contrahuella 15x2 cm al corte, ROCASA o equivalente, recibido con adhesivo cementoso, con marcado CE según UNE-EN 12004, incluso formación de peldaño con hormigón aligerado, rejuntado con mortero preparado flexible y limpieza, totalmente terminado.|
+~D|D11DBC0030
+|M01A0010\\1.1
+\M01A0030\\0.95
+\E34ABC0030\\1
+\E01FA0140\\0.84
+\E01FB0090\\0.12
+\E01E0010\\0.01
+\A05AG0010\\0.15
+\A03B0010\\0.05
+\|
+~C|E34ABC0030|m|Peldaño p. Canaria Basált. Molinera huella 33x4 cm y contrahuella 15x2 cm al corte|38.72|220319|3|
+~T|E34ABC0030|Peldaño piedra Canaria Basáltica Molinera huella 33x4 cm y contrahuella 15x2 cm al corte, ROCASA|
+~C|E01FA0140|kg|Adhesivo cementoso C 2TE S1, gris, p/rev y pav int/ext, PEGOLAND FLEX|0.58||3|
+~T|E01FA0140|Adhesivo cementoso C 2TE S1 (UNE-EN 12004), para la colocación de aplacados y pavimentos, int/ext, especial para fachadas (4 kg/m²), gris, adherencia mejorada, desliz. reducido, tiempo abierto ampliado y deformable, con marcado CE, PEGOLAND FLEX, Grupopuma.|
+~C|A05AG0010|m²|Confección y amortización encofrado de madera para peldañeado.|3.37||0|
+~T|A05AG0010|Confección y amortización de encofrado de madera para peldañeado.|
+~D|A05AG0010
+|M01A0010\\0.03
+\M01A0030\\0.06
+\E01IB0010\\0.003
+\E01IA0110\\0.002
+\E01MA0020\\0.02
+\|
+~C|E01IA0110|m³|Madera pino gallego|375||3|
+~T|E01IA0110|Madera pino gallego|
+~C|D11DAC0090|m²|Pavim piedra Canaria Basáltica Molinera LLx30x4 cm, al corte, ROCASA|90.79|250319|0|
+~T|D11DAC0090|Pavimento de piedra Canaria Basáltica Molinera largo libre x30x4 cm, al corte, ROCASA o equivalente, recibido con adhesivo cementoso, con marcado CE según UNE-EN 12004, sobre soporte preparado (no incluído), incluso rejuntado con mortero preparado flexible y limpieza.|
+~D|D11DAC0090
+|M01A0010\\0.55
+\M01A0030\\0.35
+\E34AAC0090\\1.05
+\E01FA0140\\6
+\E01FB0090\\0.8
+\E01E0010\\0.001
+\|
+~C|E34AAC0090|m²|Piedra Canaria Basáltica Molinera LLx30x4 cm, al corte|67.32|220319|3|
+~T|E34AAC0090|Piedra Canaria Basáltica Molinera LLx30x4 cm al corte, ROCASA|
+~C|D11EF0010m|ud|Tratamiento de acabado superficial en obra de escalera interior de mármol.|412.69||0|
+~T|D11EF0010m|Pulido y abrillantado mecánicos en obra de escalera de mármol compuesta por 16 peldaños (huella y contrahuella), mediante extendido de lechada coloreada con la misma tonalidad de las baldosas; desbastado o rebaje, con una muela de 60, según el tipo de piedra natural y el estado en que se encuentre el pavimento; planificado o pulido basto, con abrasivo de grano 120; extendido de una nueva lechada de las mismas características que la primera; planificado o pulido basto, con abrasivo de grano 120; y abrillantado con muelas de 400 o superior, previa aplicación de líquido cristalizador.
+Incluye: Preparación y extendido de la lechada. Desbastado o rebaje. Planificado o pulido basto. Extendido de nueva lechada. Afinado. Repaso de los rincones de difícil acceso, con pulidora de mano o fija. Lavado del pavimento. Evacuación de las aguas sucias. Protección del pavimento. Abrillantado. Retirada y acopio de los restos generados. Carga de los restos generados sobre camión o contenedor.|
+~D|D11EF0010m
+|mt18tsm110a\\0.5
+\mt18bmn030a\\5
+\mq08war150\\0.88
+\mq08war155\\0.48
+\M01A0010\\16
+\M01A0030\\6
+\%CD y MAux\\0.03
+\|
+~R|D11EF0010m|0\mt18bmn030a\rp\0.03875\\|
+|
+~C|mt18tsm110a|l|Líquido cristalizador, de color blanco, con pH de 2,5, para tratamiento superficial de cristalizado y abrillantado, en pavimentos de piedra natural o de terrazo.|20.37||3|
+~C|mt18bmn030a|kg|Lechada coloreada con la misma tonalidad de las baldosas, para pavimento de mármol.|1.15||3|
+~R|mt18bmn030a|3\170203_e1058\r\0.003\\|
+|
+~X|mt18bmn030a|ler\17 09 04\m\1\v\0.000666666666667\ce\0.26235104\eCO2\0.01302548\|
+~C|mq08war150|h|Pulidora para pavimentos de piedra natural o de terrazo, compuesta por platos giratorios a los que se acoplan una serie de muelas abrasivas, refrigeradas con agua.|4.65||2|
+~C|mq08war155|h|Abrillantadora para el cristalizado o el abrillantado de pavimentos de piedra natural o de terrazo, con plato de lana de acero o esponja sintética.|2.41||2|
+~C|DF11QB0021|m²|Felpudo técnico aluminio + caucho, Novomat 12, EMAC|763.22|041119|0|
+~T|DF11QB0021|Felpudo técnico de entrada, de dimensión a medida, Novomat 12 de EMAC o equivalente, compuesto de estructura de aluminio unida por juntas de caucho sintético, con revestimiento de caucho, para uso exterior cubierto, como barrera efectiva para evitar la entrada de polvo, humedad y suciedad, para protección y durabilidad de los pavimentos, h=15 mm, ideales para zonas de mucho tránsito peatonal como centros comerciales o edificios públicos, colocado a ras de pavimento. Marco perimetral para felpudo metálico, formado por perfiles en "L" de aluminio, acabado natural. Instalado.|
+~D|DF11QB0021
+|M01A0010\\0.05
+\M01A0030\\0.05
+\E33OA0060\\1
+\C33NB0001\\1.55
+\%CD y MAux\\0.03
+\|
+~C|E33OA0060|m²|Felpudo técnico aluminio + caucho, Novomat 12, EMAC|713.7|221019|3|
+~T|E33OA0060|Felpudo técnico compuesto de estructura de aluminio unida por juntas de caucho sintético, con revestimiento de caucho, uso exterior cubierto, como barrera efectiva para evitar la entrada de polvo, humedad y suciedad, para protección y durabilidad de los pavimentos, h=12 mm, especialmente para colocar en superficie, ref. NMAMH12CN, Novomat 12 de EMAC|
+~C|C33NB0001|m|Marco perimetral para felpudo metálico, formado por perfiles en "L" de aluminio, acabado natural y elementos de fijación al soporte.|16.5||3|
+~C|D13#||REVESTIMIENTOS Y APLACADOS|8430.06|261205|0|
+~D|D13#
+|D07L0110\\12.831
+\D11IBAB0250\\18.573
+\NHM010\\27.88
+\D07K0060\\1.833
+\DF28A001\\262.66
+\D28AAA0110\\272.47
+\PLACOSTIC_E\\272.47
+\|
+~C|D07L0110|m²|Enfosc preparación soportes p/aplacados.|14.82||0|
+~T|D07L0110|Enfoscado de preparación de soportes, para recibir aplacados y alicatados, en paramentos verticales, con mortero 1:5 de cemento y arena.|
+~D|D07L0110
+|M01A0010\\0.34
+\M01A0030\\0.34
+\A02A0030\\0.02
+\E37KB0030\\0.07
+\E31CD0030\\0.001
+\%CD y MAux\\0.03
+\|
+~C|E37KB0030|m²|Malla fibra vidrio impregnada PVC, 10x10 mm (precio medio)|3.03||3|
+~T|E37KB0030|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general (precio medio)|
+~C|D11IBAB0250|m²|Rev. gres porcel prens, BIa, 30x60 cm, serie Stonework, Marazzi|52.05|050218|0|
+~T|D11IBAB0250|Aplacado de gres porcelánico prensado, grupo BIa (absorción de agua E<=5%) según UNE-EN-14411, serie Stonework, Marazzi o equivalente, de 30x60 cm, color a elegir por la D.F., recibido con adhesivo cementoso, con marcado CE según UNE-EN 12004, incluso p.p. cortes, rejuntado con mortero preparado flexible y limpieza.|
+~D|D11IBAB0250
+|M01A0010\\0.7
+\M01A0030\\0.5
+\E33EBAB0250\\1.05
+\E01FA0170\\4
+\E01FB0090\\0.14
+\E01E0010\\0.001
+\%CD y MAux\\0.03
+\|
+~C|E33EBAB0250|m²|Baldosa gres porcel prens rectif, BIa, clase 2, 60x60 cm, serie Stonework, Marazzi|27.35|150317|3|
+~T|E33EBAB0250|Baldosa de gres porcelánico prensado, rectificado, grupo BIa, UNE-EN-14411, absorción de agua E<=0,5%, clase 2, de 30x60 cm, con marcado CE, serie Stonework  Naturale C2, Marazzi|
+~C|NHM010|m²|Tratamiento de humedades por capilaridad con mortero de cemento, en muros.|39.38||0|
+~T|NHM010|Tratamiento de humedades por capilaridad con una capa de mortero de cemento, tipo R CSII W1, según UNE-EN 998-1, Webercal Hydromur "WEBER", color blanco, de 20 mm de espesor medio, a buena vista, con acabado liso, aplicado manualmente, en muros.
+Criterio de valoración económica: El precio no incluye la eliminación del revestimiento existente ni la realización del revestimiento posterior.
+Incluye: Despiece de paños de trabajo. Preparación del mortero. Aplicación del mortero. Realización de juntas y puntos singulares. Ejecución del acabado. Curado del mortero.|
+~D|NHM010
+|mt28mrw010a\\26
+\M01A0010\\0.486
+\M01A0030\\0.248
+\%\\0.02
+\|
+~R|NHM010|0\mt28mrw010a\rp\0.011557\\|
+|
+~C|mt28mrw010a|kg|Mortero de cemento, tipo R CSII W1, según UNE-EN 998-1, para uso en interiores o en exteriores, Webercal Hydromur "WEBER", color blanco, compuesto por aglomerantes hidráulicos, áridos de sílice y aditivos orgánicos e inorgánicos, tipo R CSII según UNE-EN 998-1, para tratamiento de humedades por capilaridad.|1||3|
+~T|mt28mrw010a|Mortero de cemento, tipo R CSII W1, según UNE-EN 998-1, para uso en interiores o en exteriores, Webercal Hydromur "WEBER", color blanco, compuesto por aglomerantes hidráulicos, áridos de sílice y aditivos orgánicos e inorgánicos, tipo R CSII según UNE-EN 998-1, para tratamiento de humedades por capilaridad.|
+~C|D07K0060|m²|Guarnecido maestreado mortero escayola aliger. Perlinor Super, PLACO|18.04|250216|0|
+~T|D07K0060|Guarnecido maestreado, Placo o equivalente, con mortero aligerado de escayola, perlita y aditivos, Perlinor, sobre paramentos verticales y horizontales, aplicado y acabado por medios manuales con llana, i/limpieza y humedecido del soporte s/NTE-RPG, instrucciones del fabricante y especificaciones del proyecto.|
+~D|D07K0060
+|E01BD0010\\10
+\E01E0010\\0.01
+\M01A0010\\0.45
+\M01A0030\\0.45
+\|
+~C|E01BD0010|kg|Mortero escayola aligerado, tipo B4, Perlinor Super, Placo|0.27|301120|3|
+~T|E01BD0010|Mortero de escayola aligerado, tipo B4, UNE EN 13279-1, con marcado CE, Perlinor Super de Placo|
+~C|DF28A001|m²|Eliminación de capa de pintura en paramento interior.|4.28||0|
+~T|DF28A001|Eliminación de capa de pintura plástica, acabado liso, aplicada sobre paramento vertical interior, con medios manuales, mediante rasqueta y espátula.
+Incluye: Protección de los elementos del entorno que puedan verse afectados durante los trabajos. Eliminación de la capa de pintura. Retirada y acopio de los restos generados. Carga de los restos generados sobre camión o contenedor.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|DF28A001
+|M01B0100\\0.25
+\%CD y MAux\\0.03
+\|
+~R|DF28A001|1\080111_r1009\r\0.388\\|
+|
+~C|M01B0100|h|Ayudante pintor|16.64||1|
+~T|M01B0100|Ayudante pintor|
+~C|D28AAA0110|m²|Fijador acrílico al agua HIDROCRIL (1 mano)|4.34|040325|0|
+~T|D28AAA0110|m². Aplicación de fondo fijador HIDROCRIL (81006) de JUNO (rendimiento 4-8 m²/lt./mano), incoloro, fijador acrílico al agua de excelente penetración y adherencia, uso interior como imprimación para soportes que presenten problemas de adherencia de la pintura (perlita, hormigón, yeso, cemento, fibrocemento, ladrillo), o que necesiten fijación (temple, cal, pinturas caleadas o poco consolidadas).
+Según instrucciones de aplicación y preparación del soporte especificadas en ficha técnica.|
+~D|D28AAA0110
+|M01B0090\\0.1
+\M01B0100\\0.1
+\PJUO81006-20\\0.003
+\%CD y MAux\\0.03
+\|
+~C|M01B0090|h|Oficial pintor|17.53||1|
+~T|M01B0090|Oficial pintor|
+~C|PJUO81006-20|u|Fijador HIDROCRIL. Incoloro 20 lt.|265.43|040325|3|
+~T|PJUO81006-20|Fijador HIDROCRIL
+Fijador acrílico al agua de excelente penetración y adherencia. Uso para interior y exterior. Limpieza y dilución con agua. Mezclar 4:1 (agua / HIDROCRIL).
+20 / 4 / 0,750 litros.
+Color: Incoloro (81.006).
+
+Uso:
+INTERIOR
+Recomendado como imprimación para soportes que presenten problemas de adherencia de la pintura (perlita, hormigón, yeso, cemento, fibrocemento, ladrillo), o que necesiten fijación (temple, cal, pinturas caleadas o poco consolidadas).
+
+Aplicación:
+Brocha, rodillo o pistola. Equipo neumático. Para mejorar la penetrabilidad y eficacia, debe utilizarse 1 parte de Hidrocril mezclada con 4 partes de agua. En caso de utilizarse como barniz, y en función de la porosidad del soporte, puede diluirse con agua, pudiendo llegar hasta el 50%. Una vez diluido con agua, es necesario consumirlo totalmente.|
+~C|PLACOSTIC_E|m²|Capa de enlucido alisador|13.17||0|
+~T|PLACOSTIC_E|Capa de enlucido alisador, con mortero  PLACOSTIC CERAMICO o equivalente, incluso puente de unión TEXTUREFIX- 120, limpieza y humedecido de la pared, con acabado liso, aplicado manualmente sobre revestimientos aplacados.|
+~D|PLACOSTIC_E
+|CPLACSTIC\\2.5
+\M01A0010\\0.4
+\M01A0030\\0.2
+\%CD y MAux\\0.03
+\|
+~C|CPLACSTIC|kg|Mortero PLACOSTIC EXTERIORES|0.99||3|
+~C|D15#||APARATOS SANITARIOS, GRIFERIAS Y ACCESORIOS|2323.67|270320|0|
+~D|D15#
+|DF15FC022\\1
+\F15DB012\\1
+\D16G0010m\\1
+\F15PB703\\1
+\D35FF_02\\0.735
+\F15P001\\1
+\F15P002\\1
+\F15PB073\\1
+\D15PE0030\\1
+\F15P0721\\1
+\DF15PF0037\\1
+\D16B0090\\1
+\|
+~C|DF15FC022|ud|Inodoro suspend porcel blanco, mod. The Gap Square c/cisterna empotr, ROCA|1024.02|281019|0|
+~T|DF15FC022|Inodoro suspedido de porcelana vitrificada, modelo The Gap SQuare con mecanismo empotrado , de ROCA o equivalente, ref A80147000B (tapa) , A34647L000 (inodoro), color blanco. Placa de accionamiento electrónica de acero inoxidable con descarga dual automática o manual PL3-E PRO (Dual) ref A890197004. Bastidor Duplo Compact WC para inodoro, ref 890080020, con cisterna de doble descarga y accesorios de instalación, profundidad mínima de 90, codo de evacuación ø 90/110, y placa PL 5 cromada ROCA, incluso elemento de fijación, asiento y tapa, ayudas de albañilería. Instalado|
+~D|DF15FC022
+|M01B0050\\1.5
+\M01B0060\\1.5
+\C03DIA0059\\1
+\E03DC0520\\1
+\C03DIA0051\\1
+\%CD y MAux\\0.03
+\|
+~C|C03DIA0059|ud|Placa de accionamiento electrónica de acero inoxidable con descarga dual automática o manual PL3-E PRO (Dual) ref A890197004, ROCA|280.72|090124|3|
+~T|C03DIA0059|Placa de accionamiento electrónica de acero inoxidable con descarga dual automática o manual PL3-E PRO (Dual) ref A890197004, ROCA|
+~C|E03DC0520|ud|Inodoro suspedido de porcelana vitrificada, modelo The Gap SQuare con mecanismo empotrado , de ROCA o equivalente, ref A80147000B (tapa) , A34647L000 (inodoro), color blanco.|332.75|281019|3|
+~T|E03DC0520|Inodoro suspedido de porcelana vitrificada, modelo The Gap SQuare con mecanismo empotrado , de ROCA o equivalente, ref A80147000B (tapa) , A34647L000 (inodoro), color blanco.|
+~C|C03DIA0051|ud|Bastidor Duplo Compact WC p/inodoro suspend, ROCA|329.12|090124|3|
+~T|C03DIA0051|Bastidor Duplo Compact WC para inodoro, ref 890080020, con cisterna de doble descarga y accesorios de instalación, profundidad mínima de 90, codo de evacuación ø 90/110,  y placa PL 5 cromada ROCA|
+~C|F15DB012|ud|Lavabo mural Access ROCA|146.23|120214|0|
+~T|F15DB012|Lavabo mural de porcelana vitrificada Access ROCA o equivalente, color blanco, de 64x55 cm, incluso elementos de fijación, válvula de desagüe, flexibles con llave de escuadra, sifón cromado Roca Botella 101, incluso sellado con masilla de poliuretano monocomponente Euxit 947 sección 5x5 mm. Instalado.|
+~D|F15DB012
+|M01B0050\\1
+\M01B0060\\1
+\C03AA026\\1
+\E28ICA0100\\1
+\E24GG0010\\2
+\C49.0351\\1
+\E30.0550\\0.032
+\%CD y MAux\\0.03
+\|
+~C|C03AA026|ud|Lavabo mural de porcelana vitrificada Access ROCA o equivalente, color blanco, de 64x55 cm. i/elem fij|73.09|110114|3|
+~T|C03AA026|Lavabo mural de porcelana vitrificada Access ROCA o equivalente, color blanco, de 64x55 cm. i/elem fij|
+~C|E28ICA0100|ud|Válvula lavabo-bidé 1 1/2x70 C-76 Clearplast|3.88|040114|3|
+~T|E28ICA0100|Válvula lavabo-bidé 1 1/2x70 C-76 Clearplast|
+~C|E24GG0010|ud|Llave escuadra M/M 1/2x3/8" Arco|2.61|090124|3|
+~T|E24GG0010|Llave escuadra M/M 1/2x3/8" Arco|
+~C|C49.0351|ud.|Sifón botella cromado Roca Botella 101 completo i/acc.|24.92|090124|3|
+~T|C49.0351|Sifón botella cromado Roca Botella 101 completo i/acc.|
+~C|E30.0550|l.|Sellador masilla poliuret monocomp Euxit 947|14.29|090124|3|
+~T|E30.0550|Sellador masilla poliuretano monocompon. Euxit 947.|
+~C|D16G0010m|ud|Grifo electrónico lavabo 1/2" ROCA L-20E|252.98||0|
+~T|D16G0010m|Grifería electrónica para lavabo  con limitador de caudal y alimentación con conexión a la red (230V) i/fuente de alimentación, modelo L-20E de ROCA o equivalente ref: A5A5709C00. Cuerpo de latón cromado, i/latiguillo, llave de paso con válvulas antirretorno, filtro, tuerca, racor, instalado.|
+~D|D16G0010m
+|C15AF001m\\1
+\M01B0050\\0.25
+\M01B0060\\0.25
+\%CD y MAux\\0.03
+\|
+~C|C15AF001m|ud|Grifería electrónica para lavabo con limitador de caudal y alimentación con conexión a la red (230V) i/fuente de alimentación, modelo L-20E de ROCA o equivalente ref: A5A5709C00. Cuerpo de latón cromado, i/latiguillo, llave de paso con válvulas antirretorno, filtro, tuerca, racor|237|090124|3|
+~T|C15AF001m|Grifería electrónica para lavabo con limitador de caudal y alimentación con conexión a la red (230V) i/fuente de alimentación, modelo L-20E de ROCA o equivalente ref: A5A5709C00. Cuerpo de latón cromado, i/latiguillo, llave de paso con válvulas antirretorno, filtro, tuerca, racor|
+~C|F15PB703|ud|Asid abat inod p/PMR c/portarr acero inox D 33x1,5 mm 790 mm PRESTO|159.46||0|
+~T|F15PB703|Asidero para inodoro, abatible en "U" c/portarrollos, para personas de movilidad reducida, de acero inoxidable AISI304 electropulido, D 33x1,5 mm, L=790 mm, PRESTOBAR INOX 170 ref 88170 o equivalente, colocado, incluso elementos de fijación.|
+~D|F15PB703
+|CG03RF003\\1
+\M01A0010\\0.4
+\%CD y MAux\\0.02
+\|
+~C|CG03RF003|ud|Asid abat inod p/PMR c/portarr acero inox. D 33x1,5 mm 790 mm PRESTO|149.32|090124|3|
+~T|CG03RF003|Asidero p/inodoro abatible "U" c/portarrollos p/PMR, acero inox. AISI304 electropul D 33x1,5 mm 790 mm, s/UNE EN 12182, PRESTOBAR INOX 170 ref 88170|
+~C|D35FF_02|m²|Espejo MIRALITE EVOLUTION de Saint Gobain|95.37|150109|0|
+~T|D35FF_02|Espejo MIRALITE EVOLUTION de Saint Gobain o equivalente, 5 mm de espesor, sin cobre ni plomo, cortado según medidas y con canto pulido recto, fijado a paramento mediante cinta doble cara y grapas inox. colocado.|
+~D|D35FF_02
+|M01A0010\\0.2
+\KK501017\\1.01
+\%CD y MAux\\0.03
+\|
+~C|KK501017|m²|Espejo  MIRALITE EVOLUTION 5 mm, cortado según medidas, i/pulido cantos y colgador inox|88.2|090124|3|
+~T|KK501017|Espejo  MIRALITE EVOLUTION 5 mm, cortado según medidas, i/pulido cantos y colgador inox|
+~C|F15P001|ud|Portarrollos de papel higiénico industrial tipo|52.13|040610|0|
+~T|F15P001|Portarrollos de papel higiénico industrial tipo Mediclinic mod PR0787CS, acabado en acero inoxidable satinado, con tornillo de seguridad para cierre, dispositivo de frenado mendiante mecanismo de fricción y visor de llenado, incluso tornillos de fijación en acero inox. y colocación.|
+~D|F15P001
+|M01A0010\\0.3
+\C03RI0021\\1
+\%CD y MAux\\0.01
+\|
+~C|C03RI0021|ud|Dispens papel higién Mediclinic PR0787CS, acabado en acero inoxidable satinado|46.35|090124|3|
+~T|C03RI0021|Dispens papel higién Mediclinic PR0787CS, acabado en acero inoxidable satinado|
+~C|F15P002|Ud|Dosificador de jabón de 0,8 l de capacidad|40|040610|0|
+~T|F15P002|Dosificador de jabón Mediclinic Mod 6A00-11 de 0,8 l de capacidad , colocado, incluso elementos de fijación.|
+~D|F15P002
+|M01A0010\\0.1
+\M01A0030\\0.1
+\C03RH0030\\1
+\%CD y MAux\\0.01
+\|
+~C|C03RH0030|ud|Dosificador jabón Mediclinic Mod 6A00-11 de 0,8 l|36.2|090124|3|
+~T|C03RH0030|Dosificador jabón Mediclinic Mod 6A00-11 de 0,8 l|
+~C|F15PB073|Ud|Colgador para baño, doble, de acero inoxidable AISI 304, acabado satinado.|63.65||0|
+~T|F15PB073|Suministro y colocación de colgador para baño, doble, modelo Doble Inox 88048 "PRESTO EQUIP" o equivalente, de acero inoxidable AISI 304, acabado satinado, fijado al soporte con las sujeciones suministradas por el fabricante. Totalmente montado.|
+~D|F15PB073
+|C03RH037\\1
+\M01A0010\\0.2
+\%CD y MAux\\0.01
+\|
+~C|C03RH037|Ud|Colgador para baño, doble, modelo Doble Inox 88048 "PRESTO EQUIP", de acero inoxidable AISI 304, acabado satinado.|59.51|090124|3|
+~T|C03RH037|Colgador para baño, doble, modelo Doble Inox 88048 "PRESTO EQUIP", de acero inoxidable AISI 304, acabado satinado.|
+~C|D15PE0030|ud|Dispensador papel toalla C/Z, acero inox, Mediclinics|65.94||0|
+~T|D15PE0030|Dispensador de papel toalla plegada C/Z, Mediclinics o equivalente, dimensiones 330x275x130 mm, 400/600 servicios, acero inoxidable AISI 304 satinado, incluso elementos de fijación. Colocado.|
+~D|D15PE0030
+|E03RI0050\\1
+\M01A0010\\0.25
+\%CD y MAux\\0.01
+\|
+~C|E03RI0050|ud|Dispensador papel toalla C/Z, 400/600 servic, acero inox, Mediclinics|60.91|090124|3|
+~T|E03RI0050|Dispensador papel toalla plegada C/Z, dimensiones 330x275x130 mm, 400/600 servic (DT0106CS), acero inoxidable AISI 304 satinado, Mediclinics|
+~C|F15P0721|ud|Escobillero de inodoro|48.77|200519|0|
+~T|F15P0721|Escobillero  de pared Mediclinics ES1002C o equivalente, incluso tacos y tornillos de fijación en acero inox. y colocación.|
+~D|F15P0721
+|S_D15P_21\\1
+\M01A0010\\0.3
+\%CD y MAux\\0.03
+\|
+~C|S_D15P_21|ud|escobillero  de pared Mediclinics ES1002C i/anclajes|42.09|090124|3|
+~T|S_D15P_21|escobillero  de pared Mediclinics ES1002C i/anclajes|
+~C|DF15PF0037|ud|Papelera rectangular con cabezal con tapa auto-retorno, de 65 L|301.83|090913|0|
+~T|DF15PF0037|Papelera rectangular con cabezal con tapa auto-retorno, de 65 L de capacidad y de accionamiento manual, ref
+PP0065CS acabado satinado de Mediclinics o equivalente
+con Sistema de sujeción para fijar la bolsa de residuos en el interior
+con Sistema anti-humedad incorporado en la base de las papeleras que las aísla de la humedad del suelo.
+CUERPO: de acero inoxidable AISI 304 acabado satinado, de 1mm de espesor. Incorpora un sistema de sujeción, en el interior del cuerpo, para fijar la bolsa de residuos.
+CABEZAL: de acero inoxidable AISI 304 acabado satinado (PP0065CS / PP0080CS), de 1,2 mm de espesor. Incorpora sistema de fijación al cuerpo de la papelera.
+TAPA: de accionamiento manual, de acero inoxidable AISI 304 acabado satinado, de 1mm de espesor. Incorpora muelle para retorno automático y 2 topes de goma absorbe-impactos y silenciadores.
+PEANAS: 4 unidades, de termoplástico, color negro, que aíslan el fondo de la papelera de la humedad.
+colocada|
+~D|DF15PF0037
+|C03RJ0220c\\1
+\M01A0030\\0.05
+\|
+~C|C03RJ0220c|ud|Papelera-cubo 12 l con pedal, acabado acero inox. satinado, interior extraible, Mediclinics PP1312CS|301|080224|3|
+~T|C03RJ0220c|Papelera rectangular con cabezal con tapa auto-retorno, de 65 L de capacidad y de accionamiento manual, ref
+PP0065CS acabado satinado de Mediclinic|
+~C|D16B0090|ud|Grifer monoblock fregadero Cisal.|30.89||0|
+~T|D16B0090|Grifería monobloc para fregadero, caño alto, Cisal 43F o equivalente. Instalada.|
+~D|D16B0090
+|E15EB0010\\1
+\M01B0050\\0.25
+\M01B0060\\0.25
+\|
+~C|E15EB0010|ud|Batería freg caño alt Cisal 43 TR c/manetas F cr|22.28||3|
+~T|E15EB0010|Batería fregadero caño alt. Cisal 43 TR con manetas F cromadas.|
+~C|D22#||CARPINTERÍA DE MADERA Y PUERTAS TECNICAS|16323.55||0|
+~D|D22#
+|P3\\1
+\P4\\1
+\FrenteMAD\\18.822
+\ventMAD\\7.625
+\CLIM_01\\20.939
+\|
+~C|P3|ud|Puerta P3 corredera fenólico|1358.65|190124|0|
+~T|P3|Puerta  simple tipo P3, de 1 hoja corredera, sistema Crilca, formada por hoja sándwich de HPL de 3 mm de espesor, de panel fenólico Fundermax Compacto en color liso a elegir de la carta de colores estándar, sobre bastidor perimetral reforzado, canteada perimetralmente en PVC o material fenólico. Espesor total de la  hoja  40 mm.
+Marco telescópico de aluminio anodizado color  plata,  para  anchos  de tabiques variables entre 110 y 150 mm; incluso tiradores de acero inoxidable, cerradura pico loro con condena de palanca.  
+Incluso  zócalo  de  acero inoxidable  304 acabado  mate, de 250 mm de altura, y rejilla de ventilación. colocada
+Nueco de paso: 1.000 x 2.040 mm|
+~D|P3
+|M01B0140\\1.2
+\M01B0150\\1.2
+\CP2FEN\\1
+\%CD y MAux\\0.02
+\|
+~C|M01B0140|h|Oficial carpintero|17.53||1|
+~T|M01B0140|Oficial carpintero|
+~C|M01B0150|h|Ayudante carpintero|16.64||1|
+~T|M01B0150|Ayudante carpintero|
+~C|CP2FEN|ud|Puerta  simple tipo P2, de 1 hoja corredera, sistema Crilca, formada por hoja sándwich de HPL de 3 mm de espesor, de panel fenólico Fundermax Compacto en color liso a elegir de la carta de colores estándar, sobre bastidor perimetral reforzado, canteada perimetralmente en PVC o material fenólico. Espesor total de la  hoja  40 mm. Marco telescópico de aluminio anodizado color  plata,  para  anchos  de tabiques variables entre 110 y 150 mm; incluso manillas de acero inoxidable, cerradura pico loro de  bombín  sin  amaestrar.  Incluso  zócalo  de  acero inoxidable  304 acabado  mate, de 250 mm de altura, y rejilla de ventilación. hoja: 1.000 x 2.040 mm|1291|190124|3|
+~T|CP2FEN|Puerta  simple tipo P2, de 1 hoja corredera, sistema Crilca, formada por hoja sándwich de HPL de 3 mm de espesor, de panel fenólico Fundermax Compacto en color liso a elegir de la carta de colores estándar, sobre bastidor perimetral reforzado, canteada perimetralmente en PVC o material fenólico. Espesor total de la  hoja  40 mm. Marco telescópico de aluminio anodizado color  plata,  para  anchos  de tabiques variables entre 110 y 150 mm; incluso manillas de acero inoxidable, cerradura pico loro de  bombín  sin  amaestrar.  Incluso  zócalo  de  acero inoxidable  304 acabado  mate, de 250 mm de altura, y rejilla de ventilación.
+hoja: 1.000 x 2.040 mm|
+~C|P4|ud|Puerta P4 de hoja abatible|963.05|190124|0|
+~T|P4|Puerta  simple tipo P4, de 1 hoja abatible, sistema Crilca, formada por hoja sándwich de HPL de 3 mm de espesor, de panel fenólico Fundermax Compacto en color liso a elegir de la carta de colores estándar, sobre bastidor perimetral reforzado, canteada perimetralmente en PVC o material fenólico. Espesor total de la  hoja  40 mm. 
+Marco telescópico de aluminio anodizado color  plata,  para  anchos  de tabiques variables entre 110 y 150 mm; incluso manillas y bisagras de acero inoxidable, cerradura de  bombín sin  amaestrar.  Incluso  zócalo  de  acero inoxidable  304 acabado  mate, de 250 mm de altura, y rejilla de ventilación. colocada
+Hueco de paso: 560 x 2.040 mm|
+~D|P4
+|M01B0140\\1
+\M01B0150\\1
+\CP1FEN\\1
+\%CD y MAux\\0.02
+\|
+~C|CP1FEN|ud|Puerta  simple, de 1 hoja abatible, sistema Crilca, formada por hoja sándwich de HPL de 3 mm de espesor, de panel fenólico Fundermax Compacto en color liso a elegir de la carta de colores estándar, sobre bastidor perimetral reforzado, canteada perimetralmente en PVC o material fenólico. Espesor total de la  hoja  40 mm.  Marco telescópico de aluminio anodizado color  plata,  para  anchos  de tabiques variables entre 110 y 150 mm; incluso manillas y bisagras de acero inoxidable, cerradura de  bombín sin  amaestrar.  Incluso  zócalo  de  acero inoxidable  304 acabado  mate, de 250 mm de altura, y rejilla de ventilación. colocada Hueco de paso: 600/700 x 2.040 mm|910|190124|3|
+~T|CP1FEN|Puerta  simple, de 1 hoja abatible, sistema Crilca, formada por hoja sándwich de HPL de 3 mm de espesor, de panel fenólico Fundermax Compacto en color liso a elegir de la carta de colores estándar, sobre bastidor perimetral reforzado, canteada perimetralmente en PVC o material fenólico. Espesor total de la  hoja  40 mm. 
+Marco telescópico de aluminio anodizado color  plata,  para  anchos  de tabiques variables entre 110 y 150 mm; incluso manillas y bisagras de acero inoxidable, cerradura de  bombín sin  amaestrar.  Incluso  zócalo  de  acero inoxidable  304 acabado  mate, de 250 mm de altura, y rejilla de ventilación. colocada
+Hueco de paso: 600/700 x 2.040 mm|
+~C|FrenteMAD|m²|Frente de carpinteria exterior de madera de riga, lacada|357.09|190725|0|
+~T|FrenteMAD|Carpintería exterior de madera de riga, formada por paños fijos acristalados, paños fijos ciegos y hojas abisagradas
+Incluso cerco de riga del ancho de la fábrica + revestimiento, de 40 mm de espesor, tapajuntas de riga de 80x20 mm, junquillos de riga, precerco de pino insigne con tratamiento anticarcoma y protección antihumedad.
+Panelado de madera de riga maciza e25 mm
+Conjunto de herrajes en acero inoxidable, con bisagras de 80x60, cerradura unificada, manillera Hoppe mod. Stockholm, tirador vertical D40 m, tope de atornilla inox con goma, ajuste y colocación. 
+Lacado color satinado, con laca satinada de poliuretano aplicado a pistola, incluso lijado, limpieza del soporte y mano de fondo con Imprimación selladora, compuesto de una primera mano de impregnación para la protección preventiva de la madera contra hongos y ataques de insectos xilófagos y posterior aplicación de capa de terminación de 220 micras, acabado mate satinado, de alta resistencia frente a la acción de los rayos UV y de la intemperie; incluso aplicación de masilla selladora para juntas
+Colocada y terminada.|
+~D|FrenteMAD
+|cFrenteMAD\\1
+\M01B0140\\0.5
+\M01B0150\\0.5
+\%\\0.02
+\|
+~C|cFrenteMAD|m²|Carpintería exterior de madera de riga, formada por paños fijos acristalados, paños fijos ciegos y hojas abisagradas Incluso cerco de riga del ancho de la fábrica + revestimiento, de 40 mm de espesor, tapajuntas de riga de 80x20 mm, junquillos de riga, precerco de pino insigne con tratamiento anticarcoma y protección antihumedad. Panelado de madera de riga maciza e25 mm Conjunto de herrajes en acero inoxidable, con bisagras de 80x60, cerradura unificada, manillera Hoppe mod. Stockholm, tirador vertical D40 m, tope de atornilla inox con goma, ajuste y colocación.  Lacado color satinado, con laca satinada de poliuretano aplicado a pistola, incluso lijado, limpieza del soporte y mano de fondo con Imprimación selladora, compuesto de una primera mano de impregnación para la protección preventiva de la madera contra hongos y ataques de insectos xilófagos y posterior aplicación de capa de terminación de 220 micras, acabado mate satinado, de alta resistencia frente a la acción de los rayos UV y de la intemperie; incluso aplicación de masilla selladora para juntas Terminada.|333||3|
+~T|cFrenteMAD|Carpintería exterior de madera de riga, formada por paños fijos acristalados, paños fijos ciegos y hojas abisagradas
+Incluso cerco de riga del ancho de la fábrica + revestimiento, de 40 mm de espesor, tapajuntas de riga de 80x20 mm, junquillos de riga, precerco de pino insigne con tratamiento anticarcoma y protección antihumedad.
+Panelado de madera de riga maciza e25 mm
+Conjunto de herrajes en acero inoxidable, con bisagras de 80x60, cerradura unificada, manillera Hoppe mod. Stockholm, tirador vertical D40 m, tope de atornilla inox con goma, ajuste y colocación. 
+Lacado color satinado, con laca satinada de poliuretano aplicado a pistola, incluso lijado, limpieza del soporte y mano de fondo con Imprimación selladora, compuesto de una primera mano de impregnación para la protección preventiva de la madera contra hongos y ataques de insectos xilófagos y posterior aplicación de capa de terminación de 220 micras, acabado mate satinado, de alta resistencia frente a la acción de los rayos UV y de la intemperie; incluso aplicación de masilla selladora para juntas
+terminada.|
+~R|cFrenteMAD|3\170203_e1025\r\0.139\\|
+3\170604_e1025\r\0.028\\|
+|
+~X|cFrenteMAD|ce\6535.2530083\|
+~C|ventMAD|m²|Frente de ventanas osciilobatientes en carpinteria exterior, de madera de riga, lacada|416.25|190725|0|
+~T|ventMAD|Frente de ventanas osciilobatientes en carpinteria exterior, de madera de riga
+Incluso cerco de riga del ancho de la fábrica + revestimiento, de 40 mm de espesor, tapajuntas de riga de 80x20 mm, junquillos de riga, precerco de pino insigne con tratamiento anticarcoma y protección antihumedad.
+Conjunto de herrajes en acero inoxidable, herraje perimetral de cierre y seguridad con nivel de seguridad WK1, según UNE-EN 1627, apertura mediante falleba oculta de palanca, manilla en colores estándar y apertura de microventilación, ajuste y colocación. 
+Lacado color satinado, con laca satinada de poliuretano aplicado a pistola, incluso lijado, limpieza del soporte y mano de fondo con Imprimación selladora, compuesto de una primera mano de impregnación para la protección preventiva de la madera contra hongos y ataques de insectos xilófagos y posterior aplicación de capa de terminación de 220 micras, acabado mate satinado, de alta resistencia frente a la acción de los rayos UV y de la intemperie; incluso aplicación de masilla selladora para juntas
+Colocada y terminada.|
+~D|ventMAD
+|cVentMAD\\1
+\M01B0140\\0.5
+\M01B0150\\0.5
+\%\\0.02
+\|
+~C|cVentMAD|m²|Frente de ventanas osciilobatientes en carpinteria exterior, de madera de riga Incluso cerco de riga del ancho de la fábrica + revestimiento, de 40 mm de espesor, tapajuntas de riga de 80x20 mm, junquillos de riga, precerco de pino insigne con tratamiento anticarcoma y protección antihumedad. Conjunto de herrajes en acero inoxidable, herraje perimetral de cierre y seguridad con nivel de seguridad WK1, según UNE-EN 1627, apertura mediante falleba oculta de palanca, manilla en colores estándar y apertura de microventilación, ajuste y colocación.  Lacado color satinado, con laca satinada de poliuretano aplicado a pistola, incluso lijado, limpieza del soporte y mano de fondo con Imprimación selladora, compuesto de una primera mano de impregnación para la protección preventiva de la madera contra hongos y ataques de insectos xilófagos y posterior aplicación de capa de terminación de 220 micras, acabado mate satinado, de alta resistencia frente a la acción de los rayos UV y de la intemperie; incluso aplicación de masilla selladora para juntas. Terminada.|391|190725|3|
+~T|cVentMAD|Frente de ventanas osciilobatientes en carpinteria exterior, de madera de riga
+Incluso cerco de riga del ancho de la fábrica + revestimiento, de 40 mm de espesor, tapajuntas de riga de 80x20 mm, junquillos de riga, precerco de pino insigne con tratamiento anticarcoma y protección antihumedad.
+Conjunto de herrajes en acero inoxidable, herraje perimetral de cierre y seguridad con nivel de seguridad WK1, según UNE-EN 1627, apertura mediante falleba oculta de palanca, manilla en colores estándar y apertura de microventilación, ajuste y colocación. 
+Lacado color satinado, con laca satinada de poliuretano aplicado a pistola, incluso lijado, limpieza del soporte y mano de fondo con Imprimación selladora, compuesto de una primera mano de impregnación para la protección preventiva de la madera contra hongos y ataques de insectos xilófagos y posterior aplicación de capa de terminación de 220 micras, acabado mate satinado, de alta resistencia frente a la acción de los rayos UV y de la intemperie; incluso aplicación de masilla selladora para juntas. Terminada.|
+~R|cVentMAD|3\170203_e1027\r\0.139\\|
+3\170604_e1027\r\0.028\\|
+|
+~X|cVentMAD|ce\6535.2530083\|
+~C|CLIM_01|m²|Doble acristalamiento "SAINT GOBAIN".|173.43||0|
+~T|CLIM_01|Acristalamiento SGG CLIMALIT PLUS PLANITHERM XN F2 44.2/12 aire/44.2 "SAINT GOBAIN", conjunto formado por vidrio exterior STADIP de 4+4 mm, compuesto por dos lunas de vidrio laminar de 4 mm unidas mediante una lámina incolora de butiral de polivinilo, con capa de baja emisividad térmica incorporada en la cara interior, cámara de aire deshidratada con perfil separador de aluminio y doble sellado perimetral, de 12 mm, y vidrio interior STADIP PROTECT de 4+4 mm, compuesto por dos lunas de vidrio laminar de 4 mm unidas mediante dos láminas incoloras de butiral de polivinilo, para hojas de vidrio de superficie entre 2 y 3 m²; 20 mm de espesor total, fijado sobre carpintería con acuñado mediante calzos de apoyo perimetrales y laterales, sellado en frío con silicona Sikasil WS-305-N "SIKA", compatible con el material soporte, para hojas de vidrio de superficie entre 2 y 3 m².
+Incluye: Colocación, calzado, montaje y ajuste en la carpintería. Sellado final de estanqueidad. Señalización de las hojas
+con p.p. de bandas vinílicas de señalización (2 franjas)|
+~D|CLIM_01
+|cCLIM_01\\1.006
+\C01BA0071\\0.58
+\E39E0020\\1
+\M01B0140\\0.308
+\M01B0150\\0.308
+\%\\0.02
+\|
+~R|CLIM_01|0\cCLIM_01\rp\0.0055\\|
+0\C01BA0071\rp\0.06\\|
+|
+~C|cCLIM_01|m²|Doble acristalamiento SGG CLIMALIT PLUS PLANITHERM XN F2 44.2/12 aire/44.2 "SAINT GOBAIN", conjunto formado por vidrio exterior STADIP de 4+4 mm, compuesto por dos lunas de vidrio laminar de 4 mm unidas mediante una lámina incolora de butiral de polivinilo, con capa de baja emisividad térmica incorporada en la cara interior, cámara de aire deshidratada con perfil separador de aluminio y doble sellado perimetral, de 12 mm, y vidrio interior STADIP PROTECT de 4+4 mm, compuesto por dos lunas de vidrio laminar de 4 mm unidas mediante dos láminas incoloras de butiral de polivinilo, para hojas de vidrio de superficie entre 2 y 3 m²; 28 mm de espesor total.|155.88||3|
+~R|cCLIM_01|3\170604_e1024\r\0.016\\|
+|
+~X|cCLIM_01|ler\17 02 02\m\40\v\0.04\ce\535.6456\eCO2\39.63728\|
+~C|C01BA0071|Ud|Cartucho de 310 ml de silicona sintética incolora Elastosil WS-305-N "SIKA" (rendimiento aproximado de 12 m por cartucho).|2.47||3|
+~R|C01BA0071|3\170203_e1001\r\0.1\\|
+|
+~X|C01BA0071|ler\17 09 04\m\0.45\v\0.0003\ce\87.088\eCO2\3.667\|
+~C|E39E0020|ud|Pequeño material|1.25|260923|3|
+~T|E39E0020|Pequeño material|
+~C|D23#||CARPINTERÍA DE ALUMINIO|2331.52|270320|0|
+~D|D23#
+|B-1\\3.47
+\P5\\1
+\|
+~C|B-1|m|B-04 Barandilla de vidrio y aluminio lacado tipo View Crystal Plus.|324.67||0|
+~T|B-1|Sistema de barandilla de vidrio View Crystal "CORTIZO", sin pasamanos, formado por perfil continuo en "U" de aleación de aluminio 6063 T6, acabado lacado en color estándar con el sello QUALICOAT, que garantiza el espesor y la calidad del proceso de lacado, probado para una carga de 0,8 kN/m aplicada sobre el borde superior del vidrio según CTE DB SE-AE, de altura 100 cm, vidrio templado laminar de seguridad, compuesto por dos lunas de 10 mm de espesor, unidas mediante cuatro láminas incoloras de butiral de polivinilo, de 0,38 mm de espesor cada una. Vidrio con cantos pulidos. Incluso anclaje mecánico de expansión de acero cincado para la fijación sobre la cara superior del forjado.
+Incluido Marcado de los puntos de fijación. Aplomado y nivelación. Fijación de los anclajes. Montaje de elementos complementarios.|
+~D|B-1
+|mt25dbc100da\\1
+\mt21ves015h\\1.1
+\M01A0010\\1.55
+\M01A0030\\1.55
+\%CD y MAux\\0.03
+\|
+~R|B-1|0\mt21ves015h\rp\0.0055\\|
+|
+~C|mt25dbc100da|m|Sistema de barandilla de vidrio View Crystal "CORTIZO", sin pasamanos, formado por perfil continuo en "U" de aleación de aluminio 6063 T6, acabado lacado en color estándar con el sello QUALICOAT, que garantiza el espesor y la calidad del proceso de lacado, probado para una carga de 0,8 kN/m aplicada sobre el borde superior del vidrio según CTE DB SE-AE, con calzos y cuñas de goma para la sujeción del vidrio perfil para drenaje y anclaje mecánico de expansión de acero cincado, de alta resistencia, para la fijación sobre la cara superior del forjado.|97.13||3|
+~C|mt21ves015h|m²|Vidrio templado laminar de seguridad, compuesto por dos lunas de 10 mm de espesor, unidas mediante cuatro láminas incoloras de butiral de polivinilo, de 0,38 mm de espesor cada una. Según UNE-EN ISO 12543-2, UNE-EN 14449 y UNE-EN 12150-1|150.3||3|
+~R|mt21ves015h|3\170604_e1060\r\0.016\\|
+|
+~X|mt21ves015h|ler\17 02 02\m\50\v\0.05\ce\669.3456\eCO2\49.53728\|
+~C|P5|Ud|P5 Puerta de aluminio|1137.01||0|
+~T|P5|Puerta de aluminio, serie Cor-2000 "CORTIZO", de una hoja practicable y fijo lateral.
+Dimensiones totales 1760x2130 mm, acabado anodizado
+Anodizado con el sello EWAA-EURAS, que garantiza el espesor y la calidad del proceso de anodizado, compuesta de hoja de 53 mm y marco de 45 mm, junquillos, galce, juntas de estanqueidad de EPDM, manilla estándar y herrajes, según UNE-EN 14351-1; transmitancia térmica del marco: Uh,m = desde 5,7 W/(m²K); espesor máximo del acristalamiento: 30 mm, con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase 9A, según UNE-EN 12208, y clasificación a la resistencia a la carga del viento clase C5, según UNE-EN 12210. 
+Precerco de aluminio
+Incluso patillas de anclaje para la fijación de la carpintería, sellador adhesivo y silicona neutra para sellado perimetral de las juntas exterior e interior, entre la carpintería y la obra. TSAC.
+Incluye: Ajuste final de las hojas. Sellado perimetral de la junta entre la carpintería exterior y el paramento. Realización de pruebas de servicio.
+Vidrio laminar de seguridad, compuesto por dos lunas de 4 mm de espesor unidas mediante una lámina incolora de butiral de polivinilo, de 0,38 mm de espesor, clasificación de prestaciones 2B2, según UNE-EN 12600, fijado sobre carpintería con acuñado mediante calzos de apoyo perimetrales y laterales, sellado en frío con silicona sintética incolora (no acrílica), compatible con el material soporte.
+Con señalización de 8 bandas de 100 mm de ancho en vinilo translúcido autoadhesivo, Romus ref 6465. Colocada.|
+~D|P5
+|cP5\\3.75
+\LVS010b\\3.54
+\CBANDA\\12
+\%CD y MAux\\0.02
+\|
+~C|cP5|m²|Puerta de aluminio, serie Cor-2000 "CORTIZO", dos hojas practicables, con apertura hacia el interior, dimensiones 1760x2130, acabado anodizado, con el sello EWAA-EURAS, que garantiza el espesor y la calidad del proceso de anodizado, compuesta de hoja de 53 mm y marco de 45 mm, junquillos, galce, juntas de estanqueidad de EPDM, manilla estándar y herrajes, según UNE-EN 14351-1; transmitancia térmica del marco: Uh,m = desde 5,7 W/(m²K); espesor máximo del acristalamiento: 30 mm, con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase 9A, según UNE-EN 12208, y clasificación a la resistencia a la carga del viento clase C5, según UNE-EN 12210. TSAC.|245||3|
+~T|cP5|Puerta de aluminio, serie Cor-2000 "CORTIZO", de una hoja practicable y fijo lateral.
+Dimensiones totales 1760x2130 mm, acabado P5. anodizado, con el sello EWAA-EURAS, que garantiza el espesor y la calidad del proceso de anodizado, compuesta de hoja de 53 mm y marco de 45 mm, junquillos, galce, juntas de estanqueidad de EPDM, manilla estándar y herrajes, según UNE-EN 14351-1; transmitancia térmica del marco: Uh,m = desde 5,7 W/(m²K); espesor máximo del acristalamiento: 30 mm, con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase 9A, según UNE-EN 12208, y clasificación a la resistencia a la carga del viento clase C5, según UNE-EN 12210, sin premarco y sin persiana. Incluso patillas de anclaje para la fijación de la carpintería, sellador adhesivo y silicona neutra para sellado perimetral de las juntas exterior e interior, entre la carpintería y la obra. TSAC.
+Precerco de aluminio
+Incluye: Ajuste final de las hojas. Sellado perimetral de la junta entre la carpintería exterior y el paramento. Realización de pruebas de servicio|
+~R|cP5|3\150101_e1026\r\0.212\\|
+3\170201_e1026\r\0.118\\|
+3\170203_e1026\r\0.152\\|
+3\170604_e1026\r\0.031\\|
+|
+~X|cP5|ce\2910.88991725\eCO2\216.80117581\|
+~C|LVS010b|m²|Vidrio laminar de seguridad.|46.48||0|
+~T|LVS010b|Vidrio laminar de seguridad, compuesto por dos lunas de 4 mm de espesor unidas mediante una lámina incolora de butiral de polivinilo, de 0,38 mm de espesor, clasificación de prestaciones 2B2, según UNE-EN 12600, fijado sobre carpintería con acuñado mediante calzos de apoyo perimetrales y laterales, sellado en frío con silicona sintética incolora (no acrílica), compatible con el material soporte.
+Incluye: Colocación, calzado, montaje y ajuste en la carpintería. Sellado final de estanqueidad. Señalización de las hojas.
+Criterio de medición de proyecto: Superficie de carpintería a acristalar, según documentación gráfica de Proyecto, incluyendo en cada hoja vidriera las dimensiones del bastidor.|
+~D|LVS010b
+|mt21ves010na\\1.006
+\mt21vva015a\\0.29
+\mt21vva021\\1
+\M01A0010\\0.344
+\M01B0150\\0.344
+\|
+~R|LVS010b|0\mt21ves010na\rp\0.011\\|
+0\mt21vva015a\rp\0.06\\|
+|
+~C|mt21ves010na|m²|Vidrio laminar de seguridad, compuesto por dos lunas de 4 mm de espesor unidas mediante una lámina incolora de butiral de polivinilo, de 0,38 mm de espesor, clasificación de prestaciones 2B2, según UNE-EN 12600. Según UNE-EN ISO 12543-2 y UNE-EN 14449|31.61||3|
+~R|mt21ves010na|3\170604_e1059\r\0.013\\|
+|
+~X|mt21ves010na|ler\17 02 02\m\20\v\0.02\ce\268.08705\eCO2\19.83029\|
+~C|mt21vva015a|Ud|Cartucho de 310 ml de silicona neutra, incolora, dureza Shore A aproximada de 23, según UNE-EN ISO 868 y recuperación elástica >=80%, según UNE-EN ISO 7389.|5.77||3|
+~R|mt21vva015a|3\170203_e1061\r\0.1\\|
+|
+~X|mt21vva015a|ler\17 09 04\m\0.45\v\0.0003\ce\87.088\eCO2\3.667\|
+~C|mt21vva021|Ud|Material auxiliar para la colocación de vidrios.|1.26||3|
+~C|CBANDA|ml|Banda vinilo autoadhesivo traslucido, de 50 mm de ancho, Romus ref 6465, colocada|2.619|270323|3|
+~T|CBANDA|banda vinilo autoadhesivo traslucido, de 50 mm de ancho, Romus ref 6465, colocada|
+~C|D25#||CARPINTERÍA DE ACERO Y CERRAJERIA|501.19||0|
+~D|D25#
+|FDD160\\7.25
+\|
+~C|FDD160|m|Pasamanos tubo acero inoxidable AISI 316, acabado pulido y abrillantado, de 43 mm de diámetro, con soportes y tornillos de acero inox.|67.12||0|
+~T|FDD160|Pasamanos recto formado por tubo hueco de acero inoxidable AISI 316, acabado pulido y abrillantado, de 43 mm de diámetro, con soportes del mismo material fijados al paramento mediante anclaje mecánico con tacos de nylon y tornillos de acero. Incluso p/p de replanteo de los soportes, fijación de los soportes al paramento y fijación del pasamanos a los soportes. Elaborado en taller y montado en obra.
+Incluye: Replanteo de los soportes. Fijación de los soportes al paramento. Fijación del pasamanos a los soportes.
+Criterio de medición de obra: Se medirá, a ejes, la longitud realmente ejecutada|
+~D|FDD160
+|C09EEA002\\2
+\C09EEA001\\1
+\M01B0010\\0.15
+\M01B0020\\0.15
+\%\\0.02
+\|
+~C|C09EEA002|Ud|Anclaje mecánico con taco de nylon y tornillo de acero inoxidable AISI 316, de cabeza avellanada.|0.82||3|
+~T|C09EEA002|Anclaje mecánico con taco de nylon y tornillo de acero inoxidable AISI 316, de cabeza avellanada.|
+~C|C09EEA001|m|Pasamanos recto formado por tubo hueco de acero inoxidable AISI 316, acabado pulido y abrillantado, de 43 mm de diámetro, con soportes del mismo material para su fijación al paramento.|59||3|
+~T|C09EEA001|Pasamanos recto formado por tubo hueco de acero inoxidable AISI 316, acabado pulido y abrillantado, de 43 mm de diámetro, con soportes del mismo material para su fijación al paramento.|
+~C|M01B0010|h|Oficial cerrajero|17.66||1|
+~T|M01B0010|Oficial cerrajero|
+~C|M01B0020|h|Ayudante cerrajero|16.74||1|
+~T|M01B0020|Ayudante cerrajero|
+~C|D28#||PINTURA Y ACABADOS|2912.47|270320|0|
+~D|D28#
+|D28AAA0100\\361.797
+\|
+~C|D28AAA0100|m²|Pintura plástica ecológica mate inodora, p/int, NÓVEX ECOLÓGICA, REVETÓN|7.82||0|
+~T|D28AAA0100|Pintura plástica ecológica mate y altamente trasnpirable para interiores, NOVEX ECOLÓGICA de Revetón o equivalente, blanca o de color, de resistencia al frote húmedo superior a 10.000 ciclos, aplicada a un mínimo de 2 manos sobre soporte limpio y con un consumo aproximado de 0,2 l/m² según ficha técnica del producto, incluso limpieza y preparación del soporte. Según criterio de medicón establecido en el presupuesto|
+~D|D28AAA0100
+|M01B0090\\0.18
+\M01B0100\\0.18
+\E35KA0050\\0.2
+\%CD y MAux\\0.03
+\|
+~C|E35KA0050|l|Pintura plástica acrílica mate inodora, p/int, NÓVEX ECOLÓGICA|7.16|150416|3|
+~T|E35KA0050|Pintura plástica acrílica mate inodora y de toxicidad reducida para decoración de interiores, rendimiento 10-12 m²/l y mano aplicada, (BLANCO/BASE BL), NÓVEX ECOLÓGICA de Revetón|
+~C|VAR#||VARIOS|349.29|090525|0|
+~D|VAR#
+|DF31G002d\\1
+\DF31G002c\\1
+\D07N0010\\1
+\REJILLA\\8
+\|
+~C|DF31G002d|ud|PLACAS A PARED - ASEOS ACCESIBLE|51.5|080224|0|
+~T|DF31G002d|PLACAS A PARED - ASEOS ACCESIBLE
+Placas en composite Blanco de 4 mm, con corte mediante sistema numérico cad cam. Vinilo de corte en color Azul corporativo acabado mate, con pictogramas ahuecados según boceto, aplicado en cara frontal de composite. Para fijar a pared con polímero.
+de 32 x 19 cm, incluso fijación.|
+~D|DF31G002d
+|M01A0010\\0.5
+\M01A0030\\0.5
+\C41AA031cb\\1
+\%CD y MA\\0.01
+\|
+~C|C41AA031cb|ud|PLACAS A PARED - ASEOS ACCESIBLE Y OSMOTIZADOS y accesorios|33.97|080224|3|
+~T|C41AA031cb|PLACAS A PARED - ASEOS ACCESIBLE Y OSMOTIZADOS y accesorios|
+~C|%CD y MA|%|Medios Aux y Costes Directos|0|051217|%|
+~T|%CD y MA|Medios Aux y Costes directos|
+~C|DF31G002c|ud|PLACAS A PARED - SALIDA ACCESIBLE|45.07|080224|0|
+~T|DF31G002c|PLACAS A PARED - SALIDA ACCESIBLE
+Placas en composite Blanco de 4 mm, con corte mediante sistema numérico cad cam. Vinilo de corte en color Azul corporativo acabado mate, con pictogramas ahuecados según boceto, aplicado en cara frontal de composite. Para fijar a pared con polímero.
+de 30 x 11 cm, incluso fijación.|
+~D|DF31G002c
+|M01A0010\\0.5
+\M01A0030\\0.5
+\C41AA031c\\1
+\%CD y MA\\0.01
+\|
+~C|C41AA031c|ud|PLACAS A PARED - SALIDA ACCESIBLE y accesorios|27.6|080224|3|
+~T|C41AA031c|PLACAS A PARED - SALIDA ACCESIBLE y accesorios|
+~C|D07N0010|ud|Limpieza recepcion final obras c/ DESMOR|118.97|260619|0|
+~T|D07N0010|Limpieza para la recepción final de obras, Con desmor de grupopuma o equivalente, comprendiendo lavado de pavimentos, rodapiés, alicatados, sanitarios, carpintería, cristalería... Y en general todo aquello que lo precise, desprendiendo las manchas de mortero, yeso, pintura... Incluso barrido y retirada de escombros a pie de carga. Lista la vivienda para su entrega|
+~D|D07N0010
+|M01A0030\\7
+\%CD y MAux\\0.03
+\|
+~C|REJILLA|ud|Hueco ventilación cocinas solanas para gas.|15.45|190725|0|
+~T|REJILLA|Hueco de ventilación  de cámara de aire, realizado con rejillas de aluminio de 14x24 cm, apertura de hueco y remate interior del mismo.|
+~D|REJILLA
+|E29H0050\\1
+\M01A0010\\0.3
+\M01A0030\\0.3
+\%CD y MAux\\0.03
+\|
+~C|E29H0050|ud|Rejilla vent. plást. bl. mosquitera, 14x24 cm|4.79|111023|3|
+~T|E29H0050|Rejilla vent. plástica blanca, mosquitera, de 14x24 cm, Gutiérrez Luna|
+~C|PCI#||PROTECCION CONTRAINCENDIOS|285.89|270821|0|
+~D|PCI#
+|01.3.1.5.1\\2
+\01.3.1.5.2\\1
+\01.3.1.3.1\\2
+\01.3.1.3.2\\1
+\|
+~C|01.3.1.5.1|ud|Extintor portátil ABC 27A/183 B de 6 Kg|49.78|101014|0|
+~T|01.3.1.5.1|Suministro e instalación de extintor portátil de polvo químico ABC polivalente antibrasa, con presión incorporada, de eficacia 27A-183B, con 6 kg de agente extintor, con manómetro y manguera con boquilla difusora. Totalmente instalado y probado.
+Incluye: Replanteo. Colocación y fijación del soporte. Colocación del extintor.|
+~D|01.3.1.5.1
+|E26BAA0020\\1
+\M01B0120\\0.15
+\%CD y MAux\\0.03
+\|
+~C|E26BAA0020|ud|Extint port polvo poliv 6 kg ABC|45.82|200120|3|
+~T|E26BAA0020|Extintor portátil de polvo polivalente, 6 kg, fuegos ABC, s/ UNE EN 3|
+~C|M01B0120|h|Ayudante instalador|16.74||1|
+~T|M01B0120|Ayudante instalador|
+~C|01.3.1.5.2|ud|Extintor portátil de CO2, 5 kg, fuegos BC|86.09|251114|0|
+~T|01.3.1.5.2|Extintor portátil de CO2, contra fuegos BC (incluso en presencia de tensión eléctrica), de 5 kg de agente extintor, con soporte, válvula y boquilla con difusor, incluídas fijaciones, colocado. Según C.T.E. DB SI.|
+~D|01.3.1.5.2
+|M01A0030\\0.2
+\E26BAC0020\\1
+\%CD y MAux\\0.03
+\|
+~C|E26BAC0020|ud|Extintor portátil CO2 fuegos BC 5 kg|80.28|101014|3|
+~T|E26BAC0020|Extintor portátil CO2 fuegos BC, 5 kg, s/ UNE EN 3|
+~C|01.3.1.3.1|Ud|Placa de señalización de equipos contra incendios|30.64|210718|0|
+~T|01.3.1.3.1|Suministro e instalación de placa de señalización luminiscente clase B de alta luminiscencia para señalizar equipos contra incendios, de 210x210 mm marca Implaser, clase B (según UNE 23035/4:2003), 150mcd/20mcd-2000 min 
+Incluso elementos de fijación. Según RIPCI y CTE.
+Incluye: Replanteo. Fijación al paramento.|
+~D|01.3.1.3.1
+|E26D0010\\1
+\E41B0010\\0.15
+\M01A0030\\0.2
+\%CD y MAux\\0.03
+\|
+~C|E26D0010|ud|Placa señaliz evac y medios móv extinc Al 297x210 mm|25.86|011019|3|
+~T|E26D0010|Placa señalización evacuación y medios móviles extinción aluminio 297x210 mm|
+~C|E41B0010|ud|p.p. pequeño material|3.95|110719|3|
+~T|E41B0010|p.p. pequeño material|
+~C|01.3.1.3.2|Ud|Placa de señalización de medios de evacuación|30.64|210718|0|
+~T|01.3.1.3.2|Suministro e instalación de placa de señalización luminiscente clase B de alta luminiscencia para señalización de evacuación, de 210x210 mm marca Implaser, clase B (según UNE 23035/4:2003), 150mcd/20mcd-2000 min.
+Incluso elementos de fijación. Según RIPCI y CTE.
+Incluye: Replanteo. Fijación al paramento.|
+~D|01.3.1.3.2
+|E26D0010\\1
+\E41B0010\\0.15
+\M01A0030\\0.2
+\%CD y MAux\\0.03
+\|
+~C|D18#||ELECTRICIDAD|17846.97||0|
+~D|D18#
+|D18H0020\\1
+\DF18H0071\\2
+\DF18NABC001\\1
+\DF18NABC002\\1
+\D18JAB0010\\4
+\D18JAB00102\\1
+\D18JAB00104\\2
+\D18JAB00105\\1
+\D18JEB0300\\7
+\D18JCB0010\\1
+\D34HA0060\\1
+\D34HA0010m\\11
+\LUM1\\8
+\LUM2\\2
+\LUM3\\3
+\CARRIL\\27
+\LUM4\\12
+\BEGUELLI\\8
+\D19AD0011\\1
+\D19AAAA0011\\8
+\DESHUM\\1
+\RACK\\1
+\|
+~C|D18H0020|ud|Cuadro distrib. vdas. electrif. elevada, 9200 W, sobretensiones tipo 2|372.48||0|
+~T|D18H0020|Cuadro de protección y distribución de viviendas, con grado de electrificación elevada, 9200 W, y protección contra sobretensiones tipo 2, formado por caja plástica de doble aislamiento autoextinguible, para empotrar,  GEWISS o equivalente, de 36 módulos (3x12), color blanco con puerta trasparente o fumé, incluso los dispositivos siguientes: 
+   - 1 interruptor general automático de corte omnipolar de 1+Nx40 A (P.C. 10 kA)
+   - 1 protector de sobretensiones 1P+N, 20 kA, tipo 2
+   - 1 portafusible seccionable 1P+N, 14x51, 690 V, 50 A  
+   - 2 interruptores diferenciales de 2x40 A, sensibilidad 30 mA
+   - 3 interruptores automáticos magnetotérmicos (PIA) de 1+Nx25 A (P.C. 6 kA)
+   - 1 interruptor automático magnetotérmico (PIA) de 1+Nx20 A (P.C. 6 kA)
+   - 4 interruptores automáticos magnetotérmicos (PIA) de 1+Nx16 A (P.C. 6 kA)
+   - 2 interruptor automático magnetotérmico (PIA) de 1+Nx10 A (P.C. 6 kA),
+incluso pequeño material, terminales, cableado de 6 mm², conexionado, señalización de los circuitos por medio de placas de plástico rígidas grabadas de forma indeleble, empotrado en paramento vertical e instalado s/RBT-02.|
+~D|D18H0020
+|M01B0070\\1.1
+\M01B0080\\1.1
+\E22FC0510\\1
+\E22HB0030\\1
+\E22HC0020\\2
+\E22HD0010\\2
+\E22HD0020\\4
+\E22HD0030\\1
+\E22HD0040\\3
+\E22HG0010\\1
+\E22HH0130\\1
+\E22HH0150\\2
+\|
+~C|E22FC0510|ud|Caja p/cuadro distrib. empotr IP40, 36 mód, pta transp bl, Gewis 40 CDi- CDKi|55.35|191214|3|
+~T|E22FC0510|Caja p/cuadro de distribución de empotrar con puerta transparente ahumada blanco leche, IP40, 36 módulos, Gewis serie 40 CDi-CDKi, ref. GW40239TB|
+~C|E22HB0030|ud|Interrupt gral automático 1P+Nx40 A, 10 kA, serie 90 MCB, Gewiss|18.05|310320|3|
+~T|E22HB0030|Interruptor general automático de corte omnipolar convencional 1P+Nx40 A (P.C. 10 kA), 2 mod. serie 90 MCB Ref. GW92031 de Gewiss|
+~C|E22HC0020|ud|Interruptor diferencial 2Px40A sensib 30 mA, Gewiss|16.54||3|
+~T|E22HC0020|Interruptor diferencial 2Px40A sensibilidad 30 mA, clase AC, 2 mód, p/viviendas, Gewiss, ref. GWD4456|
+~C|E22HD0010|ud|Interrupt automát magnet 1P+N x 10 A, 6kA, vdas, Gewiss|3.75||3|
+~T|E22HD0010|Interruptor automático magnetotérmico 1P+N x 10 A, 2 mód, curva C, 6kA, viviendas, Gewiss ref. GW91526|
+~C|E22HD0020|ud|Interrupt automát magnet 1P+N x 16 A, 6kA, vdas, Gewiss|3.75||3|
+~T|E22HD0020|Interruptor automático magnetotérmico 1P+N x 16 A, 2 mód, curva C, 6kA, viviendas, Gewiss ref. GW91527|
+~C|E22HD0030|ud|Interrupt automát magnet 1P+N x 20 A, 6kA, vdas, Gewiss|3.75||3|
+~T|E22HD0030|Interruptor automático magnetotérmico 1P+N x 20 A, 2 mód, curva C, 6kA, viviendas, Gewiss ref. GW91528|
+~C|E22HD0040|ud|Interrupt automát magnet 1P+N x 25 A, 6kA, vdas, Gewiss|3.75||3|
+~T|E22HD0040|Interruptor automático magnetotérmico 1P+N x 25 A, 2 mód, curva C, 6kA, viviendas, Gewiss ref. GW91529|
+~C|E22HG0010|ud|Protector de sobretensiones 1P+N, 20 kA, tipo 2, Gewiss|145|220416|3|
+~T|E22HG0010|Protector de sobretensiones 1P+N, 20 kA, tipo 2, 2 módulos, ref. GWD6407 Gewiss|
+~C|E22HH0130|ud|Portafusible seccionable 1P+N, 14x51, 690 V, 50 A, Gewiss|36.9|220416|3|
+~T|E22HH0130|Portafusible seccionable 1P+N, 14x51, 690 V, 50 A, 3 mód. ref. GW96217, Gewiss|
+~C|E22HH0150|ud|Fusible 14X51 gG 50A|4.38|220416|3|
+~T|E22HH0150|Fusible 14X51 gG 50A|
+~C|DF18H0071|ud||10.23|130923|0|
+~T|DF18H0071|Caja derivación y conexión de empotrar, 294x152x70 mm, Gewiss ref. GW48007, colocada.|
+~D|DF18H0071
+|M01A0010\\0.15
+\M01A0030\\0.15
+\E22FD0210\\1
+\%CD y MAux\\0.03
+\|
+~C|E22FD0210|ud|Caja registro PT-7 294x152x70 mm, Gewiss|4.82|010316|3|
+~T|E22FD0210|Caja derivación y conexión de empotrar, 294x152x70 mm, Gewiss ref. GW48007|
+~C|DF18NABC001|ud|Detector de movimiento y sensor de luminosidad|135.25|220114|0|
+~T|DF18NABC001|Detector de movimiento y sensor de luminosidad, colocado en techo y de 360 grados,
+modelo CDO ó CDM 360 de schneider o similar, con radio de acción de 10 metros de 5 a 180
+seg de temporización y 5 a 300 lux de luminosidad, para instalación en interior, acabado
+color negro, con p.p. de canalización y cableado, incluyendo pequeño material y
+conexionado eléctrico, totalmente instalado según REBT y funcionando|
+~D|DF18NABC001
+|M01B0070\\0.5
+\M01B0080\\0.5
+\E22FE0010\\1
+\E22CAD0410\\8
+\E22IA0020\\21
+\E22FD0020\\1
+\C17ABC002\\1
+\%CD y MAux\\0.03
+\|
+~C|E22FE0010|ud|Caja empotrar universal enlazable 60 mm|0.61||3|
+~T|E22FE0010|Caja empotrar universal enlazable 60 mm|
+~C|E22CAD0410|m|Tubo de PVC flexible, corrugado, reforzado D20 mm categ 2321|0.69|260220|3|
+~T|E22CAD0410|Tubo curvable de PVC, transversalmente elástico, corrugado, forrado, de color negro, de 20 mm de diámetro nominal, para canalización empotrada en obra de fábrica (paredes y techos). Resistencia a la compresión 320 N, resistencia al impacto 2 julios, temperatura de trabajo -5°C hasta 60°C, con grado de protección IP547 según UNE 20324, propiedades eléctricas: aislante, no propagador de la llama. Según UNE-EN 61386-1 y UNE-EN 61386-22.|
+~C|E22IA0020|m|Conductor cobre H07Z1-K(AS), 750 V, CPR Cca-s1b,d1,a1 unipolar 1,5 mm²|0.24||3|
+~T|E22IA0020|Cable eléctrico unipolar, de alta deslizabilidad, tipo H07Z1-K (AS), tensión nominal 450/750 V, de alta seguridad en caso de incendio (AS), reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre recocido, flexible (clase 5), de 1x1,5 mm² de sección, aislamiento material termoplástico libre de halógenos tipo TI-7. Norma diseño UNE 211002; UNE-EN 50525-3-31|
+~C|E22FD0020|ud|Caja deriv 100x100x50 mm IP 55, Gewiss|1.93||3|
+~T|E22FD0020|Caja derivación 100x100x50 mm, IP 55, ref. GW44024 de Gewiss|
+~C|C17ABC002|ud|Detector de movimiento y sensor de luminosidad, colocado en techo y de 360 grados, modelo CDO ó CDM 360 de schneider, con radio de acción de 10 metros de 5 a 180 seg de temporización y 5 a 300 lux de luminosidad,|101.01|200114|3|
+~T|C17ABC002|Detector de movimiento y sensor de luminosidad, colocado en techo y de 360 grados,
+modelo CDO ó CDM 360 de schneider, con radio de acción de 10 metros de 5 a 180
+seg de temporización y 5 a 300 lux de luminosidad,|
+~C|DF18NABC002|ud|Sistema de aviso para asistencia en baños|312.78|220114|0|
+~T|DF18NABC002|Sistema de aviso para asistencia a personas con movilidad reducida, con piloto de verificación de recepción de la señal desde el puesto de control, según CTE DB SUA3, marca ELSO de Scheneider o equivalente,  compuesto por 2 botones de activacion, botón de rearme, señal optico/acustica, controlador y furnte, alimentador ELG740174 – Elso – 4013984196016, DE 33842582, incluyendo mecanismos, cajas, soportes y placas, con p.p. de línea formada por conductor de Cu libre de halógenos, no propagador de la llama y con emisión de humos de opacidad reducida, ES07Z1-K 450/750V ( Cca-s1b,d1,a1 s/CPR) de 2x1x1.5 mm², según normas UNE 211002, 20432, 50265, 50267 y 50268, tipo Exzhellent XXI, Afumex 750 o similar, en tubo flexible reforzado empotrado de Ø25 mm, no propagador de la llama, incluida ayuda de albañileria, instalado|
+~D|DF18NABC002
+|M01B0070\\1
+\M01B0080\\1
+\E22FE0010\\1
+\E22CAD0410\\7
+\E22IA0020\\21
+\E22FD0020\\1
+\C17ABC002b\\1
+\%CD y MAux\\0.03
+\|
+~C|C17ABC002b|ud|Kit Sistema de aviso para asistencia a personas con movilidad reducida, con piloto de verificación de recepción de la señal desde el puesto de control, según CTE DB SUA3, marca ELSO de Scheneider o equivalente,  compuesto por 2 botones de activacion, botón de rearme, señal optico/acustica, controlador y furnte, alimentador ELG740174 – Elso – 4013984196016, DE 33842582|256.86|200114|3|
+~T|C17ABC002b|Kit Sistema de aviso para asistencia a personas con movilidad reducida, con piloto de verificación de recepción de la señal desde el puesto de control, según CTE DB SUA3, marca ELSO de Scheneider o equivalente,  compuesto por 2 botones de activacion, botón de rearme, señal optico/acustica, controlador y furnte, alimentador ELG740174 – Elso – 4013984196016, DE 33842582|
+~C|D18JAB0010|ud|Punto de luz sencillo Jung-LS 990 blanco alpino|79.19|180319|0|
+~T|D18JAB0010|Punto de luz sencillo en alumbrado interior, con caja, mecanismo, tecla y marco, blanco alpino, Jung-LS 990 o equivalente, con p.p. de tubo flexible corrugado (s/norma UNE-EN 61386-22)  D 20 mm, cableado con cable cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 1,5 mm², caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas. Instalado s/RBT-02.|
+~D|D18JAB0010
+|M01B0070\\0.4
+\M01B0080\\0.4
+\E22FE0010\\1
+\E22CAD0410\\8
+\E22IA0020\\24
+\A07B0010\\8
+\E22JDA0010\\1
+\E22JDB0010\\1
+\E22JDC0010\\1
+\E22FD0025\\1
+\%CD y MAux\\0.03
+\|
+~C|E22JDA0010|ud|Mecanismo interruptor unipolar, 10 A, JUNG serie LS|6.62|140319|3|
+~T|E22JDA0010|Mecanismo interruptor unipolar, 10 A, ref. 501 U, serie LS de JUNG|
+~C|E22JDB0010|ud|Tecla sencilla blanco alpino, JUNG serie LS 990|4.18|140319|3|
+~T|E22JDB0010|Tecla sencilla p/interruptor, conmutador, cruce y pulsador, blanco alpino, ref. LS 990 WW, serie LS 990 de JUNG|
+~C|E22JDC0010|ud|Marco 1 elemento, blanco alpino, JUNG serie LS|2.9|011216|3|
+~T|E22JDC0010|Marco 1 elemento, blanco alpino, ref. LS981WW, JUNG serie LS|
+~C|E22FD0025|ud|Caja deriv 100x100x50 mm IP 55|1.93|300921|3|
+~T|E22FD0025|Caja derivación 100x100x50 mm, IP 55|
+~C|D18JAB00102|ud|Punto de luz sencillo Jung-LS 990 blanco alpino (2 puntos accionados con un mismo interruptor)|89.16|180319|0|
+~T|D18JAB00102|Punto de luz sencillo (2 puntos accionados con un mismo interruptor) en alumbrado interior, con caja, mecanismo, tecla y marco, blanco alpino, Jung-LS 990 o equivalente, con p.p. de tubo flexible corrugado (s/norma UNE-EN 61386-22)  D 20 mm, cableado con cable cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 1,5 mm², caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas. Instalado s/RBT-02.|
+~D|D18JAB00102
+|M01B0070\\0.5
+\M01B0080\\0.5
+\E22FE0010\\1
+\E22CAD0410\\8
+\E22IA0020\\50
+\A07B0010\\8
+\E22JDA0010\\1
+\E22JDB0010\\1
+\E22JDC0010\\1
+\E22FD0025\\1
+\%CD y MAux\\0.03
+\|
+~C|D18JAB00104|ud|Punto de luz sencillo Jung-LS 990 blanco alpino (4 puntos accionados con un mismo interruptor)|97.97|180319|0|
+~T|D18JAB00104|Punto de luz sencillo (4 puntos accionados con un mismo interruptor)en alumbrado interior, con caja, mecanismo, tecla y marco, blanco alpino, Jung-LS 990 o equivalente, con p.p. de tubo flexible corrugado (s/norma UNE-EN 61386-22)  D 20 mm, cableado con cable cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 1,5 mm², caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas. Instalado s/RBT-02.|
+~D|D18JAB00104
+|M01B0070\\0.4
+\M01B0080\\0.4
+\E22FE0010\\1
+\E22CAD0410\\8
+\E22IA0020\\100
+\A07B0010\\8
+\E22JDA0010\\1
+\E22JDB0010\\1
+\E22JDC0010\\1
+\E22FD0025\\1
+\%CD y MAux\\0.03
+\|
+~C|D18JAB00105|ud|Punto de luz sencillo Jung-LS 990 blanco alpino (5 puntos accionados con un mismo interruptor)|103.91|180319|0|
+~T|D18JAB00105|Punto de luz sencillo (5 puntos accionados con un mismo interruptor)en alumbrado interior, con caja, mecanismo, tecla y marco, blanco alpino, Jung-LS 990 o equivalente, con p.p. de tubo flexible corrugado (s/norma UNE-EN 61386-22)  D 20 mm, cableado con cable cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 1,5 mm², caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas. Instalado s/RBT-02.|
+~D|D18JAB00105
+|M01B0070\\0.4
+\M01B0080\\0.4
+\E22FE0010\\1
+\E22CAD0410\\8
+\E22IA0020\\124
+\A07B0010\\8
+\E22JDA0010\\1
+\E22JDB0010\\1
+\E22JDC0010\\1
+\E22FD0025\\1
+\%CD y MAux\\0.03
+\|
+~C|D18JEB0300|ud|Toma de corriente schuko c/seg 10-16 A Jung-LS 990 blanco alpino|61.29|180319|0|
+~T|D18JEB0300|Toma de corriente empotrada schuko de 10-16 A toma de tierra lateral y dispositivo de seguridad, instalada con cable de cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 2,5 mm² de sección nominal, empotrado y aislado bajo tubo flexible corrugado (s/norma UNE-EN 61386-22) D 20 mm, incluso caja, mecanismo y marco, blanco alpino, Jung-LS 990 o equivalente, caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas, s/RBT-02.|
+~D|D18JEB0300
+|M01B0070\\0.4
+\M01B0080\\0.4
+\E22FE0010\\1
+\E22JDA0060\\1
+\E22JDC0010\\1
+\E22CAD0410\\5
+\A07B0010\\5
+\E22IA0030\\15
+\E22FD0025\\1
+\|
+~C|E22JDA0060|ud|Base enchufe Schuko, 10-16 A, blanco alpino, JUNG serie LS|11.14|140319|3|
+~T|E22JDA0060|Base enchufe Schuko, 10-16 A, blanco alpino, ref. LS 1521 KI WW, serie LS de JUNG|
+~C|E22IA0030|m|Conductor cobre H07Z1-K(AS),750 V, CPR Cca-s1b,d1,a1 unipolar 2,5 mm²|0.35||3|
+~T|E22IA0030|Cable eléctrico unipolar, de alta deslizabilidad, tipo H07Z1-K (AS), tensión nominal 450/750 V, de alta seguridad en caso de incendio (AS), reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre recocido, flexible (clase 5), de 1x2,5 mm² de sección, aislamiento material termoplástico libre de halógenos tipo TI-7. Norma diseño UNE 211002; UNE-EN 50525-3-31|
+~C|D18JCB0010|ud|Punto de luz conmutado Jung-LS 990 blanco alpino|114.4|180319|0|
+~T|D18JCB0010|Punto de luz conmutado en alumbrado interior con cajas, mecanismos, teclas y marcos, blanco alpino, Jung-LS 990 o equivalente, con p.p. de tubo flexible corrugado (s/norma UNE-EN 61386-22) D 20 mm, cableado con cable de cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 1,5 mm², cajas de derivación empotradas y pequeño material, incluso apertura de rozas y recibido de tubos y cajas. Instalado s/RBT-02.|
+~D|D18JCB0010
+|M01B0070\\0.5
+\M01B0080\\0.5
+\E22FE0010\\2
+\E22CAD0410\\10
+\E22IA0020\\40
+\A07B0010\\10
+\E22JDA0030\\2
+\E22JDB0010\\2
+\E22JDC0010\\2
+\E22FD0025\\2
+\|
+~C|E22JDA0030|ud|Mecanismo conmutador, 10 A, JUNG serie LS|8.48|140319|3|
+~T|E22JDA0030|Mecanismo conmutador, 10 A, ref. 506U, serie LS de JUNG|
+~C|D34HA0060|ud|Toma TV-FM terrestre, recepción individual, Gewiss System-Virna|75.53||0|
+~T|D34HA0060|Toma TV-FM terrestre, para recepción individual, colocada, compuesta por caja, placa y mecanismo Gewiss System-Virna o equivalente, incluso p.p. de canalización con tubo PVC flexible reforzado D 25 mm, cableado con cable coaxial aislado de TV-FM de 75 ohmios, apertura de rozas, recibido de cajas y tubos.|
+~D|D34HA0060
+|M01B0070\\0.35
+\M01B0080\\0.35
+\E22JCA0100\\1
+\E22JCD0010\\1
+\E22FE0020\\1
+\E22CAD0420\\5
+\E19BFCA0020\\5
+\A07B0010\\5
+\%CD y MAux\\0.03
+\|
+~C|E22JCA0100|ud|Toma TV tradicional 1 mód Gewiss System|25.82||3|
+~T|E22JCA0100|Toma de TV tradicional Gewiss System, 1 módulo, ref. GW20382|
+~C|E22JCD0010|ud|Placa 1 módulo, blanco nube, Gewiss System-Virna|2.2||3|
+~T|E22JCD0010|Placa 1 módulo, Gewiss System-Virna, blanco nube, ref. GW22101|
+~C|E22FE0020|ud|Caja empotrar rectang 1 a 3 mód, Gewiss|0.67||3|
+~T|E22FE0020|Caja empotrar rectangular, 1 a 3 módulos, ref. GW24403 Gewiss|
+~C|E22CAD0420|m|Tubo de PVC flexible, corrugado, reforzado D25 mm categ 2321|0.93|260220|3|
+~T|E22CAD0420|Tubo curvable de PVC, transversalmente elástico, corrugado, forrado, de color negro, de 25 mm de diámetro nominal, para canalización empotrada en obra de fábrica (paredes y techos). Resistencia a la compresión 320 N, resistencia al impacto 2 julios, temperatura de trabajo -5°C hasta 60°C, con grado de protección IP547 según UNE 20324, propiedades eléctricas: aislante, no propagador de la llama. Según UNE-EN 61386-1 y UNE-EN 61386-22.|
+~C|E19BFCA0020|m|Cable coaxial 75 Ohm 0,17dB/m 860 MHz; 0.28 dB/m 2150 MHz Cu / Cu Eca, Fagor|1.14||3|
+~T|E19BFCA0020|Cable coaxial 75 Ohm 0.17dB/m 860 MHz; 0.28 dB/m 2150 MHz Cu / Cu Eca. Carrete cartón. PVC blanco. Ø 1,13.mm. Modelo CCF SAT Eca 100m. Ref. 84164. Fagor.|
+~C|D34HA0010m|ud|Kit puesto de trabajo de pared 3 módulos para 4 RJ45, blanco|369.12|180625|0|
+~T|D34HA0010m|Kit CIMA de SIMON o equivalente, puesto de trabajo de pared 3 módulos, acabado blanco (ref.51000305-030) compuesto por 1 Base doble Schuko embornamiento por corte 1 Click ® con led, acabado blanco, 1 Base doble Schuko embornamiento por corte 1 Click ® con led, acabado rojo y 2 placas planas de voz y datos con guardapolvo para 4 conectores RJ45, acabado blanco.
+Caja tipo CIMA de SIMON de 4 módulos CIMA dobles, para instalación empotrada en pared, 4VD+2TN+2TS equipando:
+- 1Ud. base doble schuko en acabado blanco, con piloto indicador de tensión.
+- 1Ud. base doble schuko bicolor, rojo y blanco con piloto indicador de tensión.
+- 1Uds. placa plana CIMA de Voz y Datos prevista para alojar 2 conectores RJ45 6 UTP, con guardapolvo de cierre automático, en acabado blanco.
+Incluyendo caja de emportar, marco en blanco, placas separadoras, conector de tierra, elementos auxiliares, p.p. de DOS CIRCUITOS de alimentación desde cuadro eléctrico realizado cada uno de ellos con conductores Cu 2x(1x2,5mm2)+T 750 V. tipo H07Z1-K(AS) UNE 211002. Clase min.CPR Cca-s1b,d1,a1 con tubo de PVC corrugado reforzado de Ømétrico 25/32mm y dos tubos adicionales de Ø32mm. previstos para cableado estructurado, en instalación empotrada, incluso cajas de registro, apertura y cierre de rozas y recibido de cajas. Totalmente recibida, instalada, conectada y probada.|
+~D|D34HA0010m
+|PSIM51000305-030\\1
+\PSIM51020103-039O\\1
+\M01B0070\\2.08
+\M01B0080\\1.36
+\PSIMPEQMAT\\1
+\E22JDA0060\\4
+\E22CAD0410\\5
+\A07B0010\\5
+\E22IA0030\\60
+\E22JDA0150\\4
+\E19CAA0010\\40
+\%CD y MAux\\0.03
+\|
+~C|PSIM51000305-030|u|Kit puesto trabajo caja pared 3 módulos|75|180625|3|
+~C|PSIM51020103-039O|u|Cajetín de empotrar 3 módulos|16.37|180625|0|
+~D|PSIM51020103-039O
+|PSIM51020103-039\\1
+\|
+~C|PSIM51020103-039|u|Cajetín de empotrar 3 módulos|16.37|180625|3|
+~C|PSIMPEQMAT|u|Pequeño material|0.36|180625|3|
+~C|E22JDA0150|ud|Toma telefónica RJ45, 8 polos, JUNG serie LS|19.47|011216|3|
+~T|E22JDA0150|Toma telefónica RJ45 de 8 polos, ref. UAE 8 UPO, JUNG serie LS|
+~C|E19CAA0010|m|Cable de datos UTP, categoria 6 LSFH Gris, Fagor|0.95||3|
+~T|E19CAA0010|Cable estructurado de datos UTP, Cu, Clase Dc, categoria 6 LSFH Gris, mod. CLN CA6 CU AWG23 Dca, ref. 84170, Fagor|
+~C|LUM1|ud|Luminaria led de empotrar marca proyectos técnicos de iluminación(pti) modelo PTI-150216 LLE CDP.|187.67|220114|0|
+~T|LUM1|Luminaria led de empotrarmarca Proyectos Técnicos de Iluminación modelo PTI-150216 LLE CDP de 34W 230V 5400LM 4000K o 3000K en color blanco. Colocado en hueco de falso techo incluso recorte de falso techo si fuera necesario. Totalmente equipada, incluso instalación y conexionado, según REBT-02.|
+~D|LUM1
+|M01B0070\\0.5
+\M01B0080\\0.5
+\C17ABC0001\\1
+\%CD y MAux\\0.03
+\|
+~C|C17ABC0001|ud|Luminaria led de empotrar marca proyectos técnicos de iluminación(pti) modelo pti-150216 LLE CDP|165|200114|3|
+~T|C17ABC0001|Luminaria led de empotrar marca proyectos técnicos de iluminación(pti) modelo pti-150216 LLE CDP|
+~C|LUM2|ud|Regleta estanca led marca Trilux modelo 2315 G4 1200mm-840 et pc de 38w/26w  mt pc 4000lm 2600lm con driver multipotencia. ip65 ik08|76.43|220114|0|
+~T|LUM2|Regleta estanca led marca Trilux modelo 2315 G4 1200mm-840 et pc de 38w/26w  mt pc 4000lm 2600lm con driver multipotencia. ip65 ik08. Colocado en hueco de falso techo incluso recorte de falso techo si fuera necesario. Totalmente equipada, incluso instalación y conexionado, según REBT-02.|
+~D|LUM2
+|M01B0070\\0.5
+\M01B0080\\0.5
+\C17ABC0002\\1
+\%CD y MAux\\0.03
+\|
+~C|C17ABC0002|ud|Regleta estanca led marca Trilux modelo 2315 G4 1200mm-840 et pc de 38w/26w  mt pc 4000lm 2600lm con driver multipotencia. ip65 ik08|57|200114|3|
+~T|C17ABC0002|Regleta estanca led marca Trilux modelo 2315 G4 1200mm-840 et pc de 38w/26w  mt pc 4000lm 2600lm con driver multipotencia. ip65 ik08|
+~C|LUM3|ud|Downlight led, modelo PTI-KNO 175mm.|86.73|220114|0|
+~T|LUM3|Downlight led,  marca Proyectos Técnicos de Iluminación modelo PTI-KNO 175mm de 18w 230v 2400lm 4000k, en color blanco, difusor opal, driver sin regulación. Colocado en hueco de falso techo incluso recorte de falso techo si fuera necesario. Totalmente equipada, incluso instalación y conexionado, según REBT-02.|
+~D|LUM3
+|M01B0070\\0.5
+\M01B0080\\0.5
+\C17ABC0003\\1
+\%CD y MAux\\0.03
+\|
+~C|C17ABC0003|ud|Downlight led, modelo PTI-KNO 175mm.|67|200114|3|
+~T|C17ABC0003|Downlight led, modelo PTI-KNO 175mm.|
+~C|CARRIL|m|Carril electrificado trifásico (3 encendidos) a 230v en color blanco.|72.77|220114|0|
+~T|CARRIL|Carril electrificado trifásico (3 encendidos) a 230v en color blanco, incluso p.p. de toma de corriente y tapa final. Colocado. Totalmente equipada, incluso instalación y conexionado, según REBT-02.|
+~D|CARRIL
+|M01B0070\\0.5
+\M01B0080\\0.5
+\C17ABC0008\\1
+\%CD y MAux\\0.03
+\|
+~C|C17ABC0008|m|Carril electrificado trifásico(3 encendidos) a 230v en color blanco.|53.45|200114|3|
+~T|C17ABC0008|Carril electrificado trifásico(3 encendidos) a 230v en color blanco.|
+~C|LUM4|ud|Luminaria para montaje en carril electrificado marca Proyectos Técnicos de Iluminación modelo PTI-2287214 LLE CRI90 Daisy|259.77|220114|0|
+~T|LUM4|Luminaria para montaje en carril electrificado marca Proyectos Técnicos de Iluminación modelo PTI-2287214 LLE CRI90 Daisy de 30w 3600lm 4000k en color blanco. Lentes Daisy en color blanco, con óptica medium para mayor efi-ciencia. Driver interno sin regulación. Adaptadores a carril integrados para conexión eléctrica. directa. Colocado en hueco de falso techo incluso recorte de falso techo si fuera necesario. Totalmente equipada, incluso instalación y conexionado, según REBT-02.|
+~D|LUM4
+|M01B0070\\0.5
+\M01B0080\\0.5
+\C17ABC0004\\1
+\%CD y MAux\\0.03
+\|
+~C|C17ABC0004|ud|Luminaria para montaje en carril electrificado marca Proyectos Técnicos de Iluminación modelo PTI-2287214 LLE CRI90 Daisy|235|200114|3|
+~T|C17ABC0004|Luminaria para montaje en carril electrificado marca Proyectos Técnicos de Iluminación modelo PTI-2287214 LLE CRI90 Daisy|
+~C|BEGUELLI|ud|Luminaria emerg/señal. empotrada en techo LED de 250 lúmenes, Beghelli modelo Modula Easy Practica|105.42|290808|0|
+~T|BEGUELLI|Luminaria de emergencia y señalización empotrada en techo LED de 250 lúmenes, con autonomía de 1 hora, Beghelli modelo Modula Easy Practica de 2w IP42 400k, incluso caja de empotramiento para Modula Easy ref. 18580 en color blanco, conforme a las normas de obligado cumplimiento UNE/EN 60 598.2.22 y UNE 20392, incluso p.p. de línea de cable de cobre H07Z1-K, 750 V, CPR Cca-s1b,d1,a1 de 1,5 mm² de sección nominal, bajo tubo flexible reforzado D 20 mm, caja de derivación empotrada, totalmente equipada, incluso instalación y conexionado, según REBT-02|
+~D|BEGUELLI
+|M01B0070\\1
+\M01B0080\\1
+\cBEGUELLI\\1
+\CajaModula\\1
+\E20.1157\\0.05
+\%CD y MAux\\0.03
+\|
+~C|cBEGUELLI|ud|Luminaria emerg/señal. empotrada en techo LED de 250 lúmenes, Beghelli modelo Modula Easy Practica|39.45|290808|3|
+~T|cBEGUELLI|Luminaria emerg/señal. empotrada en techo LED de 250 lúmenes, Beghelli modelo Modula Easy Practica|
+~C|CajaModula|ud|Caja para empotrar para Modula Easy ref. 18580|27|290808|3|
+~T|CajaModula|Caja para empotrar para Modula Easy ref. 18580|
+~C|E20.1157|ud|pequeño material y cableado|30|290808|3|
+~T|E20.1157|pequeño material y cableado|
+~C|D19AD0011|ud|Extractor para baño.|69.98||0|
+~T|D19AD0011|Extractor para baño formado por ventilador helicoidal extraplano, velocidad 2350 r.p.m., potencia máxima de 9 W, caudal de descarga libre 80 m³/h, nivel de presión sonora de 33 dBA, de dimensiones 121x94x121 mm, dcolor blanco, motor para alimentación monofásica a 230 V y 50 Hz de frecuencia. Incluso accesorios y elementos de fijación.
+Incluye: Replanteo. Colocación y fijación. Conexionado y comprobación de su correcto funcionamiento.|
+~D|D19AD0011
+|mt42ebs070a\\1
+\M01A0010\\0.5
+\%CD y MAux\\0.03
+\|
+~C|mt42ebs070a|Ud|Ventilador helicoidal extraplano, velocidad 2350 r.p.m., potencia máxima de 9 W, caudal de descarga libre 80 m³/h, nivel de presión sonora de 33 dBA, de dimensiones 121x94x121 mm, diámetro de salida 94 mm, color blanco, motor para alimentación monofásica a 230 V y 50 Hz de frecuencia.|59.17||3|
+~R|mt42ebs070a|3\150101_e1063\r\1.32\\|
+|
+~X|mt42ebs070a|ce\6.41728\eCO2\1.53388\|
+~C|D19AAAA0011|m|Conducto de PVC.|20.98||0|
+~T|D19AAAA0011|Conducto de ventilación, formado por tubo liso de PVC, de 110 mm de diámetro exterior, pegado mediante adhesivo, colocado en posición horizontal. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.
+Incluye: Replanteo del recorrido del conducto y de la situación de los elementos de sujeción. Presentación en seco de tubos y piezas especiales. Fijación del material auxiliar para montaje y sujeción a la obra. Montaje, conexionado y comprobación de su correcto funcionamiento.|
+~D|D19AAAA0011
+|mt42cvp420c\\1
+\mt42cvp020ce\\1
+\mt11var009\\0.04
+\mt11var010\\0.02
+\M01B0110\\0.45
+\M01B0120\\0.39
+\%CD y MAux\\0.03
+\|
+~R|D19AAAA0011|0\mt11var009\rp\0.0275\\|
+|
+~C|mt42cvp420c|Ud|Material auxiliar para montaje y sujeción a la obra de los conductos de PVC, de 110 mm de diámetro exterior.|0.14||3|
+~C|mt42cvp020ce|m|Tubo liso de PVC, de 110 mm de diámetro exterior, con extremo abocardado, según UNE-EN 1329-1, con el precio incrementado el 20% en concepto de accesorios y piezas especiales.|3.29||3|
+~C|mt11var009|l|Líquido limpiador para pegado mediante adhesivo de tubos y accesorios de PVC.|37.6||3|
+~R|mt11var009|3\170203_e1028\r\0.032\\|
+|
+~X|mt11var009|ler\20 01 30\m\1\v\0.001\ce\3.81896\eCO2\0.20172\|
+~C|mt11var010|l|Adhesivo para tubos y accesorios de PVC.|47.92||3|
+~C|M01B0110|h|Oficial instalador|17.66||1|
+~T|M01B0110|Oficial instalador|
+~C|DESHUM|ud|Disipositivo humedad capilar MURSEC ECO R-8|2811.28|090625|0|
+~T|DESHUM|Disipositivo humedad capilar MURSEC ECO R-8 multifrecuencia de electro-ósmosis inalámbrica. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.
+Incluye: Montaje, conexionado y comprobación de su correcto funcionamiento.|
+~D|DESHUM
+|CDESHUM\\1
+\M01B0110\\1
+\M01B0120\\1
+\%CD y MAux\\0.03
+\|
+~C|CDESHUM|ud|CDESHUM|2695|020725|3|
+~T|CDESHUM|CDESHUM|
+~C|RACK|ud|RACK 19" 18U 600X600X900MM SERIE DELTA VOLTEN|212.39|180725|0|
+~T|RACK|armario RACK 19" 18U 600X600X900MM SERIE DELTA VOLTEN
+Referencia: VL1429
+EAN: 8435156767101
+incluye accesorios: 
+• 1 ventidador, 1 estante, tornillos.
+• Orificios de rueda adicionales en la parte inferior de los bastidores (no incluye ruedas).
+• Medidas: 600 x 600 x 988 mm
+colocado|
+~D|RACK
+|M01B0110\\0.5
+\M01B0120\\0.5
+\CRACK\\1
+\%CD y MAux\\0.03
+\|
+~C|CRACK|ud|armario RACK 19" 18U 600X600X900MM SERIE DELTA VOLTEN|189|180725|3|
+~T|CRACK|armario RACK 19" 18U 600X600X900MM SERIE DELTA VOLTEN
+Referencia: VL1429
+EAN: 8435156767101
+incluye accesorios: 
+• 1 ventidador, 1 estante, tornillos.
+• Orificios de rueda adicionales en la parte inferior de los bastidores (no incluye ruedas).
+• Medidas: 600 x 600 x 988 mm|
+~C|D14#||FONTANERÍA Y DESAGÜES|1278.08|271205|0|
+~D|D14#
+|FONT#\\1
+\SAN#\\1
+\|
+~C|FONT#||FONTANERIA|507.81|251104|0|
+~D|FONT#
+|D14CA0010M\\1
+\D14ACBB0030\\3
+\D14ACAB0060\\17.75
+\D14BB0110\\1
+\|
+~C|D14CA0010M|ud|Contador agua 13 mm (1/2") en armario|152.62||0|
+~T|D14CA0010M|Contador de 13 mm (1/2") homologado, preequipado con salida de pulsos, Sensus C 820 o equivalente, instalado en fachada, en armario o nicho de dimensiones aproximadas 500x400x200 mm (LxAxP), con puerta de registro homologada, incluso válvulas de corte antes y después del contador, válvula de retención y te de aforo de 1/2" y ayudas de albañilería. Incluso formación de nicho en muro existente, consistente en demolición de muro, ejecución de nicho y remates de caja.
+Instalado y probado s/normas de la empresa municipal de aguas y C.T.E. DB HS-4.|
+~D|D14CA0010M
+|M01B0050\\1
+\E24DCA0300\\1
+\E24GB0280\\2
+\E24GD0100\\1
+\E24AFA0090\\1
+\E24AFA0010\\2
+\E24DD0010\\1
+\M01A0010\\1.5
+\M01A0030\\1.5
+\A02A0030\\0.05
+\%CD y MAux\\0.03
+\|
+~C|E24DCA0300|ud|Contador agua fría 1/2", Sensus C 820|33.14|280109|3|
+~T|E24DCA0300|Contador agua fría 1/2" (13 mm), preequipado con salida de pulsos, Sensus C 820|
+~C|E24GB0280|ud|Válvula paso de bola 1/2" latón, Cimberio|3.77||3|
+~T|E24GB0280|Válvula de paso de bola 1/2" de latón, Cimberio|
+~C|E24GD0100|ud|Válvula retención clapeta 1/2" latón, Cimberio|4.54||3|
+~T|E24GD0100|Válvula retención clapeta 1/2" latón, Cimberio|
+~C|E24AFA0090|ud|T a 90º de PB de bocas iguales D 15 mm TERRAIN|3.91||3|
+~T|E24AFA0090|T a 90º de PB de bocas iguales D 15 mm, UNE EN ISO 15876-3, TERRAIN|
+~C|E24AFA0010|ud|Codo PB a 90º D 15 mm TERRAIN|2.65||3|
+~T|E24AFA0010|Codo PB a 90º D 15 mm, UNE EN ISO 15876-3, TERRAIN|
+~C|E24DD0010|ud|Puerta registro 30x45 cm p/contador agua PRFV|18.57||3|
+~T|E24DD0010|Puerta de registro 30x45 cm p/contador de agua, de poliester reforzado FV.|
+~C|D14ACBB0030|ud|Punto agua fria 1/2" (20) polipropileno SUPERFLUX, AQUATECHNIK|43.87||0|
+~T|D14ACBB0030|Punto de agua fria de D 1/2", en interior de vivienda, con tubería de polipropileno (PP), UNE-EN ISO 15874, SUPERFLUX, AQUATECHNIK o equivalente, de D 1/2"(20 mm), incluso p.p. de piezas especiales y pequeño material, apertura y sellado de rozas. Instalada y probada.Según  C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria|
+~D|D14ACBB0030
+|M01B0050\\0.4
+\M01B0060\\0.4
+\E24AIB0210\\2
+\E24AJB0380\\1
+\E24AJB0480\\1
+\E24AJB0640\\1
+\E24AJB0750\\1
+\E24AJB0810\\3
+\A07B0010\\2
+\%CD y MAux\\0.03
+\|
+~C|E24AIB0210|m|Tubo PP-R 80, PN20, Ø 20 mm, SDR 7,4, Superflux, AQUATECHNIK|1.85|180119|3|
+~T|E24AIB0210|Tubo PP-R 80, PN20, Ø 20 mm, SDR 7,4, e=2,8 mm, ref.61158, Superflux, AQUATECHNIK|
+~C|E24AJB0380|ud|Te PPR PN 25, D 50 mm, SDR 5, AQUATECHNIK|5.02|180119|3|
+~T|E24AJB0380|Te polipropileno ramdon, PPR, PN 25, D 50 mm, UNE EN ISO 15874-3, SDR 5, ref. 64116, AQUATECHNIK|
+~C|E24AJB0480|ud|Codo PPR H, SDR 5 (PN 25) 50x90, AQUATECHNIK|3.67|180119|3|
+~T|E24AJB0480|Codo 90º polipropileno ramdon, PPR, PN 25, D 50x90, UNE EN ISO 15874-3, SDR 5, ref. 63116, AQUATECHNIK|
+~C|E24AJB0640|ud|Codo rosca hembra, PPR H, SDR 5 (PN 25) 20 x 1/2", AQUATECHNIK|3.98|180119|3|
+~T|E24AJB0640|Codo roscado hembra 90º, polipropropileno ramdon PPR, PN 25, D 20x1/2" mm, UNE EN ISO 15874-3, SDR, ref. 67008, AQUATECHNIK|
+~C|E24AJB0750|ud|Manguito PPR PN 25, D 50 mm, SDR 5, AQUATECHNIK|3.05|180119|3|
+~T|E24AJB0750|Manguito polipropileno ramdon PPR, PN 25, D 50 mm, UNE EN ISO 15874-3, SDR 5, ref. 62016, AQUATECHNIK|
+~C|E24AJB0810|ud|Abrazadera PP abierta 20 mm|0.17|180119|3|
+~T|E24AJB0810|Abrazadera PP abierta 20mm.|
+~C|D14ACAB0060|m|Canaliz agua fria (3/4") 25 mm polipropileno SUPERFLUX, AQUATECHNIK|10.02||0|
+~T|D14ACAB0060|Canalización con tubería de polipropileno SUPERFLUX, AQUATECHNIK o equivalente de D 3/4"(25 mm), con pieza mixta revestida en el interior, que soporta tratamiento antilegionella, con hipoclorito de sodio al 2% s/UNE-EN ISO 15874, color verde, para agua fría, instalación no empotrada, sujeta mediante abrazaderas, incluso p.p. de piezas especiales y pequeño material. Instalada y probada según  C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~D|D14ACAB0060
+|M01B0050\\0.1
+\M01B0060\\0.1
+\E24AIB0220\\1
+\E24AJB0490\\0.4
+\E24AJB0760\\0.1
+\E24AJB0390\\0.06
+\E24AJB0820\\0.2
+\%CD y MAux\\0.03
+\|
+~C|E24AIB0220|m|Tubo PP-R 80, PN20, Ø 25 mm, SDR 7,4, Superflux, AQUATECHNIK|2.78|180119|3|
+~T|E24AIB0220|Tubo PP-R 80, PN20, Ø 25 mm, SDR 7,4, e=3,5 mm, ref.61160, Superflux, AQUATECHNIK|
+~C|E24AJB0490|ud|Codo PPR H, SDR 5 (PN 25) 63x90, AQUATECHNIK|6.2|180119|3|
+~T|E24AJB0490|Codo 90º polipropileno ramdon, PPR, PN 25, D 63x90, UNE EN ISO 15874-3, SDR 5, ref. 63118, AQUATECHNIK|
+~C|E24AJB0760|ud|Manguito PPR PN 25, D 63 mm, SDR 5, AQUATECHNIK|4.93|180119|3|
+~T|E24AJB0760|Manguito polipropileno ramdon PPR, PN 25, D 63 mm, UNE EN ISO 15874-3, SDR 5, ref. 62018, AQUATECHNIK|
+~C|E24AJB0390|ud|Te PPR PN 25, D 63 mm, SDR 5, AQUATECHNIK|8.35|180119|3|
+~T|E24AJB0390|Te polipropileno ramdon, PPR, PN 25, D 63 mm, UNE EN ISO 15874-3, SDR 5, ref. 64118, AQUATECHNIK|
+~C|E24AJB0820|ud|Abrazadera PP abierta 25 mm|0.2|180119|3|
+~T|E24AJB0820|Abrazadera PP abierta 25 mm|
+~C|D14BB0110|ud|Llave regulación oculta 25 PPR, AQUATECHNIK|30.93|010419|0|
+~T|D14BB0110|Llave de regulación oculta de 25 mm, PPR de Aquatechnik o equivalente, instalada en canalización empotrada, incluso casquillo y rosetón. Instalada. Según C.T.E. DB HS-4 y UNE-ENV 12108.|
+~D|D14BB0110
+|E24GC0810\\1
+\M01B0050\\0.2
+\%CD y MAux\\0.03
+\|
+~C|E24GC0810|ud|Llave regul oculta 25 mm PPR, c/ casquillo, AQUATECHNIK|26.5|010419|3|
+~T|E24GC0810|Llave regulación oculta 25 mm para tubería PPR, con casquillo y rosetón, ref. 40923, AQUATECHNIK|
+~C|SAN#||DESAGÜES|770.27|120707|0|
+~D|SAN#
+|D04B001\\6.29
+\D04BA0010\\1
+\D04AB0005\\6.7
+\D14FG0020\\1
+\DF14FHA001\\1.5
+\D14FD0030\\1
+\F04XX006\\1
+\|
+~C|D04B001|ml|Tub. drenaje PVC rígido D 50 mm|13.41||0|
+~T|D04B001|Tubería de drenaje de PVC rígido, D 50 mm, incluso p.p. de pequeño material, solera de hormigón en masa de 5 cm de espesor, nivelación del tubo. Totalmente instalada y probada.|
+~D|D04B001
+|M01A0010\\0.2
+\M01A0030\\0.2
+\E28FB0010m\\1.1
+\A03A0010\\0.019
+\%CD y MAux\\0.03
+\|
+~C|E28FB0010m|m|Tubería drenaje PVC rígido D 50 mm|3.71||3|
+~T|E28FB0010m|Tubería de drenaje de PVC rígido D 50 mm|
+~C|A03A0010|m³|Hormigón en masa de fck= 10 N/mm²|112.21||0|
+~T|A03A0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~D|A03A0010
+|M01A0030\\2
+\E01BA0040\\0.23
+\E01CA0010\\0.6
+\E01CB0090\\1.2
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01CB0090|t|Arido machaqueo 16-32 mm|19.5||3|
+~T|E01CB0090|Arido machaqueo 16-32 mm|
+~C|D04BA0010|ud|Arqueta 40x40x50 horm. fck 15 N/mm² taparegistro rell. acero galv., 400x400 mm|190.68||0|
+~T|D04BA0010|Arqueta de registro de 40x40x50 cm de dimensiones interiores, constituída por paredes de hormigón en masa de fck=15 N/mm² de 12 cm de espesor, solera de hormigón en masa de fck=10 N/mm² de 10 cm de espesor, con aristas y rincones a media caña, y Tapa de registro rellenable de acero galvanizado, 400x400 mm, C250, ACO TOPTEK o equivalente, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos, según C.T.E. DB HS-5.|
+~D|D04BA0010
+|M01A0010\\2.5
+\M01A0030\\2.5
+\A03A0030\\0.15
+\A03A0010\\0.041
+\A05AG0020\\0.8
+\E28BH0010\\1
+\A06B0010\\0.42
+\A06D0020\\0.24
+\%CD y MAux\\0.03
+\|
+~C|A03A0030|m³|Hormigón en masa de fck= 15 N/mm²|118.04||0|
+~T|A03A0030|Hormigón en masa de fck= 15 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~D|A03A0030
+|M01A0030\\2
+\E01BA0040\\0.27
+\E01CA0010\\0.62
+\E01CB0070\\1.25
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|A05AG0020|m²|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|19.93||0|
+~T|A05AG0020|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|
+~D|A05AG0020
+|M01A0010\\0.47
+\M01A0030\\0.47
+\E01IB0010\\0.01
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E28BH0010|ud|Tapa de registro estanca rellenable de acero galvanizado de medidas de luz libre 400x400mm|55|310512|3|
+~T|E28BH0010|Tapa de registro estanca rellenable de acero galvanizado de medidas de luz libre 400x400mm|
+~C|A06B0010|m³|Excavación en zanjas y pozos.|13.01||0|
+~T|A06B0010|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~D|A06B0010
+|M01A0030\\0.1
+\QAA0020\\0.3
+\|
+~C|QAA0020|h|Retroexcavadora 72 kW|37.87||2|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~C|A06D0020|m³|Carga mecánica, transporte tierras vertedero, camión, máx. 10 km|5.6||0|
+~T|A06D0020|Carga mecánica y transporte de tierras a vertedero, con camión de 18 Tn, con un recorrido máximo de 10 Km.|
+~D|A06D0020
+|QAA0070\\0.02
+\QAB0030\\0.12
+\|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 96 kW|44.83||2|
+~T|QAA0070|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~C|QAB0030|h|Camión basculante 15 t|39.15||2|
+~T|QAB0030|Camión basculante 15 t|
+~C|D04AB0005|m|Tub. saneam. inter. PVC-U, D50 e=3 TERRAIN i/excav. y relleno|26.15|040320|0|
+~T|D04AB0005|Tubería de saneamiento interior de PVC-U, clase B, UNE-EN 1329-1, TERRAIN o equivalente, de D 50 mm y 3 mm de espesor, enterrada en zanja, con p.p. de piezas especiales, incluso excavación con extracción de tierras al borde, solera de arena de 10 cm de espesor, colocación de la tubería, relleno y compactación de la zanja con arena volcánica, carga y transporte de tierras a vertedero. Totalmente instalada y probada, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~D|D04AB0005
+|M01A0010\\0.2
+\M01A0030\\0.2
+\E28CA0230\\1
+\E01CA0020\\0.04
+\A06B0010\\0.24
+\A06C0010\\0.2
+\A06D0020\\0.24
+\%CD y MAux\\0.03
+\|
+~C|E28CA0230|m|Tub. PVC-U aguas resid. clase B D 50 mm, TERRAIN|7.3||3|
+~T|E28CA0230|Tubería PVC-U aguas residuales DN(exterior) 50 mm e=3,0 mm, UNE EN 1329-1, clase B, TERRAIN|
+~C|A06C0010|m³|Relleno de zanjas con arena volcánica.|27.98||0|
+~T|A06C0010|Relleno de zanjas con arena volcánica, compactado por capas de 30 cm de espesor al proctor modificado del 95 %, incluso extendido, refino y riego.|
+~D|A06C0010
+|M01A0030\\0.26
+\E01CD0030\\1
+\E01E0010\\0.2
+\QAA0020\\0.02
+\QBD0020\\0.05
+\|
+~C|E01CD0030|m³|Picón de relleno, garbancillo grueso|22.11||3|
+~T|E01CD0030|Picón de relleno, garbancillo grueso (trasdós de muros, jardines...)|
+~C|QBD0020|h|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|6.96||2|
+~T|QBD0020|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|
+~C|D14FG0020|ud|Manguetón PVC 110 TERRAIN.|60.29||0|
+~T|D14FG0020|Manguetón PVC TERRAIN D 110 acoplado a bajantes, con p.p. de piezas especiales y pequeño material, recibido con mortero de cemento. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~D|D14FG0020
+|M01B0050\\0.6
+\M01A0010\\0.4
+\M01A0030\\0.4
+\E28CA0250\\1.1
+\A02A0040\\0.03
+\E28CC0580\\1
+\E01NA0020\\0.01
+\E01NA0030\\0.02
+\%CD y MAux\\0.03
+\|
+~C|E28CA0250|m|Tub. PVC-U aguas resid. clase B D 110 mm, TERRAIN|16.93||3|
+~T|E28CA0250|Tubería PVC-U aguas residuales DN(exterior) 110 mm e=3,2 mm, UNE EN 1329-1, clase B, TERRAIN|
+~C|E28CC0580|ud|Conect. inod. PVC-U TERRAIN 92º y goma D 110 mm, TERRAIN|11.69||3|
+~T|E28CC0580|Conectador inodoro PVC-U 92º y goma, D 110 mm, UNE EN 1329-1, TERRAIN|
+~C|E01NA0020|ud|Líquido limpiador PVC, TERRAIN|7.59||3|
+~T|E01NA0020|Líquido limpiador PVC, 500 cc, TERRAIN|
+~C|E01NA0030|ud|Líquido soldador PVC, TERRAIN|16.05||3|
+~T|E01NA0030|Líquido soldador PVC, 500 cc, TERRAIN|
+~C|DF14FHA001|m|Acople de colector de saneamiento a bajante existente, PVC-U 110 serie B TERRAIN.|86.63|190124|0|
+~T|DF14FHA001|Acople de colector de saneamiento a bajante existente, consistente en corte de bajante existente y conexionado de la nueva red, con tubería de PVC-U, clase B, UNE-EN 1329-1, TERRAIN o equivalente, D 110 mm, e=3,2 mm, reacción al fuego B-s1,d0, incluso p.p. de piezas especiales, pequeño material, demoliciones necesarias para buscar bajante. Instalada incluso ayudas de albañilería, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~D|DF14FHA001
+|M01B0050\\1
+\M01B0060\\1
+\M01A0030\\1.5
+\E28EBB0010\\1
+\E28CC0220\\0.1
+\E28CC0510\\0.25
+\E28CC0940\\1
+\E01NA0020\\0.015
+\E01NA0030\\0.03
+\%CD y MAux\\0.03
+\|
+~C|E28EBB0010|m|Tub. PVC-U saneam. D 110 mm unión encol. SN-4, TERRAIN|16.93||3|
+~T|E28EBB0010|Tubería PVC-U saneamiento D 110 mm unión encolado, e=3,2 mm, UNE EN 1401-1, serie SN-4, TERRAIN|
+~C|E28CC0220|ud|Codo con registro 92º PVC-U, D 110 mm, alto impacto, TERRAIN|19.47||3|
+~T|E28CC0220|Codo con registro 92º PVC-U, D 110 mm, UNE EN 1329-1, alto impacto, TERRAIN|
+~C|E28CC0510|ud|Empalme simple PVC-U 135º D 110mm, TERRAIN|11.81||3|
+~T|E28CC0510|Empalme simple PVC-U 135º D, 110mm, UNE EN 1329-1, TERRAIN|
+~C|E28CC0940|ud|Abrazadera tubo D 110 mm|2.54||3|
+~T|E28CC0940|Abrazadera tubo D 110 mm|
+~C|D14FD0030|ud|Sumidero sifónico PVC TERRAIN 50mm|60.33||0|
+~T|D14FD0030|Sumidero sifónico de PVC TERRAIN de D 50 mm de salida, en locales húmedos, con tapa y rejilla, recibido con mortero de cemento y arena. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5.|
+~D|D14FD0030
+|M01A0010\\1
+\M01A0030\\0.3
+\A02A0040\\0.01
+\E28JBB0050\\1
+\M01B0050\\0.3
+\%CD y MAux\\0.03
+\|
+~C|E28JBB0050|ud|Sumidero sifónico plano D 50 mm, TERRAIN|29.59||3|
+~T|E28JBB0050|Sumidero sifónico plano D 50 mm, TERRAIN|
+~C|F04XX006|Ud|Bote sifónico de polipropileno con carga mineral, insonorizado, de 110 mm de diámetro con tapa ciega inox, susp.|47.08||0|
+~T|F04XX006|Bbote sifónico de polipropileno con carga mineral, insonorizado, de 110 mm de diámetro, Jimten o equivalente, con cuatro entradas de 40 mm de diámetro y una salida de 50 mm de diámetro con tapa ciega para bote sifónico de acero inoxidable, de 110 mm de diámetro, colocado superficialmente bajo el forjado. Incluso prolongador. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5 y UNE-ENV 13801.
+Incluye: Presentación en seco de tubos. Montaje, conexionado y comprobación de su correcto funcionamiento. Realización de pruebas de servicio|
+~D|F04XX006
+|C28CDB06\\1
+\C28CDB07\\1
+\C28CDB08\\1
+\M01B0050\\0.25
+\M01B0060\\0.13
+\%CI y MA\\0.02
+\|
+~C|C28CDB06|Ud|Cuerpo de bote sifónico de polipropileno con carga mineral, insonorizado, de 110 mm de diámetro, con cuatro entradas de 40 mm de diámetro y una salida de 40 mm de diámetro.|23||3|
+~T|C28CDB06|Cuerpo de bote sifónico de polipropileno con carga mineral, insonorizado, de 110 mm de diámetro, con cuatro entradas de 40 mm de diámetro y una salida de 40 mm de diámetro.|
+~C|C28CDB07|Ud|Tapa ciega para bote sifónico de acero inoxidable, de 110 mm de diámetro.|7.12||3|
+~T|C28CDB07|Tapa ciega para bote sifónico de acero inoxidable, de 110 mm de diámetro.|
+~C|C28CDB08|Ud|Tubo de polipropileno con carga mineral, para prolongación de bote sifónico de 110 mm de diámetro y de 500 mm de altura.|9.44||3|
+~T|C28CDB08|Tubo de polipropileno con carga mineral, para prolongación de bote sifónico de 110 mm de diámetro y de 500 mm de altura.|
+~C|D37#||GESTIÓN DE RESIDUOS|584.61||0|
+~D|D37#
+|DF37A0010\\15.219
+\GRA010\\21
+\|
+~C|DF37A0010|m³|Clasificación en obra de residuos de la construcción|8.5|050718|0|
+~T|DF37A0010|Clasificación a pie de obra de residuos de construcción o demolición en fracciones según Real Decreto 105/2008, con medios manuales. Separacion incluso si no se superan porcentajes mínimos. Incluso carga sobre camión Se mide el volumen antes de demoler o de excavar|
+~D|DF37A0010
+|M01A0030\\0.5
+\%CD y MAux\\0.03
+\|
+~C|GRA010|m³|Transporte de escombros con contenedor|20.86||0|
+~T|GRA010|Transporte de mezcla sin clasificar de residuos inertes producidos en obras de construcción y/o demolición, con contenedor de 7 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.
+Incluido carga a camión del contenedor, transporte de residuos de construcción a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. El precio incluye el canon de vertido por entrega de residuos.|
+~D|GRA010
+|QAB0120\\0.14
+\%CD y MAux\\0.03
+\|
+~C|QAB0120|ud|Transporte con contenedor de escombros de 7 m³.|144.66|230321|2|
+~T|QAB0120|Entrega de contenedor de 7 m³, con cambio o retirada de residuos clasificados procedentes de obras, incluso transporte a gestor de residuos autorizado. Distancia máx. 20 km.|
+~C|1D33b#||CONTROL DE CALIDAD|0.01|021025|0|
+~D|1D33b#
+|CC\\1
+\|
+~C|CC||PLAN DE CONTROL DE CALIDAD|0.01|300925|0|
+~T|CC|PLAN DE CONTROL DE CALIDAD. Se considera que todos los precios de proyecto contienen hasta el 1% de su valor en concepto de Control de Calidad|
+~C|1D32#||SEGURIDAD Y SALUD|2816.23|300925|0|
+~D|1D32#
+|D32AA0040\\2
+\D32AB0020\\2
+\D32AC0020\\2
+\D32AE0010\\1
+\II31.788.FM\\14
+\D32BB0040\\2
+\I31.7085\\8
+\D32BB0050\\3.5
+\D32CA0010\\4
+\D32CA0020\\3
+\F32DA0011\\4
+\YPC005d\\4
+\D32F0010\\32
+\|
+~C|D32AA0040|ud|Casco seguridad SH 4, Würth|9.87|231111|0|
+~T|D32AA0040|Casco seguridad SH 4, Würth o equivalente, con marcado CE.|
+~D|D32AA0040
+|E38AA0370\\1
+\|
+~C|E38AA0370|ud|Casco seguridad SH 4, 0899 200 11x, Würth|9.87|221111|3|
+~T|E38AA0370|Casco seguridad SH 4, CAT II EN 397:1995, con marcado CE, ref. 0899 200 11x, Würth|
+~C|D32AB0020|ud|Guantes nylon/nitrilo gris, Würth|3.28|231111|0|
+~T|D32AB0020|Guantes nylon/nitrilo gris, Würth o equivalente, con marcado CE.|
+~D|D32AB0020
+|E38AB0210\\1
+\|
+~C|E38AB0210|ud|Guantes nylon/nitrilo gris, 0899 442 x, Würth|3.28|161111|3|
+~T|E38AB0210|Guantes nylon/nitrilo gris, EN420, 4121 s/EN388, con marcado CE, ref. 0899 442 x, Würth|
+~C|D32AC0020|ud|Zapatos Hercules S3, Würth|33.9|231111|0|
+~T|D32AC0020|Zapatos Hercules S3 (par), Würth o equivalente, con puntera y plantilla metálica, con marcado CE.|
+~D|D32AC0020
+|E38AC0120\\1
+\|
+~C|E38AC0120|ud|Zapatos Hercules S3, M418 016 XXX, Würth|33.9|161111|3|
+~T|E38AC0120|Zapatos Hercules S3 (par), con puntera y plantilla metálica, con marcado CE, ref. M418 016 XXX, Würth|
+~C|D32AE0010|ud|Arnés anticaídas Basic, Würth|59.52|231111|0|
+~T|D32AE0010|Arnés anticaídas Basic, Würth o equivalente, con marcado CE.|
+~D|D32AE0010
+|E38AE0100\\1
+\|
+~C|E38AE0100|ud|Arnés Basic anticaídas, 0899 032 029, Würth|59.52|161111|3|
+~T|E38AE0100|Arnés Basic anticaídas, Cat III EN 361, con marcado CE, ref. 0899 032 029, Würth|
+~C|II31.788.FM|ml||17.31|240919|0|
+~T|II31.788.FM|Valla trasladable RIVISA o similar, 2.00 m de altura, formada por bastidor de mallazo 200x100 mm galvanizados, poste galvanizado, abrazaderas galvanizadas con tornillo y tuerca, base de hormigón polímero, malla tupida de tejido plástico con p.p. de cuerdas de sujección, incluso colocación, desmontado y transportes. (amortizable al 50%)|
+~D|II31.788.FM
+|CC62.778\\0.5
+\T51091\\1
+\M01A0030\\0.05
+\%CD y MAux\\0.01
+\|
+~C|CC62.778|Ml|Valla trasladable RIVISA|31.74|280721|3|
+~T|CC62.778|Valla trasladable RIVISA |
+~C|T51091|m²|Malla tupida tejido sintético (amortizable al 50%)|0.44|280721|3|
+~T|T51091|Malla tupida tejido sintético (amortizable al 50%)|
+~C|D32BB0040|ud|Valla metálica modular, tipo Ayuntamiento, de 2,50x1,10 m|6.39||0|
+~T|D32BB0040|Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada.|
+~D|D32BB0040
+|M01A0030\\0.1
+\E38BB0010\\0.1
+\|
+~C|E38BB0010|ud|Valla metálica amarilla de 2,50x1 m|47.38||3|
+~T|E38BB0010|Valla metálica amarilla de 2,50x1 m|
+~C|I31.7085|ml||6.72|270323|0|
+~T|I31.7085|Cable de seguridad para anclaje de cinturón de seguridad, incluso colocación y desmontaje|
+~D|I31.7085
+|M01A0020\\0.118
+\M01A0030\\0.118
+\C62.7085\\1.1
+\C62.7090\\0.25
+\%CD y MAux\\0.03
+\|
+~C|C62.7085|Ml.|Cable de seguridad|2.062|270323|3|
+~T|C62.7085|Cable de seguridad|
+~C|C62.7090|Ud.|Punto de anclaje de punto de segurid|1.112|270323|3|
+~T|C62.7090|Punto de anclaje de cable de seguridad|
+~C|D32BB0050|m|Barandilla protec. realiz. c/sop. tipo sargento y 2 tablones madera|8.37||0|
+~T|D32BB0050|Barandilla de protección realizada con soportes metálicos tipo sargento y dos tablones de madera de pino de 250 x 25 mm, (amortización = 30 %), incluso colocación y anclaje.|
+~D|D32BB0050
+|M01A0020\\0.1
+\M01A0030\\0.1
+\E38BB0030\\0.15
+\E01IB0010\\0.003
+\|
+~C|E38BB0030|ud|Anclaje metál. barandilla tipo sargento.|26.43||3|
+~T|E38BB0030|Anclaje metálico de barandilla tipo sargento.|
+~C|D32CA0010|ud|Señal de cartel obras, PVC, sin soporte metálico|9.8||0|
+~T|D32CA0010|Señal de cartel de obras, de PVC, sin soporte metálico, (amortización = 100 %), incluso colocación y desmontaje.|
+~D|D32CA0010
+|M01A0030\\0.2
+\E38CA0030\\1
+\|
+~C|E38CA0030|ud|Señal cartel obras, PVC, 45x30 cm|6.5||3|
+~T|E38CA0030|Señal de cartel de obras, PVC, 45x30 cm|
+~C|D32CA0020|ud|Cartel indicativo de riesgo de PVC, sin soporte metálico|3.47||0|
+~T|D32CA0020|Cartel indicativo de riesgo, de PVC, sin soporte metálico, (amortización = 100 %), incluso colocación y desmontado.|
+~D|D32CA0020
+|M01A0030\\0.05
+\E38CA0020\\1
+\|
+~C|E38CA0020|ud|Señal obligatoriedad, prohibición y peligro|2.64||3|
+~T|E38CA0020|Señal de obligatoriedad, prohibición y peligro p/señaliz. provisional, PVC, D=30 cm.|
+~C|F32DA0011|ud|Alquiler mensual de Caseta de oficina o almacen prefabricada para oficina de obra|93.16||0|
+~T|F32DA0011|Alquiler mensual de Caseta de oficina o almacen  prefabricada para oficina de obra, de 6,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de paneles sandwich de 35 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, 1 ud de puerta de aluminio de apertura exterior con cerradura, incluso instalación eléctrica interior con dos tomas de corriente, dos pantallas con dos tubos fluorescentes y cuadro de corte.|
+~D|F32DA0011
+|c38DA001\\1
+\%CD y MAux\\0.01
+\|
+~C|c38DA001|ud|Caseta tipo oficina, 6,0 x 2,4 x 2,4 m.|92.24|270323|3|
+~T|c38DA001|Caseta tipo oficina de 6,0 x 2,4 x 2,4 m.|
+~C|YPC005d|Ud|Alquiler de aseo portátil.|186.16||0|
+~T|YPC005d|Mes de alquiler de aseo portátil de polietileno, de 1,20x1,20x2,35 m, color gris, sin conexiones, con inodoro químico anaerobio con sistema de descarga de bomba de pie, espejo, puerta con cerradura y techo translúcido para entrada de luz exterior.
+Criterio de valoración económica: El precio incluye la limpieza y el mantenimiento del aseo durante el periodo de alquiler.
+Incluye: Montaje, instalación y comprobación.|
+~D|YPC005d
+|mt50cas005a\\1
+\%CD y MAux\\0.01
+\|
+~C|mt50cas005a|Ud|Mes de alquiler de aseo portátil de polietileno, de 1,20x1,20x2,35 m, color gris, sin conexiones, con inodoro químico anaerobio con sistema de descarga de bomba de pie, espejo, puerta con cerradura y techo translúcido para entrada de luz exterior.|184.32||3|
+~C|D32F0010|h|Hora de cuadrilla p/conservación y mantenimiento protecciones|33.61||0|
+~T|D32F0010|Hora de cuadrilla de seguridad formada por un oficial de 1ª y un peón, para conservación y mantenimiento de protecciones.|
+~D|D32F0010
+|M01A0020\\1
+\M01A0030\\1
+\|
+~M|D01#\D01F0020m|1\1\|21.852|
+\zona aseo\1\1.120\\3.000\
+\\-1\0.720\\2.000\
+\\1\2.240\\3.000\
+\\-1\0.640\\2.000\
+\\1\2.920\\3.000\
+\\-1\0.720\\2.000\
+\escaparates\2\2.450\\0.780\
+\almacen planta alta\2\0.670\\2.500\|
+~M|D01#\D01E0010|1\2\|7.94|
+\aseo\1\5.890\\\
+\accesos calle\1\2.260\0.230\\
+\\1\2.120\0.230\\
+\rampas\2\0.930\0.560\\|
+~M|D01#\F01E0030b|1\3\|68.52|
+\Planta Baja\\\\\
+\area de trabajo 1\2\7.340\\\
+\almacen\1\6.700\\\
+\\1\0.520\\\
+\Planta Alta\\\\\
+\area de trabajo 2\1\7.040\\\
+\\1\4.640\\\
+\\1\0.620\\\
+\area de trabajo 3\1\7.240\\\
+\\1\4.330\\\
+\\1\3.480\\\
+\sala de espera\1\9.550\\\
+\\1\1.820\\\
+\archivo/almacen\1\7.900\\\|
+~M|D01#\D01D0100|1\4\|15.774|
+\aseo\1\\1.120\2.200\
+\\1\\1.700\2.200\
+\trastero\1\\1.960\1.500\
+\\1\6.630\\\|
+~M|D01#\DF01F0010|1\5\|4|
+\V1\1\\\\
+\V2\1\\\\
+\puerta corredera\1\\\\
+\puerta aseo\1\\\\|
+~M|D01#\DF01F0010b|1\6\|2|
+\P1\1\\\\
+\P2\1\\\\|
+~M|D01#\D01F0020|1\7\|5.03|
+\\1\1.600\\2.500\
+\\1\1.030\\\|
+~M|D01#\DF01F0071|1\8\|5.535|
+\escalera-estancia 2\1\3.070\\2.500\
+\\-1\1.070\\2.000\|
+~M|D01#\F01D0077|1\9\|27.88|
+\Planta Baja\\\\\
+\area de trabajo 1\2\7.340\\0.500\
+\utiles de limpieza\1\4.940\\0.500\
+\almacen\1\0.230\\0.500\
+\  ...\1\6.300\\2.850\|
+~M|D01#\DF01G0191|1\10\|1|
+\\1\\\\|
+~M|D01#\DF01G0192|1\11\|1|
+\\1\\\\|
+~M|D01#\D01G0030|1\12\|1|
+\\1\\\\|
+~M|D01#\D01G0040|1\13\|1|
+\\1\\\\|
+~M|D01#\DIC030|1\14\|1|
+\\1\\\\|
+~M|D01#\DF01D021|1\15\|6.4|
+\escalera\1\3.150\\\
+\\1\3.250\\\|
+~M|D01#\D02C0030m|1\16\|2.235|
+\aseo\1\5.610\\0.300\
+\utiles de limpieza\1\1.840\\0.300\|
+~M|D01#\D02D090m|1\17\|1.49|
+\aseo\1\5.610\\0.200\
+\utiles de limpieza\1\1.840\\0.200\|
+~M|D01#\DESmob|1\18\|108|
+\\1\108.000\\\|
+~M|D07#\D07I_19|2\1\|3.47|
+\\1\1.530\\\
+\\1\1.080\\\
+\\1\0.860\\\|
+~M|D07#\D07JA0040|2\2\|1|
+\P4\1\\\\|
+~M|D07#\D07JA0060|2\3\|4|
+\V1\1\\\\
+\V2\1\\\\
+\P1\1\\\\
+\P2\1\\\\|
+~M|D07#\ROZAS|2\4\|45.5|
+\...\45.5\\\\|
+~M|D07#\F07N_03|2\5\|2|
+\\2\\\\|
+~M|D07F#\D07C0050b|3\1\|1.08|
+\falseo aseo\2\0.180\\3.000\|
+~M|D07F#\RRY022|3\2\|52.337|
+\Planta Baja\\\\\
+\almacen\1\2.580\\3.000\
+\\1\3.070\\3.000\
+\\1\0.650\\3.000\
+\\1\0.100\\3.000\
+\...\1\3.070\\3.000\
+\Planta Alta\\\\\
+\sala de espera\1\5.600\\2.540\
+\\1\3.070\\2.540\
+\\1\0.650\\2.540\
+\\1\0.100\\2.540\|
+~M|D07F#\FBY015b|3\3\|7.458|
+\Planta Baja\\\\\
+\aseo\1\2.240\\3.000\
+\     trasdosado directo armazon puerta corredera\-2\\0.960\2.050\
+\\1\0.970\\3.000\
+\\1\0.840\\2.100\|
+~M|D07F#\RRY010|3\4\|3.936|
+\armazon puerta corredera\2\\0.960\2.050\|
+~M|D07F#\RRY015b|3\5\|1.257|
+\inodoro\1\0.620\\1.200\
+\\2\0.170\\1.200\
+\\1\0.620\0.170\\|
+~M|D07F#\RTC017|3\6\|5.71|
+\Planta Baja\\\\\
+\aseo adaptado\1\5.710\\\|
+~M|D07F#\RTC016|3\7\|9.34|
+\Planta Baja\\\\\
+\area de trabajo 1-almacen\1\29.860\\\
+\     falso techo registable\-1\20.520\\\|
+~M|D07F#\D10D0110|3\8\|20.52|
+\Planta baja\\\\\
+\area de trabajo 1-almacen\1\20.520\\\|
+~M|D07F#\DF10BA01T|3\9\|0.73|
+\chaflan escalera\1\0.730\\\|
+~M|D07F#\LPM020|3\10\|1|
+\P3\1\\\\|
+~M|D07F#\FBY021|3\11\|2|
+\aseo\1\\\\
+\\1\\\\|
+~M|D11#\DF09E001|4\1\|8.94|
+\aseo\1\5.610\\1.200\
+\utiles de limpieza\1\1.840\\1.200\|
+~M|D11#\D03A0030|4\2\|7.45|
+\aseo\1\5.610\\\
+\utiles de limpieza\1\1.840\\\|
+~M|D11#\NIVELAND5|4\3\|98.75|
+\Planta Baja\\\\\
+\area de trabajo 1\1\21.980\\\
+\     felpudo tecnico\-1\2.000\\\
+\almacen\1\7.450\\\
+\Planta Alta\\\\\
+\area de trabajo 2\1\22.080\\\
+\...\1\5.550\\\
+\area de trabajo 3\1\23.970\\\
+\sala de espera\1\14.690\\\
+\archivo/almacen\1\5.030\\\|
+~M|D11#\F11LAA001|4\4\|98.75|
+\Planta Baja\\\\\
+\area de trabajo 1\1\21.980\\\
+\     felpudo tecnico\-1\2.000\\\
+\almacen\1\7.450\\\
+\Planta Alta\\\\\
+\area de trabajo 2\1\22.080\\\
+\...\1\5.550\\\
+\area de trabajo 3\1\23.970\\\
+\sala de espera\1\14.690\\\
+\archivo/almacen\1\5.030\\\|
+~M|D11#\ZOC_VinLin|4\5\|68.52|
+\Planta Baja\\\\\
+\area de trabajo 1\2\7.340\\\
+\almacen\1\6.700\\\
+\\1\0.520\\\
+\Planta Alta\\\\\
+\area de trabajo 2\1\7.040\\\
+\\1\4.640\\\
+\\1\0.620\\\
+\area de trabajo 3\1\7.240\\\
+\\1\4.330\\\
+\\1\3.480\\\
+\sala de espera\1\9.550\\\
+\\1\1.820\\\
+\archivo/almacen\1\7.900\\\|
+~M|D11#\TRANS_VinLin|4\6\|1|
+\aseo\1\1.000\\\|
+~M|D11#\D11IBAB0251|4\7\|7.45|
+\aseo\1\5.610\\\
+\utiles de limpieza\1\1.840\\\|
+~M|D11#\D11DBC0030|4\8\|4.38|
+\\1\2.260\\\
+\\1\2.120\\\|
+~M|D11#\D11DAC0090|4\9\|2.05|
+\\1\2.260\0.230\\
+\\1\2.120\0.230\\
+\rampas\2\0.930\0.560\\|
+~M|D11#\D11EF0010m|4\10\|1|
+\\1\\\\|
+~M|D11#\DF11QB0021|4\11\|2|
+\\1\2.000\\\|
+~M|D13#\D07L0110|5\1\|12.831|
+\aseo adaptado\1\2.910\\2.100\
+\\1\1.120\\2.100\
+\\1\2.080\\2.100\|
+~M|D13#\D11IBAB0250|5\2\|18.573|
+\aseo adaptado\2\2.220\\2.100\
+\\2\2.910\\2.100\
+\inodoro\2\\0.170\1.200\
+\\1\0.620\0.170\\
+\     P03\-1\\1.000\2.100\
+\     P04\-1\\0.660\2.100\|
+~M|D13#\NHM010|5\3\|27.88|
+\Planta Baja\\\\\
+\area de trabajo 1\2\7.340\\0.500\
+\utiles de limpieza\1\4.940\\0.500\
+\almacen\1\0.230\\0.500\
+\  ...\1\6.300\\2.850\|
+~M|D13#\D07K0060|5\4\|1.833|
+\aseo adaptado\1\2.910\\0.300\
+\\1\1.120\\0.300\
+\\1\2.080\\0.300\|
+~M|D13#\DF28A001|5\5\|262.66|
+\PAREDES\\\\\
+\Planta Baja\\\\\
+\area de trabajo 1\2\5.200\\2.650\
+\\1\0.830\\2.650\
+\\1\4.020\\2.650\
+\    paso a almacen\-1\1.930\\2.650\
+\     jambas\2\0.560\0.560\2.650\
+\\\\\\
+\     deduccion Hydromur\-2\7.340\\0.500\
+\almacen\1\0.100\\2.650\
+\aseo adaptado\1\2.910\\0.300\
+\\1\1.120\\0.300\
+\\1\2.080\\0.300\
+\utiles de limpieza\2\0.970\\1.730\
+\\2\0.730\\1.230\
+\\2\0.830\\0.960\
+\\1\0.730\\0.680\
+\     deduccion Hydromur\-1\4.940\\0.500\
+\Escalera\1\13.860\\\
+\\1\5.070\\\
+\\1\2.340\\\
+\\1\1.580\\\
+\Planta Alta\\\\\
+\area de trabajo 2\2\5.200\\2.500\
+\\2\4.020\\2.500\
+\     paso a sala espera\-1\\1.940\2.130\
+\     P05\-1\\1.760\2.130\
+\     V1\-1\3.190\\1.220\
+\     V1 dintel\1\3.190\0.370\\
+\     V1 jambas\2\\0.370\1.220\
+\area de trabajo 3\2\5.200\\2.500\
+\\2\4.020\\4.500\
+\     paso a archivo/almacen\-1\\1.520\2.130\
+\     P05\-1\\1.760\2.130\
+\     P05 dintel\1\0.560\1.760\\
+\     P05 jambas\2\0.560\\2.130\
+\     V2\-1\3.050\\1.220\
+\     V2 dintel\1\3.050\0.370\\
+\     V2 jambas\-2\\0.370\1.220\
+\sala de espera\1\2.970\\2.500\
+\\1\4.950\\2.500\
+\     paso a area de trabajo 2\-1\\1.940\2.130\
+\     dintel\1\0.560\1.940\\
+\     jambas\2\0.560\\2.130\
+\archivo/almacen\2\3.070\\2.500\
+\\2\1.640\\2.500\
+\     paso a area de trabajo 3\-1\\1.520\2.130\
+\     dintel\1\0.560\1.520\\
+\     jambas\2\0.560\\2.130\
+\\\\\\
+\LOCAL COLIMNDANTE\\\\\
+\P2 techo\1\3.050\0.300\\
+\     jambas\2\\0.300\2.650\
+\V2 dintel\1\3.050\\0.300\
+\     jambas\2\\0.300\1.220\
+\\\\\\
+1\\\\\\
+\TECHOS\\\\\
+\Planta Baja\\\\\
+\utiles de limpieza\1\\1.030\0.730\
+\\1\\0.730\0.730\
+\\1\\0.800\0.730\
+\Planta Alta\\\\\
+\area de trabajo 2\1\20.900\\\
+\area de trabajo 3\1\21.010\\\
+\sala de espera\1\16.190\\\
+\archivo/almacen\1\5.030\\\
+1\\\\\\
+2\\\\\\|
+~M|D13#\D28AAA0110|5\6\|272.47|
+\PAREDES\\\\\
+\Planta Baja\\\\\
+\area de trabajo 1\2\5.200\\2.650\
+\\1\0.830\\2.650\
+\\1\4.020\\2.650\
+\    paso a almacen\-1\1.930\\2.650\
+\     jambas\2\0.560\0.560\2.650\
+\\\\\\
+\almacen\1\0.100\\2.650\
+\aseo adaptado\1\2.910\\0.300\
+\\1\1.120\\0.300\
+\\1\2.080\\0.300\
+\utiles de limpieza\2\0.970\\1.730\
+\\2\0.730\\1.230\
+\\2\0.830\\0.960\
+\\1\0.730\\0.680\
+\\\\\\
+\Escalera\1\13.860\\\
+\\1\5.070\\\
+\\1\2.340\\\
+\\1\1.580\\\
+\Planta Alta\\\\\
+\area de trabajo 2\2\5.200\\2.500\
+\\2\4.020\\2.500\
+\     paso a sala espera\-1\\1.940\2.130\
+\     P05\-1\\1.760\2.130\
+\     V1\-1\3.190\\1.220\
+\     V1 dintel\1\3.190\0.370\\
+\     V1 jambas\2\\0.370\1.220\
+\area de trabajo 3\2\5.200\\2.500\
+\\2\4.020\\4.500\
+\     paso a archivo/almacen\-1\\1.520\2.130\
+\     P05\-1\\1.760\2.130\
+\     P05 dintel\1\0.560\1.760\\
+\     P05 jambas\2\0.560\\2.130\
+\     V2\-1\3.050\\1.220\
+\     V2 dintel\1\3.050\0.370\\
+\     V2 jambas\-2\\0.370\1.220\
+\sala de espera\1\2.970\\2.500\
+\\1\4.950\\2.500\
+\     paso a area de trabajo 2\-1\\1.940\2.130\
+\     dintel\1\0.560\1.940\\
+\     jambas\2\0.560\\2.130\
+\archivo/almacen\2\3.070\\2.500\
+\\2\1.640\\2.500\
+\     paso a area de trabajo 3\-1\\1.520\2.130\
+\     dintel\1\0.560\1.520\\
+\     jambas\2\0.560\\2.130\
+\\\\\\
+\LOCAL COLIMNDANTE\\\\\
+\P2 techo\1\3.050\0.300\\
+\     jambas\2\\0.300\2.650\
+\V2 dintel\1\3.050\\0.300\
+\     jambas\2\\0.300\1.220\
+1\\\\\\
+\TECHOS\\\\\
+\Planta Baja\\\\\
+\utiles de limpieza\1\\1.030\0.730\
+\\1\\0.730\0.730\
+\\1\\0.800\0.730\
+\Planta Alta\\\\\
+\area de trabajo 2\1\20.900\\\
+\area de trabajo 3\1\21.010\\\
+\sala de espera\1\16.190\\\
+\archivo/almacen\1\5.030\\\
+1\\\\\\
+2\\\\\\|
+~M|D13#\PLACOSTIC_E|5\7\|272.47|
+\PAREDES\\\\\
+\Planta Baja\\\\\
+\area de trabajo 1\2\5.200\\2.650\
+\\1\0.830\\2.650\
+\\1\4.020\\2.650\
+\    paso a almacen\-1\1.930\\2.650\
+\     jambas\2\0.560\0.560\2.650\
+\\\\\\
+\almacen\1\0.100\\2.650\
+\aseo adaptado\1\2.910\\0.300\
+\\1\1.120\\0.300\
+\\1\2.080\\0.300\
+\utiles de limpieza\2\0.970\\1.730\
+\\2\0.730\\1.230\
+\\2\0.830\\0.960\
+\\1\0.730\\0.680\
+\\\\\\
+\Escalera\1\13.860\\\
+\\1\5.070\\\
+\\1\2.340\\\
+\\1\1.580\\\
+\Planta Alta\\\\\
+\area de trabajo 2\2\5.200\\2.500\
+\\2\4.020\\2.500\
+\     paso a sala espera\-1\\1.940\2.130\
+\     P05\-1\\1.760\2.130\
+\     V1\-1\3.190\\1.220\
+\     V1 dintel\1\3.190\0.370\\
+\     V1 jambas\2\\0.370\1.220\
+\area de trabajo 3\2\5.200\\2.500\
+\\2\4.020\\4.500\
+\     paso a archivo/almacen\-1\\1.520\2.130\
+\     P05\-1\\1.760\2.130\
+\     P05 dintel\1\0.560\1.760\\
+\     P05 jambas\2\0.560\\2.130\
+\     V2\-1\3.050\\1.220\
+\     V2 dintel\1\3.050\0.370\\
+\     V2 jambas\-2\\0.370\1.220\
+\sala de espera\1\2.970\\2.500\
+\\1\4.950\\2.500\
+\     paso a area de trabajo 2\-1\\1.940\2.130\
+\     dintel\1\0.560\1.940\\
+\     jambas\2\0.560\\2.130\
+\archivo/almacen\2\3.070\\2.500\
+\\2\1.640\\2.500\
+\     paso a area de trabajo 3\-1\\1.520\2.130\
+\     dintel\1\0.560\1.520\\
+\     jambas\2\0.560\\2.130\
+\\\\\\
+\LOCAL COLIMNDANTE\\\\\
+\P2 techo\1\3.050\0.300\\
+\     jambas\2\\0.300\2.650\
+\V2 dintel\1\3.050\\0.300\
+\     jambas\2\\0.300\1.220\
+1\\\\\\
+\TECHOS\\\\\
+\Planta Baja\\\\\
+\utiles de limpieza\1\\1.030\0.730\
+\\1\\0.730\0.730\
+\\1\\0.800\0.730\
+\Planta Alta\\\\\
+\area de trabajo 2\1\20.900\\\
+\area de trabajo 3\1\21.010\\\
+\sala de espera\1\16.190\\\
+\archivo/almacen\1\5.030\\\
+1\\\\\\
+2\\\\\\|
+~M|D15#\DF15FC022|6\1\|1|
+\\1\\\\|
+~M|D15#\F15DB012|6\2\|1|
+\\1\\\\|
+~M|D15#\D16G0010m|6\3\|1|
+\\1\\\\|
+~M|D15#\F15PB703|6\4\|1|
+\\1\\\\|
+~M|D15#\D35FF_02|6\5\|0.735|
+\\1\0.700\\1.050\|
+~M|D15#\F15P001|6\6\|1|
+\\1\\\\|
+~M|D15#\F15P002|6\7\|1|
+\\1\\\\|
+~M|D15#\F15PB073|6\8\|1|
+\\1\\\\|
+~M|D15#\D15PE0030|6\9\|1|
+\\1\\\\|
+~M|D15#\F15P0721|6\10\|1|
+\\1\\\\|
+~M|D15#\DF15PF0037|6\11\|1|
+\\1\\\\|
+~M|D15#\D16B0090|6\12\|1|
+\limpieza\1\\\\|
+~M|D22#\P3|7\1\|1|
+\\1\\\\|
+~M|D22#\P4|7\2\|1|
+\\1\\\\|
+~M|D22#\FrenteMAD|7\3\|18.822|
+\P1\1\3.200\\3.070\
+\P2\1\3.050\\2.950\|
+~M|D22#\ventMAD|7\4\|7.625|
+\V1\1\3.200\\1.220\
+\V2\1\3.050\\1.220\|
+~M|D22#\CLIM_01|7\5\|20.939|
+\P1\2\1.040\\2.040\
+\\1\0.830\\2.040\
+\\2\1.040\\0.370\
+\\1\0.830\\0.370\
+\P2\2\0.970\\1.920\
+\\1\0.830\\1.920\
+\\2\0.970\\0.370\
+\\1\0.830\\0.370\
+\V1\2\0.930\\1.080\
+\\1\0.790\\1.080\
+\...\2\0.930\\1.080\
+\V2\2\0.860\\1.080\
+\\1\0.790\\1.080\|
+~M|D23#\B-1|8\1\|3.47|
+\\1\1.530\\\
+\\1\1.080\\\
+\\1\0.860\\\|
+~M|D23#\P5|8\2\|1|
+\\1\\\\|
+~M|D25#\FDD160|9\1\|7.25|
+\escalera\1\0.850\\\
+\\1\3.150\\\
+\\1\3.250\\\|
+~M|D28#\D28AAA0100|10\1\|361.797|
+\PAREDES\\\\\
+\Planta Baja\\\\\
+\area de trabajo 1\2\5.200\\2.650\
+\\1\0.830\\2.650\
+\\1\4.020\\2.650\
+\    paso a almacen\-1\1.930\\2.650\
+\     jambas\2\\0.560\2.650\
+\almacen\1\0.540\\2.650\
+\\1\2.960\\2.650\
+\\1\2.470\\2.650\
+\\1\2.230\\2.650\
+\     P03\-1\\1.000\2.100\
+\aseo adaptado\2\2.910\\0.300\
+\\2\2.220\\0.300\
+\utiles de limpieza\2\0.970\\1.730\
+\\2\0.730\\1.230\
+\\2\0.830\\0.960\
+\\1\0.730\\0.680\
+\\\\\\
+\Escalera\1\13.860\\\
+\\1\5.070\\\
+\\1\2.340\\\
+\\1\1.580\\\
+\Planta Alta\\\\\
+\area de trabajo 2\2\5.200\\2.500\
+\\2\4.020\\2.500\
+\     paso a sala espera\-1\\1.940\2.130\
+\     P05\-1\\1.760\2.130\
+\     V1\-1\3.190\\1.220\
+\     V1 dintel\1\3.190\0.370\\
+\     V1 jambas\2\\0.370\1.220\
+\area de trabajo 3\2\5.200\\2.500\
+\\2\4.020\\4.500\
+\     paso a archivo/almacen\-1\\1.520\2.130\
+\     P05\-1\\1.760\2.130\
+\     P05 dintel\1\0.560\1.760\\
+\     P05 jambas\2\0.560\\2.130\
+\     V2\-1\3.050\\1.220\
+\     V2 dintel\1\3.050\0.370\\
+\     V2 jambas\-2\\0.370\1.220\
+\sala de espera\2\5.490\\2.500\
+\\2\2.960\\2.500\
+\     paso a area de trabajo 2\-1\\1.940\2.130\
+\     dintel\1\0.560\1.940\\
+\     jambas\2\0.560\\2.130\
+\archivo/almacen\2\3.070\\2.500\
+\\2\1.640\\2.500\
+\     paso a area de trabajo 3\-1\\1.520\2.130\
+\     dintel\1\0.560\1.520\\
+\     jambas\2\0.560\\2.130\
+\\\\\\
+\LOCAL COLIMNDANTE\\\\\
+\P2 techo\1\3.050\0.300\\
+\     jambas\2\\0.300\2.650\
+\V2 dintel\1\3.050\\0.300\
+\     jambas\2\\0.300\1.220\
+\TECHOS\\\\\
+\Planta Baja\\\\\
+\area de trabajo 1-almacen\1\29.860\\\
+\     falso techo registable\-1\20.520\\\
+\aseo adaptado\1\5.620\\\
+\utiles de limpieza\1\\1.030\0.730\
+\\1\\0.730\0.730\
+\\1\\0.800\0.730\
+\..\1\30.000\\\
+\Planta Alta\\\\\
+\area de trabajo 2\1\20.900\\\
+\area de trabajo 3\1\21.010\\\
+\sala de espera\1\16.190\\\
+\archivo/almacen\1\5.030\\\|
+~M|VAR#\DF31G002d|11\1\|1|
+\\1\\\\|
+~M|VAR#\DF31G002c|11\2\|1|
+\\1\\\\|
+~M|VAR#\D07N0010|11\3\|1|
+\\1\\\\|
+~M|VAR#\REJILLA|11\4\|8|
+\\8\\\\|
+~M|PCI#\01.3.1.5.1|12\1\|2|
+\\2\\\\|
+~M|PCI#\01.3.1.5.2|12\2\|1|
+\\1\\\\|
+~M|PCI#\01.3.1.3.1|12\3\|2|
+\Extintor POLVO\2\\\\|
+~M|PCI#\01.3.1.3.2|12\4\|1|
+\...\1\\\\|
+~M|D18#\D18H0020|13\1\|1|
+\\1\\\\|
+~M|D18#\DF18H0071|13\2\|2|
+\\2\\\\|
+~M|D18#\DF18NABC001|13\3\|1|
+\\1\\\\|
+~M|D18#\DF18NABC002|13\4\|1|
+\\1\\\\|
+~M|D18#\D18JAB0010|13\5\|4|
+\almacen\1\\\\
+\sala de espera\1\\\\
+\archivo/almacen\1\\\\
+\escaparate\1\\\\|
+~M|D18#\D18JAB00102|13\6\|1|
+\aseo adaptado\1\\\\|
+~M|D18#\D18JAB00104|13\7\|2|
+\area de trabajo 2\1\\\\
+\area de trabajo 3\1\\\\|
+~M|D18#\D18JAB00105|13\8\|1|
+\area de trabajo 1\1\\\\|
+~M|D18#\D18JEB0300|13\9\|7|
+\area de trabajo 1\2\\\\
+\area de trabajo 2\1\\\\
+\...\2\\\\
+\archivo/almacen\1\\\\
+\aseo adaptado\1\\\\|
+~M|D18#\D18JCB0010|13\10\|1|
+\escalera\1\\\\|
+~M|D18#\D34HA0060|13\11\|1|
+\\1\\\\|
+~M|D18#\D34HA0010m|13\12\|11|
+\Planta baja\2\\\\
+\...\1\\\\
+\planta alta\8\\\\|
+~M|D18#\LUM1|13\13\|8|
+\\5\\\\
+\...\3\\\\|
+~M|D18#\LUM2|13\14\|2|
+\\2\\\\|
+~M|D18#\LUM3|13\15\|3|
+\\3\\\\|
+~M|D18#\CARRIL|13\16\|27|
+\techo\1\22.000\\\
+\...\1\5.000\\\|
+~M|D18#\LUM4|13\17\|12|
+\\10\\\\
+\...\2\\\\|
+~M|D18#\BEGUELLI|13\18\|8|
+\\8\\\\|
+~M|D18#\D19AD0011|13\19\|1|
+\\1\\\\|
+~M|D18#\D19AAAA0011|13\20\|8|
+\\8\\\\|
+~M|D18#\DESHUM|13\21\|1|
+\\1\\\\|
+~M|D18#\RACK|13\22\|1|
+\\1\\\\|
+~M|FONT#\D14CA0010M|14\1\1\|1|
+\\1\\\\|
+~M|FONT#\D14ACBB0030|14\1\2\|3|
+\\3\\\\
+\\\\\\|
+~M|FONT#\D14ACAB0060|14\1\3\|17.75|
+\aseo-contador\1\11.800\\\
+\inodor\1\1.500\\\
+\\1\\\1.000\
+\lavabo\1\2.200\\\
+\\1\\\1.250\|
+~M|FONT#\D14BB0110|14\1\4\|1|
+\\1\\\\
+\\\\\\|
+~M|SAN#\D04B001|14\2\1\|6.29|
+\recogida drenaje trasdos en almacen planta baja\1\2.580\\\
+\\1\3.070\\\
+\\1\0.640\\\
+\\\\\\
+\\\\\\|
+~M|SAN#\D04BA0010|14\2\2\|1|
+\\1\\\\|
+~M|SAN#\D04AB0005|14\2\3\|6.7|
+\\1\2.600\\\
+\\2\1.250\\\
+\\1\0.400\\\
+\\1\\\1.200\|
+~M|SAN#\D14FG0020|14\2\4\|1|
+\\1\\\\|
+~M|SAN#\DF14FHA001|14\2\5\|1.5|
+\\1\1.500\\\|
+~M|SAN#\D14FD0030|14\2\6\|1|
+\\1\\\\|
+~M|SAN#\F04XX006|14\2\7\|1|
+\conexion cámara de aire\1\\\\|
+~M|D37#\DF37A0010|15\1\|15.219|
+\tabique\1\21.852\\0.150\
+\solados\1\7.940\\0.150\
+\\0.1\68.520\\0.030\
+\alicatados\1\15.774\\0.030\
+\enfoscados\1\27.880\\0.030\
+\electricidad. clima y fontaneria\1\\3.000\\
+\carpinterias y cerrajerias\1\\3.500\\
+\sanilarios\1\\0.500\\
+\tierras\1\\2.235\\|
+~M|D37#\GRA010|15\2\|21|
+\tabique\1\21.852\\0.150\
+\solados\1\7.940\\0.150\
+\\0.1\68.520\\0.030\
+\alicatados\1\15.774\\0.030\
+\enfoscados\1\27.880\\0.030\
+\electricidad. clima y fontaneria\1\\3.000\\
+\carpinterias y cerrajerias\1\\3.500\\
+\sanilarios\1\\0.500\\
+\tierras\1\\2.235\\
+\resto\1\\5.781\\|
+~M|1D32#\D32F0010|17\13\|32|
+\\4\4.000\2.000\\|
+~C|080111_r1009|kg|Residuos de pintura y barniz que contienen disolventes orgánicos u otras sustancias peligrosas.|0||4|
+~X|080111_r1009|ler\08 01 11\m\1\v\0.001111111111111\|
+~C|150101_e1026|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1026|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1032|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1032|ler\15 01 01\m\1\v\0.001333\|
+~C|150101_e1033|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1033|ler\15 01 01\m\1\v\0.001333\|
+~C|150101_e1056|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1056|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1057|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1057|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1063|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1063|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1064|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1064|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|170101_r1062|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1062|ler\17 01 01\m\1\v\0.000667\|
+~C|170201_e1026|kg|Madera.|0||4|
+~X|170201_e1026|ler\17 02 01\m\1\v\0.000909090909091\|
+~C|170201_e1031|kg|Madera.|0||4|
+~X|170201_e1031|ler\17 02 01\m\1\v\0.000909\|
+~C|170202_r1024|kg|Vidrio.|0||4|
+~X|170202_r1024|ler\17 02 02\m\1\v\0.001\|
+~C|170202_r1059|kg|Vidrio.|0||4|
+~X|170202_r1059|ler\17 02 02\m\1\v\0.001\|
+~C|170202_r1060|kg|Vidrio.|0||4|
+~X|170202_r1060|ler\17 02 02\m\1\v\0.001\|
+~C|170203_e1001|kg|Plástico.|0||4|
+~X|170203_e1001|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1025|kg|Plástico.|0||4|
+~X|170203_e1025|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1026|kg|Plástico.|0||4|
+~X|170203_e1026|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1027|kg|Plástico.|0||4|
+~X|170203_e1027|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1028|kg|Plástico.|0||4|
+~X|170203_e1028|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1029|kg|Plástico.|0||4|
+~X|170203_e1029|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1030|kg|Plástico.|0||4|
+~X|170203_e1030|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1034|kg|Plástico.|0||4|
+~X|170203_e1034|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1035|kg|Plástico.|0||4|
+~X|170203_e1035|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1038|kg|Plástico.|0||4|
+~X|170203_e1038|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1039|kg|Plástico.|0||4|
+~X|170203_e1039|ler\17 02 03\m\1\v\0.001667\|
+~C|170203_e1040|kg|Plástico.|0||4|
+~X|170203_e1040|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1041|kg|Plástico.|0||4|
+~X|170203_e1041|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1042|kg|Plástico.|0||4|
+~X|170203_e1042|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1043|kg|Plástico.|0||4|
+~X|170203_e1043|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1044|kg|Plástico.|0||4|
+~X|170203_e1044|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1045|kg|Plástico.|0||4|
+~X|170203_e1045|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1046|kg|Plástico.|0||4|
+~X|170203_e1046|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1047|kg|Plástico.|0||4|
+~X|170203_e1047|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1048|kg|Plástico.|0||4|
+~X|170203_e1048|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1049|kg|Plástico.|0||4|
+~X|170203_e1049|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1050|kg|Plástico.|0||4|
+~X|170203_e1050|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1051|kg|Plástico.|0||4|
+~X|170203_e1051|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1052|kg|Plástico.|0||4|
+~X|170203_e1052|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1053|kg|Plástico.|0||4|
+~X|170203_e1053|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1054|kg|Plástico.|0||4|
+~X|170203_e1054|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1055|kg|Plástico.|0||4|
+~X|170203_e1055|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1058|kg|Plástico.|0||4|
+~X|170203_e1058|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1061|kg|Plástico.|0||4|
+~X|170203_e1061|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_r1031|kg|Plástico.|0||4|
+~X|170203_r1031|ler\17 02 03\m\1\v\0.001663636363636\|
+~C|170405_r1034|kg|Hierro y acero.|0||4|
+~X|170405_r1034|ler\17 04 05\m\1\v\0.000476712328767\|
+~C|170405_r1035|kg|Hierro y acero.|0||4|
+~X|170405_r1035|ler\17 04 05\m\1\v\0.000476086956522\|
+~C|170405_r1040|kg|Hierro y acero.|0||4|
+~X|170405_r1040|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1041|kg|Hierro y acero.|0||4|
+~X|170405_r1041|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1042|kg|Hierro y acero.|0||4|
+~X|170405_r1042|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1043|kg|Hierro y acero.|0||4|
+~X|170405_r1043|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1044|kg|Hierro y acero.|0||4|
+~X|170405_r1044|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1045|kg|Hierro y acero.|0||4|
+~X|170405_r1045|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1046|kg|Hierro y acero.|0||4|
+~X|170405_r1046|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1047|kg|Hierro y acero.|0||4|
+~X|170405_r1047|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1048|kg|Hierro y acero.|0||4|
+~X|170405_r1048|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1057|kg|Hierro y acero.|0||4|
+~X|170405_r1057|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170407_r1007|kg|Metales mezclados.|0||4|
+~X|170407_r1007|ler\17 04 07\m\1\v\0.000666666666667\|
+~C|170407_r1010|kg|Metales mezclados.|0||4|
+~X|170407_r1010|ler\17 04 07\m\1\v\0.000666666666667\|
+~C|170604_e1024|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_e1024|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170604_e1025|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_e1025|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170604_e1026|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_e1026|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170604_e1027|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_e1027|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170604_e1059|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_e1059|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170604_e1060|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_e1060|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170604_r1038|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_r1038|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170802_r1029|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1029|ler\17 08 02\m\1\v\0.001\|
+~C|170802_r1030|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1030|ler\17 08 02\m\1\v\0.001\|
+~C|170802_r1049|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1049|ler\17 08 02\m\1\v\0.001\|
+~C|170802_r1050|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1050|ler\17 08 02\m\1\v\0.001\|
+~C|170802_r1051|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1051|ler\17 08 02\m\1\v\0.001\|
+~C|170802_r1052|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1052|ler\17 08 02\m\1\v\0.001\|
+~C|170802_r1053|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1053|ler\17 08 02\m\1\v\0.001\|
+~C|170802_r1054|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1054|ler\17 08 02\m\1\v\0.001\|
+~C|170802_r1055|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1055|ler\17 08 02\m\1\v\0.001\|
+~C|170904_r1001|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1001|ler\17 09 04\m\1\v\0.000666666666667\|
+~C|170904_r1010|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1010|ler\17 09 04\m\1\v\0.000666666666667\|
+~C|170904_r1058|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1058|ler\17 09 04\m\1\v\0.000666666666667\|
+~C|170904_r1061|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1061|ler\17 09 04\m\1\v\0.000666666666667\|
+~C|200101_r1036|kg|Papel y cartón.|0||4|
+~X|200101_r1036|ler\20 01 01\m\1\v\0.001333333333333\|
+~C|200101_r1037|kg|Papel y cartón.|0||4|
+~X|200101_r1037|ler\20 01 01\m\1\v\0.001333333333333\|
+~C|200130_r1028|kg|Detergentes distintos de los especificados en el código 20 01 29.|0||4|
+~X|200130_r1028|ler\20 01 30\m\1\v\0.001\|

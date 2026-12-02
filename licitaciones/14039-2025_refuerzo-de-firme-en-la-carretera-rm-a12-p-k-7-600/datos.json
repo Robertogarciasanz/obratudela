@@ -1,0 +1,403 @@
+{
+ "expediente": "14039/2025",
+ "organismo": "Consejería de Fomento e Infraestructuras de la Región de Murcia",
+ "titulo": "Refuerzo de firme en la carretera RM-A12 P.K. 7+600 al P.K. 11+640 T.M. de Jumilla",
+ "fecha": "2025-12-30",
+ "importe_anuncio": "435136.6 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Gvj7DTtcy1xbP6OaQZReC5Te%2BoTHDzmRrm%2BYWkT5EOMnTpUCOnsNGY1SLQ0Sv/Z7VZ9W5cJAGaHMSKwDn8L5Zc88ylzk12tz0Ub6kwUozxm1aXEvq3KHa/AEHgtDrQw0",
+ "provincia": "Murcia",
+ "comunidad": "Región de Murcia",
+ "archivo_origen": "14039_2025_presupuesto_bc3.bc3",
+ "total_bc3": 365661.01,
+ "suma_partidas": 365661.01,
+ "costes_indirectos_pct": 3.0,
+ "capitulos": [
+  {
+   "codigo": "CAP01",
+   "resumen": "MOVIMIENTO DE TIERRAS",
+   "importe": 7598.46
+  },
+  {
+   "codigo": "CAP02",
+   "resumen": "FIRMES",
+   "importe": 264422.51
+  },
+  {
+   "codigo": "CAP03",
+   "resumen": "DRENAJE",
+   "importe": 54048.4
+  },
+  {
+   "codigo": "CAP04",
+   "resumen": "SEÑALIZAICON Y BALIZAMIENTO",
+   "importe": 21092.18
+  },
+  {
+   "codigo": "CAP05",
+   "resumen": "SEÑALIZACION DE OBRAS",
+   "importe": 7354.12
+  },
+  {
+   "codigo": "CAP06",
+   "resumen": "GESTION DE RESIDUOS",
+   "importe": 5018.96
+  },
+  {
+   "codigo": "CAP07",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 6126.38
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "10EXP007",
+   "unidad": "ml",
+   "resumen": "SIEGA MECANIZADA",
+   "cantidad": 8080.0,
+   "precio": 0.31,
+   "importe": 2504.8,
+   "descripcion": "Siega mecanizada de cunetas con segadora rotativa acoplada a tractor de neumaticos para una superficie media de 3,00 m2/ml, terminando la siega a cota de rasante de terreno con una altura máxima de 1 cm, incluso limpieza de la calzada, manual o con soplador, de los restos generados del desbroce."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "E01CRL020",
+   "unidad": "m²",
+   "resumen": "DEMOL. Y LEVANT. PAVIMENTO MBC",
+   "cantidad": 225.0,
+   "precio": 3.11,
+   "importe": 699.75,
+   "descripcion": "Demolición y levantado de pavimento de M.B.C. de 10/20 cm. de espesor, incluso transporte del material a vertedero autorizado."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "E01CV004",
+   "unidad": "m",
+   "resumen": "CORTE DE PAVIMENTO ASFÁLTICO HASTA 25 CM DE PROFUNDIDAD",
+   "cantidad": 1500.0,
+   "precio": 1.38,
+   "importe": 2070.0,
+   "descripcion": "Corte de pavimento formado por mezclas asafálticas, con maquina cortadora de aglomerado, hasta 25 cm de profundidad."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "E02CAD091",
+   "unidad": "m³",
+   "resumen": "FORMACION DE PEDRAPLEN CON MATERIAL PROCEDENTE DE PRESTAMO",
+   "cantidad": 90.0,
+   "precio": 17.03,
+   "importe": 1532.7,
+   "descripcion": "Formación de pedraplén con material procedente de prestamo, carga, transporte a obra, extendido, rieg y compactacion en tongadas no mayoes de 50 cm, conforme al articulo 331 del PG-3."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "10EXP035",
+   "unidad": "m²",
+   "resumen": "EXCAVACIÓN MECÁNICA EN CAJEO",
+   "cantidad": 146.25,
+   "precio": 5.41,
+   "importe": 791.21,
+   "descripcion": "Excavación mecã¡nica en cajeo, incluso compactación del fondo de la excavación y retirada del material extraido a vertedero o lugar de empleo."
+  },
+  {
+   "capitulo": "FIRMES",
+   "codigo": "E32BZ010",
+   "unidad": "m³",
+   "resumen": "ZAHORRA ARTIFICIAL EN BASES Y SUBBASES",
+   "cantidad": 56.25,
+   "precio": 26.4,
+   "importe": 1485.0,
+   "descripcion": "Zahorra artificial en capas de bases y subbases, puesto en obra, extendida y compactada, incluso preparación de la superficie de asiento, en capas de 20/30 cm. de espesor, medido sobre perfil."
+  },
+  {
+   "capitulo": "FIRMES",
+   "codigo": "E32CRA020",
+   "unidad": "tn",
+   "resumen": "EMULSIÓN ECR-1 EN RIEGOS ADHER.",
+   "cantidad": 14.544,
+   "precio": 542.03,
+   "importe": 7883.28,
+   "descripcion": "Emulsión asfáltica catiónica, de rotura rápida ECR-1, empleada en riegos de adherencia, incluso barrido y preparación de la superficie."
+  },
+  {
+   "capitulo": "FIRMES",
+   "codigo": "E32CM020",
+   "unidad": "tn",
+   "resumen": "M.B.C. TIPO AC16 BIN S",
+   "cantidad": 2379.643,
+   "precio": 36.93,
+   "importe": 87880.22,
+   "descripcion": "Mezcla bituminosa en caliente tipo AC16 BIN S en capa reguralización, fabricada y puesta en obra, extendido y compactación, incluso filler de aportación excepto betún."
+  },
+  {
+   "capitulo": "FIRMES",
+   "codigo": "2FIBE45010",
+   "unidad": "tn",
+   "resumen": "BETUN ASFALTICO 35/50",
+   "cantidad": 107.084,
+   "precio": 648.9,
+   "importe": 69486.81,
+   "descripcion": "BETUN ASFALTICO 35/50 EMPLEADO EN MEZCLAS BITUMINOSAS"
+  },
+  {
+   "capitulo": "FIRMES",
+   "codigo": "2FITRASUPD",
+   "unidad": "M2",
+   "resumen": "DOBLE TRATAMIENTO SUPERFICIAL",
+   "cantidad": 24240.0,
+   "precio": 3.18,
+   "importe": 77083.2,
+   "descripcion": "Doble tratamiento superficial en capa de rodadura formada por una dotación de 20 l/m2 de gravilla caliza 12/20 mm, 12 l/m2 de gravilla caliza 6/12 mm, 8 l/m2 de gravilla porfí�dica 3/6 mm, todos los á�ridos lavados, y 4,5 kg/m2 de emulsión asfáltica tipo E.C.R-2 (C65B2 TRG)"
+  },
+  {
+   "capitulo": "FIRMES",
+   "codigo": "2FITRACIERRE",
+   "unidad": "M2",
+   "resumen": "RIEGO DE PROTECCION ERP (C60B3 CUR)",
+   "cantidad": 24240.0,
+   "precio": 0.85,
+   "importe": 20604.0,
+   "descripcion": "Riego de protección sobre tratamiento superficial con una dotación de emulsión ERP (C60B3 CUR) de 0,65 Kg/m2, incluso barrido previo de las superfices tratadas"
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "10EXP005",
+   "unidad": "Ml",
+   "resumen": "LIMPIEZA Y FORMACIÓN DE CUNETA.",
+   "cantidad": 2000.0,
+   "precio": 1.27,
+   "importe": 2540.0,
+   "descripcion": "Limpieza y formación de cuneta tipo, incluso perfilado de talud y retirada del material extraido a vertedero."
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "400.0010",
+   "unidad": "m³",
+   "resumen": "HORMIGÓN C20/25 EN FORMACIÓN DE CUNETA i/ ENCOFRADO, FRATASADO, ACABADOS Y JUNTAS SIN INCLUIR EXCAVACIÓN",
+   "cantidad": 410.0,
+   "precio": 101.24,
+   "importe": 41508.4,
+   "descripcion": "HORMIGÓN C20/25 EN FORMACIÓN DE CUNETA i/ ENCOFRADO, FRATASADO, ACABADOS Y JUNTAS SIN INCLUIR EXCAVACIÓN"
+  },
+  {
+   "capitulo": "DRENAJE",
+   "codigo": "PA03.1",
+   "unidad": "P.A.",
+   "resumen": "PARTIDA ALZADA DE LIMPIEZA DE OBRAS DE DRENAJE Y SALVACUNETAS",
+   "cantidad": 1.0,
+   "precio": 10000.0,
+   "importe": 10000.0,
+   "descripcion": "Partida Alzada de Limpieza y reapación de obras de drenaje transvertal y salvacunetas."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "E33HMC010",
+   "unidad": "m",
+   "resumen": "PREMARCAJE DE MARCA VIAL",
+   "cantidad": 12120.0,
+   "precio": 0.08,
+   "importe": 969.6,
+   "descripcion": "Premarcaje de marca vial a cinta corrida de cualquier tipo."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "E33HMC022",
+   "unidad": "m",
+   "resumen": "MARCA VIAL P. ACRÍLICA EMULSIÓN ACUOSA a=15 cm",
+   "cantidad": 12120.0,
+   "precio": 0.71,
+   "importe": 8605.2,
+   "descripcion": "Marca vial reflexiva , con pintura acrílica, emulsión acuosa de 10 cm. de ancho, contínua o discontínua, excepto premarcaje."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "E33HMC045",
+   "unidad": "m",
+   "resumen": "MARCA VIAL P. ACRÍLICA EMULSIÓN ACUOSA a=40 cm",
+   "cantidad": 5.0,
+   "precio": 1.68,
+   "importe": 8.4,
+   "descripcion": "Marca vial reflexiva , con pintura acrílica emulsión acuosa de 40 cm. de ancho, contínua o discontínua, excepto premarcaje."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "U17HSS020",
+   "unidad": "m²",
+   "resumen": "PINTURA TERMOPLÁSTICA SÍMBOLOS",
+   "cantidad": 5.754,
+   "precio": 20.31,
+   "importe": 116.86,
+   "descripcion": "Pintura termoplástica en frío dos componentes, reflexiva, blanca, en símbolos y flechas, realmente pintado, incluso barrido y premarcaje sobre el pavimento, con una dotación de pintura de 3 kg/m² y 0,6 kg/m² de microesferas de vidrio."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "703.0080",
+   "unidad": "ud",
+   "resumen": "PANEL DIRECCIONAL DE 160X40 cm, DE CLASE RA2",
+   "cantidad": 14.0,
+   "precio": 239.24,
+   "importe": 3349.36,
+   "descripcion": "Panel direccional de 160x40 cm y retrorreflactancia clase RA2 i/ tornillería, elementos de fijación, postes y cimentación y transporte a lugar de empleo."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "701.0042",
+   "unidad": "ud",
+   "resumen": "SEÑAL TRIANGULAR DE 90 cm DE LADO Y RETRORREFLECTANCIA DE CLASE RA2",
+   "cantidad": 13.0,
+   "precio": 176.44,
+   "importe": 2293.72,
+   "descripcion": "Señal triangular de 90 cm de lado, retrorreflectante de clase RA2, colocada sobre poste galvanizado, fijado a tierra mediante hormigonado i/ tornillería y elementos de fijación y transporte a lugar de empleo."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "701.0100",
+   "unidad": "ud",
+   "resumen": "SEÑAL CIRCULAR DE 60 cm DE DIÁMETRO Y RETRORREFLECTANCIA DE CLASE RA2",
+   "cantidad": 28.0,
+   "precio": 155.16,
+   "importe": 4344.48,
+   "descripcion": "Señal circular de 60 cm de diámetro, retrorreflectante de clase RA2, colocada sobre poste galvanizado, fijado a tierra mediante hormigonado i/ tornillería y elementos de fijación y transporte a lugar de empleo."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "701.0150",
+   "unidad": "ud",
+   "resumen": "SEÑAL CUADRADA DE 90 cm DE LADO Y RETRORREFLECTANCIA DE CLASE RA2",
+   "cantidad": 2.0,
+   "precio": 242.01,
+   "importe": 484.02,
+   "descripcion": "Señal cuadrada de 90 cm de lado, retrorreflectante de clase RA2, colocada sobre poste galvanizado, fijado a tierra mediante hormigonado i/ tornillería y elementos de fijación y transporte a lugar de empleo."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "701.0112",
+   "unidad": "ud",
+   "resumen": "SEÑAL OCTOGONAL CON DOBLE APOTEMA DE 60 cm Y RETRORREFLECTANCIA DE CLASE RA2",
+   "cantidad": 1.0,
+   "precio": 162.06,
+   "importe": 162.06,
+   "descripcion": "Señal octogonal con doble apotema de 60 cm, retrorreflactante de clase RA2, colocada sobre poste galvanizado, fijado a tierra mediante hormigonado i/ tornillería y elementos de fijación y transporte a lugar de empleo."
+  },
+  {
+   "capitulo": "SEÑALIZAICON Y BALIZAMIENTO",
+   "codigo": "701.0430",
+   "unidad": "ud",
+   "resumen": "HITO KILOMÉTRICO S-572 DE 60X40 cm DE LADO DE CLASE RA2",
+   "cantidad": 8.0,
+   "precio": 94.81,
+   "importe": 758.48,
+   "descripcion": "Hito kilométrico S-572 de 60x40 cm de lado, con material retrorreflectante de clase RA2 i/ poste, tornillería y cimentación, totalmente colocado."
+  },
+  {
+   "capitulo": "SEÑALIZACION DE OBRAS",
+   "codigo": "D0102D291",
+   "unidad": "ud",
+   "resumen": "SEÑAL CIRCULAR DE OBRA FONDO AMARILLO D=90 cm",
+   "cantidad": 6.0,
+   "precio": 100.45,
+   "importe": 602.7,
+   "descripcion": "Señal circular de obra de diámetro 90 cm.,(fondo amarillo) incluso poste galvanizado de sustentación y cimentación, colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACION DE OBRAS",
+   "codigo": "D0102T336",
+   "unidad": "ud",
+   "resumen": "SEÑAL TRIANGULAR DE OBRA FONDO AMARILLO L=135cm",
+   "cantidad": 20.0,
+   "precio": 124.52,
+   "importe": 2490.4,
+   "descripcion": "Señal triangular de obra de lado 135cm,(fondo amarillo) incluso poste galvanizado de sustentación y cimentación, colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACION DE OBRAS",
+   "codigo": "D0104025",
+   "unidad": "ud",
+   "resumen": "CONO POLIETILENO REFLECTANTE DE 500MM DIÁMETRO",
+   "cantidad": 40.0,
+   "precio": 18.58,
+   "importe": 743.2,
+   "descripcion": "Cono polietileno reflectante de 500 mm. de diámetro, colocado."
+  },
+  {
+   "capitulo": "SEÑALIZACION DE OBRAS",
+   "codigo": "D0103016",
+   "unidad": "m²",
+   "resumen": "PANEL DE LAMAS DE ACERO REFLEXIVO RA3 FONDO AMARILLO, INCLUSO POSTES DE SUJECIÓN PERFIL IPN",
+   "cantidad": 6.0,
+   "precio": 236.17,
+   "importe": 1417.02,
+   "descripcion": "Panel de lamas de acero en chapa galvanizada reflexivo clase RA3 y fondo amarillo, i/ parte proporcional de postes, excavación y hormigonado de cimientos, totalmente colocado y transporte a lugar de empleo."
+  },
+  {
+   "capitulo": "SEÑALIZACION DE OBRAS",
+   "codigo": "D0101001",
+   "unidad": "m",
+   "resumen": "PREMARCAJE DE MARCA VIAL",
+   "cantidad": 4040.0,
+   "precio": 0.1,
+   "importe": 404.0,
+   "descripcion": "Premarcaje de marca vial a cinta corrida de cualquier tipo."
+  },
+  {
+   "capitulo": "SEÑALIZACION DE OBRAS",
+   "codigo": "D0101110",
+   "unidad": "m",
+   "resumen": "MARCA VIAL REFLEXIVA AMARILLA a=10cm",
+   "cantidad": 4040.0,
+   "precio": 0.42,
+   "importe": 1696.8,
+   "descripcion": "Marca vial reflexiva continua o discontinua, amarilla, con pintura alcídica de 10cm de ancho, realmente pintada, excepto premarcaje."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "U14IRF180",
+   "unidad": "m³",
+   "resumen": "GESTION RESIDUOS CONSTRUCCION Y DEMOLICIÓN",
+   "cantidad": 210.613,
+   "precio": 22.51,
+   "importe": 4740.9,
+   "descripcion": "Gestión de residuos de construcción y demolición a Planta de Reciclaje de residuos de construcción y demolición (RCD´s) por transportista autorizado (por la Consejería de Medio Ambiente de la comunidad autónoma correspondiente), a una distancia menor de 20 km., considerando ida y vuelta, en camiones basculantes de hasta 15 t. de peso,cargados con pala cargadora media, incluso canon de vertido, sin medidas de protección colectivas. (Real Decreto 1481/2001, de 27 de diciembre. Plan Nacional de Residuos de construcción y demolición.2001)"
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "U14IRI085",
+   "unidad": "tn",
+   "resumen": "GESTION RESIDUOS EMULSIÓN BITUMINOSA",
+   "cantidad": 2.493,
+   "precio": 22.12,
+   "importe": 55.15,
+   "descripcion": "Tratamiento en planta por gestor autorizado (por la Consejería de Medio Ambiente de la Comunidad Autónoma correspondiente) de emulsiones almacenados en la instalación en bidones de tapones de 200 l. y paletizados, que deben adquirirse la primera vez, i/ etiquetación por parte de peón del bidón correspondiente. (Real Decreto 833/1988, de 20 de julio.)"
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "U14IRI015",
+   "unidad": "kg",
+   "resumen": "TRATAMIENTO RESTOS PINTURA",
+   "cantidad": 27.038,
+   "precio": 1.17,
+   "importe": 31.63,
+   "descripcion": "Tratamiento en planta por gestor autorizado (por la Consejería de Medio Ambiente de la Comunidad Autónoma correspondiente) de restos de pintura y pinturas caducadas, almacenados en la instalación en bidones de tapones de 200 l. y paletizados, que deben adquirirse la primera vez. El precio (por kg) incluye la etiquetación por parte de peón del bidón correspondiente. (Real Decreto 833/1988, de 20 de julio.)"
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "U14IRG080",
+   "unidad": "ud",
+   "resumen": "CONTENEDORES VARIOS",
+   "cantidad": 2.0,
+   "precio": 95.64,
+   "importe": 191.28,
+   "descripcion": "Coste del alquiler de contenedores de 30m3. de capacidad, sólo permitido éste tipo de residuos en el contenedor por el gestor de residuos no peligrosos (autorizado por la Consejería de Medio Ambiente de la Comunidad Autónoma correspondiente)"
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "PASS01",
+   "unidad": "P.A.",
+   "resumen": "SEGURIDAD Y SALUD EN EL TRABAJO",
+   "cantidad": 1.0,
+   "precio": 6126.38,
+   "importe": 6126.38,
+   "descripcion": "Seguridad y salud en el trabajo"
+  }
+ ]
+}

@@ -1,0 +1,578 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|01#|1|INSTALACION FOTOVOLTAICA  ACTUACION TIPO A|94190.74|040406|0|
+~D|01#|TOROIDE\1\3\SMART\1\1\INVERSOR\1\2\ESTRU 4\1\312\BATERI\1\6\091MF0020A\1\126\091EST001A\1\126\091CO0002A\1\1\08EWW00020E\1\1\08EWW00019E\1\1\08EPP00105A\1\200\08EIM00319A\1\1\08EIM00307A\1\2\08EID00029A\1\1\08EID00029\1\2\08EFP001100\1\3\08EFP00001\1\12\08EFCC00002A\1\550\08EFCC00001A\1\550\08ECW003A\1\230\08ECW0011A\1\50\08ECW0010A\1\200\08ECC00256A\1\115\08ECC00250A\1\15\08ECC00247A\1\15\08ECC00229\1\50\08ECC00200A\1\100\|
+~C|01IEW0000A|u|DESMONTADO DE LUMINARIA SUSPENDIDA|4.49|040406|0|
+~D|01IEW0000A|TO01800\1\0.1\TP00100\1\0.1\MK00100\1\0.01\|
+~C|01IEW0001A|u|DESMONTADO DE LUMINARIA EN PARED  O TECHO BAJA ALTURA|3.64|040406|0|
+~D|01IEW0001A|TO01800\1\0.08\TP00100\1\0.08\MK00100\1\0.01\|
+~C|01IEW0002A|u|DESMONTADO DE LUMINARIA PROYECTOR EN ALTURA.|6.59|040406|0|
+~D|01IEW0002A|TO01800\1\0.15\TP00100\1\0.15\MK00100\1\0.01\|
+~C|01IEW0003A|u|DESMONTADO DE LUMINARIA PROYECTOR EN ALTURA CON PLATAFORMA|11.83|040406|0|
+~D|01IEW0003A|TO01800\1\0.15\TP00100\1\0.15\MK00100\1\0.01\MG8000A\1\0.15\|
+~C|01IEW0004A|u|DESMONTADO DE LUMINARIA EN FALSO TECHO|4.9|040406|0|
+~D|01IEW0004A|TO01800\1\0.11\TP00100\1\0.11\MK00100\1\0.01\|
+~C|02#|1|INSTALACION ILUMINACION ACTUACION TIPO B|235347.67|040406|0|
+~D|02#|08WII00240A\1\339\08WII00241A\1\74\08WII00242A\1\32\08WII00244A\1\45\08WII00245A\1\79\08WII00246A\1\3\08WII00247A\1\88\08WII00248A\1\36\08WII00249A\1\18\08WII00250A\1\2\01IEW0000A\1\24\01IEW0001A\1\265\01IEW0002A\1\99\01IEW0003A\1\70\01IEW0004A\1\488\08WII00239A\1\136\08WII00238A\1\30\08WII00237A\1\10\08WII00236A\1\8\08WII00235A\1\19\08WII00234A\1\27\08WII00251A\1\8\08WII00252A\1\8\08WII00253A\1\4\08ECC00126\1\600\|
+~C|03#|1|TELEGESTION  Y CONTROL ACTUACION TIPO C|66036.58|091007|0|
+~D|03#|08EIM00406A\1\13\08EIM00408A\1\9\08EIM00409A\1\8\08EIM00410A\1\57\08EIM00411A\1\57\08EIM00412A\1\57\08EIM00413A\1\37\08EIM00414A\1\13\08EIM00415A\1\41\08EIM00416A\1\26\08EIM00417A\1\65\08EIM00418A\1\10\08EIM00419A\1\6\08EIM00420A\1\6\08EIM00421A\1\4\08EIM00422A\1\4\08EIM00423A\1\4\08EIM00424A\1\8\08EIM00425A\1\8\08EIM00426A\1\9\08EIM00450A\1\1\08EIM00451A\1\1\08EIM00452A\1\1\08EIM00453A\1\1\|
+~C|04#||SEGURIDAD Y SALUD|5116.23|111207|0|
+~D|04#|F61\1\1\F62\1\1\F63\1\1\F64\1\1\|
+~C|05#||GESTION RCD|1452.69|210722|0|
+~D|05#|F70111\1\7\F70112\1\7\F70113\1\2\|
+~C|06#||CARTEL DE OBRA|702.43|040406|0|
+~D|06#|6.1\1\1\|
+~C|08ECC00126|m|CIRCUITO MONOFÁSICO 3x1,5 mm2 SUPERFICIE|5.87|091007|0|
+~D|08ECC00126|TO01800\1\0.1\TA00100\1\0.1\IE12500\1\1.01\IE01900\1\3.03\WW00400\1\0.3\WW00300\1\0.6\|
+~C|08ECC00200A|m|CIRCUITO  COMUNICACION EIB 2X2x0.8MM2|1.23|111207|0|
+~D|08ECC00200A|TO01800\1\0.03\WW00300\1\0.1\WW00400\1\0.1\IE02701A\1\1.01\|
+~C|08ECC00229|m|CIRCUITO TRIFÁSICO 4x25+1x16 mm2 SUPERFICIE|17.37|091007|0|
+~D|08ECC00229|TO01800\1\0.2\IE12800\1\1.01\IE02600\1\1.01\IE02800\1\4\WW00300\1\1.2\WW00400\1\1\|
+~C|08ECC00247A|m|CIRCUITO 4x16+1x16 mm2 RZ1-K(AS SUPERFICIE|15.84|111207|0|
+~D|08ECC00247A|TO01800\1\0.2\WW00300\1\1.2\WW00400\1\1\IE02700\1\5\|
+~C|08ECC00250A|m|CIRCUITO 4x6+1x6 mm2 RZ1-K(AS SUPERFICIE|9.83|111207|0|
+~D|08ECC00250A|TO01800\1\0.2\WW00300\1\1.2\WW00400\1\1\IE02200A\1\5.05\|
+~C|08ECC00256A|m|CIRCUITO 4x50 mm2 +1x25mm2 RZ1-K(AS) SUPERFICIE|33.86|111207|0|
+~D|08ECC00256A|TO01800\1\0.299\WW00300\1\2\WW00400\1\2\IE03700A\1\4\IE02900\1\1\|
+~C|08ECW0010A|M|TUBO CORRUGADO Ø21MM|2.41|111207|0|
+~D|08ECW0010A|TO01800\1\0.01\WW00300\1\0.2\IE1230021A\1\1\|
+~C|08ECW0011A|M|TUBO CORRUGADO Ø36MM|3.19|111207|0|
+~D|08ECW0011A|TO01800\1\0.01\WW00300\1\0.2\IE1230022A\1\1\|
+~C|08ECW003A|M|BANDEJA REJIBAND  60X100 EXTERIOR CON TAPA|9.33|111207|0|
+~D|08ECW003A|TO01800\1\0.1\WW00300\1\0.5\IE1230006A\1\0.5\IE1230011A\1\1\|
+~C|08EFCC00001A|m|CABLE SOLAR H1Z2Z2-K 0.6/1KV 6mm2 Cu ROJO|1.44|151207|0|
+~D|08EFCC00001A|TO01800\1\0.02\WW00400\1\0.5\IE02100FA\1\1.01\|
+~C|08EFCC00002A|m|CABLE SOLAR H1Z2Z2-K 0.6/1KV 6mm2 Cu NEGRO|1.44|151207|0|
+~D|08EFCC00002A|TO01800\1\0.02\WW00400\1\0.5\IE02100FA\1\1.01\|
+~C|08EFP00001|Ud|FUSIBLE AEREO MC4 15A|12.55|230125|0|
+~D|08EFP00001|TO01800\1\0.01\IE05293A\1\1\|
+~C|08EFP001100|Ud|PROTECTOR CONTRA SOBRETENSIONES 63A 15KA|154.53|230125|0|
+~D|08EFP001100|TO01800\1\0.299\V-CHECK40\1\1\|
+~C|08EID00029|u|INTERRUPTOR DIFERENCIAL  TIPO A IIII, INT. N. 63 A SENS. 0,30 A|143.91|230125|0|
+~D|08EID00029|TO01800\1\0.399\IE09600\1\1\|
+~C|08EID00029A|u|INTERRUPTOR DIFERENCIAL  TIPO A IIII, INT. N. 100 A SENS. 0,30 A|354.01|230125|0|
+~D|08EID00029A|TO01800\1\0.399\IE09600A\1\1\|
+~C|08EIM00307A|u|INTERRUPTOR AUTOMÁTICO MAGNETOTÉRMICO TETRAPOLAR DE 63 A|73.75|080920|0|
+~D|08EIM00307A|TO01800\1\0.349\IE10802A\1\1\|
+~C|08EIM00319A|u|SECCIONADOR CORTE EN CARGA 160A IV|323.32|230125|0|
+~D|08EIM00319A|TO01800\1\0.349\IE2102A\1\1\|
+~C|08EIM00406A|u|INTERRUPTOR INALAMBRICO INTERACT|118.03|230125|0|
+~D|08EIM00406A|TO01800\1\0.299\IE2125A\1\1\|
+~C|08EIM00408A|u|CONTROLADOR LED XITANIUM SR BRIDGE|177.86|230125|0|
+~D|08EIM00408A|TO01800\1\1.497\IE2127A\1\1\|
+~C|08EIM00409A|u|LCN1840/05 INTERACT GATEWAY|433.54|091007|0|
+~D|08EIM00409A|TO01800\1\0.499\IE2128A\1\1\08KI00013E\1\15\IE11900\1\15\ATC00100\1\0.2\|
+~C|08EIM00410A|u|SC200B/02  SR SENSOR WH|168.77|230125|0|
+~D|08EIM00410A|TO01800\1\0.499\IE2129A\1\1\|
+~C|08EIM00411A|u|SA0500/05|32.7|230125|0|
+~D|08EIM00411A|TO01800\1\0.299\IE2130A\1\1\|
+~C|08EIM00412A|u|DALI EXTENDER|67.72|230125|0|
+~D|08EIM00412A|TO01800\1\0.299\IE2131A\1\1\|
+~C|08EIM00413A|u|OCC 0101A/02 DL BP SENSOR WH|151.02|230125|0|
+~D|08EIM00413A|TO01800\1\0.499\IE2132A\1\1\|
+~C|08EIM00414A|u|OCC 0100A/02 DL BP SENSOR WH|124.39|230125|0|
+~D|08EIM00414A|TO01800\1\0.499\IE2133A\1\1\|
+~C|08EIM00415A|u|SENSOR MOVIMIENTO LRM1070/00 DET ST|80.14|230125|0|
+~D|08EIM00415A|TO01800\1\0.299\IE2134A\1\1\|
+~C|08EIM00416A|u|SENSOR MOVIMIENTO LRM1080/00 DET ST IR|102.24|230125|0|
+~D|08EIM00416A|TO01800\1\0.299\IE2135A\1\1\|
+~C|08EIM00417A|u|SENSOR MOVIMIENTO LRH1070/00 SURFACE BOX|14.63|230125|0|
+~D|08EIM00417A|TO01800\1\0.1\IE2136A\1\1\|
+~C|08EIM00418A|u|SENSOR LCN3120/05 OCC-DL SENSOR IA CM IP65 WH|96.13|230125|0|
+~D|08EIM00418A|TO01800\1\0.299\IE2137A\1\1\|
+~C|08EIM00419A|u|MODULO CONTROL ILUMINACION DACM-DYNET|80.54|230125|0|
+~D|08EIM00419A|TO01800\1\0.299\IE2138A\1\1\|
+~C|08EIM00420A|u|DYSPLAY CONTROL ILUMINACION PADPE-WW-X|226.53|230125|0|
+~D|08EIM00420A|TO01800\1\0.299\IE2139A\1\1\|
+~C|08EIM00421A|u|INTERACT SPORT CONTROL CPU LFC7731/00|370.44|230125|0|
+~D|08EIM00421A|TO01800\1\0.698\IE2140A\1\1\|
+~C|08EIM00422A|u|INTERACT SPORT CONTROL LFC7590|44.61|230125|0|
+~D|08EIM00422A|TO01800\1\0.01\IE2141A\1\1\|
+~C|08EIM00423A|u|INTERACT SPORT CONTROL LCA7588/00 2J6A41BGF GSM|46.02|230125|0|
+~D|08EIM00423A|TO01800\1\0.299\IE2142A\1\1\|
+~C|08EIM00424A|u|INTERACT SPORT BASE LOGIC TRANSMISOR LFC7710|275.85|230125|0|
+~D|08EIM00424A|TO01800\1\0.299\IE2143A\1\1\|
+~C|08EIM00425A|u|INTERACT SPORT LCU7725/00 CODED MAIS TRASNFORMER|306.43|230125|0|
+~D|08EIM00425A|TO01800\1\0.299\IE2144A\1\1\|
+~C|08EIM00426A|u|SUPRESOR DE ARCO MONTAJE EN CARRIL DIN|36.72|230125|0|
+~D|08EIM00426A|TO01800\1\0.1\IE2145A\1\1\|
+~C|08EIM00450A|u|PUESTA EN MARCHA Y FORMACION TELEGESTION PISTAS DEPORTIVAS|3135.75|250125|0|
+~D|08EIM00450A|TO01800A\1\89.798\|
+~C|08EIM00451A|u|PUESTA EN MARCHA Y FORMACION TELEGESTION ILUMINACION INTERIOR|11497.72|250125|0|
+~D|08EIM00451A|TO01800A\1\329.259\|
+~C|08EIM00452A|u|PC COMPATIBLE 64 BITS|838.47|280125|0|
+~D|08EIM00452A|IE2146A\1\1\|
+~C|08EIM00453A|u|LICENCIAS USO SOFWARE TELEGESTIION PISTAS 10 AÑOS VALIDEZ|4880.9|270125|0|
+~D|08EIM00453A|IE2147A\1\40\IE2148A\1\10\|
+~C|08EPP00105A|m|CIRCUITO TIERRA 1x6 mm2 H07V-K VERDEAMARILLO|1.76|040406|0|
+~D|08EPP00105A|TO01800\1\0.046\WW00400\1\0.5\IE02200\1\1.01\|
+~C|08EWW00019E|u|CAJA SUPERFICIE MODULAR IP65 3X12 MODULOS|70.68|111207|0|
+~D|08EWW00019E|WW00400\1\1\TO01800\1\0.1\ATC00100\1\0.09\WW00300\1\0.5\IE04100E\1\1\|
+~C|08EWW00020E|u|CAJA SUPERFICIE MODULAR IP65 2X18 MODULOS|60.82|111207|0|
+~D|08EWW00020E|WW00400\1\1\TO01800\1\0.1\ATC00100\1\0.09\WW00300\1\0.5\IE04101E\1\1\|
+~C|08KI00013E|m|CABLE DE INTERCONEXIÓN RJ45. CAT 6E|2.79|091007|0|
+~D|08KI00013E|IE11900\1\1.01\WW00400\1\0.05\ATC00400\1\0.05\IV05000E\1\1.01\|
+~C|08PIE00023|u|EXTINTOR MÓVIL, DE POLVO ABC, 6 kg|34.13|111207|0|
+~D|08PIE00023|ATC00100\1\0.4\IP07800\1\1\WW00300\1\1\WW00400\1\1\|
+~C|08WII00234A|u|LUMINARIA CORELINE BN126C LED22S/840 PSU L600|42.91|111207|0|
+~D|08WII00234A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039035B\1\1\|
+~C|08WII00235A|u|LUMINARIA CORELINE RS150B LED12-WB-840 SPOT|38.97|111207|0|
+~D|08WII00235A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039034B\1\1\|
+~C|08WII00236A|u|PANEL CORELINE RC132V G6 36S/840 WIA W60L60 OC|111.96|111207|0|
+~D|08WII00236A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039033B\1\1\|
+~C|08WII00237A|u|LUMINARIA CIRCULAR DOWNLIGTH DN142B10S/PSU WR IP54|78.72|111207|0|
+~D|08WII00237A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039032B\1\1\|
+~C|08WII00238A|u|LUMINARIA CIRCULAR DOWNLIGTH DN142B 20S/840 PSU WR IP54|78.92|111207|0|
+~D|08WII00238A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039031B\1\1\|
+~C|08WII00239A|u|LUMINARIA CIRCULAR DOWNLIGTH DN142B 10S/PSD WR IP54|104.86|111207|0|
+~D|08WII00239A|TO01800\1\0.2\WW00300\1\1\WW00400\1\1\IW039030B\1\1\|
+~C|08WII00240A|u|LUMINARIA CIRCULAR DOWNLIGTH DN142B 20S/840 WIA-E UGR19|105.84|111207|0|
+~D|08WII00240A|TO01800\1\0.2\WW00300\1\1\WW00400\1\1\IW039010B\1\1\|
+~C|08WII00241A|u|LUMINARIA SUPERFICIE TCKTS 20S/840 WIA PCC|246.91|111207|0|
+~D|08WII00241A|TO01800\1\0.2\WW00300\1\1\WW00400\1\1\IW039011B\1\1\|
+~C|08WII00242A|u|LUMINARIA BAÑO PARED WALKBY Plus WW-8W-IN220/240V-50/60Hz|256.77|111207|0|
+~D|08WII00242A|TO01800\1\0.2\WW00300\1\1\WW00400\1\1\IW039013B\1\1\|
+~C|08WII00244A|u|LUMINARIA LINEA  WT120C G2 LED27S/840 PSU L1200|78.42|111207|0|
+~D|08WII00244A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039015B\1\1\|
+~C|08WII00245A|u|LUMINARIA LINEA  WT120C G2 LED40S/840 WIA L1200|145.5|111207|0|
+~D|08WII00245A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039016B\1\1\|
+~C|08WII00246A|u|LUMINARIA LINEA  WT120C G2 LED40S/840 PSU L1200|80.4|111207|0|
+~D|08WII00246A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039017B\1\1\|
+~C|08WII00247A|u|PROYECTOR BY122X G5 LED200S/840 SIA WB H4|469.96|111207|0|
+~D|08WII00247A|TO01800\1\0.2\TA00100\1\0.2\MG8000A\1\0.2\WW00300\1\1\WW00400\1\1\IW039018B\1\1\|
+~C|08WII00248A|u|PROYECTOR BVP LED 550 4S/840 PSM (A35/A557A65)|1492.02|111207|0|
+~D|08WII00248A|TO01800\1\0.15\TA00100\1\0.15\MG8000A\1\0.15\WW00300\1\1\WW00400\1\1\IW039019B\1\1\|
+~C|08WII00249A|u|PROYECTOR  BVP125 LED73-4S/740 OFA52|278.67|111207|0|
+~D|08WII00249A|TO01800\1\0.299\WW00300\1\1\WW00400\1\1\IW039020B\1\1\|
+~C|08WII00250A|u|PROYECTOR BVP657 LED750-4S/740 PSM A35-NB  MSP CM4|1600.14|111207|0|
+~D|08WII00250A|TO01800\1\0.299\TA00100\1\0.299\MG8000A\1\0.299\WW00300\1\1\WW00400\1\1\IW039021B\1\1\|
+~C|08WII00251A|u|PROYECTOR BVP440 LED1460-4S/740 PSM DW ALU  MSP CM5|2023.72|111207|0|
+~D|08WII00251A|TO01800\1\0.299\TA00100\1\0.299\MG8000A\1\0.299\WW00300\1\5\WW00400\1\5\IW039022B\1\1\|
+~C|08WII00252A|u|PROYECTOR BVP656 LED600-4S/740 PSM A35-NB   MSP CM4|891.33|111207|0|
+~D|08WII00252A|TO01800\1\0.399\TA00100\1\0.399\MG8000A\1\0.399\WW00300\1\10\WW00400\1\10\IW039023B\1\1\|
+~C|08WII00253A|u|PROYECTOR BVP130 LED300-4S/740 OFA52 ALU CM4 D28 C|608.22|111207|0|
+~D|08WII00253A|TO01800\1\0.399\TA00100\1\0.399\MG8000A\1\0.399\WW00300\1\10\WW00400\1\10\IW039024B\1\1\|
+~C|091CO0002A||SONEN POWER METER O SIMILAR|242.54|230125|0|
+~D|091CO0002A|091CO0003A1\1\1\TO01800\1\0.399\|
+~C|091CO0002A1||FRONIUS SMART METER|151.91|280125|3|
+~C|091CO0003A1||SONEN POWEWR METER|233.78|280125|3|
+~C|091EST001A||ESTRUCTURA 1 MODULO|66.24|180716|0|
+~D|091EST001A|091EST001A1\1\0.55\TO01800\1\0.299\TA00100\1\0.299\|
+~C|091EST001A1||ESTRUCTURA 1 MODULO|97.66|180716|3|
+~C|091MF0020A||Jinko Solar Tiger neo JKM480N-60HL4-V),  o similar|128.93|230125|0|
+~D|091MF0020A|IFV0020\1\1\TO01800\1\0.299\TA00100\1\0.299\|
+~C|09IN0049A1||FRONIUSVERTO 30 KW|2347.72|280125|3|
+~C|09IN0049A2||BORDILLO LASTRE|2.96|280125|3|
+~C|19SIC20003|u|GAFAS MONTURA POLICARBONATO PROTECCIONES LATERALES|8.02|140122|0|
+~D|19SIC20003|HC03320\1\1\|
+~C|19SIC90001|u|CASCO SEG. CONTRA IMPACTOS POLIETILENO ALTA|0.84|140122|0|
+~D|19SIC90001|HC01500\1\1\|
+~C|19SIM90001|u|PAR GUANTES RIESGOS MECÁNICOS MÍN. PIEL FLOR CERDO|1.11|140122|0|
+~D|19SIM90001|HC04200\1\1\|
+~C|19SIP90001|u|PAR ZAPATOS SEGURIDAD PIEL AFELPADA, PLANTILLA Y PUNTERA MET.|10.18|140122|0|
+~D|19SIP90001|HC06300\1\1\|
+~C|19SIT90002|u|ARNÉS ANTICAÍDAS DE POLIÉSTER|11.34|140122|0|
+~D|19SIT90002|HC02300\1\1\|
+~C|19SIT90002A|u|BOTIQUIN DE OBRA|55.87|200722|0|
+~C|19SIT90008|u|CHALECO REFLECTANTE POLIÉSTER, SEGURIDAD VIAL|1.36|140122|0|
+~D|19SIT90008|HC01600\1\1\|
+~C|19SSA00041|m|CORDÓN DE BALIZAMIENTO REFLECTANTE|3.76|030717|0|
+~D|19SSA00041|TP00100\1\0.15\HS02800\1\1.1\HS02900\1\0.2\|
+~C|19SSA00051F|m|VALLA OBRA CON TRIPODE|4.33|210722|0|
+~D|19SSA00051F|TP00100\1\0.04\HS03400F\1\1\|
+~C|19SSS90101|u|SEÑAL METÁLICA "OBLIG. PROH." 42 cm, CON SOPORTE METÁLICO|10.93|030717|0|
+~D|19SSS90101|TP00100\1\0.1\HS00800\1\0.33\HS02100\1\0.33\|
+~C|19SSS90211|u|SEÑAL PVC. "ADVERTENCIA" 30 cm SOPORTE MET.|5.55|030717|0|
+~D|19SSS90211|TP00100\1\0.1\HS01200\1\0.33\HS02100\1\0.33\|
+~C|6.1|UD|CARTEL DE OBRA 3.60X2,40M|702.43|040406|0|
+~D|6.1|TP00100\1\3.991\MK00100\1\1.996\TO01500\1\1.996\KM05400A\1\8.7\KM05401A\1\8.7\KM05402A\1\1\|
+~C|ATC00100|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 1ª Y PEÓN ESP.|42.12|230125|3|
+~D|ATC00100|TO00100\1\0.998\TP00100\1\0.998\|
+~C|ATC00400|h|CUADRILLA FORMADA POR OFICIAL 1ª INSTALADOR Y AYUDANTE|34.96|210408|1|
+~D|ATC00400|TA00200\1\0.998\TO02000\1\0.998\|
+~C|BATERI||SONNENBATERIA  TRIFASICA 11 kWH, O SIMILAR|8401.43|230125|0|
+~D|BATERI|TO01800\1\0.399\TA00100\1\0.399\IFV0021A\1\1\|
+~C|ESCAL1|u|ESCALERA SEGURIDAD CON JAULA 4,5M|1054.36|111207|0|
+~D|ESCAL1|ESCALERA1\1\1\ATC00100\1\2\TO01600\1\0.998\WW00400\1\10\WW00300\1\15\|
+~C|ESCALERA1|U|ESCALERA  CON JAULA 4.5M|937.11|280125|3|
+~C|ESTRU 4||lastre bordillo|5.06|230125|0|
+~D|ESTRU 4|TO01800\1\0.05\TA00100\1\0.05\09IN0049A2\1\1\|
+~C|F61#||INDIVIDUALES|87.21|140122|0|
+~D|F61#|19SIC90001\1\3\19SIC20003\1\3\19SIT90008\1\3\19SIM90001\1\3\19SIP90001\1\3\19SIT90002\1\2\|
+~C|F62#||COLECTIVAS|4710.33|111207|0|
+~D|F62#|19SSA00041\1\30\19SSS90211\1\2\19SSS90101\1\20\19SSA00051F\1\7\LINEA1\1\160\ESCAL1\1\2\|
+~C|F63#||GENERALES|124.13|111207|0|
+~D|F63#|19SIT90002A\1\1\08PIE00023\1\2\|
+~C|F64#||REUNION Y MANO OBRA SEGURIDAD|194.56|200722|0|
+~D|F64#|F641001\1\2\F641002\1\1\|
+~C|F641001||REUNION CORRDINACION S.Y.S|84.81|200722|0|
+~C|F641002||HORA EQUIPO SEGURIDAD Y SALUD|24.94|200722|0|
+~C|F70111|U|CARGA Y TRASPORTE RCDs INERTES CONTENEDOR 7M3|149.66|210722|0|
+~C|F70112|u|CANON VERTIDO RCD CAT III SEPARADO Y LIMPIO|47.89|270125|0|
+~C|F70113|U|CONTENEDOR EN OBRA|34.92|210722|0|
+~C|HC01500|u|CASCO DE SEGURIDAD ESTANDAR|0.84|140122|3|
+~C|HC01600|u|CHALECO REFLECTANTE|1.36|140122|3|
+~C|HC02300|u|ARNES DE SEGURIDAD DE SUJECIÓN POLIESTER|11.34|140122|3|
+~C|HC03320|u|GAFAS ANTI-IMPACTO DE POLICABONATO|8.02|140122|3|
+~C|HC04200|u|PAR DE GUANTES RIESGOS MECÁNICOS MINIMOS PIEL CERDO|1.11|140122|3|
+~C|HC06300|u|PAR DE ZAPATOS PIEL AFELPADA PLANTILLA Y PUNTERA METAL|10.18|140122|3|
+~C|HS00800|u|SEÑAL OBLIGACIÓN O PROHIBICIÓN 42 cm|17.92|030717|3|
+~C|HS01200|u|SEÑAL PVC 30 cm|1.6|140122|3|
+~C|HS02100|u|SOPORTE METALICO DIÁM. 50 mm|9.06|030717|3|
+~C|HS02800|m|CORDÓN BALIZAMIENTO|0.6|030717|3|
+~C|HS02900|u|SOPORTE CORDÓN BALIZAMIENTO|0.32|030717|3|
+~C|HS03400F|u|VALLA TRIPODE|3.52|210722|3|
+~C|IE01900|m|CABLE COBRE 1x1,5 mm2/750 V|0.15|091007|3|
+~C|IE02100FA|m|CABLE COBRE  SOLAR   1x6 mm2 1kV|0.84|270125|3|
+~C|IE02200|m|CABLE COBRE 1x6 mm2/750 V|0.59|040406|3|
+~C|IE02200A|m|CABLE COBRE 1x6 mm2 IK V|0.89|030920|3|
+~C|IE02600|m|CABLE COBRE 1x16 mm2/750 V|1.58|091007|3|
+~C|IE02700|m|CABLE COBRE 1x16 mm2/1000 V|2.1|030920|3|
+~C|IE02701A|m|CABLE EIB BUS 2X2X0.8|0.49|270125|3|
+~C|IE02800|m|CABLE COBRE 1x25 mm2/750 V|2.08|091007|3|
+~C|IE02900|m|CABLE COBRE 1x25 mm2/1000 V|2.94|270125|3|
+~C|IE03700A|m|CABLE COBRE 1x50 mm2/1000 V|5.67|270125|3|
+~C|IE04100E|u|  CAJA SUPERFICIE 3X12 IP 65|64.12|280125|3|
+~C|IE04101E|u|  CAJA SUPERFICIE 2X18 IP 65|54.26|280125|3|
+~C|IE05293A|u|  Fusible Aéreo MC4 15 A|12.33|280125|3|
+~C|IE09600|u|INTERRUPTOR DIFERENCIAL IIII 63 A/300 mA|135.15|280125|3|
+~C|IE09600A|u|INTERRUPTOR DIFERENCIAL IIII 100 A/300 mA schneider|345.25|280125|3|
+~C|IE10802A|u|INTERRUPTOR MAGNETOTÉRMICO IIII, DE 63 A|66.09|080920|3|
+~C|IE11900|m|TUBO PVC FLEXIBLE CORRUGADO DIÁM. 13 mm|0.16|091007|3|
+~C|IE1230006A|U|P.P.SOP.HORIZ.|3.45|190410|3|
+~C|IE1230011A|M|BANDEJA PEMSABAND  LX 60X100 MM|5.13|270125|3|
+~C|IE1230021A|M|  tubo Ø21mm|2.08|270125|3|
+~C|IE1230022A|M|  tubo Ø21mm|2.86|270125|3|
+~C|IE12500|m|TUBO PVC RIGIDO DIÁM. 13 mm|0.8|091007|3|
+~C|IE12800|m|TUBO PVC RIGIDO DIÁM. 29 mm|2.09|091007|3|
+~C|IE2102A|u|  SECCIONADOR 160A IV|315.66|280125|3|
+~C|IE2125A|u|UID8480/10 ZGP Switch Dim 4B|111.47|240125|3|
+~C|IE2127A|u|CONTROLADOR LED XITANIUM SR BRIDGE|145|240125|3|
+~C|IE2128A|u|LCN1840/05 INTERACT GATEWAY|369.92|250125|3|
+~C|IE2129A|u|SC200B/02  SR SENSOR WH|157.82|280125|3|
+~C|IE2130A|u|SA0500/05|26.14|250125|3|
+~C|IE2131A|u|DALI EXTENDER|61.16|280125|3|
+~C|IE2132A|u|OCC 0101A/02 DL BP SENSOR WH|140.07|280125|3|
+~C|IE2133A|u|OCC 0100A/02 DL BP SENSOR WH|113.44|250125|3|
+~C|IE2134A|u|SENSOR MOVIMIENTO LRM1070/00 DET ST|73.58|250125|3|
+~C|IE2135A|u|SENSOR MOVIMIENTO LRM1080/00 DET ST IR|95.68|250125|3|
+~C|IE2136A|u|SENSOR MOVIMIENTO LRH1070/00 SURFACE BOX|12.43|250125|3|
+~C|IE2137A|u|SENSOR LCN3120/05 OCC-DL SENSOR IA CM IP65 WH|89.57|250125|3|
+~C|IE2138A|u|MODULO CONTROL ILUMINACION DACM-DYNET|73.98|250125|3|
+~C|IE2139A|u|DYSPLAY CONTROL ILUMINACION PADPE-WW-X|219.97|250125|3|
+~C|IE2140A|u|INTERACT SPORT CONTROL CPU LFC7731/00|355.12|250125|3|
+~C|IE2141A|u|INTERACT SPORT CONTROL LFC7590|44.39|250125|3|
+~C|IE2142A|u|INTERACT SPORT CONTROL LCA7588/00 2J6A41BGF GSM|39.46|250125|3|
+~C|IE2143A|u|INTERACT SPORT BASE LOGIC TRANSMISOR LFC7710|269.29|250125|3|
+~C|IE2144A|u|INTERACT SPORT LCU7725/00 CODED MAIS TRASNFORMER|299.87|250125|3|
+~C|IE2145A|u|SUPRESOR ARCO|34.52|250125|3|
+~C|IE2146A|u|PC compatibe 64 bit|838.47|280125|3|
+~C|IE2147A|u|IAS rec tablet service|111.47|270125|3|
+~C|IE2148A|u|IAS rec sheduling aplication license|42.21|270125|3|
+~C|IFV0020|ud|Módulo fotovoltaico Jinko Solar JKM480-60HL4-V|116.4|280125|3|
+~C|IFV0021A|ud|Módulo bateria sonnen 10 trifasica 11Kwh|8384.71|270125|3|
+~C|IFV0025A|ud|TOROIDE 100/5 NUCLEO ABIERTO TA80P|147.97|280125|3|
+~C|INVERSOR||INVERSOR DE RED FRONIUS VERTO 30KW, O SIMILAR|2452.24|230125|0|
+~D|INVERSOR|TO01800\1\2.494\TA00100\1\2.494\09IN0049A1\1\1\|
+~C|IP07800|u|EXTINTOR MÓVIL, POLVO ABC, 6 kg EFICACIA 8-A, 39-B|16.44|281221|3|
+~C|IV05000E|u|CABLE DE INTERCONEXIÓN RJ 45 CAT. 6E|0.85|120309|3|
+~C|IW039010B|u|DN142B 20S/840 WIA-E UGR19|100.61|280125|3|
+~C|IW039011B|u|TCKTS 20S/840 WIA PCC|241.68|280125|3|
+~C|IW039013B|u|WALKBY Plus WW-8W-IN220/240V-50/60Hz|251.54|280125|3|
+~C|IW039015B|u|WT120C G2 LED27S/840 PSU L1200|71.02|280125|3|
+~C|IW039016B|u|WT120C G2 LED80S/840 WIA L1200|138.1|240125|3|
+~C|IW039017B|u| WT120C G2 LED40S/840 PSU L1200|73|240125|3|
+~C|IW039018B|u|BY122X G5 LED200S/840 SIA WB H4|453.76|280125|3|
+~C|IW039019B|u|PROYECTOR BVP LED 550 4S/840 PSM (A35/A557A65)|1479.66|280125|3|
+~C|IW039020B|u| BVP125 LED73-4S/740 OFA52|271.27|270125|3|
+~C|IW039021B|u|BVP657 LED750-4S/840 PSM A35|1576.33|250125|3|
+~C|IW039022B|u|PROYECTOR BVP440 LED1460-4S/740 PSM DW ALU  MSP CM5|1996.55|250125|3|
+~C|IW039023B|u|PROYECTOR BVP656 LED600-4S/740 PSM A35-NB   MSP CM4|852.28|250125|3|
+~C|IW039024B|u|ROYECTOR BVP130 LED300-4S/740 OFA52 ALU CM4 D28 C|569.17|250125|3|
+~C|IW039030B|u|DN142B 10S/840 WR-IP54|99.63|280125|3|
+~C|IW039031B|u|PSU WR IP54|71.52|240125|3|
+~C|IW039032B|u| DN142B10S/PSU WR IP54|71.32|240125|3|
+~C|IW039033B|u|PANEL CORELINE RC132V G6 36S/840 WIA W60L60 OC|104.56|240125|3|
+~C|IW039034B|u|CORELINE RS150B LED12-WB-840 SPOT|31.57|240125|3|
+~C|IW039035B|u|LUMINARIA CORELINE BN126C LED22S/840 PSU L600|35.51|240125|3|
+~C|KM05400A|m2|PANEL MADERA EUCALIPTO|24.94|300425|3|
+~C|KM05401A|m2|GIGANTOGRAFIA|14.97|300425|3|
+~C|KM05402A|ud|ESTRUCTURA PORTANTE|179.6|300425|3|
+~C|LINEA1|m|Linea de vida en cubierta plana|13.93|111207|0|
+~D|LINEA1|ATC00100\1\0.01\TO01600\1\0.1\WW00400\1\3\WW00300\1\1\LINEAV\1\1\|
+~C|LINEAV|ML|LINEA VIDA PERMANENTE CERTIFICADA|9.87|280125|3|
+~C|MG8000A|h|PLATAFORMA ELEVADORA|34.92|230125|2|
+~C|MK00100|h|CAMIÓN BASCULANTE|25.54|040406|2|
+~C|SMART||FRONIUS SMART METER TS 5KA-3 o similar.|156.3|230125|0|
+~D|SMART|091CO0002A1\1\1\TO01800\1\0.2\|
+~C|TA00100|h|AYUDANTE|19.96|250125|1|
+~C|TA00200|h|AYUDANTE ESPECIALISTA|17.14|210408|1|
+~C|TO00100|h|OF. 1ª ALBAÑILERÍA|21.95|280125|1|
+~C|TO01500|h|OF. 1ª CARPINTERÍA|21.95|300425|1|
+~C|TO01600|h|OF. 1ª CERRAJERO-CHAPISTA|21.95|280125|1|
+~C|TO01800|h|OF. 1ª ELECTRICISTA|21.95|230125|1|
+~C|TO01800A|h|TECNICO ESPECIALISTA|34.92|250125|1|
+~C|TO02000|h|OF. 1ª INSTALADOR|17.89|210408|1|
+~C|TOROIDE||TRANSFORMADOR TOROIDAL NUCLEO ABIERTO TA80P 100/5|152.17|230125|0|
+~D|TOROIDE|TO01800\1\0.1\TA00100\1\0.1\IFV0025A\1\1\|
+~C|TOYO##|||402846.34|040406|0|
+~D|TOYO##|01\1\1\02\1\1\03\1\1\04\1\1\05\1\1\06\1\1\|
+~C|TP00100|h|PEÓN ESPECIAL|20.25|230125|1|
+~C|V-CHECK40|Ud|V-CHECK 2MPT mini-40|147.97|280125|3|
+~C|WW00300|u|MATERIAL COMPLEMENTARIO O PZAS. ESPECIALES|0.54|111207|3|
+~C|WW00400|u|PEQUEÑO MATERIAL|0.3|151207|3|
+~T|01IEW0000A|Desmontaje de luminaria interior situada a menos de 3 m de altura, suspendida con medios manuales, sin deteriorar los elementos constructivos a los que pueda estar sujeta, tapado de huecos en caso de no ser reemplazada por otra luminaria, y carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio.|
+~T|01IEW0001A|Desmontaje de luminaria interior o exterior  situada en pared  o techo a menos de 3.5 m de altura,  con medios manuales, sin deteriorar los elementos constructivos a los que pueda estar sujeta, limpieza de pared en la posicion de la luminaria y retirada de elementos de sujeccion.Tapado de huecos en caso de no ser reemplazada por otra luminaria. Carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio.|
+~T|01IEW0002A|Desmontaje de luminaria interior o exterior  situada a mas  de 3 m de altura,  con medios manuales, con medidas de seguridad adecuadas, sin deteriorar los elementos constructivos a los que pueda estar sujeta, limpieza de pared en la posicion de la luminaria y retirada de elementos de sujeccion. Tapado de huecos en caso de no ser reemplazada por otra luminaria.Carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio.|
+~T|01IEW0003A|Desmontaje de luminaria interior o exterior  situada a mas  de 3 m de altura,  con medios mecanicos, plataforma elevadora o  con medidas de seguridad adecuadas, sin deteriorar los elementos constructivos a los que pueda estar sujeta, limpieza de pared en la posicion de la luminaria y retirada de elementos de sujeccion.Tapado de huecos en caso de no ser reemplazada por otra luminaria. Carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio.|
+~T|01IEW0004A|Desmontaje de luminaria interior situada a menos de 3.5 m de altura, en falso techo con medios manuales, sin deteriorar los elementos constructivos a los que pueda estar sujeta,Tapado de huecos en caso de no ser reemplazada por otra luminaria. y carga manual sobre camión o contenedor y trasporte a almacenes Ayuntamiento o a punto limpio.|
+~T|08ECC00126|Circuito monofásico,instalado con cable de cobre de tres conductores de 1,5 mm2 de sección nominal, aislado con tubo de PVC rígido de 13 mm de diámetro y 1 mm de pared, en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~T|08ECC00200A|Circuito  comunicacion cable EIB 2x2x0.8mm2t ,, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. medida longitud ejecutadao.|
+~T|08ECC00229|Circuito trifasico, instalado con cable de cobre de cuatro conductores de 25 mm2 y uno de 16 mm2, de sección nominal, aislado con tubo de PVC rígido de 29 mm de diámetro y 1,25 mm pared, en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~T|08ECC00247A|Circuito trifasico, instalado con cable de cobre de cuatro conductores de 16 mm2 y uno de 16 mm2 TT, sección nomina RZ1-K(AS)  baja emision de humos y gases, instalado bajo tubo, canaleta o patinillo en montaje superficial,, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~T|08ECC00250A|Circuito trifasico, instalado con cable de cobre de cuatro conductores de 6 mm2 y uno de 6 mm2 TT, sección nomina RZ1-K(AS)  baja emision de humos y gases, instalado bajo tubo, canaleta o patinillo en montaje superficial,, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~T|08ECC00256A|Circuito tetrapolar, instalado con cable de cobre de cuatro conductores de 50 mm2 y uno de 25mm2 de sección nomina RZ1-K(AS)  baja emision de humos y gases, instalado bajo tubo, canaleta o patinillo en montaje superficial, incluso p.p. de cajas de derivación, grapas, piezas especiales y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~T|08ECW0010A| tubo corrugado Ø21mm  para soporte y conducción de cables eléctricos en cargas medias y ligeras ,incluso pp de soportes y accesorios, en montaje en pared o techo|
+~T|08ECW0011A| tubo corrugado Ø36mm  para soporte y conducción de cables eléctricos en cargas medias y ligeras ,incluso pp de soportes y accesorios, en montaje en pared o techo|
+~T|08ECW003A|Bandeja de chapa perforada y reforzada de acero de 60,  mm de altura, 100 mm ancho con acabado en galvanizado sendzimir o galvanizado caliente, con borde de seguridad. Rejiband o similar, con tapa para exterior  para soporte y conducción de cables eléctricos en cargas medias y ligeras ,incluso pp de soportes y accesorios, en montaje en pared o techo|
+~T|08EFCC00001A|Cable EXZHELLENT Class Solar  H1Z2Z2-K 1,8 kV DC - 0,6/1 kV AC de 6 mm2 de sección  de cobre en color Rojo para polo positivo. No propagación de la llama según UNE-EN 60332-1 e IEC 60332-1. Totalmente instalado, conectado incluyendo material auxiliar y conexiones MC4, instalado según REBT. .|
+~T|08EFCC00002A|Cable EXZHELLENT Class Solar  H1Z2Z2-K 1,8 kV DC - 0,6/1 kV AC de 6 mm2 de sección  de cobre en color negro para polo positivo. No propagación de la llama según UNE-EN 60332-1 e IEC 60332-1. Totalmente instalado, conectado incluyendo material auxiliar y conexiones MC4, instalado según REBT. .|
+~T|08EFP00001|Fusible Aéreo MC4 15 A . Totalmente instalado
+
+|
+~T|08EID00029|Interruptor diferencial tipo A inmunizado, IIII de 63 A de intensidad nominal y 0,30 A de sensibilidad, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~T|08EID00029A|Interruptor diferencial tipo A inmunizado, IIII de 100 A de intensidad nominal y 0,30 A de sensibilidad,de Shneider o eqiovalente, para montar en carril DIN, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~T|08EIM00307A|Interruptor automático magnetotérmico tetrapolar de 63A de intensidad nominal, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~T|08EIM00319A| seccionador corte en carga, tetrapolar (4P), intensidad nominal 160 A, poder de corte 15 kA a 400 V,  , construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~T|08EIM00406A| interruptor inalambrico INTERACT Philips modelo UID8480/10 ZGP Switch Dim 4B. .o equiivalente. Instalado y regulado.
+,|
+~T|08EIM00408A|Controlado led  PhilipsCONTROLADOR LED XITANIUM SR BRIDGE con fuente alimentacion DALI 2.0..o equiivalente. Instalado y regulado.
+,|
+~T|08EIM00409A|Controlador led  Philips LCN1840/05 INTERACT GATEWAY wireless,.o equiivalente. Instalado en sistema de telegestion y regulado, instalado a una distancia maxima de 15,m de la primera luminaria para una zona de 200 luminarias controladas por sistema INTERACT, incluso cable de conexion a internet rj45 cat 6,a toma rj45 existente.
+,|
+~T|08EIM00410A|sensor led  Philips SC200B/02  SR SENSOR WH wireless .o equiivalente., Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00411A|sensor led  Philips SA0500/05 wireless,.o equiivalente. Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00412A|Elemento control sistema DALI   Philips DALI EXTENDER .o equiivalente.  Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00413A|sensor led  Philips OCC 0101A/02 DL BP SENSOR WH wireless,.o equiivalente. Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00414A|sensor led  Philips OCC 0100A/02 DL BP SENSOR WH wireless, .o equiivalente. Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00415A|sensor  Philips SENSOR MOVIMIENTO LRM1070/00 DET ST wireless, .o equiivalente. Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00416A|sensor  PhilipsSENSOR MOVIMIENTO LRM1080/00 DET ST IR wireless, .o equiivalente. Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00417A|sensor superficie PhilipsSENSOR MOVIMIENTO LRH1070/00 SURFACE BOX wireless, .o equiivalente. Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00418A|sensor  Philips LCN3120/05 OCC-DL SENSOR IA CM IP65 WH wireless, .o equiivalente. Instalado en sistema de telegestion y regulado.
+,|
+~T|08EIM00419A|MODULO CONTROL ILUMINACION DACM-DYNET , .o equiivalente. Instalado en sistema de telegestion pistas deportivas  y regulado.
+,|
+~T|08EIM00420A|DYSPLAY CONTROL ILUMINACION PADPE-WW-X , .o equiivalente. Instalado en sistema de telegestion pistas deportivas  y regulado.
+,|
+~T|08EIM00421A|componente interact sport INTERACT SPORT CONTROL CPU LFC7731/00, .o equiivalente. Instalado en sistema de telegestion pistas deportivas  y regulado.
+,|
+~T|08EIM00422A|componente interact sport INTERACT SPORT CONTROL LFC7590  .o equiivalente.proteccion sobretensiones Instalado en cuadro de mando y proteccion existente de pistas deportivas. Regulado y probado. |
+~T|08EIM00423A|componente interact sportINTERACT SPORT CONTROL LCA7588/00 2J6A41BGF GSM antena 1.5 m  .o equiivalente.Instalado en cuadro de mando y proteccion existente de pistas deportivas. Regulado y probado. |
+~T|08EIM00424A|componente interact sportINTERACT SPORT BASE LOGIC TRANSMISOR LFC7710 .o equiivalente.Instalado en cuadro de mando y proteccion existente de pistas deportivas. Regulado y probado. |
+~T|08EIM00425A|componente interact sportINTERACT SPORT LCU7725/00 CODED MAIS TRASNFORMER.o equiivalente.  Instalado en cuadro de mando y proteccion existente de pistas deportivas. Regulado y probado. |
+~T|08EIM00426A|  Instalado en cuadro de mando y proteccion existente de pistas deportivas. |
+~T|08EIM00450A|Puesta en marcha y formacion de personal para manipulacion del sistema de telegestion en pìstas deportivas exteriores e interiores. |
+~T|08EIM00451A|Puesta en marcha y formacion de personal para manipulacion del sistema de telegestion en interiores. |
+~T|08EIM00452A|PC compatible con las siguientes caracteriticas: 	Sistema operativo de 64bits: Windows 7 SP1/Windows 8/Windows 2008 R2 Server o Procesador Intel Xeon at 3.33GHz o 16Gb de RAM o Disco duro con 50GB libres para el programa o Tarjeta de Ethernet o 1 Puerto USB libre.  |
+~T|08EIM00453A|licencia de uso para sofwarte de telegestion en alumbrado , para 40 unidades de IAS REC tablet service y 10 unidades de IAS rec sheduling aplication License.|
+~T|08EPP00105A|Línea de puesta a tierra instalada con conductor de H07V-K de 6 mm2 de sección nominal, para puesta a tierra de inversores; construida según REBT. Medida longitud ejecutada. Incluyendo material auxiliar para su correcta instalación.
+|
+~T|08EWW00019E|Caja para cuadro auxiliar, superficie con capacidad 3x12  módulos, IP65, incluso ayudas de albañilería; construido según REBT. Medida la unidad instalada.|
+~T|08EWW00020E|Caja para cuadro auxiliar, superficie con capacidad 23x182  módulos, IP65, incluso ayudas de albañilería; construido según REBT. Medida la unidad instalada.|
+~T|08KI00013E|Cable de interconexión RJ-45,  para trenzado con doble apantallamiento. material de blindaje de lámina con trenzado.  categoría  6e. segun según norma eia/tia-568. medido desde armario rac de red de voz y datos hasta aparatos de consumo. medida la unidad instalada y comprobada.
+
+|
+~T|08PIE00023|Extintor móvil, de polvo ABC, con 6 kg de capacidad eficacia 13-A, 89-B, formado por recipiente de chapa de acero electrosoldada, con presión incorporada, homologado por el M.I., según rgto. de recipientes a presión, válvula de descarga, de asiento con palanca para interrupción, manómetro, herrajes de cuelgue, placa de timbre, incluso pequeño material, montaje y ayudas de albañilería; instalado según CTE y RIPCI. Medida la cantidad ejecutada.|
+~T|08WII00234A|Luminaria  CORELINE BN126C LED22S/840 PSU L600, 17 W, L600 mm, 2200 lm, 4000 K,,.o equiivalente. IP20/ incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.|
+~T|08WII00235A|Luminaria circular fija de techo tipo Downlight,PHILIPS CORELINE RS150B LED12-WB-840 SPOT  gen5, .o equiivalente. 12.34 W, D78 mm, 1320 lm, 4000 K,recessed spot gen 2 UGR19, Reflector facetado, IP20/54 con telegestion,, incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.|
+~T|08WII00236A|Luminariat,PHILIPS PANEL CORELINE RC132V G6 36S/840 WIA W60L60 OC,.o equiivalente. 26 W, 600X600 mm, 3600 lm, 4000 K, Interruptor , Interact Ready, UGR19,  con telegestion,incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.|
+~T|08WII00237A|Luminaria circular fija de techo tipo Downlight,PHILIPS CoreLine Downlight gen DN142B10S/PSU.o equiivalente. WR IP54, 9.8 W, D150 mm, 1200 lm, 4000 K, Interruptor , Interact Ready, UGR19, Reflector facetado, IP20/54 con telegestion,incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.|
+~T|08WII00238A|Luminaria circular fija de techo tipo Downlight,PHILIPS CoreLine Downlight gen PSU WR IP54, .o equiivalente.19.2.4 W, D200 mm, 2350 lm, 4000 K, Interruptor , Interact Ready, UGR19, Reflector facetado, IP20/54 con telegestion,incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.|
+~T|08WII00239A|Luminaria circular fija de techo tipo Downlight,PHILIPS CoreLine Downlight DN142B 10S/PSD WR IP54 gen5, .o equiivalente. 9.84 W, D150 mm, 1200 lm, 4000 K, Interruptor , Interact Ready, UGR19, Reflector facetado, IP20/54 con telegestion,regulacion intensidad segun luz diurna, incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.|
+~T|08WII00240A|Luminaria circular fija de techo tipo Downlight,PHILIPS CoreLine Downlight gen5, o equiivalente. 20.4 W, D200 mm, 2250 lm, 4000 K, Interruptor , Interact Ready, UGR19, Reflector facetado, IP20/54 con telegestion,incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.|
+~T|08WII00241A|Luminaria circular fija de techo tipo, SUPERFICIE TCKTS 20S/840 WIA PCC.o equiivalente. 16.5.4 W, D218 mm, 2279 lm, 4000 K, Interruptor , montaje superficie en exterior  con telegestion,   incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,   Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00242A|Luminaria baño pared ,PHILIPS WALKBY Plus WW-8W-IN220/240V-50/60Hzexterior o similar , adaptacion mediante filtro Clearstar  o similar para obtener Tº color <2700 ºK   incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00244A|Luminaria en linea PHILIPS WT120C G2 LED27S/840 PSU L1200 CoreLine Estanca.o equiivalente. G2, 20.50 W, L1200 mm,2700 lm, 4000 K, Interruptor , Interact Ready, Haz ancho, Esmerilado, IP65, IK08 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00245A|Luminaria en linea PHILIPS WT120C G2 LED40S/840 WIA L1200 CoreLine Estanca .o equiivalente. G2, 30 W, L1200 mm, 4000 lm, 4000 K, Interruptor , Interact Ready, Haz ancho, Esmerilado, IP65, IK08 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00246A|Luminaria en linea PHILIPS WT120C G2 LED40S/840 PSU L1200 Coreline Panel gen6, .o equiivalente.26 W, 600x600 mm, VPC, 3600 lm, 4000 K, Interruptor , Interact Ready incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Instalación empotrada.  Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00247A|PROYECTOR PHILIPS BY122X G5 LED200S/840 SIA WB H4 CoreLine Highbay Gen5,.o equiivalente. 133 W, 20000 lm, 4000 K, Interruptor , Interact Ready, Haz ancho, H4, IP65, IK05 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,   Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00248A|PROYECTOR PHILIPS BVP LED 550 4S/840 PSM (A35/A557A65) GentleSpace gen4, High efficiency,.o equiivalente. 338 W, SMT, 55000 lm, 4000 K, Interruptor , Interact Ready, Simétrica, H4, IP65, IK03 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,   Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00249A|PROYECTOR PHILIPS  BVP125 LED73-4S/740 OFA52 43 W, SMT, 6278 lm, 4000 K, .o equiivalente. Interruptor , Interact Ready, Asimétrica, H4, IP66, IK03 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,  Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00250A|PROYECTOR PHILIPS BVP657 LED750-4S/740 S ALU PSU ClearFlood Large, .o equiivalente. 475 W, 75000 lm, 4000 K, CRI70, Simétrica, IP66 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,   Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00251A|PROYECTOR PHILIPS PROYECTOR BVP440 LED1460-4S/740 PSM DW ALU  MSP CM5  8735 W, 14600 lm, 4000 K, CRI70, .o equiivalente.Simétrica, IP66 incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,.  Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00252A|PROYECTOR PHILIPS PROYECTOR BVP656 LED600-4S/740 PSM A35-NB   MSP CM4  340 W, 60000 lm, 4000 K, CRI70,  IP66 .o equiivalente.incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,   Medida al unidad instalada y regulada con telegestion.
+|
+~T|08WII00253A|PROYECTOR PHILIPS ROYECTOR BVP130 LED300-4S/740 OFA52 ALU CM4 D28 C  209.9 W, 35500 lm, 4000 K, CRI70,  IP66  adaptacion mediante filtro Clearstar  o similar para obtener Tº color <2700 ºK .o equiivalente. incluso desmontado de la existente y trasporte a almacenes Ayuntamiento,   Medida al unidad instalada y regulada con telegestion.
+|
+~T|091CO0002A|sonen power meter medidor de potencia solar wm271-eu-c-3ph, o similar, totalmente instalado. |
+~T|091EST001A|Estructura soporte para módulo solar fotovoltaico, de acero galvanizado, sobre cubierta plana. Incluso accesorios de montaje y elementos de fijación.Inclinación 15º .
+|
+~T|091MF0020A|Módulo solar fotovoltaico de células de silicio monocristalino, potencia máxima (Wp) 480  W,  tensión en circuito abierto (Voc) 42.7 V, modelo JINKO Solar 480W TIGER NEO 60HL4 Monocristalino , o similar, dimensiones 1903x1134x30 mm, peso 24,2 kg, con caja de conexiones con diodos, cables y conectores. Incluso accesorios de montaje y material de conexionado eléctrico. El precio no incluye la estructura soporte.
+
+|
+~T|19SIC20003|Gafas de montura de policarbonato, con protecciones laterales integradas, de polcarbonato anti-rayado para trabajos con riesgos de impactos en ojos, según R.D.1407/1992. Medida la unidad en obra.|
+~T|19SIC90001|Casco de seguridad contra impactos polietileno alta densidad según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra.|
+~T|19SIM90001|Par de guantes de protección para riesgos mecánicos mínimos, fabricado en piel de flor de cerdo, según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra.|
+~T|19SIP90001|Par de zapatos de seguridad contra riesgos mecánicos, fabricados en piel afelpada, plantilla y puntera metálica, piso antideslizante según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra.|
+~T|19SIT90002|Arnés anticaídas de poliéster, anillas de acero, cuerda de longitud y mosquetón de acero, con hombreras y perneras regulables según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra.|
+~T|19SIT90002A|Arnés anticaídas de poliéster, anillas de acero, cuerda de longitud y mosquetón de acero, con hombreras y perneras regulables según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra.|
+~T|19SIT90008|Chaleco reflectante confeccionado con tejido fluorescente y tiras de tela reflectante 100% poliéster, para seguridad vial en general según R.D. 773/97 y marcado CE según R.D. 1407/92. Medida la unidad en obra.|
+~T|19SSA00041|Cordón de balizamiento reflectante, sobre soporte de acero de diámetro 10 mm, incluso colocación de acuerdo con las especificaciones y modelos del R.D. 485/97. Medida la longitud ejecutada.|
+~T|19SSA00051F|Ud. Valla de obra de 800x200 mm. de una banda con trípode, terminación en pintura normal dos co- lores rojo y blanco, incluso colocación y desmontado. (20 usos) Valla tripod|
+~T|19SSS90101|Señal de seguridad metálica tipo obligación o prohibición de 42 cm, con soporte metálico de 50 mm de diám., incluso colocación, de acuerdo R.D. 485/97 y p.p. de desmontaje. Medida la cantidad ejecutada.|
+~T|19SSS90211|Señal de seguridad PVC 2 mm tipo advertencia de 30 cm, con soporte metálico de 50 mm de diámetro, incluso colocación y p.p. de desmontaje de acuerdo con R.D. 485/97. Medida la cantidad ejecutada.|
+~T|6.1|CARTEL DE OBRA DE 3.60X2.40 CON TIPOGRAFIA DEL PROYECTO ”obras de mejora de la eficiencia energética e introducción de energías renovables en los edificios municipales en la Urbanización “EL TOYO” vinculados al destino turístico cabo de gata paraíso de turismo activo. Enmarcado en el plan de recuperación transformación y resiliencia. Financiado por la unión europea. NEXTGENERATIONEU" indicando presupuesto de adjudicacion, empresa adjudicataria y plazo de ejecucion. montado sobre estructura provisional durante periodo de ejecucion de la obra.|
+~T|ATC00100|Cuadrilla albañilería, formada por oficial 1ª y peón especial.|
+~T|ATC00400|Cuadrilla formada por un oficial 1ª instalador y ayudante especialista.|
+~T|BATERI|Módulo batería BYD Premium HVS 2,56 kWh - 102,4 V TRIFASICA|
+~T|ESCAL1|Escalera vertical de seguridad con jaula de protección altura a salvar 4.5 m   modelo SVS2 o equivalente, ancho 60 cm jaula de 69x69x69 cm en acero galvanizado, altura de barandilla 112 mm, altura libre hasta jaula 220/300 mm, incluso anclajes a muro de fabrica u hormigon. Montadao en obra incluso ayudas albañileria|
+~T|F641001|REUNIÓN DE COORDINACIÓN EN MATERIA DE SEGURIDAD Y SALUD ENTRE EL TÉCNICO DE PREVENCIÓN DE LA CONTRATA DESIGNADO PARA LA OBRA, JEFE DE OBRA, DIRECTOR DE OBRA Y EL COORDINADOR DE SEGURIDAD Y SALUD EN EJECUCIÓN
+|
+~T|F641002|HORA DE EQUIPO DE SEGURIDAD Y SALUD EN OBRA, COMPUESTO POR DOS TRABAJA- DORES CON CATEGORÍA DE PEÓN Y AYUDANTE ESPECIALIZADO EN SEGURI- DAD Y SALUD DEDICADO A LA INSTALACIÓN, MANTENIMIENTO, REPOSICIÓN Y CONSERVACIÓN DE LAS MEDIDAS RECOGIDAS EN EL PLAN O ESTUDIO DE SE- GURIDAD Y SALUD DE LA OBRA, ASÍ COMO LA REGULACIÓN DEL TRÁFICO Y CUANTAS TAREAS RELACIONADAS CON LA SEGURIDAD Y SALUD SE CONSIDE- REN OPORTUNAS
+|
+~T|F70111|Transporte de residuos inertes de materiales de construccion e instalaciones de alumbrado y electricidad,producidos en obras de construcción y/o demolición, con contenedor de 7 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.
+|
+~T|F70112|Canon de vertido por entrega de contenedor de 7 m³ con residuos inertes,  producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos|
+~T|HC01500|Medida la cantidad útil descargada|
+~T|HC01600|Medida la cantidad útil descargada|
+~T|HC02300|Medida la cantidad útil descargada|
+~T|HC03320|Medida la cantidad útil descargada|
+~T|HC04200|Medida la cantidad útil descargada|
+~T|HC06300|Medida la cantidad útil descargada|
+~T|HS00800|Medida la cantidad útil descargada|
+~T|HS01200|Medida la cantidad útil descargada|
+~T|HS02100|Medida la cantidad útil descargada|
+~T|HS02800|Medida la longitud útil descargada|
+~T|HS02900|Medida la cantidad útil descargada|
+~T|HS03400F|Medida la cantidad útil descargada|
+~T|IE1230006A|PARTE PROPORCIONAL DE ELEMENTOS DE SOPORTE PARA BANDEJAS DE U41X (PC+ABS RoHS) SERIE 66 DE UNEX, DE COLOR GRIS, DE 60X200 MM, MONTADAS SOBRE SOPORTES HORIZONTALES|
+~T|IE1230011A|BANDEJA DE U41X LIBRE DE HALOGENOS (PC+ABS RoHS) UNEX, SERIE 66, DE COLOR GRIS, PERFORADA, DE 60X200 MM, REF.66200-44|
+~T|IE1230021A|BANDEJA DE U41X LIBRE DE HALOGENOS (PC+ABS RoHS) UNEX, SERIE 66, DE COLOR GRIS, PERFORADA, DE 60X200 MM, REF.66200-44|
+~T|IE1230022A|BANDEJA DE U41X LIBRE DE HALOGENOS (PC+ABS RoHS) UNEX, SERIE 66, DE COLOR GRIS, PERFORADA, DE 60X200 MM, REF.66200-44|
+~T|INVERSOR|Potencia  29 990 AC  29 990 W DC  45 000 W
+Eficiencia  97,8% Fase  Trifásico MPPT  4
+Display  No
+Conector DC  MC4 Optimizadores  no
+Protección IP  IP66
+Baterías compatibles  no
+Dimensiones  86,5 x 57,4 x 27,8 cm Peso  41,75kg|
+~T|IP07800|Medida la cantidad útil descargada|
+~T|LINEA1|instalacion de linea de vida permanente de anclaje permanente de cable de acero, con amortiguador caida, incluso anclajes ,  certificada y montada sobre cubierta plana.|
+~T|SMART|Fronius Smart Meter TS 5kA-3 fases(43,0001,0046), o similar.|
+~T|TO00100|Medidas las horas trabajadas|
+~T|WW00300|Soportes prefabricados de hormigón para paneles solares en cubierta plana, montaje horizontal, realizada en hormigón HM-20 y pernos y tornillería de acero inoxidable, inclinación de 30º, incluso elementos, cableado y conexión de puesta a tierra, p.p. de ayudas de albañilería y pequeño material; instalado según CTE e instrucciones del fabricante y colocada en cubierta del edificio. Medida
+la unidad instalada, ejecutada y terminada.|
+~M|01#\TOROIDE|1\1\|3|\\3\\\\|
+~M|01#\SMART|1\2\|1|\\1\\\\|
+~M|01#\INVERSOR|1\3\|2|\\2\\\\|
+~M|01#\ESTRU 4|1\4\|312|\\312\\\\|
+~M|01#\BATERI|1\5\|6|\\6\\\\|
+~M|01#\091MF0020A|1\6\|126|\\126\\\\|
+~M|01#\091EST001A|1\7\|126|\\126\\\\|
+~M|01#\091CO0002A|1\8\|1|\\1\\\\|
+~M|01#\08EWW00020E|1\9\|1|\\1\\\\|
+~M|01#\08EWW00019E|1\10\|1|\\1\\\\|
+~M|01#\08EPP00105A|1\11\|200|\\1\200\\\|
+~M|01#\08EIM00319A|1\12\|1|\\1\\\\|
+~M|01#\08EIM00307A|1\13\|2|\\2\\\\|
+~M|01#\08EID00029A|1\14\|1|\baterias\1\\\\|
+~M|01#\08EID00029|1\15\|2|\\2\\\\|
+~M|01#\08EFP001100|1\16\|3|\\3\\\\|
+~M|01#\08EFP00001|1\17\|12|\\12\\\\|
+~M|01#\08EFCC00002A|1\18\|550|\\1\550\\\|
+~M|01#\08EFCC00001A|1\19\|550|\\1\550\\\|
+~M|01#\08ECW003A|1\20\|230|\cubierta\1\200\\\\interior\1\30\\\|
+~M|01#\08ECW0011A|1\21\|50|\\1\50\\\|
+~M|01#\08ECW0010A|1\22\|200|\\1\200\\\|
+~M|01#\08ECC00256A|1\23\|115|\\1\115\\\|
+~M|01#\08ECC00250A|1\24\|15|\\1\15\\\|
+~M|01#\08ECC00247A|1\25\|15|\\1\15\\\|
+~M|01#\08ECC00229|1\26\|50|\\1\50\\\|
+~M|01#\08ECC00200A|1\27\|100|\\1\100\\\|
+~M|02#\08WII00240A|2\1\|339|\ZONA 1\33\\\\\Zona 2\44\\\\\Zona 3\41\\\\\Zona 4\45\\\\\Zona 5\50\\\\\zona 6\50\\\\\Zona 30\48\\\\\zona 39\24\\\\\Zona 31\4\\\\|
+~M|02#\08WII00241A|2\2\|74|\semisotano congresos exterior\\\\\\zona 43\9\\\\\zona 46\65\\\\|
+~M|02#\08WII00242A|2\3\|32|\congresos partedes exterior\22\\\\\pabellon\10\\\\|
+~M|02#\08WII00244A|2\4\|45|\zona 16\7\\\\\zona 18\1\\\\\zona17\1\2\\\\zona 13\8\\\\\zona 14\1\\\\\zona 23\10\\\\\zona 25\4\\\\\zona 41\6\\\\\zona 42\6\\\\|
+~M|02#\08WII00245A|2\5\|79|\zona 14\10\\\\\zona 12\12\\\\\zona 15\6\\\\\zona 21\12\\\\\zona 22\9\\\\\zona 10\15\2\\\|
+~M|02#\08WII00246A|2\6\|3|\zona 7\2\\\\\zona 8\1\\\\|
+~M|02#\08WII00247A|2\7\|88|\zona 26\15\\\\\zona 27\9\\\\\zona 28\18\\\\\zona 29\18\\\\\zona 36\28\\\\|
+~M|02#\08WII00248A|2\8\|36|\pabellon pistas\\\\\\Tipo A\12\\\\\tipo H\12\\\\\tipo l\12\\\\|
+~M|02#\08WII00249A|2\9\|18|\zona 38\9\\\\\al exterio\3\3\\\|
+~M|02#\08WII00250A|2\10\|2|\petanca\2\\\\|
+~M|02#\01IEW0000A|2\11\|24|\zona 28\24\\\\|
+~M|02#\01IEW0001A|2\12\|265|\semisotano congresos exterior\\\\\\zona 43\9\\\\\zona 46\65\\\\\congresos partedes exterior\25\\\\\planta baja\35\\\\\pabellon\7\\\\\congresos partedes exterior\22\\\\\pabellon\10\\\\\cuartos electricidad\10\\\\\\6\\\\\zona 7\2\\\\\zona 8\1\\\\\zona 41\6\\\\\zona 42\6\\\\\zona 35\6\\\\\zona 8\11\\\\\zona 18\2\3\\\\\2\2\\\\zona 10\17\2\\\\\\\\\|
+~M|02#\01IEW0002A|2\13\|99|\zona 26\15\\\\\zona 27\9\\\\\zona 29\18\\\\\zona 36\28\\\\\zona 38\9\\\\\al exterio\3\3\\\\zona 40\11\\\\|
+~M|02#\01IEW0003A|2\14\|70|\zona 9\42\\\\\futbol 7\16\\\\\polideportivo\12\\\\|
+~M|02#\01IEW0004A|2\15\|488|\ZONA 1\33\\\\\Zona 2\44\\\\\Zona 3\41\\\\\Zona 4\45\\\\\Zona 5\50\\\\\zona 6\50\\\\\Zona 30\48\\\\\zona 39\24\\\\\zona 18\3\4\\\\zona 19\2\2\\\\zona 20\3\\\\\zona 8\11\\\\\Zona 31\4\\\\\zona 35\10\\\\\zona 16\7\\\\\zona 18\1\\\\\zona17\1\2\\\\zona 13\8\\\\\zona 14\1\\\\\zona 23\10\\\\\zona 25\4\\\\\zona 14\10\\\\\zona 12\12\\\\\zona 15\6\\\\\zona 21\12\\\\\zona 22\9\\\\\zona 15\8\\\\\zona 18\2\4\\\\\2\3\\\\zona 17\2\\\\\zona 20\3\\\\\\\\\\|
+~M|02#\08WII00239A|2\16\|136|\palacio congresos\\\\\\zona 7\24\\\\\zona 32\15\\\\\zona 33\13\\\\\zona 30\22\\\\\zona 34\37\\\\\zona 40\25\\\\|
+~M|02#\08WII00238A|2\17\|30|\zona 18\3\4\\\\zona 19\2\2\\\\zona 20\3\\\\\zona 8\11\\\\|
+~M|02#\08WII00237A|2\18\|10|\zona 35\10\\\\|
+~M|02#\08WII00236A|2\19\|8|\zona 15\8\\\\|
+~M|02#\08WII00235A|2\20\|19|\zona 18\2\4\\\\\2\3\\\\zona 17\2\\\\\zona 20\3\\\\|
+~M|02#\08WII00234A|2\21\|27|\zona 35\6\\\\\zona 8\11\\\\\zona 18\2\3\\\\\2\2\\\|
+~M|02#\08WII00251A|2\22\|8|\FUTBOL 7\8\\\\|
+~M|02#\08WII00252A|2\23\|8|\balonmano\8\\\\|
+~M|02#\08WII00253A|2\24\|4|\acceso pabellon\2\\\\\acceso palacio congresos\2\\\\|
+~M|02#\08ECC00126|2\25\|600|\conexiones ud Dali a sensores\1\300\\\\cambio ubicacion luminarias\1\300\\\|
+~M|03#\08EIM00406A|3\1\|13|\semisotano palacio\8\\\\\pb pabellon\2\\\\\pb palacio\2\\\\\altillo pabellon\1\\\\|
+~M|03#\08EIM00408A|3\2\|9|\\9\\\\|
+~M|03#\08EIM00409A|3\3\|8|\control semisotano\4\\\\\control pta baja\4\\\\|
+~M|03#\08EIM00410A|3\4\|57|\control semisotano\9\\\\\control pta baja\48\\\\|
+~M|03#\08EIM00411A|3\5\|57|\control semisotano\9\\\\\control pta baja\48\\\\|
+~M|03#\08EIM00412A|3\6\|57|\control semisotano\9\\\\\control pta baja\48\\\\|
+~M|03#\08EIM00413A|3\7\|37|\control semisotano\37\\\\|
+~M|03#\08EIM00414A|3\8\|13|\control semisotano\7\\\\\control pta baja\6\\\\|
+~M|03#\08EIM00415A|3\9\|41|\control on-off  semisotano\39\\\\\control pta baja\2\\\\|
+~M|03#\08EIM00416A|3\10\|26|\control on-off  semisotano\22\\\\\control pta baja\4\\\\|
+~M|03#\08EIM00417A|3\11\|65|\control on-off  semisotano\59\\\\\control pta baja\6\\\\|
+~M|03#\08EIM00418A|3\12\|10|\control pta baja\10\\\\|
+~M|03#\08EIM00419A|3\13\|6|\pistas deportivas\6\\\\|
+~M|03#\08EIM00420A|3\14\|6|\pistas deportivas\6\\\\|
+~M|03#\08EIM00421A|3\15\|4|\pistas deportivas\4\\\\|
+~M|03#\08EIM00422A|3\16\|4|\pistas deportivas\4\\\\|
+~M|03#\08EIM00423A|3\17\|4|\pistas deportivas\4\\\\|
+~M|03#\08EIM00424A|3\18\|8|\pistas deportivas\8\\\\|
+~M|03#\08EIM00425A|3\19\|8|\pistas deportivas\8\\\\|
+~M|03#\08EIM00426A|3\20\|9|\pistas deportivas\9\\\\|
+~M|03#\08EIM00450A|3\21\|1|\\1\\\\|
+~M|03#\08EIM00451A|3\22\|1|\\1\\\\|
+~M|03#\08EIM00452A|3\23\|1|\\1\\\\|
+~M|03#\08EIM00453A|3\24\|1|\\1\\\\|
+~M|F61#\19SIC90001|4\1\1\|3|\\3\\\\|
+~M|F61#\19SIC20003|4\1\2\|3|\\3\\\\|
+~M|F61#\19SIT90008|4\1\3\|3|\\3\\\\|
+~M|F61#\19SIM90001|4\1\4\|3|\\3\\\\|
+~M|F61#\19SIP90001|4\1\5\|3|\\3\\\\|
+~M|F61#\19SIT90002|4\1\6\|2|\\2\\\\|
+~M|F62#\19SSA00041|4\2\1\|30|\\1\30\\\|
+~M|F62#\19SSS90211|4\2\2\|2|\\2\\\\|
+~M|F62#\19SSS90101|4\2\3\|20|\\1\20\\\|
+~M|F62#\19SSA00051F|4\2\4\|7|\\7\\\\|
+~M|F62#\LINEA1|4\2\5\|160|\cubierta 1\1\80\\\\cubierta 2\1\80\\\|
+~M|F62#\ESCAL1|4\2\6\|2|\\2\\\\|
+~M|F63#\19SIT90002A|4\3\1\|1|\\1\\\\|
+~M|F63#\08PIE00023|4\3\2\|2|\\2\\\\|
+~M|F64#\F641001|4\4\1\|2|\\2\\\\|
+~M|F64#\F641002|4\4\2\|1|\\1\\\\|
+~M|05#\F70111|5\1\|7|\\7\\\\|
+~M|05#\F70112|5\2\|7|\\7\\\\|
+~M|05#\F70113|5\3\|2|\\2\\\\|
+~M|06#\6.1|6\1\|1|\\1\\\\|

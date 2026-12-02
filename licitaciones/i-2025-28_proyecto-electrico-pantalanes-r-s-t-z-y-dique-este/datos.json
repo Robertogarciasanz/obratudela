@@ -1,0 +1,913 @@
+{
+ "expediente": "I-2025/28",
+ "organismo": "Presidencia de la Autoridad Portuaria de Las Palmas",
+ "titulo": "Proyecto eléctrico pantalanes, R, S, T, Z y Dique Este en la DEM",
+ "fecha": "2025-12-30",
+ "importe_anuncio": "154311.62 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=FmsP%2Bj9ma4l116XocgRJxDik1Nsihg6gfZftxTgx1cMmv7WfEDczsa6SUChLVWTPkD50rsi9N/Em0JXHgiiWs7gzKP3SInxOSB0Y9pz2vY0//q7NB2iMZvNyf0xrJmjt",
+ "provincia": "Las Palmas",
+ "comunidad": "Canarias",
+ "archivo_origen": "I-2025_28_I_2025_28_20251029_PRESUPUESTO.bc3",
+ "total_bc3": 129673.63,
+ "suma_partidas": 129673.63,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "CAPÍTULO 01",
+   "resumen": "PANTALÁN R",
+   "importe": 18393.99
+  },
+  {
+   "codigo": "CAPÍTULO 02",
+   "resumen": "PANTALÁN S",
+   "importe": 35637.87
+  },
+  {
+   "codigo": "CAPÍTULO 03",
+   "resumen": "PANTALÁN T",
+   "importe": 35281.04
+  },
+  {
+   "codigo": "CAPÍTULO 04",
+   "resumen": "PANTALÁN Z",
+   "importe": 19199.9
+  },
+  {
+   "codigo": "CAPÍTULO 05",
+   "resumen": "PANTALÁN DIQUE ESTE",
+   "importe": 13268.97
+  },
+  {
+   "codigo": "CAPÍTULO 06",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 5929.72
+  },
+  {
+   "codigo": "CAPÍTULO 07",
+   "resumen": "GESTIÓN DE RESIDUOS",
+   "importe": 1962.14
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "N_MC34125044003",
+   "unidad": "",
+   "resumen": "C-Pantalán R (Muelle Deportivo)",
+   "cantidad": 1.0,
+   "precio": 9153.8,
+   "importe": 9153.8,
+   "descripcion": "Cuadro de la gama THALASSA de Schneider Electric modelo PLA o similar con las siguientes características: Fabricado en poliéster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65 (versión cerrada) e IK10. Armario de tipo ensamblado para instalación mural o sobre zócalo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos. La puerta es reversible y de apertura 120Q o 180Q según la versión del armario. Múltiples opciones de accesorios de instalación; placa montaje trasera, variada gama de sistemas de cierre, zócalos y pies de suelo, fijación a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc. Según esquema unifilar del proyecto y fichas técnicas.Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "N_D01G1000",
+   "unidad": "ud",
+   "resumen": "Desmontaje cuadro eléctrico <=200 kW",
+   "cantidad": 1.0,
+   "precio": 246.14,
+   "importe": 246.14,
+   "descripcion": "Desmontaje de cuadro eléctrico hasta 200 kW de potencia, incluyendo: Una vez se acepte el demsontaje por el Director de obra o propiedad se realizarán los siguientes pasos. 1. Seguridad previa al desmontaje con desconexón total asegurando el corte de suministro eléctrico general al cuadro (alimentación al cuadro), verificación de ausencia de tensión, protección personal y cualificación del personal. Identificar todos los circuitos. 2. Preparación técnica. Identificar circuitos comprobando qué alimentan y etiquetarlos junto con las protecciones y bornes. Comprobación de cargas confirmando que no quedan receptores o equipos conectados. Descargas de condensadores si procede. 3. Operaciones de desmontaje. Retirar los conductores teniendo en cuenta si hubiera posibilidad de reutilizarlos, extraer protecciones y desatornillado del cuadro. 4. Gestión de residuos y materiales. Clasificar los residuos producidos y retirarlos donde procedan con almacenaje temporal en caso necesario según marca la normativa correspondiente. Se incluye posible cuadro temporal para conexionado hasta reposición de nuevo cuadro. Se incluye herramientas y todo lo necesario para su correcto desmontaje total."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D01B0030",
+   "unidad": "m²",
+   "resumen": "Demolición tabique bloque horm. 15 a 25 cm",
+   "cantidad": 1.8,
+   "precio": 10.8,
+   "importe": 19.44,
+   "descripcion": "Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D07AA0010",
+   "unidad": "m²",
+   "resumen": "Fábrica bl.hueco sencillo 25x25x50 cm",
+   "cantidad": 0.16,
+   "precio": 46.52,
+   "importe": 7.44,
+   "descripcion": "Fábrica de bloques huecos de hormigón vibrado de 25 cm de espesor (25x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso aplomado, replanteo, nivelado, humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo de esquinas y cruces con acero B 500 SD."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D07L0030",
+   "unidad": "m²",
+   "resumen": "Enfosc maestread fratasado vert exter.acabd mort 1:5",
+   "cantidad": 0.16,
+   "precio": 28.04,
+   "importe": 4.49,
+   "descripcion": "Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D07JA0050",
+   "unidad": "ud",
+   "resumen": "Recibido precerco exterior 2 a 4 m²",
+   "cantidad": 0.0,
+   "precio": 47.96,
+   "importe": 0.0,
+   "descripcion": "Recibido de precercos exteriores de 2 a 4 m², con mortero de cemento 1:5, incluso anclajes, cajeado de la fábrica y aplomado."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D07N0010",
+   "unidad": "m²",
+   "resumen": "Limpieza recepcion final obras c/ DESMOR",
+   "cantidad": 1.8,
+   "precio": 2.46,
+   "importe": 4.43,
+   "descripcion": "Limpieza para la recepción final de obras, en viviendas, locales.... Con DESMOR de Grupopuma o equivalente, comprendiendo lavado de pavimentos, rodapiés, alicatados, sanitarios, carpintería, cristalería... Y en general todo aquello que lo precise, desprendiendo las manchas de mortero, yeso, pintura... Incluso barrido y retirada de escombros a pie de carga."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D28BB0140",
+   "unidad": "m²",
+   "resumen": "Revestim de fachadas a base de resina de Pliolite, TEXLITE, REVETÓN",
+   "cantidad": 0.16,
+   "precio": 13.14,
+   "importe": 2.1,
+   "descripcion": "Revestimiento para exteriores a base de resinas de pliolite, de acabado liso mate, transpirable e impermeable de baja tensión superficial lista al uso, TEXLITE de Revetón o equivalente, con ref. de la carta de colores para Fachadas Revetón, aplicado en dos o tres manos a un consumo total aproximado de 0,25 a 0,3 l/m² según ficha técnica del producto sobre paramentos a base mortero hidráulico de cemento u hormigón o soporte pintado, incluso limpieza y preparación del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "N_D26AA0005",
+   "unidad": "m2",
+   "resumen": "Puerta doble hoja PRFV opaca, antivandálica, para hornacina exterior marina",
+   "cantidad": 0.0,
+   "precio": 181.75,
+   "importe": 0.0,
+   "descripcion": "Suministro y colocación de puerta exterior opaca de dos hojas para hornacina de bloques en entorno marino, fabricada en poliéster reforzado con fibra de vidrio (PRFV), color blanco o gris claro, con acabado liso, sin acristalamiento, con grado de protección mínimo IP65, resistente a ambiente salino, radiación UV y choques mecánicos, equipada con cerradura encastrada antivandálica (tipo triangular o bombín de seguridad), bisagras invisibles o interiores en acero inoxidable AISI 316, junta de estanqueidad perimetral en EPDM, marco estructural embutido o fijado con anclajes inoxidables. Dimensiones totales aproximadas: hasta 2000×2000 mm. Incluye transporte, fijación con anclajes inox A4 o taco químico, ajuste de hojas, limpieza final y prueba de cierre. Totalmente montado."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "N_Z01ABDB0100",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 2x2,5 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 170.0,
+   "precio": 4.81,
+   "importe": 817.7,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 2x2,5+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "N_Z01ABDB0600",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 4x16 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 85.0,
+   "precio": 37.39,
+   "importe": 3178.15,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 4x16+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "N_Z01ABDB0700",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 4x25 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 85.0,
+   "precio": 53.63,
+   "importe": 4558.55,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 4x25+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D02C0010",
+   "unidad": "m³",
+   "resumen": "Excav. en zanjas, pozos cualquier terreno, medios mecánicos",
+   "cantidad": 3.6,
+   "precio": 18.29,
+   "importe": 65.84,
+   "descripcion": "Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D02D0060",
+   "unidad": "m³",
+   "resumen": "Relleno de zanjas material excavación.",
+   "cantidad": 2.4,
+   "precio": 7.42,
+   "importe": 17.81,
+   "descripcion": "Relleno de zanjas con materiales seleccionados de préstamos o procedentes de la excavación, incluso extendido, regado y compactado por capas de 30 cm, al proctor modificado del 95 %"
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D29JAB0010",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PE D 63 mm, Tuyper",
+   "cantidad": 5.0,
+   "precio": 17.02,
+   "importe": 85.1,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 63 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D29JAB0030",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PE D 110 mm, Tuyper",
+   "cantidad": 5.0,
+   "precio": 20.9,
+   "importe": 104.5,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 110 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada."
+  },
+  {
+   "capitulo": "PANTALÁN R",
+   "codigo": "D29JAA0200",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PVC D 40 mm",
+   "cantidad": 10.0,
+   "precio": 12.85,
+   "importe": 128.5,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de PVC D 40 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "N_MC34125044004",
+   "unidad": "UN",
+   "resumen": "C-Pantalán S (Muelle Deportivo)",
+   "cantidad": 1.0,
+   "precio": 15352.09,
+   "importe": 15352.09,
+   "descripcion": "Cuadro de la gama THALASSA de Schneider Electric modelo PLA con las siguientes caracterøsticas: Fabricado en poliÚster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65 (versi¾n cerrada) e IK10. Armario de tipo ensamblado para instalaci¾n mural o sobre z¾calo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos. La puerta es reversible y de apertura 120Q o 180Q seg·n la versi¾n del armario. M·ltiples opciones de accesorios de instalaci¾n; placa montaje trasera, variada gama de sistemas de cierre, z¾calos y pies de suelo, fijaci¾n a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "N_D01G1100",
+   "unidad": "ud",
+   "resumen": "Desmontaje cuadro eléctrico >200 kW",
+   "cantidad": 1.0,
+   "precio": 320.75,
+   "importe": 320.75,
+   "descripcion": "Desmontaje de cuadro eléctrico a partir de 200 kW de potencia, incluyendo: Una vez se acepte el desmontaje por el Director de obra o propiedad se realizarán los siguientes pasos. 1. Seguridad previa al desmontaje con desconexón total asegurando el corte de suministro eléctrico general al cuadro (alimentación al cuadro), verificación de ausencia de tensión, protección personal y cualificación del personal. Identificar todos los circuitos. 2. Preparación técnica. Identificar circuitos comprobando qué alimentan y etiquetarlos junto con las protecciones y bornes. Comprobación de cargas confirmando que no quedan receptores o equipos conectados. Descargas de condensadores si procede. 3. Operaciones de desmontaje. Retirar los conductores teniendo en cuenta si hubiera posibilidad de reutilizarlos, extraer protecciones y desatornillado del cuadro. 4. Gestión de residuos y materiales. Clasificar los residuos producidos y retirarlos donde procedan con almacenaje temporal en caso necesario según marca la normativa correspondiente. Se incluye posible cuadro temporal para conexionado hasta reposición de nuevo cuadro. Se incluye herramientas y todo lo necesario para su correcto desmontaje total."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D01B0030",
+   "unidad": "m²",
+   "resumen": "Demolición tabique bloque horm. 15 a 25 cm",
+   "cantidad": 1.8,
+   "precio": 10.8,
+   "importe": 19.44,
+   "descripcion": "Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D07AA0010",
+   "unidad": "m²",
+   "resumen": "Fábrica bl.hueco sencillo 25x25x50 cm",
+   "cantidad": 0.26,
+   "precio": 46.52,
+   "importe": 12.1,
+   "descripcion": "Fábrica de bloques huecos de hormigón vibrado de 25 cm de espesor (25x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso aplomado, replanteo, nivelado, humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo de esquinas y cruces con acero B 500 SD."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D07L0030",
+   "unidad": "m²",
+   "resumen": "Enfosc maestread fratasado vert exter.acabd mort 1:5",
+   "cantidad": 0.26,
+   "precio": 28.04,
+   "importe": 7.29,
+   "descripcion": "Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D28BB0140",
+   "unidad": "m²",
+   "resumen": "Revestim de fachadas a base de resina de Pliolite, TEXLITE, REVETÓN",
+   "cantidad": 0.26,
+   "precio": 13.14,
+   "importe": 3.42,
+   "descripcion": "Revestimiento para exteriores a base de resinas de pliolite, de acabado liso mate, transpirable e impermeable de baja tensión superficial lista al uso, TEXLITE de Revetón o equivalente, con ref. de la carta de colores para Fachadas Revetón, aplicado en dos o tres manos a un consumo total aproximado de 0,25 a 0,3 l/m² según ficha técnica del producto sobre paramentos a base mortero hidráulico de cemento u hormigón o soporte pintado, incluso limpieza y preparación del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D07N0010",
+   "unidad": "m²",
+   "resumen": "Limpieza recepcion final obras c/ DESMOR",
+   "cantidad": 1.8,
+   "precio": 2.46,
+   "importe": 4.43,
+   "descripcion": "Limpieza para la recepción final de obras, en viviendas, locales.... Con DESMOR de Grupopuma o equivalente, comprendiendo lavado de pavimentos, rodapiés, alicatados, sanitarios, carpintería, cristalería... Y en general todo aquello que lo precise, desprendiendo las manchas de mortero, yeso, pintura... Incluso barrido y retirada de escombros a pie de carga."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "N_Z01ABDB0100",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 2x2,5 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 190.0,
+   "precio": 4.81,
+   "importe": 913.9,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 2x2,5+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "N_Z01ABDB0600",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 4x16 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 285.0,
+   "precio": 37.39,
+   "importe": 10656.15,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 4x16+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "N_Z01ABDB0700",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 4x25 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 145.0,
+   "precio": 53.63,
+   "importe": 7776.35,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 4x25+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D02C0010",
+   "unidad": "m³",
+   "resumen": "Excav. en zanjas, pozos cualquier terreno, medios mecánicos",
+   "cantidad": 3.6,
+   "precio": 18.29,
+   "importe": 65.84,
+   "descripcion": "Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D02D0060",
+   "unidad": "m³",
+   "resumen": "Relleno de zanjas material excavación.",
+   "cantidad": 2.4,
+   "precio": 7.42,
+   "importe": 17.81,
+   "descripcion": "Relleno de zanjas con materiales seleccionados de préstamos o procedentes de la excavación, incluso extendido, regado y compactado por capas de 30 cm, al proctor modificado del 95 %"
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D29JAB0010",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PE D 63 mm, Tuyper",
+   "cantidad": 15.0,
+   "precio": 17.02,
+   "importe": 255.3,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 63 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D29JAB0030",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PE D 110 mm, Tuyper",
+   "cantidad": 5.0,
+   "precio": 20.9,
+   "importe": 104.5,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 110 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada."
+  },
+  {
+   "capitulo": "PANTALÁN S",
+   "codigo": "D29JAA0200",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PVC D 40 mm",
+   "cantidad": 10.0,
+   "precio": 12.85,
+   "importe": 128.5,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de PVC D 40 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "N_MC34125044000",
+   "unidad": "UN",
+   "resumen": "C-Pantalán T (Muelle Deportivo)",
+   "cantidad": 1.0,
+   "precio": 15259.46,
+   "importe": 15259.46,
+   "descripcion": "Cuadro de la gama THALASSA de Schneider Electric modelo PLA con las siguientes caracterøsticas: Fabricado en poliÚster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65 (versi¾n cerrada) e IK10. Armario de tipo ensamblado para instalaci¾n mural o sobre z¾calo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos. La puerta es reversible y de apertura 120Q o 180Q seg·n la versi¾n del armario. M·ltiples opciones de accesorios de instalaci¾n; placa montaje trasera, variada gama de sistemas de cierre, z¾calos y pies de suelo, fijaci¾n a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "N_D01G1100",
+   "unidad": "ud",
+   "resumen": "Desmontaje cuadro eléctrico >200 kW",
+   "cantidad": 1.0,
+   "precio": 320.75,
+   "importe": 320.75,
+   "descripcion": "Desmontaje de cuadro eléctrico a partir de 200 kW de potencia, incluyendo: Una vez se acepte el desmontaje por el Director de obra o propiedad se realizarán los siguientes pasos. 1. Seguridad previa al desmontaje con desconexón total asegurando el corte de suministro eléctrico general al cuadro (alimentación al cuadro), verificación de ausencia de tensión, protección personal y cualificación del personal. Identificar todos los circuitos. 2. Preparación técnica. Identificar circuitos comprobando qué alimentan y etiquetarlos junto con las protecciones y bornes. Comprobación de cargas confirmando que no quedan receptores o equipos conectados. Descargas de condensadores si procede. 3. Operaciones de desmontaje. Retirar los conductores teniendo en cuenta si hubiera posibilidad de reutilizarlos, extraer protecciones y desatornillado del cuadro. 4. Gestión de residuos y materiales. Clasificar los residuos producidos y retirarlos donde procedan con almacenaje temporal en caso necesario según marca la normativa correspondiente. Se incluye posible cuadro temporal para conexionado hasta reposición de nuevo cuadro. Se incluye herramientas y todo lo necesario para su correcto desmontaje total."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D01B0030",
+   "unidad": "m²",
+   "resumen": "Demolición tabique bloque horm. 15 a 25 cm",
+   "cantidad": 1.8,
+   "precio": 10.8,
+   "importe": 19.44,
+   "descripcion": "Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D07AA0010",
+   "unidad": "m²",
+   "resumen": "Fábrica bl.hueco sencillo 25x25x50 cm",
+   "cantidad": 0.26,
+   "precio": 46.52,
+   "importe": 12.1,
+   "descripcion": "Fábrica de bloques huecos de hormigón vibrado de 25 cm de espesor (25x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso aplomado, replanteo, nivelado, humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo de esquinas y cruces con acero B 500 SD."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D07L0030",
+   "unidad": "m²",
+   "resumen": "Enfosc maestread fratasado vert exter.acabd mort 1:5",
+   "cantidad": 0.26,
+   "precio": 28.04,
+   "importe": 7.29,
+   "descripcion": "Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D28BB0140",
+   "unidad": "m²",
+   "resumen": "Revestim de fachadas a base de resina de Pliolite, TEXLITE, REVETÓN",
+   "cantidad": 0.26,
+   "precio": 13.14,
+   "importe": 3.42,
+   "descripcion": "Revestimiento para exteriores a base de resinas de pliolite, de acabado liso mate, transpirable e impermeable de baja tensión superficial lista al uso, TEXLITE de Revetón o equivalente, con ref. de la carta de colores para Fachadas Revetón, aplicado en dos o tres manos a un consumo total aproximado de 0,25 a 0,3 l/m² según ficha técnica del producto sobre paramentos a base mortero hidráulico de cemento u hormigón o soporte pintado, incluso limpieza y preparación del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D07N0010",
+   "unidad": "m²",
+   "resumen": "Limpieza recepcion final obras c/ DESMOR",
+   "cantidad": 1.8,
+   "precio": 2.46,
+   "importe": 4.43,
+   "descripcion": "Limpieza para la recepción final de obras, en viviendas, locales.... Con DESMOR de Grupopuma o equivalente, comprendiendo lavado de pavimentos, rodapiés, alicatados, sanitarios, carpintería, cristalería... Y en general todo aquello que lo precise, desprendiendo las manchas de mortero, yeso, pintura... Incluso barrido y retirada de escombros a pie de carga."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "N_Z01ABDB0100",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 2x2,5 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 240.0,
+   "precio": 4.81,
+   "importe": 1154.4,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 2x2,5+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "N_Z01ABDB0600",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 4x16 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 480.0,
+   "precio": 37.39,
+   "importe": 17947.2,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 4x16+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D02C0010",
+   "unidad": "m³",
+   "resumen": "Excav. en zanjas, pozos cualquier terreno, medios mecánicos",
+   "cantidad": 3.6,
+   "precio": 18.29,
+   "importe": 65.84,
+   "descripcion": "Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D02D0060",
+   "unidad": "m³",
+   "resumen": "Relleno de zanjas material excavación.",
+   "cantidad": 2.4,
+   "precio": 7.42,
+   "importe": 17.81,
+   "descripcion": "Relleno de zanjas con materiales seleccionados de préstamos o procedentes de la excavación, incluso extendido, regado y compactado por capas de 30 cm, al proctor modificado del 95 %"
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D29JAB0010",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PE D 63 mm, Tuyper",
+   "cantidad": 20.0,
+   "precio": 17.02,
+   "importe": 340.4,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 63 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada."
+  },
+  {
+   "capitulo": "PANTALÁN T",
+   "codigo": "D29JAA0200",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PVC D 40 mm",
+   "cantidad": 10.0,
+   "precio": 12.85,
+   "importe": 128.5,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de PVC D 40 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "N_MC34125044001",
+   "unidad": "UN",
+   "resumen": "C-Pantalán Z (Muelle Deportivo)",
+   "cantidad": 1.0,
+   "precio": 11371.95,
+   "importe": 11371.95,
+   "descripcion": "Cuadro de la gama THALASSA de Schneider Electric modelo PLA con las siguientes caracterøsticas: Fabricado en poliÚster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65 (versi¾n cerrada) e IK10. Armario de tipo ensamblado para instalaci¾n mural o sobre z¾calo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos. La puerta es reversible y de apertura 120Q o 180Q seg·n la versi¾n del armario. M·ltiples opciones de accesorios de instalaci¾n; placa montaje trasera, variada gama de sistemas de cierre, z¾calos y pies de suelo, fijaci¾n a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "N_D01G1000",
+   "unidad": "ud",
+   "resumen": "Desmontaje cuadro eléctrico <=200 kW",
+   "cantidad": 1.0,
+   "precio": 246.14,
+   "importe": 246.14,
+   "descripcion": "Desmontaje de cuadro eléctrico hasta 200 kW de potencia, incluyendo: Una vez se acepte el demsontaje por el Director de obra o propiedad se realizarán los siguientes pasos. 1. Seguridad previa al desmontaje con desconexón total asegurando el corte de suministro eléctrico general al cuadro (alimentación al cuadro), verificación de ausencia de tensión, protección personal y cualificación del personal. Identificar todos los circuitos. 2. Preparación técnica. Identificar circuitos comprobando qué alimentan y etiquetarlos junto con las protecciones y bornes. Comprobación de cargas confirmando que no quedan receptores o equipos conectados. Descargas de condensadores si procede. 3. Operaciones de desmontaje. Retirar los conductores teniendo en cuenta si hubiera posibilidad de reutilizarlos, extraer protecciones y desatornillado del cuadro. 4. Gestión de residuos y materiales. Clasificar los residuos producidos y retirarlos donde procedan con almacenaje temporal en caso necesario según marca la normativa correspondiente. Se incluye posible cuadro temporal para conexionado hasta reposición de nuevo cuadro. Se incluye herramientas y todo lo necesario para su correcto desmontaje total."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D01B0030",
+   "unidad": "m²",
+   "resumen": "Demolición tabique bloque horm. 15 a 25 cm",
+   "cantidad": 0.2,
+   "precio": 10.8,
+   "importe": 2.16,
+   "descripcion": "Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D07AA0010",
+   "unidad": "m²",
+   "resumen": "Fábrica bl.hueco sencillo 25x25x50 cm",
+   "cantidad": 0.26,
+   "precio": 46.52,
+   "importe": 12.1,
+   "descripcion": "Fábrica de bloques huecos de hormigón vibrado de 25 cm de espesor (25x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso aplomado, replanteo, nivelado, humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo de esquinas y cruces con acero B 500 SD."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D07L0030",
+   "unidad": "m²",
+   "resumen": "Enfosc maestread fratasado vert exter.acabd mort 1:5",
+   "cantidad": 0.26,
+   "precio": 28.04,
+   "importe": 7.29,
+   "descripcion": "Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D28BB0140",
+   "unidad": "m²",
+   "resumen": "Revestim de fachadas a base de resina de Pliolite, TEXLITE, REVETÓN",
+   "cantidad": 0.26,
+   "precio": 13.14,
+   "importe": 3.42,
+   "descripcion": "Revestimiento para exteriores a base de resinas de pliolite, de acabado liso mate, transpirable e impermeable de baja tensión superficial lista al uso, TEXLITE de Revetón o equivalente, con ref. de la carta de colores para Fachadas Revetón, aplicado en dos o tres manos a un consumo total aproximado de 0,25 a 0,3 l/m² según ficha técnica del producto sobre paramentos a base mortero hidráulico de cemento u hormigón o soporte pintado, incluso limpieza y preparación del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D07N0010",
+   "unidad": "m²",
+   "resumen": "Limpieza recepcion final obras c/ DESMOR",
+   "cantidad": 0.2,
+   "precio": 2.46,
+   "importe": 0.49,
+   "descripcion": "Limpieza para la recepción final de obras, en viviendas, locales.... Con DESMOR de Grupopuma o equivalente, comprendiendo lavado de pavimentos, rodapiés, alicatados, sanitarios, carpintería, cristalería... Y en general todo aquello que lo precise, desprendiendo las manchas de mortero, yeso, pintura... Incluso barrido y retirada de escombros a pie de carga."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "N_Z01ABDB0100",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 2x2,5 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 170.0,
+   "precio": 4.81,
+   "importe": 817.7,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 2x2,5+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "N_Z01ABDB0600",
+   "unidad": "m",
+   "resumen": "Conductor de B.T. 4x16 + T mm² Cu, H07RN-F/DN-F 0,6/1 kV, CPR Eca",
+   "cantidad": 170.0,
+   "precio": 37.39,
+   "importe": 6356.3,
+   "descripcion": "Conductores manguera de cobre recocido, flexibilidad clase 5 y temperatura máxima en el conductor 90ºC (móvil y fijo) con 250ºC cortocircuito. Resistencia a la absorción del agua, al frío, rayos ultravioletas, agentes químicos, grasas y aceites, golpes y abrasión. Muy adecuado para servicios que implican sumersión temporal o permanente en agua dulce o salada. No propagadores de la llama. CPR Eca, 0,6/1 kV, de 4x16+T mm² Cu, instalada, Según UNE21150 y s/REBT-02. Totalmente montado, instalado y funcionando."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D02C0010",
+   "unidad": "m³",
+   "resumen": "Excav. en zanjas, pozos cualquier terreno, medios mecánicos",
+   "cantidad": 3.6,
+   "precio": 18.29,
+   "importe": 65.84,
+   "descripcion": "Excavación en zanjas, pozos o cimientos, en todo tipo de terreno, con medios mecánicos, refino y compactación del fondo de la excavación, incluso carga y transporte de material sobrante a vertedero autorizado."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D02D0060",
+   "unidad": "m³",
+   "resumen": "Relleno de zanjas material excavación.",
+   "cantidad": 2.4,
+   "precio": 7.42,
+   "importe": 17.81,
+   "descripcion": "Relleno de zanjas con materiales seleccionados de préstamos o procedentes de la excavación, incluso extendido, regado y compactado por capas de 30 cm, al proctor modificado del 95 %"
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D29JAB0010",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PE D 63 mm, Tuyper",
+   "cantidad": 10.0,
+   "precio": 17.02,
+   "importe": 170.2,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 63 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada."
+  },
+  {
+   "capitulo": "PANTALÁN Z",
+   "codigo": "D29JAA0200",
+   "unidad": "m",
+   "resumen": "Canalización con 1 tubo de PVC D 40 mm",
+   "cantidad": 10.0,
+   "precio": 12.85,
+   "importe": 128.5,
+   "descripcion": "Canalización eléctrica formada por 1 tubo de PVC D 40 mm, incluso dado de hormigón, alambre guía colocado y cinta de señalización."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "N_MC34125044002",
+   "unidad": "UN",
+   "resumen": "C-Pantalán Dique Este (Muelle Deportivo)",
+   "cantidad": 1.0,
+   "precio": 12991.54,
+   "importe": 12991.54,
+   "descripcion": "Cuadro de la gama THALASSA de Schneider Electric modelo PLA con las siguientes caracterøsticas: Fabricado en poliÚster reforzado con fibras de vidrio al 25%, moldeado en color gris RAL7035 con IP65 (versi¾n cerrada) e IK10. Armario de tipo ensamblado para instalaci¾n mural o sobre z¾calo. Se fabrica en 4 versiones; completamente cerrado, con tejadillo autoventilado, con parte inferior abierta, o ambas al tiempo.Los armarios disponen de cerraduras de doble barra u otros cierres, bombines e insertos. La puerta es reversible y de apertura 120Q o 180Q seg·n la versi¾n del armario. M·ltiples opciones de accesorios de instalaci¾n; placa montaje trasera, variada gama de sistemas de cierre, z¾calos y pies de suelo, fijaci¾n a pared o a poste, segunda puerta interior, bastidor aparamenta modular DIN, chasis 19#, etc."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "N_D01G1000",
+   "unidad": "ud",
+   "resumen": "Desmontaje cuadro eléctrico <=200 kW",
+   "cantidad": 1.0,
+   "precio": 246.14,
+   "importe": 246.14,
+   "descripcion": "Desmontaje de cuadro eléctrico hasta 200 kW de potencia, incluyendo: Una vez se acepte el demsontaje por el Director de obra o propiedad se realizarán los siguientes pasos. 1. Seguridad previa al desmontaje con desconexón total asegurando el corte de suministro eléctrico general al cuadro (alimentación al cuadro), verificación de ausencia de tensión, protección personal y cualificación del personal. Identificar todos los circuitos. 2. Preparación técnica. Identificar circuitos comprobando qué alimentan y etiquetarlos junto con las protecciones y bornes. Comprobación de cargas confirmando que no quedan receptores o equipos conectados. Descargas de condensadores si procede. 3. Operaciones de desmontaje. Retirar los conductores teniendo en cuenta si hubiera posibilidad de reutilizarlos, extraer protecciones y desatornillado del cuadro. 4. Gestión de residuos y materiales. Clasificar los residuos producidos y retirarlos donde procedan con almacenaje temporal en caso necesario según marca la normativa correspondiente. Se incluye posible cuadro temporal para conexionado hasta reposición de nuevo cuadro. Se incluye herramientas y todo lo necesario para su correcto desmontaje total."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "D01B0030",
+   "unidad": "m²",
+   "resumen": "Demolición tabique bloque horm. 15 a 25 cm",
+   "cantidad": 0.64,
+   "precio": 10.8,
+   "importe": 6.91,
+   "descripcion": "Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "D07AA0010",
+   "unidad": "m²",
+   "resumen": "Fábrica bl.hueco sencillo 25x25x50 cm",
+   "cantidad": 0.26,
+   "precio": 46.52,
+   "importe": 12.1,
+   "descripcion": "Fábrica de bloques huecos de hormigón vibrado de 25 cm de espesor (25x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso aplomado, replanteo, nivelado, humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo de esquinas y cruces con acero B 500 SD."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "D07L0030",
+   "unidad": "m²",
+   "resumen": "Enfosc maestread fratasado vert exter.acabd mort 1:5",
+   "cantidad": 0.26,
+   "precio": 28.04,
+   "importe": 7.29,
+   "descripcion": "Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "D28BB0140",
+   "unidad": "m²",
+   "resumen": "Revestim de fachadas a base de resina de Pliolite, TEXLITE, REVETÓN",
+   "cantidad": 0.26,
+   "precio": 13.14,
+   "importe": 3.42,
+   "descripcion": "Revestimiento para exteriores a base de resinas de pliolite, de acabado liso mate, transpirable e impermeable de baja tensión superficial lista al uso, TEXLITE de Revetón o equivalente, con ref. de la carta de colores para Fachadas Revetón, aplicado en dos o tres manos a un consumo total aproximado de 0,25 a 0,3 l/m² según ficha técnica del producto sobre paramentos a base mortero hidráulico de cemento u hormigón o soporte pintado, incluso limpieza y preparación del soporte."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "D07JA0050",
+   "unidad": "ud",
+   "resumen": "Recibido precerco exterior 2 a 4 m²",
+   "cantidad": 0.0,
+   "precio": 47.96,
+   "importe": 0.0,
+   "descripcion": "Recibido de precercos exteriores de 2 a 4 m², con mortero de cemento 1:5, incluso anclajes, cajeado de la fábrica y aplomado."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "N_D26AA0005",
+   "unidad": "m2",
+   "resumen": "Puerta doble hoja PRFV opaca, antivandálica, para hornacina exterior marina",
+   "cantidad": 0.0,
+   "precio": 181.75,
+   "importe": 0.0,
+   "descripcion": "Suministro y colocación de puerta exterior opaca de dos hojas para hornacina de bloques en entorno marino, fabricada en poliéster reforzado con fibra de vidrio (PRFV), color blanco o gris claro, con acabado liso, sin acristalamiento, con grado de protección mínimo IP65, resistente a ambiente salino, radiación UV y choques mecánicos, equipada con cerradura encastrada antivandálica (tipo triangular o bombín de seguridad), bisagras invisibles o interiores en acero inoxidable AISI 316, junta de estanqueidad perimetral en EPDM, marco estructural embutido o fijado con anclajes inoxidables. Dimensiones totales aproximadas: hasta 2000×2000 mm. Incluye transporte, fijación con anclajes inox A4 o taco químico, ajuste de hojas, limpieza final y prueba de cierre. Totalmente montado."
+  },
+  {
+   "capitulo": "PANTALÁN DIQUE ESTE",
+   "codigo": "D07N0010",
+   "unidad": "m²",
+   "resumen": "Limpieza recepcion final obras c/ DESMOR",
+   "cantidad": 0.64,
+   "precio": 2.46,
+   "importe": 1.57,
+   "descripcion": "Limpieza para la recepción final de obras, en viviendas, locales.... Con DESMOR de Grupopuma o equivalente, comprendiendo lavado de pavimentos, rodapiés, alicatados, sanitarios, carpintería, cristalería... Y en general todo aquello que lo precise, desprendiendo las manchas de mortero, yeso, pintura... Incluso barrido y retirada de escombros a pie de carga."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD",
+   "codigo": "06.01",
+   "unidad": "ud",
+   "resumen": "Estudio SYS Según Anejo Nº3",
+   "cantidad": 1.0,
+   "precio": 5929.72,
+   "importe": 5929.72,
+   "descripcion": ""
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRNO.2b",
+   "unidad": "t",
+   "resumen": "Clasificación mecánica RCDs en obra",
+   "cantidad": 0.3,
+   "precio": 7.63,
+   "importe": 2.29,
+   "descripcion": "Recogida y clasificación selectiva por fracciones de residuos no peligrosos en la zona de almacenamiento de residuos de la obra (excepto tierras y piedras de excavación) realizados mediante medios mecánicos, sin incluir la carga en contenedor o camión."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRNT.2aa",
+   "unidad": "t",
+   "resumen": "Carga mec RCDs hormigón 17 01 01",
+   "cantidad": 0.86,
+   "precio": 0.3,
+   "importe": 0.26,
+   "descripcion": "Carga de RCDs compuestos por hormigón (LER 17 01 01) de una densidad aproximada de 1.5 t/m3 en camión o contenedor realizada mediante medios mecánicos."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRNT.2ba",
+   "unidad": "t",
+   "resumen": "Carga mec RCDs tejas y materiales cerámicos 17 01 03",
+   "cantidad": 0.25,
+   "precio": 0.5,
+   "importe": 0.13,
+   "descripcion": "Carga de RCDs compuestos por tejas y materiales cerámicos (LER 17 01 03) de una densidad aproximada de 0.9 t/m3 en camión o contenedor realizada mediante medios mecánicos."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRNT.2da",
+   "unidad": "t",
+   "resumen": "Carga mec RCDs madera 17 02 01",
+   "cantidad": 0.01,
+   "precio": 0.9,
+   "importe": 0.01,
+   "descripcion": "Carga de RCDs compuestos por madera (LER 17 02 01) de una densidad aproximada de 0.5 t/m3 en camión o contenedor realizada mediante medios mecánicos."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRNT.2ha",
+   "unidad": "t",
+   "resumen": "Carga mec RCDs mezclas bituminosas 17 03 02",
+   "cantidad": 1.87,
+   "precio": 0.56,
+   "importe": 1.05,
+   "descripcion": "Carga de RCDs compuestos por mezclas bituminosas (LER 17 03 02) de una densidad aproximada de 0.8 t/m3 en camión o contenedor realizada mediante medios mecánicos."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRNT.2ja",
+   "unidad": "t",
+   "resumen": "Carga mec RCDs residuos mezclados 17 09 04",
+   "cantidad": 0.17,
+   "precio": 0.45,
+   "importe": 0.08,
+   "descripcion": "Carga de RCDs compuestos por residuos mezclados (LER 17 09 04) de una densidad aproximada de 1 t/m3 en camión o contenedor realizada mediante medios mecánicos."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRPO.3eb",
+   "unidad": "u",
+   "resumen": "Suministro y llenado contenedor RP 1000 l",
+   "cantidad": 1.0,
+   "precio": 285.62,
+   "importe": 285.62,
+   "descripcion": "Suministro, etiquetado y llenado de contenedor de 1000 litros de capacidad con residuos peligrosos de construcción y demolición."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "MMRB.2b",
+   "unidad": "u",
+   "resumen": "Contenedor residuos peligros 1000 l",
+   "cantidad": 1.0,
+   "precio": 247.02,
+   "importe": 247.02,
+   "descripcion": "Contenedor de 1000 litros de capacidad para almacenar residuos peligros de construcción y demolición en obra."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRTT.3b",
+   "unidad": "t",
+   "resumen": "Transporte tierras/desbroce camión 15 t 30 km",
+   "cantidad": 39.99,
+   "precio": 2.35,
+   "importe": 93.98,
+   "descripcion": "Transporte de tierras y piedras o material de desbroce en camión de 15 t realizado por transportista autorizado a instalación de valorización y/o eliminación considerando una distancia de 30 km y los tiempos de carga y espera."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRNT.5ac",
+   "unidad": "u",
+   "resumen": "Transporte contenedor RCDs 4 m3 30 km.",
+   "cantidad": 6.0,
+   "precio": 63.5,
+   "importe": 381.0,
+   "descripcion": "Entregaen obra, recogida y transporte de contenedor de RCDs de 4 m3 de capacidad a instalación de valorización y/o eliminación considerando una distancia de transporte de 30 km, realizado por transportista autorizado."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRNT.5bc",
+   "unidad": "u",
+   "resumen": "Transporte contenedor RCDs 6 m3 30 km.",
+   "cantidad": 3.0,
+   "precio": 83.5,
+   "importe": 250.5,
+   "descripcion": "Entregaen obra, recogida y transporte de contenedor de RCDs de 6 m3 de capacidad a instalación de valorización y/o eliminación considerando una distancia de transporte de 30 km, realizado por transportista autorizado."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRPT.1ab",
+   "unidad": "u",
+   "resumen": "Transporte RP camión 8 bidones/ó 2 cont 1m3 30km",
+   "cantidad": 2.0,
+   "precio": 46.14,
+   "importe": 92.28,
+   "descripcion": "Carga y transporte de hasta 8 bidones de 200 litros paletizados -ó 2 contenedores de 1 m3- con residuos de construcción y demolición peligrosos en camión grúa de 3.5 t realizado por transportista autorizado a instalación de valorización y/o eliminación considerando una distancia de 30 km, los tiempos de carga y espera y los trámites documentales, todo ello según la normativa vigente."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRTD.1a",
+   "unidad": "t",
+   "resumen": "Depósito de RCDs material de excavación",
+   "cantidad": 39.99,
+   "precio": 2.5,
+   "importe": 99.98,
+   "descripcion": "Depósito de tierras y piedras (distintas de las especificadas en el código 17 05 03) procedentes de la excavación con una densidad aproximada de 1.80 t/m3 y un coeficiente de esponjamiento de 1.40, en instalación autorizada para la valorización y/o eliminación de RCDs con código 17 05 04 de la Lista Europea de Residuos (LER) vigente."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRND.2a",
+   "unidad": "t",
+   "resumen": "Depósito RCDs materiales cerámicos limpios LER 17 01 03",
+   "cantidad": 0.25,
+   "precio": 6.0,
+   "importe": 1.5,
+   "descripcion": "Depósito de residuos compuestos por tejas y materiales cerámicos exentos de hierro, madera o cualquier material no pétreo, con una densidad mayor de 1.2 t/m3, en instalación autorizada para la valorización y/o eliminación de RCDs con código 17 01 03 de la Lista Europea de Residuos (LER) vigente."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRND.8a",
+   "unidad": "t",
+   "resumen": "Depósito de mezclas bituminosas",
+   "cantidad": 1.87,
+   "precio": 10.0,
+   "importe": 18.7,
+   "descripcion": "Depósito de residuos compuestos por mezclas bituminosas (distintas de las especificadas en el código 17 03 01*), con una densidad aproximada de 0.8 t/m3, en instalación autorizada para la valorización y/o eliminación de RCDs con código 17 03 02 de la Lista Europea de Residuos (LER) vigente."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRND10b",
+   "unidad": "t",
+   "resumen": "Depósito RCDs mezclados LER 17 09 04",
+   "cantidad": 0.17,
+   "precio": 22.0,
+   "importe": 3.74,
+   "descripcion": "Depósito de residuos mezclados de construcción y demolición (distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03) con entre el 50% y 70% de material no reciclable con una densidad de entre 0.50 y 0.8 t/m3, en instalación autorizada para la valorización y/o eliminación de RCDs con código 17 09 04 de la Lista Europea de Residuos (LER) vigente."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRPD.1ge",
+   "unidad": "u",
+   "resumen": "Depósito RP LER 17 09 03* contenedor 1000 l",
+   "cantidad": 1.0,
+   "precio": 475.0,
+   "importe": 475.0,
+   "descripcion": "Depósito de contenedor de 1000 litros de residuos peligrosos con código 17 09 03* de la Lista Europea de Residuos (LER) según Decisión 2014/955/UE compuestos por otros residuos de construcción y demolición que contienen sustancias peligrosas, en instalación autorizada para la valorización y/o eliminación de residuos peligrosos de construcción y demolición, según la normativa vigente."
+  },
+  {
+   "capitulo": "GESTIÓN DE RESIDUOS",
+   "codigo": "GRND11a",
+   "unidad": "t",
+   "resumen": "Depósito de mezcla residuos municipales",
+   "cantidad": 1.0,
+   "precio": 9.0,
+   "importe": 9.0,
+   "descripcion": "Depósito de mezcla de residuos municipales (basura), con una densidad aproximada de 0.8 t/m3, en instalación autorizada para la valorización y/o eliminación de residuos con código 20 03 01 de la Lista Europea de Residuos (LER) vigente."
+  }
+ ]
+}

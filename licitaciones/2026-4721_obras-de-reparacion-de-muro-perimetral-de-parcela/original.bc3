@@ -1,0 +1,428 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|3\13\6\\7|3\2\\3\3\\2\2\2\-9\3\3\3\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|VALORACI_N_MURO##||REPARACIÓN DE MURO PERIMETRAL DE PARCELA EN CALLE LAS PITERAS Nº6 DE COSTA TEGUISE|47144.96|070726|0|
+~D|VALORACI_N_MURO##
+|1#\\1
+\2#\\1
+\3#\\1
+\4#\\1
+\5#\\1
+\6#\\1
+\7#\\1
+\8#\\1
+\|
+~C|1#||EXCAVACIONES Y RELLENOS|881.84||0|
+~D|1#
+|D02C0020\\15.75
+\D02D0070\\15.75
+\|
+~C|D02C0020|m³|Excav. manual en zanja terreno suelto.|43.14||0|
+~T|D02C0020|Excavación manual en zanja en terreno suelto, hasta una altura de 1,50 m, con extracción de tierras al borde. La medición se hará sobre perfil.|
+~D|D02C0020
+|M01A0030\\2
+\|
+~C|M01A0030|h|Peón|21.57||1|
+~T|M01A0030|Peón|
+~C|D02D0070|m³|Relleno trasdós de muros material de excavación.|11.22||0|
+~T|D02D0070|Relleno de trasdós de muros de contención con material procedente de la excavación, compactado por capas de 30 cm, al proctor modificado del 95 %, incluso riego.|
+~D|D02D0070
+|M01A0030\\0.376
+\QAA0020\\0.05
+\QBD0020\\0.08
+\E01E0010\\0.2
+\|
+~C|QAA0020|h|Retroexcavadora 72 kW|38.5||2|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~C|QBD0020|h|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|6.96||2|
+~T|QBD0020|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|
+~C|E01E0010|m³|Agua|3.08||3|
+~T|E01E0010|Agua|
+~C|2#||DEMOLICIONES|4104.86||0|
+~D|2#
+|D01B0060\\44.1
+\D01E0050\\0.5
+\|
+~C|D01B0060|m³|Demolición fábrica mampostería mortero o hormig.compresor.|90.24||0|
+~T|D01B0060|Demolición fábrica de mamposteria recibida con mortero u hormigón, realizada con martillo compresor, incluso acopio de material a pie de carga y p.p. de medios auxiliares.|
+~D|D01B0060
+|M01A0030\\2.85
+\QBB0010\\1.85
+\|
+~C|QBB0010|h|Compresor caudal 2,5 m³/min 2 martillos.|15.55||2|
+~T|QBB0010|Compresor caudal 2,5 m³/min 2 martillos.|
+~C|D01E0050|m²|Demolición firmes asfálticos.|11.17||0|
+~T|D01E0050|Demolición de firmes asfálticos y carga de escombros sobre camión.|
+~D|D01E0050
+|M01A0010\\0.12
+\QBB0043\\1.2
+\|
+~C|M01A0010|h|Oficial primera|23.04||1|
+~T|M01A0010|Oficial primera|
+~C|QBB0043|h|Compresor móvil de 2,5 m³/min|7.01|010419|2|
+~T|QBB0043|Compresor móvil de 2,5 m³/min|
+~C|3#||ADECUACIÓN CIMENTACIÓN DEL MURO|2267.15||0|
+~D|3#
+|D03B0020\\9.45
+\|
+~C|D03B0020|m³|Horm. ciclópeo cimientos con encof.HM-20/B/20/X0|232.92||0|
+~T|D03B0020|Hormigón ciclópeo en cimientos con un 60% de hormigón en masa HM-20/B/20/X0 y un 40 % de piedra en rama tamaño máximo 30 cm incluso encofrado y desencofrado, colocación de la piedra, vertido y curado. s/ Código Estructural.|
+~D|D03B0020
+|M01A0010\\0.5
+\M01A0030\\0.6
+\E01HCA0010\\0.62
+\E01CC0020\\0.4
+\A05AA0020\\3.5
+\E01E0010\\0.045
+\|
+~C|E01HCA0010|m³|Horm prep HM-20/B/20/X0|134.37|280309|3|
+~T|E01HCA0010|Hormigón preparado HM-20/B/20/X0|
+~C|E01CC0020|m³|Piedra en rama tamaño maximo 30 cm|40.04||3|
+~T|E01CC0020|Piedra en rama tamaño maximo 30 cm|
+~C|A05AA0020|m²|Encofrado y desencofrado de zapatas.|31.14||0|
+~T|A05AA0020|Encofrado y desencofrado de zapatas. (8 puestas).|
+~D|A05AA0020
+|M01A0010\\0.665
+\M01A0030\\0.665
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350||3|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~C|E01IA0110|m³|Madera pino gallego|375||3|
+~T|E01IA0110|Madera pino gallego|
+~C|E01MA0020|kg|Clavos 2"|2.5||3|
+~T|E01MA0020|Clavos 2"|
+~C|4#||REALIZACIÓN DEL MURO Y JUNTAS DE LA BASE|34016.78||0|
+~D|4#
+|D07BB0020\\88.2
+\D07BA0030\\21.42
+\|
+~C|D07BB0020|m²|Mampost. concertada con mortero dos caras vistas.|345.41||0|
+~T|D07BB0020|Mampostería concertada a dos caras vistas de piedra basáltica en fábrica de espesor 30 cm, colocada con mortero 1:6, incluso rejuntado y limpieza de la misma.|
+~D|D07BB0020
+|E01CC0020\\0.5
+\A02A0040\\0.1
+\M01A0010\\5.8
+\mq13ats011a\\10
+\mq13ats012a\\10
+\M01A0030\\4.8
+\|
+~C|A02A0040|m³|Mortero 1:6 de cemento|140.16||0|
+~T|A02A0040|Mortero 1:6 de cemento y arena, M 5, confeccionado con hormigonera, s/RC-16.|
+~D|A02A0040
+|M01A0030\\2.4
+\E01BA0040\\0.25
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|E01BA0040|t|Cemento puzolánico, CEM IV/B (P) 32,5 R, granel|184.33|030712|3|
+~T|E01BA0040|Cemento puzolánico, CEM IV/B (P) 32,5 R, UNE-EN 197-1, tipo IV/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CA0020|m³|Arena seca|34.91||3|
+~T|E01CA0020|Arena seca|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.28||2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|mq13ats011a|Ud|Montaje de andamio tubular normalizado, tipo multidireccional|4.45||2|
+~T|mq13ats011a|Repercusión, por m², de montaje de andamio tubular normalizado, tipo multidireccional, constituido por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, sin duplicidad de elementos verticales, fabricado cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001, según UNE-EN 12810 y UNE-EN 12811; compuesto de plataformas de trabajo de 60 cm de ancho, escalera interior con trampilla, barandilla trasera con dos barras y rodapié, y barandilla delantera con una barra.|
+~C|mq13ats012a|Ud|Desmontaje de andamio tubular normalizado, tipo multidireccional|2.97||2|
+~T|mq13ats012a|Repercusión, por m², de desmontaje de andamio tubular normalizado, tipo multidireccional, constituido por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, sin duplicidad de elementos verticales, fabricado cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001, según UNE-EN 12810 y UNE-EN 12811; compuesto de plataformas de trabajo de 60 cm de ancho, escalera interior con trampilla, barandilla trasera con dos barras y rodapié, y barandilla delantera con una barra.|
+~C|D07BA0030|m²|Mampost. piedra careada con mortero una cara vista.|119.56||0|
+~T|D07BA0030|Mampostería careada a una cara vista de piedra basáltica en fábrica de espesor 30 cm, colocada con mortero 1:6, incluso rejuntado y limpieza de la misma.|
+~D|D07BA0030
+|E01CC0020\\0.4
+\A02A0040\\0.1
+\M01A0010\\2.2
+\M01A0030\\1.8
+\|
+~C|5#||IMPERMEABILIZACIÓN|815.85||0|
+~D|5#
+|D09E0150\\31.5
+\|
+~C|D09E0150|m²|Impermeab trasdós muros emulsión bitum + protección drenante|25.15||0|
+~T|D09E0150|Impermeabilización de trasdós de muro realizada con emulsión bituminosa aplicado en dos manos con una cuantía de 2 kg/m² y protección de la misma con lámina de polietileno de alta densidad con secciones troncocónicas, fijada al paramento por medios mecánicos i/ solapes.|
+~D|D09E0150
+|M01A0010\\0.065
+\M01A0030\\0.064
+\E18LAA0350\\2
+\E18HC0380\\1.1
+\|
+~C|E18LAA0350|kg|Emulsión bituminosa aniónica tipo ED|9|260315|3|
+~T|E18LAA0350|Emulsión bituminosa aniónica tipo ED, s/ UNE 104231, p/imprimación, rendimiento 1,5 kg/m² y capa|
+~C|E18HC0380|m²|Membrana drenante HDPE|3.88|170112|3|
+~T|E18HC0380|Membrana de drenaje para estructuras enterrada, de polietileno de alta densidad HDPE, espesor de 7 mm,|
+~C|6#||INSTALACIÓN REJILLA|469.12|070726|0|
+~T|6#|REJILLA|
+~D|6#
+|D29DCB0200\\1
+\D29FD0080\\0.5
+\|
+~C|D29DCB0200|m|Rejilla 800x600 mm, fundición dúctil, D400|448.24|040417|0|
+~T|D29DCB0200|Rejilla de fundición dúctil para recogida lineal de 800x600 mm, para calzadas de Tráfico Medio Clase D400 según UNE-EN 124, paso libre 800x550 mm, exterior de reja 800x600 mm, altura de reja 35 mm, incluso instalación de la rejilla con dos perfiles laterales de sujección de referencia E7 a cada lado largo, recibido con mortero industrial M 10, preparación de la superficie y nivelación, instalada.|
+~D|D29DCB0200
+|M01A0030\\0.5
+\M01A0010\\0.5
+\E28BFA0422\\1.33
+\E28BFA0440\\2.66
+\A02A0100\\0.05
+\|
+~C|E28BFA0422|ud|Rejilla 800x600 mm D400 p/recogida lineal formato canaleta y tráfico long|219.71|040219|3|
+~T|E28BFA0422|Rejilla de fundición dúctil para recogida lineal y tráfico logitudinal de vehículos para calzadas de Tráfico Medio Clase D400 según UNE-EN 124, cumplimiento del Reglamento Particular de AFNOR sobre el proceso de fabricación / comercialización, paso libre 800x550 mm, exterior de reja 800x600 mm, altura de reja 35 mm, posibilidad de instalación de la rejilla con dos perfiles laterales de sujección de referencia E7 a cada lado largo, superficie de absorción de la rejilla de 20,0 dm², reja apoyada sobre cada perfil lateral, nervios en ambos lados cortos de la reja que fijan y estabilizan el tramo.|
+~C|E28BFA0440|ud|Perfil lateral E7 para rejilla de longitud 750 mm|44.11|040219|3|
+~T|E28BFA0440|Perfil lateral E7 de fundición dúctil para instalar junto a rejilla (2 ud por rejilla) de longitud 750 mm, ancho 90mm, altura 100mm, Clase E600 / D400 según Norma Europea de Producto EN 124, cumplimiento del Reglamento Particular de AFNOR FRANCIA Marca NF sobre el proceso de fabricación / comercialización, según clase resistente de la rejilla sola y con la instalación del despiece del resto de accesorios necesarios en función de la longitud del tramo a cubrir|
+~C|A02A0100|m³|Mortero industrial M 10 / GP CS IV W1|327.71||0|
+~T|A02A0100|Mortero industrial seco M 10 (UNE-EN 998-2) / GP CS IV W1 (UNE-EN 998-1), confeccionado con hormigonera, s/RC-16.|
+~D|A02A0100
+|M01A0030\\2.4
+\E01FG0070\\1600
+\E01E0010\\0.26
+\QAD0010\\0.5
+\|
+~C|E01FG0070|kg|Mortero seco M 10/GP CS IV W1, p/enfosc. capa gruesa y coloc. bloques|0.17||3|
+~T|E01FG0070|Mortero industrial seco M 10 (UNE-EN 998-2) / GP CS IV W1(UNE-EN 998-1) p/uso corriente, conductividad térmica 0,67 W/mK, reacción al fuego Clase A1, con marcado CE, p/enfoscado capa gruesa ó única (1 a 4 cm) y colocación de bloques|
+~C|D29FD0080|m²|Capa de rodadura de calzada, AC 16 surf D (antiguo D-12) e=3 cm|14.43||0|
+~T|D29FD0080|Capa de rodadura de calzada, de 3 cm de espesor, realizada con mezcla asfáltica en caliente tipo hormigón bituminoso, densa, AC 16 surf D (antiguo D-12), con  marcado CE según UNE-EN 13108-1, puesta en obra, extendida y compactada. Densidad 2,4 t/m³|
+~D|D29FD0080
+|M01A0030\\0.15
+\QBE0010\\0.3
+\A09C0030\\0.072
+\|
+~C|QBE0010|h|Pisón mecánico|11.08||2|
+~T|QBE0010|Pisón mecánico|
+~C|A09C0030|t|Mezcla asfáltica en caliente, AC 16 surf D (antiguo D-12)|109.36||0|
+~T|A09C0030|Mezcla asfáltica en caliente, AC 16 surf D (antiguo D-12), extendida y compactada, incluso fabricación y transporte de planta a obra. Densidad media = 2,40 tm/m³|
+~D|A09C0030
+|E01CB0010\\0.6
+\E01CB0030\\0.25
+\E01CB0050\\0.1
+\E01BA0040\\0.04
+\E01KA0010\\0.07
+\QAF0060\\0.02
+\QAF0050\\0.02
+\QAA0070\\0.02
+\QAF0040\\0.02
+\QAF0070\\0.02
+\QAB0020\\1
+\M01A0030\\0.15
+\M01A0010\\0.15
+\|
+~C|E01CB0010|t|Arido machaqueo 0-4 mm|21||3|
+~T|E01CB0010|Arido machaqueo 0-4 mm|
+~C|E01CB0030|t|Arido machaqueo 4-8 mm|20||3|
+~T|E01CB0030|Arido machaqueo 4-8 mm|
+~C|E01CB0050|t|Arido machaqueo 8-16 mm|19||3|
+~T|E01CB0050|Arido machaqueo 8-16 mm|
+~C|E01KA0010|t|Betún asfáltico B 50/70|830||3|
+~T|E01KA0010|Betún asfáltico B 50/70, a granel, s/UNE-EN 12591.|
+~C|QAF0060|h|Planta de mezclas asfálticas en caliente|372.4||2|
+~T|QAF0060|Planta de mezclas asfálticas en caliente|
+~C|QAF0050|h|Extendedora asfálticas de ruedas, 55 kW|76.54||2|
+~T|QAF0050|Extendedora asfálticas de ruedas, 55 kW, peso en orden de trabajo 6600 kg|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 96 kW|45.46||2|
+~T|QAA0070|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~C|QAF0040|h|Compactador de neumáticos, 98 kW|54.4||2|
+~T|QAF0040|Compactador de neumáticos, 98 kW, peso en orden de trabajo lastre máximo 27000 kg|
+~C|QAF0070|h|Apisonadora estática.|32.47||2|
+~T|QAF0070|Apisonadora estática.|
+~C|QAB0020|ud|Transporte t mezcla asfált. planta-tajo|6.06|310506|2|
+~T|QAB0020|Transporte t mezcla asfált. planta-tajo|
+~C|7#||GESTIÓN DE RESIDUOS|3703.11||0|
+~D|7#
+|D37A0010\\44.1
+\D37B0060\\44.11
+\D37CC0020\\0.024
+\D37CB0050\\79.38
+\|
+~C|D37A0010|m³|Clasificación en obra de residuos de la construcción|21.57||0|
+~T|D37A0010|Clasificación a pie de obra de residuos de construcción o demolición en fracciones según Real Decreto 105/2008, con medios manuales.|
+~D|D37A0010
+|M01A0030\\1
+\|
+~C|D37B0060|m³|Transporte residuos a instalac. autorizada 20 km.|13.12||0|
+~T|D37B0060|Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión de 15 t, con un recorrido hasta 20 km.|
+~D|D37B0060
+|QAB0030\\0.33
+\|
+~C|QAB0030|h|Camión basculante 15 t|39.76||2|
+~T|QAB0030|Camión basculante 15 t|
+~C|D37CC0020|t|Coste entrega residuos de mezclas bituminosas a instalación de valorización|60|291013|0|
+~T|D37CC0020|Coste de entrega de residuos de mezclas bituminosas sin contenido en alquitrán de hulla (tasa vertido), con código 170302 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CC0020
+|E41CA0090\\1
+\|
+~C|E41CA0090|t|Tasa gestor aut. valorización resid. mez. bitum. asfalto sin cont. en hulla, LER 170302|60||3|
+~T|E41CA0090|Tasa de gestor autorizado valorización en residuos de mezclas bituminosas, asfaltos sin contenido en alquitrán de hulla, LER 170302. (Densidad aproximada entre 1,00 y 1,30 t/m³)|
+~C|D37CB0050|t|Coste entrega residuos hormigón armado, a instalación de valorización|26|181113|0|
+~T|D37CB0050|Coste de entrega de residuos de hormigón armado, (tasa vertido), con código 170904 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CB0050
+|E41CA0080\\1
+\|
+~C|E41CA0080|t|Tasa gestor aut. valorización resid. hormigón armado, sin sust. pelig., LER 170904.|26||3|
+~T|E41CA0080|Tasa de gestor autorizado valorización en residuos de hormigón armado (residuos mezclados de construcción y demolición) sin sustancias peligrosas, LER 170904. (Densidad aproximada entre 1,25 y 1,50 t/m³)|
+~C|8#||SEGURIDAD Y SALUD|886.25||0|
+~D|8#
+|D32E0010\\1
+\D32BB0040\\27
+\D32CA0030\\2
+\D32CB0010\\70
+\D32AA0040\\4
+\D32AB0030\\4
+\D32AB0020\\4
+\D32AC0010\\4
+\YIJ010\\4
+\D32AA0010\\36
+\|
+~C|D32E0010|ud|Botiquín metálico tipo maletín, con contenido sanitario|49.88||0|
+~T|D32E0010|Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas.|
+~D|D32E0010
+|E38E0010\\1
+\|
+~C|E38E0010|ud|Botiquín metál. tipo maletín c/contenido|49.88||3|
+~T|E38E0010|Botiquín metálico tipo maletín preparado para colgar en pared, con contenido.|
+~C|D32BB0040|ud|Valla metálica modular, tipo Ayuntamiento, de 2,50x1,10 m|6.9||0|
+~T|D32BB0040|Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada.|
+~D|D32BB0040
+|M01A0030\\0.1
+\E38BB0010\\0.1
+\|
+~C|E38BB0010|ud|Valla metálica amarilla de 2,50x1 m|47.38||3|
+~T|E38BB0010|Valla metálica amarilla de 2,50x1 m|
+~C|D32CA0030|ud|Cartel indicativo de riesgo de PVC, con soporte metálico|54.03||0|
+~T|D32CA0030|Cartel indicativo de riesgo, con soporte metálico de 1,3 m de altura, (amortización = 100 %) incluso colocación, apertura de pozo, hormigón de fijación, y desmontado.|
+~D|D32CA0030
+|M01A0030\\0.2
+\E38CA0020\\1
+\E38CA0010\\1
+\A03A0010\\0.064
+\A06B0020\\0.064
+\|
+~C|E38CA0020|ud|Señal obligatoriedad, prohibición y peligro|2.64||3|
+~T|E38CA0020|Señal de obligatoriedad, prohibición y peligro p/señaliz. provisional, PVC, D=30 cm.|
+~C|E38CA0010|ud|Soporte metálico para señal.|32.79||3|
+~T|E38CA0010|Soporte metálico para señal (trípode portátil)|
+~C|A03A0010|m³|Hormigón en masa de fck= 10 N/mm²|127.53||0|
+~T|A03A0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~D|A03A0010
+|M01A0030\\2
+\E01BA0040\\0.225
+\E01CA0010\\0.6
+\E01CB0090\\1.2
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01CA0010|t|Arena seca|23.27||3|
+~T|E01CA0010|Arena seca|
+~C|E01CB0090|t|Arido machaqueo 16-32 mm|21||3|
+~T|E01CB0090|Arido machaqueo 16-32 mm|
+~C|A06B0020|m³|Excavación manual en pozos.|95.81||0|
+~T|A06B0020|Excavación manual en pozos en cualquier clase de terreno con acopio de escombros resultantes al borde.|
+~D|A06B0020
+|M01A0030\\3
+\QBB0010\\2
+\|
+~C|D32CB0010|m|Cinta de balizamiento bicolor|1.15||0|
+~T|D32CB0010|Cinta de balizamiento, bicolor (rojo y blanco), (amortización = 100 %), incluso colocación y desmontaje.|
+~D|D32CB0010
+|M01A0030\\0.05
+\E38CB0020\\1
+\|
+~C|E38CB0020|m|Cinta bicolor rojo-blanco, balizamiento|0.07||3|
+~T|E38CB0020|Cinta bicolor rojo-blanco, de balizamiento, 7 cm de ancho, en rollos de 200 m.|
+~C|D32AA0040|ud|Casco seguridad|16.61|231111|0|
+~T|D32AA0040|Casco seguridad SH 4, con marcado CE.|
+~D|D32AA0040
+|E38AA0370\\1
+\|
+~C|E38AA0370|ud|Casco seguridad|16.61|221111|3|
+~T|E38AA0370|Casco seguridad SH 4, CAT II EN 397:1995, con marcado CE|
+~C|D32AB0030|ud|Guantes anticorte nivel C 4X43C|9.69|231111|0|
+~T|D32AB0030|Guantes anticorte  nivel C 4X43C, con marcado CE.|
+~D|D32AB0030
+|E38AB0220\\1
+\|
+~C|E38AB0220|ud|Guantes anticorte nivel C 4X43C|9.69|161111|3|
+~T|E38AB0220|Guantes anticorte, CAT II s/EN420, 4X43C s/EN388:2016 EN21420, con marcado CE|
+~C|D32AB0020|ud|Guantes nylon/nitrilo gris|3.32|231111|0|
+~T|D32AB0020|Guantes nylon/nitrilo gris con marcado CE.|
+~D|D32AB0020
+|E38AB0210\\1
+\|
+~C|E38AB0210|ud|Guantes nylon/nitrilo gris|3.32|161111|3|
+~T|E38AB0210|Guantes nylon/nitrilo gris, EN420, 4121 s/EN388, con marcado CE|
+~C|D32AC0010|ud|Par de botas|54.06|231111|0|
+~T|D32AC0010|Par de botas con puntera y plantilla metálica, con marcado CE.|
+~D|D32AC0010
+|E38AC0110\\1
+\|
+~C|E38AC0110|ud|Botas S3|54.06|161111|3|
+~T|E38AC0110|Par de botas S3, con puntera y plantilla metálica, con marcado CE|
+~C|YIJ010|ud|Protector ocular.|3.72|070726|0|
+~T|YIJ010|Gafas de protección con montura universal, de uso básico, con dos oculares integrados en una montura de gafa convencional con protección lateral, amortizable en 5 usos.|
+~D|YIJ010
+|mt50epj010ace\\0.2
+\|
+~C|mt50epj010ace|Ud|Gafas de protección con montura universal, EPI de categoría II, según UNE-EN 166, cumpliendo todos los requisitos de seguridad según el Reglamento (UE) 2016/425.|18.62|070726|3|
+~C|D32AA0010|ud|Mascarilla desechable FFP1 autofiltrante con válvula|2.4|231111|0|
+~T|D32AA0010|Mascarilla desechable FFP1 autofiltrante con válvula contra partículas sólidas y líquidas nocivas, con marcado CE.|
+~D|D32AA0010
+|E38AA0300\\1
+\|
+~C|E38AA0300|ud|Mascarilla desechable FFP1 con válvula|2.4|151111|3|
+~T|E38AA0300|Mascarilla desechable FFP1 autofiltrante, con válvula contra partículas sólidas y líquidas nocivas, con marcado CE EN 149:2009. Test de polvo de Dolomita superado|
+~M|1#\D02C0020|1\1\|15.75|
+\Excavacion parte no vista del muro (trasdós en jardín)\1\63.000\0.500\0.500\|
+~M|1#\D02D0070|1\2\|15.75|
+\Reposición parte no vista del muro (trasdós en jardín)\1\63.000\0.500\0.500\|
+~M|2#\D01B0060|2\1\|44.1|
+\Demolición de muro (parte dañada)\1\63.000\0.500\1.400\|
+~M|2#\D01E0050|2\2\|0.5|
+\Demolición pavimento asfáltico (rejilla)\0.5\\\\|
+~M|3#\D03B0020|3\1\|9.45|
+\Cimentación del muro\1\63.000\0.500\0.300\|
+~M|4#\D07BB0020|4\1\|88.2|
+\Realización de muro\1\63.000\\1.400\|
+~M|4#\D07BA0030|4\2\|21.42|
+\Realización de juntas de la parte inferior del muro (estimación 20% de la superficie)\0.2\63.000\\1.700\|
+~M|5#\D09E0150|5\1\|31.5|
+\Protección muro\1\63.000\\0.500\|
+~M|7#\D37A0010|7\1\|44.1|
+\Residuos de la demolición de muro \1\63.000\0.500\1.400\|
+~M|7#\D37B0060|7\2\|44.11|
+\Residuos de la demolición de muro \1\63.000\0.500\1.400\
+\Residuos de la demolición asfalto (rejilla)\0.01\\\\|
+~M|7#\D37CC0020|7\3\|0.024|
+3\a*2.4\0.01\\\\|
+~M|7#\D37CB0050|7\4\|79.38|
+3\b*c*d*1.8\1\63.000\0.500\1.400\|
+~L||MS\Medidas para asegurar la compatibilidad entre los diferentes productos, elementos y sistemas constructivos que componen la unidad de obra.
+\CT\Características técnicas
+\NA\Normativa de aplicación
+\CMP\Criterio de medición en Proyecto
+\CPS\Condiciones que ha de cumplir el soporte antes de comenzar la ejecución de la unidad de obra
+\CPA\Condiciones ambientales que han de cumplirse durante la ejecución de la unidad de obra
+\CPC\Condiciones a exigir al contratista antes de comenzar la ejecución de la unidad de obra
+\PEF\Fases del proceso de ejecución
+\PEC\Condiciones de terminación del proceso de ejecución
+\PS\Pruebas de servicio
+\EN\Ensayos
+\CM\Conservación y mantenimiento
+\CMO\Criterio de medición en obra y condiciones de abono
+\CVE\Criterio de valoración económica
+\|
+~L|YIJ010
+|MS\
+\CT\Gafas de protección con montura universal, de uso básico, con dos oculares integrados en una montura de gafa convencional con protección lateral, amortizable en 5 usos.
+\NA\Utilización: Real Decreto 773/1997. Disposiciones mínimas de seguridad y salud relativas a la utilización por los trabajadores de equipos de protección individual.
+\CMP\Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+\CPS\
+\CPA\
+\CPC\
+\PEF\
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.
+\CVE\
+\|

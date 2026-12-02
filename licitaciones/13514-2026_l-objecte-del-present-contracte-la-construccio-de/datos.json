@@ -1,0 +1,958 @@
+{
+ "expediente": "13514/2026",
+ "organismo": "Junta de Gobierno Local de l'Ajuntament de Sóller",
+ "titulo": "L'objecte del present contracte la construcció de la instal·lació de xarxes separatives d'aigües fecals i d'aigües pluvials, al carrer del Sol, en substitució de la mina (galeria) existent.",
+ "fecha": "2026-11-26",
+ "importe_anuncio": "78835.64 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kDhqNqGSWZ6TLWGSTMsjhmC7eZM9oefA/pe3Y%2B/iXhiEHbq/x6NI6Gvju4JWz/aAwncAe3%2Bppn9Z7PXcAuzyWCpAzyJV8k7BN%2BISIzypEhiCx2e6p7hqtlp2aFupgHMr",
+ "provincia": "Illes Balears",
+ "comunidad": "Illes Balears",
+ "archivo_origen": "13514_2026_BC3_Soller-_Tram_Carrer_Pastor_i_Tram_Carrer_Sol.bc3",
+ "total_bc3": 64094.02,
+ "suma_partidas": 64094.02,
+ "costes_indirectos_pct": 6.0,
+ "capitulos": [
+  {
+   "codigo": "Cap.1",
+   "resumen": "Fresats, siquies, moviment terres, àrids.",
+   "importe": 17463.93
+  },
+  {
+   "codigo": "Cap.2",
+   "resumen": "Residuals.",
+   "importe": 9238.34
+  },
+  {
+   "codigo": "Cap.3",
+   "resumen": "Pluvials.",
+   "importe": 20712.85
+  },
+  {
+   "codigo": "Cap.4",
+   "resumen": "Ferms.",
+   "importe": 5439.34
+  },
+  {
+   "codigo": "Cap.5",
+   "resumen": "Gestió productes excedents.",
+   "importe": 4502.23
+  },
+  {
+   "codigo": "Cap.6",
+   "resumen": "Seguretat i salut",
+   "importe": 6737.33
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "Fresats, siquies, moviment terres, àrids.",
+   "codigo": "01.02.01b",
+   "unidad": "ml.",
+   "resumen": "retallada de paviment existent.",
+   "cantidad": 10.0,
+   "precio": 1.64,
+   "importe": 16.4,
+   "descripcion": "retallada de paviment existent, mitjançant els mitjans mecànics precisos, amb part proporcional de senyalitzacions i proteccions necessàries."
+  },
+  {
+   "capitulo": "Fresats, siquies, moviment terres, àrids.",
+   "codigo": "01.60.01b",
+   "unidad": "m³.",
+   "resumen": "fresat aglomerat asfàltic , fins i tot c i t. a l. aplec",
+   "cantidad": 13.513,
+   "precio": 102.09,
+   "importe": 1379.54,
+   "descripcion": "fresat d'aglomerat asfàltic , fins i tot càrrega i transport a lloc d'apilament"
+  },
+  {
+   "capitulo": "Fresats, siquies, moviment terres, àrids.",
+   "codigo": "02.02.02",
+   "unidad": "m³",
+   "resumen": "de cata tendent a la detecció i comprovació dels serveis existents",
+   "cantidad": 8.7,
+   "precio": 167.84,
+   "importe": 1460.21,
+   "descripcion": "Realització de cata tendent a la detecció i comprovació dels serveis existents dins zona pavimentada, a qualsevol profunditat i de qualsevol manera de realitzar-se, salvant els serveis existents, amb salvaguarda d'aquests, fins i tot entibación i drenatge si fos necessari. S'inclou la completa reposició fins deixar el paviment al seu estat original."
+  },
+  {
+   "capitulo": "Fresats, siquies, moviment terres, àrids.",
+   "codigo": "02.10.10",
+   "unidad": "m³.",
+   "resumen": "exc. rasa a mà o màquina fins i tot roca i transport a aplec, inclòs part proporcional de mina precisa",
+   "cantidad": 169.13,
+   "precio": 49.86,
+   "importe": 8432.82,
+   "descripcion": "excavació manual o mecànica en rases ,en tot tipus de terreny, fins i tot roca, a qualsevol profunditat, inclòs part proporcional de mina precisa, fins i tot apuntalament i drenatge , si cal, amb salvaguarda dels serveis afectats per encreuament rasa , neteja de fons, i rasanteig del mateix, amb maquinària de port adequat per a no afectar les edificacions limítrofes mesurament pendent lateral rasa 1/10,sobre el perfil teòric, inclòs càrrega i transport a aplec amb part proporcional de esponjament."
+  },
+  {
+   "capitulo": "Fresats, siquies, moviment terres, àrids.",
+   "codigo": "02.70.04b",
+   "unidad": "m³.",
+   "resumen": "de farciment amb graveta núm 1 (12/6 mm.)",
+   "cantidad": 36.054,
+   "precio": 39.76,
+   "importe": 1433.51,
+   "descripcion": "de farciment amb graveta núm 1 (12/6 mm.), en seient i per a protecció canonades en rases, subministrada, col·locada, rasanteada i anivellada, amb transport d'apilament a lloc d'ocupació amb dúmper."
+  },
+  {
+   "capitulo": "Fresats, siquies, moviment terres, àrids.",
+   "codigo": "02.60.04b",
+   "unidad": "m³.",
+   "resumen": "farciment de rases amb llast de pedrera (zahorra artificial)",
+   "cantidad": 122.74,
+   "precio": 38.63,
+   "importe": 4741.45,
+   "descripcion": "farciment de rases amb llast de pedrera (zahorra artificial), segons nomenclatura del P.G.3. en rases, fins i tot subministrament, extensió i compactació en tongades <= 30 cms., compactades al 95% del P. m., fins i tot aportació d'aigua precís."
+  },
+  {
+   "capitulo": "Residuals.",
+   "codigo": "04.04.09m",
+   "unidad": "ml.",
+   "resumen": "canonada PVC. ø 200 pressió de treball PN 0,6 Mpa.",
+   "cantidad": 0.0,
+   "precio": 32.1,
+   "importe": 0.0,
+   "descripcion": "canonada PVC. ø 200 pressió de treball PN 0,6 Mpa (6 atm), amb junta elàstica emplenant UNE-EN 1452, color GRIS, fins i tot subministrament, col·locació, proves estanquitat i mitjans auxiliars."
+  },
+  {
+   "capitulo": "Residuals.",
+   "codigo": "04.04.10m",
+   "unidad": "ml.",
+   "resumen": "canonada PVC. ø 315 pressió de treball PN 0,6 Mpa (6 atm.",
+   "cantidad": 33.25,
+   "precio": 52.13,
+   "importe": 1733.32,
+   "descripcion": "canonada PVC. ø 315 pressió de treball PN 0,6 Mpa (6 atm), amb junta elàstica emplenant UNEIX -EN 1452, homologada per EMAYA, color GRIS, fins i tot subministrament, col·locació, proves estanquitat i mitjans auxiliars."
+  },
+  {
+   "capitulo": "Residuals.",
+   "codigo": "04.04.11m",
+   "unidad": "ml.",
+   "resumen": "canonada PVC. ø 400 pressió de treball PN 0,6 Mpa (6 atm).",
+   "cantidad": 0.0,
+   "precio": 78.6,
+   "importe": 0.0,
+   "descripcion": "canonada PVC. ø 400 pressió de treball PN 0,6 Mpa (6 atm), amb junta elàstica emplenant UNEIX -EN 1452, color GRIS, fins i tot subministrament, col·locació, proves estanquitat i mitjans auxiliars."
+  },
+  {
+   "capitulo": "Residuals.",
+   "codigo": "04.92.01",
+   "unidad": "ml.",
+   "resumen": "banda senyalitzadora.",
+   "cantidad": 33.25,
+   "precio": 0.56,
+   "importe": 18.62,
+   "descripcion": "banda senyalitzadora de l'existència xarxes , de les característiques homologades per les diferents Companyies , fins i tot subministrament i col·locació."
+  },
+  {
+   "capitulo": "Residuals.",
+   "codigo": "05.01.01.1",
+   "unidad": "ut.",
+   "resumen": "pou reg. Ø tub <1.000., Tapa homologada prof <2'20 mts",
+   "cantidad": 3.0,
+   "precio": 919.67,
+   "importe": 2759.01,
+   "descripcion": "pou de registre en xarxa pluvials o residuals, canonades < Ø 1.000 mm, amb parets i fons de formigó de quinze (15) cm. tipus HM-30/B/25/XA2, de les dimensions grafiades en detall en plànol adjunt, tapa i marc fosa dúctil EN GJS 400-15 D-400, amb junta insonorització en polietilè, bloqueig automàtic mitjançant apèndix elàstic. bloqueig de seguretat a 90 °, obertura a 130 °. tipus Rexel de Pam o similar, llegenda sobre pou \"Drenatje\" o \"fecals\" segons xarxa, o l'assenyalada per la DF, amb anangrama assenyalat per Ajuntament"
+  },
+  {
+   "capitulo": "Residuals.",
+   "codigo": "05.80.07m",
+   "unidad": "ud.",
+   "resumen": "escomesa aigües residuals incloent pou bloqueig en PEAD, connexió a pou o mitjançant clip. tapa C-250",
+   "cantidad": 6.0,
+   "precio": 721.73,
+   "importe": 4330.38,
+   "descripcion": "escomesa aigües residuals incloent canonada de connexió Ø 160 o Ø 200 segons núm. d'habitatges, PVC 6 atmosferes. pou bloqueig en PEAD, homologat,inclou element principal PVC 6 atmosferes, T de registre damunt canonada de connexió roscada mateixes característiques conducció principal, PVC 6 atmosferes, amb rosca superior i tapa roscada, amb prolongació superior de la T, amb tub d'idèntiques característiques al de la conducció principal de manera que la rosca quedi a una profunditat del nivell de la vorera - calçada de -0´30 metres. Arqueta per ubicació de T, en principi de 40 x 40, i de profunditat la precisa segons l'escomesa, amb parets d'obra de bloc esquerdejat interiorment i dotada de tapa i marc de fosa D-400 en calçada rodada o C-250 en vorera de dimensions 40x40. Cas que la profunditat de l'escomesa sigui superior a 1´00 metres, l'arqueta i conseqüentment la tapa passaran a tenir unes dimensions lliures interiors de 50x 50 centímetres, tapa i marc de fosa C-250, fins i tot excavació per escomesa, col·locació de la mateixa i formigonada canonada connexió, amb rematada de solat vorera rompuda per escomesa, amb entroncament a xarxa principal mitjançant clip (sí menys 12 habitatges) o a pou, retallada de paviment, excavació escomesa, protecció graveta, protecció superior capa e=20 cms. HM-20, si profunditat sobre generatriu superior <70 cms., col·locació i subministrament clip si no s'escomet a pou, col·locació canonada, i farcit de rasa, fins i tot establert connexió a xarxa que surt de casa, amb part proporcional de mitjans, materials i obres precises."
+  },
+  {
+   "capitulo": "Residuals.",
+   "codigo": "04.99.10m",
+   "unidad": "ml",
+   "resumen": "manteniment en funcionament de xarxa d'aigües fecals durant les obres.",
+   "cantidad": 33.25,
+   "precio": 4.14,
+   "importe": 137.66,
+   "descripcion": "manteniment en funcionament de xarxa d'aigües fecals durant la realització de les obres, on calgui, fins i tot p.p. D'acovardeixis, bombaments, globus per a tancament, connexions provisionals de cases..., i tot el precís per a garantir l'evacuació aigües residuals durant les obres."
+  },
+  {
+   "capitulo": "Residuals.",
+   "codigo": "04.30.02m",
+   "unidad": "ml.",
+   "resumen": "pas de càmera amb elaboració vídeo.",
+   "cantidad": 33.25,
+   "precio": 7.8,
+   "importe": 259.35,
+   "descripcion": "pas de càmera amb elaboració vídeo. fins i tot neteja prèvia de la canonada si cal."
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "04.04.01m",
+   "unidad": "ml.",
+   "resumen": "canonada PVC. doble paret ø 200, rigidesa anular k=8kN/m².",
+   "cantidad": 0.0,
+   "precio": 21.05,
+   "importe": 0.0,
+   "descripcion": "canonada PVC. doble paret ø 200, rigidesa anular k=8kN/m², Sanecor o equivalent, corrugada, doble paret, subministrada i col·locada, fins i tot juntes i mitjans auxiliars."
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "04.04.02m",
+   "unidad": "ml.",
+   "resumen": "canonada PVC. doble paret ø 315, rigidesa anular k=8kN/m².",
+   "cantidad": 5.0,
+   "precio": 48.94,
+   "importe": 244.7,
+   "descripcion": "canonada PVC. doble paret ø 315, rigidesa anular k=8kN/m², Sanecor o equivalent, corrugada, doble paret, subministrada i col·locada, fins i tot juntes i mitjans auxiliars."
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "04.04.03m",
+   "unidad": "ml.",
+   "resumen": "canonada PVC. doble paret ø 400, rigidesa anular k=8kN/m².",
+   "cantidad": 28.75,
+   "precio": 73.35,
+   "importe": 2108.81,
+   "descripcion": "canonada PVC. doble paret ø 400, rigidesa anular k=8kN/m², Sanecor o equivalent, corrugada, doble paret, subministrada i col·locada, fins i tot juntes i mitjans auxiliars."
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "04.04.04m",
+   "unidad": "ml.",
+   "resumen": "canonada PVC. doble paret ø 500, rigidesa anular k=8kN/m².",
+   "cantidad": 20.5,
+   "precio": 134.66,
+   "importe": 2760.53,
+   "descripcion": "canonada PVC. doble paret ø 500, rigidesa anular k=8kN/m², Sanecor o equivalent, corrugada, doble paret, subministrada i col·locada, fins i tot juntes i mitjans auxiliars."
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "04.92.01",
+   "unidad": "ml.",
+   "resumen": "banda senyalitzadora.",
+   "cantidad": 54.25,
+   "precio": 0.56,
+   "importe": 30.38,
+   "descripcion": "banda senyalitzadora de l'existència xarxes , de les característiques homologades per les diferents Companyies , fins i tot subministrament i col·locació."
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "05.01.01.1",
+   "unidad": "ut.",
+   "resumen": "pou reg. Ø tub <1.000., Tapa homologada prof <2'20 mts",
+   "cantidad": 4.0,
+   "precio": 919.67,
+   "importe": 3678.68,
+   "descripcion": "pou de registre en xarxa pluvials o residuals, canonades < Ø 1.000 mm, amb parets i fons de formigó de quinze (15) cm. tipus HM-30/B/25/XA2, de les dimensions grafiades en detall en plànol adjunt, tapa i marc fosa dúctil EN GJS 400-15 D-400, amb junta insonorització en polietilè, bloqueig automàtic mitjançant apèndix elàstic. bloqueig de seguretat a 90 °, obertura a 130 °. tipus Rexel de Pam o similar, llegenda sobre pou \"Drenatje\" o \"fecals\" segons xarxa, o l'assenyalada per la DF, amb anangrama assenyalat per Ajuntament"
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "05.05.03.1m",
+   "unidad": "ud.",
+   "resumen": "embornal constituït per reixa CA-754 Norinco Ibèrica o equivalent",
+   "cantidad": 10.0,
+   "precio": 462.76,
+   "importe": 4627.6,
+   "descripcion": "embornal constituït per reixa CA-754 Norinco Ibèrica o equivalent, homologada per Ajuntament, dimensionis reixeta 750x400 mm., + marco gamma C7, fins i tot arqueta formigó dimensionis les representades gràficament en plànol, constituïda per HM-20/B/25/I, gruixos >=15 cms., amb p.p. d'entroncament a pou de xarxa, o a xarxa amb clip, mitjançant canonada PVC ø 200 mm. damb entroncament a xarxa principal a través de canonada ø 200 mm., mateixa tipologia que canalització principal, amb clip de connexió, o a pou, inclòs excavació escomesa, protecció graveta, protecció superior capa e=20 cms. HM-15, si profunditat sobre generatriu superior <70 cms., col·locació i subministrament clip, col·locació canonada, i farcit de rasa, fins i tot establert connexió a embornal. Longitud mitja connexió 4 metres."
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "05.80.09m",
+   "unidad": "ud.",
+   "resumen": "escomesa aigües pluvial, a pou o clip, inclos tapa de reixeta C-250 40x40",
+   "cantidad": 10.0,
+   "precio": 683.9,
+   "importe": 6839.0,
+   "descripcion": "escomesa aigües pluvials incloent arqueta 30x30x50 (o profunditat precisa per a connectar sortida de la casa), amb tapa de reixeta on es connecten les sortides de pluvials de l'interior dels habitatges, de les característiques representades gràficament en els plans, peces de suplement en altura precises per a aconseguir la màxima profunditat amb un pendent de la connexió de l'1%, arrencant des del clip, o des de pou a cota superior tub general, amb entroncament a xarxa principal a través de canonada ø 200 mm., mateixa tipologia que canalització principal, amb clip de connexió, o a pou, excavació escomesa, protecció graveta, protecció superior capa e=20 cms. HM-15, si profunditat sobre generatriu superior <70 cms., col·locació i subministrament clip, col·locació canonada, i farcit de rasa, fins i tot establert connexió a tub que surt de casa, amb part proporcional de mitjans, reposició de vorera afectada per col·locació arqueta, materials i obres precises."
+  },
+  {
+   "capitulo": "Pluvials.",
+   "codigo": "04.30.02m",
+   "unidad": "ml.",
+   "resumen": "pas de càmera amb elaboració vídeo.",
+   "cantidad": 54.25,
+   "precio": 7.8,
+   "importe": 423.15,
+   "descripcion": "pas de càmera amb elaboració vídeo. fins i tot neteja prèvia de la canonada si cal."
+  },
+  {
+   "capitulo": "Ferms.",
+   "codigo": "07.04.01",
+   "unidad": "m³.",
+   "resumen": "base granular Z-1.",
+   "cantidad": 26.988,
+   "precio": 41.3,
+   "importe": 1114.6,
+   "descripcion": "base granular de zahorra cantera tipo Z-1 de granulometría, incluso suministro, extendido, nivelación y compactación al 100% del Ensayo Proctor Modificado."
+  },
+  {
+   "capitulo": "Ferms.",
+   "codigo": "07.06.01m",
+   "unidad": "tn.",
+   "resumen": "Reg d'imprimició EAL-1.",
+   "cantidad": 0.169,
+   "precio": 735.81,
+   "importe": 124.35,
+   "descripcion": "reg d'emprimació emulsió E.A.L.1., amb dotació l'assenyalada en el mesurament."
+  },
+  {
+   "capitulo": "Ferms.",
+   "codigo": "07.07.01m",
+   "unidad": "Tn",
+   "resumen": "Reg d'adherència EAR-1",
+   "cantidad": 0.08,
+   "precio": 735.81,
+   "importe": 58.86,
+   "descripcion": "Reg d'adherència EAR-1 de dotació 0,5 g/m²."
+  },
+  {
+   "capitulo": "Ferms.",
+   "codigo": "07.08.15",
+   "unidad": "m².",
+   "resumen": "M.B.en caliente AC16 surf B60/70 S árido cálcario (antiguo S-12) en capa rodadura, e:5 cm.",
+   "cantidad": 271.66,
+   "precio": 14.78,
+   "importe": 4015.13,
+   "descripcion": "mezcla bituminosa en caliente AC16 surf B60/70 S árido calcáreo (antiguo S-12) en capa rodadura, espesor 5 cm incluso ligante,fabricada, transportada, extendida y compactada,cumplimentando P.G.C.3.,incluso levantamiento de pozos, arquetas y registros a cota de nuevo pavimento."
+  },
+  {
+   "capitulo": "Ferms.",
+   "codigo": "08.01.53m",
+   "unidad": "m².",
+   "resumen": "Pintura acrílica especial ciutat, marques símbols.",
+   "cantidad": 10.0,
+   "precio": 12.64,
+   "importe": 126.4,
+   "descripcion": "Pintura acrílica especial ciutat, marques símbols, no reflexiva de color blanc (o un altre color). Realment pintat, inclòs abalisament i temps d'espera d'assecat."
+  },
+  {
+   "capitulo": "Gestió productes excedents.",
+   "codigo": "01.65m",
+   "unidad": "m³",
+   "resumen": "càrrega i transport del material seleccionat a gestor de residus autoritzat o a pedrera amb pla de restauració aprovat",
+   "cantidad": 191.34,
+   "precio": 23.53,
+   "importe": 4502.23,
+   "descripcion": "càrrega i transport del material seleccionat a gestor de residus autoritzat o a pedrera amb pla de restauració aprovat (segons sigui procedent). Inclòs la repercussió de l'esponjament."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "U51077",
+   "unidad": "ud",
+   "resumen": "Casco de seguridad con arnés de",
+   "cantidad": 7.0,
+   "precio": 2.92,
+   "importe": 20.44,
+   "descripcion": "Casco de seguridad con arnés de adaptación, homologado."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RA070",
+   "unidad": "ud",
+   "resumen": "GAFAS CONTRA IMPACTOS",
+   "cantidad": 6.0,
+   "precio": 3.16,
+   "importe": 18.96,
+   "descripcion": "Gafas protectoras contra impactos, incoloras, (amortizables en 3 usos). Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RA090",
+   "unidad": "ud",
+   "resumen": "GAFAS ANTIPOLVO",
+   "cantidad": 6.0,
+   "precio": 5.83,
+   "importe": 34.98,
+   "descripcion": "Gafas antipolvo antiempañables, panorámicas, (amortizables en 3 usos). Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RA100",
+   "unidad": "ud",
+   "resumen": "SEMI MÁSCARA ANTIPOLVO 1 FILTRO",
+   "cantidad": 6.0,
+   "precio": 24.61,
+   "importe": 147.66,
+   "descripcion": "Semi-mascarilla antipolvo un filtro, (amortizable en 3 usos). Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RA110",
+   "unidad": "ud",
+   "resumen": "FILTRO RECAMBIO MASCARILLA",
+   "cantidad": 6.0,
+   "precio": 5.83,
+   "importe": 34.98,
+   "descripcion": "Filtro recambio de mascarilla para polvo y humos. Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RA130",
+   "unidad": "ud",
+   "resumen": "JUEGO TAPONES ANTIRUIDO SILIC.",
+   "cantidad": 6.0,
+   "precio": 1.74,
+   "importe": 10.44,
+   "descripcion": "Juego de tapones antiruído de silicona ajustables. Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RC010",
+   "unidad": "ud",
+   "resumen": "FAJA DE PROTECCIÓN LUMBAR",
+   "cantidad": 6.0,
+   "precio": 11.86,
+   "importe": 71.16,
+   "descripcion": "Faja protección lumbar, (amortizable en 4 usos). Certificado CE EN385. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RC070",
+   "unidad": "ud",
+   "resumen": "MONO DE TRABAJO POLIESTER-ALGODÓN",
+   "cantidad": 6.0,
+   "precio": 23.32,
+   "importe": 139.92,
+   "descripcion": "Mono de trabajo de una pieza de poliéster-algodón (amortizable en un uso). Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RC090",
+   "unidad": "ud",
+   "resumen": "TRAJE IMPERMEABLE",
+   "cantidad": 6.0,
+   "precio": 11.66,
+   "importe": 69.96,
+   "descripcion": "Traje impermeable de trabajo, 2 piezas de PVC, (amortizable en un uso). Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RC150",
+   "unidad": "ud",
+   "resumen": "PETO REFLECTANTE DE SEGURIDAD",
+   "cantidad": 6.0,
+   "precio": 8.16,
+   "importe": 48.96,
+   "descripcion": "Peto reflectante de seguridad personal en colores amarillo y rojo. Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RM010",
+   "unidad": "ud",
+   "resumen": "PAR GUANTES DE LONA",
+   "cantidad": 6.0,
+   "precio": 2.92,
+   "importe": 17.52,
+   "descripcion": "Par guantes de lona protección estándar. Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RM050",
+   "unidad": "ud",
+   "resumen": "PAR GUANTES DE NEOPRENO",
+   "cantidad": 1.0,
+   "precio": 4.66,
+   "importe": 4.66,
+   "descripcion": "Par de guantes de neopreno. Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RM070",
+   "unidad": "ud",
+   "resumen": "PAR GUANTES USO GENERAL SERRAJE",
+   "cantidad": 1.0,
+   "precio": 4.66,
+   "importe": 4.66,
+   "descripcion": "Par de guantes de uso general de lona y serraje. Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "U51061",
+   "unidad": "ud",
+   "resumen": "Par de guantes dieléctricos para",
+   "cantidad": 1.0,
+   "precio": 75.79,
+   "importe": 75.79,
+   "descripcion": "Par de guantes dieléctricos para protección de contacto eléctrico en baja tensión, amortizable en 4 usos."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RP030",
+   "unidad": "ud",
+   "resumen": "PAR DE BOTAS BAJAS DE AGUA (NEGRAS)",
+   "cantidad": 6.0,
+   "precio": 10.49,
+   "importe": 62.94,
+   "descripcion": "Par de botas bajas de agua color negro, (amortizables en 1 uso). Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "E28RP070",
+   "unidad": "ud",
+   "resumen": "PAR DE BOTAS DE SEGURIDAD",
+   "cantidad": 6.0,
+   "precio": 34.98,
+   "importe": 209.88,
+   "descripcion": "Par de botas de seguridad con plantilla y puntera de acero. Certificado CE. s/ R.D. 773/97 y R.D. 1407/92."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "U51069",
+   "unidad": "ud",
+   "resumen": "Par de botas aislantes para elec",
+   "cantidad": 1.0,
+   "precio": 23.3,
+   "importe": 23.3,
+   "descripcion": "Par de botas aislantes para electricista, hasta 5000 V de tensión, amortizables en 3 usos."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "U51070",
+   "unidad": "ud",
+   "resumen": "Par de botas para soldadura.",
+   "cantidad": 1.0,
+   "precio": 17.47,
+   "importe": 17.47,
+   "descripcion": "Par de botas para soldadura, amortizable en 3 usos."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "U51079",
+   "unidad": "ud",
+   "resumen": "Pantalla de seguridad para soldador",
+   "cantidad": 1.0,
+   "precio": 3.5,
+   "importe": 3.5,
+   "descripcion": "Pantalla de seguridad para soldador, con fijación en cabeza, amortizable en 5 usos."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "U51084",
+   "unidad": "ud",
+   "resumen": "Mandil para soldador de cuero.",
+   "cantidad": 1.0,
+   "precio": 4.85,
+   "importe": 4.85,
+   "descripcion": "Mandil para soldador de cuero, amortizable en 3 usos."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "U51059",
+   "unidad": "ud",
+   "resumen": "Cinturón de seguridad para caída",
+   "cantidad": 1.0,
+   "precio": 19.94,
+   "importe": 19.94,
+   "descripcion": "Cinturón de seguridad para caídas, amortizable en 5 usos."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones individuales.",
+   "codigo": "U51060",
+   "unidad": "Ud",
+   "resumen": "Cinturón portaherramientas.",
+   "cantidad": 6.0,
+   "precio": 37.31,
+   "importe": 223.86,
+   "descripcion": "Cinturón portaherramientas."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones colectivas.",
+   "codigo": "U51045",
+   "unidad": "ud",
+   "resumen": "Valla metálica de contención de peatones",
+   "cantidad": 50.0,
+   "precio": 21.49,
+   "importe": 1074.5,
+   "descripcion": "Valla metálica de contención de peatones, prolongable hasta 250 cm de longitud y de 100 cm de altura, color amarillo, amortizable en 5 usos, incluso colocación y desmontaje."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones colectivas.",
+   "codigo": "E28PR050",
+   "unidad": "ml",
+   "resumen": "Malla polietileno de seguridad",
+   "cantidad": 50.0,
+   "precio": 2.63,
+   "importe": 131.5,
+   "descripcion": "Malla de polietileno alta densidad con tratamiento antiultravioleta, color naranja de 1 m. de altura, tipo stopper, i/colocación y desmontaje, amortizable en dos usos. s/ R.D. 486/97."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones colectivas.",
+   "codigo": "U51012",
+   "unidad": "ud",
+   "resumen": "Transformador de seguridad de 24 V.",
+   "cantidad": 2.0,
+   "precio": 194.62,
+   "importe": 389.24,
+   "descripcion": "Transformador de seguridad de 24 V, colocado y posterior desmontaje."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones colectivas.",
+   "codigo": "U60010",
+   "unidad": "ud",
+   "resumen": "ud. paso provisional para peatones.",
+   "cantidad": 2.0,
+   "precio": 296.4,
+   "importe": 592.8,
+   "descripcion": "Ud de mantenimiento de paso provisional para peatones sobre zanjas de 1,5 m de ancho y 3 m., de longitud, realizado con plataforma, rodapié, barandilla y pasamanos normalizados, a instalar en los lugares que determine el Plan Seguridad e Higiene o D.F."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones colectivas.",
+   "codigo": "U60020",
+   "unidad": "ud",
+   "resumen": "calzos para tubos, entubaciones.",
+   "cantidad": 20.0,
+   "precio": 0.3,
+   "importe": 6.0,
+   "descripcion": "calzos para tubos, entubaciones."
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones colectivas.",
+   "codigo": "U60021",
+   "unidad": "ud",
+   "resumen": "de topes arriostrados para lim.maniobra de vehículos en excav.",
+   "cantidad": 10.0,
+   "precio": 1.23,
+   "importe": 12.3,
+   "descripcion": "de topes arriostrados para limitación de maniobra de vehículos en excavaciones,colocación y traslados"
+  },
+  {
+   "capitulo": "Seguretat i salut > Protecciones colectivas.",
+   "codigo": "U51048",
+   "unidad": "ml",
+   "resumen": "Alquiler de valla metálica prefa",
+   "cantidad": 40.0,
+   "precio": 10.32,
+   "importe": 412.8,
+   "descripcion": "Alquiler de valla metálica prefabricada, durante 12 meses, de 190cm de altura y de 1mm de espesor, con protección de intempérie, chapa ciega y soporte del mismo material, separados cada 2m, con parte propocional de medios auxiliares y obra civil para su colocación."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51004",
+   "unidad": "ud",
+   "resumen": "mes alquiler de caseta prefabricada vestuarios",
+   "cantidad": 0.0,
+   "precio": 107.27,
+   "importe": 0.0,
+   "descripcion": "Alquiler de caseta prefabricada para vestuarios de obra, durante un mes, de 6x2,35m, con estructura metálica mediante perfiles conformados en frío, cerramiento de chapa nervada y galvanizada, acabado con pintura prelacada, aislamiento interior con lana de vidrio combinada con poliestireno expandido, revestimiento de PVC en suelos, tablero melaminado en paredes, ventanas de aluminio anodizado, persianas correderas de protección, incluso instalación eléctrica con distribución interior de alumbrado y fuerza con toma exterior a 220 V."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51019",
+   "unidad": "ud",
+   "resumen": "Taquilla metálica individual, pa",
+   "cantidad": 0.0,
+   "precio": 92.71,
+   "importe": 0.0,
+   "descripcion": "Taquilla metálica individual, para ropa y calzado, instalado en vestuarios de obra, amortizable en 3 usos, colocada."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51017",
+   "unidad": "ud",
+   "resumen": "Radiador eléctrico de 1000 W,",
+   "cantidad": 0.0,
+   "precio": 66.81,
+   "importe": 0.0,
+   "descripcion": "Radiador eléctrico de 1000 W, instalado en caseta, instalado."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51002",
+   "unidad": "Ud",
+   "resumen": "mes alquiler de caseta prefabricada comedor",
+   "cantidad": 0.0,
+   "precio": 107.27,
+   "importe": 0.0,
+   "descripcion": "Alquiler de caseta prefabricada para comedor de obra, durante un mes, de 6x2,35m, con estructura metálica mediante perfiles conformados en frío, cerramiento de chapa nervada y galvanizada, acabado con pintura prelacada, aislamiento interior con lana de vidrio combinada con poliestireno expandido, revestimiento de PVC en suelos, tablero melaminado en paredes, ventanas de aluminio anodizado, persianas correderas de protección, incluso instalación eléctrica con distribución interior de alumbrado y fuerza con toma exterior a 220 V."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51014",
+   "unidad": "ud",
+   "resumen": "Mesa de madera para seis personas",
+   "cantidad": 0.0,
+   "precio": 106.92,
+   "importe": 0.0,
+   "descripcion": "Mesa de madera para seis personas, colocada en comedor de obra, amortizable en 4 usos, colocada."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51017",
+   "unidad": "ud",
+   "resumen": "Radiador eléctrico de 1000 W,",
+   "cantidad": 0.0,
+   "precio": 66.81,
+   "importe": 0.0,
+   "descripcion": "Radiador eléctrico de 1000 W, instalado en caseta, instalado."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51016",
+   "unidad": "ud",
+   "resumen": "Horno microondas para calentar c",
+   "cantidad": 0.0,
+   "precio": 89.61,
+   "importe": 0.0,
+   "descripcion": "Horno microondas para calentar comidas, de 18 L de capacidad, plato giratorio y reloj programador, colocado en comedor de obra, amortizable en 5 usos, instalado."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51006",
+   "unidad": "ud",
+   "resumen": "mes alquiler de caseta prefabricada aseos",
+   "cantidad": 0.0,
+   "precio": 78.12,
+   "importe": 0.0,
+   "descripcion": "Alquiler de caseta prefabricada para aseos de obra, durante un mes, de 4,1x1,9m, con dos inodoros, dos duchas, lavabo con tres grifos y termo eléctrico de 50 l de capacidad, suelo de contrachapado hidrófugo con capa fenólica antideslizante y resistente al desgaste, piezas sanitarias de fibra de vidrio acabadas en blanco y pintura antideslizante, puertas interiores de madera en los compartimentos, instalación de fontanería con tuberías de polibutileno, incluso instalación eléctrica para corriente monofásica de 220 V. protegida con interruptor automático."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51017",
+   "unidad": "ud",
+   "resumen": "Radiador eléctrico de 1000 W,",
+   "cantidad": 0.0,
+   "precio": 66.81,
+   "importe": 0.0,
+   "descripcion": "Radiador eléctrico de 1000 W, instalado en caseta, instalado."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51020",
+   "unidad": "ud",
+   "resumen": "Espejo plateado para vestuarios",
+   "cantidad": 0.0,
+   "precio": 16.22,
+   "importe": 0.0,
+   "descripcion": "Espejo plateado para vestuarios y aseos de obra, colocado."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51007",
+   "unidad": "ud",
+   "resumen": "Transporte de caseta prefabricad",
+   "cantidad": 0.0,
+   "precio": 272.84,
+   "importe": 0.0,
+   "descripcion": "Transporte de caseta prefabricada a obra, incluso descarga y posterior recogida."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51009",
+   "unidad": "ml",
+   "resumen": "Acometida provisional de instalación eléctrica",
+   "cantidad": 0.0,
+   "precio": 16.94,
+   "importe": 0.0,
+   "descripcion": "Acometida provisional de instalación eléctrica a caseta de obra."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51010",
+   "unidad": "ml.",
+   "resumen": "Acometida provisional de instalación de fontanería",
+   "cantidad": 0.0,
+   "precio": 33.7,
+   "importe": 0.0,
+   "descripcion": "Acometida provisional de instalación de fontanería a caseta de obra."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51011",
+   "unidad": "ml.",
+   "resumen": "Acometida provisional de instalación de saneamiento",
+   "cantidad": 0.0,
+   "precio": 24.37,
+   "importe": 0.0,
+   "descripcion": "Acometida provisional de instalación de saneamiento a caseta de obra."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51008",
+   "unidad": "ud",
+   "resumen": "Limpieza y desinfección de caset, 2 semanales durante obra",
+   "cantidad": 0.0,
+   "precio": 5.48,
+   "importe": 0.0,
+   "descripcion": "Limpieza y desinfección de caseta de obra."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "E28PE050",
+   "unidad": "ud",
+   "resumen": "CUADRO GENERAL OBRA Pmáx= 15 kW.",
+   "cantidad": 0.0,
+   "precio": 599.51,
+   "importe": 0.0,
+   "descripcion": "Cuadro general de mandos y protección de obra para una potencia máxima de 15 kW. compuesto por armario metálico con revestimiento de poliéster, de 80x60 cm., índice de protección IP 559, con cerradura, interruptor automático magnetotérmico de 4x40 A., interruptor automático diferencial de 4x40 A. 300 mA., un interruptor automático magnetotérmico de 4x30 A., y 5 interruptores automáticos magnetotérmicos de 2x25 A., incluyendo cableado, rótulos de identificación de circuitos, bornes de salida y p.p. de conexión a tierra, para una resistencia no superior de 80 Ohmios, instalado, (amortizable en 4 obras). s/ R.D. 486/97."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "12.90.39",
+   "unidad": "ud.",
+   "resumen": "toma de tierra (pica)",
+   "cantidad": 0.0,
+   "precio": 119.38,
+   "importe": 0.0,
+   "descripcion": "Toma tierra con pica cobrizada de D=14,3 mm. y 2 m. de longitud, conexionado mediante soldadura aluminotérmica. ITC-BT 18."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "E28PF005",
+   "unidad": "ud",
+   "resumen": "EXTINTOR POLVO ABC 3 kg. PR.INC.",
+   "cantidad": 0.0,
+   "precio": 36.27,
+   "importe": 0.0,
+   "descripcion": "Extintor de polvo químico ABC polivalente antibrasa de eficacia 13A/55B, de 3 kg. de agente extintor, con soporte, manómetro comprobable y boquilla con difusor, según norma EN-3:1996. Medida la unidad instalada. s/ R.D. 486/97."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "E28PF030",
+   "unidad": "ud",
+   "resumen": "EXTINTOR CO2 5 kg.",
+   "cantidad": 0.0,
+   "precio": 56.38,
+   "importe": 0.0,
+   "descripcion": "Extintor de nieve carbónica CO2, de eficacia 70B, con 5 kg. de agente extintor, con soporte y boquilla con difusor, según norma EN-3:1996. Medida la unidad instalada. s/ R.D. 486/97."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "E28W031",
+   "unidad": "h.",
+   "resumen": "de peon ordinario en mantenimiento, conservación o como señalista de tráfico durante el período de la obra.",
+   "cantidad": 20.0,
+   "precio": 19.82,
+   "importe": 396.4,
+   "descripcion": "de peon ordinario en mantenimiento, conservación o como señalista de tráfico durante el período de la obra. de tráfico durante el período de la obra."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones provisionales de obra",
+   "codigo": "U51098",
+   "unidad": "h.",
+   "resumen": "Vigilante de seguridad con categ",
+   "cantidad": 20.0,
+   "precio": 32.65,
+   "importe": 653.0,
+   "descripcion": "Vigilante de seguridad con categoría de oficial de 1ª, considerando una hora diaria."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones para primeros auxilios.",
+   "codigo": "U51025",
+   "unidad": "Ud",
+   "resumen": "Botiquín de urgencia para obra,",
+   "cantidad": 1.0,
+   "precio": 134.05,
+   "importe": 134.05,
+   "descripcion": "Botiquín de urgencia para obra, con contenidos mínimos obligatorios, colocada en oficina de obra, colocado."
+  },
+  {
+   "capitulo": "Seguretat i salut > Instalaciones para primeros auxilios.",
+   "codigo": "U51026",
+   "unidad": "Ud",
+   "resumen": "Reposición de material de botiqu",
+   "cantidad": 2.0,
+   "precio": 65.41,
+   "importe": 130.82,
+   "descripcion": "Reposición de material de botiquín de urgencia."
+  },
+  {
+   "capitulo": "Seguretat i salut > Señalización.",
+   "codigo": "U51089",
+   "unidad": "ud",
+   "resumen": "Baliza intermitente impulso, amortizable en 10 usos.",
+   "cantidad": 2.0,
+   "precio": 39.29,
+   "importe": 78.58,
+   "descripcion": "Baliza intermitente impulso, amortizable en 10 usos, totalmente colocada."
+  },
+  {
+   "capitulo": "Seguretat i salut > Señalización.",
+   "codigo": "U51090",
+   "unidad": "ud",
+   "resumen": "Baliza fluorescente troncocónica",
+   "cantidad": 5.0,
+   "precio": 16.0,
+   "importe": 80.0,
+   "descripcion": "Baliza fluorescente troncocónica de 50cm de altura, amortizable en 5 usos, totalmente colocada."
+  },
+  {
+   "capitulo": "Seguretat i salut > Señalización.",
+   "codigo": "U51091",
+   "unidad": "ud",
+   "resumen": "Señal de seguridad triangular, de 70cm de lado",
+   "cantidad": 4.0,
+   "precio": 14.88,
+   "importe": 59.52,
+   "descripcion": "Señal de seguridad triangular, de 70cm de lado, normalizada, con trípode tubular, amortizable en 5 años, incluso colocación y desmontaje."
+  },
+  {
+   "capitulo": "Seguretat i salut > Señalización.",
+   "codigo": "U51093",
+   "unidad": "ud",
+   "resumen": "Señal de seguridad circular, de 60cm de diámetro",
+   "cantidad": 4.0,
+   "precio": 22.42,
+   "importe": 89.68,
+   "descripcion": "Señal de seguridad circular, de 60cm de diámetro, normalizada, con soporte metálico de acero galvanizado de 80x40x2mm y 1,2m de altura, amortizable en 5 años, incluso p.p. de apertura de pozo, hormigonado, colocación y desmontaje."
+  },
+  {
+   "capitulo": "Seguretat i salut > Señalización.",
+   "codigo": "U51092",
+   "unidad": "ud",
+   "resumen": "Señal de seguridad cuadrada, de 60x60cm",
+   "cantidad": 4.0,
+   "precio": 24.03,
+   "importe": 96.12,
+   "descripcion": "Señal de seguridad cuadrada, de 60x60cm, normalizada, con soporte de acero galvanizado de 80x40x2mm y 1,2m de altura, amortizable en 5 años, incluso p.p. de apertura de pozo, hormigonado, colocación y desmontaje."
+  },
+  {
+   "capitulo": "Seguretat i salut > Señalización.",
+   "codigo": "U51086",
+   "unidad": "ml",
+   "resumen": "Banderola de señalización reflec",
+   "cantidad": 4.0,
+   "precio": 1.42,
+   "importe": 5.68,
+   "descripcion": "Banderola de señalización reflectante, totalmente colocada."
+  },
+  {
+   "capitulo": "Seguretat i salut > Señalización.",
+   "codigo": "U51087",
+   "unidad": "ml",
+   "resumen": "Banderola de señalización quitam",
+   "cantidad": 4.0,
+   "precio": 1.23,
+   "importe": 4.92,
+   "descripcion": "Banderola de señalización quitamiedos, totalmente colocada."
+  },
+  {
+   "capitulo": "Seguretat i salut > Señalización.",
+   "codigo": "U51094",
+   "unidad": "ud",
+   "resumen": "Señal de STOP, tipo octogonal de 60cm de lado",
+   "cantidad": 4.0,
+   "precio": 22.92,
+   "importe": 91.68,
+   "descripcion": "Señal de STOP, tipo octogonal de 60cm de lado, normalizada, con soporte de acero galvanizado de 80x40x2mm y 1,2m de altura, amortizable en 5 años, incluso p.p. de apertura de pozo, hormigonado, colocación y desmontaje."
+  },
+  {
+   "capitulo": "Seguretat i salut > Salud y formación.",
+   "codigo": "U51097",
+   "unidad": "h",
+   "resumen": "Comité de seguridad e higiene co",
+   "cantidad": 3.0,
+   "precio": 145.75,
+   "importe": 437.25,
+   "descripcion": "Comité de seguridad e higiene compuesto por un técnico en la materia de seguridad, con categoría de encargado, dos trabajadores con categoría de oficial de 2ª, un ayudante y un vigilante de seguridad con categoría de oficial de 1ª, considerando como mínimo una reunión al mes."
+  },
+  {
+   "capitulo": "Seguretat i salut > Salud y formación.",
+   "codigo": "U51099",
+   "unidad": "ud",
+   "resumen": "Reconocimiento médico obligatori",
+   "cantidad": 6.0,
+   "precio": 99.11,
+   "importe": 594.66,
+   "descripcion": "Reconocimiento médico obligatorio."
+  }
+ ]
+}

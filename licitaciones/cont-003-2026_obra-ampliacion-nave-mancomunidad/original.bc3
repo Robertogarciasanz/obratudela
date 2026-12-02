@@ -1,0 +1,1699 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|2\13\6\\21|3\2\\3\3\\2\2\2\-9\3\3\3\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|PBYE_AMPLIACION_NAVE_MANCOMUNIDAD_AJUST##||Proyecto básico y de ejecución ampliacion nave|55559.41|260226|0|
+~D|PBYE_AMPLIACION_NAVE_MANCOMUNIDAD_AJUST##
+|0#\\1
+\D#\\1
+\A#\\1
+\C#\\1
+\E#\\1
+\Q#\\1
+\L#\\1
+\F#\\1
+\H#\\1
+\I#\\1
+\N#\\1
+\R#\\1
+\X#\\1
+\G#\\1
+\Y#\\1
+\|
+~C|0#||ACTUACIONES PREVIAS.|1463.41||0|
+~D|0#
+|0XP010\\12
+\0XP020\\3
+\ASB030\\1
+\|
+~C|0XP010|Ud|ALQUILER PLATAFORMA ELEVADORA|83.89|260226|0|
+~T|0XP010|Alquiler diario de plataforma elevadora de tijera, motor eléctrico, de 10 m de altura máxima de trabajo.
+Criterio de valoración económica: El precio incluye el mantenimiento y el seguro de responsabilidad civil.
+Incluye: Revisión periódica para garantizar su estabilidad y condiciones de seguridad.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Amortización en forma de alquiler diario, según condiciones definidas en el contrato suscrito con la empresa suministradora.|
+~D|0XP010
+|mq07ple010eb\\1
+\|
+~C|mq07ple010eb|Ud|Alquiler diario de plataforma elevadora de tijera, motor eléctrico, de 10 m de altura máxima de trabajo, incluso mantenimiento y seguro de responsabilidad civil.|83.889|290926|2|
+~C|0XP020|Ud|TRANSPORTE PLATAFORMA ELEVADORA|104.88|260226|0|
+~T|0XP020|Transporte a obra y retirada de plataforma elevadora de tijera, motor eléctrico, de 10 m de altura máxima de trabajo.
+Incluye: Nada.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|0XP020
+|mq07ple020eb\\1
+\|
+~C|mq07ple020eb|Ud|Transporte a obra y retirada de plataforma elevadora de tijera, motor eléctrico, de 10 m de altura máxima de trabajo.|104.881|290926|2|
+~C|ASB030|Ud|CONEXION ACOM. GENERAL SANEAMIENTO RED GENERAL|113.36|290926|0|
+~T|ASB030|Conexión de la acometida del edificio a la red general de saneamiento del municipio, de tubería de pared lisa, de PVC, de 200 mm de diámetro nominal, con injerto mecánico, de 160 mm de diámetro. Incluso llave de apriete.
+Criterio de valoración económica: El precio no incluye la excavación.
+Incluye: Replanteo. Perforación con corona diamantada. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor. Conexionado. Comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|ASB030
+|mt11inj010a\\1
+\mq05per020\\0.099
+\mo020\\0.091
+\mo008\\0.136
+\mo107\\0.136
+\|
+~C|mt11inj010a|Ud|Injerto mecánico, de 160 mm de diámetro, equipado con junta de estanqueidad móvil y tuerca de sujeción de color naranja, para tubería de pared lisa, de PVC, de 200 mm de diámetro nominal y espesor entre 3 y 9 mm, incluso llave de apriete.|103.254|290926|3|
+~C|mq05per020|h|Perforadora con corona diamantada y soporte, por vía seca.|27.532|290926|2|
+~C|mo020|h|Oficial 1ª construcción.|20.32|260226|1|
+~C|mo008|h|Oficial 1ª fontanero.|20.88|260226|1|
+~C|mo107|h|Ayudante fontanero.|19.8|260226|1|
+~C|D#||DEMOLICIONES.|2733.83||0|
+~D|D#
+|DMX021b\\232
+\DMC010\\49.1
+\DDS030\\2.47
+\DFP010\\34.8
+\DFL010\\23.44
+\DQC010\\20.4
+\DQR060\\20.4
+\DIS040\\2
+\|
+~C|DMX021b|m²|DEMOLICIÓN SOLERA E 20 CM MED. MECÁNICOS|5.66|290926|0|
+~T|DMX021b|Demolición de solera o pavimento de hormigón en masa de 15 a 25 cm de espesor, mediante retroexcavadora con martillo rompedor, y carga mecánica sobre camión o contenedor.
+Criterio de valoración económica: El precio no incluye la demolición de la base soporte.
+Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga mecánica de escombros sobre camión o contenedor.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto.|
+~D|DMX021b
+|mq01exn050c\\0.07
+\mq01ret010\\0.012
+\mo113\\0.007
+\|
+~C|mq01exn050c|h|Retroexcavadora sobre neumáticos, de 85 kW, con martillo rompedor.|71.354|290926|2|
+~C|mq01ret010|h|Miniretrocargadora sobre neumáticos de 15 kW.|44.946|290926|2|
+~C|mo113|h|Peón ordinario construcción.|19.25|260226|1|
+~C|DMC010|m|CORTE PAVIMENTO HORMIGON ARMADO MED. MECÁNICOS|4.4|290926|0|
+~T|DMC010|Corte de pavimento de hormigón, mediante máquina cortadora de pavimento, y carga manual sobre camión o contenedor.
+Incluye: Replanteo de las zonas a cortar. Corte del pavimento. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|DMC010
+|mq11eqc010\\0.072
+\mo087\\0.071
+\|
+~C|mq11eqc010|h|Cortadora de pavimento con arranque, desplazamiento y regulación del disco de corte manuales.|41.564|290926|2|
+~T|mq11eqc010|Cortadora de pavimento con arranque, desplazamiento y regulación del disco de corte manuales.|
+~C|mo087|h|Ayudante construcción de obra civil.|19.83||1|
+~T|mo087|Ayudante construcción de obra civil.|
+~C|DDS030|m³|DEMOLICIÓN CIMENTACIÓN HORMIGÓN ARMADO MED. MECANICOS|41.62|290926|0|
+~T|DDS030|Demolición de zapata corrida de hormigón en masa, de hasta 1,5 m de profundidad máxima, con retroexcavadora con martillo rompedor, y carga mecánica sobre camión o contenedor.
+Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga mecánica de escombros sobre camión o contenedor.
+Criterio de medición de proyecto: Volumen medido según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen realmente demolido, medido como diferencia entre los perfiles levantados antes de empezar la demolición y los levantados al finalizarla, aprobados por el director de la ejecución de la obra, según especificaciones de Proyecto.|
+~D|DDS030
+|mq01exn050c\\0.401
+\mq01ret010\\0.251
+\mo113\\0.09
+\|
+~C|DFP010|m²|DEMOLICIÓN CERRAMIENTO PREFABRICADO HORMIGÓN MED. MECÁNICOS|13.63|290926|0|
+~T|DFP010|Demolición de cerramiento de fachada formado por paneles prefabricados de hormigón de hasta 20 cm de espesor, dispuestos en posición horizontal, con medios mecánicos, sin deteriorar los elementos constructivos a los que están sujetos, y carga mecánica sobre camión o contenedor.
+Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga mecánica de escombros sobre camión o contenedor.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto.|
+~D|DFP010
+|mq05mai030\\0.248
+\mq05pdm110\\0.124
+\mq01pan010a\\0.002
+\mq07gte010f\\0.049
+\mq08sol010\\0.05
+\mo019\\0.038
+\mo112\\0.079
+\mo113\\0.195
+\|
+~C|mq05mai030|h|Martillo neumático.|3.922|290926|2|
+~C|mq05pdm110|h|Compresor portátil diesel media presión 10 m³/min.|6.651|290926|2|
+~C|mq01pan010a|h|Pala cargadora sobre neumáticos de 120 kW/1,9 m³.|38.69|290926|2|
+~C|mq07gte010f|h|Grúa autopropulsada de brazo telescópico con una capacidad de elevación de 60 t y 58 m de altura máxima de trabajo.|108.67|290926|2|
+~C|mq08sol010|h|Equipo de oxicorte, con acetileno como combustible y oxígeno como comburente.|7.092|290926|2|
+~C|mo019|h|Oficial 1ª soldador.|20.59|240826|1|
+~C|mo112|h|Peón especializado construcción.|19.69|260226|1|
+~C|DFL010|m²|DESMONTAJE FACHADA CHAPA METÁLICA MED. MECÁNICOS|16.69|290926|0|
+~T|DFL010|Desmontaje de fachada de doble hoja, de chapa perfilada de acero con aislamiento intermedio, manteniendo las estructuras auxiliares, con medios manuales, sin deteriorar los elementos a los que está sujeto, y carga manual sobre camión o contenedor.
+Incluye: Desmontaje del elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente desmontada según especificaciones de Proyecto.|
+~D|DFL010
+|mo011\\0.41
+\mo080\\0.41
+\|
+~C|mo011|h|Oficial 1ª montador.|20.88|020326|1|
+~C|mo080|h|Ayudante montador.|19.83|020326|1|
+~C|DQC010|m²|DESMONTAJE COBERTURA CHAPAS ACERO CUBIERTA INCLINADA MED. MANUALES|5.74|290926|0|
+~T|DQC010|Desmontaje de cobertura de chapa de acero, sujeta mecánicamente sobre correa estructural a menos de 20 m de altura, en cubierta inclinada a dos aguas con una pendiente media del 21%; con medios manuales, y carga manual sobre camión o contenedor.
+Criterio de valoración económica: El precio incluye el desmontaje de los elementos de fijación, de los remates, de los canalones y de las bajantes.
+Incluye: Desmontaje del elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente desmontada según especificaciones de Proyecto.|
+~D|DQC010
+|mo113\\0.298
+\|
+~C|DQR060|m|DEMOLICIÓN BORDE LIBRE CUBIERTA INCLINADA MED. MANUALES|2.92|290926|0|
+~T|DQR060|Demolición de borde libre de cubierta inclinada, ubicado a una altura de hasta 20 m, con medios manuales, sin afectar a la estabilidad de los elementos constructivos contiguos, y carga manual sobre camión o contenedor.
+Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente demolida según especificaciones de Proyecto.|
+~D|DQR060
+|mo020\\0.074
+\mo113\\0.074
+\|
+~C|DIS040|m|DESMONTAJE CANALÓN OCULTO MED. MANUALES|3.47|290926|0|
+~T|DIS040|Desmontaje de canalón oculto de acero, de 450 mm de desarrollo máximo, con medios manuales, y carga manual sobre camión o contenedor.
+Criterio de valoración económica: El precio incluye el desmontaje del material de sujeción, de los accesorios y de las piezas especiales y la obturación de las conducciones conectadas al elemento.
+Incluye: Desmontaje del elemento. Obturación de las conducciones conectadas al elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor.
+Criterio de medición de proyecto: Longitud medida en proyección horizontal, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en proyección horizontal, la longitud realmente desmontada según especificaciones de Proyecto.|
+~D|DIS040
+|mo113\\0.18
+\|
+~C|A#||ACONDICIONAMIENTO DEL TERRENO.|1800.41||0|
+~D|A#
+|ADE002\\21.566
+\ADE010\\6.468
+\ADE010b\\13.68
+\ADE010c\\1.5
+\ADR100\\215.66
+\ADR030\\22.836
+\ADR010\\0.3
+\ADR010b\\0.6
+\ADR010c\\0.6
+\ADR010d\\0.3
+\|
+~C|ADE002|m³|EXCAVACIÓN CIELO ABIERTO MED. MECANICOS|5.66|290926|0|
+~T|ADE002|Excavación a cielo abierto, en suelo de arcilla semidura, con medios mecánicos, y carga a camión.
+Criterio de valoración económica: El precio no incluye el transporte de los materiales excavados.
+Incluye: Replanteo general y fijación de los puntos y niveles de referencia. Colocación de las camillas en las esquinas y extremos de las alineaciones. Excavación en sucesivas franjas horizontales y extracción de tierras. Refinado de fondos y laterales a mano, con extracción de las tierras. Carga a camión de los materiales excavados.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra.|
+~D|ADE002
+|mq01ret020b\\0.12
+\mo113\\0.044
+\|
+~C|mq01ret020b|h|Retrocargadora sobre neumáticos, de 70 kW.|40.085|290926|2|
+~C|ADE010|m³|EXCAVACIÓN ZANJAS CIMENTACIONES MED. MECANICOS|24.54|290926|0|
+~T|ADE010|Excavación de zanjas para cimentaciones hasta una profundidad de 2 m, en suelo de arcilla semidura, con medios mecánicos, y carga a camión.
+Criterio de valoración económica: El precio no incluye el transporte de los materiales excavados.
+Incluye: Replanteo general y fijación de los puntos y niveles de referencia. Colocación de las camillas en las esquinas y extremos de las alineaciones. Excavación en sucesivas franjas horizontales y extracción de tierras. Refinado de fondos y laterales a mano, con extracción de las tierras. Carga a camión de los materiales excavados.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin duplicar esquinas ni encuentros y sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra.|
+~D|ADE010
+|mq01exn020b\\0.381
+\mo113\\0.221
+\|
+~C|mq01exn020b|h|Retroexcavadora hidráulica sobre neumáticos, de 115 kW.|53.247|290926|2|
+~C|ADE010b|m³|EXCAVACIÓN POZOS CIMENTACIONES MED. MECANICOS|22.59|290926|0|
+~T|ADE010b|Excavación de pozos para cimentaciones hasta una profundidad de 2 m, en suelo de arcilla semidura, con medios mecánicos, y carga a camión.
+Criterio de valoración económica: El precio no incluye el transporte de los materiales excavados.
+Incluye: Replanteo general y fijación de los puntos y niveles de referencia. Colocación de las camillas en las esquinas y extremos de las alineaciones. Excavación en sucesivas franjas horizontales y extracción de tierras. Refinado de fondos y laterales a mano, con extracción de las tierras. Carga a camión de los materiales excavados.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin duplicar esquinas ni encuentros y sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra.|
+~D|ADE010b
+|mq01exn020b\\0.341
+\mo113\\0.23
+\|
+~C|ADE010c|m³|EXCAVACIÓN ZANJAS INSTALACIONES MED. MECANICOS|21.51|290926|0|
+~T|ADE010c|Excavación de zanjas para instalaciones hasta una profundidad de 2 m, en suelo de arcilla semidura, con medios mecánicos, y carga a camión.
+Criterio de valoración económica: El precio no incluye el transporte de los materiales excavados.
+Incluye: Replanteo general y fijación de los puntos y niveles de referencia. Colocación de las camillas en las esquinas y extremos de las alineaciones. Excavación en sucesivas franjas horizontales y extracción de tierras. Refinado de fondos con extracción de las tierras. Carga a camión de los materiales excavados.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin duplicar esquinas ni encuentros y sin incluir los incrementos por excesos de excavación no autorizados, ni el relleno necesario para reconstruir la sección teórica por defectos imputables al Contratista. Se medirá la excavación una vez realizada y antes de que sobre ella se efectúe ningún tipo de relleno. Si el Contratista cerrase la excavación antes de conformada la medición, se entenderá que se aviene a lo que unilateralmente determine el director de la ejecución de la obra.|
+~D|ADE010c
+|mq01exn020b\\0.331
+\mo113\\0.202
+\|
+~C|ADR100|m²|COMPACTACION MECANICA RODILLO CILINDRICO|1.74|260226|0|
+~T|ADR100|Compactación mecánica de fondo de excavación, con compactador monocilíndrico vibrante autopropulsado, hasta alcanzar una densidad seca no inferior al 90% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501.
+Criterio de valoración económica: El precio no incluye la realización del ensayo Proctor Modificado.
+Incluye: Situación de los puntos topográficos. Bajada de la maquinaria al fondo de la excavación. Humectación de las tierras. Compactación. Retirada de la maquinaria del fondo de la excavación.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en perfil compactado, la superficie realmente ejecutada según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR100
+|mq02rov010c\\0.021
+\mq02cia020j\\0.005
+\|
+~C|mq02rov010c|h|Compactador monocilíndrico vibrante autopropulsado, de 74 kW, de 7,42 t, anchura de trabajo 167,6 cm.|55.438|290926|2|
+~C|mq02cia020j|h|Camión cisterna, de 8 m³ de capacidad.|116.774|290926|2|
+~C|ADR030|m³|RELLENO BASE PAVIMENTO ZAHORRA GRANITICA COMPACTADA|31.34|290926|0|
+~T|ADR030|Base de pavimento realizada mediante relleno a cielo abierto, con zahorra artificial granítica, y compactación en tongadas sucesivas de 30 cm de espesor máximo con compactador monocilíndrico vibrante autopropulsado, hasta alcanzar una densidad seca no inferior al 95% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501.
+Criterio de valoración económica: El precio no incluye la realización del ensayo Proctor Modificado.
+Incluye: Transporte y descarga del material de relleno a pie de tajo. Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Compactación.
+Criterio de medición de proyecto: Volumen medido sobre los planos de perfiles transversales del Proyecto, que definen el movimiento de tierras a realizar en obra.
+Criterio de medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR030
+|mt01zah010d\\2.2
+\mq04dua020b\\0.102
+\mq02rov010c\\0.101
+\mq02cia020j\\0.01
+\mo113\\0.026
+\|
+~C|mt01zah010d|t|Zahorra artificial granítica.|10.468|290926|3|
+~C|mq04dua020b|h|Dumper de descarga frontal de 2 t de carga útil.|10.186|290926|2|
+~C|ADR010|m³|RELLENO ZANJAS INST. MED MECANICOS ARENA 0/5MM|22.69|290926|0|
+~T|ADR010|Relleno envolvente y principal de zanjas para instalaciones, con arena de 0 a 5 mm de diámetro y compactación en tongadas sucesivas de 20 cm de espesor máximo con bandeja vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 95% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501. Incluso cinta o distintivo indicador de la instalación.
+Criterio de valoración económica: El precio no incluye la realización del ensayo Proctor Modificado.
+Incluye: Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Colocación de cinta o distintivo indicador de la instalación. Compactación.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR010
+|mt01var010\\1.1
+\mt01ara030\\1.8
+\mq04dua020b\\0.102
+\mq02rod010d\\0.151
+\mq02cia020j\\0.01
+\mo113\\0.172
+\|
+~C|mt01var010|m|Cinta plastificada.|0.296|290926|3|
+~C|mt01ara030|t|Arena de 0 a 5 mm de diámetro, limpia.|8.766|290926|3|
+~C|mq02rod010d|h|Bandeja vibrante de guiado manual, de 300 kg, anchura de trabajo 70 cm, reversible.|7.031|290926|2|
+~C|ADR010b|m³|RELLENO ZANJAS INST. MED MECANICOS ZAHORRA ARTIFICIAL|29.94|290926|0|
+~T|ADR010b|Relleno envolvente y principal de zanjas para instalaciones, con zahorra artificial granítica y compactación en tongadas sucesivas de 20 cm de espesor máximo con bandeja vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 95% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501. Incluso cinta o distintivo indicador de la instalación.
+Criterio de valoración económica: El precio no incluye la realización del ensayo Proctor Modificado.
+Incluye: Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Colocación de cinta o distintivo indicador de la instalación. Compactación.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR010b
+|mt01var010\\1.1
+\mt01zah010d\\2.2
+\mq04dua020b\\0.102
+\mq02rod010d\\0.151
+\mq02cia020j\\0.01
+\mo113\\0.172
+\|
+~C|ADR010c|m³|RELLENO ZANJAS INST. MED MECANICOS TIERRAS PROPIAS|7.57|290926|0|
+~T|ADR010c|Relleno envolvente y principal de zanjas para instalaciones, con tierra seleccionada procedente de la propia excavación y compactación en tongadas sucesivas de 20 cm de espesor máximo con bandeja vibrante de guiado manual, hasta alcanzar una densidad seca no inferior al 95% de la máxima obtenida en el ensayo Proctor Modificado, realizado según UNE 103501. Incluso cinta o distintivo indicador de la instalación.
+Criterio de valoración económica: El precio no incluye la realización del ensayo Proctor Modificado.
+Incluye: Extendido del material de relleno en tongadas de espesor uniforme. Humectación o desecación de cada tongada. Colocación de cinta o distintivo indicador de la instalación. Compactación.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en perfil compactado, el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR010c
+|mt01var010\\1.1
+\mq04dua020b\\0.102
+\mq02rod010d\\0.151
+\mq02cia020j\\0.01
+\mq04cab010c\\0.015
+\mo113\\0.172
+\|
+~C|mq04cab010c|h|Camión basculante de 12 t de carga, de 162 kW.|44.148|290926|2|
+~C|ADR010d|m³|RELLENO ZANJAS INST. MED MECANICOS HM-15/B/20/X0|79.42|290926|0|
+~T|ADR010d|Relleno envolvente y principal de zanjas para instalaciones, con hormigón en masa HM-15/B/20/X0, fabricado en central y vertido desde camión.
+Incluye: Puesta en obra del hormigón.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de la excavación, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen realmente ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|ADR010d
+|mt10hmf011xb\\1
+\mo020\\0.067
+\mo113\\0.13
+\|
+~C|mt10hmf011xb|m³|Hormigón en masa HM-15/B/20/X0, fabricado en central.|75.564|290926|3|
+~C|C#||CIMENTACIONES.|3018.08||0|
+~D|C#
+|CHH005b\\2.434
+\CHA010\\367.1
+\CHA010b\\226.703
+\CHH035\\11.4
+\CHH045\\5.174
+\|
+~C|CHH005b|m³|HORMIGÓN LIMPIEZA HL-150/B/20|95.73|290926|0|
+~T|CHH005b|Hormigón HL-150/B/20, fabricado en central y vertido con bomba, para formación de capa de hormigón de limpieza y nivelado de fondos de cimentación, en el fondo de la excavación previamente realizada.
+Incluye: Replanteo. Colocación de toques y/o formación de maestras. Vertido y compactación del hormigón. Coronación y enrase del hormigón.
+Criterio de medición de proyecto: Volumen teórico, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|CHH005b
+|mt10hmf011fb\\1.05
+\mq06bhe010\\0.062
+\mo045\\0.053
+\mo092\\0.178
+\|
+~C|mt10hmf011fb|m³|Hormigón de limpieza HL-150/B/20, fabricado en central.|75.565|290926|3|
+~C|mq06bhe010|h|Camión bomba estacionado en obra, para bombeo de hormigón.|187.003|290926|2|
+~C|mo045|h|Oficial 1ª estructurista, en trabajos de puesta en obra del hormigón.|21.17|260226|1|
+~C|mo092|h|Ayudante estructurista, en trabajos de puesta en obra del hormigón.|20.65|260226|1|
+~C|CHA010|kg|ACERO B 500S ZAPATA CIMENTACION|1.58|290926|0|
+~T|CHA010|Acero UNE-EN 10080 B 500 S para elaboración de la ferralla (corte, doblado y conformado de elementos) en taller de obra y montaje en zapata de cimentación. Incluso alambre de atar y separadores.
+Incluye: Corte y doblado de la armadura. Montaje y colocación de la armadura con separadores homologados. Sujeción de la armadura.
+Criterio de medición de proyecto: Peso teórico calculado según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se calculará el peso teórico de la armadura ejecutada según especificaciones de Proyecto.|
+~D|CHA010
+|mt07sep010aa\\0.16
+\mt07aco010g\\1.05
+\mt08var050\\0.008
+\mo043\\0.006
+\mo090\\0.008
+\|
+~C|mt07sep010aa|Ud|Separador homologado de plástico, para armaduras de cimentaciones de varios diámetros.|0.155|290926|3|
+~C|mt07aco010g|kg|Acero en barras corrugadas, UNE-EN 10080 B 500 S, suministrado en obra en barras sin elaborar, de varios diámetros.|1.193|290926|3|
+~C|mt08var050|kg|Alambre galvanizado para atar, de 1,30 mm de diámetro.|1.469|290926|3|
+~C|mo043|h|Oficial 1ª ferrallista.|21.17|260226|1|
+~C|mo090|h|Ayudante ferrallista.|20.65|260226|1|
+~C|CHA010b|kg|ACERO B 500S VIGAS ENTRE ZAPATAS|1.62|290926|0|
+~T|CHA010b|Acero UNE-EN 10080 B 500 S para elaboración de la ferralla (corte, doblado y conformado de elementos) en taller de obra y montaje en viga entre zapatas. Incluso alambre de atar y separadores.
+Incluye: Corte y doblado de la armadura. Montaje y colocación de la armadura con separadores homologados. Sujeción de la armadura.
+Criterio de medición de proyecto: Peso teórico calculado según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se calculará el peso teórico de la armadura ejecutada según especificaciones de Proyecto.|
+~D|CHA010b
+|mt07sep010aa\\0.17
+\mt07aco010g\\1.05
+\mt08var050\\0.012
+\mo043\\0.007
+\mo090\\0.008
+\|
+~C|CHH035|m³|HORMIGÓN ARMADO HA-25/F/20/XC2 ZAPATAS|110.65|290926|0|
+~T|CHH035|Hormigón para armar en zapatas de cimentación, HA-25/F/20/XC2, fabricado en central, y vertido con bomba.
+Incluye: Vertido y compactación del hormigón. Curado del hormigón.
+Criterio de medición de proyecto: Volumen teórico, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|CHH035
+|mt10haf010\\1.1
+\mq06bhe010\\0.054
+\mo045\\0.044
+\mo092\\0.268
+\|
+~C|mt10haf010|m³|Hormigón HA-25/F/20/XC2, fabricado en central.|85.54|290926|3|
+~C|CHH045|m³|HORMIGÓN ARMADO HA-25/F/20/XC2 VIGAS ENTRE ZAPATAS|100.19|290926|0|
+~T|CHH045|Hormigón para armar en vigas entre zapatas, HA-25/F/20/XC2, fabricado en central, y vertido con bomba.
+Incluye: Vertido y compactación del hormigón. Curado del hormigón.
+Criterio de medición de proyecto: Volumen teórico, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el volumen teórico ejecutado según especificaciones de Proyecto, sin incluir los incrementos por excesos de excavación no autorizados.|
+~D|CHH045
+|mt10haf010\\1.05
+\mq06bhe010\\0.039
+\mo045\\0.03
+\mo092\\0.118
+\|
+~C|E#||ESTRUCTURA.|12419.64||0|
+~D|E#
+|EAS010\\2613.92
+\EAV010\\2510.88
+\EAP010\\1354.32
+\EAS005c\\2
+\EAS005b\\6
+\|
+~C|EAS010|kg|ACERO PILARES S275 JR|1.76|290926|0|
+~T|EAS010|Acero UNE-EN 10025 S275JR, en pilares formados por piezas simples de perfiles laminados en caliente de las series IPN, IPE, HEB, HEA, HEM o UPN, acabado con imprimación antioxidante y pintado en taller, colocados con uniones soldadas en obra, a una altura de más de 3 m.
+Criterio de valoración económica: El precio incluye las soldaduras, los cortes, los despuntes, las piezas especiales, las placas de arranque y de transición de pilar inferior a superior, los casquillos y los elementos auxiliares de montaje.
+Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional del pilar. Aplomado y nivelación. Ejecución de las uniones soldadas.
+Criterio de medición de proyecto: Peso nominal medido según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se determinará, a partir del peso obtenido en báscula oficial de las unidades llegadas a obra, el peso de las unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|EAS010
+|mt07ala010dab\\1
+\mq08sol020\\0.015
+\mo047\\0.004
+\mo094\\0.004
+\|
+~C|mt07ala010dab|kg|Acero laminado UNE-EN 10025 S275JR, en perfiles laminados en caliente, piezas simples, para aplicaciones estructurales, de las series IPN, IPE, HEB, HEA, HEM o UPN, acabado con imprimación antioxidante. Trabajado y montado en taller, para colocar con uniones soldadas en obra.|1.548|290926|3|
+~C|mq08sol020|h|Equipo y elementos auxiliares para soldadura eléctrica.|3.353|290926|2|
+~C|mo047|h|Oficial 1ª montador de estructura metálica.|21.17|260226|1|
+~C|mo094|h|Ayudante montador de estructura metálica.|20.65|260226|1|
+~C|EAV010|kg|ACERO VIGAS S275 JR|1.84|290926|0|
+~T|EAV010|Acero UNE-EN 10025 S275JR, en vigas formadas por piezas simples de perfiles laminados en caliente de las series IPN, IPE, HEB, HEA, HEM o UPN, acabado con imprimación antioxidante y pintado en taller, con uniones soldadas en obra, a una altura de más de 3 m.
+Criterio de valoración económica: El precio incluye las soldaduras, los cortes, los despuntes, las piezas especiales, los casquillos y los elementos auxiliares de montaje.
+Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional de la viga. Aplomado y nivelación. Ejecución de las uniones soldadas.
+Criterio de medición de proyecto: Peso nominal medido según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se determinará, a partir del peso obtenido en báscula oficial de las unidades llegadas a obra, el peso de las unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|EAV010
+|mt07ala010dab\\1
+\mq08sol020\\0.018
+\mo047\\0.007
+\mo094\\0.004
+\|
+~C|EAP010|kg|ACERO PERFILES CONFORMADOS FRIO S280GD|1.74|290926|0|
+~T|EAP010|Acero UNE-EN 10162 S280GD, en elementos estructurales formados por piezas simples de perfiles conformados en frío de las series omega, L, U, C o Z, acabado con imprimación antioxidante, colocados con uniones soldadas en obra, a una altura de más de 3 m.
+Criterio de valoración económica: El precio incluye las soldaduras, los cortes, los despuntes, las piezas especiales, los casquillos y los elementos auxiliares de montaje.
+Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional del elemento estructural. Aplomado y nivelación. Ejecución de las uniones soldadas.
+Criterio de medición de proyecto: Peso nominal medido según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se determinará, a partir del peso obtenido en báscula oficial de las unidades llegadas a obra, el peso de las unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|EAP010
+|mt07ali001b\\1
+\mq08sol020\\0.015
+\mo047\\0.011
+\mo094\\0.012
+\|
+~C|mt07ali001b|kg|Acero UNE-EN 10162 S235JRC, en perfiles conformados en frío, piezas simples, para aplicaciones estructurales, de las series omega, L, U, C o Z, acabado con imprimación antioxidante. Trabajado y montado en taller, para colocar con uniones soldadas en obra.|1.206|290926|3|
+~C|EAS005c|Ud|PLACA ANCLAJE 350X350X15 MM|60.11|290926|0|
+~T|EAS005c|Placa de anclaje de acero UNE-EN 10025 S275JR en perfil plano, con taladro central biselado, de 350x350 mm y espesor 15 mm, con 4 pernos soldados, de acero corrugado UNE-EN 10080 B 500 S de 16 mm de diámetro y 50 cm de longitud total.
+Criterio de valoración económica: El precio incluye los cortes, los despuntes, la preparación de bordes, las pletinas, las piezas especiales y los elementos auxiliares de montaje.
+Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional de la placa. Aplomado y nivelación.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|EAS005c
+|mt07ala011k\\14.424
+\mt07aco010c\\3.155
+\mq08sol020\\0.015
+\mo047\\0.41
+\mo094\\0.41
+\|
+~C|mt07ala011k|kg|Pletina de acero laminado UNE-EN 10025 S275JR, para aplicaciones estructurales. Trabajada y montada en taller, para colocar con uniones soldadas en obra.|2.633|290926|3|
+~C|mt07aco010c|kg|Ferralla elaborada en taller industrial con acero en barras corrugadas, UNE-EN 10080 B 500 S, de varios diámetros.|1.562|290926|3|
+~C|EAS005b|Ud|PLACA ANCLAJE 450X450X18 MM|77.51|290926|0|
+~T|EAS005b|Placa de anclaje de acero UNE-EN 10025 S275JR en perfil plano, con taladro central biselado, de 450x450 mm y espesor 18 mm, con 4 pernos soldados, de acero corrugado UNE-EN 10080 B 500 S de 20 mm de diámetro y 50 cm de longitud total.
+Criterio de valoración económica: El precio incluye los cortes, los despuntes, la preparación de bordes, las pletinas, las piezas especiales y los elementos auxiliares de montaje.
+Incluye: Limpieza y preparación del plano de apoyo. Replanteo y marcado de los ejes. Colocación y fijación provisional de la placa. Aplomado y nivelación.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|EAS005b
+|mt07ala011k\\18.84
+\mt07aco010c\\4.93
+\mq08sol020\\0.015
+\mo047\\0.482
+\mo094\\0.482
+\|
+~C|Q#||CUBIERTAS.|9598.51||0|
+~D|Q#
+|QUM020\\224.4
+\QUM011\\22.3
+\QUM011b\\11.15
+\QUM011c\\20.55
+\|
+~C|QUM020|m²|COBERTURA PANEL SANDWICH AISLANTE E=50 MM COLOR BLANCO 3 GRECAS|35.13|290926|0|
+~T|QUM020|Cobertura de paneles sándwich de acero galvanizado, de 50 mm de espesor, formados por cara exterior de chapa grecada con tres grecas acabado con pintura de poliéster, de 0,5 mm de espesor, alma aislante de poliuretano de densidad media 40 kg/m³ y cara interior de chapa nervada acabado con pintura de poliéster, de 0,5 mm de espesor, conductividad térmica 0,44 W/(mK), Euroclase C-s3, d0 de reacción al fuego, según UNE-EN 13501-1, colocados con un solape del panel superior de 200 mm y fijados mecánicamente sobre entramado ligero metálico, en cubierta inclinada, con una pendiente mayor del 10%. Incluso accesorios de fijación de los paneles sándwich, cinta flexible de butilo, adhesiva por ambas caras, para el sellado de estanqueidad de los solapes entre paneles sándwich y pintura antioxidante de secado rápido, para la protección de los solapes entre paneles sándwich.
+Criterio de valoración económica: El precio no incluye la superficie soporte ni los puntos singulares y las piezas especiales de la cobertura.
+Incluye: Limpieza de la superficie soporte. Replanteo de los paneles por faldón. Corte, preparación y colocación de los paneles. Fijación mecánica de los paneles. Sellado de juntas. Aplicación de una mano de pintura antioxidante en los solapes entre paneles.
+Criterio de medición de proyecto: Superficie medida en verdadera magnitud, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en verdadera magnitud, la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|QUM020
+|mt13dcp015gcl\\1.13
+\mt13dcp030a\\0.2
+\mt13dcp020a\\2.1
+\mt27pfi150a\\0.07
+\mo051\\0.064
+\mo098\\0.064
+\|
+~C|mt13dcp015gcl|m²|Panel sándwich de acero galvanizado, para cubiertas, de 50 mm de espesor y 1000 mm de anchura, formado por cara exterior de chapa grecada con tres grecas acabado con pintura de poliéster, de 0,5 mm de espesor, alma aislante de poliuretano de densidad media 40 kg/m³ y cara interior de chapa nervada acabado con pintura de poliéster, de 0,5 mm de espesor, conductividad térmica 0,44 W/(mK), Euroclase C-s3, d0 de reacción al fuego, según UNE-EN 13501-1.|22.857|290926|3|
+~C|mt13dcp030a|Ud|Kit de accesorios de fijación, para paneles sándwich aislantes, en cubiertas inclinadas.|12.005|290926|3|
+~C|mt13dcp020a|m|Cinta flexible de butilo, adhesiva por ambas caras, para el sellado de estanqueidad de los solapes entre paneles sándwich.|2.012|290926|3|
+~C|mt27pfi150a|kg|Pintura antioxidante de secado rápido, a base de resinas, pigmentos de aluminio con resistencia a los rayos UV y partículas de vidrio termoendurecido, con resistencia a la intemperie y al envejecimiento, repelente del agua y la suciedad y con alta resistencia a los agentes químicos; para aplicar con brocha, rodillo o pistola.|0.814|290926|3|
+~C|mo051|h|Oficial 1ª montador de cerramientos industriales.|20.88|010326|1|
+~C|mo098|h|Ayudante montador de cerramientos industriales.|19.83|010326|1|
+~C|QUM011|m|CANALON INTERIOR PUNTO SINGULAR CUBIERTA INCL. METÁLICA|39.62|290926|0|
+~T|QUM011|Canalón interior para cubierta inclinada con una pendiente mayor del 10%, con chapa plegada de acero galvanizado prelacado, de 1,0 mm de espesor, 120 cm de desarrollo y 4 pliegues. Incluso accesorios de fijación de las piezas a las placas y masilla de base neutra monocomponente, para sellado de juntas.
+Incluye: Replanteo y colocación del remate. Fijación mecánica.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, incrementada en 5 cm a cada lado.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas en los apoyos.|
+~D|QUM011
+|mt12www030dcQ\\1.07
+\mt13ccg030d\\8
+\mt21vva011\\0.025
+\mo051\\0.3
+\mo098\\0.149
+\|
+~C|mt12www030dcQ|m|Chapa plegada de acero galvanizado prelacado, de 1 mm de espesor, 120 cm de desarrollo y 4 pliegues, para canalón interior.|25.53|290926|3|
+~C|mt13ccg030d|Ud|Tornillo autorroscante de 6,5x130 mm de acero galvanizado, con arandela.|0.344|290926|3|
+~C|mt21vva011|l|Masilla de base neutra monocomponente, para sellado de juntas; para aplicar con pistola.|13.795|290926|3|
+~C|QUM011b|m|CUMBRERA PUNTO SINGULAR CUBIERTA INCL. METÁLICA|21.68|290926|0|
+~T|QUM011b|Cumbrera para cubierta inclinada con una pendiente mayor del 10%, con chapa plegada de acero galvanizado prelacado, de 1,0 mm de espesor, 50 cm de desarrollo y 5 pliegues, con junta de estanqueidad. Incluso accesorios de fijación de las piezas a las placas.
+Incluye: Replanteo y colocación del remate. Fijación mecánica. Colocación de la junta de estanqueidad.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, incrementada en 5 cm a cada lado.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas en los apoyos.|
+~D|QUM011b
+|mt12www030fct\\1.07
+\mt13ccg030d\\6
+\mt13ccg040\\1
+\mo051\\0.192
+\mo098\\0.096
+\|
+~C|mt12www030fct|m|Chapa plegada de acero galvanizado prelacado, de 1 mm de espesor, 50 cm de desarrollo y 5 pliegues, para cumbrera.|10.382|290926|3|
+~C|mt13ccg040|m|Junta de estanqueidad para chapas perfiladas de acero.|2.603|290926|3|
+~C|QUM011c|m|ENCUENTRO LATERAL PUNTO SINGULAR CUBIERTA INCL. METÁLICA|19.59|290926|0|
+~T|QUM011c|Encuentro lateral de faldón con paramento vertical para cubierta inclinada con una pendiente mayor del 10%, con chapa plegada de acero galvanizado prelacado, de 1,0 mm de espesor, 30 cm de desarrollo y 3 pliegues, con junta de estanqueidad. Incluso accesorios de fijación de las piezas a las placas y masilla de base neutra monocomponente, para sellado de juntas.
+Incluye: Replanteo y colocación del remate. Fijación mecánica. Colocación de la junta de estanqueidad.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, incrementada en 5 cm a cada lado.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas en los apoyos.|
+~D|QUM011c
+|mt12www030rcj\\1.07
+\mt13ccg030d\\6
+\mt21vva011\\0.025
+\mt13ccg040\\1
+\mo051\\0.249
+\mo098\\0.125
+\|
+~C|mt12www030rcj|m|Chapa plegada de acero galvanizado prelacado, de 1 mm de espesor, 30 cm de desarrollo y 3 pliegues, para encuentro lateral de faldón con paramento vertical.|6.461|290926|3|
+~C|L#||CARPINTERÍA - CERRAJERÍA - VIDRIOS.|394.52||0|
+~D|L#
+|LCP060\\2
+\LVC010\\2.88
+\|
+~C|LCP060|Ud|CARPINTERÍA PVC 120X120CM FIJO|134.42|290926|0|
+~T|LCP060|Ventanal fijo de PVC, dimensiones 1200x1200 mm, acabado estándar en las dos caras, color blanco, perfiles de 70 mm de anchura, soldados a inglete, que incorporan cinco cámaras interiores, tanto en la sección de la hoja como en la del marco, para mejora del aislamiento térmico; galce con pendiente del 5% para facilitar el desagüe; con refuerzos interiores; transmitancia térmica del marco: Uh,m = 1,3 W/(m²K); espesor máximo del acristalamiento: 40 mm; compuesta por marco, hojas, herrajes de colgar y apertura, elementos de estanqueidad y accesorios homologados, con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E750, según UNE-EN 12208, y clasificación a la resistencia a la carga del viento clase C5, según UNE-EN 12210, sin premarco sin persiana. Incluso patillas de anclaje para la fijación de la carpintería, sellador adhesivo y silicona neutra para sellado perimetral de las juntas exterior e interior, entre la carpintería y la obra.
+Criterio de valoración económica: El precio no incluye el recibido en obra de la carpintería.
+Incluye: Colocación de la carpintería. Sellado de juntas perimetrales. Ajuste final de la hoja.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|LCP060
+|mt24gen010iia\\1
+\mt22www010a\\0.816
+\mt22www050a\\0.816
+\mo018\\1.312
+\mo059\\0.879
+\|
+~C|mt24gen010iia|Ud|Ventanal fijo de PVC, dimensiones 1200x1200 mm, acabado estándar en las dos caras, color blanco, perfiles de 70 mm de anchura, soldados a inglete, que incorporan cinco cámaras interiores, tanto en la sección de la hoja como en la del marco, para mejora del aislamiento térmico; galce con pendiente del 5% para facilitar el desagüe; con refuerzos interiores; transmitancia térmica del marco: Uh,m = 1,3 W/(m²K); espesor máximo del acristalamiento: 40 mm, con clasificación a la permeabilidad al aire clase 4, según UNE-EN 12207, clasificación a la estanqueidad al agua clase E750, según UNE-EN 12208, y clasificación a la resistencia a la carga del viento clase C5, según UNE-EN 12210, según UNE-EN 14351-1.|81.934|290926|3|
+~C|mt22www010a|Ud|Cartucho de 290 ml de sellador adhesivo monocomponente, neutro, superelástico, a base de polímero MS, color blanco, con resistencia a la intemperie y a los rayos UV y elongación hasta rotura 750%.|5.187|290926|3|
+~C|mt22www050a|Ud|Cartucho de 300 ml de silicona neutra oxímica, de elasticidad permanente y curado rápido, color blanco, rango de temperatura de trabajo de -60 a 150°C, con resistencia a los rayos UV, dureza Shore A aproximada de 22, según UNE-EN ISO 868 y elongación a rotura >= 800%, según UNE-EN ISO 8339.|4.635|290926|3|
+~C|mo018|h|Oficial 1ª cerrajero.|20.59|300826|1|
+~C|mo059|h|Ayudante cerrajero.|19.87|300826|1|
+~C|LVC010|m²|DOBLE VIDRIO 4/16AIRE/4|40.95|290926|0|
+~T|LVC010|Doble acristalamiento estándar, 4/16/4, conjunto formado por vidrio exterior Float incoloro de 4 mm, cámara de aire deshidratada con perfil separador de aluminio y doble sellado perimetral, de 16 mm, y vidrio interior Float incoloro de 4 mm de espesor, para hojas de vidrio de superficie menor de 2 m²; 24 mm de espesor total, fijado sobre carpintería con acuñado mediante calzos de apoyo perimetrales y laterales, sellado en frío con silicona sintética incolora, compatible con el material soporte, para hojas de vidrio de superficie menor de 2 m².
+Incluye: Colocación, calzado, montaje y ajuste en la carpintería. Sellado final de estanqueidad. Señalización de las hojas.
+Criterio de medición de proyecto: Superficie de carpintería a acristalar, según documentación gráfica de Proyecto, incluyendo en cada hoja vidriera las dimensiones del bastidor.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sumando, para cada una de las piezas, la superficie resultante de redondear por exceso cada una de sus aristas a múltiplos de 30 mm.|
+~D|LVC010
+|mt21veg011\\1.006
+\mt21vva015a\\0.58
+\mt21vva021\\1
+\mo055\\0.314
+\mo110\\0.314
+\|
+~C|mt21veg011|m²|Doble acristalamiento estándar, 4/16/4, conjunto formado por vidrio exterior Float incoloro de 4 mm, cámara de aire deshidratada con perfil separador de aluminio y doble sellado perimetral, de 16 mm, y vidrio interior Float incoloro de 4 mm de espesor, para hojas de vidrio de superficie menor de 2 m²; 24 mm de espesor total.|22.887|290926|3|
+~C|mt21vva015a|Ud|Cartucho de 310 ml de silicona neutra, incolora, dureza Shore A aproximada de 23, según UNE-EN ISO 868 y recuperación elástica >=80%, según UNE-EN ISO 7389.|5.631|290926|3|
+~C|mt21vva021|Ud|Material auxiliar para la colocación de vidrios.|1.233|290926|3|
+~C|mo055|h|Oficial 1ª cristalero.|21.65|300826|1|
+~C|mo110|h|Ayudante cristalero.|21.11|300826|1|
+~C|F#||FACHADAS - PARTICIONES.|7980.38||0|
+~D|F#
+|FPP030\\252
+\FLA030\\31.55
+\FLA031\\20.7
+\FLA031b\\1.2
+\FLA031c\\20
+\|
+~C|FPP030|m²|FACHADA PANELES ALVEOLARES E=14 CM H1,2M LONG. MÁXIMA 9M|23.86|290926|0|
+~T|FPP030|Cerramiento de fachada formado por paneles alveolares prefabricados de hormigón pretensado, de 14 cm de espesor, 1,2 m de anchura y 9 m de longitud máxima, con los bordes machihembrados, acabado liso, de color gris, dispuestos en posición horizontal, con inclusión o delimitación de huecos. Incluso colocación en obra de los paneles alveolares con ayuda de grúa autopropulsada, apuntalamientos, resolución del apoyo sobre la superficie superior de la cimentación, enlace de los paneles alveolares por las cabezas a las vigas de la estructura mediante conectores, y por los extremos a los pilares de la estructura y sellado de juntas con silicona neutra. Totalmente montado.
+Incluye: Replanteo de los paneles alveolares. Colocación del cordón de caucho adhesivo. Posicionado de los paneles alveolares en su lugar de colocación. Aplomo y apuntalamiento de los paneles alveolares. Soldadura de los elementos metálicos de conexión. Sellado de juntas y retacado final con mortero de retracción controlada.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m².
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 3 m².|
+~D|FPP030
+|mt12ppp010a\\1
+\mt12pph011\\0.07
+\mq07gte010c\\0.031
+\mo050\\0.051
+\mo097\\0.051
+\|
+~C|mt12ppp010a|m²|Panel alveolar prefabricado de hormigón pretensado, de 14 cm de espesor, 1,2 m de anchura y 9 m de longitud máxima, con los bordes machihembrados, acabado liso, de color gris, para formación de cerramiento. Según UNE-EN 14992.|19.161|290926|3|
+~C|mt12pph011|kg|Masilla caucho-asfáltica para sellado en frío de juntas de paneles prefabricados de hormigón.|2.092|290926|3|
+~C|mq07gte010c|h|Grúa autopropulsada de brazo telescópico con una capacidad de elevación de 30 t y 27 m de altura máxima de trabajo.|80.022|290926|2|
+~C|mo050|h|Oficial 1ª montador de paneles prefabricados de hormigón.|20.88|260226|1|
+~C|mo097|h|Ayudante montador de paneles prefabricados de hormigón.|19.83|260226|1|
+~C|FLA030|m²|FACHADA PANEL SANDWICH 50 MM NUCLEO POLIURETANO VERDE|38.62|290926|0|
+~T|FLA030|Fachada de paneles sándwich de acero galvanizado, de 50 mm de espesor y 1150 mm de anchura, formados por cara exterior de chapa lisa acabado con pintura de poliéster, de 0,6 mm de espesor, alma aislante de poliuretano de densidad media 40 kg/m³, y cara interior de chapa nervada acabado con pintura de poliéster, de 0,5 mm de espesor, conductividad térmica 0,43 W/(mK), Euroclase B-s1, d0 de reacción al fuego según UNE-EN 13501-1, colocados en posición horizontal y fijados mecánicamente con sistema de fijación oculta a una estructura portante o auxiliar. Incluso accesorios de fijación de los paneles y cinta flexible de butilo, adhesiva por ambas caras, para el sellado de estanqueidad de los solapes entre paneles sándwich.
+Criterio de valoración económica: El precio no incluye la estructura soporte ni la resolución de puntos singulares.
+Incluye: Replanteo de los paneles. Corte, preparación y colocación de los paneles. Sellado de juntas. Fijación mecánica de los paneles.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 1 m².
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin duplicar esquinas ni encuentros, deduciendo los huecos de superficie mayor de 1 m².|
+~D|FLA030
+|mt12ppa015cie\\1.05
+\mt12ppa100a\\0.2
+\mt13dcp020a\\2
+\mo051\\0.219
+\mo098\\0.229
+\|
+~C|mt12ppa015cie|m²|Panel sándwich de acero galvanizado, de 50 mm de espesor y 1150 mm de anchura, formado por cara exterior de chapa lisa acabado con pintura de poliéster, de 0,6 mm de espesor, alma aislante de poliuretano de densidad media 40 kg/m³, y cara interior de chapa nervada acabado con pintura de poliéster, de 0,5 mm de espesor, conductividad térmica 0,43 W/(mK), Euroclase B-s1, d0 de reacción al fuego según UNE-EN 13501-1; para fachadas y particiones.|22.85|290926|3|
+~C|mt12ppa100a|Ud|Kit de accesorios de fijación, para paneles sándwich aislantes, en fachadas.|7.493|290926|3|
+~C|FLA031|m|PUNTO SINGULAR CORONACION PANEL SANDWICH 50 MM NUCLEO POLIURETANO|14.55|290926|0|
+~T|FLA031|Coronación para fachada de paneles sándwich aislantes, con chapa plegada de aluminio prelacado, de 0,8 mm de espesor, 40 cm de desarrollo y 4 pliegues, con remaches para la unión de las chapas entre sí. Incluso accesorios de fijación de las piezas, y sellador adhesivo monocomponente, para el sellado de las juntas entre chapas.
+Incluye: Replanteo y colocación del remate. Fijación mecánica.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, incrementada en 5 cm a cada lado.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas en los apoyos.|
+~D|FLA031
+|mt12www020a\\1
+\mt13ccg030d\\6
+\mt22www010d\\0.1
+\mo051\\0.217
+\mo098\\0.108
+\|
+~C|mt12www020a|m|Chapa plegada de aluminio prelacado, de 0,8 mm de espesor, 40 cm de desarrollo y 4 pliegues, con remaches para la unión de las chapas entre sí.|5.299|290926|3|
+~C|mt22www010d|Ud|Cartucho de 290 ml de sellador adhesivo monocomponente, neutro, superelástico, a base de polímero MS, color transparente, con resistencia a la intemperie y a los rayos UV y elongación hasta rotura 750%.|5.187|290926|3|
+~C|FLA031b|m|PUNTO SINGULAR ESQUINA EXTERIOR PANEL SANDWICH 50 MM NUCLEO POLIURETANO|14.83|290926|0|
+~T|FLA031b|Esquina exterior para fachada de paneles sándwich aislantes, con chapa plegada de aluminio prelacado, de 0,8 mm de espesor, 30 cm de desarrollo y 5 pliegues, con remaches para la unión de las chapas entre sí. Incluso accesorios de fijación de las piezas, y sellador adhesivo monocomponente, para el sellado de las juntas entre chapas.
+Incluye: Replanteo y colocación del remate. Fijación mecánica.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, incrementada en 5 cm a cada lado.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas en los apoyos.|
+~D|FLA031b
+|mt12www020c\\1
+\mt13ccg030d\\6
+\mt22www010d\\0.1
+\mo051\\0.218
+\mo098\\0.108
+\|
+~C|mt12www020c|m|Chapa plegada de aluminio prelacado, de 0,8 mm de espesor, 30 cm de desarrollo y 5 pliegues, con remaches para la unión de las chapas entre sí.|5.558|290926|3|
+~C|FLA031c|m|PUNTO SINGULAR ARRANQUE PANEL SANDWICH 50 MM NUCLEO POLIURETANO|13.66|290926|0|
+~T|FLA031c|Arranque sobre zócalo para fachada de paneles sándwich aislantes, con chapa plegada de aluminio prelacado, de 0,8 mm de espesor, 30 cm de desarrollo y 3 pliegues, con remaches para la unión de las chapas entre sí. Incluso accesorios de fijación de las piezas, y sellador adhesivo monocomponente, para el sellado de las juntas entre chapas.
+Incluye: Replanteo y colocación del remate. Fijación mecánica.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto, incrementada en 5 cm a cada lado.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas en los apoyos.|
+~D|FLA031c
+|mt12www020b\\1
+\mt13ccg030d\\6
+\mt22www010d\\0.1
+\mo051\\0.216
+\mo098\\0.107
+\|
+~C|mt12www020b|m|Chapa plegada de aluminio prelacado, de 0,8 mm de espesor, 30 cm de desarrollo y 3 pliegues, con remaches para la unión de las chapas entre sí.|4.45|290926|3|
+~C|H#||REMATES - AYUDAS.|734.43||0|
+~D|H#
+|HED010\\2
+\HYA010\\55.29
+\HYA010b\\225.29
+\HYA010c\\225.29
+\|
+~C|HED010|Ud|RECIBIDO CARPINTERIAS|41.06|290926|0|
+~T|HED010|Recibido de carpintería de aluminio, acero o PVC, con patillas de anclaje, de entre 2 y 4 m² de superficie, con mortero de cemento, industrial, con aditivo hidrófugo, M-5.
+Incluye: Replanteo. Apertura de huecos para embutir los anclajes. Nivelación y aplomado. Apuntalamiento. Tapado de huecos con mortero.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|HED010
+|mt08aaa010a\\0.007
+\mt09mif010ia\\0.038
+\mo020\\0.938
+\mo113\\1.031
+\|
+~C|mt08aaa010a|m³|Agua.|1.469|290926|3|
+~C|mt09mif010ia|t|Mortero industrial para albañilería, de cemento, color gris, con aditivo hidrófugo, categoría M-5 (resistencia a compresión 5 N/mm²), suministrado en sacos, según UNE-EN 998-2.|56.227|290926|3|
+~C|HYA010|m²|AYUDAS ALBAÑILERA SANEAMIENTO|1.47|290926|0|
+~T|HYA010|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de salubridad formada por: sistema de evacuación (bajantes interiores y exteriores de aguas pluviales y residuales, canalones, botes sifónicos, colectores suspendidos, sistemas de elevación, derivaciones individuales y cualquier otro elemento componente de la instalación), con un grado de complejidad bajo, en edificio de otros usos, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Tapado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010
+|mt09pye010b\\0.005
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.005
+\mq05per010\\0.015
+\mo020\\0.001
+\mo113\\0.001
+\|
+~C|mt09pye010b|m³|Pasta de yeso de construcción B1, según UNE-EN 13279-1.|145.262|290926|3|
+~C|mq05per010|h|Perforadora con corona diamantada y soporte, por vía húmeda.|27.443|290926|2|
+~C|HYA010b|m²|AYUDAS ALBAÑILERA FONTANERIA|0.89|290926|0|
+~T|HYA010b|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de fontanería formada por: acometida, tubo de alimentación, batería de contadores, grupo de presión, depósito, montantes, instalación interior, cualquier otro elemento componente de la instalación, accesorios y piezas especiales, con un grado de complejidad bajo, en edificio de otros usos, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010b
+|mt09pye010b\\0.001
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.009
+\mq05per010\\0.005
+\mo020\\0.001
+\mo113\\0.003
+\|
+~C|HYA010c|m²|AYUDAS ALBAÑILERA ELECTRICIDAD|1.58|290926|0|
+~T|HYA010c|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación eléctrica formada por: puesta a tierra, red de equipotencialidad, caja general de protección, línea general de alimentación, centralización de contadores, derivaciones individuales y red de distribución interior, con un grado de complejidad bajo, en edificio de otros usos, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010c
+|mt09pye010b\\0.005
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.009
+\mq05per010\\0.005
+\mo020\\0.003
+\mo113\\0.007
+\|
+~C|I#||INSTALACIONES.|4657.41||0|
+~D|I#
+|IE#\\1
+\IF#\\1
+\II#\\1
+\IO#\\1
+\IS#\\1
+\|
+~C|IE#||INST. ELÉCTRICA|1815.19||0|
+~D|IE#
+|IEX069\\3
+\IEX050\\2
+\IEX050b\\1
+\IEO010\\35.4
+\IEO010b\\67.85
+\IEX400\\1
+\IEH012\\141.6
+\IEH012c\\271.4
+\IEH012b\\271.4
+\IEM026\\3
+\IEM066\\5
+\|
+~C|IEX069|Ud|INTERRUPTOR MAGNETOTÉRMICO BIPOLAR 16 A|56.69|290926|0|
+~T|IEX069|Interruptor combinado magnetotérmico, de 2 módulos, bipolar (1P+N), intensidad nominal 16 A, sensibilidad 30 mA, poder de corte 6 kA, curva C, clase A, de 36x80x77,8 mm, grado de protección IP20, montaje sobre carril DIN (35 mm) y fijación a carril mediante garras. Totalmente montado, conexionado y probado.
+Incluye: Montaje y conexionado del elemento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IEX069
+|mt35amc200cc\\1
+\mo003\\0.237
+\|
+~C|mt35amc200cc|Ud|Interruptor combinado magnetotérmico-diferencial, de 2 módulos, bipolar (1P+N), intensidad nominal 16 A, sensibilidad 30 mA, poder de corte 6 kA, curva C, clase A, de 36x80x77,8 mm, grado de protección IP20, montaje sobre carril DIN (35 mm) y fijación a carril mediante garras, según UNE-EN 61009-1.|51.74|290926|3|
+~C|mo003|h|Oficial 1ª electricista.|20.88||1|
+~C|IEX050|Ud|INTERRUPTOR MAGNETOTÉRMICO BIPOLAR 25 A|61.8|290926|0|
+~T|IEX050|Interruptor automático magnetotérmico, de 2 módulos, bipolar (2P), intensidad nominal 25 A, poder de corte 6 kA, curva C, de 36x80x77,8 mm, grado de protección IP20, montaje sobre carril DIN (35 mm) y fijación a carril mediante garras. Totalmente montado, conexionado y probado.
+Incluye: Montaje y conexionado del elemento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IEX050
+|mt35amc010ee\\1
+\mo003\\0.237
+\|
+~C|mt35amc010ee|Ud|Interruptor automático magnetotérmico, de 2 módulos, bipolar (2P), intensidad nominal 25 A, poder de corte 6 kA, curva C, de 36x80x77,8 mm, grado de protección IP20, montaje sobre carril DIN (35 mm) y fijación a carril mediante garras, según UNE-EN 60898-1.|56.848|290926|3|
+~C|IEX050b|Ud|INTERRUPTOR MAGNETOTÉRMICO BIPOLAR 10 A|40.02|290926|0|
+~T|IEX050b|Interruptor automático magnetotérmico, de 2 módulos, bipolar (2P), intensidad nominal 10 A, poder de corte 6 kA, curva C, de 36x80x77,8 mm, grado de protección IP20, montaje sobre carril DIN (35 mm) y fijación a carril mediante garras. Totalmente montado, conexionado y probado.
+Incluye: Montaje y conexionado del elemento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IEX050b
+|mt35amc021bb\\1
+\mo003\\0.237
+\|
+~C|mt35amc021bb|Ud|Interruptor automático magnetotérmico, de 2 módulos, bipolar (2P), intensidad nominal 10 A, poder de corte 6 kA, curva C, de 36x80x77,8 mm, grado de protección IP20, montaje sobre carril DIN (35 mm) y fijación a carril mediante garras, según UNE-EN 60898-1.|35.066|290926|3|
+~C|IEO010|m|CANALIZACION POLICARBONATO DIAM 25 MM|4.74|290926|0|
+~T|IEO010|Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 25 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie.
+Incluye: Replanteo. Colocación y fijación del tubo.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IEO010
+|mt35aia240c\\1
+\mo003\\0.039
+\mo102\\0.045
+\|
+~C|mt35aia240c|m|Tubo rígido de policarbonato, exento de halógenos según UNE-EN 50267-2-2, enchufable, curvable en caliente, de color gris RAL 7035, de 25 mm de diámetro nominal, para instalaciones eléctricas en edificios públicos y para evitar emisiones de humo y gases ácidos. Resistencia a la compresión 1250 N, resistencia al impacto 6 julios, temperatura de trabajo -15°C hasta 90°C, con grado de protección IP44 según UNE 20324, propiedades eléctricas: aislante, no propagador de la llama. Según UNE-EN 61386-1 y UNE-EN 61386-22. Incluso abrazaderas, elementos de sujeción y accesorios (curvas, manguitos, tes, codos y curvas flexibles).|3.039|290926|3|
+~C|mo102|h|Ayudante electricista.|19.8||1|
+~C|IEO010b|m|CANALIZACION POLICARBONATO DIAM 20 MM|3.76|290926|0|
+~T|IEO010b|Canalización de tubo rígido de policarbonato, exento de halógenos, enchufable, curvable en caliente, de color gris RAL 7035, de 20 mm de diámetro nominal, resistencia a la compresión 1250 N, resistencia al impacto 6 julios, con grado de protección IP44. Instalación fija en superficie.
+Incluye: Replanteo. Colocación y fijación del tubo.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IEO010b
+|mt35aia240b\\1
+\mo003\\0.036
+\mo102\\0.045
+\|
+~C|mt35aia240b|m|Tubo rígido de policarbonato, exento de halógenos según UNE-EN 50267-2-2, enchufable, curvable en caliente, de color gris RAL 7035, de 20 mm de diámetro nominal, para instalaciones eléctricas en edificios públicos y para evitar emisiones de humo y gases ácidos. Resistencia a la compresión 1250 N, resistencia al impacto 6 julios, temperatura de trabajo -15°C hasta 90°C, con grado de protección IP44 según UNE 20324, propiedades eléctricas: aislante, no propagador de la llama. Según UNE-EN 61386-1 y UNE-EN 61386-22. Incluso abrazaderas, elementos de sujeción y accesorios (curvas, manguitos, tes, codos y curvas flexibles).|2.12|290926|3|
+~C|IEX400|Ud|CAJA DISTRIBUCION MODULAR 12 MODULOS SUPERFICIAL IP 65|17.83|290926|0|
+~T|IEX400|Caja de distribución de plástico, de superficie, con grados de protección IP65 e IK07, aislamiento clase II, tensión nominal 400 V, para 12 módulos, de 100x72x108 mm. Totalmente montada.
+Incluye: Colocación y fijación del elemento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IEX400
+|mt35amc905a\\1
+\mo003\\0.192
+\|
+~C|mt35amc905a|Ud|Caja de distribución de plástico, de superficie, con grados de protección IP65 e IK07, aislamiento clase II, tensión nominal 400 V, para 12 módulos, de 100x72x108 mm, según UNE-EN 60670-1.|13.815|290926|3|
+~C|IEH012|m|CABLE SZ1-K (AS+) 6 mm²|2.14|290926|0|
+~T|IEH012|Cable unipolar SZ1-K (AS+), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 6 mm² de sección, con aislamiento de compuesto termoestable especial ignífugo y cubierta de compuesto termoplástico a base de poliolefina con baja emisión de humos y gases corrosivos (Z1) de color naranja. Incluso accesorios y elementos de sujeción.
+Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IEH012
+|mt35cun050d\\1
+\mo003\\0.036
+\mo102\\0.036
+\|
+~C|mt35cun050d|m|Cable unipolar SZ1-K (AS+), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1 según UNE-EN 50575, con conductor de cobre clase 5 (-K) de 6 mm² de sección, con aislamiento de compuesto termoestable especial ignífugo y cubierta de compuesto termoplástico a base de poliolefina con baja emisión de humos y gases corrosivos (Z1) de color naranja. Según UNE 21123-4.|0.68|290926|3|
+~C|IEH012c|m|CABLE SZ1-K (AS+) 4 mm²|1.15|290926|0|
+~T|IEH012c|Cable unipolar SZ1-K (AS+), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 4 mm² de sección, con aislamiento de compuesto termoestable especial ignífugo y cubierta de compuesto termoplástico a base de poliolefina con baja emisión de humos y gases corrosivos (Z1) de color naranja. Incluso accesorios y elementos de sujeción.
+Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IEH012c
+|mt35cun050c\\1
+\mo003\\0.014
+\mo102\\0.014
+\|
+~C|mt35cun050c|m|Cable unipolar SZ1-K (AS+), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1 según UNE-EN 50575, con conductor de cobre clase 5 (-K) de 4 mm² de sección, con aislamiento de compuesto termoestable especial ignífugo y cubierta de compuesto termoplástico a base de poliolefina con baja emisión de humos y gases corrosivos (Z1) de color naranja. Según UNE 21123-4.|0.582|290926|3|
+~C|IEH012b|m|CABLE SZ1-K (AS+) 2.5 mm²|1|290926|0|
+~T|IEH012b|Cable unipolar SZ1-K (AS+), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-K) de 2,5 mm² de sección, con aislamiento de compuesto termoestable especial ignífugo y cubierta de compuesto termoplástico a base de poliolefina con baja emisión de humos y gases corrosivos (Z1) de color naranja. Incluso accesorios y elementos de sujeción.
+Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IEH012b
+|mt35cun050b\\1
+\mo003\\0.014
+\mo102\\0.014
+\|
+~C|mt35cun050b|m|Cable unipolar SZ1-K (AS+), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1 según UNE-EN 50575, con conductor de cobre clase 5 (-K) de 2,5 mm² de sección, con aislamiento de compuesto termoestable especial ignífugo y cubierta de compuesto termoplástico a base de poliolefina con baja emisión de humos y gases corrosivos (Z1) de color naranja. Según UNE 21123-4.|0.434|290926|3|
+~C|IEM026|Ud|INTERRUPTOR SUPERFICIE ESTANCO|13.45|290926|0|
+~T|IEM026|Interruptor unipolar (1P) estanco, con grado de protección IP55, monobloc, gama básica, intensidad asignada 10 AX, tensión asignada 250 V, con tecla simple y caja, de color gris. Instalación en superficie.
+Incluye: Montaje, conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IEM026
+|mt33gbg107a\\1
+\mo003\\0.237
+\|
+~C|mt33gbg107a|Ud|Interruptor unipolar (1P) estanco, con grado de protección IP55 según IEC 60439, monobloc, de superficie, gama básica, intensidad asignada 10 AX, tensión asignada 250 V, con tecla simple y caja, de color gris, según EN 60669.|8.5|290926|3|
+~C|IEM066|Ud|BASE TOMA DE CORRIENTE ESTANCA|15.86|290926|0|
+~T|IEM066|Base de toma de corriente con contacto de tierra (2P+T), estanca, tipo Schuko, con grado de protección IP55, monobloc, gama básica, intensidad asignada 16 A, tensión asignada 250 V, con tapa y caja con tapa, de color gris. Instalación en superficie.
+Incluye: Montaje, conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IEM066
+|mt33gbg517a\\1
+\mo003\\0.237
+\|
+~C|mt33gbg517a|Ud|Base de toma de corriente con contacto de tierra (2P+T), estanca, tipo Schuko, con grado de protección IP55 según IEC 60439, monobloc, de superficie, gama básica, intensidad asignada 16 A, tensión asignada 250 V, con tapa y caja con tapa, de color gris.|10.909|290926|3|
+~C|IF#||INST. FONTANERÍA|515.84||0|
+~D|IF#
+|IFB010\\1
+\IFB005\\21.1
+\IFB005b\\25.4
+\IFW010\\2
+\IFW010b\\1
+\IFW030\\2
+\|
+~C|IFB010|Ud|ALIMENTACIÓN AGUA POTABLE|115.2|290926|0|
+~T|IFB010|Alimentación de agua potable, de 3,72 m de longitud, enterrada, formada por tubo de acero galvanizado estirado sin soldadura, serie M, de 1" DN 25 mm de diámetro y 3,2 mm de espesor, colocado sobre lecho de arena de 10 cm de espesor, en el fondo de la zanja previamente excavada, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 10 cm por encima de la generatriz superior de la tubería. Incluso protección de la tubería metálica con cinta anticorrosiva, accesorios y piezas especiales. Sin incluir la excavación ni el posterior relleno principal de las zanjas.
+Incluye: Replanteo y trazado. Eliminación de las tierras sueltas del fondo de la excavación. Vertido de la arena en el fondo de la zanja. Colocación de la cinta anticorrosiva en la tubería. Colocación de la tubería. Ejecución del relleno envolvente. Realización de pruebas de servicio.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+|
+~D|IFB010
+|mt01ara010a\\0.333
+\mt08tag015dg\\3.72
+\mt08tap010a\\12.04
+\mo020\\0.231
+\mo113\\0.231
+\mo008\\0.768
+\mo107\\0.768
+\|
+~C|mt01ara010a|m³|Arena con granulometría de 0 a 5 mm de diámetro, limpia.|14.003|290926|3|
+~C|mt08tag015dg|m|Tubo de acero galvanizado estirado sin soldadura, serie M, de 1" DN 25 mm de diámetro y 3,2 mm de espesor, según UNE-EN 10255, con el precio incrementado el 30% en concepto de accesorios y piezas especiales.|16.506|290926|3|
+~C|mt08tap010a|m|Cinta anticorrosiva, de 5 cm de ancho, para protección de materiales metálicos enterrados, según DIN 30672.|0.727|290926|3|
+~C|IFB005|m|TUBERIA ALIMENTACION AGUA POTABLE PE-Xa DIAM 20 MM|5.53|290926|0|
+~T|IFB005|Tubería para alimentación de agua potable, colocada superficialmente y fijada al paramento, formada por tubo de polietileno reticulado (PE-Xa), serie 5, de 20 mm de diámetro exterior, PN=6 atm y 1,9 mm de espesor, suministrado en rollos. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.
+Incluye: Replanteo y trazado. Colocación y fijación de tubo y accesorios.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IFB005
+|mt37tpu400b\\1
+\mt37tpu010bg\\1
+\mo008\\0.035
+\mo107\\0.035
+\|
+~C|mt37tpu400b|Ud|Material auxiliar para montaje y sujeción a la obra de las tuberías de polietileno reticulado (PE-Xa), serie 5, de 20 mm de diámetro exterior.|0.145|290926|3|
+~C|mt37tpu010bg|m|Tubo de polietileno reticulado (PE-Xa), serie 5, de 20 mm de diámetro exterior, PN=6 atm y 1,9 mm de espesor, suministrado en rollos, según UNE-EN ISO 15875-2, con el precio incrementado el 30% en concepto de accesorios y piezas especiales.|3.961|290926|3|
+~C|IFB005b|m|TUBERIA ALIMENTACION AGUA POTABLE PE-Xa DIAM 25 MM|7.91|290926|0|
+~T|IFB005b|Tubería para alimentación de agua potable, colocada superficialmente y fijada al paramento, formada por tubo de polietileno reticulado (PE-Xa), serie 5, de 25 mm de diámetro exterior, PN=6 atm y 2,3 mm de espesor, suministrado en rollos. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.
+Incluye: Replanteo y trazado. Colocación y fijación de tubo y accesorios.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IFB005b
+|mt37tpu400c\\1
+\mt37tpu010cg\\1
+\mo008\\0.045
+\mo107\\0.045
+\|
+~C|mt37tpu400c|Ud|Material auxiliar para montaje y sujeción a la obra de las tuberías de polietileno reticulado (PE-Xa), serie 5, de 25 mm de diámetro exterior.|0.216|290926|3|
+~C|mt37tpu010cg|m|Tubo de polietileno reticulado (PE-Xa), serie 5, de 25 mm de diámetro exterior, PN=6 atm y 2,3 mm de espesor, suministrado en rollos, según UNE-EN ISO 15875-2, con el precio incrementado el 30% en concepto de accesorios y piezas especiales.|5.856|290926|3|
+~C|IFW010|Ud|VALVULA DE CORTE 3/4"|13.55|290926|0|
+~T|IFW010|Válvula de esfera de latón niquelado para roscar de 3/4".
+Incluye: Replanteo. Colocación, conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IFW010
+|mt37sve010c\\1
+\mt37www010\\1
+\mo008\\0.127
+\mo107\\0.127
+\|
+~C|mt37sve010c|Ud|Válvula de esfera de latón niquelado para roscar de 3/4".|7.08|290926|3|
+~C|mt37www010|Ud|Material auxiliar para instalaciones de fontanería.|1.306|290926|3|
+~C|IFW010b|Ud|VALVULA DE CORTE 1"|19.82|290926|0|
+~T|IFW010b|Válvula de esfera de latón niquelado para roscar de 1".
+Incluye: Replanteo. Colocación, conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IFW010b
+|mt37sve010d\\1
+\mt37www010\\1
+\mo008\\0.165
+\mo107\\0.165
+\|
+~C|mt37sve010d|Ud|Válvula de esfera de latón niquelado para roscar de 1".|11.794|290926|3|
+~C|IFW030|Ud|GRIFO 3/4"|12.99|290926|0|
+~T|IFW030|Grifo de latón, de 3/4" de diámetro.
+Incluye: Replanteo. Colocación. Conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|IFW030
+|mt37sgl050b\\1
+\mt37www010\\1
+\mo008\\0.09
+\mo107\\0.09
+\|
+~C|mt37sgl050b|Ud|Grifo de latón, de 3/4" de diámetro.|8.017|290926|3|
+~C|II#||INST. ILUMINACIÓN|603.1||0|
+~D|II#
+|III075\\5
+\|
+~C|III075|Ud|CAMPANA LED SUSPENDIDA 388 MM DIAM 240W|118.25|290926|0|
+~T|III075|Campana LED para industria, no regulable, de 388 mm de diámetro y 200 mm de altura, de 240 W, alimentación a 220/240 V y 50-60 Hz, con lámpara LED SMD, temperatura de color 4000 K, cuerpo de aluminio extruido de color negro, haz de luz extensivo 120° y difusor de policarbonato, índice de deslumbramiento unificado menor de 19, índice de reproducción cromática mayor de 80, flujo luminoso 29336 lúmenes, grado de protección IP65, con cadena de acero de 1,5 m de longitud. Instalación suspendida.
+Incluye: Replanteo. Montaje, conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|III075
+|mt34clg010w\\1
+\mt34clg011a\\1
+\mo003\\0.097
+\mo102\\0.096
+\|
+~C|mt34clg010w|Ud|Campana LED para industria, no regulable, de 388 mm de diámetro y 200 mm de altura, de 240 W, alimentación a 220/240 V y 50-60 Hz, con lámpara LED SMD, temperatura de color 4000 K, cuerpo de aluminio extruido de color negro, haz de luz extensivo 120° y difusor de policarbonato, índice de deslumbramiento unificado menor de 19, índice de reproducción cromática mayor de 80, flujo luminoso 29336 lúmenes, grado de protección IP65.|111.375|290926|3|
+~C|mt34clg011a|Ud|Cadena de acero de 1,5 m de longitud, para instalación suspendida de campana LED.|2.939|290926|3|
+~C|IO#||INST. CONTRA INCENDIOS|828.51||0|
+~D|IO#
+|IOA010\\6
+\IOS010\\3
+\IOS020\\6
+\IOX010\\3
+\|
+~C|IOA010|Ud|ALUMBRADO EMERGENCIA ESTANCA|92.9|290926|0|
+~T|IOA010|Luminaria de emergencia estanca, con tubo lineal fluorescente, 8 W - G5, flujo luminoso 240 lúmenes, carcasa de 405x134x134 mm, clase I, IP65, con baterías de Ni-Cd de alta temperatura, autonomía de 1 h, alimentación a 230 V, tiempo de carga 24 h. Instalación en superficie en garaje. Incluso accesorios y elementos de fijación.
+Incluye: Replanteo. Fijación y nivelación. Montaje, conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+|
+~D|IOA010
+|mt34aem020b\\1
+\mo003\\0.125
+\mo102\\0.125
+\|
+~C|mt34aem020b|Ud|Luminaria de emergencia estanca, con tubo lineal fluorescente, 8 W - G5, flujo luminoso 240 lúmenes, carcasa de 405x134x134 mm, clase I, IP65, con baterías de Ni-Cd de alta temperatura, autonomía de 1 h, alimentación a 230 V, tiempo de carga 24 h. Incluso accesorios y elementos de fijación.|87.805|290926|3|
+~C|IOS010|Ud|SEÑALIZACIÓN EQUIPOS CONTRA INCENDIOS|10.98|290926|0|
+~T|IOS010|Placa de señalización de equipos contra incendios, de PVC fotoluminiscente, con categoría de fotoluminiscencia A según UNE 23035-4, de 210x210 mm. Incluso elementos de fijación.
+Incluye: Replanteo. Fijación al paramento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+|
+~D|IOS010
+|mt41sny010ga\\1
+\mo113\\0.278
+\|
+~C|mt41sny010ga|Ud|Placa de señalización de equipos contra incendios, de PVC fotoluminiscente, con categoría de fotoluminiscencia A según UNE 23035-4, de 210x210 mm, según UNE 23033-1. Incluso elementos de fijación.|5.631|290926|3|
+~C|IOS020|Ud|SEÑALIZACIÓN MEDIOS DE EVACUACION|13.98|290926|0|
+~T|IOS020|Placa de señalización de medios de evacuación, de PVC fotoluminiscente, con categoría de fotoluminiscencia A según UNE 23035-4, de 224x224 mm. Incluso elementos de fijación.
+Incluye: Replanteo. Fijación al paramento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+|
+~D|IOS020
+|mt41sny020da\\1
+\mo113\\0.278
+\|
+~C|mt41sny020da|Ud|Placa de señalización de medios de evacuación, de PVC fotoluminiscente, con categoría de fotoluminiscencia A según UNE 23035-4, de 224x224 mm, según UNE 23034. Incluso elementos de fijación.|8.632|290926|3|
+~C|IOX010|Ud|EXTINTOR ABC|46.01|290926|0|
+~T|IOX010|Extintor portátil de polvo químico ABC polivalente, con presión incorporada con nitrógeno, con 6 kg de agente extintor, de eficacia 27A-183B, con casco de acero con revestimiento interior resistente a la corrosión y acabado exterior con pintura epoxi color rojo, tubo sonda, válvula de palanca, anilla de seguridad, manómetro, base de plástico y manguera con boquilla difusora. Incluso soporte y accesorios de montaje.
+Incluye: Colocación y fijación del soporte. Colocación del extintor.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Proyecto.
+|
+~D|IOX010
+|mt41ixi110v\\1
+\mo113\\0.428
+\|
+~C|mt41ixi110v|Ud|Extintor portátil de polvo químico ABC polivalente, con presión incorporada con nitrógeno, con 6 kg de agente extintor, de eficacia 27A-183B, con casco de acero con revestimiento interior resistente a la corrosión y acabado exterior con pintura epoxi color rojo, tubo sonda, válvula de palanca, anilla de seguridad, manómetro, base de plástico y manguera con boquilla difusora, con soporte y accesorios de montaje, según UNE-EN 3.|37.767|290926|3|
+~C|IS#||INST. EVACUACIÓN AGUAS|894.77||0|
+~D|IS#
+|ASC010\\8.2
+\ASC010b\\6.5
+\ISB011\\11.6
+\UAI020\\2
+\UAA012\\1
+\|
+~C|ASC010|m|COLECTOR ENTERRADO PVC DIAM 110 MM|20.57|290926|0|
+~T|ASC010|Colector enterrado de red horizontal de saneamiento, sin arquetas, mediante sistema integral registrable, con una pendiente mínima del 2%, para la evacuación de aguas residuales y/o pluviales, formado por tubo de PVC liso, serie SN-4, rigidez anular nominal 4 kN/m², de 110 mm de diámetro exterior, con junta elástica, colocado sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 30 cm por encima de la generatriz superior de la tubería. Incluso accesorios, registros, uniones, piezas especiales y lubricante para montaje.
+Criterio de valoración económica: El precio no incluye la excavación ni el relleno principal.
+Incluye: Replanteo y trazado del conducto en planta y pendientes. Presentación en seco de tubos y piezas especiales. Vertido de la arena en el fondo de la zanja. Descenso y colocación de los colectores en el fondo de la zanja. Montaje, conexionado y comprobación de su correcto funcionamiento. Ejecución del relleno envolvente. Realización de pruebas de servicio.
+Criterio de medición de proyecto: Longitud medida en proyección horizontal, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en proyección horizontal, la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo los tramos ocupados por piezas especiales.|
+~D|ASC010
+|mt01ara010a\\0.299
+\mt11tpb020j\\1.05
+\mt11ade100a\\0.002
+\mt11tpb021j\\1
+\mq04dua020b\\0.025
+\mq02rop020\\0.182
+\mq02cia020j\\0.002
+\mo020\\0.043
+\mo113\\0.131
+\mo008\\0.075
+\mo107\\0.037
+\|
+~C|mt11tpb020j|m|Tubo de PVC liso, para saneamiento enterrado sin presión, serie SN-4, rigidez anular nominal 4 kN/m², de 110 mm de diámetro exterior y 2,7 mm de espesor, según UNE-EN 1401-1, incluso juntas de goma.|6.823|290926|3|
+~C|mt11ade100a|kg|Lubricante para unión mediante junta elástica de tubos y accesorios.|20.59|290926|3|
+~C|mt11tpb021j|Ud|Repercusión, por m de tubería, de accesorios, uniones y piezas especiales para tubo de PVC liso, para saneamiento enterrado sin presión, serie SN-4, de 110 mm de diámetro exterior.|2.306|290926|3|
+~C|mq02rop020|h|Pisón vibrante de guiado manual, de 80 kg, con placa de 30x30 cm, tipo rana.|3.846|290926|2|
+~C|ASC010b|m|COLECTOR ENTERRADO PVC DIAM 125 MM|24.47|290926|0|
+~T|ASC010b|Colector enterrado de red horizontal de saneamiento, sin arquetas, mediante sistema integral registrable, con una pendiente mínima del 2%, para la evacuación de aguas residuales y/o pluviales, formado por tubo de PVC liso, serie SN-4, rigidez anular nominal 4 kN/m², de 125 mm de diámetro exterior, con junta elástica, colocado sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 30 cm por encima de la generatriz superior de la tubería. Incluso accesorios, registros, uniones, piezas especiales y lubricante para montaje.
+Criterio de valoración económica: El precio no incluye la excavación ni el relleno principal.
+Incluye: Replanteo y trazado del conducto en planta y pendientes. Presentación en seco de tubos y piezas especiales. Vertido de la arena en el fondo de la zanja. Descenso y colocación de los colectores en el fondo de la zanja. Montaje, conexionado y comprobación de su correcto funcionamiento. Ejecución del relleno envolvente.
+Criterio de medición de proyecto: Longitud medida en proyección horizontal, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en proyección horizontal, la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo los tramos ocupados por piezas especiales.|
+~D|ASC010b
+|mt01ara010a\\0.313
+\mt11tpb020k\\1.05
+\mt11ade100a\\0.002
+\mt11tpb021k\\1
+\mq04dua020b\\0.026
+\mq02rop020\\0.192
+\mq02cia020j\\0.003
+\mo020\\0.049
+\mo113\\0.138
+\mo008\\0.086
+\mo107\\0.042
+\|
+~C|mt11tpb020k|m|Tubo de PVC liso, para saneamiento enterrado sin presión, serie SN-4, rigidez anular nominal 4 kN/m², de 125 mm de diámetro exterior y 3,1 mm de espesor, según UNE-EN 1401-1, incluso juntas de goma.|8.946|290926|3|
+~C|mt11tpb021k|Ud|Repercusión, por m de tubería, de accesorios, uniones y piezas especiales para tubo de PVC liso, para saneamiento enterrado sin presión, serie SN-4, de 125 mm de diámetro exterior.|3.018|290926|3|
+~C|ISB011|m|BAJANTE EXTERIOR PVC DIAM 110 MM|10.84|290926|0|
+~T|ISB011|Bajante exterior de la red de evacuación de aguas pluviales, formada por tubo de PVC, serie B, de 110 mm de diámetro y 3,2 mm de espesor; unión pegada con adhesivo. Incluso líquido limpiador, adhesivo para tubos y accesorios de PVC, material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.
+Incluye: Replanteo del recorrido de la bajante y de la situación de los elementos de sujeción. Presentación en seco de los tubos. Fijación del material auxiliar para montaje y sujeción a la obra. Montaje, conexionado y comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|ISB011
+|mt36tit400g\\1
+\mt36tit010ge\\1
+\mt11var009\\0.016
+\mt11var010\\0.008
+\mo008\\0.123
+\mo107\\0.061
+\|
+~C|mt36tit400g|Ud|Material auxiliar para montaje y sujeción a la obra de las tuberías de PVC, serie B, de 110 mm de diámetro.|0.41|290926|3|
+~C|mt36tit010ge|m|Tubo de PVC, serie B, de 110 mm de diámetro y 3,2 mm de espesor, según UNE-EN 1329-1, con el precio incrementado el 20% en concepto de accesorios y piezas especiales.|5.685|290926|3|
+~C|mt11var009|l|Líquido limpiador para pegado mediante adhesivo de tubos y accesorios de PVC.|36.633|290926|3|
+~C|mt11var010|l|Adhesivo para tubos y accesorios de PVC.|46.682|290926|3|
+~C|UAI020|Ud|IMBORNAL PREFABRICADO|105.32|290926|0|
+~T|UAI020|Suministro y montaje de imbornal prefabricado de hormigón fck=25 MPa, de 60x30x75 cm de medidas interiores, para recogida de aguas pluviales, colocado sobre solera de hormigón en masa HM-20/P/20/X0 de 10 cm de espesor y rejilla de fundición dúctil normalizada, clase C-250 según UNE-EN 124, compatible con superficies de adoquín, hormigón o asfalto en caliente, abatible y antirrobo, con marco de fundición del mismo tipo, enrasada al pavimento. Totalmente instalado y conexionado a la red general de desagüe.
+Criterio de valoración económica: El precio incluye el relleno del trasdós con material granular, pero no incluye la excavación.
+Incluye: Replanteo y trazado del imbornal en planta y alzado. Excavación. Eliminación de las tierras sueltas del fondo de la excavación. Vertido y compactación del hormigón en formación de solera. Colocación del imbornal prefabricado. Empalme y rejuntado del imbornal al colector. Relleno del trasdós. Colocación del marco y la rejilla.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|UAI020
+|mt11arh011b\\1
+\mt11rej010b\\1
+\mt10hmf010tLc\\0.054
+\mt01arr010a\\0.697
+\mo041\\0.444
+\mo087\\0.444
+\|
+~C|mt11arh011b|Ud|Imbornal con fondo y salida frontal, registrable, prefabricada de hormigón fck=25 MPa, de 60x30x75 cm de medidas interiores, para saneamiento.|34.78|290926|3|
+~C|mt11rej010b|Ud|Marco y rejilla de fundición dúctil, clase C-250 según UNE-EN 124, abatible y provista de cadena antirrobo, de 400x400 mm, para imbornal, incluso revestimiento de pintura bituminosa y relieves antideslizantes en la parte superior.|40.538|290926|3|
+~C|mt10hmf010tLc|m³|Hormigón HM-20/P/20/X0, fabricado en central.|80.277|290926|3|
+~C|mt01arr010a|t|Grava de cantera, de 19 a 25 mm de diámetro.|11.261|290926|3|
+~C|mo041|h|Oficial 1ª construcción de obra civil.|20.32|240826|1|
+~C|UAA012|Ud|ARQUETA PREFABRICADA DECANTADORA|213.07|290926|0|
+~T|UAA012|Arqueta decantadora enterrada, de PVC, con un cuerpo de Ø 250 mm, tres entradas (dos de Ø 110 mm y una de Ø 160 mm) y una salida de Ø 160 mm, sobre solera de hormigón en masa HM-20/B/20/X0 de 20 cm de espesor, con tapa prefabricada de PVC y cierre hermético al paso de los olores mefíticos.
+Criterio de valoración económica: El precio no incluye la excavación ni el relleno del trasdós.
+Incluye: Replanteo. Vertido y compactación del hormigón en formación de solera. Colocación de la arqueta prefabricada. Conexionado de los colectores a la arqueta. Colocación de la tapa y los accesorios. Comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|UAA012
+|mt10hmf010tLb\\0.061
+\mt11avg030a\\1
+\mo041\\0.442
+\mo087\\0.326
+\|
+~C|mt10hmf010tLb|m³|Hormigón HM-20/B/20/X0, fabricado en central.|84.203|290926|3|
+~C|mt11avg030a|Ud|Sistema modular de elementos de PVC, para realización de arqueta de paso decantadora, con un cuerpo de Ø 250 mm, tres entradas (dos de Ø 110 mm y una de Ø 160 mm) y una salida de Ø 160 mm.|192.486|290926|3|
+~C|N#||AISLAMIENTOS - IMPERMEABILIZACIONES.|284.67||0|
+~D|N#
+|NGI010\\215.66
+\|
+~C|NGI010|m²|LAMINA SEPARADORA DE POLIETILENO|1.29|290926|0|
+~T|NGI010|Capa separadora en cimentación: film de polietileno de 0,05 mm de espesor y 46 g/m² de masa superficial. Colocación en obra: con solapes, directamente sobre el terreno, sobre un encachado o sobre una superficie de hormigón.
+Incluye: Colocación de la capa separadora.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, incluyendo las entregas y los solapes.|
+~D|NGI010
+|mt16png010a\\1.4
+\mo029\\0.018
+\mo067\\0.035
+\|
+~C|mt16png010a|m²|Film de polietileno de 0,05 mm de espesor y 46 g/m² de masa superficial.|0.167|290926|3|
+~C|mo029|h|Oficial 1ª aplicador de láminas impermeabilizantes.|20.32|020326|1|
+~C|mo067|h|Ayudante aplicador de láminas impermeabilizantes.|19.83|020326|1|
+~C|R#||REVESTIMIENTOS - ACABADOS.|7038.06||0|
+~D|R#
+|ANS010\\228.36
+\|
+~C|ANS010|m²|SOLERA HM-20/B/20/X0 E=20CM + MALLA ELECTROSOLDADA ME 20x20 Ø 6-6 B 500 T 6x2,20 + PULIDO SUPERFICIE|30.22|290926|0|
+~T|ANS010|Solera de hormigón con malla electrosoldada de 20 cm de espesor, realizada con hormigón HM-20/B/20/X0 fabricado en central y vertido desde camión, con malla electrosoldada superior como armadura de reparto, ME 20x20 Ø 6-6 B 500 T 6x2,20 UNE-EN 10080, extendido y vibrado manual mediante regla vibrante, con acabado superficial mediante fratasadora mecánica; con juntas de retracción de 8 mm de espesor, mediante corte con disco de diamante. Incluso panel de poliestireno expandido de 3 cm de espesor, para la ejecución de juntas de dilatación.
+Criterio de valoración económica: El precio no incluye la base de la solera.
+Incluye: Preparación de la superficie de apoyo del hormigón. Replanteo de las juntas de construcción y de dilatación. Tendido de niveles mediante toques, maestras de hormigón o reglas. Riego de la superficie base. Formación de juntas de construcción y de juntas perimetrales de dilatación. Colocación de la malla electrosoldada con separadores homologados. Conexionado, anclaje y emboquillado de las redes de instalaciones proyectadas. Vertido, extendido y vibrado del hormigón. Conexión de los elementos exteriores. Curado del hormigón. Fratasado mecánico de la superficie. Replanteo de las juntas de retracción. Corte del hormigón. Limpieza final de las juntas de retracción.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto, sin deducir la superficie ocupada por los pilares situados dentro de su perímetro.|
+~D|ANS010
+|mt07aco020n\\2
+\mt07ame010i\\1.2
+\mt10hmf010tLb\\0.21
+\mt16pea020c\\0.05
+\mq06vib020\\0.086
+\mq06fra010\\0.541
+\mq06cor020\\0.198
+\mo112\\0.053
+\mo020\\0.087
+\mo113\\0.087
+\mo077\\0.044
+\|
+~C|mt07aco020n|Ud|Separador homologado para malla electrosoldada superior.|0.611|290926|3|
+~C|mt07ame010i|m²|Malla electrosoldada ME 20x20 Ø 6-6 B 500 T 6x2,20 UNE-EN 10080.|2.201|290926|3|
+~C|mt16pea020c|m²|Panel rígido de poliestireno expandido, según UNE-EN 13163, mecanizado lateral recto, de 30 mm de espesor, resistencia térmica 0,8 m²K/W, conductividad térmica 0,036 W/(mK), para junta de dilatación.|1.159|290926|3|
+~C|mq06vib020|h|Regla vibrante de 3 m.|3.033|290926|2|
+~C|mq06fra010|h|Fratasadora mecánica de hormigón.|3.295|290926|2|
+~C|mq06cor020|h|Equipo para corte de juntas en soleras de hormigón.|6.22|290926|2|
+~C|mo077|h|Ayudante construcción.|19.83|260226|1|
+~C|X#||CALIDAD - ENSAYOS.|119.43||0|
+~D|X#
+|XEH016\\1
+\XEB010\\1
+\|
+~C|XEH016|Ud|ENSAYO HORMIGON|78.75|190724|0|
+~T|XEH016|Ensayo a realizar en laboratorio acreditado en el área técnica correspondiente, sobre una muestra de hormigón fresco, tomada en obra según UNE-EN 12350-1, para la determinación de las siguientes características: consistencia del hormigón fresco mediante el método de asentamiento del cono de Abrams según UNE-EN 12350-2 y resistencia característica a compresión del hormigón endurecido con fabricación y curado de tres probetas probetas cilíndricas de 15x30 cm según UNE-EN 12390-2, refrentado y rotura a compresión de las mismas según UNE-EN 12390-3. Incluso desplazamiento a obra, toma de muestra e informe de resultados.
+Incluye: Desplazamiento a obra. Toma de muestras. Realización de ensayos. Redacción de informe de los resultados de los ensayos realizados.
+Criterio de medición de proyecto: Ensayo a realizar, según documentación del Plan de control de calidad.|
+~D|XEH016
+|mt49hob025b\\1
+\|
+~C|mt49hob025b|Ud|Ensayo para determinar la consistencia del hormigón fresco mediante el método de asentamiento del cono de Abrams según UNE-EN 12350-2 y la resistencia característica a compresión del hormigón endurecido con fabricación y curado de tres probetas cilíndricas de 15x30 cm según UNE-EN 12390-2, con refrentado y rotura a compresión según UNE-EN 12390-3, incluso desplazamiento a obra, toma de muestra de hormigón fresco según UNE-EN 12350-1 e informe de resultados.|78.75|290926|3|
+~C|XEB010|Ud|ENSAYO HIERRO|38.33|190724|0|
+~T|XEB010|Ensayo a realizar en laboratorio acreditado en el área técnica correspondiente, sobre una muestra de dos barras corrugadas de acero de un mismo lote, tomada en obra, para la determinación de las siguientes características: sección media equivalente según UNE-EN ISO 15630-1, características geométricas del corrugado según UNE-EN 10080, doblado/desdoblado según UNE-EN ISO 15630-1. Incluso desplazamiento a obra, toma de muestra e informe de resultados.
+Incluye: Desplazamiento a obra. Toma de muestras. Realización de ensayos. Redacción de informe de los resultados de los ensayos realizados.
+Criterio de medición de proyecto: Ensayo a realizar, según documentación del Plan de control de calidad.|
+~D|XEB010
+|mt49arb040\\1
+\mt49arb010\\1
+\mt49arb020\\1
+\|
+~C|mt49arb040|Ud|Ensayo para determinar la sección media equivalente sobre una muestra de dos barras corrugadas de acero del mismo lote, según UNE-EN ISO 15630-1, incluso desplazamiento a obra, toma de muestra e informe de resultados.|12.316|290926|3|
+~C|mt49arb010|Ud|Ensayo para determinar las características geométricas del corrugado sobre una muestra de dos barras corrugadas de acero del mismo lote, según UNE-EN 10080, incluso desplazamiento a obra, toma de muestra e informe de resultados.|18.243|290926|3|
+~C|mt49arb020|Ud|Ensayo para determinar la presencia o ausencia de grietas mediante doblado/desdoblado sobre una muestra de dos barras corrugadas de acero del mismo lote, según UNE-EN ISO 15630-1, incluso desplazamiento a obra, toma de muestra e informe de resultados.|7.77|290926|3|
+~C|G#||GESTIÓN DE RESIDUOS.|1753.82||0|
+~D|G#
+|GRB010f\\1
+\GRB010c\\1
+\GRB010\\2
+\GRA010f\\1
+\GRA010c\\1
+\GRA010\\2
+\GTA020\\60
+\GTB020\\60
+\GRA020\\40
+\GRB020\\40
+\|
+~C|GRB010f|Ud|CANON VERTIDO CONTENEDOR 7 M3 PAPEL - CARTON|91.88||0|
+~T|GRB010f|Canon de vertido por entrega de contenedor de 7 m³ con residuos inertes de papel y cartón, producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.
+Criterio de valoración económica: El precio no incluye el servicio de entrega, el alquiler, la recogida en obra del contenedor ni el transporte.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente entregadas según especificaciones de Proyecto.
+|
+~D|GRB010f
+|mq04res020gK\\1
+\|
+~C|mq04res020gK|Ud|Canon de vertido por entrega de contenedor de 7 m³ con residuos inertes de papel y cartón, producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.|91.884|290926|2|
+~C|GRB010c|Ud|CANON VERTIDO CONTENEDOR 7 M3 MADERA|91.88||0|
+~T|GRB010c|Canon de vertido por entrega de contenedor de 7 m³ con residuos inertes de madera producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.
+Criterio de valoración económica: El precio no incluye el servicio de entrega, el alquiler, la recogida en obra del contenedor ni el transporte.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente entregadas según especificaciones de Proyecto.
+|
+~D|GRB010c
+|mq04res020dK\\1
+\|
+~C|mq04res020dK|Ud|Canon de vertido por entrega de contenedor de 7 m³ con residuos inertes de madera producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.|91.884|290926|2|
+~C|GRB010|Ud|CANON VERTIDO CONTENEDOR 7 M3 HORMIGONES|47.25||0|
+~T|GRB010|Canon de vertido por entrega de contenedor de 7 m³ con residuos inertes de hormigones, morteros y prefabricados producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.
+Criterio de valoración económica: El precio no incluye el servicio de entrega, el alquiler, la recogida en obra del contenedor ni el transporte.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente entregadas según especificaciones de Proyecto.
+|
+~D|GRB010
+|mq04res020aK\\1
+\|
+~C|mq04res020aK|Ud|Canon de vertido por entrega de contenedor de 7 m³ con residuos inertes de hormigones, morteros y prefabricados, producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.|47.254|290926|2|
+~C|GRA010f|Ud|TRANSPORTE RESIDUOS INTERTES 7M3 PAPEL - CARTON|77.79||0|
+~T|GRA010f|Transporte de residuos inertes de papel y cartón, producidos en obras de construcción y/o demolición, con contenedor de 7 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.
+Incluye: Carga a camión del contenedor. Transporte de residuos de construcción a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente transportadas según especificaciones de Proyecto.
+|
+~D|GRA010f
+|mq04res010hpa\\1
+\|
+~C|mq04res010hpa|Ud|Carga y cambio de contenedor de 7 m³, para recogida de residuos inertes de papel y cartón, producidos en obras de construcción y/o demolición, colocado en obra a pie de carga, incluso servicio de entrega y alquiler.|77.794|290926|2|
+~C|GRA010c|Ud|TRANSPORTE RESIDUOS INTERTES 7M3 MADERA|77.79||0|
+~T|GRA010c|Transporte de residuos inertes de madera producidos en obras de construcción y/o demolición, con contenedor de 7 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.
+Incluye: Carga a camión del contenedor. Transporte de residuos de construcción a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente transportadas según especificaciones de Proyecto.
+|
+~D|GRA010c
+|mq04res010epa\\1
+\|
+~C|mq04res010epa|Ud|Carga y cambio de contenedor de 7 m³, para recogida de residuos inertes de madera producidos en obras de construcción y/o demolición, colocado en obra a pie de carga, incluso servicio de entrega y alquiler.|77.794|290926|2|
+~C|GRA010|Ud|TRANSPORTE RESIDUOS INTERTES 7M3 HORMIGONES|77.39||0|
+~T|GRA010|Transporte de residuos inertes de hormigones, morteros y prefabricados producidos en obras de construcción y/o demolición, con contenedor de 7 m³, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos. Incluso servicio de entrega, alquiler y recogida en obra del contenedor.
+Incluye: Carga a camión del contenedor. Transporte de residuos de construcción a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente transportadas según especificaciones de Proyecto.
+|
+~D|GRA010
+|mq04res010bpa\\1
+\|
+~C|mq04res010bpa|Ud|Carga y cambio de contenedor de 7 m³, para recogida de residuos inertes de hormigones, morteros y prefabricados, producidos en obras de construcción y/o demolición, colocado en obra a pie de carga, incluso servicio de entrega y alquiler.|77.391|290926|2|
+~C|GTA020|m³|TRANSPORTE TIERRA CAMIÓN M3|4.28|100424|0|
+~T|GTA020|Transporte de tierras con camión de los productos procedentes de la excavación de cualquier tipo de terreno a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a una distancia máxima de 20 km.
+Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+Incluye: Transporte de tierras a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, con protección de las mismas mediante su cubrición con lonas o toldos.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de las excavaciones, incrementadas cada una de ellas por su correspondiente coeficiente de esponjamiento, de acuerdo con el tipo de terreno considerado.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de tierras realmente transportado según especificaciones de Proyecto.|
+~D|GTA020
+|mq04cab010c\\0.097
+\|
+~C|GTB020|m³|CANON TIERRA CAMIÓN M3|2.14|100424|0|
+~T|GTB020|Canon de vertido por entrega de tierras procedentes de la excavación, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.
+Criterio de valoración económica: El precio no incluye el transporte.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen medido sobre las secciones teóricas de las excavaciones, incrementadas cada una de ellas por su correspondiente coeficiente de esponjamiento, de acuerdo con el tipo de terreno considerado.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de tierras realmente entregado según especificaciones de Proyecto.|
+~D|GTB020
+|mq04res035a\\1.02
+\|
+~C|mq04res035a|m³|Canon de vertido por entrega de tierras procedentes de la excavación, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.|2.1|290926|2|
+~C|GRA020|m³|TRANSPORTE HORMIGON CAMIÓN M3|12.23|240826|0|
+~T|GRA020|Transporte con camión de residuos inertes de hormigones, morteros y prefabricados producidos en obras de construcción y/o demolición, a vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos, situado a 20 km de distancia.
+Criterio de valoración económica: El precio incluye el tiempo de espera en obra durante las operaciones de carga, el viaje de ida, la descarga y el viaje de vuelta, pero no incluye la carga en obra.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente transportado según especificaciones de Proyecto.|
+~D|GRA020
+|mq04cap020aa\\0.23
+\|
+~C|mq04cap020aa|h|Camión de transporte de 10 t con una capacidad de 8 m³ y 2 ejes.|53.17|290926|2|
+~C|GRB020|m³|CANON HORMIGON CAMIÓN M3|6.41|240826|0|
+~T|GRB020|Canon de vertido por entrega de residuos inertes de hormigones, morteros y prefabricados producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.
+Criterio de valoración económica: El precio no incluye el transporte.
+Incluye: Nada.
+Criterio de medición de proyecto: Volumen teórico, estimado a partir del peso y la densidad aparente de los diferentes materiales que componen los residuos, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, incluyendo el esponjamiento, el volumen de residuos realmente entregado según especificaciones de Proyecto.|
+~D|GRB020
+|mq04res025aa\\1.02
+\|
+~C|mq04res025aa|m³|Canon de vertido por entrega de residuos inertes de hormigones, morteros y prefabricados, producidos en obras de construcción y/o demolición, en vertedero específico, instalación de tratamiento de residuos de mampostero de albañil de construcción y demolición externa a la obra o centro de valorización o eliminación de residuos.|6.289|290926|2|
+~C|Y#||SEGURIDAD Y SALUD.|1562.81||0|
+~D|Y#
+|YSB050\\98
+\YPC010\\3
+\YPC005\\3
+\YIC010\\5
+\YIJ010\\5
+\YIM010\\5
+\YIO010\\5
+\YIV020\\10
+\YSS020\\1
+\YSS030\\1
+\YSS031\\1
+\YSS032\\1
+\YSS033\\1
+\YSS034\\1
+\YCI030\\250
+\YCF014\\44
+\|
+~C|YSB050|m|CINTA REFLECTANTE 10 M|1.43|290926|0|
+~T|YSB050|Cinta reflectante para balizamiento, de material plástico, de 10 cm de anchura, impresa por ambas caras en franjas de color amarillo y negro.|
+~D|YSB050
+|mt50bal010h\\1.1
+\mo120\\0.058
+\|
+~C|mt50bal010h|m|Cinta reflectante para balizamiento, de material plástico, de 10 cm de anchura y 0,1 mm de espesor, impresa por ambas caras en franjas de color amarillo y negro.|0.286|290926|3|
+~C|mo120|h|Peón Seguridad y Salud.|19.25|051020|1|
+~C|YPC010|Ud|ALQUILER MENSUAL CASETA PREFABRICADA|129.41|051020|0|
+~T|YPC010|Alquiler mensual de caseta prefabricada para aseos en obra, de 3,45x2,05x2,30 m (7,00 m²).|
+~D|YPC010
+|mt50cas010d\\1
+\|
+~C|mt50cas010d|Ud|Mes de alquiler de caseta prefabricada para aseos en obra, de 3,45x2,05x2,30 m (7,00 m²), compuesta por: estructura metálica mediante perfiles conformados en frío; cerramiento de chapa nervada y galvanizada con terminación de pintura prelacada; cubierta de chapa galvanizada ondulada reforzada con perfil de acero; aislamiento interior con lana de vidrio combinada con poliestireno expandido; instalaciones de fontanería, saneamiento y electricidad y fuerza con toma exterior a 230 V; tubos fluorescentes y punto de luz exterior; termo eléctrico de 50 litros de capacidad; ventanas correderas de aluminio anodizado, con luna de 6 mm y rejas; puerta de entrada de chapa galvanizada de 1 mm con cerradura; suelo contrachapado hidrófugo con capa fenólica antideslizante; revestimiento de tablero melaminado en paredes; inodoro, plato de ducha y lavabo de tres grifos, de fibra de vidrio con terminación de gel-coat blanco y pintura antideslizante; puerta de madera en inodoro y cortina en ducha. Según R.D. 1627/1997.|129.408|290926|3|
+~C|YPC005|Ud|ALQUILER MENSUAL ASEO PORTATIL|102.97|051020|0|
+~T|YPC005|Alquiler mensual de aseo portátil de polietileno, de 1,20x1,20x2,35 m, color gris, sin conexiones.|
+~D|YPC005
+|mt50cas005a\\1
+\|
+~C|mt50cas005a|Ud|Mes de alquiler de aseo portátil de polietileno, de 1,20x1,20x2,35 m, color gris, sin conexiones, con inodoro químico anaerobio con sistema de descarga de bomba de pie, espejo, puerta con cerradura y techo translúcido para entrada de luz exterior.|102.968|290926|3|
+~C|YIC010|Ud|CASCO CONTRA GOLPES|0.32|051020|0|
+~T|YIC010|Casco contra golpes, amortizable en 10 usos.|
+~D|YIC010
+|mt50epc010hj\\0.1
+\|
+~C|mt50epc010hj|Ud|Casco contra golpes, EPI de categoría II, según EN 812, cumpliendo todos los requisitos de seguridad según el R.D. 1407/1992.|3.244|290926|3|
+~C|YIJ010|Ud|PANTALLA PROTECCIÓN FACIAL|5.64|051020|0|
+~T|YIJ010|Pantalla de protección facial, de uso básico, amortizable en 5 usos.|
+~D|YIJ010
+|mt50epj010aie\\0.2
+\|
+~C|mt50epj010aie|Ud|Pantalla de protección facial, de uso básico, EPI de categoría II, según UNE-EN 166, cumpliendo todos los requisitos de seguridad según el R.D. 1407/1992.|28.202|290926|3|
+~C|YIM010|Ud|GUANTES RIESGOS MECÁNICOS|4.7|051020|0|
+~T|YIM010|Par de guantes contra riesgos mecánicos amortizable en 4 usos.|
+~D|YIM010
+|mt50epm010cd\\0.25
+\|
+~C|mt50epm010cd|Ud|Par de guantes contra riesgos mecánicos, EPI de categoría II, según UNE-EN 420 y UNE-EN 388, cumpliendo todos los requisitos de seguridad según el R.D. 1407/1992.|18.815|290926|3|
+~C|YIO010|Ud|JUEGO DE OREJERAS PROTECCIÓN RUIDOS|7.85|051020|0|
+~T|YIO010|Juego de orejeras, estándar, con atenuación acústica de 33 dB, amortizable en 10 usos.|
+~D|YIO010
+|mt50epo010fj\\0.1
+\|
+~C|mt50epo010fj|Ud|Juego de orejeras, estándar, con atenuación acústica de 33 dB, EPI de categoría II, según UNE-EN 352-1 y UNE-EN 458, cumpliendo todos los requisitos de seguridad según el R.D. 1407/1992.|78.513|290926|3|
+~C|YIV020|Ud|MASCARILLA AUTOFILTRANTE FFP2|4.45|051020|0|
+~T|YIV020|Mascarilla autofiltrante contra partículas, FFP2, amortizable en 1 uso.|
+~D|YIV020
+|mt50epv020da\\1
+\|
+~C|mt50epv020da|Ud|Mascarilla autofiltrante contra partículas, FFP2, EPI de categoría III, según UNE-EN 149, cumpliendo todos los requisitos de seguridad según el R.D. 1407/1992.|4.449|290926|3|
+~C|YSS020|Ud|CARTEL RIESGOS INDICATIVOS PVC 990x670MM|8.44|290926|0|
+~T|YSS020|Cartel general indicativo de riesgos, de PVC serigrafiado, de 990x670 mm, amortizable en 3 usos, fijado con bridas.|
+~D|YSS020
+|mt50les020a\\0.333
+\mt50spr046\\6
+\mo120\\0.168
+\|
+~C|mt50les020a|Ud|Cartel general indicativo de riesgos, de PVC serigrafiado, de 990x670 mm, con 6 orificios de fijación.|15.146|290926|3|
+~C|mt50spr046|Ud|Brida de nylon, de 4,8x200 mm.|0.028|290926|3|
+~C|YSS030|Ud|SEÑAL ADVERTENCIA PVC 297x210 MM|3.91|290926|0|
+~T|YSS030|Señal de advertencia, de PVC serigrafiado, de 297x210 mm, con pictograma negro de forma triangular sobre fondo amarillo, amortizable en 3 usos, fijada con bridas.|
+~D|YSS030
+|mt50les030fa\\0.333
+\mt50spr046\\4
+\mo120\\0.123
+\|
+~C|mt50les030fa|Ud|Señal de advertencia, de PVC serigrafiado, de 297x210 mm, con pictograma negro de forma triangular sobre fondo amarillo, con 4 orificios de fijación, según R.D. 485/1997.|4.29|290926|3|
+~C|YSS031|Ud|SEÑAL PROHIBICIÓN PVC 297x210 MM|3.91|290926|0|
+~T|YSS031|Señal de prohibición, de PVC serigrafiado, de 297x210 mm, con pictograma negro de forma circular sobre fondo blanco, amortizable en 3 usos, fijada con bridas.|
+~D|YSS031
+|mt50les030nb\\0.333
+\mt50spr046\\4
+\mo120\\0.123
+\|
+~C|mt50les030nb|Ud|Señal de prohibición, de PVC serigrafiado, de 297x210 mm, con pictograma negro de forma circular sobre fondo blanco, con 4 orificios de fijación, según R.D. 485/1997.|4.29|290926|3|
+~C|YSS032|Ud|SEÑAL OBLIGACION PVC 297x210 MM|3.91|290926|0|
+~T|YSS032|Señal de obligación, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma circular sobre fondo azul, amortizable en 3 usos, fijada con bridas.|
+~D|YSS032
+|mt50les030vb\\0.333
+\mt50spr046\\4
+\mo120\\0.123
+\|
+~C|mt50les030vb|Ud|Señal de obligación, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma circular sobre fondo azul, con 4 orificios de fijación, según R.D. 485/1997.|4.29|290926|3|
+~C|YSS033|Ud|SEÑAL EXTINCIÓN PVC 297x210 MM|4.43|290926|0|
+~T|YSS033|Señal de extinción, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma rectangular sobre fondo rojo, amortizable en 3 usos, fijada con bridas.|
+~D|YSS033
+|mt50les030Dc\\0.333
+\mt50spr046\\4
+\mo120\\0.123
+\|
+~C|mt50les030Dc|Ud|Señal de extinción, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma rectangular sobre fondo rojo, con 4 orificios de fijación, según R.D. 485/1997.|5.848|290926|3|
+~C|YSS034|Ud|SEÑAL EVACUACIÓN SALVAMENTO PVC 297x210 MM|4.43|290926|0|
+~T|YSS034|Señal de evacuación, salvamento y socorro, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma rectangular sobre fondo verde, amortizable en 3 usos, fijada con bridas.|
+~D|YSS034
+|mt50les030Lc\\0.333
+\mt50spr046\\4
+\mo120\\0.123
+\|
+~C|mt50les030Lc|Ud|Señal de evacuación, salvamento y socorro, de PVC serigrafiado, de 297x210 mm, con pictograma blanco de forma rectangular sobre fondo verde, con 4 orificios de fijación, según R.D. 485/1997.|5.848|290926|3|
+~C|YCI030|m²|RED SEGURIDAD BAJO FORJADO|1.4|290926|0|
+~T|YCI030|Red de seguridad UNE-EN 1263-1 S A2 M100 Q M, de poliamida de alta tenacidad, anudada, de color blanco, bajo forjado unidireccional o reticular con sistema de encofrado continuo, para una altura máxima de caída de 1 m, amortizable en 10 puestas, sujeta a los puntales que soportan el encofrado mediante ganchos tipo S de acero galvanizado, amortizables en 8 usos. Incluso cuerda de unión de polipropileno, para unir las redes.
+Incluye: Colocación de los ganchos de sujeción en los puntales. Fijación de la red a los ganchos. Desmontaje del conjunto. Transporte hasta el lugar de almacenaje o retirada a contenedor.
+Criterio de medición de proyecto: Superficie medida según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá la superficie realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|YCI030
+|mt50sph010ba\\0.1
+\mt50spr170a\\0.2
+\mt50spr140a\\0.5
+\mo119\\0.031
+\mo120\\0.03
+\|
+~C|mt50sph010ba|m²|Red de seguridad UNE-EN 1263-1 S A2 M100 Q M, de poliamida de alta tenacidad, anudada, de color blanco. Cuerda de red de calibre 4,5 mm. Energía de la red A2 (entre 2,2 y 4,4 kJ). Configuración de la red cuadrada, con cuerda perimetral de polipropileno de 16 mm de diámetro.|0.986|290926|3|
+~C|mt50spr170a|m|Cuerda de unión UNE-EN 1263-1 N de polipropileno de alta tenacidad, con tratamiento a los rayos UV, D=8 mm y carga de rotura superior a 7,5 kN.|0.055|290926|3|
+~C|mt50spr140a|Ud|Gancho de fijación tipo S de 7 mm de diámetro, de acero galvanizado en caliente.|0.164|290926|3|
+~C|mo119|h|Oficial 1ª Seguridad y Salud.|20.32|100424|1|
+~C|YCF014|m|SISTEMA PROVISIONAL PROTECCION BORDE FORJADO|4.05|290926|0|
+~T|YCF014|Sistema provisional de protección de borde de forjado, clase A, en cubiertas inclinadas con alero, de 1 m de altura mínima sobre la superficie de trabajo, que permite una inclinación de hasta 15° respecto al plano vertical y proporciona resistencia sólo para cargas estáticas y para superficies de trabajo con un ángulo de inclinación máximo de 10°, formado por: barandilla principal de tubo de acero de 25 mm de diámetro y 1400 mm de longitud, amortizable en 150 usos; barandilla intermedia de tubo de acero de 25 mm de diámetro y 1400 mm de longitud, dispuesta de manera que una esfera de 470 mm no pase a través de cualquier apertura, amortizable en 150 usos; rodapié metálico de 3 m de longitud, que tenga el borde superior al menos 15 cm por encima de la superficie de trabajo, amortizable en 150 usos y guardacuerpos de seguridad, compuesto por tubo rectangular metálico de 1,5 m de longitud y una base fija formada por placa metálica para la fijación al paramento, tubo rectangular metálico con perforaciones para permitir el desplazamiento del tubo vertical y tubo metálico de refuerzo para estabilizar la base, separados entre sí una distancia máxima de 1,4 m, amortizables en 20 usos.
+Incluye: Fijación de la placa al paramento. Colocación de los guardacuerpos. Colocación de la barandilla principal. Colocación de la barandilla intermedia. Colocación del rodapié. Desmontaje del conjunto. Transporte hasta el lugar de almacenaje o retirada a contenedor.
+Criterio de medición de proyecto: Longitud medida según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá la longitud realmente montada según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~D|YCF014
+|mt50spb090a\\0.051
+\mt50spb050b\\0.01
+\mt50spb070\\0.002
+\mo119\\0.056
+\mo120\\0.056
+\|
+~C|mt50spb090a|Ud|Guardacuerpos de seguridad, compuesto por tubo rectangular metálico de 40x40 mm y 1,5 m de longitud y una base fija formada por placa metálica para la fijación al paramento, tubo rectangular metálico con perforaciones para permitir el desplazamiento del tubo vertical y tubo metálico de refuerzo para estabilizar la base.|35.154|290926|3|
+~C|mt50spb050b|Ud|Barandilla para guardacuerpos, de tubo de acero pintado al horno en epoxi-poliéster, de 25 mm de diámetro y 1400 mm de longitud.|1.754|290926|3|
+~C|mt50spb070|Ud|Rodapié metálico de 3 m de longitud y 150 mm de altura, pintado al horno en epoxi-poliéster.|9.759|290926|3|
+~M|0#\0XP010|1\1\|12|
+\Trabajos demolición\3\\\\
+\Trabajos montaje cubierta\5\\\\
+\Trabajo montajes placas \4\\\\|
+~M|0#\0XP020|1\2\|3|
+\Trabajos demolición\1\\\\
+\Trabajos montaje cubierta\1\\\\
+\Trabajo de montaje placas hormigon\1\\\\|
+~M|0#\ASB030|1\3\|1|
+\Ampliación nave conexión existente\1\\\\|
+~M|D#\DMX021b|2\1\|232|
+\Nueva implantación\1\232.000\\\
+\Incluye retirada de reja actual\\\\\|
+~M|D#\DMC010|2\2\|49.1|
+\Total zona de actuación\1\49.100\\\|
+~M|D#\DDS030|2\3\|2.47|
+\Cimentación afectada\1\2.470\\\|
+~M|D#\DFP010|2\4\|34.8|
+\Alzado 2 desmontaje\1\6.000\5.800\\
+\Incluye cortes necesarios en la estructura actual para recuperar piezas de hormigón\\\\\|
+~M|D#\DFL010|2\5\|23.44|
+\Alzado 2 desmontaje\1\23.440\\\|
+~M|D#\DQC010|2\6\|20.4|
+\Primera linea conexión\1\20.400\1.000\\|
+~M|D#\DQR060|2\7\|20.4|
+\Primera linea conexión\1\20.400\\\|
+~M|D#\DIS040|2\8\|2|
+\Encuentros\2\\\\|
+~M|A#\ADE002|3\1\|21.566|
+\Nueva solera\1\215.660\\0.100\|
+~M|A#\ADE010|3\2\|6.468|
+\Vigas de atado\2\3.700\0.400\0.500\
+\\2\4.500\0.400\0.500\
+\\2\5.170\0.400\0.500\
+\\1\5.600\0.400\0.500\|
+~M|A#\ADE010b|3\3\|13.68|
+\Nuevas zapatas\6\1.500\1.000\1.200\
+\\2\1.500\0.800\1.200\|
+~M|A#\ADE010c|3\4\|1.5|
+\Nueva instalacion saneamiento\1\6.000\0.500\0.500\|
+~M|A#\ADR100|3\5\|215.66|
+\Nueva solera\1\215.660\\\|
+~M|A#\ADR030|3\6\|22.836|
+\Nueva solera\1\215.660\0.100\\
+\Reparaciones\1\12.700\0.100\\|
+~M|A#\ADR010|3\7\|0.3|
+\Nueva instalacion saneamiento\1\6.000\0.500\0.100\|
+~M|A#\ADR010b|3\8\|0.6|
+\Nueva instalacion saneamiento\1\6.000\0.500\0.200\|
+~M|A#\ADR010c|3\9\|0.6|
+\Nueva instalacion saneamiento\1\6.000\0.500\0.200\|
+~M|A#\ADR010d|3\10\|0.3|
+\Nueva instalacion saneamiento\1\6.000\0.500\0.100\|
+~M|C#\CHH005b|4\1\|2.434|
+\Nuevas zapatas\6\1.500\1.000\0.100\
+\\2\1.500\0.800\0.100\
+\Vigas de atado\2\3.700\0.400\0.100\
+\\2\4.500\0.400\0.100\
+\\2\5.170\0.400\0.100\
+\\1\5.600\0.400\0.100\|
+~M|C#\CHA010|4\2\|367.1|
+\Nuevas zapatas\6\46.800\\\
+\\2\43.150\\\|
+~M|C#\CHA010b|4\3\|226.703|
+\Vigas de atado\2\3.700\7.010\\
+\\2\4.500\7.010\\
+\\2\5.170\7.010\\
+\\1\5.600\7.010\\|
+~M|C#\CHH035|4\4\|11.4|
+\Nuevas zapatas\6\1.500\1.000\1.000\
+\\2\1.500\0.800\1.000\|
+~M|C#\CHH045|4\5\|5.174|
+\Vigas de atado\2\3.700\0.400\0.400\
+\\2\4.500\0.400\0.400\
+\\2\5.170\0.400\0.400\
+\\1\5.600\0.400\0.400\|
+~M|E#\EAS010|5\1\|2613.92|
+3\a*b*_upn(c)\\\\\
+\Pilares P1 y P6\2\6.000\200.000\\
+\Pilares P3 y P8\2\6.000\180.000\\
+1\\\\\\
+3\a*b*_heb(c)\\\\\
+\Pilares P2 y P7\2\6.000\200.000\\
+\Pilares P3 y P8\2\6.000\180.000\\
+\Pilares P4 y P5\2\6.800\180.000\\
+1\\\\\\
+2\\\\\\|
+~M|E#\EAV010|5\2\|2510.88|
+3\a*b*_ipe(c)\\\\\
+\Portico P1 - P7\2\10.200\240.000\\
+\Portico P2 - P8\2\10.200\300.000\\
+\Pórtico P3 - P9\2\10.200\270.000\\
+\Auxiliares\2\6.500\120.000\\
+\\1\6.700\120.000\\
+1\\\\\\
+3\\\\\\
+\Tirante R18\4\10.300\2.000\\
+1\\\\\\
+2\\\\\\|
+~M|E#\EAP010|5\3\|1354.32|
+\Correas cerramiento cubierta CF 160x3.0\18\11.000\6.840\\|
+~M|E#\EAS005c|5\4\|2|
+\Total\2\\\\|
+~M|E#\EAS005b|5\5\|6|
+\Total\6\\\\|
+~M|Q#\QUM020|6\1\|224.4|
+\Total\1\20.400\11.000\\|
+~M|Q#\QUM011|6\2\|22.3|
+\Total\2\11.150\\\|
+~M|Q#\QUM011b|6\3\|11.15|
+\Total\1\11.150\\\|
+~M|Q#\QUM011c|6\4\|20.55|
+\Alzado 4\1\20.550\\\|
+~M|L#\LCP060|7\1\|2|
+\Total\2\\\\|
+~M|L#\LVC010|7\2\|2.88|
+\Total\2\1.200\1.200\\|
+~M|F#\FPP030|8\1\|252|
+\Fachadas\1\20.000\6.000\\
+\\2\11.000\6.000\\
+\Incluye sellado de juntas.\\\\\|
+~M|F#\FLA030|8\2\|31.55|
+\Total\1\31.550\\\|
+~M|F#\FLA031|8\3\|20.7|
+\Total\1\20.700\\\|
+~M|F#\FLA031b|8\4\|1.2|
+\Total\1\1.200\\\|
+~M|F#\FLA031c|8\5\|20|
+\Total\1\20.000\\\|
+~M|H#\HED010|9\1\|2|
+\Total\2\\\\|
+~M|H#\HYA010|9\2\|55.29|
+\Total\1\55.290\\\|
+~M|H#\HYA010b|9\3\|225.29|
+\Total\1\225.290\\\|
+~M|H#\HYA010c|9\4\|225.29|
+\Total\1\225.290\\\|
+~M|IE#\IEX069|10\1\1\|3|
+\Ampliación instalación\3\\\\|
+~M|IE#\IEX050|10\1\2\|2|
+\Total\2\\\\|
+~M|IE#\IEX050b|10\1\3\|1|
+\Total\1\\\\|
+~M|IE#\IEO010|10\1\4\|35.4|
+\Caja principal a secundaria\1\35.400\\\|
+~M|IE#\IEO010b|10\1\5\|67.85|
+\Total instalación\1\67.850\\\|
+~M|IE#\IEX400|10\1\6\|1|
+\Total\1\\\\|
+~M|IE#\IEH012|10\1\7\|141.6|
+\Caja principal a secundaria\4\35.400\\\|
+~M|IE#\IEH012c|10\1\8\|271.4|
+\Total instalación\4\67.850\\\|
+~M|IE#\IEH012b|10\1\9\|271.4|
+\Total instalación\4\67.850\\\|
+~M|IE#\IEM026|10\1\10\|3|
+\Total\3\\\\|
+~M|IE#\IEM066|10\1\11\|5|
+\Total\5\\\\|
+~M|IF#\IFB010|10\2\1\|1|
+\Conexión instalación existente\1\\\\|
+~M|IF#\IFB005|10\2\2\|21.1|
+\Nuevas tomas\2\10.550\\\|
+~M|IF#\IFB005b|10\2\3\|25.4|
+\Línea general\1\25.400\\\|
+~M|IF#\IFW010|10\2\4\|2|
+\Total\2\\\\|
+~M|IF#\IFW010b|10\2\5\|1|
+\Total\1\\\\|
+~M|IF#\IFW030|10\2\6\|2|
+\Total\2\\\\|
+~M|II#\III075|10\3\1\|5|
+\Total\5\\\\|
+~M|IO#\IOA010|10\4\1\|6|
+\Total\6\\\\|
+~M|IO#\IOS010|10\4\2\|3|
+\Total\3\\\\|
+~M|IO#\IOS020|10\4\3\|6|
+\Total\6\\\\|
+~M|IO#\IOX010|10\4\4\|3|
+\Total\3\\\\|
+~M|IS#\ASC010|10\5\1\|8.2|
+\Total\1\8.200\\\|
+~M|IS#\ASC010b|10\5\2\|6.5|
+\Nueva conexión con rejillas\1\6.500\\\|
+~M|IS#\ISB011|10\5\3\|11.6|
+\2 Bajantes\2\5.800\\\|
+~M|IS#\UAI020|10\5\4\|2|
+\Total\2\\\\|
+~M|IS#\UAA012|10\5\5\|1|
+\Total\1\\\\|
+~M|N#\NGI010|11\1\|215.66|
+\Nueva solera\1\215.660\\\|
+~M|R#\ANS010|12\1\|228.36|
+\Nueva solera\1\215.660\\\
+\Reparaciones\1\12.700\\\|
+~M|X#\XEH016|13\1\|1|
+\Total\1\\\\|
+~M|X#\XEB010|13\2\|1|
+\Total\1\\\\|
+~M|G#\GRB010f|14\1\|1|
+\Total\1\\\\|
+~M|G#\GRB010c|14\2\|1|
+\Total\1\\\\|
+~M|G#\GRB010|14\3\|2|
+\Total\2\\\\|
+~M|G#\GRA010f|14\4\|1|
+\Total\1\\\\|
+~M|G#\GRA010c|14\5\|1|
+\Total\1\\\\|
+~M|G#\GRA010|14\6\|2|
+\Total\2\\\\|
+~M|G#\GTA020|14\7\|60|
+\Total\1\60.000\\\|
+~M|G#\GTB020|14\8\|60|
+\Total\1\60.000\\\|
+~M|G#\GRA020|14\9\|40|
+\Total\1\40.000\\\|
+~M|G#\GRB020|14\10\|40|
+\Total\1\40.000\\\|
+~M|Y#\YSB050|15\1\|98|
+\Total\1\98.000\\\|
+~M|Y#\YPC010|15\2\|3|
+\Total\3\\\\|
+~M|Y#\YPC005|15\3\|3|
+\Total\3\\\\|
+~M|Y#\YIC010|15\4\|5|
+\Total\1\5.000\\\|
+~M|Y#\YIJ010|15\5\|5|
+\Total\1\5.000\\\|
+~M|Y#\YIM010|15\6\|5|
+\Total\1\5.000\\\|
+~M|Y#\YIO010|15\7\|5|
+\Total\1\5.000\\\|
+~M|Y#\YIV020|15\8\|10|
+\Total\1\10.000\\\|
+~M|Y#\YSS020|15\9\|1|
+\Total\1\\\\|
+~M|Y#\YSS030|15\10\|1|
+\Total\1\\\\|
+~M|Y#\YSS031|15\11\|1|
+\Total\1\\\\|
+~M|Y#\YSS032|15\12\|1|
+\Total\1\\\\|
+~M|Y#\YSS033|15\13\|1|
+\Total\1\\\\|
+~M|Y#\YSS034|15\14\|1|
+\Total\1\\\\|
+~M|Y#\YCI030|15\15\|250|
+\Total\1\250.000\\\|
+~M|Y#\YCF014|15\16\|44|
+\Planta primera\1\44.000\\\|

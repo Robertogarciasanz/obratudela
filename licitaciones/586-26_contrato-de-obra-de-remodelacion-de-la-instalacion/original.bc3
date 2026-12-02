@@ -1,0 +1,508 @@
+~V|RIB Spain|FIEBDC-3/2020\05062026|Presto 25.01||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\2\3\3\2\2\2\EUR\|5\17\6\0\21|3\2\\3\3\\2\3\2\2\2\2\2\2\EUR\|
+~X||DEFLEXION\\\m\Masa del elemento\kg\v\Volumen\m3\ce\Coste energético\MJ\MATERIAL\\\eCO2\Emisión de CO2\kg\ler\Código LER\\|
+~C|%|%|Costes directos complementarios|0|250526|0|
+~T|%|Costes directos complementarios|
+~C|%0200|%|Costes directos complementarios|2|250526|0|
+~X|%0200|ce\0.519426\eCO2\0.0094596\|
+~C|%PEMPP3539|%|P.p. soportes, uniones y accesorios|26.29|240823|0|
+~X|%PEMPP3539|ce\0\eCO2\0\|
+~C|0##\0||Teatro Municipal|75449.99|190812|0|
+~D|0##|C01\1\1\C02\1\1\C03\1\1\C04\1\1\C05\1\1\C06\1\1\C07\1\1\C08\1\1\C09\1\1\|
+~X|0|DEFLEXION\\MATERIAL\\ce\2721.82\eCO2\76.44\|
+~C|01IEW90052ALD|u|DEMOLICIÓN MASIVA M. MAN. DE INST. ELÉC.|727.52|240823|0|
+~D|01IEW90052ALD|TO01800\1\16\TA00200\1\16\|
+~T|01IEW90052ALD|Demolición masiva con medios manuales de instalación eléctrica completa formada por: cajas generales de protección y medida, interruptores, circuitos, puntos de luz, tomas de corriente, luminarias, incluidas las del techo de la sala principal y entrada y tapado de huecos, etc., incluso entrega de los elementos recuperables al personal del ayuntamiento y resto a gestor de residuos. Medido unidad total ejecutada.|
+~C|01IEW90053ALD|u|DESMONTAJE Y TRASLADO DE MOBILIARIO O SIMILAR|1045.81|240823|0|
+~D|01IEW90053ALD|TO01800\1\23\TA00200\1\23\|
+~T|01IEW90053ALD|Desmontaje de mobiliario y butacas de sala, camerino, escenario, etc., necesario para la realización de la instalación, retirada del mismo a zona segura y colocación del mismo una vez terminada la instalación. Se instalará una fila menos de butacas para cumplir con el ancho de pasillo. Medido unidad total ejecutada.
+ .|
+~C|01IEW90055TEA|u|DESMONTAJE Y MONTAJE DE CABLEADO DE SEÑAL DE AUDIO Y VIDEO EXISTENTE|2128.3|240823|0|
+~D|01IEW90055TEA|TO01800\1\40\TA00200\1\40\IEC20216TEA\1\50\IEC20217TEA\1\50\WW00300\1\100\WW00400\1\100\|
+~T|01IEW90055TEA|Desmontaje de cableado de señal DMX, XLR u otro utilizado para el control de la iluminación y el sonido existente desde la sala de control hasta el escenario y en el propio escenario, dispuesto en canales por paredes, empotrado y falso techo y su posterior montaje por bandeja y tubos empotrados, incluso nuevos conectores cuando sean necesarios, empalmes y gestiones con técnicos municipales y de luz y sonido para su localización, etiquetado y normalización . Medido unidad total ejecutada.|
+~C|01KLP00001TEA|u|DESMONTADO DE PUERTA|55|240823|0|
+~D|01KLP00001TEA|TP00100\1\2.5\|
+~T|01KLP00001TEA|Desmontado de puerta con perfiles de aluminio, acero y/o madera y preparación hueco para nueva puerta. Medida la unidad desmontada|
+~C|08ECC00102IPBS|m|CIRCUITO MONOFÁSICO 3x1,5 mm2 ES07Z1-K(AS)|4.97|240823|0|
+~D|08ECC00102IPBS|IE01900TEA\1\3.03\IE12000TEA\1\1.01\WW00300\1\0.3\WW00400\1\0.5\ATC00100\1\0.03\TO01800\1\0.1\|
+~T|08ECC00102IPBS|Circuito monofásico, instalado con cable de cobre de tres conductores H07Z1-K(AS) de 1,5 mm2 de sección nominal mínima no propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos), empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, incluso p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado o receptor.|
+~C|08ECC00103ALD|m|CIRCUITO MONOFÁSICO 3x2,5 mm2 ES07Z1-K(AS)|5.39|240823|0|
+~D|08ECC00103ALD|IE02000ALD\1\3.03\IE12000TEA\1\1.01\WW00300\1\0.3\WW00400\1\0.5\ATC00100\1\0.03\TO01800\1\0.1\|
+~T|08ECC00103ALD|Circuito monofásico, instalado con cable de cobre de tres conductores H07V-K de 2,5 mm2 de sección nominal no propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos), empotrado y aislado con tubo de PVC flexible, incluso p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECC00113ALD|m|CIRCUITO MONOFÁSICO 2x1,5 mm2 ES07Z1-K(AS)|4.91|240823|0|
+~D|08ECC00113ALD|IE01900TEA\1\2.02\IE12000TEA\1\1.01\IE13001ALD\1\0.1\WW00300\1\0.3\WW00400\1\0.5\ATC00100\1\0.03\TO01800\1\0.1\|
+~T|08ECC00113ALD|Circuito monofásico, instalado con cable de cobre de dos conductores H07Z1-K(AS) de 1,5 mm2 de sección nominal mínima no propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos), empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, incluso p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECC00202ALD|m|CIRCUITO MONOFÁSICO 3x1,5 mm2 RZ1-K(AS)|5.8|240823|0|
+~D|08ECC00202ALD|IE02001ALD\1\1.01\IE12000TEA\1\1.01\WW00300\1\0.3\WW00400\1\0.5\ATC00100\1\0.03\TO01800\1\0.1\|
+~T|08ECC00202ALD|Circuito monofásico, instalado con cable de cobre de tres conductores RZ1-K(AS) de 1,5 mm2 de sección nominal mínima no propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos), empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, tramos con canaleta y con cable de acero inoxidable fiador en instalación aérea, incluso p.p. de cajas de derivación, tirantes y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la luminaria.|
+~C|08ECC00304TEA|m|CIRCUITO MONOFÁSICO 3x4 mm2 H07Z1-K(AS)|6.15|240823|0|
+~D|08ECC00304TEA|IE02204TEA\1\3.03\IE12000TEA\1\1.01\WW00300\1\0.3\WW00400\1\0.5\ATC00100\1\0.03\TO01800\1\0.1\|
+~T|08ECC00304TEA|Circuito monofásico, instalado con cable de cobre de tres conductores H07Z1-K(AS) de 6 mm2 de sección nominal no propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos), empotrado y aislado con tubo de PVC flexible, incluso p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECC0115TEA|m|CIRCUITO DATOS CABLE BUS DMX AWG22 2 PARES TRENZADOS APANTALLADO|5.17|240823|0|
+~D|08ECC0115TEA|IEC20215TEA\1\1.01\IE12000TEA\1\1.01\WW00300\1\0.3\WW00400\1\0.5\ATC00100\1\0.03\TO01800\1\0.046\|
+~T|08ECC0115TEA|Circuito de datos para el control de la iluminación DMX conforme a las indicaciones del fabricante, trenzado, apantallado y con funda libre de halógenos de 2 pares de sección AWG22 no propagador de llamas, empotrado y aislado con tubo de PVC o sobre canal, incluso p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada.|
+~C|08ECC01325TEA|m|CIRCUITO MONOFÁSICO 3x2,5 mm2 RZ1-K(AS+)|6.91|240823|0|
+~D|08ECC01325TEA|IE021325TEA\1\1.01\IE12000TEA\1\1.01\WW00300\1\0.3\WW00400\1\0.5\ATC00100\1\0.03\TO01800\1\0.1\|
+~T|08ECC01325TEA|Circuito monofásico, instalado con cable de cobre de tres conductores RZ1-K(AS+) de 2,5 mm2 de sección nominal mínima no propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos) y resistente al fuego, empotrado y aislado con tubo de PVC flexible, incluso p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de mando y protección hasta la caja de registro del ultimo recinto suministrado.|
+~C|08ECC11025IPBS|m|CIRCUITO TRIFASICO 5X4 mm2 RZ1-K (AS)|10.25|240823|0|
+~D|08ECC11025IPBS|IE020054IPBS\1\1.01\WW00400\1\0.6\WW00300\1\0.7\IE12025IPBS\1\1.01\TO01800\1\0.15\ATC00100\1\0.03\|
+~T|08ECC11025IPBS|De Circuito Trifásico, Instalado Con Conductor De Cu 5x4 mm2 Rz1-K As. De Sección Nominal No Propagador De Llamas, No Emisor De Humos Y Opacidad Reducida (Libre De Halógenos),  Aislado Tubo Flexible Corrugado De 25 mm. de Diámetro, En Montaje Superficial O Empotrado En Obra, Incluso P.P. De Cajas De Derivación, Grapas, Piezas Especiales Y Ayudas De Albañilería; Medida La Longitud Ejecutada Desde La Caja De Mando Y Protección Hasta La Caja De Registro Del Ultimo Recinto Suministrado.|
+~C|08ECC11054TEA|m|CIRCUITO TRIFASICO 5X4 mm2 RZ1-K (AS+)|11.8|240823|0|
+~D|08ECC11054TEA|IE020154TEA\1\1.01\WW00400\1\0.6\WW00300\1\0.7\IE12025IPBS\1\1.01\TO01800\1\0.15\ATC00100\1\0.03\|
+~T|08ECC11054TEA|De Circuito Trifásico, Instalado Con Conductor De Cu 5x4 mm2 Rz1-K As+ resistente a fuego. De Sección Nominal No Propagador De Llamas, No Emisor De Humos Y Opacidad Reducida (Libre De Halógenos),  Aislado Tubo Flexible Corrugado De 25 mm. de Diámetro, En Montaje Superficial O Empotrado En Obra, Incluso P.P. De Cajas De Derivación, Grapas, Piezas Especiales Y Ayudas De Albañilería; Medida La Longitud Ejecutada Desde La Caja De Mando Y Protección Hasta La Caja De Registro Del Ultimo Recinto Suministrado.|
+~C|08EID00007ALD|u|INTERRUPTOR DIFERENCIAL II, INT. N. 40 A SENS. 0,03 A|43.54|240823|0|
+~D|08EID00007ALD|IE08600ALD\1\1\TO01800\1\0.3\|
+~T|08EID00007ALD|Interruptor diferencial II de 40 A de intensidad nominal y 0,03 A de sensibilidad ABB O SCHNEIDER o similar, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~C|08EID00008TEA|u|INTERRUPTOR DIFERENCIAL II, INT. N. 25 A SENS. 0,03 A TIPO A Si SUPERINMUNIZADO|65.97|240823|0|
+~D|08EID00008TEA|IE086008TEA\1\1\TO01800\1\0.3\|
+~T|08EID00008TEA|Interruptor diferencial II de 25 A de intensidad nominal y 0,03 A de sensibilidad tipo A Si, superinmunizado ABB O SCHNEIDER o similar, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~C|08EID00425TEA|u|INTERRUPTOR DIFERENCIAL IV, INT. N. 25 A SENS. 0,3 A TIPO B Si|352.88|240823|0|
+~D|08EID00425TEA|IE086425TEA\1\1\TO01800\1\0.6\|
+~T|08EID00425TEA|Interruptor diferencial IV de 63 A de intensidad nominal y 300 mA de sensibilidad tipo B-Si, ABB O SCHNEIDER o similar, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~C|08EID00463TEA|u|INTERRUPTOR DIFERENCIAL IV, INT. N. 63 A SENS. 0,3 A TIPO B Si|398.08|240823|0|
+~D|08EID00463TEA|IE086463TEA\1\1\TO01800\1\0.6\|
+~T|08EID00463TEA|Interruptor diferencial IV de 63 A de intensidad nominal y 300 mA de sensibilidad tipo B-Si, ABB O SCHNEIDER o similar, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~C|08EIM00101ALD|u|INTERRUPTOR AUTOMÁTICO MAGNETOTÉRMICO BIPOLAR DE 10 A|18.37|240823|0|
+~D|08EIM00101ALD|IE10300ALD\1\1\TO01800\1\0.25\|
+~T|08EIM00101ALD|Interruptor automático magnetotérmico bipolar de 10 A de intensidad nominal ABB O SCHNEIDER o similar , construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~C|08EIM00102ALD|u|INTERRUPTOR AUTOMÁTICO MAGNETOTÉRMICO BIPOLAR DE 16 A|18.37|240823|0|
+~D|08EIM00102ALD|IE10300ALD\1\1\TO01800\1\0.25\|
+~T|08EIM00102ALD|Interruptor automático magnetotérmico bipolar de 16 A de intensidad nominal ABB O SCHNEIDER o similar , construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~C|08EIM00103ALD|u|INTERRUPTOR AUTOMÁTICO MAGNETOTÉRMICO BIPOLAR DE 20 A|18.37|240823|0|
+~D|08EIM00103ALD|IE10300ALD\1\1\TO01800\1\0.25\|
+~T|08EIM00103ALD|Interruptor automático magnetotérmico bipolar de 20 A de intensidad nominal ABB O SCHNEIDER o equivalente, construido según REBT y normas de la compañía suministradora. Medida la unidad instalada.|
+~C|08EIM00463TEA|u|INTERRUPTOR AUTOMATICO MAGNETOTERMICO TETRAPOLAR 63 A CURVA D|137.97|240823|0|
+~D|08EIM00463TEA|TO01800\1\0.4\IE108463TEA\1\1\|
+~T|08EIM00463TEA|DE INTERRUPTOR AUTOMATICO MAGNETOTERMICO TETRAPOLAR DE 63 A. DE INTENSIDAD NOMINAL ABB O SCHNEIDER O SIMILAR, CURVA D Y 6 KA DE PODER DE CORTE, CONSTRUIDO SEGUN NTE/IEB-43 Y REBT. MEDIDA LA UNIDAD INSTALADA.|
+~C|08EIM0D425TEA|u|INTERRUPTOR AUTOMATICO MAGNETOTERMICO TETRAPOLAR 25 A CURVA C|63.89|240823|0|
+~D|08EIM0D425TEA|TO01800\1\0.4\IE108425TEA\1\1\|
+~T|08EIM0D425TEA|DE INTERRUPTOR AUTOMATICO MAGNETOTERMICO TETRAPOLAR DE 25 A. DE INTENSIDAD NOMINAL ABB O SCHNEIDER o similar, CURVA DE DISPARO C, CONSTRUIDO SEGUN NTE/IEB-43 Y REBT. MEDIDA LA UNIDAD INSTALADA.|
+~C|08EIMM103TEA|u|REPARTIDOR MODULAR TETRAPOLAR 125A|56.38|100521|0|
+~D|08EIMM103TEA|IE10322RFO\1\1\TO01800\1\0.6\|
+~T|08EIMM103TEA|Repartidor modular 4 polos, 125A, incluidos terminales de conexión y accesorios, según REBT. Medida la unidad instalada.|
+~C|08EIW00041TEA|u|IGA 125A+PROTECCIÓN SOBRETENSIONES PERMANENTES+TRANSITORIAS|564.75|240823|0|
+~D|08EIW00041TEA|IE081141TEA\1\1\IE081142TEA\1\1\IE081125TEA\1\1\WW00400\1\10\WW00300\1\20\TO01800\1\0.8\|
+~T|08EIW00041TEA|Interruptor magetotérmico 4P-125A curva de disparo D, 10kA poder de corte, para asociar a bobina de disparo y protección sobre tensiones transitorias tipo 2 y permanentes de 1,5 KV intensidad máxima 40 KA asociado a bobina de disparo modelo Vigivolt Trio o similar, incluida la bobina, complementos, conexión a tierra, terminales de conexión y accesorios necesarios, según REBT. Medida la unidad instalada.|
+~C|08ELL00002IPBS|u|PUNTO DE LUZ MULTIPLE CON SENSOR DE PRESENCIA|60.44|240823|0|
+~D|08ELL00002IPBS|IW03504IPBS\1\1\IE12000TEA\1\5\IE01900TEA\1\15\WW00400\1\0.5\WW00300\1\0.3\ATC00100\1\0.18\TO01800\1\0.7\|
+~T|08ELL00002IPBS|Punto de luz instalado con cable de cobre de 1,5 mm2 de sección nominal No propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos) con Sensor de Iluminación para le control de Luz Natural y Detector de presencia, temporizado KDP1 360FP o equivalente, empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, y p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la unidad instalada.|
+~C|08ELL00003IPBS|u|PUNTO DE LUZ SENCILLO|24.59|240823|0|
+~D|08ELL00003IPBS|IE11000ALD\1\1\IE05200\1\1\IE12000TEA\1\3.03\IE01900TEA\1\10\WW00400\1\0.5\WW00300\1\0.3\ATC00100\1\0.1\TO01800\1\0.5\|
+~T|08ELL00003IPBS|Punto de luz sencillo instalado con cable de cobre de 1,5 mm2 de sección nominal No propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos) aislado bajo tubo de PVC de 20 mm de diámetro, incluso mecanismo de primera calidad tipo Simón 27 o Niessen Arco  y p.p. de cajas de derivación y ayudas de albañilería; construido REBT. Medida la unidad instalada.|
+~C|08ELL00004ALD|u|PUNTO DE LUZ SENCILLO DOBLE/TRIPLE EMPOTRADO|30.78|240823|0|
+~D|08ELL00004ALD|IE11000ALD\1\1\IE01900TEA\1\18\IE05200\1\1\IE12000TEA\1\6.06\WW00400\1\0.5\WW00300\1\0.3\ATC00100\1\0.18\TO01800\1\0.5\|
+~T|08ELL00004ALD|Punto de luz sencillo doble  instalado con cable de cobre de 1,5 mm2 de sección nominal No propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos), , empotrado y aislado con tubo de PVC flexible de 16 mm de diámetro, o manguera conductor al aire para luminarias suspendidas, incluso mecanismos de primera calidad tipo Simón 27 o Niessen Arco empotrados o con canaleta y p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la unidad instalada.|
+~C|08ELL00022IPBS|u|PUNTO DE LUZ SENCILLO CON SENSOR DE PRESENCIA|53.64|240823|0|
+~D|08ELL00022IPBS|IW03504IPBS\1\1\IE12000TEA\1\3\IE01900TEA\1\8\WW00400\1\0.5\WW00300\1\0.3\ATC00100\1\0.18\TO01800\1\0.5\|
+~T|08ELL00022IPBS|Punto de luz instalado con cable de cobre de 1,5 mm2 de sección nominal No propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos) con Sensor de Iluminación para le control de Luz Natural y Detector de presencia, temporizado KDP1 360FP o equivalente, empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, y p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la unidad instalada.|
+~C|08ELL00023IPBS|u|PUNTO DE LUZ SENCILLO MULTIPLE|31.35|240823|0|
+~D|08ELL00023IPBS|IE11000ALD\1\1\IE05200\1\1\IE12000TEA\1\8.08\IE01900TEA\1\24\WW00400\1\0.5\WW00300\1\0.3\ATC00100\1\0.1\TO01800\1\0.6\|
+~T|08ELL00023IPBS|Punto de luz sencillo múltiple instalado con cable de cobre de 1,5 mm2 de sección nominal No propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos), , empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, incluso mecanismos de primera calidad tipo Simón 27 o Niessen Arco, en escenario negro mate, empotrados y p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la unidad instalada.|
+~C|08ELL00032IPBS|u|PUNTO DE LUZ MULTIPLE CON REGULADOR ELECTRÓNICO|136.53|240823|0|
+~D|08ELL00032IPBS|IW04222TEA\1\1\IE12000TEA\1\15\IE01900TEA\1\24\IE02012TEA\1\15\WW00400\1\0.5\WW00300\1\0.3\ATC00100\1\0.18\TO01800\1\0.7\|
+~T|08ELL00032IPBS|Punto de luz instalado con cable de cobre de 1,5 mm2 de sección nominal No propagador de llamas, no emisor de humos y opacidad reducida (libre de halógenos) con regulador electrónico 230V 1-10V serie 270 IO o equivalente con marco, empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, conductor de señal de 2x1.5 mm2 trenzado y apantallado bajo tubo de pvc 20 mm y p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la unidad instalada.|
+~C|08EPP00004ALD|u|CAJA SECCIONAMIENTO Y PUESTA A TIERRA|54.39|240823|0|
+~D|08EPP00004ALD|IE11600ALD\1\1\WW00400\1\1\WW00300\1\1\TO01800\1\0.5\|
+~T|08EPP00004ALD|Caja de seccionamiento y puesta a tierra modelo CTST2 o equivalente tubo de PVC y punto de puesta a tierra empotrada en pared, incluso conexiones; construida según REBT. Medida la unidad terminada.|
+~C|08EPP00015ALD|u|PICA DE PUESTA A TIERRA|32.48|240823|0|
+~D|08EPP00015ALD|WW00300\1\1\IE11300ALD\1\1\TO01800\1\0.6\|
+~T|08EPP00015ALD|Pica de puesta a tierra formada por electrodo de acero recubierto de cobre de 14 mm de diámetro y 2 m de longitud, incluso hincado y conexiones en caja estanca empotrada y enrasada en suelo, construida según REBT. Medida la unidad instalada.|
+~C|08EPP00054ALD|m|DERIVACIÓN DE PUESTA A TIERRA|5.54|240823|0|
+~D|08EPP00054ALD|IE12000TEA\1\1.01\IE03800ALD\1\0.14\WW00300\1\0.3\WW00400\1\0.5\ATC00100\1\0.03\TO01800\1\0.1\|
+~T|08EPP00054ALD|Derivación de puesta a tierra instalada con conductor de cobre desnudo de 16 mm2 de sección nominal, empotrado y aislado con tubo de PVC flexible de 20 mm de diámetro, incluso p.p. de cajas de derivación y ayudas de albañilería; construido según REBT. Medida la longitud ejecutada desde la caja de protección individual hasta la línea principal de puesta a tierra.|
+~C|08EPP00152ALD|m|CONDUCCIÓN PUESTA TIERRA, COND. COBRE DESNUDO 35 mm2|16.32|240823|0|
+~D|08EPP00152ALD|IE03800ALD\1\1\TO01800\1\0.15\TA00200\1\0.15\|
+~T|08EPP00152ALD|Conducción de puesta a tierra enterrada a una profundidad no menor de 0,8 m, instalada con conductor de cobre desnudo de 35 mm2 de sección nominal, incluso excavación, relleno, p.p. de ayudas de albañilería y conexiones; construida según REBT. Medida longitud ejecutada desde la arqueta de conexión hasta la ultima pica.|
+~C|08ETT00003ALD|u|TOMA CORRIENTE EMPOTRADA 16 A CON 2,5 mm2|28.83|240823|0|
+~D|08ETT00003ALD|IE01400TEA\1\1\IE05200\1\1\WW00400\1\0.5\WW00300\1\0.3\IE12000TEA\1\5.05\IE02000ALD\1\15\ATC00100\1\0.1\TO01800\1\0.5\|
+~T|08ETT00003ALD|Toma de corriente empotrada de 16 A con puesta a tierra, instalada con cable de cobre de 2,5 mm2 de sección nominal,  no propagador de llamas, no emisor de humos y opacidad reducida (libre de Halógenos) aislado bajo tubo de PVC de 20 mm de diámetro, incluso mecanismo de primera calidad tipo Simón 27 o Niessen Arco  y p.p. de cajas de derivación y ayudas de albañilería; construido REBT. Medida la unidad instalada.|
+~C|08ETT00026IPBS|u|TOMA CORRIENTE DOBLE EMPOTRADA 16 A CON 2,5 mm2|41.48|240823|0|
+~D|08ETT00026IPBS|IE01400TEA\1\2\IE02000ALD\1\15\IE05200\1\2\IE12000TEA\1\5.05\WW00400\1\2\WW00300\1\2\ATC00100\1\0.15\TO01800\1\0.65\|
+~T|08ETT00026IPBS|Toma de corriente doble empotrada de 16 A con puesta a tierra, instalada con cable de cobre de 2,5 mm2 de sección nominal,  no propagador de llamas, no emisor de humos y opacidad reducida (libre de Halógenos) aislado bajo tubo de PVC de 20 mm de diámetro, incluso mecanismo de primera calidad tipo Simón 27 o Niessen Arco  y p.p. de cajas de derivación y ayudas de albañilería; construido REBT. Medida la unidad instalada.|
+~C|08ETT00036ALD|u|TOMA CORRIENTE TRIPLE EMPOTRADA 16 A CON 2,5 mm2|49.54|240823|0|
+~D|08ETT00036ALD|IE01400TEA\1\3\IE02000ALD\1\15\IE05200\1\3\IE12000TEA\1\5.05\WW00400\1\1\WW00300\1\1\ATC00100\1\0.2\TO01800\1\0.7\|
+~T|08ETT00036ALD|Toma de corriente triple empotrada de 16 A con puesta a tierra, instalada con cable de cobre de 2,5 mm2 de sección nominal,  no propagador de llamas, no emisor de humos y opacidad reducida (libre de Halógenos) aislado bajo tubo de PVC de 20 mm de diámetro, incluso mecanismo de primera calidad tipo Simón 27 o Niessen Arco, en escenario color negro mate, y p.p. de cajas de derivación y ayudas de albañilería; construido REBT. Medida la unidad instalada.|
+~C|08EWW0105TEA|u|CAJA GENERAL DE PROTECCIÓN, PARA 160 A|144.95|190812|0|
+~D|08EWW0105TEA|TO01800\1\1.4\IE04700TEA\1\1\IE05600TEA\1\3\WW00300\1\4\WW00400\1\4\|
+~T|08EWW0105TEA|Caja general de protección, para una intensidad nominal de 160 A CGP-7-160,  construida con material aislante autoextinguible, con orificios para conductores, conteniendo tres cortacircuitos fusibles de 160 A de intensidad nominal, seccionador de neutro y bornes de conexión, colocada en superficie, pequeño material, montaje y ayudas de albañilería; construida según REBT y normas de la compañía suministradora. Medida la cantidad ejecutada.|
+~C|08IEL009TEA|u|LUMINARIA ESTANCA 780 O EQUIVALENTE 50W|49.93|240823|0|
+~D|08IEL009TEA|IW00210TEA\1\1\WW00400\1\1\WW00300\1\1\TO01800\1\0.6\|
+~T|08IEL009TEA|Luminaria estanca 780 o equivalente fabricada con cuerpo de extrusión de PC, 50W 4000ºK  7000 Lm, incluso montaje, conexiones y ayudas de albañilería; instalado según REBT. Medida la unidad instalada.|
+~C|08IEL018TEA|u|LUMINARIA PARED 12W/4000ºK 707.31 2L NW O EQUIVALENTE|83.93|240823|0|
+~D|08IEL018TEA|IW00218TEA\1\1\WW00400\1\1\WW00300\1\1\TO01800\1\0.6\|
+~T|08IEL018TEA|Luminaria 707.31 o equivalente de pared para iluminación en espacio interiores, con un tipo de color lumínico NW, con un esquema y valores de óptica de carácter DIFFUSED. Iluminación de categoría A con un control eléctrico del tipo ON-OFF, con una potencia de 12W. para instalación y montaje en pared, con diseño en color, tonalidad y acabados en blanco y unas medidas de 120x75x 60 mm con accesorios, incluso montaje, conexiones, medios de elevación y ayudas de albañilería; instalado según REBT. Medida la unidad instalada.|
+~C|08IEL019TEA|u|DOWLIGHT WIDE FLOOD 703.21 IP44 7,5W/4000ºK 74 MM O EQUIVALENTE|36.93|240823|0|
+~D|08IEL019TEA|IW00219TEA\1\1\WW00400\1\1\WW00300\1\1\TO01800\1\0.6\|
+~T|08IEL019TEA|Downlight 703.21 Comfort Redondo NW, o equivalente, para iluminación general interior de instalación empotrada, con óptica Wide Flood para distribución amplia y homogénea del flujo luminoso. Acabado en color blanco, temperatura de color blanco neutro NW. Vida útil mínima de 30.000 horas, 7,5W, incluso montaje, conexiones, medios de elevación y ayudas de albañilería; instalado según REBT. Medida la unidad instalada.|
+~C|08IEL020TEA|u|PROYECTOR 100W/4000ºK 880.32 O EQUIVALENTE|124.93|240823|0|
+~D|08IEL020TEA|IW00220TEA\1\1\WW00400\1\1\WW00300\1\1\TO01800\1\0.6\|
+~T|08IEL020TEA|Proyector 880.32 o equivalente para instalación en superficie mediante lira o soporte orientable, con cuerpo de aluminio acabado en color negro. Óptica asimétrica ASYM de 35º, adecuada para distribución dirigida del flujo luminoso. Temperatura de color 4000 K. Flujo luminoso de 12000 lm y potencia total de 100 W, con eficiencia aproximada de 121,3 lm/W. Índice de reproducción cromática CRI > 70. Equipo electrónico integrado en la luminaria, con sistema de control ON/OFF. Alimentación 100-240 V AC y frecuencia 47-63 Hz. Vida útil L70 superior a 100.000 horas a 25 ºC incluso montaje, conexiones, medios de elevación y ayudas de albañilería; instalado según REBT. Medida la unidad instalada.|
+~C|08IEL022TEA|u|DOWLIGHT CONFORT 725.24 22W/4000ºK 230 MM 1-10V O EQUIVALENTE|66.28|240823|0|
+~D|08IEL022TEA|IW00222TEA\1\1\WW00400\1\1\WW00300\1\1\TO01800\1\0.7\|
+~T|08IEL022TEA|Downlight 725.24 Comfort Redondo NW, o equivalente, para iluminación general interior de instalación empotrada con accesorio para montaje en superficie, con óptica Wide Flood para distribución amplia y homogénea del flujo luminoso de 2300 Lm. Acabado en color blanco, temperatura de color blanco neutro NW. Vida útil mínima de 30.000 horas, 22W y regulación 1-10V, incluido parte proporcional de regulador electrónico 230V 1-10V serie 270 o equivalente con marco, incluso montaje, conexiones, medios de elevación y ayudas de albañilería; instalado según REBT. Medida la unidad instalada.|
+~C|08IEL218TEA|u|LUMINARIA PARED 10W/4000ºK 707.30 2L NW O EQUIVALENTE|70.93|240823|0|
+~D|08IEL218TEA|IW02218TEA\1\1\WW00400\1\1\WW00300\1\1\TO01800\1\0.6\|
+~T|08IEL218TEA|Luminaria 707.30 2L NW o equivalente de pared para iluminación en espacio interiores, con un tipo de color lumínico NW, con un esquema y valores de óptica GENERAL-FLOOD. Iluminación de categoría A con un control eléctrico del tipo ON-OFF, con una potencia de 10W. para instalación y montaje en pared, con color blanco y unas medidas de 75x75x 75 mm con accesorios, incluso montaje, conexiones, medios de elevación y ayudas de albañilería; instalado según REBT. Medida la unidad instalada.|
+~C|08IELT16TEA|u|TIRA LED ESSENTIAL PRO 81038 PERFIL EMPOTRADO DIFUSOR OPAL O EQUIVALENTE|62.09|240823|0|
+~D|08IELT16TEA|IWT0216TEA\1\1\WW00400\1\10\WW00300\1\10\TO01800\1\0.3\ATC00100\1\0.1\|
+~T|08IELT16TEA|Metro instalado de Tira LED ESSENTIAL PRO IP20 con perfil empotrado y difusor opal o equivalente, de 19,2 W/m, 4000ºk, a 24V, con cinta adhesiva incorporada, suministro en rollos y alimentación cada 5 m, perfil de aluminio y difusor de policarbonato opal, en tiras, con tapas y clips de fijación, incluido fuente de alimentación a 24 V, módulos control PWM y caja de empotrar para el mismo, accesorios, montaje, conexiones, medios de elevación y ayudas de albañilería; instalado según REBT. Medida la unidad instalada por metros redondeado a 0,5m.|
+~C|08IELT17TEA|u|TIRA LED ESSENTIAL 81037 RGB+2700K IP65 PERFIL EMPOTRADO PISABLE O EQUIVALENTE|88.29|240823|0|
+~D|08IELT17TEA|IWT0217TEA\1\1\WW00400\1\10\WW00300\1\10\TO01800\1\0.3\ATC00100\1\0.1\|
+~T|08IELT17TEA|Metro instalado de Tira LedFlex 810.37 RGB+2700K IP65 con perfil empotrado pisable IK10 reforzado con silicona de aluminio y difusor de policarbonato opal de instalación por presión, en tiras, de 19.2 W/m y flujo luminoso de 933 Lm/m, a 24V. Mantenimiento luminoso L70 > 30.000 h a 25ºC con cinta adhesiva incorporada, suministro en rollos de 5 m, perfil , con tapas y clips de fijación, incluido fuente de alimentación a 24 V, módulos y control PWM y caja de empotrar para el mismo, accesorios, montaje, conexiones y ayudas de albañilería; instalado según REBT. Medida la unidad instalada por metros redondeado a 0,5m.
+.|
+~C|08IELT18TEA|u|TIRA LED ESSENTIAL 81037 RGB+2700K IP20 PERFIL ANGULAR O EQUIVALENTE|69.03|240823|0|
+~D|08IELT18TEA|IWT0218TEA\1\1\WW00400\1\10\WW00300\1\10\TO01800\1\0.3\ATC00100\1\0.03\|
+~T|08IELT18TEA|Metro instalado de Tira LedFlex 810.37 RGB+2700K IP65 con perfil angular de aluminio y difusor de policarbonato opal, en tiras, de 19.2 W/m y flujo luminoso de 933 Lm/m, a 24V. Mantenimiento luminoso L70 > 30.000 h a 25ºC con cinta adhesiva incorporada, suministro en rollos de 5 m, perfil , con tapas y clips de fijación, incluido fuente de alimentación a 24 V, módulos y control PWM y caja de empotrar para el mismo, accesorios, montaje, conexiones y ayudas de albañilería; instalado según REBT. Medida la unidad instalada por metros redondeado a 0,5m.|
+~C|08IELT19TEA|u|TIRA LED ESSENTIAL 81037 RGB+2700K IP20 PERFIL EMPOTRADO O EQUIVALENTE|72.21|240823|0|
+~D|08IELT19TEA|IWT0219TEA\1\1\WW00400\1\10\WW00300\1\10\TO01800\1\0.3\ATC00100\1\0.1\|
+~T|08IELT19TEA|Metro instalado de Tira LedFlex 810.37 RGB+2700K IP65 con perfil angular de aluminio y difusor de policarbonato opal, en tiras, de 19.2 W/m y flujo luminoso de 933 Lm/m, a 24V. Mantenimiento luminoso L70 > 30.000 h a 25ºC con cinta adhesiva incorporada, suministro en rollos de 5 m, perfil , con tapas y clips de fijación, incluido fuente de alimentación a 24 V, módulos y control PWM y caja de empotrar para el mismo, accesorios, montaje, conexiones y ayudas de albañilería; instalado según REBT. Medida la unidad instalada por metros redondeado a 0,5m.|
+~C|08IELT20TEA|u|TIRA LED ESSENTIAL PRO 81038 PERFIL ANGULAR DIFUSOR OPAL O EQUIVALENTE|58.91|240823|0|
+~D|08IELT20TEA|IWT0220TEA\1\1\WW00400\1\10\WW00300\1\10\TO01800\1\0.3\ATC00100\1\0.03\|
+~T|08IELT20TEA|Metro instalado de Tira LED ESSENTIAL PRO IP20 con perfil empotrado y difusor opal o equivalente, de 19,2 W/m, 4000ºk, a 24V, con cinta adhesiva incorporada, suministro en rollos y alimentación cada 5 m, perfil de aluminio y difusor de policarbonato opal, en tiras, con tapas y clips de fijación, incluido fuente de alimentación a 24 V, módulos control PWM y caja de empotrar para el mismo, accesorios, montaje, conexiones, medios de elevación y ayudas de albañilería; instalado según REBT. Medida la unidad instalada por metros redondeado a 0,5m.|
+~C|08ORW0105TEA|u|EQUIPO DE SUMINISTRO DE SOCORRO 10 KW Y BATERIA LITIO 22 KWh|13701.44|240823|0|
+~D|08ORW0105TEA|TR05007NTEA\1\1\TR05008NTEA\1\2\TR05009NTEA\1\1\TR05010NTEA\1\6\WW00300\1\100\WW00400\1\50\TO01800\1\8\|
+~T|08ORW0105TEA|Suministro e instalación de equipo para suministro de socorro formado por  inversor hibrido de conexión de red de potencia nominal igual a 10 kW a 400 V, con grado de protección IP65, monitorización remota y función backup incorporada modelo ESS H3-10.0-SH SMART o equivalente con meter y seis CT, dos baterías de litio de alto voltaje EP11 de  montaje en suelo ip65 con accesorio HV-JUNCTION BOX-50 o equivalente con comunicación para monitorización remota mediante smartphone, tablet o PC, puertos Ethernet, RS-485 y protocolo Modbus conectado solo a cuadro de cargas críticas. Unidad totalmente instalada, revisada, configurada y en funcionamiento según REBT y memorias.|
+~C|08PIS0035TEA|u|BALIZA  AUTÓ. ALUMB. DE EMERG. Y PERMANENTE MIB O EQUIVALENTE 1H|34.13|240823|0|
+~D|08PIS0035TEA|IP04435TEA\1\1\08ECC00113ALD\1\1.2\WW00300\1\0.5\WW00400\1\1\TO01800\1\0.15\ATC00100\1\0.1\|
+~T|08PIS0035TEA|Balizamiento: MIB o similar.  Autonomía 1h. Modo de funcionamiento permanente. Empotrable en caja 76x106x50 incluida. Fuente de Luz: Led. IP: 42. IK: 07. Carcasa de: Policarbonato. Voltaje: 230V 50/60Hz. Dimensiones (mm): 115 x 80 x 50 mm. Manufacturado según la normativa EN 60598-1, incluso accesorios, fijación y conexión, instalado según CTE DB SI-3, RIPCI y REBT. Medida la unidad instalada.|
+~C|08PIS0050ALD|u|EQUIPO AUTÓ. ALUMB. DE EMERG. LDF9050X, 50 LÚMENES O EQUIVALENTE|59.34|240823|0|
+~D|08PIS0050ALD|IP044015ALD\1\1\08ECC00113ALD\1\3\WW00300\1\1\WW00400\1\1\TO01800\1\0.6\|
+~T|08PIS0050ALD|Equipo autónomo de alumbrado de emergencia, modelo LDF9050X con autotest o similar, de 50 lúmenes, para tensión 220 V, IP44, una hora de autonomía, incluso accesorios, fijación, y conexion; instalado según CTE DB SI-3, RIPCI y REBT. Medida la unidad instalada.|
+~C|08PIS0100TEA|u|EQUIPO AUTÓ. ALUMB. DE EMERG. LDF9100X, 95 LÚMENES O EQUIVALENTE|65.15|240823|0|
+~D|08PIS0100TEA|IP044100TEA\1\1\08ECC00113ALD\1\3\WW00300\1\1\WW00400\1\1\TO01800\1\0.6\|
+~T|08PIS0100TEA|Equipo autónomo de alumbrado de emergencia, modelo LDF9100X con autotest o similar, de 95 lúmenes, para tensión 220 V, IP44, una hora de autonomía, incluso accesorios, fijación, y conexion; instalado según CTE DB SI-3, RIPCI y REBT. Medida la unidad instalada.|
+~C|08PIS0600TEA|u|EQUIPO AUTÓ. ALUMB. DE EMERG. LDF9600X, 600 LÚMENES O EQUIVALENTE|120.26|240823|0|
+~D|08PIS0600TEA|IP044600TEA\1\1\08ECC00113ALD\1\5\WW00300\1\1\WW00400\1\1\TO01800\1\0.6\|
+~T|08PIS0600TEA|Equipo autónomo de alumbrado de emergencia, modelo LDF9600X con autotest o similar, de 600 lúmenes, para tensión 220 V, IP44, una hora de autonomía, incluso accesorios, fijación, y conexion; instalado según CTE DB SI-3, RIPCI y REBT. Medida la unidad instalada.|
+~C|13IPP90019ALD|m2|PINTURA PLASTICA COLOR A ELEGIR|4.94|281221|0|
+~D|13IPP90019ALD|TO01005\1\0.16\PA00800\1\0.2\PW00300\1\0.05\PW10070\1\0.05\|
+~T|13IPP90019ALD|Pintura plástica color a elegir por la DF aplicada sobre paramentos verticales u horizontales de yeso, cementos o piedra; formada por: Preparación, limpieza, plastecido y primera mano de imprimación,segunda mano de acabado, Incluso limpieza posterior de material sobrante. Medida a cinta corrida.|
+~C|13O5TEA|u|ARMARIO DE MEDIDA INDIRECTA|1322.49|240823|0|
+~D|13O5TEA|IE010501TEA\1\1\IE11300ALD\1\1\IE010503TEA\1\4\WW00300\1\10\TA00200\1\1.5\ATC00100\1\3\|
+~T|13O5TEA|Armario de medida exterior en baja EME 100/200 de CAHORS o equivalente para suministros superiores a 43 kW, envolvente con fibra de vidrio reforzado tipo TPD 107-T, con puerta metálica normalizada Endesa de 1400x900, Cierre mediante llave triangular y bloqueo de candado. Apertura de la puerta 180º. Placa base de poliéster mecanizada para la colocación de 1 contador trifásico electrónico combinado para medida indirecta. Regleta de bornes de comprobación de 10 elementos, normalizada por ENDESA. Pletinas de cobre electrolítico para la entrada y salida de cables y la colocación de transformadores de intensidad. Placa de policarbonato transparente para la protección de las pletinas y los transformadores de intensidad. Cableado con conductores de cobre rígido, clase 5 de 4 mm2 para la conexión del circuito de intensidad, 1,5 mm2 para el de tensión y 1,5 mm2 para auxiliares.  Cableado de la placa protegido con canaleta, situado en la parte frontal de la misma. Sección pletinas 40x4. Incluye kit para la alimentación de módem, según normas particulares de Sevillana Endesa NRZ103, Pegatina de riesgo eléctrico en la puerta, pica y conexiones de tierra. Medida la unidad totalmente instalada.|
+~C|1552||CONTROLADOR TOUCHMANAGER ADVANCE SCENA SIMON|1552.19|240823|3|
+~C|15EEE0070TEA|m|LGA 4X70+35 MM2 RZ1-K 0.6/1 KV BAJO TUBO 90 MM|90.08|240823|0|
+~D|15EEE0070TEA|UE02170TEA\1\4.04\UE02135TEA\1\1.01\IE12109TEA\1\2.02\WW00400\1\4\TO01800\1\0.4\TA00200\1\0.4\ATC00100\1\0.25\|
+~T|15EEE0070TEA|Línea general de alimentación según indicaciones de la empresa suministradora realizada con cables conductores de 4x70+TT35 mm2 Al. RZ1-K(AS) 0,6/1 kv.,instalados bajo tubo corrugado empotrado de doble capa de 90 mm y tubo de reserva desde la CGP hasta el módulo de medida; incluso suministro y montaje de cables conductores, pruebas de rigidez dieléctrica, incluso terminales bimetálicos, ayudas de albañilería, gestiones y negociaciones con empresa suministradora para situación el equipo, contratación y colocación de los elementos de la instalación. Totalmente instalada, montaje y conexionado.|
+~C|15EEE0080TEA|m|DERIVACIÓN INDIVIDUAL 4X35+16 MM2 RZ1-K 0.6/1 KV BAJO TUBO 90 MM|43.87|240823|0|
+~D|15EEE0080TEA|UE03135TEA\1\4.04\UE02116TEA\1\1.01\IE12109TEA\1\1.01\WW00400\1\2\TO01800\1\0.2\TA00200\1\0.2\ATC00100\1\0.1\|
+~T|15EEE0080TEA|Derivación individual realizada con cables conductores de 4x35+TT16 mm2 Al. RZ1-K(AS) 0,6/1 kv.,instalados bajo tubo corrugado empotrado de doble capa de 90 mm el módulo de medida hasta el cuadro principal; incluso suministro y montaje de cables conductores, pruebas de rigidez dieléctrica, incluso terminales bimetálicos, ayudas de albañilería. Totalmente instalada, montaje y conexionado.|
+~C|15EEE0095TEA|m|ACOMETIDA BT 3X95+50 MM2 RZ-AL 0.6/1 KV|27.19|240823|0|
+~D|15EEE0095TEA|UE01195TEA\1\3.03\UE01150TEA\1\1.01\UE0235150TEA\1\0.8\WW00400\1\4\TO01800\1\0.25\TA00200\1\0.25\|
+~T|15EEE0095TEA|Acometida  en baja tensión según indicaciones de la empresa suministradora realizada con cables conductores de 3x95+50 mm2 Al. RZ 0,6/1 kv., formada por: conductor de aluminio con aislamiento en polietileno reticulado y cubierta de PVC; incluso suministro y montaje de cables conductores desde red distribución hasta CGP, GRAPEADO SEGÚN  pruebas de rigidez dieléctrica, incluso conexión NILED. Gestiones y negociaciones con empresa suministradora para situación el equipo, contratación y colocación de los elementos de la instalación. Totalmente instalada, montaje y conexionado.|
+~C|17RRR00450ADL|u|RETIRADA EN CONTENEDOR 3 m3 RESIDUOS MIXTOS DEMOL. 20 km|36.92|051222|0|
+~D|17RRR00450ADL|TP00100\1\0.025\ER00100\1\1\MK00400\1\1\|
+~T|17RRR00450ADL|Retirada en contenedor de 3 m3 de residuos mixtos en obra de rehabilitación a planta de valorización situada a una distancia máxima de 20 km, formada por: carga, transporte a planta, descarga y canon de gestión. Medido el volumen esponjado.|
+~C|21PEPP00001|m2|PINTURA PÉTREA LISA  AL CEMENTO|5.84|051222|0|
+~D|21PEPP00001|TO01000\1\0.15\PA00200\1\0.9\WW00400\1\0.4\|
+~T|21PEPP00001|Pintura pétrea lisa al cemento sobre paramentos verticales de cemento formada por: limpieza del soporte, mano de fondo y mano de acabado incluidos medios auxiliares de elevación y limpieza. Medida la superficie ejecutada.|
+~C|AGY00100|m3|PASTA DE YESO NEGRO YG|206.5|030717|0|
+~D|AGY00100|TP00100\1\3\GW00100\1\0.618\GY00200\1\0.876\|
+~T|AGY00100|Pasta de yeso negro YG, confeccionada a mano, según UNE-EN 13279-1:2000.|
+~C|ATC00100|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 1ª Y PEÓN ESP.|45.47|240823|1|
+~D|ATC00100|TO00100\1\1\TA00200\1\1\|
+~T|ATC00100|Cuadrilla albañilería, formada por oficial 1ª y peón especial.|
+~C|C01#||ALBAÑILERÍA Y VARIOS|16804.01|020116|0|
+~D|C01#|01IEW90052ALD\1\1\01IEW90053ALD\1\1\E07WA010ALD\1\1\01KLP00001TEA\1\1\E26PSM020\1\1\13IPP90019ALD\1\962\21PEPP00001\1\77.5\DRT060\1\34\RTC019\1\8\RTC020\1\34\|
+~X|C01|ce\2721.82\eCO2\76.44\|
+~C|C02#||INSTALACIÓN DE ENLACE Y SUMINISTRO DE SOCORRO|17328.45|190812|0|
+~D|C02#|15EEE0095TEA\1\5\08EWW0105TEA\1\1\13O5TEA\1\1\15EEE0070TEA\1\6\15EEE0080TEA\1\15\08ORW0105TEA\1\1\|
+~C|C03#||PUESTA A TIERRA|312.73|240823|0|
+~D|C03#|08EPP00015ALD\1\2\08EPP00152ALD\1\2\08EPP00054ALD\1\16.5\08EPP00004ALD\1\2\|
+~C|C04#||CUADROS ELECTRICOS|5409.18|100521|0|
+~D|C04#|C04.01\1\1\C04.02\1\1\C04.03\1\1\C04.04\1\1\C04.05\1\1\|
+~C|C04.01#||CUADRO PRINCIPAL SECCIÓN PRINCIPAL|2064.25|100521|0|
+~D|C04.01#|E12ESX117ALD\1\1\08EIMM103TEA\1\1\08EIW00041TEA\1\1\08EID00007ALD\1\2\08EID00463TEA\1\1\08EID00425TEA\1\1\08EIM00102ALD\1\1\08EIM00103ALD\1\1\08EIM0D425TEA\1\3\08EIM00463TEA\1\1\|
+~C|C04.02#||CUADRO PRINCIPAL SECCIÓN SOCORRO|708.68|100521|0|
+~D|C04.02#|E12ESX117ALD\1\1\08EIMM103TEA\1\1\08EID00007ALD\1\4\08EID00008TEA\1\1\08EIM00101ALD\1\5\08EIM00102ALD\1\1\08EIM0D425TEA\1\2\|
+~C|C04.03#||CUADRO ESCENARIO|719.62|100521|0|
+~D|C04.03#|E12ESX118TEA\1\1\08EIMM103TEA\1\1\08EID00007ALD\1\2\08EID00008TEA\1\4\08EIM00101ALD\1\2\08EIM00102ALD\1\4\08EIM0D425TEA\1\1\|
+~C|C04.04#||CUADRO CAMERINOS|728.78|100521|0|
+~D|C04.04#|E12ESX117ALD\1\1\08EIMM103TEA\1\1\08EIM0D425TEA\1\1\08EID00007ALD\1\7\08EIM00101ALD\1\3\08EIM00102ALD\1\4\|
+~C|C04.05#||CUADRO SALA CONTROL|1187.85|100521|0|
+~D|C04.05#|E12ESX72TEA\1\1\08EIMM103TEA\1\1\08EIM0D425TEA\1\1\08EID00007ALD\1\3\08EID00008TEA\1\7\08EIM00101ALD\1\8\08EIM00102ALD\1\3\|
+~C|C05#||CIRCUITOS ELECTRICOS|6314.33|240823|0|
+~D|C05#|08ECC00202ALD\1\70\08ECC00102IPBS\1\340\08ECC00103ALD\1\155\08ECC01325TEA\1\10\08ECC00304TEA\1\15\08ECC11025IPBS\1\140\08ECC11054TEA\1\10\UPEMS60212150\1\27\|
+~C|C06#||TOMAS DE CORRIENTE Y PUNTOS DE LUZ|2872.33|240823|0|
+~D|C06#|08ETT00003ALD\1\7\08ETT00026IPBS\1\6\08ETT00036ALD\1\23\08ELL00003IPBS\1\4\08ELL00004ALD\1\5\08ELL00023IPBS\1\7\08ELL00022IPBS\1\1\08ELL00002IPBS\1\8\08ELL00032IPBS\1\1\|
+~C|C07#||EMERGENCIAS E ILUMINACION|21532|240823|0|
+~D|C07#|08PIS0050ALD\1\18\08PIS0100TEA\1\16\08PIS0600TEA\1\14\08PIS0035TEA\1\97\08IEL009TEA\1\3\08IEL020TEA\1\4\08IEL018TEA\1\11\08IEL218TEA\1\6\08IEL019TEA\1\13\08IEL022TEA\1\4\08IELT16TEA\1\12\08IELT17TEA\1\45.5\08IELT18TEA\1\40\08IELT19TEA\1\12\08IELT20TEA\1\38.5\|
+~C|C08#||CONTROL ILUMINACION Y SONIDO|4721.88|240823|0|
+~D|C08#|U08EEB023TEA\1\1\08ECC0115TEA\1\120\01IEW90055TEA\1\1\|
+~C|C09#||GESTIÓN DE RESIDUOS|155.08|051222|0|
+~D|C09#|17RRR00450ADL\1\4\|
+~C|DRT060|m|DEMOLICIÓN DE TABICA, REMATES Y COMPLEMENTOS DE TECHO CONTINUO|7.88|240823|0|
+~D|DRT060|TO00100\1\0.17\TP00100\1\0.17\%0200\1\0.02\|
+~T|DRT060|Demolición de tabica en cambio de nivel de falso techo, formada con placa lisa de escayola o de placa de yeso laminado, con medios manuales, sin deteriorar los elementos constructivos a los que se sujeta, y carga manual sobre camión o contenedor. Incluye: medios auxiliares de elevación, demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor, meda la longitud realmente demolida.|
+~L|DRT060||ESP\7gk86R5Q78dJ6IxCDD7yT5z7.rtf\||
+~C|E07WA010ALD|u|AYUDA ALBAÑILERÍA INSTALACIÓN ELECTRICIDAD|7042.79|020116|0|
+~D|E07WA010ALD|TO00100\1\150\TA00200\1\150\P04RR140\1\75\AGY00100\1\0.015\FL00500\1\0.3\FP01300\1\15\P04PNA010\1\2\|
+~A|E07WA010ALD|MATERIALES\COMUNES\DESCARGA\REMATES\GENERAL\MANDO\MULTIFAMILIAR\DERIVACIONES\TIERRA\ELECTRICIDAD\PROTECCION\INSTALACION\APERTURA\MEDIA\CARGA\TAPADO\MEDIOS\LIMPIEZA\ROZAS\AYUDAS\CONTADORES\CONSTRUIDA\INDIVIDUALES\MEDIDO\CENTRALIZACION\ALIMENTACION\UNIDAD\SUPERFICIE\PUESTA\VIVIENDA\AYUDA\ALBAÑILERIA\CUADROS\RECIBIDOS\INCLUYENDO\LINEA\|
+~T|E07WA010ALD|Ayuda de albañilería a instalación de electricidad por local incluyendo mano de obra en carga y descarga, materiales, apertura y tapado de rozas, taladros, recibidos, remates y ayudas a puesta a tierra, caja general de protección, línea general de alimentación, contadores, derivaciones individuales, cuadros de mando y protección, iluminación y rozas para tiras led empotradas, desmontaje de falsos techos, apertura de huecos en escaleras y reposición de piezas de mármol y piedra estropeadas en colocación de baizas, i/p.p. de elementos comunes, limpieza de obra y medios auxiliares. A tener en cuenta que las partidas de electricidad también tienen incluidas la ayudas de albañilería. Medido unidad total ejecutada.|
+~C|E12ESX117ALD|u|CUADRO PROTECCION DOBLE AISLAMIENTO 56 E|140.41|240823|0|
+~D|E12ESX117ALD|P15FB0117ALD\1\1\WW00400\1\2\TO01800\1\0.1\ATC00100\1\0.5\|
+~T|E12ESX117ALD|Caja empotrada en muro con puerta plena cuatro filas de 14 elementos, IP40, IK07, doble aislamiento, carril DIN, modelo metalbox MP56 o similar, caja aislante, marco y puerta  metálicas inoxidables, con bornero de tierra y cerradura con dos llaves, Totalmente instalado, incluyendo cableado y conexionado, ayudas de albañilería. Según REBT. Medida la unidad instalada.|
+~C|E12ESX118TEA|u|CUADRO PROTECCION DOBLE AISLAMIENTO 42 E|103.89|240823|0|
+~D|E12ESX118TEA|P15FB0118TEA\1\1\WW00400\1\2\TO01800\1\0.1\ATC00100\1\0.5\|
+~T|E12ESX118TEA|Caja empotrada en muro con puerta plena tres filas de 14 elementos, IP40, IK07, doble aislamiento, carril DIN, modelo metalbox MP42 o similar, caja aislante, marco y puerta  metálicas inoxidables, con bornero de tierra y cerradura con dos llaves, Totalmente instalado, incluyendo cableado y conexionado, ayudas de albañilería. Según REBT. Medida la unidad instalada.|
+~C|E12ESX72TEA|u|CUADRO PROTECCION DOBLE AISLAMIENTO 72 E PUERTA AHUMMADA|216.5|240823|0|
+~D|E12ESX72TEA|P15FB072TEA\1\1\WW00400\1\2\TO01800\1\0.1\ATC00100\1\0.5\|
+~T|E12ESX72TEA|Caja empotrada modular con puerta ahumada cuatro filas de 18 elementos IP54 doble aislamiento carril DIN. Modelo PrismaSeT XS o equivalente Con bornero de tierra Totalmente instalado, ayudas de albañilería. Según REBT. Medida la unidad instalada.|
+~C|E26PSM020|u|PUERTA CORTAFUEGOS EI2-60 1 HOJA 800x2150 mm CON REJILLAS VENTILACION|612.96|240823|0|
+~D|E26PSM020|P23PSM020\1\1\P23PSM025\1\2\TO00100\1\1.2\TA00200\1\1.2\|
+~A|E26PSM020|LACADOS\INOXIDABLE\TABLERO\MATERIAL\BISAGRAS\DIMENSIONES\MARCO\ANCHA\LACADO\ACERO\RELLENA\GOLPE\REGLAMENTO\PUNTO\JUNTA\HOMOLOGADA\DECLARACION\PRESTACIONES\RECIBIDOS\AYUDAS\PUERTA\LIBRE\MADERA\PERNIOS\MARCADO\LISAS\ALREDEDOR\DENSIDAD\PANELES\BATIENTE\HUECO\CONFORME\ELEGIR\CORTAFUEGOS\COLOR\ACABADO\INTUMESCENTE\BLOCK\MEDIA\TAPETAS\FORMADA\CONJUNTO\LLAVE\CERRADURA\MECANIZADO\|
+~T|E26PSM020|Puerta cortafuegos de una hoja de dimensiones 800x2150 mm (hueco obra), homologada EI2-60-C5, con color similar a las existentes, formada por marco batiente de, junta intumescente alrededor del marco y hoja con alma rellena de material intumescente sobre paneles de acero galvanizado pintados, cerradura de 1 punto golpe/llave, incluidas dos rejillas intumescentes. Puerta, cerradura y bisagras con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011. Conjunto de puerta conforme a UNE-EN 1634-1 y UNE-EN 13501-2 y CTE DB SI. Incluye ayudas y recibidos.|
+~C|ER00100|m3|CANON GESTION DE RESIDUOS MIXTOS|20|240823|3|
+~T|ER00100|Medido el volumen aparente descargado en almacén|
+~C|FL00500|mu|LADRILLO CERÁM. HUECO SENCILLO 24x11,5x4 cm|150|051222|3|
+~T|FL00500|Medida la cantidad útil descargada|
+~C|FP01300|m2|PLACA DE YESO LAMINADO DE 15 mm|5.2|050521|3|
+~T|FP01300|Medida la superficie capaz útil descargada|
+~C|GW00100|m3|AGUA POTABLE|0.55|030717|3|
+~C|GY00200|t|YESO NEGRO YG|160|051222|3|
+~C|IE010501TEA|u|EQUIPO EME 100/200 CON KIT MODEM, PUERTA METÁLICA 1,4 Y TRAFOS|1094.57|240823|3|
+~C|IE010503TEA|m|CABLE COBRE 1x50 mm2/750 V BAJO TUBO|8.79|240823|3|
+~C|IE01400TEA|u|BASE ENCHUFE II+T 16 A C/PLACA T.T. LATERAL|5.32|240823|3|
+~C|IE01900TEA|m|CABLE COBRE 1x1,5 mm2 ES07Z1-K(AS)|0.25|240823|3|
+~C|IE02000ALD|m|CABLE COBRE 1x2,5 mm2 ES07Z1-K(AS)|0.39|240823|3|
+~C|IE02001ALD|m|CABLE COBRE 3x1,5 mm2 RZ1-K(AS)|1.58|240823|3|
+~C|IE020054IPBS|m|CONDUCTOR DE CU 5X4 mm2 RZ1-K AS|4.5|240823|3|
+~C|IE02012TEA|m|CABLE COBRE 2x1,5 mm2 R02Z1-K(AS)|0.86|240823|3|
+~C|IE020154TEA|m|CONDUCTOR DE CU 5X4 mm2 RZ1-K AS+|6.04|240823|3|
+~C|IE021325TEA|m|CABLE COBRE 3x2,5 mm2 RZ1-K(AS+)|2.67|240823|3|
+~C|IE02204TEA|m|CABLE COBRE 1x4 mm2 H07Z1-K(AS)|0.64|240823|3|
+~C|IE03800ALD|m|CABLE DE COBRE DESNUDO 35 mm2|9.5||3|
+~C|IE04700TEA|u|CAJA GENERAL PROTECCIÓN 160 A INTEN. NOM. C/BASES FUSIBLES|93.3|240823|3|
+~C|IE05200|u|CAJILLO UNIVERSAL ENLAZABLE|0.15|291024|3|
+~C|IE05600TEA|u|CARTUCHO FUSIBLE 125 A INTENSIDAD|5.13|190812|3|
+~T|IE05600TEA| Medida la cantidad útil descargada|
+~C|IE081125TEA|u|MAGNETOTERMICO 125A-CURVA D 10 KA|264|240823|3|
+~C|IE081141TEA|u|PROTECTOR SOBRETENSIONES PERMANENTES Y TRANSITORIAS|188.14|240823|3|
+~C|IE081142TEA|u|BOBINA DE DISPARO|79.83|240823|3|
+~C|IE086008TEA|u|INTERRUPTOR DIFERENCIAL II 25 A/30 mA tipo A Si|58.93|240823|3|
+~C|IE08600ALD|u|INTERRUPTOR DIFERENCIAL II 40 A/30 mA|36.5|291024|3|
+~C|IE086425TEA|u|INTERRUPTOR DIFERENCIAL IV 25 A/300 mA tipo B-SI|338.8|240823|3|
+~C|IE086463TEA|u|INTERRUPTOR DIFERENCIAL IV 63 A/300 mA tipo B-SI|384|240823|3|
+~C|IE10300ALD|u|INTERRUPTOR MAGNETOTÉRMICO II, DE 10-25 A|12.5|291024|3|
+~C|IE10322RFO|u|REPARTIDOR MODULAR 125A|42.3|100521|3|
+~C|IE108425TEA|u|INTERRUPTOR MAGNETOTERMICO IV, DE 25A. CURVA C|54.5|240823|3|
+~C|IE108463TEA|u|INTERRUPTOR MAGNETOTERMICO IV, DE 63A. CURVA D 6 KA|128.58|240823|3|
+~C|IE11000ALD|u|INTERRUPTOR SENCILLO SIMON 27 O NIESSEN ARCO|4.8|240823|3|
+~C|IE11300ALD|u|PICA DE ACERO COBRIZADO (2 m) GRA.|17.85|291024|3|
+~C|IE11600ALD|u|CAJA CTST2|41.8|291024|3|
+~C|IE12000TEA|m|TUBO PVC FLEXIBLE CORRUGADO LH DIÁM. 20 mm|0.18|240823|3|
+~C|IE12025IPBS|m|TUBO PVC FLEXIBLE CORRUGADO DIÁM. 25 mm|0.25|240823|3|
+~C|IE12109TEA|m|TUBO PVC IGNIPLAST DOBLE PARED DIÁM. 90 mm|2.66|240823|3|
+~C|IE13001ALD|m|CANALETA MONTAJE SUPERFICIAL CON TAPA SIN HALÓGENOS|1.98|240823|3|
+~C|IEC20215TEA|m|CABLE BUS DMX AWG22 2 PARES TRENZADOS APANTALLADOS|2.21|240823|3|
+~C|IEC20216TEA|m|CABLE BUS DMX EXISTENTE Y CONECTORES|2.14|240823|3|
+~C|IEC20217TEA|m|CABLE XLR BALANCEADO EXISTENTE Y CONECTORES|2.35|240823|3|
+~C|IP044015ALD|u|EQUIPO AUTÓNOMO ALUMB. EMERGENCIA 50 LUM. LED 1 HORA|29.68|291024|3|
+~C|IP044100TEA|u|EQUIPO AUTÓNOMO ALUMB. EMERGENCIA 95 LUM. LED 1 HORA|35.49|240823|3|
+~C|IP04435TEA|u|BALIZA MODO PERMANENTE Y EMERGENCIA LED 1 HORA MIB Y CAJA|19.59|240823|3|
+~C|IP044600TEA|u|EQUIPO AUTÓNOMO ALUMB. EMERGENCIA 600 LUM. LED 1 HORA|80.78|240823|3|
+~C|IW00210TEA|u|LUMINARIA ESTANCA 780 50W|35|240823|3|
+~C|IW00218TEA|u|APLIQUE 707.31 2L 12W 4000ºK SUPERFICIE|69|240823|3|
+~C|IW00219TEA|u|DOWLIGHT WIDE FLOOD 703.21 IP44 7,5W|22|240823|3|
+~C|IW00220TEA|u|PROYECTOR 880.32 100W 4000ºK|110|240823|3|
+~C|IW00222TEA|u|DOWLIGHT 725.24 22W 1-10V SUPERFICIE|49|240823|3|
+~C|IW02218TEA|u|APLIQUE 707.30 2L 10W 4000ºK SUPERFICIE|56|240823|3|
+~C|IW03504IPBS|u|SESOR DE PRESENCIA KDP1 360FP|30.86|240823|3|
+~C|IW04222TEA|u|REGULADOR ELECTRÓNICO 1-10V SERIE IO|90|240823|3|
+~C|IWT0216TEA|m|TIRA LED ESSENTIAL PRO 81038 CON PERFIL EMPOTRADO FUENTE Y CONTROL|42|240823|3|
+~C|IWT0217TEA|m|TIRA LED LEDFLEX 810.37RGB+2700 IP65 CON PERFIL PISABLE, FUENTE, MODULO Y CONTROL|68.2|240823|3|
+~C|IWT0218TEA|m|TIRA LED LEDFLEX 810.37RGB+2700 IP20 CON PERFIL EMPOTRADO, FUENTE, MODULO Y CONTROL|52.12|240823|3|
+~C|IWT0219TEA|m|TIRA LED LEDFLEX 810.37RGB+2700 IP20 CON PERFIL ANGULAR, FUENTE, MODULO Y CONTROL|52.12|240823|3|
+~C|IWT0220TEA|m|TIRA LED ESSENTIAL PRO 81038 CON PERFIL ANGULAR FUENTE Y CONTROL|42|240823|3|
+~C|MK00400|m3|TRANSPORTE EN CONTENEDOR|16.37|051222|2|
+~C|P04PNA010|kg|Pasta de agarre PYL estándar|0.47|020116|3|
+~A|P04PNA010|PASTA\ESTANDAR\AGARRE\|
+~C|P04RR140|kg|Mortero revoco CSIV-W1 Blanco|1.27|020116|3|
+~A|P04RR140|REVOCO\BLANCO\MORTERO\|
+~C|P15FB0117ALD|ud|COFRE MODULAR MP56 E CON PUERTA PLENA  + CER|114.73|291024|3|
+~C|P15FB0118TEA|ud|COFRE MODULAR MP42 E CON PUERTA PLENA  + CER|78.21|240823|3|
+~C|P15FB072TEA|ud|COFRE MODULAR 72 E CON PUERTA AHUMADA CLASE II|190.82|240823|3|
+~C|P23PSM020|u|Puerta EI2-60-C5 1 hoja 800x2150 mm lacada|333.1|240823|3|
+~A|P23PSM020|LACADO\PUERTA\|
+~C|P23PSM025|u|Rejillas EI2-60|112.65|240823|3|
+~A|P23PSM025|LACADO\PUERTA\|
+~C|PA00200|kg|PASTA PÉTREA LISA|2.44|051222|3|
+~T|PA00200|Medido el peso útil descargado|
+~C|PA00800|kg|PINTURA ELASTÓMERA ACRIÍICA RUGOSA|4.02|240823|3|
+~T|PA00800|Medido el peso útil descargado|
+~C|PPEM60212150|m|Bandeja de rejilla Rejiband 60x150 EZ C3|21.03|240823|3|
+~C|PPEM67020611|m|Tabique separ click 50 PG|11.34|240823|3|
+~G|PPEM67020611|8dB6Ul27j1nI6K15wh8et6c2.jpg\||
+~F|PPEM67020611|0\9iGEAN0VuCcz7BqCUX2JFDjR.pdf\67020611-ficha-tecnica\0\DZZFd31AP1dQD51AHDEi29Lg.htm\IECEE_2265_certificado\0\5GC4kN38w47yBv3BgvA2PADj.htm\marcado_N_2503_Aenor_certificado\0\6nG65O0csFVE7vUAzc49r0jx.htm\CE_UE_W_TABIQUE_declaracion_de_conformidad\0\2l6BcH2KtEy39Fc6LG0v478Q.htm\catalogo_general_504\0\3wM10l8LSATJCVzCaPAWn6tH.htm\diptico_gama_industrial\0\78K80O6kJ4oFAqt8iwAriDP5.htm\catalogo-soluciones-industriales\0\9YJ1kS9uw72o5OH4AZ3eHEJn.htm\video-gestion_organizacion_cables_con_accesorios_rejiband\0\BGQFWnAiT37s8QLE30DDg1zo.htm\video-pemsaband\0\6z$0Xw4nh0dE1Uw6yRBs19Px.htm\video-instalacion_rapida_rejiband_suelos_tecnicos\0\BQH2ayAwTE$C1UN5$iAB28X7.htm\video-bandeja_escalera_megaband_y_accesorios\||
+~T|PPEM67020611|Tabique separador metálico con sistema click de PEMSA, para separación de distintos tipos de cableado en bandejas Rejiband®, Pemsaband®, Megaband®. Ala de alto 60 mm. Disponible en varias alturas y en varios Sistemas de protección, favorece el apantallamiento entre cables de datos y de alimentación dentro de la misma instalación. Con Sistema de Protección PG.|
+~C|PW00300|kg|SELLADORA|4.42|281221|3|
+~T|PW00300|Medido el peso útil descargado|
+~C|PW10070|kg|COLORANTE ADECUADO CARTA|3.27|281221|3|
+~T|PW10070|Medido el peso útil descargado|
+~C|RTC019|Ud|TRAMPILLA PARA FALSO TECHO CONTINUO DE PLACAS DE YESO LAMINADO|26.53|240823|0|
+~D|RTC019|mt12plk080a\1\1\TO00100\1\0.25\TA00200\1\0.15\%0200\1\0.02\|
+~X|RTC019|ce\98.86\eCO2\4.97\|
+~T|RTC019|Trampilla de registro de plástico color blanco de 300x300 mm, formada por marco y puerta, para falso techo continuo de placas de yeso laminado o escayola. Incluso apertura de hueco, accesorios de montaje y medios auxiliares de elevación. Incluye: Marcado y corte de la placa de yeso laminado. Colocación de la trampilla. Resolución de encuentros y puntos singulares.Medido el número de unidades realmente colocadas.|
+~L|RTC019||ESP\6Og6u0CyIE5FFV$8w40Dv5MM.rtf\||
+~C|RTC020|m|TABICA PARA FALSO TECHO CONTINUO DE PLACAS DE YESO LAMINADO|24.48|240823|0|
+~D|RTC020|mt12psg010c\1\0.116\mt12psg035a\1\0.3\mt12psg030a\1\0.4\mt12psg040a\1\2.1\TO00100\1\0.5\TA00200\1\0.5\%0200\1\0.02\|
+~X|RTC020|ce\52.98\eCO2\0.97\|
+~T|RTC020|Tabica vertical en cambio de nivel de falso techo continuo, mediante placas de yeso laminado recibidas con pasta de agarre, para cerrar un espacio de hasta 20 cm de altura. Incluso corte, fijación con pasta de agarre, pasta de juntas y cinta de juntas Incluye: Replanteo y trazado en los paramentos de la situación de la tabica. Presentación y corte de las piezas. Extendido de la pasta de agarre. Fijación de las placas. Resolución de encuentros y puntos singulares. Tratamiento de juntas y medios auxiliares de elevación medida la longitud realmente ejecutada.|
+~L|RTC020||ESP\5_k5SBB90AKhFwA2ty0yF8OQ.rtf\||
+~C|TA00200|h|AYUDANTE ESPECIALISTA|22|240823|1|
+~C|TO00100|h|OF. 1ª ALBAÑILERÍA|23.47|240823|1|
+~C|TO01000|h|OF. 1ª PINTOR|23.47|240823|1|
+~T|TO01000|Medidas las horas trabajadas|
+~C|TO01005|h|OF. 2ª PINTOR|23.47|240823|1|
+~T|TO01005|Medidas las horas trabajadas|
+~C|TO01800|h|OF. 1ª ELECTRICISTA|23.47|240823|1|
+~C|TP00100|h|PEÓN ESPECIAL|22|240823|1|
+~T|TP00100|Medidas las horas trabajadas|
+~C|TR05007NTEA|u|INVERSOR DE RED TRIFÁSICO H3-10.0 kW Y METER|2877|240823|3|
+~C|TR05008NTEA|u|BATERIA LITIO HV 11 KWH|5113|240823|3|
+~C|TR05009NTEA|u|ACCESORIO BATERIA HV-JUNCTION BOX-50|225|240823|3|
+~C|TR05010NTEA|u|TRANSFORMADORES DE INTENSIDAD|19.28|240823|3|
+~C|U08EEB023TEA|ud|CONSOLA DE CONTROL TOUCH LIGHTMANAGER ADVANCE O EQUIVALENTE|1748.15|240823|0|
+~D|U08EEB023TEA|1552\1\1\WW00400\1\9\WW00300\1\10\TO01800\1\8\|
+~T|U08EEB023TEA|Consola para control de iluminación Touch LightManager Advance, o equivalente para un número máximo de canales de 512. Consola que permite programar y controlar todos los elementos del sistema y compatible con app. La programación se realiza de forma íntegra en la consola, sin necesidad de PC. Ofrece un control sobre todo tipo de luminarias (LED, halógenos, fluorescencia, etc.) y protocolos de comunicación (DMX, 1-10V, DALI, PWM). Se alimenta a través de una fuente de 100-230V y presenta una frecuencia detallada de 50-60Hz. Las funciones del puerto USB son las siguientes: actualizar firmware, cargar y guardar programaciones y hacer personalizable el logo. Requiere caja de empotrar referencia 89000990-039 (incluida) y cumple con las normativas europeas UNE-EN 50491-3:2010 +  004/108/CE + 2006/95/CE. Medida la unidad instalada, conectada, configurada y funcionando.|
+~C|UE01150TEA|m|CABLE ALUMINIO 1X50 mm2/1000 V RZ-AL(AS)|1.31|240823|3|
+~C|UE01195TEA|m|CABLE ALUMINIO 1X95 mm2/1000 V RZ-AL(AS)|2.46|240823|3|
+~C|UE02116TEA|m|CABLE COBRE 1X16 mm2/750V H07Z1-K(AS)|2.91|240823|3|
+~C|UE02135TEA|m|CABLE COBRE 1X35 mm2/750V H07Z1-K(AS)|5.02|240823|3|
+~C|UE02170TEA|m|CABLE COBRE 1X70 mm2/1000 V RZ1-K(AS)|12.1|240823|3|
+~C|UE0235150TEA|u|CONECTOR DE PERFORACION|7.3|240823|3|
+~C|UE03135TEA|m|CABLE COBRE 1X35 mm2/1000 V RZ1-K(AS)|5.94|240823|3|
+~C|UPEMS60212150|m|Bandeja de rejilla Rejiband 60x150 EZ o equivalente|50.66|240823|0|
+~D|UPEMS60212150|PPEM60212150\1\1\PPEM67020611\1\1\%PEMPP3539\1\0.2629\TO01800\1\0.2\TA00200\1\0.2\ATC00100\1\0.015\|
+~G|UPEMS60212150|87V6G2Apg71y2HJ6sDABf0yy.jpg\||
+~F|UPEMS60212150|0\AXVCc$B4PC1L3GADWd6rZ07d.pdf\60212150-ficha-tecnica\0\C9WAZ20ElB$F0NzAykB$z21Y.htm\rejiband_resistencia_al_fuego_E90_certificado\0\F_97J_11j1Kx09aCMC6P32LT.htm\IECEE-CB-1659_certificado\0\6Gi9685X_3KR7eQByT4Jy4f_.htm\marcado_N_030_002090_Aenor_certificado\0\0U_BoABYP09G4tq1lWCP6Fsw.htm\UL_CSA_certificado\0\Cp12orA9z8lY0Cj21$6osBO0.htm\CE_UE_W_RJB_declaracion_de_conformidad\0\2l6BcH2KtEy39Fc6LG0v478Q.htm\catalogo_general_504\0\78K80O6kJ4oFAqt8iwAriDP5.htm\catalogo-soluciones-industriales\0\6z$0Xw4nh0dE1Uw6yRBs19Px.htm\video-instalacion_rapida_rejiband_suelos_tecnicos\||
+~T|UPEMS60212150|Suministro y montaje de m. de Bandeja portacables de rejilla tipo Rejiband, marca PEMSA o similar, fabricada en acero al carbono según UNE 10016-2:94 (prox. UNE-EN ISO 16120), dimensiones 150x60 mm y 3 m de longitud, con borde de seguridad, certificado de ensayo de resistencia al fuego E90, según DIN 4102-12, marcado N de AENOR, y sistema de protección Electrozincado según UNE- EN-ISO- 2081 libre de cromo hexavalente. Incluso parte proporcional de soportes Omega o Reforzados, originales y otros accesorios necesarios, tabique separador metálico, ala de alto 60 mm. con sistema click, para separación de distintos tipos de cableado y el apantallamiento entre cables de datos y de alimentación dentro de la misma instalación. Todo ello acorde con la norma UNE-EN-61537 según Marcado N de AENOR, dos cuerdas guía de polysteell de 4.5 mm por espacio (4 guias), de ayudas de albañilería y medios de elevación; medida la longitud ejecutada.|
+~C|WW00300|u|MATERIAL COMPLEMENTARIO O PZAS. ESPECIALES|0.55||3|
+~C|WW00400|u|PEQUEÑO MATERIAL|0.3||3|
+~C|mt12plk080a|Ud|Trampilla de registro de plástico color blanco de 300x300 mm, formada por marco y puerta.|16.84|240823|3|
+~X|mt12plk080a|ce\96.919\eCO2\4.871\|
+~T|mt12plk080a|Trampilla de registro de plástico color blanco, Plastictramp "PLACO", de 130x235 mm, formada por marco y puerta.|
+~C|mt12psg010c|m²|Placa de yeso laminado A / UNE-EN 520 - 1200 / longitud / 18 / con los bordes longitudinales afinados.|5.52|250526|3|
+~X|mt12psg010c|ce\390.349\eCO2\5.811\ler\17 08 02\m\14.85\v\0.01485\|
+~T|mt12psg010c|Placa de yeso laminado A / UNE-EN 520 - 1200 / longitud / 18 / con los bordes longitudinales afinados.|
+~C|mt12psg030a|kg|Pasta de juntas, según UNE-EN 13963.|0.99|250526|3|
+~X|mt12psg030a|ce\12.798\eCO2\0.436\ler\17 08 02\m\1\v\0.001\|
+~T|mt12psg030a|Pasta de juntas, según UNE-EN 13963.|
+~C|mt12psg035a|kg|Pasta de agarre, según UNE-EN 14496.|0.48|250526|3|
+~X|mt12psg035a|ce\5.138\eCO2\0.246\ler\17 08 02\m\1\v\0.001\|
+~T|mt12psg035a|Pasta de agarre, según UNE-EN 14496.|
+~C|mt12psg040a|m|Cinta microperforada de papel, según UNE-EN 13963.|0.04|250526|3|
+~X|mt12psg040a|ce\0.004\eCO2\0.006\ler\20 01 01\m\0.0067\v\0.000009\|
+~T|mt12psg040a|Cinta microperforada de papel, según UNE-EN 13963.|
+~C|re150101|kg|Envases de papel y cartón.|0|250526|0|
+~X|re150101|ler\15 01 01\m\1\v\0.001333\|
+~T|re150101|Envases de papel y cartón.|
+~C|re150104|kg|Envases metálicos.|0|250526|0|
+~X|re150104|ler\15 01 04\m\1\v\0.001667\|
+~T|re150104|Envases metálicos.|
+~C|re170201|kg|Madera.|0|250526|0|
+~X|re170201|ler\17 02 01\m\1\v\0.000909\|
+~T|re170201|Madera.|
+~C|re170203|kg|Plástico.|0|250526|0|
+~X|re170203|ler\17 02 03\m\1\v\0.001667\|
+~T|re170203|Plástico.|
+~C|re170604|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0|250526|0|
+~X|re170604|ler\17 06 04\m\1\v\0.001667\|
+~T|re170604|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|
+~C|ruo170802|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0|250526|0|
+~X|ruo170802|ler\17 08 02\m\1\v\0.001\|
+~T|ruo170802|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|
+~M|C01\01IEW90052ALD|1\1\|1|\\1\\\\1\\\\\\|
+~M|C01\01IEW90053ALD|1\2\|1|\\1\\\\1\\\\\\|
+~M|C01\E07WA010ALD|1\3\|1|\\1\\\\1\\\\\\|
+~M|C01\01KLP00001TEA|1\4\|1|\Sala cuarto eléctrico\1\\\\1\\\\\\|
+~M|C01\E26PSM020|1\5\|1|\P5\1\\\\1\\\\\\|
+~M|C01\13IPP90019ALD|1\6\|962|\Techos entrada\1\45\\\\Techos platea\1\120\\\\techos paraiso\2\64\\\\Paredes entrada\1\84\\\\Escaleras paraiso\2\35\\\\Cuarto cuadro\1\25\\\\Paredes platea\1\120\\\\Techos aseos caballeros\6\\\\\Pasillo camerinos\1\84\\\\Camerinos\1\145\\\\Escenario\1\135\\\1\\\\\\|
+~M|C01\21PEPP00001|1\7\|77.5|\Fachada\1\12.5\\6.2\1\\\\\\|
+~M|C01\DRT060|1\8\|34|\Laterales desde paraiso a escenario\2\17\\\1\\\\\\|
+~M|C01\RTC019|1\9\|8|\Paraiso\2\2\\\\Platea\2\2\\\1\\\\\\|
+~M|C01\RTC020|1\10\|34|\Desde paraiso hasta escenario\2\17\\\1\\\\\\|
+~M|C02\15EEE0095TEA|2\1\|5|\\5\\\\1\\\\\\|
+~M|C02\08EWW0105TEA|2\2\|1|\\1\\\\1\\\\\\|
+~M|C02\13O5TEA|2\3\|1|\\1\\\\1\\\\\\|
+~M|C02\15EEE0070TEA|2\4\|6|\\6\\\\1\\\\\\|
+~M|C02\15EEE0080TEA|2\5\|15|\\15\\\\1\\\\\\|
+~M|C02\08ORW0105TEA|2\6\|1|\\1\\\\1\\\\\\|
+~M|C03\08EPP00015ALD|3\1\|2|\Cuadro principal\1\\\\\Camerinos en almacén entrada servicio\1\\\\1\\\\\\|
+~M|C03\08EPP00152ALD|3\2\|2|\Pica a caja seccionamiento\\\\\\Cuadro principal\1\\\\\Cuadro camerinos en almacén entrada servicios\1\\\\1\\\\\\|
+~M|C03\08EPP00054ALD|3\3\|16.5|\Caja seccionamiento a cuadro\\\\\\Cuadro principal\1.5\\\\\Cuadro camerinos\15\\\\1\\\\\\|
+~M|C03\08EPP00004ALD|3\4\|2|\En cuadro principal\1\\\\\Para cuadro camerinos en almacen entrada servicio\1\\\\1\\\\\\|
+~M|C04.01\E12ESX117ALD|4\1\1\|1|\\1\\\\1\\\\\\|
+~M|C04.01\08EIMM103TEA|4\1\2\|1|\\1\\\\1\\\\\\|
+~M|C04.01\08EIW00041TEA|4\1\3\|1|\\1\\\\1\\\\\\|
+~M|C04.01\08EID00007ALD|4\1\4\|2|\\2\\\\1\\\\\\|
+~M|C04.01\08EID00463TEA|4\1\5\|1|\\1\\\\1\\\\\\|
+~M|C04.01\08EID00425TEA|4\1\6\|1|\\1\\\\1\\\\\\|
+~M|C04.01\08EIM00102ALD|4\1\7\|1|\\1\\\\1\\\\\\|
+~M|C04.01\08EIM00103ALD|4\1\8\|1|\\1\\\\1\\\\\\|
+~M|C04.01\08EIM0D425TEA|4\1\9\|3|\\3\\\\1\\\\\\|
+~M|C04.01\08EIM00463TEA|4\1\10\|1|\\1\\\\1\\\\\\|
+~M|C04.02\E12ESX117ALD|4\2\1\|1|\\1\\\\1\\\\\\|
+~M|C04.02\08EIMM103TEA|4\2\2\|1|\\1\\\\1\\\\\\|
+~M|C04.02\08EID00007ALD|4\2\3\|4|\\4\\\\1\\\\\\|
+~M|C04.02\08EID00008TEA|4\2\4\|1|\\1\\\\1\\\\\\|
+~M|C04.02\08EIM00101ALD|4\2\5\|5|\\5\\\\1\\\\\\|
+~M|C04.02\08EIM00102ALD|4\2\6\|1|\\1\\\\1\\\\\\|
+~M|C04.02\08EIM0D425TEA|4\2\7\|2|\\2\\\\1\\\\\\|
+~M|C04.03\E12ESX118TEA|4\3\1\|1|\\1\\\\1\\\\\\|
+~M|C04.03\08EIMM103TEA|4\3\2\|1|\\1\\\\1\\\\\\|
+~M|C04.03\08EID00007ALD|4\3\3\|2|\\2\\\\1\\\\\\|
+~M|C04.03\08EID00008TEA|4\3\4\|4|\\4\\\\1\\\\\\|
+~M|C04.03\08EIM00101ALD|4\3\5\|2|\\2\\\\1\\\\\\|
+~M|C04.03\08EIM00102ALD|4\3\6\|4|\\4\\\\1\\\\\\|
+~M|C04.03\08EIM0D425TEA|4\3\7\|1|\\1\\\\1\\\\\\|
+~M|C04.04\E12ESX117ALD|4\4\1\|1|\\1\\\\1\\\\\\|
+~M|C04.04\08EIMM103TEA|4\4\2\|1|\\1\\\\1\\\\\\|
+~M|C04.04\08EIM0D425TEA|4\4\3\|1|\\1\\\\1\\\\\\|
+~M|C04.04\08EID00007ALD|4\4\4\|7|\\7\\\\1\\\\\\|
+~M|C04.04\08EIM00101ALD|4\4\5\|3|\\3\\\\1\\\\\\|
+~M|C04.04\08EIM00102ALD|4\4\6\|4|\\4\\\\1\\\\\\|
+~M|C04.05\E12ESX72TEA|4\5\1\|1|\\1\\\\1\\\\\\|
+~M|C04.05\08EIMM103TEA|4\5\2\|1|\\1\\\\1\\\\\\|
+~M|C04.05\08EIM0D425TEA|4\5\3\|1|\\1\\\\1\\\\\\|
+~M|C04.05\08EID00007ALD|4\5\4\|3|\\3\\\\1\\\\\\|
+~M|C04.05\08EID00008TEA|4\5\5\|7|\\7\\\\1\\\\\\|
+~M|C04.05\08EIM00101ALD|4\5\6\|8|\\8\\\\1\\\\\\|
+~M|C04.05\08EIM00102ALD|4\5\7\|3|\\3\\\\1\\\\\\|
+~M|C05\08ECC00202ALD|5\1\|70|\A6\15\\\\\A7\15\\\\\A11\40\\\\1\\\\\\|
+~M|C05\08ECC00102IPBS|5\2\|340|\A8\20\\\\\A9\35\\\\\A10\20\\\\\A12\30\\\\\A13\45\\\\\A14\45\\\\\A15\10\\\\\A16\40\\\\\A17\20\\\\\A18\10\\\\\A1\15\\\\\A2\15\\\\\A3\15\\\\\A4\10\\\\\A5\10\\\\1\\\\\\|
+~M|C05\08ECC00103ALD|5\3\|155|\C1\15\\\\\C5\25\\\\\C6\10\\\\\C7\15\\\\\C8\10\\\\\C9\20\\\\\C10\10\\\\\C11\10\\\\\C12\10\\\\\C13\10\\\\\C14\10\\\\\C15\10\\\\1\\\\\\|
+~M|C05\08ECC01325TEA|5\4\|10|\C4\10\\\\1\\\\\\|
+~M|C05\08ECC00304TEA|5\5\|15|\C3\15\\\\1\\\\\\|
+~M|C05\08ECC11025IPBS|5\6\|140|\ESCENARIO\1\50\\\\CAMERINOS\1\60\\\\SALA CONTROL\1\30\\\1\\\\\\|
+~M|C05\08ECC11054TEA|5\7\|10|\SAI\10\\\\1\\\\\\|
+~M|C05\UPEMS60212150|5\8\|27|\Sala control a escenario por falso techo y bajada\1\27\\\1\\\\\\|
+~M|C06\08ETT00003ALD|6\1\|7|\C3 ASEOS\2\\\\\C3 CUARTO CUADRO\1\\\\\C9 ASEO CAMERINO\1\\\\\C12 TERMO CAMERINO\1\\\\\C5 ALTAVOCES PLATEA\2\\\\1\\\\\\|
+~M|C06\08ETT00026IPBS|6\2\|6|\C1 ENTRADA\4\\\\\C13 MESA LUCES\1\\\\\C14 MESA SONIDO\1\\\\1\\\\\\|
+~M|C06\08ETT00036ALD|6\3\|23|\C6 DIMMERS ESCENARIO\1\\\\\C7 ESCENARIO_1\2\\\\\C8 ESCENARIO_2\3\\\\\C9 ALMACÉN, HALL Y CAMERINOS\4\\\\\C10 CAMERINOS\4\\\\\C11 CAMERINOS\6\\\\\C15 CONTROL\3\\\\1\\\\\\|
+~M|C06\08ELL00003IPBS|6\4\|4|\A2 CUARTO CUADRO\1\\\\\A1 EXTERIOR\1\\\\\A4 Y A5 TIRAS ENTRADA\2\\\\1\\\\\\|
+~M|C06\08ELL00004ALD|6\5\|5|\A10 CAMERINOS\5\\\\1\\\\\\|
+~M|C06\08ELL00023IPBS|6\6\|7|\A3 ENTRADA\1\\\\\A11 FOCOS ESCENARIO ESCENARIO\1\\\\\A11 FOCOS ESCENARIO CABINA\1\\\\\A16 ESCALERAS PARAISO\1\\\\\A10 ASEO CAMERINO\1\\\\\A8 CONMUTADO CAMERINOS\2\\\\1\\\\\\|
+~M|C06\08ELL00022IPBS|6\7\|1|\A9 ALMACEN\1\\\\1\\\\\\|
+~M|C06\08ELL00002IPBS|6\8\|8|\A2 ASEOS PUBLICO\4\\\\\A9 ESCALERAS SERVICIO\4\\\\1\\\\\\|
+~M|C06\08ELL00032IPBS|6\9\|1|\A15 CONTROL\1\\\\1\\\\\\|
+~M|C07\08PIS0050ALD|7\1\|18|\ASEOS\2\\\\\ALMACEN\1\\\\\CAMERINOS\15\\\\1\\\\\\|
+~M|C07\08PIS0100TEA|7\2\|16|\ENTRADA\5\\\\\CUARTO CUADRO\1\\\\\ESCALERAS PARAISO\4\\\\\CONTROL\1\\\\\ESCALERAS SERVICIO\5\\\\1\\\\\\|
+~M|C07\08PIS0600TEA|7\3\|14|\PLATEA\7\\\\\ESCENARIO\3\\\\\PARAISO\4\\\\1\\\\\\|
+~M|C07\08PIS0035TEA|7\4\|97|\ENTRADA\20\\\\\ESCALERAS PARAISO\20\2\\\\PARAISO\12\\\\\ESCALERAS SERVICIO\25\\\\1\\\\\\|
+~M|C07\08IEL009TEA|7\5\|3|\CUARTO CUADRO\1\\\\\ALMACÉN\2\\\\1\\\\\\|
+~M|C07\08IEL020TEA|7\6\|4|\ESCENARIO\4\\\\1\\\\\\|
+~M|C07\08IEL018TEA|7\7\|11|\ESCALERAS PARAISO\2\2\\\\ESCALERAS SERVICIO\7\\\\1\\\\\\|
+~M|C07\08IEL218TEA|7\8\|6|\ENTRADA\6\\\\1\\\\\\|
+~M|C07\08IEL019TEA|7\9\|13|\ASEOS PUBLICO\9\\\\\ASEOS CAMERINOS\4\\\\1\\\\\\|
+~M|C07\08IEL022TEA|7\10\|4|\CABINA CONTROL\4\\\\1\\\\\\|
+~M|C07\08IELT16TEA|7\11\|12|\HALL ENTRADA\2\6\\\1\\\\\\|
+~M|C07\08IELT17TEA|7\12\|45.5|\PLATEA\2\16\\\\PARAISO\2\1.5\\\\\1\8.5\\\\PUERTA DE ENTRADA\1\2\\\1\\\\\\|
+~M|C07\08IELT18TEA|7\13\|40|\PLATEA\2\11\\\\\2\5\\\\\1\8\\\1\\\\\\|
+~M|C07\08IELT19TEA|7\14\|12|\PARAISO\2\6\\\1\\\\\\|
+~M|C07\08IELT20TEA|7\15\|38.5|\PASILLO CAMERINOS\4\1\\\\\2\3\\\\CAMERINOS\3\2.5\\\\\5\3\\\\\3\2\\\1\\\\\\|
+~M|C08\U08EEB023TEA|8\1\|1|\\1\\\\1\\\\\\|
+~M|C08\08ECC0115TEA|8\2\|120|\CONTROL DE LA ILUMINACIÓN\120\\\\1\\\\\\|
+~M|C08\01IEW90055TEA|8\3\|1|\\1\\\\1\\\\\\|
+~M|C09\17RRR00450ADL|9\1\|4|\\4\\\\1\\\\\\|

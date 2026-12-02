@@ -1,0 +1,1258 @@
+{
+ "expediente": "OBR/2026/0000139589",
+ "organismo": "Dirección General de Recursos Económicos del Servicio Canario de la Salud",
+ "titulo": "Contrato mixto de obra y servicios para la adecuacion y reforma parcial de las instalaciones de proteccion contra incendios del Hospital Universitario de La Palma, incluyendo su legalizacion, puesta en marcha y manteniemiento durante 3 años",
+ "fecha": "2026-11-19",
+ "importe_anuncio": "1769897.75 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=kKE6R/xSPxDExAybQcniKZDDnte7r4paEYlddi6wzBzmJ%2BojAzJW0yoN3m6eMOaHbMNZM0Wxg3TUBGoP5vUbLyVCpQon3kIsSIOg9oQ36kR7QB3HKyQaFUExmUVQCerk",
+ "provincia": "Santa Cruz de Tenerife",
+ "comunidad": "Canarias",
+ "archivo_origen": "OBR_2026_0000139589_Ppto_BC3_Proy_PCI_de_HULP_2026.bc3",
+ "total_bc3": 1292131.93,
+ "suma_partidas": 1292131.93,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "DET",
+   "resumen": "DETECCIÓN",
+   "importe": 573722.13
+  },
+  {
+   "codigo": "EXT",
+   "resumen": "EXTINCIÓN",
+   "importe": 275591.92
+  },
+  {
+   "codigo": "SEN_SEC",
+   "resumen": "SEÑALIZACIÓN Y SECTORIZACIÓN",
+   "importe": 38957.84
+  },
+  {
+   "codigo": "EPV",
+   "resumen": "EVACUACION POR VOZ",
+   "importe": 199666.02
+  },
+  {
+   "codigo": "BT",
+   "resumen": "INSTALACIÓN ELÉCTRICA DE BT",
+   "importe": 7315.42
+  },
+  {
+   "codigo": "GR",
+   "resumen": "GESTION DE RESIDUOS",
+   "importe": 10291.28
+  },
+  {
+   "codigo": "SS",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 39468.51
+  },
+  {
+   "codigo": "VAR",
+   "resumen": "VARIOS",
+   "importe": 147118.81
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "europaIV",
+   "unidad": "1",
+   "resumen": "Puesto de Control EUROPA IV",
+   "cantidad": 1.0,
+   "precio": 8982.69,
+   "importe": 8982.69,
+   "descripcion": "Suministro y montaje de puesto de control Europa IV o equivalente, sistema de control gráfico de instalaciones con software ejecutable referencia SGE-400LB instalado con llave de protección Formado por el siguiente hardware: • Un ordenador con teclado y ratón. • Capacidad para gestionar todos los planos de planta o sectores de uno o varios edificios, con todos los elementos de la instalación. • Una impresora color de inyección de tinta, para imprimir listados de personalización, alarmas pendientes,históricos de incidencias...etc. • Un monitor TFT de 19” de alta resolución. • Un convertidor RS-232/RS-485 (en modelo AE/SA-PC1). • Una fuente de alimentación ininterrumpida (SAI). Debera tener las siguientes prestaciones: - Sistema operativo Microsoft Windows XP Professional o superior. - Representación gráfica de toda la instalación, permitiendo el uso de planos llave por sectores de incendios. - Se pueden definir en cada plano botones activos para poder realizar acciones de manera más sencilla, tales como: silenciar tonos de aviso, reponer alarmas, cambiar el modo de funcionamiento del sistema, realizar saltos a planos determinados... - Manejo total del sistema mediante ratón o teclado. - Se pueden restringir , mediante claves, el acceso de personas ajenas al sistema de las funciones del puesto de control, así como asignar a cada usuario su operatividad mediante la asignación de niveles. - Listado histórico de todas las incidencias producidas en la instalación y su evolución. - Símbolos de elementos activos totalmente definibles por el usuario. Totalmente instalado."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "personalizacionC8",
+   "unidad": "ud",
+   "resumen": "Personalización Puesto Europa IV para centrales AE/SA-C8.",
+   "cantidad": 1.0,
+   "precio": 3351.75,
+   "importe": 3351.75,
+   "descripcion": "Personalización Puesto Europa IV o equivalente, personalización 250 P de software SEG-400L, Personalización con los planos de la instalación y todas las maniobras programadas, según las necesidades concretas en cada caso. Incluso la instalación y la conexión desde la central del Edificio hasta el puesto de control, mediante Manguera libre de Halógenos de 3 conductores de 0.75 mm2 de baja capacidad, apantallados con una cinta de aluminio más hilo de drenaje. Recomendada para las conexiones serie RS-485 de las redes de Aguilera Electrónica. Cumple las normas EN 60265-2-1, EN 50266, EN 50267-2 y EN50268. Totalmente programado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "AGE_46",
+   "unidad": "ud",
+   "resumen": "Instalación de software AGE 46",
+   "cantidad": 1.0,
+   "precio": 3351.75,
+   "importe": 3351.75,
+   "descripcion": "Suministro e instalación de software AGE 46 o equivalente para monitorización de Centros dependientes del HULP. Totalmente instalado y probado."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA008",
+   "unidad": "ud",
+   "resumen": "Central Algorítmica de 8 lazos (1000 equipos)",
+   "cantidad": 4.0,
+   "precio": 4521.58,
+   "importe": 18086.32,
+   "descripcion": "Suministro y montaje de Central algorítmica AE/SA-C8 con 8 lazos o equivalente, con capacidad para controlar hasta 1000 equipos, fabricada por AGUILERA ELECTRÓNICA según normativas EN 54-2:1998 y EN 54-4:1998 o equivalente, para controlar instalaciones de protección contra incendios con plena autonomía y actuar como subcentral si se la conecta al Puesto de Control. Con: - 8 líneas analógicas bidireccionales de 125 elementos cada una a las que se conectan los equipos que configuran la instalación: Detectores, Pulsadores, Máster, Módulos de Control, Módulos de Maniobras, Paneles de Extinción, Fuentes de Alimentación Auxiliares, Campanas, Retenedores, etc. - Personalizar cada punto de la instalación, programar las maniobras, programar los niveles de alarma y mantenimiento de los detectores analógicos y archivar hasta 250 eventos que pueden presentarle en display, impresora o nivel superior. Provista con: - Impresora AE/V-LPTTSA - Fuente de Alimentación conmutada de 4 A., con cargador de baterías. - 2 baterías AE/B15 de 12 V /17 A. - Display gráfico de 240x64 pixels - Memoria de eventos no volátil, con capacidad para más de 1000 registros - Gestión total de listados de eventos - Reloj en tiempo real - Salidas incorporadas de evacuación, alarma, prealarma y avería - Modo DIA/NOCHE configurable automáticamente mediante calendario programable. - Modos de test y pruebas incorporados para cada zona - Capacidad multilenguaje - Control de acceso restringido mediante llave o clave programable - Puerto de impresora serie incorporado - Puertos RS-232 y RS-485 independientes La central va alojada en una cabina metálica de 500 x 145 x 390 mm. Conexionada a todos los elementos analógicos que componen la instalación mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, programada de acuerdo a los parámetros fijados para el correcto funcionamiento de la instalación, conectada a fuentes de alimentación y baterías de capacidad adecuada según norma UNE23007-14. Totalmente montada, probada y puesta en marcha de la instalación."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "AE_SA_TCR",
+   "unidad": "ud",
+   "resumen": "Terminal de control remoto",
+   "cantidad": 1.0,
+   "precio": 1960.84,
+   "importe": 1960.84,
+   "descripcion": "Suministro y montaje de Terminal de Control AE/SA-TCR fabricado por AGUILERA ELECTRÓNICA o equivalente, desarrollado para el control y gestión remota de las instalaciones de protección contra incendios para centrales algorítmicas. Este terminal permite controlar \"a distancia\" vía cable (RS-485) cualquier instalación basada en las centrales AE/SA-C1, AE/SA-C2 y AE/SA-C8. La conexión se realiza en red, a través de un canal de comunicaciones RS-485. Todos los Paneles de Control muestran el estado general de todas las centrales existentes en la red y desde cualquiera de ellos se puede controlar cualquier central. Dispone de fuente de alimentación independiente y capacidad para 2 baterías de 7 Ah. Medidas: 410 x 310 x 120 mm."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0001opi",
+   "unidad": "ud",
+   "resumen": "Detector Óptico Algorítmico de perfil bajo",
+   "cantidad": 1427.0,
+   "precio": 156.27,
+   "importe": 222997.29,
+   "descripcion": "Suministro y montaje de Detector de humos de perfil bajo AE/SA-OPI fabricado por AGUILERA ELECTRONICA según Norma UNE EN 54-7:2001 o equivalente, con certificado de conformidad CE y marca de calidad AENOR, montado sobre zócalo AE/SA-ZB2 en techo o equivalente, incluso parte proporcional módulo aislador AE/SA-AB o equivalente, caja de derivacion, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluso pp de cableado y tubo correspondiente, con certificado CPR. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0001opiV",
+   "unidad": "ud",
+   "resumen": "Detector Óptico Algorítmico de perfil bajo instalación vista",
+   "cantidad": 435.0,
+   "precio": 159.62,
+   "importe": 69434.7,
+   "descripcion": "Suministro y montaje de Detector de humos de perfil bajo AE/SA-OPI fabricado por AGUILERA ELECTRONICA según Norma UNE EN 54-7:2001 o equivalente, con certificado de conformidad CE y marca de calidad AENOR, montado sobre zócalo AE/SA-ZB2 en techo o equivalente, incluso parte proporcional módulo aislador AE/SA-AB o equivalente, caja de derivacion, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluso pp de cableado y tubo correspondiente, con certificado CPR. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D27CAA0030",
+   "unidad": "ud",
+   "resumen": "Detector Termovelocimétrico Algorítimico",
+   "cantidad": 88.0,
+   "precio": 159.22,
+   "importe": 14011.36,
+   "descripcion": "Detector termovelocimétrico AE/SA-T fabricado por AGUILERA ELECTRONICA según Norma UNE EN 54-5:2001 o equivalente, dispone de certificado de conformidad CE y marca de calidad AENOR, montado sobre zócalo AE/SA-ZB2 en techo o equivalente, incluso parte proporcional módulo aislador AE/SA-AB o equivalente, caja de derivacion, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "DX7CAA0030",
+   "unidad": "ud",
+   "resumen": "Detector Termovelocimétrico Algorítimico en instalación vista",
+   "cantidad": 12.0,
+   "precio": 162.57,
+   "importe": 1950.84,
+   "descripcion": "Detector termovelocimétrico AE/SA-T fabricado por AGUILERA ELECTRONICA según Norma UNE EN 54-5:2001 o equivalente, dispone de certificado de conformidad CE y marca de calidad AENOR, montado sobre zócalo AE/SA-ZB2 en techo o equivalente, incluso parte proporcional módulo aislador AE/SA-AB o equivalente, caja de derivacion, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA000CD",
+   "unidad": "ud",
+   "resumen": "Cable detector EPC 68ºC",
+   "cantidad": 670.0,
+   "precio": 51.57,
+   "importe": 34551.9,
+   "descripcion": "Suministro y montaje de detector de calor lineal, cable térmico que consta de dos conductores acerados trenzados cubiertos por una capa de polímero sensible al calor. Al alcanzar la termpera tura, se provoca el contacto entre los dos conductores, generando la señal de alarma. Disponible en varias temperaturas de disparo. Cómo características principales destacamos: Su resistividad de 0.65 /m que nos permite identificar la distancia a la fuente de calor. Incluso con fiador externo de acero para facilidad de instalación. Diámetro 4mm. Área de cobertura extendida hasta 15,2 metros. Homologaciones UL y FM. Cobertura exterior de vinilo. Idóneo para aplicaciones generales. resistente a polvo, humedad, suciedad y agresivos químicos comunes.Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0061a",
+   "unidad": "ud",
+   "resumen": "Pulsador de alarma con aislador incorporado",
+   "cantidad": 71.0,
+   "precio": 150.35,
+   "importe": 10674.85,
+   "descripcion": "Suministro y montaje de Pulsador de Alarma Algorítmico Direccionable AE/SA-PTA o equivalente, con aislador incorporado. Desarrollado y fabricado por AGUILERA ELECTRÓNICA según Norma EN 54-11:2001 . Equipados con módulo direccionable provisto de Microrruptor, led de alarma y autochequeo, sistema de comprobación con llave de rearme, lámina calibrada para que se enclave y no rompa y microprocesador que controle su funcionamiento e informe a la central de Alarma. Cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0061aV",
+   "unidad": "ud",
+   "resumen": "Pulsador de alarma con aislador incorporado en instalación vista",
+   "cantidad": 42.0,
+   "precio": 153.71,
+   "importe": 6455.82,
+   "descripcion": "Suministro y montaje de Pulsador de Alarma Algorítmico Direccionable AE/SA-PTA o equivalente, con aislador incorporado. Desarrollado y fabricado por AGUILERA ELECTRÓNICA según Norma EN 54-11:2001 . Equipados con módulo direccionable provisto de Microrruptor, led de alarma y autochequeo, sistema de comprobación con llave de rearme, lámina calibrada para que se enclave y no rompa y microprocesador que controle su funcionamiento e informe a la central de Alarma. Cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, incluido el entubado correspondiente, con certificado CPR. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0072asf23",
+   "unidad": "ud",
+   "resumen": "Sirena algorítmica optico-acustica bitonal de alarma de interior",
+   "cantidad": 77.0,
+   "precio": 297.7,
+   "importe": 22922.9,
+   "descripcion": "Suministro y montaje de Sirena óptico-acustica bitonal AE/SA-ASF23 de Aguilera o equivalente, con aislador incorporado, certificada segun EN 54-23 y EN 54-3, conectada al bucle algorítmico de detección, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos,incluido el entubado correspondiente, con certificado CPR . Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0072asf23V",
+   "unidad": "ud",
+   "resumen": "Sirena algorítmica optico-acustica bitonal de alarma de interior en instalación vista .",
+   "cantidad": 45.0,
+   "precio": 301.06,
+   "importe": 13547.7,
+   "descripcion": "Suministro y montaje de Sirena óptico-acustica bitonal AE/SA-ASF23 de Aguilera o equivalente, con aislador incorporado, certificada segun EN 54-23 y EN 54-3, conectada al bucle algorítmico de detección, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos,incluido el entubado correspondiente, con certificado CPR . Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0072asf23wp",
+   "unidad": "ud",
+   "resumen": "Sirena algorítmica optico-acustica bitonal de alarma de exterior",
+   "cantidad": 27.0,
+   "precio": 326.93,
+   "importe": 8827.11,
+   "descripcion": "Suministro y montaje de Sirena óptico-acustica bitonal AE/SA-ASF23WP de Aguilera o equivalente, con aislador incorporado, certificada segun EN 54-23 y EN 54-3,con una IP66 (para exteriores), conectada al bucle algorítmico de detección, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos,incluido el entubado correspondiente, con certificado CPR . Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "AGU30103",
+   "unidad": "Ud",
+   "resumen": "AE/SA-M. Modulo master para una 1 zona de detectores",
+   "cantidad": 18.0,
+   "precio": 226.38,
+   "importe": 4074.84,
+   "descripcion": "Suministro y montaje de Modulo master para los kits de asistencia a discapacitados, Referencia AE/SA-M o equivalente. Unidad microprocesada direccionable marca AGUILERA ELECTRONICA o equivalente, según norma EN54-18.2003 que controla un bucle con detectores convencionales. Dispone de un relé de salida supervisado para la activación de una maniobra de evacuacíon en cumplimiento de la norma de instalación EN 54-14. Especial para controlar zonas de detectores convencionales en áreas donde no se instalan detectores inteligentes. - Admite alimentación auxiliar para los equipos del bucle. - Autoaislador del equipo - Conexión a 2 hilos con clemas extraíbles. - Alimentación: entre 18 y 27 Vcc.. - Consumo máximo: 900 ìA - Consumo máximo bucle alimentación auxiliar: 44 mA. - Montado en caja de ABS de 105 x_82_x 25mm. Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "DISC",
+   "unidad": "ud",
+   "resumen": "Kit de asistencias para discapacitados, referencia AE/DDA",
+   "cantidad": 15.0,
+   "precio": 498.58,
+   "importe": 7478.7,
+   "descripcion": "Suministro y montaje de Kit de asistencias para discapacitados, referencia AE/DDA de Aguilera o equivalente, el Kit de asistencia incluye: - Boton de reset - Indicador luminoso - Fuente de alimentación - Letrero - Módulo y control de aviso Totalmente montado, conectado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15FLXWC",
+   "unidad": "ud",
+   "resumen": "Flash para montaje en pared. Certificada EN 54-23.Referencia AE/V-AFLXW",
+   "cantidad": 15.0,
+   "precio": 185.3,
+   "importe": 2779.5,
+   "descripcion": "Suministro y montaje de Flash para montaje en pared. Tipo W-2.4-7.5 de Aguilera. CERTIFICADO EN 54-23. Referencia AE/V-AFLXW o equivalente, con base baja AE/V-ASBB, longitud de cobertura 7.5 m. Tecnología led que garantiza una intensidad luminosa de 0.4 lux/m2 en todo el área. Frecuencia de Flash seleccionable entre 1 Hz y 0.5 Hz. Consumo máximo 25 mA. Protección IP65 con base alta."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0050A",
+   "unidad": "ud",
+   "resumen": "Retenedor para puertas cortafuego de 1 hoja",
+   "cantidad": 3.0,
+   "precio": 252.95,
+   "importe": 758.85,
+   "descripcion": "Suministro y montaje de Retenedor AE/V-R2440 para para accionamiento de puertas cortafuego de 1 hoja de Aguilera o equivalente, conectado al sistema algorítmico mediante módulo de 2 salidas para maniobras AE/SA-2S, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo hasta la fuente de alimentación o la central, correctamente entubado,incluso parte proporcional de módulo aislador AE/SA-AB y caja de derivacion. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DA0051A",
+   "unidad": "ud",
+   "resumen": "Retenedores (2) para puertas cortafuego de 2 hojas",
+   "cantidad": 100.0,
+   "precio": 364.09,
+   "importe": 36409.0,
+   "descripcion": "Suministro y montaje de Conjunto (par) de retenedores, AE/V-R2440 y AE/V-R2440S con selector de Aguilera o equivalente, para accionamiento de puertas cortafuego de doble hoja, conectado a sistema algorítmico mediante módulo de 2 salidas para maniobras AE/SA-2S, cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo hasta la fuente de alimentación o la central,, correctamente entubado,y parte proporcional de módulo aislador AE/SA-AB y caja de derivacion. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "AGU30103062s",
+   "unidad": "Ud",
+   "resumen": "AE/SA-2S. Módulo de dos salidas para maniobras",
+   "cantidad": 133.0,
+   "precio": 217.93,
+   "importe": 28984.69,
+   "descripcion": "Suministro y montaje de Modulo de 2 salidas para retenedores, UTAS y Ventiladores, referencia AE/SA-SE, unidad microprocesada direccionable marca AGUILERA ELECTRONICA o equivalente según norma prEN 54-18:2003 que gestiona con 2 salidas con relé libre de tensión para activar una maniobra. - Provisto de autoaislador que le aisla del resto de la instalación en caso de cortocircuito en su interior. - Conexión a 2 hilos con clemas extraíbles. - Alimentación: entre 18 y 27 Vcc. - Consumo: 1.5 mA - Montado en caja de ABS de 105 x_82_x 25mm. Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante manguera 2x1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "AGU3010306",
+   "unidad": "Ud",
+   "resumen": "AE/SA-8E. Modulo de ocho entradas para control de señales",
+   "cantidad": 3.0,
+   "precio": 167.52,
+   "importe": 502.56,
+   "descripcion": "Suministro y montaje de Modulo de ocho entradas para control de señales del grupo de presion, Referencia AE/SA-8E, unidad microprocesada direccionable marca AGUILERA ELECTRONICA o equivalente según norma prEN 54-18:2003 que gestiona la información de ocho entradas digitales, con capacidad para personalizar hasta ocho equipos, identificar su ubicación e informar de los cambios de estado que se generen en cada uno de ellos. Cada entrada puede ser seleccionada para contacto abierto o cerrado. - Provisto de autoaislador que le aisla del resto de la instalción en caso de cortocircuito en su interior. - Conexión a 2 hilos con clemas extraíbles. - Alimentación: entre 18 y 27 Vcc. - Consumo: 1,2ìA en reposo y 1,2mA con las ocho entradas activadas. - Montado en caja de ABS de 105 x_82_x 25mm. Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "D15DC0062",
+   "unidad": "ud",
+   "resumen": "Fuente de alimentación 5 A",
+   "cantidad": 11.0,
+   "precio": 1621.97,
+   "importe": 17841.67,
+   "descripcion": "Suministro y montaje de Fuente de alimentación de 5 A para sistema algorítmico AE/SA-FA 5A estabilizada cortocircuitable con cargador de baterías de Aguilera o equivalente.Provísta con fusible de protección, piloto indicador de presencia de red, piloto indicador de baterías, amperímetro indicador de consumo y voltímetro indicador de tensión de salida. Incluso parte proporcional de cableado hasta la Central de Detección y Alarma mediante manguera 2 x 1.5 mm resistente al fuego 30 minutos libre de halogenos y cableado electrico de 2x1,5 mm HZ07Z1-K hasta el Subcuadro detección, correctamente entubado, con certificado CPR. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "DETECCIÓN",
+   "codigo": "AGU3010306se",
+   "unidad": "Ud",
+   "resumen": "AE/SA-SE. Modulo de una salida y entrada activa",
+   "cantidad": 202.0,
+   "precio": 167.25,
+   "importe": 33784.5,
+   "descripcion": "Suministro y montaje de Modulo de una salida y entrada activa para compuertas cortafuegos, referencia AE/SA-SE, unidad microprocesada direccionable marca AGUILERA ELECTRONICA o equivalente según norma prEN 54-18:2003 que gestiona con una salida con relé libre de tensión para activar una maniobra y una entrada que confirma que ésta se ha realizado. Si la maniobra no fuese confirmada en un tiempo programado, la central indicará en su presentación esta situación. Especial para actuar sobre el control de válvulas, compuertas y puertas cortafuegos cuando se requiere tener confirmación de que la maniobra se ha realizado. - Provisto de autoaislador que le aisla del resto de la instalción en caso de cortocircuito en su interior. - Conexión a 2 hilos con clemas extraíbles. - Alimentación: entre 18 y 27 Vcc. - Consumo: 1.5 mA - Montado en caja de ABS de 105 x_82_x 25mm. Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "D15DA004conv",
+   "unidad": "ud",
+   "resumen": "Panel de Control de Extinción convencional, serie C5",
+   "cantidad": 5.0,
+   "precio": 1688.64,
+   "importe": 8443.2,
+   "descripcion": "Suministro y montaje de Panel AE/PX2C5 o equivalente, de control de Extinción Automática Convencional-Serie C5.Desarrollado y fabricado por AGUILERA ELECTRÓNICA según Norma UNE EN 12094-1. Características: - Dos zonas de detección supervisada. - Zona de detección supervisada para pulsador de disparo de extinción. - Modo de funcionamiento programable: Doble detección, Cruzada y Mixta - Entrada supervisada para pulsador de paro de extinción. - Salida vigilada de evacuación y salida para cartel de disparo. - Llave de seleción de modo: Automático, Manual o Desarmado. - Display con indicación del tiempo restante para la descarga. - Tiempo de salida antes de la extinción programable entre 0 y 60 segundos. - Pulsadores de bloqueo y disparo ubicados en su panel frontal. - Dos entradas vigiladas independientes para supervisión de presostato o control de pesaje y control de flujo. - Dimensiones: 320 X 272 X 125 mm.,con capacidad para alojar 2 baterías de 12V/7Ah. - Fuente de alimentación de 24 V., 2 A., con cargador de baterías que garantizan la autonomía de sus funciones. - Tarjeta microprocesada que mantiene informada a la central algorítmica de su estado permanente. Incluye: - 2 baterías de 12 V./7 Ah, referencia B/12-6 - 1 Pulsador de bloqueo, referencia AE/V-PB2. - 1 Pulsador de disparo, referencia AE/V-PD2. - 1 Cartel de extinción disparada, referencia AE/V-CE. - 1 Sirena con foco,referencia AE/V-ASF23. Conexionado de todos los elementos que componen la instalación de extinción, montados, probados y funcionando, incluso cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm libre de halogenos, correctamente entubado. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "AGU4030401011p80",
+   "unidad": "ud",
+   "resumen": "Batería CO2 10 CIL. 80 L con pesaje",
+   "cantidad": 1.0,
+   "precio": 22201.99,
+   "importe": 22201.99,
+   "descripcion": "Suministro y montaje de Baterías de alta presión formadas por 10 cilindros de 80 l de capacidad cada uno. Fabricados en acero tratado térmicamente, sin soldadura (según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE). Presión de trabajo 42 bar. Presión de prueba 250 bar, temperatura de servicio de -20ºC a +50ºC. Grabados y pintados en color rojo (RAL 3002). Equipados con válvula principal con apertura neumática a través del cabezal, válvulas antirretorno, latiguillos para el accionamiento neumático de disparo y latiguillos de descarga. Ensamblados en bastidor metálico especial para pesaje continuo, colector de descarga con brida de acoplamiento a la instalación y válvula de descompresión. Incluso: - Cartel aviso extinción CO2, referencia AEX/CAECO o equivalente. - Cartel aviso disparo extinción CO2 , referenica AEX/CAECOP o equivalente. Perfectamente montada según isométrica del fabricante AGUILERA EXTINCIÓN o equivalente, instalada, conectada al panel de control de extinción, probada y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "AEXCO",
+   "unidad": "kg",
+   "resumen": "Kilogramos de CO2",
+   "cantidad": 536.0,
+   "precio": 6.7,
+   "importe": 3591.2,
+   "descripcion": "Suministro de CO2"
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "D15EG0DR382",
+   "unidad": "ud",
+   "resumen": "Difusor trompeta para CO2 de 1/2\" Calibrado",
+   "cantidad": 24.0,
+   "precio": 133.07,
+   "importe": 3193.68,
+   "descripcion": "Suministro y montaje de Difusor radial AEX/DTCO12C o equivalente, para extinción automática mediante agente extintor CO2, calibrado, de diámetro 1/2 \", conectado al sistema fijo de extinción automática mediante tubería de acero tipo DIN 2440, ASTM o similar, según isométrica facilitada por el fabricante AGUILERA EXTINCION o equivalente, incluso con p.p. de tubería ASTM A106 GRADO B SCH40 de 1/2\" y de accesorios de tipo forjados de alta presión para uniones y derivaciones."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "AEX_BPP",
+   "unidad": "ud",
+   "resumen": "Botellin piloto disparo CO2 6,7 L C/P",
+   "cantidad": 1.0,
+   "precio": 2362.31,
+   "importe": 2362.31,
+   "descripcion": "Suministro y montaje de BOTELLIN PILOTO DISPARO CO2 6,7 L C/P AEX/BPP de Aguilera o equivalente, totalmente instalado conectado y probado, incluso p.p. de pequeños accesorios y elementos de conexión y cableado."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "AEX_SDR",
+   "unidad": "ud",
+   "resumen": "Sistema de disparo para valvula direccional AEX/SDR",
+   "cantidad": 5.0,
+   "precio": 519.77,
+   "importe": 2598.85,
+   "descripcion": "Suministro y montaje de Sistema de disparo para valvula direccional AEX/SDR de Aguilera o equivalente, totalmente instalado conectado y probado, incluso p.p. de pequeños accesorios y elementos de conexión y cableado."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "AEX_VDAR1",
+   "unidad": "ud",
+   "resumen": "VALVULA DIRECCIONAL 1\" AEX/VDAR1",
+   "cantidad": 4.0,
+   "precio": 3315.55,
+   "importe": 13262.2,
+   "descripcion": "Suministro y montaje de VALVULA DIRECCIONAL 1\" AEX/VDAR1 de Aguilera o equivalente, totalmente instalado conectado y probado, incluso p.p. de pequeños accesorios y elementos de conexión y cableado."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "AEX_VDAR3",
+   "unidad": "ud",
+   "resumen": "VALVULA DIRECCIONAL 3\" AEX/VDAR3",
+   "cantidad": 1.0,
+   "precio": 6860.44,
+   "importe": 6860.44,
+   "descripcion": "Suministro y montaje de BOTELLIN PILOTO DISPARO CO2 6,7 L C/P AEX/BPP de Aguilera o equivalente, totalmente instalado conectado y probado, incluso p.p. de pequeños accesorios y elementos de conexión y cableado."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "DX5PX2D_61IG51",
+   "unidad": "ml",
+   "resumen": "Tubería ASTM A106 GRADO B SCH40 D11/2\"",
+   "cantidad": 12.0,
+   "precio": 54.63,
+   "importe": 655.56,
+   "descripcion": "Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D1/2\" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "DX5PX2DQ61IG51",
+   "unidad": "ml",
+   "resumen": "Tubería ASTM A106 GRADO B SCH40 D1/2\"",
+   "cantidad": 360.0,
+   "precio": 44.98,
+   "importe": 16192.8,
+   "descripcion": "Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D1/2\" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CO2",
+   "codigo": "D15DC5001",
+   "unidad": "ud",
+   "resumen": "Detector de Humos Óptico convencional",
+   "cantidad": 16.0,
+   "precio": 137.49,
+   "importe": 2199.84,
+   "descripcion": "Suministro y montaje de Detector Óptico de Humos DOE-120 fabricado por AGUILERA ELECTRONICA o equivalente, según Norma EN 54-7:2000, dispone de certificado de conformidad CE y marca de calidad LPCB, montado sobre zócalo, incluso suplemento para zócalo (referencia ZCE-120), cableado hasta la Central de Detección y Alarma mediante cable de 2x1,5mm2 de Cu, libre de halógenos RF, correctamente entubado. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "D15DA004conv",
+   "unidad": "ud",
+   "resumen": "Panel de Control de Extinción convencional, serie C5",
+   "cantidad": 2.0,
+   "precio": 1688.64,
+   "importe": 3377.28,
+   "descripcion": "Suministro y montaje de Panel AE/PX2C5 o equivalente, de control de Extinción Automática Convencional-Serie C5.Desarrollado y fabricado por AGUILERA ELECTRÓNICA según Norma UNE EN 12094-1. Características: - Dos zonas de detección supervisada. - Zona de detección supervisada para pulsador de disparo de extinción. - Modo de funcionamiento programable: Doble detección, Cruzada y Mixta - Entrada supervisada para pulsador de paro de extinción. - Salida vigilada de evacuación y salida para cartel de disparo. - Llave de seleción de modo: Automático, Manual o Desarmado. - Display con indicación del tiempo restante para la descarga. - Tiempo de salida antes de la extinción programable entre 0 y 60 segundos. - Pulsadores de bloqueo y disparo ubicados en su panel frontal. - Dos entradas vigiladas independientes para supervisión de presostato o control de pesaje y control de flujo. - Dimensiones: 320 X 272 X 125 mm.,con capacidad para alojar 2 baterías de 12V/7Ah. - Fuente de alimentación de 24 V., 2 A., con cargador de baterías que garantizan la autonomía de sus funciones. - Tarjeta microprocesada que mantiene informada a la central algorítmica de su estado permanente. Incluye: - 2 baterías de 12 V./7 Ah, referencia B/12-6 - 1 Pulsador de bloqueo, referencia AE/V-PB2. - 1 Pulsador de disparo, referencia AE/V-PD2. - 1 Cartel de extinción disparada, referencia AE/V-CE. - 1 Sirena con foco,referencia AE/V-ASF23. Conexionado de todos los elementos que componen la instalación de extinción, montados, probados y funcionando, incluso cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm libre de halogenos, correctamente entubado. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "AGU3IG4120",
+   "unidad": "ud",
+   "resumen": "BOTELLA DE 4 BOTELLAS DE IG55 DE 120 L",
+   "cantidad": 1.0,
+   "precio": 18005.6,
+   "importe": 18005.6,
+   "descripcion": "Suministro y montaje de Botella de 4 botellas de gas IG55 de 120 L, de Aguilera extinción referencia AEX/IGB120-04 o equivalente, naterías de cilindros de alta presión de 120 cargados con IG-55 al máximo de su capacidad, fabricados en acero aleado tratado térmicamente sin soldadura según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE. Las baterías están compuestas por cilindros esclavos y un cilindro piloto, excepto en el caso de los sistemas con válvulas direccionales en los que todos los cilindros serán esclavos y van equipados con un botellín piloto de nitrógeno aparte. Componentes: 1. Cilindro 2. Válvula para inertes DN12 3. Regulador de presión 4. Válvula de retención 5. Travesaño posterior 6. Arco herraje cilindro 7. Soporte colector inertes 8. Colector 9. Latiguillo descarga 10. Actuador neumático 11. Latiguillo disparo 12. Válvula de alivio 13. Manómetro con presostato 14. Actuador eléctrico 15. Actuador manual 16. Contactor de paso Perfectamente montada según isométrica del fabricante AGUILERA EXTINCIÓN, instalada, conectada al panel de control de extinción, probada y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "AGUIG12140",
+   "unidad": "ud",
+   "resumen": "BATERIA 12 BOTELLAS DE IG55 DE 140 L EN SIMPLE FILA",
+   "cantidad": 2.0,
+   "precio": 56966.34,
+   "importe": 113932.68,
+   "descripcion": "Suministro y montaje de Bateria de 12 botellas de 140 L de IG-55 en simple fila marca Aguilera Extinción Referencia AEX/IGB140-12 o equivalente. Incluye botella de disparo de nitrogeno, baterías de cilindros de alta presión de 140L cargados con IG-55 al máximo de su capacidad, fabricados en acero aleado tratado térmicamente sin soldadura según instrucción MIE AP7 de aparatos a presión y Directiva Europea 84/525/CEE. Las baterías están compuestas por cilindros esclavos y un cilindro piloto, excepto en el caso de los sistemas con válvulas direccionales en los que todos los cilindros serán esclavos y van equipados con un botellín piloto de nitrógeno aparte. Componentes: 1. Cilindro 2. Válvula para inertes DN12 3. Regulador de presión 4. Válvula de retención 5. Travesaño posterior 6. Arco herraje cilindro 7. Soporte colector inertes 8. Colector 9. Latiguillo descarga 10. Actuador neumático 11. Latiguillo disparo 12. Válvula de alivio 13. Manómetro con presostato 14. Actuador eléctrico 15. Actuador manual 16. Contactor de paso Perfectamente montada según isométrica del fabricante AGUILERA EXTINCIÓN, instalada, conectada al panel de control de extinción, probada y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "D15XG2DZ61IG51",
+   "unidad": "ml",
+   "resumen": "Tubería ASTM A106 GRADO B SCH40 D3\"",
+   "cantidad": 20.0,
+   "precio": 93.72,
+   "importe": 1874.4,
+   "descripcion": "Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D3\" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "D15RX2DM61IG51",
+   "unidad": "ml",
+   "resumen": "Tubería ASTM A106 GRADO B SCH40 D2\"",
+   "cantidad": 25.0,
+   "precio": 69.87,
+   "importe": 1746.75,
+   "descripcion": "Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D2\" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "D15PX2DQ61IG51",
+   "unidad": "ml",
+   "resumen": "Tubería ASTM A106 GRADO B SCH40 D1\"",
+   "cantidad": 72.0,
+   "precio": 51.55,
+   "importe": 3711.6,
+   "descripcion": "Suministro y montaje de Tubería ASTM A106 GRADO B SCH40 D1\" o equivalente para instalación de extinción fija, según RPCI y normas UNE de aplicación, incluso p.p. de soportería y accesoria, instalada a más de 4 m de altura, totalmente instalada, probada y en servicio."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "D15EG2DR61IG55",
+   "unidad": "ud",
+   "resumen": "Difusor radial de 1 \"",
+   "cantidad": 10.0,
+   "precio": 265.26,
+   "importe": 2652.6,
+   "descripcion": "Suministro y montaje de Difusor radial AEX/IGD1C para extinción automática calibrado, de diámetro 1\", conectado al sistema fijo de extinción automática mediante tubería Sch, ASTM o similar según isométrica facilitada por el fabricante AGUILERA EXTINCION o equivalente, incluso con p.p. de tubería ASTM A106 GRADO B SCH40 de los diametros indicados en planos y de accesorios de tipo forjados de alta presión para uniones y derivaciones."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "compuertaDUX300",
+   "unidad": "ud",
+   "resumen": "Compuerta de alivio de presión. Para AGENTES QUIMICOS. referencia :AEX/CVF300",
+   "cantidad": 1.0,
+   "precio": 2937.47,
+   "importe": 2937.47,
+   "descripcion": "Suministro y montaje de Compuerta de alivio de presión, Referencia AEX/CVFL300, FVA m2 100pA= 0.27/0.27 de Aguilera Extinción o equivalente, compuerta de venteo válida para el venteo de picos de presión positivos producidos por la descarga de gases inertes, y picos negativos/positivos producidos por la descarga de agentes limpios, con solo quitar un tornillo. Compuertas de venteo de presión ponderadas en peso. VÁLIDAS PARA TODOS LOS AGENTES GASEOSOS DE EXTINCIÓN DE INCENDIOS • Ventilación bidireccional • Construcción soldada de acero • Fácil de instalar • Cumple con la guía de la FIA Las lamas de la compuerta comienzan a abrirse a más de 60 Pascal y están completamente abiertas a una presión de 80 Pascal. El diseño especial proporciona un área de ventilación libre del 90% para presiones positivas y negativas. La ventilación de presión negativa se utiliza cuando se ventilan agentes químicos limpios, tales como el FK-5-1-12 y el HFC227ea con solo quitar un tornillo de seguridad en la base de la compuerta de venteo. Características y beneficios. • 4 horas de resistencia al fuego • 90% de área de ventilación libre • Bridas de 100 mm para AEX/CVF700 y AEX/CVF1000 • Construcción soldada sólida. • Diseño estéticamente agradable • Protección pico positivo y pico negativo. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "persiana.EXP300",
+   "unidad": "ud",
+   "resumen": "Persiana para compuertas de agentes quimicos. Referencia AEX/CVFL300",
+   "cantidad": 1.0,
+   "precio": 1078.6,
+   "importe": 1078.6,
+   "descripcion": "Suministro y montaje de Persianas para protección de las compuertas AEX/CVF300, Referencia AEX/CVFL300 de Aguilera Extinción o equivalente, diseñadas para proporcionar el mínimo nivel de resistencia y mantener el área de venteo de las compuertas Flow2, esta no se ve reducida al incorporar la persiana. Las unidades están pintadas RAL9006 Gris Plateado con acabado en polvo. Ofrecen una alta resistencia a la entrada partículas del exterior. La instalación se realiza atornillando la persiana en los laterales interiores de la compuerta de venteo, que junto a un sellante garantizan la estanqueidad del conjunto. Referencia AEX/CVFL300 para la compuerta AEX/CVF300. • Ventilación bidireccional • 90% de área de ventilación libre • Acero soldado • Fácil de instalar • Cumple con la guía de la FIA Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "compuertaF1000",
+   "unidad": "ud",
+   "resumen": "Compuerta de alivio de presión. Para AGENTES QUIMICOS. referencia :AEX/CVF1000",
+   "cantidad": 1.0,
+   "precio": 5850.15,
+   "importe": 5850.15,
+   "descripcion": "Suministro y montaje de Compuerta de alivio de presión. Para AGENTES QUIMICOS. referencia: AEX/CVF1000 de Aguilera Extinción o equivalente, FVA m2 100pA= 0.92/0.92, compuerta de venteo válida para el venteo de picos de presión positivos producidos por la descarga de gases inertes, y picos negativos/positivos producidos por la descarga de agentes limpios, con solo quitar un tornillo. Compuerta de venteo de presión ponderada en peso. VÁLIDA PARA TODOS LOS AGENTES GASEOSOS DE EXTINCIÓN DE INCENDIOS • Ventilación bidireccional • Construcción soldada de acero • Fácil de instalar • Cumple con la guía de la FIA Las lamas de la compuerta comienzan a abrirse a más de 60 Pascal y están completamente abiertas a una presión de 80 Pascal. El diseño especial proporciona un área de ventilación libre del 90% para presiones positivas y negativas. La ventilación de presión negativa se utiliza cuando se ventilan agentes químicos limpios, tales como el FK-5-1-12 y el HFC227ea con solo quitar un tornillo de seguridad en la base de la compuerta de venteo. Características y beneficios. • 4 horas de resistencia al fuego • 90% de área de ventilación libre • Bridas de 100 mm para AEX/CVF700 y AEX/CVF1000 • Construcción soldada sólida. • Diseño estéticamente agradable • Protección pico positivo y pico negativo. Totalmente montada, probada y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "persianaf1000",
+   "unidad": "ud",
+   "resumen": "Persiana para compuertas de agentes quimicos. Referencia AEX/CVFL1000",
+   "cantidad": 1.0,
+   "precio": 2522.86,
+   "importe": 2522.86,
+   "descripcion": "Suministro y montaje de Persianas para protección de las compuertas AEX/CVF1000, Referencia AEX/CVFL1000 de Aguilera Extinción o equivalente, diseñadas para proporcionar el mínimo nivel de resistencia y mantener el área de venteo de las compuertas Flow2, esta no se ve reducida al incorporar la persiana. Las unidades están pintadas RAL9006 Gris Plateado con acabado en polvo. Ofrecen una alta resistencia a la entrada partículas del exterior. La instalación se realiza atornillando la persiana en los laterales interiores de la compuerta de venteo, que junto a un sellante garantizan la estanqueidad del conjunto. Referencia AEX/CVFL1000 para la compuerta AEX/CVF1000. • Ventilación bidireccional • 90% de área de ventilación libre • Acero soldado • Fácil de instalar • Cumple con la guía de la FIA Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCION IG_55",
+   "codigo": "D15DC5001",
+   "unidad": "ud",
+   "resumen": "Detector de Humos Óptico convencional",
+   "cantidad": 15.0,
+   "precio": 137.49,
+   "importe": 2062.35,
+   "descripcion": "Suministro y montaje de Detector Óptico de Humos DOE-120 fabricado por AGUILERA ELECTRONICA o equivalente, según Norma EN 54-7:2000, dispone de certificado de conformidad CE y marca de calidad LPCB, montado sobre zócalo, incluso suplemento para zócalo (referencia ZCE-120), cableado hasta la Central de Detección y Alarma mediante cable de 2x1,5mm2 de Cu, libre de halógenos RF, correctamente entubado. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "AGucampana12",
+   "unidad": "ud",
+   "resumen": "Agente extintor Guardex de 12 litros",
+   "cantidad": 1.0,
+   "precio": 3455.66,
+   "importe": 3455.66,
+   "descripcion": "Sistema de extinción de incendios de Aguilera Extinción o equivalente, para cocinas de 12 litros con agente extintor GUARDEX (referencia AEX/SFK12) compuesto por: - Válvula de disparo con manómetro incorporado - 12 litros de agente extintor GUARDEX - sistema de detección lineal mediante tubo sensor de temperatura de 10 metros de tubería y manómetro final de línea - Herraje de sujeción de cilindro Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "AGucampana9",
+   "unidad": "ud",
+   "resumen": "Agente extintor Guardex de 9.5 litros",
+   "cantidad": 3.0,
+   "precio": 2986.41,
+   "importe": 8959.23,
+   "descripcion": "Sistema de extinción de incendios de Aguilera Extinción o equivalente, para cocinas de 9.5 litros con agente extintor GUARDEX (referencia AEX/SFK9.5) compuesto por: - Válvula de disparo con manómetro incorporado - 9.5 litros de agente extintor GUARDEX - sistema de detección lineal mediante tubo sensor de temperatura de 10 metros de tubería y manómetro final de línea - Herraje de sujeción de cilindro Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "AGucampana",
+   "unidad": "ud",
+   "resumen": "Agente extintor Guardex de 6 litros",
+   "cantidad": 3.0,
+   "precio": 2739.73,
+   "importe": 8219.19,
+   "descripcion": "Sistema de extinción de incendios de Aguilera Extinción o equivalente, para cocinas de 6 litros con agente extintor GUARDEX (referencia AEX/SFK6) compuesto por: - Cilindro de 6 litros - Válvula de disparo con manómetro incorporado - 6 litros de agente extintor GUARDEX - sistema de detección lineal mediante tubo sensor de temperatura de 10 metros de tubería y manómetro final de línea - Herraje de sujeción de cilindro Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "AGU4actuadorSWITCH",
+   "unidad": "ud",
+   "resumen": "Actuador Manual con switch",
+   "cantidad": 7.0,
+   "precio": 723.98,
+   "importe": 5067.86,
+   "descripcion": "Actuador Manual para el sistema lineal de detección con sensor de presion con salida por relé para la realización de maniobras.Referencia AEX/SFKPS o equivalente Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "D1difusord1d",
+   "unidad": "ud",
+   "resumen": "Difusor para campanas,Referencia AEX/SFKD1D.",
+   "cantidad": 15.0,
+   "precio": 86.81,
+   "importe": 1302.15,
+   "descripcion": "Difusor de un caudal direccional, de acero inoxidable , de 3/8 \" hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD1D o equivalente. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "D1difusd1g",
+   "unidad": "ud",
+   "resumen": "Difusor para campanas. Referencia AEX/SFKD1G.",
+   "cantidad": 14.0,
+   "precio": 86.81,
+   "importe": 1215.34,
+   "descripcion": "Difusor de un caudal con cobertura alta, de acero inoxidable , de 3/8 \" hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD1G o equivalente. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "D1difusord2d",
+   "unidad": "ud",
+   "resumen": "Difusor para campanas.Referencia AEX/SFKD2D.",
+   "cantidad": 6.0,
+   "precio": 86.81,
+   "importe": 520.86,
+   "descripcion": "Difusor de dos caudales con cobertura alta , de acero inoxidable , de 3/8 \" hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD2D o equivalente. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "D1difusoRd2d",
+   "unidad": "ud",
+   "resumen": "Difusor para campanas. Referencia AEX/SFKD2G.",
+   "cantidad": 4.0,
+   "precio": 86.81,
+   "importe": 347.24,
+   "descripcion": "Difusor de dos caudales de cobertura , de acero inoxidable , de 3/8 \" hembra, para el sistema de extinción para cocinas SFEGUARD.Referencia AEX/SFKD2G o equivalente. Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "TUBAISI304",
+   "unidad": "m",
+   "resumen": "Tubería AISI 304 de 16 mm",
+   "cantidad": 75.0,
+   "precio": 48.94,
+   "importe": 3670.5,
+   "descripcion": "Suministro y montaje de Tubería formada por tubo de acero inoxidable clase 1.4301 según UNE-EN 10088-1 (AISI 304), con soldadura longitudinal, de 18 mm de diámetro exterior y 0,7 mm de espesor, serie 1 según UNE-EN 10312. Instalación en superficie. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINCIÓN CAMPANAS",
+   "codigo": "AGU3010307",
+   "unidad": "Ud",
+   "resumen": "AE/SA-2E. modulo de dos entradas para control de señales",
+   "cantidad": 7.0,
+   "precio": 90.16,
+   "importe": 631.12,
+   "descripcion": "Modulo de dos entradas para control de señales marca AGUILERA ELECTRONICA Mod. AE/SA-2E o equivalente, fabricado según norma EN 54-18:2003 que gestiona la información de dos entradas digitales. Apto para personalizar dos equipos, definir su ubicación y los cambios de estado en cada uno de ellos. Permite el control independiente en cada entrada y sus contactos son seleccionables normalmento abierto o cerrado. Provisto de: - Autoaislador que le aisla del resto de la instalción en caso de cortocircuito en su interior. - Conexión a 2 hilos con clemas extraíbles. - Alimentación: entre 18 y 27 Vcc. - Consumo: 1,2ìA en reposo y 1,2mA con las ocho entradas activadas. Montado en caja de ABS de 105 x_82_x 25mm Incluido p.p. de cableado hasta la Central de Detección y Alarma mediante manguera 2 X 1.5 mm resistente al fuego 30 minutos libre de halogenos, correctamente entubado, con certificado CPR, incluso cable de corriente de 2 x 1.5 mm desde el módulo a la fuente de alimentación o a la central, correctamente entubado.Totalmente montado, probado y funcionando."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINTORES",
+   "codigo": "D27BAA0020",
+   "unidad": "ud",
+   "resumen": "Extintor portátil de polvo polivalente, 6 kg, fuegos ABC",
+   "cantidad": 11.0,
+   "precio": 54.03,
+   "importe": 594.33,
+   "descripcion": "Extintor portátil de polvo químico polivalente contra fuegos A B C, de 6 kg de agente extintor, con soporte, válvula de disparo, difusor y manómetro, incluídas fijaciones a la pared, totalmente instalado. Según C.T.E. DB SI."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINTORES",
+   "codigo": "D27BAC0020",
+   "unidad": "ud",
+   "resumen": "Extintor portátil de CO2, 5 kg, fuegos BC",
+   "cantidad": 2.0,
+   "precio": 113.41,
+   "importe": 226.82,
+   "descripcion": "Extintor portátil de CO2, contra fuegos BC (incluso en presencia de tensión eléctrica), de 5 kg de agente extintor, con soporte, válvula y boquilla con difusor, incluídas fijaciones, colocado. Según C.T.E. DB SI."
+  },
+  {
+   "capitulo": "EXTINCIÓN > EXTINTORES",
+   "codigo": "D27BAC0010",
+   "unidad": "ud",
+   "resumen": "Extintor portátil de CO2, 2 kg, fuegos BC",
+   "cantidad": 1.0,
+   "precio": 67.21,
+   "importe": 67.21,
+   "descripcion": "Extintor portátil de CO2, contra fuegos BC (incluso en presencia de tensión eléctrica), de 2 kg de agente extintor, con soporte, válvula y boquilla con difusor, incluídas fijaciones, colocado. Según C.T.E. DB SI."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y SECTORIZACIÓN",
+   "codigo": "D27FCB0070",
+   "unidad": "ud",
+   "resumen": "Pta. met. cortaf 2 H, EI2 90 C5, med. nominal 1800x2050 mm, prelac. bl/gris, Andreu Turia",
+   "cantidad": 1.0,
+   "precio": 1460.13,
+   "importe": 1460.13,
+   "descripcion": "Puerta metálica cortafuegos EI2 90 C5, de dos hojas abatibles, mod. Turia de Andreu o equivalente, de medida nominal 1800x2050 mm y 63 mm de espesor, con certificado de homologación, formada por hojas constituidas por dos chapas de acero galvanizado de e=0,8 mm ensambladas entre sí sin soldadura, con acabado prelacado color blanco o gris, y núcleo interior de material ignífugo, formado por doble capa de lana de roca de alta densidad y placa de cartón yeso, tornillería métrica, 3 bisagras con marcado CE por hoja, de doble pala y regulación en altura, con marco tipo CS5 de acero galvanizado de 1,5 mm de espesor, con junta intumescente incorporada, con garras de acero para fijación a obra o tornillería para fijar a premarco, cerradura embutida con cierre a un punto, escudos metálicos y manivelas resistentes al fuego de nylon negro, con mecanismo de cierre automático de cremona interior en hoja inactiva, incluso ajuste y colocación, según C.T.E. DB SI. (No se incluyen: el selector de cierre y los cierrapuertas, uno por hoja)."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y SECTORIZACIÓN",
+   "codigo": "D27FCB0010",
+   "unidad": "ud",
+   "resumen": "Pta. met. cortaf 2 H, EI2 90 C5, med. nominal 1600x2050 mm, gavanizada, Andreu Turia",
+   "cantidad": 15.0,
+   "precio": 1283.75,
+   "importe": 19256.25,
+   "descripcion": "Puerta metálica cortafuegos EI2 90 C5, de dos hojas abatibles, galvanizada, mod. Turia de Andreu o equivalente, de medida nominal 1600x2050 mm y 63 mm de espesor, con certificado de homologación, formada por hojas constituidas por dos chapas de acero galvanizado de e=0,8 mm ensambladas entre sí sin soldadura y núcleo interior de material ignífugo, formado por doble capa de lana de roca de alta densidad y placa de cartón yeso, tornillería métrica, 3 bisagras con marcado CE por hoja, de doble pala y regulación en altura, con marco tipo CS5 de acero galvanizado de 1,5 mm de espesor, con junta intumescente incorporada, con garras de acero para fijación a obra o tornillería para fijar a premarco, cerradura embutida con cierre a un punto, escudos metálicos y manivelas resistentes al fuego de nylon negro, con mecanismo de cierre automático de cremona interior en hoja inactiva, incluso ajuste y colocación, según C.T.E. DB SI. (No se incluyen: el selector de cierre y los cierrapuertas, uno por hoja)."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y SECTORIZACIÓN",
+   "codigo": "D27FCA0060",
+   "unidad": "ud",
+   "resumen": "Pta. met. cortaf 1 H, EI2 90 C5, med. nominal 1000x2050 mm, panel Formica, Andreu Sigma",
+   "cantidad": 6.0,
+   "precio": 1301.39,
+   "importe": 7808.34,
+   "descripcion": "Puerta metálica cortafuegos EI2 90 C5, de una hoja abatible, mod. Sigma de Andreu o equivalente, de medida nominal 1000x2050 mm y 66 mm de espesor, con certificado de homologación, formada por hoja constituida por dos chapas de acero galvanizado de e=0,8 mm ensambladas entre sí sin soldadura, revestidas con dos paneles laminados estratificados de alta presión Formica de 0,7 mm de espesor, adheridos a las chapas metálicas con adhesivos especiales y mediante perfilería perimetral de acero galvanizado, lacado en color RAL a elegir por la dirección facultativa, según carta de colores y acabados del fabricante, y núcleo interior de material ignífugo, formado por doble capa de lana de roca de alta densidad y placa de cartón yeso, tornillería métrica, 3 bisagras con marcado CE de doble pala y regulación en altura, con marco tipo CS5 de acero galvanizado de 1,5 mm de espesor con junta intumescente y burlete de goma incorporado, con garras de acero para fijación a obra o tornillería para fijar a premarco, cerradura embutida con cierre a un punto, escudos metálicos y manivelas resistentes al fuego mod. Tesa Sena, en acero inoxidable, incluso ajuste y colocación, según C.T.E. DB SI. (No se incluye el cierrapuertas)."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y SECTORIZACIÓN",
+   "codigo": "D27FEA0120",
+   "unidad": "ud",
+   "resumen": "Cierrapuertas c/brazo, fuerza 2-3-4-5, ancho máx. 1250 mm, apertura ext, ABLOY DC140, ANDREU",
+   "cantidad": 5.0,
+   "precio": 173.42,
+   "importe": 867.1,
+   "descripcion": "Cierrapuertas sin retención con brazo, ABLOY DC140 de ANDREU o equivalente, fuerza 2-3-4-5 (fuerza 3 o superior para puertas cortafuegos), para ancho máximo de puerta 1250 mm, uso frecuente, con instalación invertida estándar y/o fijo con marco intermedio, para puertas con apertura exterior, completo e instalado."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y SECTORIZACIÓN",
+   "codigo": "D27DA0010",
+   "unidad": "ud",
+   "resumen": "Placa de señalización de evacuación y medios móviles de extinción",
+   "cantidad": 239.0,
+   "precio": 18.18,
+   "importe": 4345.02,
+   "descripcion": "Placa de señalización de evacuación y medios móviles de extinción en aluminio luminiscente TAM 297x210 mm, colocada. Según C.T.E. DB SI."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN Y SECTORIZACIÓN",
+   "codigo": "D27EH0010",
+   "unidad": "ud",
+   "resumen": "Sellado de paso con 3 almohadillas cortafuegos 120x200x30 mm, EI",
+   "cantidad": 100.0,
+   "precio": 52.21,
+   "importe": 5221.0,
+   "descripcion": "Sellado de paso con 3 almohadillas cortafuegos AF BAGS de AF SYSTEMS o equivalente, de 120x200x30 mm cada una, constituidas por una carcasa de fibra de vidrio incombustible de 200 g/m², tratada con una resina de poliuretano y que contiene material granular intumescente, minerales termoaislantes adicionales y productos para la liberación gradual del agua, con clasificación de resistencia al fuego según EN 1366-3: clase EI 180: para forjados de hormigón, clase EI 120: para paredes de hormigón celular o de PYL, atravesados por cables eléctricos sobre bandejas, colocadas con el lado certificado de 120 mm paralelo al espesor de la pared o forjado, instaladas. Según C.T.E. DB SI."
+  },
+  {
+   "capitulo": "EVACUACION POR VOZ",
+   "codigo": "CENTRAL_MEG",
+   "unidad": "ud",
+   "resumen": "Estación de llamada",
+   "cantidad": 1.0,
+   "precio": 46591.93,
+   "importe": 46591.93,
+   "descripcion": "Suministro y montaje de Central de Megafonía compuesta por: 1 ud. Controlador y gestor de sistema PVA-4CR12 de BOSCH o equivalente, 8 entradas audio conmutadas a 4 salidas de audio, gestor vía 2 canales de mensajes pregrabados integrado. Bajo consumo de alimentación en el modo de espera, excelente calidad del sonido: más de 106 dB de relación señal a ruido, hasta 85 minutos de almacenamiento digital interno de mensajes. El controlador procesa, supervisa, y controla todas las funciones de audio en el sistema. Ampliable hasta 492 zonas y 16 estaciones de llamada. Incluidos, supervisión interna y de unidades externas. El controlador viene equipado con 12 zonas, 18 entradas de contacto GPI, 19 salidas de contacto GPO, y gestiona una carga de altavoces de hasta 2000 W de potencia. Adicionalmente, el numero de zonas y potencia son ampliables añadiendo hasta 20 enrutadores externos y 40 amplificadores de 2x 500W, certificado EVAC según UNE-EN 54-16, Alimentación de corriente continua 21–32 V CC., dimensiones 19\"/2U. Totalmente instalado, conectado según proyecto e instrucciones del fabricante y probado. 2 ud Enrutador de 24 zonas PVA-4R24 de BOSCH o equivalente, 20 GPI, 24 GPO y 2 relés de control al sistema y se controla y supervisa a través del bus CAN mediante el controlador PVA-4CR12. Es posible conectar hasta 20 enrutadores externos a un controlador. Un enrutador puede gestionar una carga de los altavoces de hasta 4000 W. La carga máxima de una zona es de 500 W, bajo consumo de alimentación en el modo de espera, excelente calidad del sonido: más de 103 dB de relación señal a ruido, certificado EVAC según UNE-EN 54-16, alimentación de corriente continua 21–32 V CC., dimensiones 19\"/2U. Totalmente instalado, conectado según proyecto e instrucciones del fabricante y probado. 6 uds. Amplificador de audio profesional de 2x 500 W PVA-2P500 de BOSCH o equivalente, funciona desde la red eléctrica y desde una fuente de alimentación de CC. La tensión de salida está galvánicamente aislada, supervisión constante para detectar fallos de conexión a tierra, modo de ahorro de energía y ventiladores de temperatura controlada reducen el consumo de energía y los niveles de ruido. Las funciones de control y supervisión mediante el bus CAN. Salida flotante de 100 V o salida de potencia de 70 V, etapa amplificadora de alto rendimiento en tecnología de clase D, protegido contra ralentí y cortocircuito de salidas, alimentación 120 a 240 V (50/60 Hz) o reserva de emergencia de 24 V CC. Memoria FLASH no volátil para los datos de configuración, supervisión interna y de líneas de altavoces, relés de audio integrados, certificado EVAC según UNE-EN 54-16, dimensiones 19\"/2U. Totalmente instalado, conectado según proyecto e instrucciones del fabricante y probado. 2 uds. Estación de llamada básica hasta 492 zonas, micrófono de cuello flexible con protección antirruido y supervisión permanente, 20 teclas, pantalla LC iluminada y altavoz integrado. Las funciones de control y supervisión mediante el bus CAN. Puede modificarse para adaptarla a las necesidades del usuario conectando hasta cinco extensiones de estación de llamada PVA-20CSE, cada una de ellas con 20 botones de selección personalizables. Otras propiedades: 5 teclas de menú/función (preprogramadas): 1 indicador verde o 1 indicador amarillo por cada botón, 15 botones de selección (personalizables): dos indicadores (verde/rojo) por cada botón, etiqueta con cubierta transparente: la etiqueta puede cambiarse en cualquier momento, puede utilizarse como dispositivo independiente o de sobremesa/empotrado en un bastidor, supervisión interna con registro de errores: conforme con todas las normas nacionales e internacionales relevantes, fácil configuración: uso del asistente de configuración o del software IRIS-Net, puerto CAN BUS 10, 20 o 62,5 kbit/s, 1 RJ-45, longitud máxima 1000 m certificado EVAC según UNE-EN 54-16. 4 uds. Extensión de estación de llamada tipo PVA-20CSE de BOSCH o equivalente, para estación de llamada PVA-15CST. La extensión de estación de llamada dispone de 20 botones de selección personalizables. Es posible instalar un máximo de cinco extensiones en una estación de llamada. Otras propiedades: 2 indicadores (verde y rojo) por cada botón, etiqueta con cubierta transparente: la etiqueta puede cambiarse en cualquier momento , puede utilizarse como dispositivo independiente o de sobremesa/empotrado en un bastidor, supervisión interna con registro de errores, certificado EVAC según UNE-EN 54-16. 1 ud. Cargador baterías de 12 amperios/fuente de alimentación 24Vcc, salidas 6 x 40A, 3 x 5A, batería de reserva de 150A, salidas relés de fallo, completamente supervisado, con la certificación EN 54-4, protección contra bajas tensiones y sobretensión, 195 a 264 VCA, 50 a 60 Hz, dimensiones 19\"/2U. 4 ud. Batería Hermética de Plomo Acido 12Vcc / 40 Ah 1 ud. Armario Rack 600x600, 42U de altura, puerta de cristal con cerradura y ruedas, completamente cableado, terminado en bornas para cada una de las zonas, etiquetado, programacion básica, protecciones eléctricas, incluida documentacion de equipos. Totalmente instalada, conectada, programada y probada, según especificaciones del HNSD y la DF."
+  },
+  {
+   "capitulo": "EVACUACION POR VOZ",
+   "codigo": "LCE_06CWE",
+   "unidad": "ud",
+   "resumen": "Altavoz modular de techo LCE-06CWE",
+   "cantidad": 388.0,
+   "precio": 124.64,
+   "importe": 48360.32,
+   "descripcion": "Suministro y montaje de Altavoz modular de techo LCE-06CWE de BOSCH o equivalente,Altavoz 6\" 6W/98,7dB, rejilla metálica. 100V, RAL 9003.Dimensiones (W x H) 197mm x 75mm, orificio montaje 180mm. Cupùla trasera ABS. Certificado EN54/24, perfectamente ajustado según proyecto, incluso sujeciones, p.p. cableado hasta la Central de megafonía mediante cable RF-30 de 2x1,5mm2 de Cu, libre de halógenos, correctamente entubado, accesorios y pequeño material. Totalmente instalado según proyecto e instrucciones del fabricante y probado."
+  },
+  {
+   "capitulo": "EVACUACION POR VOZ",
+   "codigo": "LB8_UM06E",
+   "unidad": "ud",
+   "resumen": "Altavoz de superficie LB8-UM06E",
+   "cantidad": 87.0,
+   "precio": 151.92,
+   "importe": 13217.04,
+   "descripcion": "Suministro y montaje de Altavoz de superficie LB1-UM06E-1 de BOSCH o equivalente, caja metálica rectangular, 6W/102dB, superficie en techo o pared, blanco RAL 9010, acero, 100V, certificado EVAC según UNE-EN 54-24, según ficha de características adjunta, perfectamente ajustado según proyecto, incluso sujeciones, p.p. cableado hasta la Central de megafonía mediante cable RF-30 de 2x1,5mm2 de Cu, libre de halógenos, correctamente entubado, accesorios y pequeño material. Totalmente instalado según proyecto e instrucciones del fabricante y probado."
+  },
+  {
+   "capitulo": "EVACUACION POR VOZ",
+   "codigo": "LP1_UC20E_1",
+   "unidad": "ud",
+   "resumen": "Proyector unidireccional LP1-UC20E-1",
+   "cantidad": 10.0,
+   "precio": 275.01,
+   "importe": 2750.1,
+   "descripcion": "Suministro y montaje de Proyector unidireccional LP1-UC20E-1 de BOSCH o equivalente, 20W/100dB, selección 1/1, 1/2, 1/4, 1/8 potencias, ABS, blanco RAL9010, rejilla gris, IP65, 100V, certificado EVAC según UNE-EN 54-24, perfectamente ajustado según proyecto, incluso sujeciones, p.p. cableado hasta la Central de megafonía mediante cable RF-30 de 2x1,5mm2 de Cu, libre de halógenos, correctamente entubado, accesorios y pequeño material. Totalmente instalado según proyecto e instrucciones del fabricante y probado."
+  },
+  {
+   "capitulo": "EVACUACION POR VOZ",
+   "codigo": "LC7_UM06E3_AB",
+   "unidad": "ud",
+   "resumen": "Altavoz de techo LC7-UM06E3-AB",
+   "cantidad": 441.0,
+   "precio": 198.89,
+   "importe": 87710.49,
+   "descripcion": "Suministro y montaje de Proyector unidireccional LP1-UC20E-1 de BOSCH o equivalente, 20W/100dB, selección 1/1, 1/2, 1/4, 1/8 potencias, ABS, blanco RAL9010, rejilla gris, IP65, 100V, certificado EVAC según UNE-EN 54-24, perfectamente ajustado según proyecto, incluso sujeciones, p.p. cableado hasta la Central de megafonía mediante cable RF-30 de 2x1,5mm2 de Cu, libre de halógenos, correctamente entubado, accesorios y pequeño material. Totalmente instalado según proyecto e instrucciones del fabricante y probado."
+  },
+  {
+   "capitulo": "EVACUACION POR VOZ",
+   "codigo": "LHE_10GCE",
+   "unidad": "ud",
+   "resumen": "Bocina LHE-10CGE ABS 10W",
+   "cantidad": 7.0,
+   "precio": 148.02,
+   "importe": 1036.14,
+   "descripcion": "Suministro y montaje de Bocina LHE-10CGE ABS 10W de BOSCH o equivalente,según ficha de caracteristicas adjunta. Totalmente instalado y probado según proyecto e instrucciones del fabricante."
+  },
+  {
+   "capitulo": "INSTALACIÓN ELÉCTRICA DE BT",
+   "codigo": "BT_01",
+   "unidad": "Ud",
+   "resumen": "Subcuadro DETECCIÓN",
+   "cantidad": 1.0,
+   "precio": 3589.11,
+   "importe": 3589.11,
+   "descripcion": "Suministro y montaje de Subcuadro DETECCIÓN con aparamenta iK60 N Schneider o equivalente con la aprobación de la DF, montada sobre cofret Pragma 24 DE 4 FILAS o similar con la aprobación de la DF, de superficie con puerta de cristal, conteniendo toda la aparamenta indicada en el esquema unifilar eléctrico, incluso toda aquella derivada del mismo aunque no se indique en el esquema. Totalmente instalado y conexionado, incluso etiquetado de todos los circuitos, bornas, punteras y esquemas unifilares actualizados, interruptor de protección de 4x40 A iC60 Schneider. De acuerdo al REBT02 y las exigencias del proyecto."
+  },
+  {
+   "capitulo": "INSTALACIÓN ELÉCTRICA DE BT",
+   "codigo": "D18JEC0010",
+   "unidad": "ud",
+   "resumen": "Toma de corriente schuko c/seg 10-16 A Simon 270 blanco",
+   "cantidad": 6.0,
+   "precio": 86.86,
+   "importe": 521.16,
+   "descripcion": "Toma de corriente empotrada schuko de 10-16 A toma de tierra lateral y dispositivo de seguridad, instalada con cable de cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 2,5 mm² de sección nominal, empotrado y aislado bajo tubo flexible corrugado (s/norma UNE-EN 61386-22) D 20 mm, incluso caja, mecanismo y marco, blanco, Simon 270 o equivalente, caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas, s/RBT-02."
+  },
+  {
+   "capitulo": "INSTALACIÓN ELÉCTRICA DE BT",
+   "codigo": "D18I0020",
+   "unidad": "m",
+   "resumen": "Línea distribución eléctrica int. 2,5 mm², circuito fuerza",
+   "cantidad": 100.0,
+   "precio": 20.61,
+   "importe": 2061.0,
+   "descripcion": "Línea de distribución eléctrica, en circuito de fuerza en instalación interior, formada por conductores de cobre (fase + neutro + tierra) H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 2,5 mm² de sección y tubo flexible corrugado (s/norma UNE-EN 61386-22) D 20 mm, incluso p.p. de cajas de registro, apertura y sellado de rozas y ayudas de albañilería. Instalada, s/RBT-02."
+  },
+  {
+   "capitulo": "INSTALACIÓN ELÉCTRICA DE BT",
+   "codigo": "DX8I0010",
+   "unidad": "m",
+   "resumen": "Línea distribución eléctrica 5G10 SZ1-K",
+   "cantidad": 35.0,
+   "precio": 32.69,
+   "importe": 1144.15,
+   "descripcion": "Línea de distribución eléctrica, en instalación interior con cableado RF libre de halógenos de 5x10 mm2 desde el Cuadro CE-DO hasta el Subcuadro DETECCION, formada por cable eléctrico multiconductor, Afumex Class Firs (AS+) \"PRYSMIAN\", tipo SZ1-K (AS+), tensión nominal 0,6/1 kV, de alta seguridad y resistencia al fuego (AS+), reacción al fuego clase Cca-s1b,d1,a1, con conductores de cobre recocido, de 5G10 mm² de sección, aislamiento de silicona, cubierta de poliolefina termoplástica, de tipo Afumex Z1, de color naranja, y con las siguientes características: no propagación de la llama, no propagación del incendio, baja emisión de humos opacos, reducida emisión de gases tóxicos, libre de halógenos, nula emisión de gases corrosivos, resistencia al fuego, resistencia a la absorción de agua, resistencia al frío y resistencia a los rayos ultravioleta, bajo tubo flexible corrugado (s/norma UNE-EN 61386-22) D 40 mm, incluso p.p. de cajas de registro y ayudas de albañilería. Instalada, s/RBT-02."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "D37A0010",
+   "unidad": "m³",
+   "resumen": "Clasificación en obra de residuos de la construcción",
+   "cantidad": 21.92,
+   "precio": 28.92,
+   "importe": 633.93,
+   "descripcion": "Clasificación a pie de obra de residuos de construcción o demolición en fracciones según Real Decreto 105/2008, con medios manuales."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "D37B0060",
+   "unidad": "m³",
+   "resumen": "Transporte residuos a instalac. autorizada 20 km.",
+   "cantidad": 21.92,
+   "precio": 17.32,
+   "importe": 379.65,
+   "descripcion": "Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión de 15 t, con un recorrido hasta 20 km."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "D37CC0070",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos de plástico a instalación de valorización",
+   "cantidad": 2.0,
+   "precio": 1005.53,
+   "importe": 2011.06,
+   "descripcion": "Coste de entrega de residuos de plástico (tasa vertido), con código 170203 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "D37D0030",
+   "unidad": "t",
+   "resumen": "Coste entrega resid. envases plásticos contaminados a gestor aut",
+   "cantidad": 0.3,
+   "precio": 938.49,
+   "importe": 281.55,
+   "descripcion": "Entrega de residuos de envases plásticos que contienen resto de sustancias peligrosas o están contaminados por ellas, (tasa vertido), con código 150110 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de eliminación, según RD 105/2008 y la Ley 22/2011."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "D37CC0080",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos de papel y cartón a instalación de valorización",
+   "cantidad": 1.0,
+   "precio": 737.39,
+   "importe": 737.39,
+   "descripcion": "Coste de entrega de residuos de papel y cartón (tasa vertido), con código 200101 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "D37CC0010",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos a partir de yesos, a instalación de valor",
+   "cantidad": 4.0,
+   "precio": 536.28,
+   "importe": 2145.12,
+   "descripcion": "Coste de entrega de residuos a partir de yesos, limpios (tasa vertido), con código 170802 según la Lista Europea de Residuos (LER) publicada por Orden MAM/304/2002, a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 22/2011."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "D37CB0070",
+   "unidad": "t",
+   "resumen": "Coste entrega residuos mezclados sucios, a instalación de valorización",
+   "cantidad": 6.8,
+   "precio": 603.32,
+   "importe": 4102.58,
+   "descripcion": "Coste de entrega de residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03, residuos mezclados sucios, (tasa vertido), con código 170904 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS5",
+   "unidad": "ud",
+   "resumen": "Mascarilla desechable FFP1 autofiltrante, Würth",
+   "cantidad": 2080.0,
+   "precio": 3.22,
+   "importe": 6697.6,
+   "descripcion": "Mascarilla desechable FFP1 autofiltrante básica, Würth o equivalente, contra partículas sólidas y líquidas nocivas, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS6",
+   "unidad": "ud",
+   "resumen": "Tapones antirruidos , Würth",
+   "cantidad": 2080.0,
+   "precio": 0.89,
+   "importe": 1851.2,
+   "descripcion": "Tapones antirruidos, Würth o equivalente, valor medio de protección 36dB, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS7",
+   "unidad": "ud",
+   "resumen": "Casco seguridad SH 6, Würth",
+   "cantidad": 8.0,
+   "precio": 44.58,
+   "importe": 356.64,
+   "descripcion": "Casco seguridad 6 Pro-tec o equivalente, CAT II EN 397:1995, con regulador roscado para ajustarlo a la cabeza, con marcado CE, ref. 0899 200 25X, Würth"
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS8",
+   "unidad": "ud",
+   "resumen": "Guantes nylon/nitrilo gris, Würth",
+   "cantidad": 8.0,
+   "precio": 4.39,
+   "importe": 35.12,
+   "descripcion": "Guantes nylon/nitrilo gris, Würth o equivalente, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS9",
+   "unidad": "ud",
+   "resumen": "Cinturón portaherramientas",
+   "cantidad": 8.0,
+   "precio": 33.8,
+   "importe": 270.4,
+   "descripcion": "Cinturón portaherramientas CE s/normativa vigente."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS10",
+   "unidad": "ud",
+   "resumen": "Mono algodón azulina, doble cremallera",
+   "cantidad": 8.0,
+   "precio": 20.79,
+   "importe": 166.32,
+   "descripcion": "Mono algodón azulina, doble cremallera, puño elástico CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS11",
+   "unidad": "ud",
+   "resumen": "Botas marrón S3, Würth",
+   "cantidad": 8.0,
+   "precio": 48.13,
+   "importe": 385.04,
+   "descripcion": "Botas marrón S3 (par), Würth o equivalente, con puntera y plantilla metálica, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "D32BB0010",
+   "unidad": "m",
+   "resumen": "Valla cerram obras malla electrosoldada de acero galv h=2 m",
+   "cantidad": 10.0,
+   "precio": 29.04,
+   "importe": 290.4,
+   "descripcion": "Valla para cerramiento de obras y cerramientos provisionales, de h=2 m, realizado con paneles de malla electrosoldada de acero galvanizado de 3,5x2 m y postes de tubo de ø=40 mm unidos a la malla mediante soldadura, y bases de hormigón armado, i/accesorios de fijación, totalmente montada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "D32BB0040",
+   "unidad": "ud",
+   "resumen": "Valla metálica modular, tipo Ayuntamiento, de 2,50x1,10 m",
+   "cantidad": 10.0,
+   "precio": 8.88,
+   "importe": 88.8,
+   "descripcion": "Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS2",
+   "unidad": "ud",
+   "resumen": "Botiquín metálico tipo maletín, con contenido sanitario",
+   "cantidad": 1.0,
+   "precio": 66.87,
+   "importe": 66.87,
+   "descripcion": "Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS3",
+   "unidad": "h",
+   "resumen": "Hora de peón, p/conservación y limpieza de inst. personal",
+   "cantidad": 120.0,
+   "precio": 28.92,
+   "importe": 3470.4,
+   "descripcion": "Hora de peón, para conservación y limpieza de instalaciones de personal."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPAMIENTO DE PROTECCIÓN INDIVIDUAL Y COLECTIVO",
+   "codigo": "SS4",
+   "unidad": "ud",
+   "resumen": "Señal de cartel obras, PVC, sin soporte metálico",
+   "cantidad": 2.0,
+   "precio": 14.5,
+   "importe": 29.0,
+   "descripcion": "Señal de cartel de obras, de PVC, sin soporte metálico, (amortización = 100 %), incluso colocación y desmontaje."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INSTALACIONES AUXILIARES",
+   "codigo": "D32DA0010",
+   "unidad": "ud",
+   "resumen": "Alquiler mensual de Caseta prefabricada para oficina de obra",
+   "cantidad": 12.0,
+   "precio": 393.89,
+   "importe": 4726.68,
+   "descripcion": "Alquiler mensual de Caseta prefabricada para oficina de obra, de 6,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de paneles sandwich de 35 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, 1 ud de puerta de aluminio de apertura exterior con cerradura, incluso instalación eléctrica interior con dos tomas de corriente, dos pantallas con dos tubos fluorescentes y cuadro de corte."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INSTALACIONES AUXILIARES",
+   "codigo": "D32DA0020",
+   "unidad": "ud",
+   "resumen": "Alquiler mensual de Caseta prefabricada para vestuario, comedor o almacén de obra",
+   "cantidad": 12.0,
+   "precio": 374.33,
+   "importe": 4491.96,
+   "descripcion": "Alquiler mensual de Caseta prefabricada para vestuario, comedor o almacén de obra, de 6,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de chapa greca de 23 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, y 1 ud de puerta de perfilería soldada de apertura exterior con cerradura."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INSTALACIONES AUXILIARES",
+   "codigo": "D32DA0025",
+   "unidad": "ud",
+   "resumen": "Alquiler mensual de Caseta prefabricada para sanitarios de obra",
+   "cantidad": 12.0,
+   "precio": 357.8,
+   "importe": 4293.6,
+   "descripcion": "Alquiler mensual de Caseta prefabricada sanitaria de 4,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de paneles sandwich de 35 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 1 ud de ventana de hojas correderas de aluminio con rejas y cristales armados, 1 ud de puerta de aluminio de apertura exterior con cerradura, incluso plato de ducha, inodoro, calentador eléctrico y lavabo, instalación eléctrica interior con dos tomas de corriente, dos pantallas con dos tubos fluorescentes y cuadro de corte."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INSTALACIONES AUXILIARES",
+   "codigo": "D32DA0030",
+   "unidad": "ud",
+   "resumen": "Transporte a obra, descarga o recogida de caseta provisional obra.",
+   "cantidad": 6.0,
+   "precio": 194.59,
+   "importe": 1167.54,
+   "descripcion": "Transporte a obra, descarga y posterior recogida de caseta provisional de obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > BARRERAS NOCOSOMIALES",
+   "codigo": "D32DB0BN1",
+   "unidad": "ud",
+   "resumen": "Alfombrilla antibacteriana",
+   "cantidad": 10.0,
+   "precio": 385.97,
+   "importe": 3859.7,
+   "descripcion": "Suministro y montaje de alfombrilla antibacteriana descontaminada de 90x115 cm instalada. Incluye Replanteo en el paramento, colocación y fijación mediante tornillos."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > BARRERAS NOCOSOMIALES",
+   "codigo": "D32DB0BN2",
+   "unidad": "ud",
+   "resumen": "Protección de mobiliario y equipos",
+   "cantidad": 10.0,
+   "precio": 230.02,
+   "importe": 2300.2,
+   "descripcion": "Suministro y montaje de protección del polvo y los escombros del mobiliario y equipos médicos, así como conductos y rejillas de ventilación con velo de polietileno de 0,25 mm, totalmente instalado."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > BARRERAS NOCOSOMIALES",
+   "codigo": "D32DB0BN3",
+   "unidad": "ud",
+   "resumen": "Ventilador Extractor Industrial VEVOR 592W-10 m-5175 CFM",
+   "cantidad": 4.0,
+   "precio": 720.32,
+   "importe": 2881.28,
+   "descripcion": "Suministro de Ventilador Extractor Industrial de 592 W de potencia, con 10 m de manguera de extracción de aire de 406,4 mm, Q= 8792 m3/h, con 2 Engranajes para Extracción de Polvo y Humo, una clasificación de impermeabilidad IP44 y protección contra sobrecalentamiento, especificación 592W-10 m-5175 CFM de VEVOR o equivalente, para su utilización durante las obras en las zonas criticas del hospital conectando la manguera al exterior del edificio, incluso filtros y p.p. de colocación y puesta en funcionamiento, tras la finalización de las obras este será entregado al hóspital para su inventariado y reutilización. Incluso conexión y desconexion del mismo 160 veces."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > BARRERAS NOCOSOMIALES",
+   "codigo": "D32DB0BN4",
+   "unidad": "ud",
+   "resumen": "Cuadro eléctrico provisional de obra",
+   "cantidad": 3.0,
+   "precio": 526.12,
+   "importe": 1578.36,
+   "descripcion": "Cuadro eléctrico provisional de obra para una potencia máxima de 15 Kw, compuesto por armario de distribución con dispositivo de corte de emergencia tipo seta, 4 tomas de corriente de 2P 16 A y una toma de corriente 4P 32 A, así como los interruptores automáticos magnetotérmicos y diferenciales necesarios, amortizable en 10 usos, conectado e instalado según RBT-02."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > BARRERAS NOCOSOMIALES",
+   "codigo": "D32DB0BN5",
+   "unidad": "ud",
+   "resumen": "Saco de escombro de 4 asas 90x90x100 cm 1000 Kg",
+   "cantidad": 30.0,
+   "precio": 15.38,
+   "importe": 461.4,
+   "descripcion": "Suministro de sacos de escombros para residuos de demolición y ensacado de los mismos hasta una cantidad de 1.000 kg, de rafia y con 4 asas, incluso traslado a deposito de escombros."
+  },
+  {
+   "capitulo": "VARIOS > MEDIOS AUXILIARES, INCREMENTO MO Y PA IMPREVISTOS",
+   "codigo": "INC_NOCT",
+   "unidad": "ud",
+   "resumen": "Incremento por trabajador/hora de trabajo nocturno o fin de semana",
+   "cantidad": 5000.0,
+   "precio": 9.16,
+   "importe": 45800.0,
+   "descripcion": "Incremento por persona y hora en trabajo nocturno o de fin de semana en CT, quirófanos, salas blancas, y aquellos trabajos que por la disponibilidad del servicio no se puedan realizar en horario normal."
+  },
+  {
+   "capitulo": "VARIOS > MEDIOS AUXILIARES, INCREMENTO MO Y PA IMPREVISTOS",
+   "codigo": "D21SUMAND",
+   "unidad": "ud",
+   "resumen": "Suministro de andamio PRO SAFE 75x190 - 4,20",
+   "cantidad": 4.0,
+   "precio": 2013.95,
+   "importe": 8055.8,
+   "descripcion": "Suministro de andamio PRO SAFE 75x190 Referencia 90053 de 4,20 m de altura de trabajo de IBER ANDAMIOS o equivalente, se suministrará al comienzo de la obra para su utilización en la misma, tras la finalización de los trabajos se entregarán al hospital para su reutilización."
+  },
+  {
+   "capitulo": "VARIOS > MEDIOS AUXILIARES, INCREMENTO MO Y PA IMPREVISTOS",
+   "codigo": "IMPREV",
+   "unidad": "PA",
+   "resumen": "Partida alzada a justifica por imprevistos de la obra 3% PEM",
+   "cantidad": 1.0,
+   "precio": 37245.69,
+   "importe": 37245.69,
+   "descripcion": "Partida alzada a justificar por imprevistos de la obra"
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "D01B0030",
+   "unidad": "m²",
+   "resumen": "Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor",
+   "cantidad": 14.295,
+   "precio": 16.81,
+   "importe": 240.3,
+   "descripcion": "Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso remate de hueco, limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "DESMONTAJE",
+   "unidad": "ud",
+   "resumen": "Levantado de instalación de Detección y Comunicación de alarma existente",
+   "cantidad": 1.0,
+   "precio": 14952.16,
+   "importe": 14952.16,
+   "descripcion": "Desconexión, desmontaje de instalación de PCI y comunicación de alarma existentes a las que sustituyan las nuevas instalaciones objeto de proyecto una vez que la nueva se encuentre funcionando, incluso elementos de detección y alarma, botellas de agente extintor en desuso, altavoces, cableado de conexión de elementos de detección y canalizaciones, incluso tubería de acero de sistema de extinción de trafos y difusores, totalmente desmontada, incluso p/p de canalización y cableado existente, totalmente terminado."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "D01F0010",
+   "unidad": "ud",
+   "resumen": "Arranque carpintería de cualquier tipo.",
+   "cantidad": 22.0,
+   "precio": 20.52,
+   "importe": 451.44,
+   "descripcion": "Arranque carpintería de cualquier tipo en tabiques, con o sin recuperación, incluso cerco, hojas y tapajuntas, con superficie de hueco < 5,0 m², por medios manuales, incluso limpieza, apilado y acopio de material a pie de obra."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "D07X1040",
+   "unidad": "ud",
+   "resumen": "Apertura de hueco",
+   "cantidad": 25.0,
+   "precio": 16.81,
+   "importe": 420.25,
+   "descripcion": "Apertura de hueco en pared de espesor <25 cm para paso de instalaciones, incluso remate del mismo, limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "XT7X1040",
+   "unidad": "m²",
+   "resumen": "Desmontaje y reposición de falso techo registrable",
+   "cantidad": 3000.0,
+   "precio": 2.32,
+   "importe": 6960.0,
+   "descripcion": "Desmontaje de falso techo registrable con medios manuales y recuperación del material para su posterior montaje en el mismo emplazamiento, sin afectar a la estabilidad de los elementos contructivos a los que sustenta. Incluso p/p de acopio y protección del material desmontado en obra hasta su posterior montaje, limpieza, acopio, retirada y carga manual de escombros sobre camion o contenedor. Totalmente montado."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "D01D0040",
+   "unidad": "m²",
+   "resumen": "Demolición y arreglo falso techo placas.",
+   "cantidad": 108.0,
+   "precio": 20.85,
+   "importe": 2251.8,
+   "descripcion": "Apertura de hueco de 60x60 cm en falso techo continuo de placas, por medios manuales, y arreglo del mismo con placa de yeso laminado, incluso p/p de empastado lijado y pintado, limpieza y acopio de escombros a pie de obra."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "DX0BA0030",
+   "unidad": "ud",
+   "resumen": "Reparación en falso techo",
+   "cantidad": 3000.0,
+   "precio": 7.65,
+   "importe": 22950.0,
+   "descripcion": "Reparación de huecos dejados por los elementos de detección retirados en falsos techos con falso techo contínuo Knauf tipo D 113 o equivalente, incluso empastado, lijado y pintado, tratamiento de juntas, fijaciones. Totalmente terminado."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "DinMet06E",
+   "unidad": "m",
+   "resumen": "Dintel metálico IPN, S 275 JR",
+   "cantidad": 12.0,
+   "precio": 111.95,
+   "importe": 1343.4,
+   "descripcion": "Dintel de perfil de acero UNE-EN 10025 S275JR, laminado en caliente, formado por una pieza simple de la serie IPN 120, acabado con capa de imprimación anticorrosiva mediante aplicación de dos manos, cortado a medida y colocado en obra sobre pletinas de apoyo. Incluso pletinas con capa de imprimación anticorrosiva, colocadas sobre las jambas del hueco para apoyo del dintel."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "D07I0010",
+   "unidad": "m",
+   "resumen": "Dintel horm armado 20x25 HA-25/P/16/I 4D12",
+   "cantidad": 30.0,
+   "precio": 89.01,
+   "importe": 2670.3,
+   "descripcion": "Dintel de hormigón armado de 20x25 cm, con hormigón HA-25/P/16/I, armado con 4 D 12, estribos D 6 c/ 20 cm, incluso separadores, encofrado y desencofrado, vertido, vibrado y curado."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "D07AA0020",
+   "unidad": "m²",
+   "resumen": "Fábrica bl.hueco sencillo 20x25x50 cm",
+   "cantidad": 22.515,
+   "precio": 45.19,
+   "importe": 1017.45,
+   "descripcion": "Fábrica de bloques huecos de hormigón vibrado de 20 cm de espesor (20x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso, aplomado, nivelado, replanteo humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo con armaduras de acero B 400 S en esquinas y cruces."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "D07L0010",
+   "unidad": "m²",
+   "resumen": "Enfosc maestread fratasado vert inter.acabd mort 1:5",
+   "cantidad": 28.59,
+   "precio": 38.6,
+   "importe": 1103.57,
+   "descripcion": "Enfoscado maestreado fratasado en paramentos verticales interiores con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en juntas de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "D28AAA0030",
+   "unidad": "m²",
+   "resumen": "Pintura plástica ecológica mate, int., Ecoplast, PALCANARIAS",
+   "cantidad": 28.59,
+   "precio": 12.08,
+   "importe": 345.37,
+   "descripcion": "Pintura plástica ecológica para interior/exterior, acabado mate, sin olor residual, Ecoplast de PALCANARIAS o equivalente, con certificado Aenor medio ambiente por su bajo contenido en compuestos orgánicos volátiles y otros requisitos exigidos, i/imprimación, lijado y empaste, acabado a 2 manos, color blanco."
+  },
+  {
+   "capitulo": "VARIOS > OBRA CIVIL",
+   "codigo": "IF01",
+   "unidad": "ud",
+   "resumen": "Trepano hasta D=100 mm",
+   "cantidad": 8.0,
+   "precio": 163.91,
+   "importe": 1311.28,
+   "descripcion": "Realización de trépano de diámetro hasta 100 mm en piso de NUEVA SALA DE TALLA para conexión de saneamiento con bajantes existentes en Nivel inferior. Totalmente terminado, rematado y sellado una vez se inst"
+  }
+ ]
+}

@@ -1,0 +1,1103 @@
+{
+ "expediente": "39036/2026",
+ "organismo": "Alcaldía del Ayuntamiento de Estepona",
+ "titulo": "Obras de acondicionamiento parcela destinada a usos múltiples en calle Nueva Atalaya del T.M. de Estepona",
+ "fecha": "2026-11-20",
+ "importe_anuncio": "409179.74 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=PAKs2xGMTd60ZM9ibSSjpyKkjyq75/ZWeMaQAxPLypW3jAv3Rb/hAqVCxxvxwnZtKxbVY8QU7w1b//x8kvoUGRO4RRyh7i3l%2BcTtMgGfRmzDdQD9RyhUmzT4jZ2In4zL",
+ "provincia": "Málaga",
+ "comunidad": "Andalucía",
+ "archivo_origen": "39036_2026_BC3_EXPL_ESTE_modMP_revisado_V2.bc3",
+ "total_bc3": 343856.92,
+ "suma_partidas": 343856.92,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "CAP01",
+   "resumen": "DEMOLICIONES Y TRABAJOS PREVIOS",
+   "importe": 7145.04
+  },
+  {
+   "codigo": "CAP02",
+   "resumen": "MOVIMIENTO DE TIERRAS",
+   "importe": 53741.82
+  },
+  {
+   "codigo": "CAP03",
+   "resumen": "PAVIMENTACION",
+   "importe": 147029.61
+  },
+  {
+   "codigo": "CAP04",
+   "resumen": "ELECTRICIDAD-ILUMINACION",
+   "importe": 56989.55
+  },
+  {
+   "codigo": "CAP05",
+   "resumen": "SANEAMIENTO PLUVIALES",
+   "importe": 26711.23
+  },
+  {
+   "codigo": "CAP06",
+   "resumen": "ABASTECIMIENTO AGUA POTABLE",
+   "importe": 1319.14
+  },
+  {
+   "codigo": "CAP07",
+   "resumen": "MOBILIARIO URBANO",
+   "importe": 8805.2
+  },
+  {
+   "codigo": "CAP08",
+   "resumen": "SEÑALIZACION",
+   "importe": 2792.84
+  },
+  {
+   "codigo": "CAP09",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 13233.54
+  },
+  {
+   "codigo": "CAP10",
+   "resumen": "CONTROL DE CALIDAD",
+   "importe": 7677.53
+  },
+  {
+   "codigo": "CAP11",
+   "resumen": "GESTION DE RESIDUOS",
+   "importe": 18411.42
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "DEMOLICIONES Y TRABAJOS PREVIOS",
+   "codigo": "0103005",
+   "unidad": "m2",
+   "resumen": "DESPEJE Y DESBROCE DE ZONAS ARBOLADAS",
+   "cantidad": 2107.68,
+   "precio": 3.39,
+   "importe": 7145.04,
+   "descripcion": "Despeje y desbroce de zonas arboladas exsitentes, incluso poda o arranque de árboles, carga en contenedor y transporte a vertedero."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "02.01EXC",
+   "unidad": "m3",
+   "resumen": "EXCAVACIÓN A MÁQUINA EN TERRENOS COMPACTOS",
+   "cantidad": 1902.69,
+   "precio": 16.29,
+   "importe": 30994.82,
+   "descripcion": "Excavación a máquina en terrenos compactos por medios mecánicos, con parte proporcional de utilización de martillo en caso de ser necesario, con profundidad variable, incluso carga y transporte de los productos de excavación al lugar de acopio a pie de carga en obra, con parte proporcional de medios auxiliares y medidas de protección colectivas. Medición de volumen realmente ejecutado. Conforme a ORDEN FOM/1382/2002-PG3, CTE DB-SE-C y NTE-ADV."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "E02SA060",
+   "unidad": "m3",
+   "resumen": "RELLENO/APISONADO CIELO ABIERTO MECÁNICO S/APORTE",
+   "cantidad": 347.01,
+   "precio": 6.57,
+   "importe": 2279.86,
+   "descripcion": "Relleno extendido y apisonado de tierras propias a cielo abierto, por medios mecánicos, en tongadas de 30 cm de espesor, hasta conseguir un grado de compactación del 95% del proctor normal, sin aporte de tierras, incluido regado de las mismas y refino de taludes. Incluida parte proporcional de medios auxiliares. Según CTE DB-SE-C Y UNE 103500:1994."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "02.03.0101",
+   "unidad": "M2",
+   "resumen": "REGULARIZACIÓN Y COMPACTACIÓN DEL TERRENO",
+   "cantidad": 3608.68,
+   "precio": 2.33,
+   "importe": 8408.22,
+   "descripcion": "Regularización y compactación del terreno hasta el 100 % Proctor Modificado. Medida la superficie a desbrozar."
+  },
+  {
+   "capitulo": "MOVIMIENTO DE TIERRAS",
+   "codigo": "GMS04002",
+   "unidad": "M3",
+   "resumen": "EXTENDIDO Y COMPACTACION ZAHORRA ARTIFICIAL",
+   "cantidad": 492.0,
+   "precio": 24.51,
+   "importe": 12058.92,
+   "descripcion": "Zahorra artificial, husos ZA(40)/ZA(25) en capas de base, con 75 % de caras de fractura, puesta en obra, extendida y compactada, incluso preparación de la superficie de asiento, en capas de 20/30 cm de espesor, medido sobre perfil. Desgaste de los ángeles de los áridos < 30.Medido el volúmen teórico."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "U04VCH305",
+   "unidad": "m2",
+   "resumen": "PAVIMENTO CONTINUO HORMIGÓN IMPRESO e=15 cm",
+   "cantidad": 2129.04,
+   "precio": 57.52,
+   "importe": 122462.38,
+   "descripcion": "Pavimento continuo de hormigón HA-25/P/20/X0 o XC1, de 15 cm de espesor, armado con mallazo de acero 15x15x6, endurecido y enriquecido superficialmente y con acabado impreso en relieve mediante estampación de moldes de goma, sobre firme no incluido en el presente precio, i/preparación de la base, extendido, regleado, vibrado, aplicación de aditivos, impresión curado, p.p. de juntas, lavado con agua a presión y aplicación de resinas de acabado, todo ello con productos de calidad. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "GMS04003",
+   "unidad": "M2",
+   "resumen": "SOL. ARM. HORMIGÓN E=15 CM+ MALLAZO",
+   "cantidad": 159.13,
+   "precio": 25.48,
+   "importe": 4054.63,
+   "descripcion": "Solera armada de hormigón HA-25/P/20/I, de 15 cm de espesor, armado con mallazo de acero 15x15x4, acabado superficial fratasado a mano, para base de solería."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "04001",
+   "unidad": "M2",
+   "resumen": "PAV. ADOQUÍN HORMIGÓN GRIS 20X10X8",
+   "cantidad": 142.73,
+   "precio": 34.86,
+   "importe": 4975.57,
+   "descripcion": "Pavimento de adoquín prefabricado de hormigón bicapa en color gris, de forma rectangular de 20x10x8 cm, colocado sobre mortero seco, rasanteado, de 7 cm de espesor, i/recebado de juntas, barrido y colocado. Medido deduciendo huecos mayores de 1,00 m2."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "07.0561",
+   "unidad": "M2",
+   "resumen": "PAVIMENTO CONTINUO HORMIGÓN FRATASADO e=15 cm",
+   "cantidad": 82.65,
+   "precio": 31.04,
+   "importe": 2565.46,
+   "descripcion": "Pavimento continuo de hormigón HA-25/P/20/X0 o XC1, de 15 cm de espesor, armado con mallazo de acero 30x30x6, acabado superficial fratasado mecánico, i/preparación de la base, extendido, regleado, vibrado, fratasado, curado, y p.p. de juntas. Componentes del hormigón con marcado CE y DdP (Declaración de prestaciones) según Reglamento (UE) 305/2011."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "D19AI025",
+   "unidad": "m²",
+   "resumen": "PAV. BALDOSA TERRACOTA 40x40x4 C3",
+   "cantidad": 16.4,
+   "precio": 27.59,
+   "importe": 452.48,
+   "descripcion": "m². Pavimento solado de baldosa terracota 40x40x4cm C3, válida para exteriores (resistencia al deslizamiento Rd>45 s/ UNE-ENV 12633 CLASE 3), recibido con mortero de cemento y arena de río M5 según UNE-EN 998-2, i/cama de 2 cm de arena de río, rejuntado y limpieza, s/ CTE-DB-SU y NTE-RST-6."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "U04VA110",
+   "unidad": "m2",
+   "resumen": "PAVIMENTO TERRIZO ARENA CALIZA e=15 cm MECÁNICO",
+   "cantidad": 208.64,
+   "precio": 6.61,
+   "importe": 1379.11,
+   "descripcion": "Pavimento terrizo peatonal de 15 cm de espesor, con arena caliza seleccionada de machaqueo, color, por medios mecánicos, sobre firme terrizo existente no considerado en el presente precio, i/rasanteo previo, extendido, perfilado de bordes, humectación, apisonado y limpieza, terminado."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "04.01.0302",
+   "unidad": "m",
+   "resumen": "BORD.HORM. A2 BICAPA 50X10/9X20CM",
+   "cantidad": 491.03,
+   "precio": 16.26,
+   "importe": 7984.15,
+   "descripcion": "Bordillo de hormigón bicapa, de 10 cm de base y 20 cm de altura, colocado sobre base de hormigón no estructural (HNE-15/S/20) de 15 cm de espesor medio y 10 cm de anchura a cada lado del bordillo, vertido desde camióny rejuntado con mortero de cemento,de central,, M-5, incluso limpieza y relleno posterior. Medida la longitud ejecutada."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "03.005",
+   "unidad": "M",
+   "resumen": "BORD.HORM. REMONTABLE C9 BICAPA 50X25X15CM",
+   "cantidad": 8.12,
+   "precio": 22.03,
+   "importe": 178.88,
+   "descripcion": "Bordillo remontable de hormigón bicapa, de 25 cm de base y 15 cm de altura, colocado sobre base de hormigón no estructural (HNE-15/S/20) de 15 cm de espesor medio y 10 cm de anchura a cada lado del bordillo, vertido desde camión y rejuntado con mortero de cemento,de central,, M-5, incluso limpieza y relleno posterior. Medida la longitud ejecutada."
+  },
+  {
+   "capitulo": "PAVIMENTACION",
+   "codigo": "U13AM040",
+   "unidad": "m³",
+   "resumen": "SUMINISTRO Y EXTENSIÓN MECÁNICA TIERRA VEGETAL",
+   "cantidad": 303.77,
+   "precio": 9.8,
+   "importe": 2976.95,
+   "descripcion": "Suministro y aplicación de arenas de río en el perfil del suelo, a razón de 0,3 m3/m2, extendido de tierra vegetal arenosa, limpia y cribada con medios mecánicos, suministrada a granel."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "D36YC010",
+   "unidad": "m",
+   "resumen": "CANALIZACIÓN ALUMBRADO 2 PVC Ø110",
+   "cantidad": 368.18,
+   "precio": 9.86,
+   "importe": 3630.25,
+   "descripcion": "Canalización para tendido de cables de la red electrica de alimentación de la instalación de alumbrado público, constituida por dos tubos de protección de Polietileno Alta Densidad (PE-AD), tubos curvables (siglas TPC), doble pared, interior lisa y exterior corrugada, de 110 mm de diámetro nominal, según norma UNE-EN 50.086-2-4 N, suministrada en rollos de máximo 50 m, o en resina de polietileno, incluso parte proporcional de manguitos dobles de unión de tubos DN=110mm, p.p.de separadores de polietileno cuatro posiciones DN=110 mm, cama de arena fina en lecho de zanja, prisma de refuerzo en hormigón en masa HM-20/P/20/I según detalle indicado en planos y guias de alambre galvanizado de 2 mm por tubo colocado, totalmente terminada. Incluye replanteo, cama de arena y relleno. No incluye cableado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "D36YL010",
+   "unidad": "m",
+   "resumen": "CABLE 0,6-1KV DE 3x2,5 mm²",
+   "cantidad": 368.18,
+   "precio": 0.95,
+   "importe": 349.77,
+   "descripcion": "m. Suministro y tendido cable conductor de 0.6-1 kv. de 3x2.5 mm², de cable manguera tripolar para uso fijo (Fase, neutro y conductor de protección) flexible tipo RV-K 0,6/1 kV según UNE 21 123 (IEC 502) de conductor cobre electrolítico Clase 5 y 3x21/2 mm2 de sección, para transporte y distribución de energía eléctrica,no propagador de la llama, de 600/1000 V de tensión nominal, aislamiento de XLPE (polietileno reticulado), relleno de material termoplástico, cubierta de PVC, coloración de aislamiento según UNE 21 089, incluso conexión y pruebas."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "020102002",
+   "unidad": "m³",
+   "resumen": "EXCAVACIÓN DE ZANJAS",
+   "cantidad": 79.71,
+   "precio": 9.79,
+   "importe": 780.36,
+   "descripcion": "Excavación en zanjas y pozos en cualquier tipo de terreno, excepto roca, con medios mecánicos, incluso nivelación, rasanteo, limpieza de fondos y carga sobre contenedor."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "020202005",
+   "unidad": "m³",
+   "resumen": "CAMA DE ARENA E=10 CM",
+   "cantidad": 19.93,
+   "precio": 30.17,
+   "importe": 601.29,
+   "descripcion": "Cama de arena de río 0/4 mm para base del tubo de 10 cm de espesor"
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "020202001",
+   "unidad": "m³",
+   "resumen": "RELLENO DE ZANJAS",
+   "cantidad": 79.71,
+   "precio": 12.28,
+   "importe": 978.84,
+   "descripcion": "Relleno localizado en zanjas y pozos, extendido en tongadas de 0,30 m de espesor y compactado al 100 % de la densidad Proctor Normal, con material procedente de la excavación"
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "UYP010",
+   "unidad": "m²",
+   "resumen": "REPOSICIÓN DE PAVIMENTACIÓN",
+   "cantidad": 52.0,
+   "precio": 157.87,
+   "importe": 8209.24,
+   "descripcion": "Reparación de pavimento en áreas públicas, de superficie horizontal, con mortero fluido, de fraguado rápido, color negro, con una resistencia a compresión a 28 días mayor o igual a 55 N/mm² y un módulo de elasticidad mayor o igual a 25000 N/mm², clase R4, tipo CC, según UNE-EN 1504-3, Euroclase A1 de reacción al fuego, según UNE-EN 13501-1, aplicado manualmente, en capa de 50 mm de espesor medio. Incluye: Humectación de la superficie soporte. Preparación de la mezcla. Aplicación del producto. Curado. Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "D36YA020",
+   "unidad": "ud",
+   "resumen": "ARQUETA DE ALUMBRADO 40X40cm",
+   "cantidad": 32.0,
+   "precio": 77.28,
+   "importe": 2472.96,
+   "descripcion": "ud. Arqueta de registro para cruces de calzada para red de alumbrado público, incluida excavación de 40x40x50 cm, totalmente terminada."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "D36YA02050",
+   "unidad": "ud",
+   "resumen": "ARQUETA DE PASO 50X50",
+   "cantidad": 11.0,
+   "precio": 84.78,
+   "importe": 932.58,
+   "descripcion": "ud. Arqueta de registro para cruces de calzada para red de alumbrado público, incluida excavación de 40x40x50 cm, totalmente terminada."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "06002",
+   "unidad": "Ud",
+   "resumen": "COLUMNA TRO. ALT.4M. DIA 60 MM. 3 MM ESP.",
+   "cantidad": 32.0,
+   "precio": 400.42,
+   "importe": 12813.44,
+   "descripcion": "Suministro y colocación de Columna de 4 metros de altura, de sección troncocónica, con diámetro en punta de 60 mm con un espesor 3 mm y conicidad 12,5 x 1.000, con postezuela de acceso. Altura del cincho 140 mm y cartabones: 4 de 50 x 50 x 5, placa de asiento: 300 x 300 x 6, plana Distancia entre ejes, de 215 x 215 y pernos de anclaje 4M14x400, con acabado en galvanizado por inmersión en caliente Pintura termolocada al horno poliester RAL a 9006."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "06003",
+   "unidad": "Ud",
+   "resumen": "LUM.MOD. SELENA O SIMILAR 35 W",
+   "cantidad": 32.0,
+   "precio": 452.76,
+   "importe": 14488.32,
+   "descripcion": "Suministro y colocación de luminaria modelo selena o similar de 35 W, óptica de distribución asimétrica según estudio lumínotécnico. Compuesto por cuerpo de fundición de aluminio pintado en gris RAL9006 y tratamiento para protección frente a la corrosión. Formada por fijación Lira L1, de un solo brazo. Con vidrio templado de 4 mm. Dimensiones Ø 460 mm. Provista de un dispositivo que permite la desconexión y por tanto la ausencia de tensión de red cuabdo se abre o se accede a la parte electónica de la luminaria. PCB compuesta por 140 leds que distribuyen en dos PCB independientes cada una de ellas con 70 led que se agrupan en conjuntos de 14 led. Eficiencia hasta 135 lm/w, IP66, IK09, L96B10 de 100.000 h con certificación laboratorio externo con acreditación ENAC. Driver 1-10 V. Protector adicional de sobretensiones SPD de 10 KV. Totalmente instalada y probada."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "D27EC214",
+   "unidad": "m",
+   "resumen": "LÍNEA GRAL. ALIMENTACIÓN (SUBT.) 4x70 Cu",
+   "cantidad": 130.0,
+   "precio": 62.85,
+   "importe": 8170.5,
+   "descripcion": "m. Línea general de alimentación (LGA) trifásica en instalación subterránea entubada discurriendo por zonas comunes (zanjas, acera, fábrica...), aislada Rz1-K (AS) 0,6/1 kV de 4x70 mm² (3 fases + neutro) de conductor de cobre, no propagadores de incendio y con emisiones de humos y opacidad reducida (clase Cca-s1b, d1, a1 según CPR), con 1 tubo Poliolefina corrugado ligero curvable diámetro nominal 160 mm, de color rojo con características mínimas exigidas en la tabla 8 del apartado 1.2.4. de la ITC-BT-21 (resistencia a compresión 250 N y resistencia al impacto ligero) y de acuerdo a la norma UNE-EN 50086-2-4, y no debiendo instalar más de un circuito por tubo, marca Aiscan, tipo Aiscan-DPL (Doble Pared Ligero) curvable, con p.p. de accesorios (manguitos, tapones, separador...) y alambre guía, incluido el tendido del conductor en su interior, así como p/p de los terminales correspondientes. Se señalizará con cinta amarilla de balizamiento con marcaje de \"¡ATENCIÓN! debajo hay cables eléctricos\". Todo ello de acuerdo a ITC-BT-14 e ITC-BT-07, cumpliendo el cable la norma UNE-EN 21.123 parte 4 ó 5, y el tubo la norma UNE-EN 50085-1 y UNE-EN 50086-2-4, totalmente montado y conexionado."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "CGPM",
+   "unidad": "UD",
+   "resumen": "CONJUNTO DE PROTECCIÓN Y MEDIDA >63A NORMA ENDESA",
+   "cantidad": 1.0,
+   "precio": 1762.0,
+   "importe": 1762.0,
+   "descripcion": "Ud. Conjunto de protección y medida en baja tensión para instalación trifásica >63A Norma Endesa, adecuado a la potencia prevista y conforme a las prescripciones de la empresa distribuidora, incluyendo envolvente o nicho, puertas, elementos de protección, equipo de medida directa o indirecta cuando proceda, embarrados, bornes, cableado interior, accesorios, montaje, conexionado y pruebas, totalmente instalado y en funcionamiento. La configuración definitiva del conjunto, así como las características de sus elementos constituyentes, se determinarán durante la ejecución de las obras por la Dirección Facultativa, en función del estado de la instalación existente, la potencia finalmente autorizada y las condiciones técnicas establecidas por la empresa distribuidora."
+  },
+  {
+   "capitulo": "ELECTRICIDAD-ILUMINACION",
+   "codigo": "LEGAL",
+   "unidad": "PA",
+   "resumen": "GESTIÓN PARA LA LEGALIZACIÓN DE LA INSTALACIÓN",
+   "cantidad": 1.0,
+   "precio": 1800.0,
+   "importe": 1800.0,
+   "descripcion": "Valoración gestión, tramitación, legalización ante industria, proyecto específico ante Industria, OCA, Certificado de instalación eléctrica."
+  },
+  {
+   "capitulo": "SANEAMIENTO PLUVIALES",
+   "codigo": "GMS05001",
+   "unidad": "M3",
+   "resumen": "EXCAVACIÓN DE ZANJA EN TODA CLASE DE TERRENO",
+   "cantidad": 304.07,
+   "precio": 10.19,
+   "importe": 3098.47,
+   "descripcion": "Excavación en zanjas y pozos en cualquier tipo de terreno, con medios mecánicos, incluso nivelación, rasanteo, limpieza de fondos y carga de de los productos de la excavación. Medido el volúmen teórico de excavación."
+  },
+  {
+   "capitulo": "SANEAMIENTO PLUVIALES",
+   "codigo": "GMS05002",
+   "unidad": "M3",
+   "resumen": "CAMA DE ARENA DE RÍO E=10 CM, BASE DE TUBO",
+   "cantidad": 45.61,
+   "precio": 25.14,
+   "importe": 1146.64,
+   "descripcion": "Cama de arena de río 0/4 mm para base del tubo de 10 cm de espesor. Medido el volúmen teórico de extendido."
+  },
+  {
+   "capitulo": "SANEAMIENTO PLUVIALES",
+   "codigo": "GMS05003",
+   "unidad": "M3",
+   "resumen": "RELLENO DE ZANJAS CON MATERIAL EXCAVACIÓN",
+   "cantidad": 304.07,
+   "precio": 7.1,
+   "importe": 2158.9,
+   "descripcion": "Relleno y compactación de zanjas en tongadas de 0,30 m, con material procedente de la excavación."
+  },
+  {
+   "capitulo": "SANEAMIENTO PLUVIALES",
+   "codigo": "GMS05005",
+   "unidad": "Ml",
+   "resumen": "TUB.SANEAM.PVC. LISO COLOR TEJA D=200 MM",
+   "cantidad": 89.36,
+   "precio": 29.23,
+   "importe": 2611.99,
+   "descripcion": "Ml de colocación de tubería de saneamiento de PVC liso color teja, unión por junta elástica, de 250 mm. de diámetro exterior, SN-4., sobre cama de arena de río de 10 cm. de espesor, con p.p. de juntas, sin incluir la excavación ni el relleno posterior de la zanja y con p.p. de medios auxiliares, totalmente colocada y probada. Medida la longitud a eje de pozo o arqueta."
+  },
+  {
+   "capitulo": "SANEAMIENTO PLUVIALES",
+   "codigo": "GMS05006",
+   "unidad": "Ml",
+   "resumen": "TUB.SANEAM.PVC. LISO COLOR TEJA D=315 MM",
+   "cantidad": 214.71,
+   "precio": 47.42,
+   "importe": 10181.55,
+   "descripcion": "Ml de colocación de tubería de saneamiento de PVC liso color teja, unión por junta elástica, de 400 mm. de diámetro exterior, SN-4., sobre cama de arena de río de 10 cm. de espesor, con p.p. de juntas, sin incluir la excavación ni el relleno posterior de la zanja y con p.p. de medios auxiliares, totalmente colocada y probada. Medida la longitud a eje de pozo o arqueta."
+  },
+  {
+   "capitulo": "SANEAMIENTO PLUVIALES",
+   "codigo": "acom500g",
+   "unidad": "u",
+   "resumen": "ACOMETIDA RED GENERAL SANEAMIENTO PVC COMPACTA SN4 COLOR TEJA",
+   "cantidad": 1.0,
+   "precio": 405.21,
+   "importe": 405.21,
+   "descripcion": "Acometida de la red de saneamiento enterrado de PVC de pared compacta de color teja y rigidez 4 kN/m2; unión por junta elástica a un pozo existente, formada por la rotura del pozo existente, con apertura de hueco para acometer la nueva red de saneamiento, ingerido y recibido del tubo con hormigón HA-25/B/15/X0 o XC1 , incluso limpieza de la zona de trabajo, con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "SANEAMIENTO PLUVIALES",
+   "codigo": "GMS05004",
+   "unidad": "Ud",
+   "resumen": "IMBORNAL CON REJILLA 70X30 CM. Y 1M, SIN CODO",
+   "cantidad": 11.0,
+   "precio": 389.49,
+   "importe": 4284.39,
+   "descripcion": "Absorbedor con rejilla, de arqueta prefabricada, de 70x30 cm. y 1m. de altura, sin codo, totalmente terminado y conectado a la red. Medida la ud ejecutada."
+  },
+  {
+   "capitulo": "SANEAMIENTO PLUVIALES",
+   "codigo": "GMS05050",
+   "unidad": "Ud",
+   "resumen": "POZO PREF.HORM.TIPO II D=110,H= 2,60 M",
+   "cantidad": 8.0,
+   "precio": 353.01,
+   "importe": 2824.08,
+   "descripcion": "Pozo de registro de hormigón prefabricado completo en calzadas, tipo II de 110 cm. de diámetro interior y hasta 2,60 m. de altura útil interior, formado por solera de hormigón HM-15/40, ligeramente armada con mallazo, anillos de hormigón en masa de 1,00 m, prefabricados de borde machihembrado, y cono asimétrico para formación de brocal del pozo, de 60 cm. de altura, sellado de juntas con mortero de cemento, recibido de pates y de cerco de tapa y medios auxiliares, sin incluir la excavación del pozo y su relleno perimetral posterior, totalmente terminado y conectado a la red."
+  },
+  {
+   "capitulo": "ABASTECIMIENTO AGUA POTABLE",
+   "codigo": "GMS05001",
+   "unidad": "M3",
+   "resumen": "EXCAVACIÓN DE ZANJA EN TODA CLASE DE TERRENO",
+   "cantidad": 9.13,
+   "precio": 10.19,
+   "importe": 93.03,
+   "descripcion": "Excavación en zanjas y pozos en cualquier tipo de terreno, con medios mecánicos, incluso nivelación, rasanteo, limpieza de fondos y carga de de los productos de la excavación. Medido el volúmen teórico de excavación."
+  },
+  {
+   "capitulo": "ABASTECIMIENTO AGUA POTABLE",
+   "codigo": "GMS05002",
+   "unidad": "M3",
+   "resumen": "CAMA DE ARENA DE RÍO E=10 CM, BASE DE TUBO",
+   "cantidad": 2.74,
+   "precio": 25.14,
+   "importe": 68.88,
+   "descripcion": "Cama de arena de río 0/4 mm para base del tubo de 10 cm de espesor. Medido el volúmen teórico de extendido."
+  },
+  {
+   "capitulo": "ABASTECIMIENTO AGUA POTABLE",
+   "codigo": "GMS05003",
+   "unidad": "M3",
+   "resumen": "RELLENO DE ZANJAS CON MATERIAL EXCAVACIÓN",
+   "cantidad": 9.13,
+   "precio": 7.1,
+   "importe": 64.82,
+   "descripcion": "Relleno y compactación de zanjas en tongadas de 0,30 m, con material procedente de la excavación."
+  },
+  {
+   "capitulo": "ABASTECIMIENTO AGUA POTABLE",
+   "codigo": "U06TPA030",
+   "unidad": "m",
+   "resumen": "CONDUCTO POLIETILENO PE40 PN10 DN=50 mm",
+   "cantidad": 34.91,
+   "precio": 11.48,
+   "importe": 400.77,
+   "descripcion": "Tubería de polietileno alta densidad PE40, de 50 mm de diámetro nominal y una presión nominal de 10 kg/cm2, conforme UNE-EN 12201-1:2012, suministrada en rollos, colocada en zanja sobre cama de arena, relleno lateral y superior hasta 10 cm por encima de la generatriz con la misma arena, i/p.p. de elementos de unión y medios auxiliares, sin incluir la excavación ni el relleno posterior de la zanja, colocada s/NTE-IFA-13."
+  },
+  {
+   "capitulo": "ABASTECIMIENTO AGUA POTABLE",
+   "codigo": "U06TPA010",
+   "unidad": "m",
+   "resumen": "CONDUCTO POLIETILENO PE40 PN10 DN=32 mm",
+   "cantidad": 1.6,
+   "precio": 8.89,
+   "importe": 14.22,
+   "descripcion": "Tubería de polietileno alta densidad PE80, de 32 mm de diámetro nominal y una presión nominal de 10 kg/cm2, conforme UNE-EN 12201-1:2012, suministrada en rollos, colocada en zanja sobre cama de arena, relleno lateral y superior hasta 10 cm por encima de la generatriz con la misma arena, i/p.p. de elementos de unión y medios auxiliares, sin incluir la excavación ni el relleno posterior de la zanja, colocada s/NTE-IFA-13."
+  },
+  {
+   "capitulo": "ABASTECIMIENTO AGUA POTABLE",
+   "codigo": "U06SA120",
+   "unidad": "u",
+   "resumen": "ARQUETA REGISTRO HIDRÁULICO APARCAMIENTO 50x50x60 cm",
+   "cantidad": 2.0,
+   "precio": 338.71,
+   "importe": 677.42,
+   "descripcion": "Arqueta para registro hidráulico para futura red de riego, de 50x50x60 cm interior, construida con fábrica de ladrillo macizo tosco de 1 pie de espesor, recibido con mortero de cemento, colocado sobre solera de hormigón en masa HM-20/P/20/X0, enfoscada y bruñida por el interior con mortero de cemento, y con tapa de fundición, terminada y con p.p. de medios auxiliares."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "BALU1001",
+   "unidad": "Ud",
+   "resumen": "BANCO HORMIGON PREFAB. BLANCO 180cm",
+   "cantidad": 9.0,
+   "precio": 573.8,
+   "importe": 5164.2,
+   "descripcion": "Banco de hormigón prefabricado hidrofugado blanco 1.80x0.60x0.45 m. totalmente colocado y anclado. Banco hor. pref. blanco."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "BALU1013",
+   "unidad": "Ud",
+   "resumen": "CONJUNTO DE RESPALDO Y APOYABRAZOS",
+   "cantidad": 3.0,
+   "precio": 299.8,
+   "importe": 899.4,
+   "descripcion": "Cojunto de respaldo y apoyabrazos para bancos, longitud 180 cm, a base de perfiles metalicos de acero galvanizado, y tableros de madera técnica apta para exteriores, fijados mecanicamente. Condiciones de diseño según plano de accesibilidad. Ejecutado conforme al decreto 293/2009 de Andalucía y el DB-SUA."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "BALU1002",
+   "unidad": "Ud",
+   "resumen": "PAPELERA CILINDRICA 80L POLIETILENO",
+   "cantidad": 5.0,
+   "precio": 393.92,
+   "importe": 1969.6,
+   "descripcion": "Papelera cilindrica capacidad 80L, fabricada con polietileno aditivado con protección UV, con cubeta interior en polietileno, tornillería, herrajes y bisagras en acero inoxidable, con sistema de cierre y apagacigarrillos, personalizada con nombre, escudos o logotipos, totlamente instalada."
+  },
+  {
+   "capitulo": "MOBILIARIO URBANO",
+   "codigo": "BALU1003",
+   "unidad": "Ud",
+   "resumen": "APARCABICICLETAS 6 UD. ACERO GALVANIZADO",
+   "cantidad": 4.0,
+   "precio": 193.0,
+   "importe": 772.0,
+   "descripcion": "Aparca-bicicletas modelo Copenhaguen o similar de tubo de acero galvanizado para 4 a 6 unidades, anclado a losa existente, totalmente instalado y terminado."
+  },
+  {
+   "capitulo": "SEÑALIZACION",
+   "codigo": "10.0106",
+   "unidad": "Ml",
+   "resumen": "PINTURA BLANCA ACRÍLICA BANDA DE 10 CM.",
+   "cantidad": 153.58,
+   "precio": 0.41,
+   "importe": 62.97,
+   "descripcion": "Pintura blanca acrílica repintada o de nueva aplicación en banda de 10 cm. de ancho, realmente pintado, incluso limpieza previa de superficie."
+  },
+  {
+   "capitulo": "SEÑALIZACION",
+   "codigo": "10.0107",
+   "unidad": "Ml",
+   "resumen": "PINTURA BLANCA ACRÍLICA BANDA DE 15 CM",
+   "cantidad": 733.01,
+   "precio": 0.53,
+   "importe": 388.5,
+   "descripcion": "Pintura blanca acrílica repintada o de nueva aplicación en banda de 15 cm. de ancho, realmente pintado, incluso limpieza previa de superficie."
+  },
+  {
+   "capitulo": "SEÑALIZACION",
+   "codigo": "10.0131",
+   "unidad": "M2",
+   "resumen": "MAT.PLÁ. FRÍO CONVENCIONAL (DOS COMPONENTES)",
+   "cantidad": 20.85,
+   "precio": 17.86,
+   "importe": 372.38,
+   "descripcion": "Material plástico en frío convencional (dos componentes) en flechas, letreros y símbolos repintado o de nueva aplicación."
+  },
+  {
+   "capitulo": "SEÑALIZACION",
+   "codigo": "U17VAA012",
+   "unidad": "u",
+   "resumen": "SEÑAL CIRCULAR REFLEXIVA RA-3 60 cm",
+   "cantidad": 3.0,
+   "precio": 144.72,
+   "importe": 434.16,
+   "descripcion": "Señal circular vertical de diámetro 60 cm fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento."
+  },
+  {
+   "capitulo": "SEÑALIZACION",
+   "codigo": "U17VAT022",
+   "unidad": "u",
+   "resumen": "SEÑAL TRIANGULAR REFLEXIVA RA-3 90 cm",
+   "cantidad": 2.0,
+   "precio": 173.17,
+   "importe": 346.34,
+   "descripcion": "Señal triangular vertical de 90 cm de lado fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento."
+  },
+  {
+   "capitulo": "SEÑALIZACION",
+   "codigo": "U17VAC012",
+   "unidad": "u",
+   "resumen": "SEÑAL CUADRADA REFLEXIVA RA-3 60 cm",
+   "cantidad": 5.0,
+   "precio": 155.74,
+   "importe": 778.7,
+   "descripcion": "Señal cuadrada vertical de 60 cm de lado fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento."
+  },
+  {
+   "capitulo": "SEÑALIZACION",
+   "codigo": "U17VAO012",
+   "unidad": "u",
+   "resumen": "SEÑAL OCTOGONAL REFLEXIVA RA-3 60 cm",
+   "cantidad": 1.0,
+   "precio": 170.31,
+   "importe": 170.31,
+   "descripcion": "Señal octogonal vertical de 60 cm de doble apotema fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento."
+  },
+  {
+   "capitulo": "SEÑALIZACION",
+   "codigo": "U17VAR012",
+   "unidad": "u",
+   "resumen": "SEÑAL RECTANGULAR REFLEXIVA RA-3 60x90 cm",
+   "cantidad": 1.0,
+   "precio": 239.48,
+   "importe": 239.48,
+   "descripcion": "Señal rectangular vertical de 60x90 cm fabricada en chapa de acero galvanizado y troquelada, con fondo y símbolos con retrorreflectancia de clase RA3 (ZA, ZB o ZC) mediante estampación. Incluso poste galvanizado de sustentación y cimentación para una altura de señal de 1,50 m desde la cota de firme a la parte baja, colocada. Señal válida para uso en carreteras convencionales sin arcén o con arcén <1,50 m de anchura según Norma 8.1 IC. del Ministerio de Fomento."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > IMPLANTACION DE OBRA",
+   "codigo": "S01B280",
+   "unidad": "u",
+   "resumen": "CASETA ASEO 1,85 m2",
+   "cantidad": 1.0,
+   "precio": 1010.34,
+   "importe": 1010.34,
+   "descripcion": "Caseta prefabricada de aseo en obra de 1,36x1,36x2,45 m de 1,85 m2. Estructura y cerramiento de chapa galvanizada pintada, aislamiento de poliestireno expandido. Inodoro y lavabo de porcelana vitrificada, suelo contrachapado hidrófugo con capa fenolítica antideslizante y resistente al desgaste. Tubería de polibutileno aislante y resistente a incrustaciones, hielo y corrosiones, instalación eléctrica monofásica de 220 V con automático. Incluido transporte y descarga en obra. Según R.D. 486/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > IMPLANTACION DE OBRA",
+   "codigo": "S01B210",
+   "unidad": "u",
+   "resumen": "CASETA ALMACÉN 8,92 m2",
+   "cantidad": 1.0,
+   "precio": 1765.55,
+   "importe": 1765.55,
+   "descripcion": "Caseta prefabricada para almacén de obra de 4,00x2,23x2,45 m de 8,92 m2. Estructura de acero galvanizado. Cubierta y cerramiento lateral de chapa galvanizada trapezoidal de 0,6 mm reforzada con perfiles de acero, interior prelacado. Suelo de aglomerado hidrófugo de 19 mm puerta de acero de 1 mm, de 0,80x2,00 m pintada con cerradura. Ventana fija de cristal de 6 mm, recercado con perfil de goma. Incluido transporte y descarga en obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION COLECTIVA",
+   "codigo": "S02BV060",
+   "unidad": "u",
+   "resumen": "VALLA DE OBRA REFLECTANTE",
+   "cantidad": 75.0,
+   "precio": 30.58,
+   "importe": 2293.5,
+   "descripcion": "Valla de obra reflectante de 170x25 cm de poliéster reforzado con fibra de vidrio, con terminación en colores rojo y blanco, patas metálicas, amortizable en 5 usos, incluso colocación y desmontaje, según R.D. 486/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION COLECTIVA",
+   "codigo": "S02BV010",
+   "unidad": "m",
+   "resumen": "VALLA ENREJADO GALVANIZADO",
+   "cantidad": 325.0,
+   "precio": 7.93,
+   "importe": 2577.25,
+   "descripcion": "Valla metálica móvil de módulos prefabricados de 3,50x2,00 m de altura, enrejados de 330x70 mm y D=5 mm de espesor, bastidores horizontales de D=42 mm y 1,50 mm de espesor, todo ello galvanizado en caliente, sobre soporte de hormigón prefabricado de 230x600x150 mm, separados cada 3,50 m, accesorios de fijación, considerando 5 usos, incluso montaje y desmontaje, según R.D. 486/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION COLECTIVA",
+   "codigo": "S02DC180",
+   "unidad": "u",
+   "resumen": "CUADRO DE OBRA 100 A MODELO 16",
+   "cantidad": 3.0,
+   "precio": 850.94,
+   "importe": 2552.82,
+   "descripcion": "Cuadro de obra trifásico 100 A, compuesto por armario metálico con revestimiento de poliéster de 800x600 cm con salida lateral por toma de corriente y salida interior por bornes fijos, soportes, manecilla de sujeción y/o anillos de elevación, con cerradura, MT General de 4x100 A, 3 diferenciales de 2x25 A 30 mA, 4x63 A 30 mA, 4x63 A 30 mA, respectivamente, 8 MT por base, tres de 2x16 A, tres de 4x16 A, y dos de 4x32 A, incluyendo cableado, rótulos de identificación, 8 bases de salida y p.p. de conexión a tierra, instalado (amortizable en 4 obras), según ITC-BT-33 del REBT (R.D. 842/2002), R.D. 614/2001 y UNE-EN 61439-4:2013."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION COLECTIVA",
+   "codigo": "S02A040",
+   "unidad": "u",
+   "resumen": "TAPA PROVISIONAL ARQUETA 80x80 cm",
+   "cantidad": 10.0,
+   "precio": 12.94,
+   "importe": 129.4,
+   "descripcion": "Tapa provisional para huecos de 80x80 cm, arquetas o similares, formada mediante tablones de madera de 20x5 cm armados mediante clavazón, incluso colocación (amortizable en dos usos)."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION COLECTIVA",
+   "codigo": "S02GA040",
+   "unidad": "m",
+   "resumen": "PASARELA METÁLICA SOBRE ZANJAS",
+   "cantidad": 35.0,
+   "precio": 6.4,
+   "importe": 224.0,
+   "descripcion": "Pasarela de protección de zanjas, pozos o hueco, en superficies horizontales con chapa de acero de 12 mm, incluso colocación y desmontaje (amortizable en 10 usos), según R.D. 486/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION COLECTIVA",
+   "codigo": "S02E010",
+   "unidad": "u",
+   "resumen": "EXTINTOR POLVO ABC 6 kg PROTECCIÓN INCENDIOS",
+   "cantidad": 5.0,
+   "precio": 52.69,
+   "importe": 263.45,
+   "descripcion": "Extintor de polvo químico ABC polivalente antibrasa de eficacia 21A/113B, de 6 kg de agente extintor, con soporte, manómetro comprobable y boquilla con difusor. Medida la unidad instalada, según R.D. 486/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPCC100",
+   "unidad": "u",
+   "resumen": "CASCO DE OBRA AJUST. RUEDA",
+   "cantidad": 30.0,
+   "precio": 3.17,
+   "importe": 95.1,
+   "descripcion": "Casco de obra con marcado CE ajustable por sistema de rueda con 6 posiciones y acolchado interior, protege de impactos y del contacto eléctrico involuntario de una tensión máxima de 400 V. Amortizado en 2 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPO400",
+   "unidad": "u",
+   "resumen": "CASCOS PROTEC. AUDITIVA",
+   "cantidad": 10.0,
+   "precio": 4.87,
+   "importe": 48.7,
+   "descripcion": "Cascos para protección auditiva con marcado CE utilizado en ambiente sonoro de 95 dB., compuesto de arnés ancho almoadillado con dos puntos de anclaje para mejor fijación y cascos de orejera ajustables en sentido lateral y vertical con almohadillas de sellado. Amortizado en 4 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPCG100",
+   "unidad": "u",
+   "resumen": "GAFAS PROTEC. IMPACTOS",
+   "cantidad": 10.0,
+   "precio": 2.41,
+   "importe": 24.1,
+   "descripcion": "Gafas incoloras panorámicas con marcado CE para protección contra impactos de partículas de alta velocidad y baja energía, ligeras y con patillas planas. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPCG200",
+   "unidad": "u",
+   "resumen": "GAFAS PROTEC. POLVO",
+   "cantidad": 10.0,
+   "precio": 0.94,
+   "importe": 9.4,
+   "descripcion": "Gafas incoloras panorámicas con marcado CE para protección contra el polvo, herméticas, con puente nasal flexible y sujeta a la cabeza mediante cinta ajustable. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPCP200",
+   "unidad": "u",
+   "resumen": "PANTALLA FIJA PROTEC. SOLDADURA",
+   "cantidad": 5.0,
+   "precio": 1.81,
+   "importe": 9.05,
+   "descripcion": "Pantalla para trabajos de soldadura con marcado CE sujeta a la cabeza mediante arnés flexible, provista de cristal inactínico y visor de 105 x 50 mm. Amortizado en 4 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPV400",
+   "unidad": "u",
+   "resumen": "MÁSCARA ANTIGAS C/FILTRO RECAMBIABLE",
+   "cantidad": 5.0,
+   "precio": 26.5,
+   "importe": 132.5,
+   "descripcion": "Máscara antigas facial completa reutilizable con marcado CE, con pantalla de policarbonato resistente a impactos y rayaduras, amplio campo de visión, faldón de silicona, cabezada y arnés en cuatro puntos y doble filtros laterales recambiables. Amortizado en 4 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPV100",
+   "unidad": "u",
+   "resumen": "MASCARILLA ANTIPOLVO DESECHABLE",
+   "cantidad": 5.0,
+   "precio": 0.62,
+   "importe": 3.1,
+   "descripcion": "Mascarilla antipolvo desechable con marcado CE, ligeras y resistentes a la humedad, con elásticos deslizantes que permiten gran flexibilidad del ajuste."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPMA200",
+   "unidad": "u",
+   "resumen": "GUANTES NITRILO ANTI-CORTE",
+   "cantidad": 30.0,
+   "precio": 1.48,
+   "importe": 44.4,
+   "descripcion": "Guantes anti-corte de nitrilo con marcado CE, interior tejido de punto dando resistencia ante objetos cortantes y abrasivos y con puño de seguridad de lona. Amortizado en 1 obra."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPMV300",
+   "unidad": "u",
+   "resumen": "GUANTES NEOPRENO PROTEC. QUÍMICOS",
+   "cantidad": 10.0,
+   "precio": 0.71,
+   "importe": 7.1,
+   "descripcion": "Guantes de neopreno con marcado CE para protección en la manipulación de productos químicos de un grosor entre 0.6 y 0.75 mm. e interior con tratamiento clorinado. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPME200",
+   "unidad": "u",
+   "resumen": "GUANTES LÁTEX AISLANTES 5000 V.",
+   "cantidad": 10.0,
+   "precio": 11.33,
+   "importe": 113.3,
+   "descripcion": "Guantes aislantes de látex con marcado CE especialmente tratado para trabajos con un voltaje máximo de 5000 V. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPMM100",
+   "unidad": "u",
+   "resumen": "MANGUITO PROTECCIÓN CUERO",
+   "cantidad": 5.0,
+   "precio": 1.63,
+   "importe": 8.15,
+   "descripcion": "Manguito de soldador con marcado CE para protección de trabajos de soldadura, confeccionada toda en serraje 1.25 mm. de grosor e interior de la palma con refuerzo de piel flor. Con puño elástico. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPP50",
+   "unidad": "u",
+   "resumen": "ZAPATOS de SEGURIDAD C/PUNTERA ALUMINIO",
+   "cantidad": 15.0,
+   "precio": 23.11,
+   "importe": 346.65,
+   "descripcion": "Zapatos de seguridad con marcado CE, fabricados en piel con forro de cuatro capas, puntera de aluminio y plantilla antiperforación. Amortizado en 2 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPP350",
+   "unidad": "u",
+   "resumen": "BOTAS ALTAS de AGUA",
+   "cantidad": 10.0,
+   "precio": 2.58,
+   "importe": 25.8,
+   "descripcion": "Botas altas de agua de gran resistencia con marcado CE, lavables y con suela antideslizante. Estas botas no son de seguridad, no dispone ni de puntera ni plantilla antiperforación. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPP200",
+   "unidad": "u",
+   "resumen": "BOTAS AISLANTES 5000 V.",
+   "cantidad": 5.0,
+   "precio": 16.27,
+   "importe": 81.35,
+   "descripcion": "Botas de seguridad aislante eléctrico con marcado CE para trabajos con un voltaje máximo de 5000 V., suela de elastómero dieléctrico con costura especial de unión entre la parte superior de la bota y la suela. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPP450",
+   "unidad": "u",
+   "resumen": "RODILLERAS de SEGURIDAD POLIESTER",
+   "cantidad": 10.0,
+   "precio": 2.73,
+   "importe": 27.3,
+   "descripcion": "Rodilleras con marcado CE, ultraligeras de EVA con estructura de poliester antirrotura, alta protección y absorción de golpes, con parte central antideslizante y doble cierre elástico regulable. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPAC300",
+   "unidad": "u",
+   "resumen": "EQUIPO ANTIC. ARNÉS DORSAL y TORSAL y ANCLAJES",
+   "cantidad": 2.0,
+   "precio": 18.31,
+   "importe": 36.62,
+   "descripcion": "Arnés anticaídas de seguridad con marcado CE, de amarre dorsal, compuesto por cinchas de nylon de 45 mm. de anchura y elementos metálicos de acero galvanizado, resiste fuerzas de hasta 15 kN. en posición estática. Amortizado en 5 obras y anclaje fijo embebido en soporte resistente mediante anclajes químicos o mecánicos para trabajos en altura."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPAC200",
+   "unidad": "u",
+   "resumen": "EQUIPO ANTIC. ARNÉS DORSAL y TORSAL",
+   "cantidad": 2.0,
+   "precio": 9.23,
+   "importe": 18.46,
+   "descripcion": "Equipo de arnés anticaídas de seguridad con marcado CE, de amarre dorsal y torsal, compuesto por cinchas de nylon de 45 mm. de anchura y elementos metálicos de acero inoxidable, incluye dispositivo anticaídas de cierre y apertura de seguridad, cinta de seguridad de 1 m. y mosquetones de amarre. Amortizado en 5 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPUF300",
+   "unidad": "u",
+   "resumen": "FAJA ANTILUMBAGO",
+   "cantidad": 10.0,
+   "precio": 6.17,
+   "importe": 61.7,
+   "descripcion": "Faja elástica antilumbago con marcado CE, con cierre regulable de velcro, utilizable interior y exteriormente. Amortizado en 4 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPUC100",
+   "unidad": "u",
+   "resumen": "CHALECO REFLECTANTE",
+   "cantidad": 30.0,
+   "precio": 3.52,
+   "importe": 105.6,
+   "descripcion": "Chaleco reflectante con marcado CE para mayor visibilidad, con cierre de velcro. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > EQUIPOS PROTECCION INDIVIDUAL",
+   "codigo": "PSPUP300",
+   "unidad": "u",
+   "resumen": "TRAJE IMPERMEAPLE POLIESTER",
+   "cantidad": 10.0,
+   "precio": 1.95,
+   "importe": 19.5,
+   "descripcion": "Traje impermeable de poliester con marcado CE, compuesto por chaqueta con capucha ajustable con dos bolsillos y pantalón con cintura ajustable. Amortizado en 3 obras."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > SEÑALIZACION",
+   "codigo": "S05A010",
+   "unidad": "m",
+   "resumen": "CINTA BALIZAMIENTO BICOLOR 8 cm",
+   "cantidad": 450.0,
+   "precio": 1.04,
+   "importe": 468.0,
+   "descripcion": "Cinta de balizamiento bicolor rojo/blanco de material plástico, incluso colocación y desmontaje, según R.D. 485/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > SEÑALIZACION",
+   "codigo": "S05A035",
+   "unidad": "u",
+   "resumen": "CONO BALIZAMIENTO REFLECTANTE h=30 cm",
+   "cantidad": 20.0,
+   "precio": 3.19,
+   "importe": 63.8,
+   "descripcion": "Cono de balizamiento reflectante de 30 cm de altura (amortizable en 4 usos), según R.D. 485/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > SEÑALIZACION",
+   "codigo": "S05B030",
+   "unidad": "u",
+   "resumen": "PANEL COMPLETO PVC 700x1000 mm",
+   "cantidad": 5.0,
+   "precio": 17.9,
+   "importe": 89.5,
+   "descripcion": "Panel completo serigrafiado sobre planchas de PVC blanco de 0,6 mm de espesor nominal. Tamaño 700x1000 mm. Válido para incluir hasta 15 símbolos de señales, incluso textos \"Prohibido el paso a toda persona ajena a la obra\", incluido colocación, según R.D. 485/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > SEÑALIZACION",
+   "codigo": "S05B010",
+   "unidad": "u",
+   "resumen": "CARTEL PVC 220x300 mm OBLIGACIÓN/PROHIBICIÓN/ADVERTENCIA",
+   "cantidad": 5.0,
+   "precio": 5.19,
+   "importe": 25.95,
+   "descripcion": "Cartel serigrafiado sobre planchas de PVC blanco de 0,6 mm de espesor nominal. Tamaño 220x300 mm. Válidas para señales de obligación, prohibición y advertencia, incluido colocación, según R.D. 485/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > SEÑALIZACION",
+   "codigo": "S05C030",
+   "unidad": "u",
+   "resumen": "SEÑAL CIRCULAR RA-1 D=60 cm CON SOPORTE",
+   "cantidad": 5.0,
+   "precio": 30.52,
+   "importe": 152.6,
+   "descripcion": "Señal de seguridad circular de D=60 cm, normalizada, con soporte metálico de acero galvanizado de 80x40x2 mm y 2 m de altura (amortizable en cinco usos), incluido p.p. de apertura de pozo, hormigonado H-100/40, colocación y desmontaje, según R.D. 485/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > SEÑALIZACION",
+   "codigo": "S05C040",
+   "unidad": "u",
+   "resumen": "SEÑAL STOP RA-1 D=60 cm CON SOPORTE",
+   "cantidad": 5.0,
+   "precio": 31.7,
+   "importe": 158.5,
+   "descripcion": "Señal de stop, tipo octogonal de D=60 cm, normalizada, con soporte de acero galvanizado de 80x40x2 mm y 2 m de altura (amortizable en cinco usos), incluido p.p. de apertura de pozo, hormigonado H-100/40, colocación y desmontaje, según R.D. 485/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > SEÑALIZACION",
+   "codigo": "S05C070",
+   "unidad": "u",
+   "resumen": "PANEL DIRECCIONAL CON SOPORTE",
+   "cantidad": 5.0,
+   "precio": 48.2,
+   "importe": 241.0,
+   "descripcion": "Panel direccional reflectante de 165x45 cm, con soporte metálico (amortizable en cinco usos), incluido p.p. de apertura de pozo, hormigonado H-100/40, colocación y montaje, según R.D. 485/97 y R.D. 1627/97."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "C10EF126",
+   "unidad": "ud",
+   "resumen": "C.B.R. COMPACT. PROCTOR MODIFICADO",
+   "cantidad": 10.0,
+   "precio": 224.95,
+   "importe": 2249.5,
+   "descripcion": "Ensayo para determinar el C.B.R. compactación Proctor modificado, incluso emisión del informe."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "XHB010",
+   "unidad": "Ud",
+   "resumen": "ENSAYO MEZCLA BITUMINOSA",
+   "cantidad": 10.0,
+   "precio": 198.61,
+   "importe": 1986.1,
+   "descripcion": "Ensayos a realizar en laboratorio acreditado en el área técnica correspondiente, sobre una muestra de mezcla bituminosa, tomada en obra, para la determinación de las siguientes características: densidad aparente según UNE-EN 12697-6, estabilidad, deformación y cociente Marshall según UNE-EN 12697-34. Incluye: Desplazamiento a obra. Toma de muestras. Realización de ensayos. Redacción de informe de los resultados de los ensayos realizados. Criterio de medición de proyecto: Ensayo a realizar, según documentación del Plan de control de calidad."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "C12H010",
+   "unidad": "ud",
+   "resumen": "ENSAYO HORMIGON SERIE 6 PROBETAS",
+   "cantidad": 10.0,
+   "precio": 103.88,
+   "importe": 1038.8,
+   "descripcion": "Ensayo estadístico de un hormigón según EHE-08, con la toma de muestras, fabricación, conservación en cámara húmeda, refrendado y rotura de 5 probetas + 1 de reserva, cilíndricas de 15x30 cm., dos a 7 días, y las tres restantes a 28 días, con el ensayo de consistencia, con dos medidas por toma, según UNE 83303/4/13; incluso emisión del acta de resultados."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "168",
+   "unidad": "Ud",
+   "resumen": "PRUEBAS DE SERVICIO DE INSTALACIONES",
+   "cantidad": 2.0,
+   "precio": 111.32,
+   "importe": 222.64,
+   "descripcion": "Conjunto de pruebas de servicio en urbanización, para comprobar el correcto funcionamiento de las siguientes instalaciones: electricidad y fontanería."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "162",
+   "unidad": "Ud",
+   "resumen": "ENSAYO PAVIMENTO CONTINUO",
+   "cantidad": 3.0,
+   "precio": 643.65,
+   "importe": 1930.95,
+   "descripcion": "Ensayo sobre una muestra de pavimento continuo, con determinación de: resistencia al deslizamiento en condiciones húmedas, resistencia al deslizamiento en condiciones secas."
+  },
+  {
+   "capitulo": "CONTROL DE CALIDAD",
+   "codigo": "169",
+   "unidad": "Ud",
+   "resumen": "PRUEBAS DE SERVICIO RED SANEAMIENTO",
+   "cantidad": 2.0,
+   "precio": 124.77,
+   "importe": 249.54,
+   "descripcion": "Prueba de servicio final para comprobar el correcto funcionamiento de la red interior de evacuación de aguas pluviales y residuales."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRNH300",
+   "unidad": "t",
+   "resumen": "GESTIÓN RESIDUOS HORMIGÓN VALORIZACIÓN EXTERNA",
+   "cantidad": 4.02,
+   "precio": 6.93,
+   "importe": 27.86,
+   "descripcion": "Tasa para el envío directo del residuo de hormigón separado a un gestor final autorizado por la comunidad autónoma correspondiente, para su valorización. Sin incluir carga ni transporte. Según operación enumerada R5 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRIN300",
+   "unidad": "t",
+   "resumen": "GESTIÓN RESIDUOS INERTES MEZCL. VALORIZACIÓN EXT.",
+   "cantidad": 11.94,
+   "precio": 28.69,
+   "importe": 342.56,
+   "descripcion": "Tasa para el envío directo de residuos inertes mezclados entre sí exentos de materiales reciclables a un gestor final autorizado por la comunidad autónoma correspondiente, para su valorización. Sin incluir carga ni transporte. Según operación enumerada R5 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRNR100",
+   "unidad": "t",
+   "resumen": "GESTIÓN RESIDUOS TIERRAS VERTEDERO",
+   "cantidad": 1555.68,
+   "precio": 3.7,
+   "importe": 5756.02,
+   "descripcion": "Tasa para la deposición directa de residuos de construcción de tierras y piedras de excavación exentos de materiales reciclables en vertedero autorizado por la comunidad autónoma correspondiente. Sin incluir carga ni transporte. Según operación enumerada D5 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRLA100",
+   "unidad": "t",
+   "resumen": "GESTIÓN RESIDUOS ACERO Y OTROS METÁLES VALORIZ.",
+   "cantidad": 0.71,
+   "precio": -304.63,
+   "importe": -216.29,
+   "descripcion": "Precio para la gestión del residuo de acero y otros metales a un gestor autorizado por la comunidad autónoma correspondiente, para su reutilización, recuperación o valorización. Sin carga ni transporte. Según operación enumerada R 04 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRLM100",
+   "unidad": "t",
+   "resumen": "GESTIÓN RESIDUOS MADERA VALORIZACION.",
+   "cantidad": 1.16,
+   "precio": 1.17,
+   "importe": 1.36,
+   "descripcion": "Precio para la gestión del residuo de madera a un gestor final autorizado por la comunidad autónoma correspondiente, para su reutilización, recuperación o valorización. Sin carga ni transporte. Según operación enumerada R3 de acuerdo con los anexo II y III de la ley 7/2022 de residuos y suelos contaminados para una economía circular que publican las operaciones de valorización y eliminación de residuos."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRV100",
+   "unidad": "t",
+   "resumen": "SEPARACIÓN DE RESIDUOS EN OBRA",
+   "cantidad": 18.66,
+   "precio": 1.61,
+   "importe": 30.04,
+   "descripcion": "Separación manual de residuos en obra por fracciones según normativa vigente. Incluye mano de obra en trabajos de separación y mantenimiento de las instalaciones de separación de la obra."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRV400",
+   "unidad": "t",
+   "resumen": "ALQUILER DE CONTENEDOR RESIDUOS",
+   "cantidad": 1574.34,
+   "precio": 3.84,
+   "importe": 6045.47,
+   "descripcion": "Tasa para el alquiler de un contenedor para almacenamiento en obra de residuos de construcción y demolición. Sin incluir transporte ni gestión."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRV500",
+   "unidad": "t",
+   "resumen": "TRANSPORTE RESIDUOS NO PELIGROSOS",
+   "cantidad": 1574.34,
+   "precio": 4.08,
+   "importe": 6423.31,
+   "descripcion": "Tasa para el transporte de residuos no peligrosos de construcción y demolición desde la obra hasta las instalaciones de un gestor autorizado por la comunidad autónoma hasta un máximo de 20 km. Sin incluir gestión de los residuos."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS",
+   "codigo": "PRV600",
+   "unidad": "t",
+   "resumen": "TRANSPORTE RESIDUOS PELIGROSOS",
+   "cantidad": 0.02,
+   "precio": 54.42,
+   "importe": 1.09,
+   "descripcion": "Tasa para el transporte de residuos peligrosos de construcción y demolición desde la obra hasta las instalaciones de un gestor autorizado por la comunidad autónoma. Sin incluir gestión de los residuos."
+  }
+ ]
+}

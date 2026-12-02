@@ -1,0 +1,447 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%3|%|Gastos indirectos|3|060213|0|
+~C|1-MH1212-40|u|FLEXIB M-H 1/2-1/2 40 cm|2.07|031221|3|
+~C|3629145|u|BOMBA DE CALOR ARISTON NUOS PLUS S2 80|1200|080325|3|
+~C|3629146|u|BOMBA DE CALOR ARISTON NUOS PLUS S2 110|1250|080325|3|
+~C|5310.12|u|ANTI-INCRUSTADOR CILLIT INMUNO 152 N|52.17|161023|3|
+~C|A02A0040|m³|Mortero 1:6 de cemento|120.43|200524|3|
+~D|A02A0040|M01A0030\1\2.4\E01BA0040\1\0.25\E01CA0020\1\1.1\E01E0010\1\0.25\QAD0010\1\0.5\|
+~C|A03A0030|m³|Hormigón en masa de fck= 15 N/mm²|118.04|200524|3|
+~D|A03A0030|M01A0030\1\2\E01BA0040\1\0.27\E01CA0010\1\0.62\E01CB0070\1\1.25\E01E0010\1\0.2\QAD0010\1\0.5\|
+~C|A03A0040|m³|Hormigón en masa de fck= 15 N/mm² y encofrado.|206|240225|3|
+~D|A03A0040|M01A0030\1\4.8\E01BA0040\1\0.27\E01CA0010\1\0.62\E01CB0050\1\1.25\E01E0010\1\0.2\QAD0010\1\0.5\M01A0010\1\2\QBA0010\1\0.3\E01IB0010\1\0.009\E01IA0110\1\0.003\E01MA0020\1\0.06\|
+~C|A05AA0010|m²|Encofrado y desencof. en zunchos y pilaretes.|15.09|240225|3|
+~D|A05AA0010|M01A0010\1\0.4\M01A0030\1\0.4\E01IB0010\1\0.003\E01IA0110\1\0.001\E01MA0020\1\0.02\|
+~C|A06B0010|m³|Excavación en zanjas y pozos.|13.01|240225|3|
+~D|A06B0010|M01A0030\1\0.1\QAA0020\1\0.3\|
+~C|C01#||INSTALACIÓN DE RED DE SUMINISTRO DE AGUA|111747.14|270607|0|
+~D|C01#|D29BD0040\1\1\D29BCB0010\1\1\D.ARM.CONT50\1\1\D14CB0030\1\1\D14BD0240\1\5\D14BA0060\1\1\D14ACAA0060\1\40\D14ACAA0070\1\45\D14BF0060\1\1\D.IFD010\1\1\D14CC0050\1\1\D14CA0050\1\1\D14CA0060\1\26\D14BF0010\1\1\D14BF0020\1\26\D.IFM005\1\1107\D16D0030\1\3\D14ACAA0030\1\105\D14ACCBAÑO\1\47\D14ACCCOCINA\1\26\D14ACCDISTR\1\26\D14ACCASEO\1\1\D21BAA003\1\5\D21BAA005\1\21\D14GC0010\1\26\D14DA0380\1\4\D.FLOT.BOYA\1\1\|
+~C|C02#||INSTALACIÓN DE RED DE SANEAMIENTO|38833.41|110608|0|
+~D|C02#|D.EVAC.CBAÑO\1\48\D.EVAC.COCINA\1\26\D14FHC0030\1\301\D14FHC0040\1\95\D14FHC0045\1\5\D.BOMB.SUMERG\1\1\D.IFM005\1\4\D29EB0030\1\4.5\D14FEA0030\1\1\|
+~C|C03#||INSTALACIÓN DE RED DE PLUVIALES|15940.48|040309|0|
+~D|C03#|D14FEA0030\1\33\D14FHC0030\1\179\D14FHC0040\1\38\D14FHC0045\1\13\D14FHC0050\1\12\|
+~C|C04#||INSTALACIÓN DE VENTILACIÓN EN VIVIENDAS|48948.41|060213|0|
+~D|C04#|D19AG0021\1\5\D19AG0022\1\16\D19AG0023\1\5\D19AECA0010\1\299\|
+~C|D.ARM.CONT50|ud|Armario para contador agua 50-65mm de 850x600x300mm|667.5|060213|0|
+~D|D.ARM.CONT50|M01A0010\1\2\M01A0030\1\2\E.ARM.CONT\1\1\%3\1\0.03\|
+~C|D.BOMB.SUMERG|ud|Electrobomba sumergible 0,25kW D32mm|482.12|060213|0|
+~D|D.BOMB.SUMERG|M01B0050\1\0.4\M01B0060\1\0.4\EMT36BSE020D\1\1\D14BA0040\1\1\D14BC0040\1\1\%3\1\0.03\|
+~C|D.EVAC.CBAÑO|ud|Red interior de evacuación para cuarto de baño|258.78|060213|0|
+~D|D.EVAC.CBAÑO|M01B0050\1\7\M01B0060\1\3.5\E28CA0220\1\3\E28CA0230\1\1\E28CA0250\1\1\E28IAA0040\1\1\E01NA0020\1\0.4\E01NA0030\1\0.2\%3\1\0.03\|
+~C|D.EVAC.COCINA|ud|Red interior de evacuación para cocina y solana|299.4|060213|0|
+~D|D.EVAC.COCINA|M01B0050\1\7\M01B0060\1\3.5\E28CA0220\1\6\E28CA0230\1\2\E.ISD006\1\3\E.ASI020\1\1\E01NA0020\1\0.4\E01NA0030\1\0.2\%3\1\0.03\|
+~C|D.FLOT.BOYA|ud|Flotador latón y boya de plástico 2"|106.69|060213|0|
+~D|D.FLOT.BOYA|M01B0050\1\0.5\M01B0060\1\0.5\E24HB0060\1\1\%3\1\0.03\|
+~C|D.IFD010|ud|Grupo de presión 2 bombas con variador 12m3/h 36mca|4190.86|060213|0|
+~D|D.IFD010|M01B0050\1\2\M01B0060\1\2\EMT37BCE201PA\1\1\%3\1\0.03\|
+~C|D.IFM005|m|Tubería PPR 32mm para montante, colocada superficialmente|6.84|060213|0|
+~D|D.IFM005|M01B0050\1\0.06\M01B0060\1\0.06\ET37TOA400B\1\1\ET37TOA110ABD\1\1\%3\1\0.03\|
+~C|D14ACAA0020|m|Canaliz agua fría PP-R, S 5 - SDR 11, 20x1,9 mm|10.3|041214|0|
+~D|D14ACAA0020|E24AIA0020\1\1\E24AJA0610\1\1.37\E24AJA0410\1\1.7\M01B0050\1\0.06\M01B0060\1\0.06\|
+~C|D14ACAA0030|m|Canaliz agua fría PP-R, S 5 - SDR 11, 25x2,3mm|11.51|060213|0|
+~D|D14ACAA0030|M01B0050\1\0.06\M01B0060\1\0.06\E24AIA0030\1\1\E24AJA0620\1\1.34\E24AJA0420\1\1.33\%3\1\0.03\|
+~C|D14ACAA0060|m|Canaliz agua fría PP-R, S 5 - SDR 11, 50x4,6mm|24.46|180111|0|
+~D|D14ACAA0060|M01B0050\1\0.12\M01B0060\1\0.12\E24AIA0060\1\1\E24AJA0650\1\0.61\E24AJA0450\1\0.83\%3\1\0.03\|
+~C|D14ACAA0070|m|Canaliz agua fría PP-R, S 5 - SDR 11, 63x5,8mm|34.5|180111|0|
+~D|D14ACAA0070|M01B0050\1\0.15\M01B0060\1\0.15\E24AIA0070\1\1\E24AJA0660\1\0.61\E24AJA0460\1\0.71\%3\1\0.03\|
+~C|D14ACCASEO|ud|Instalacion agua fria en aseo (lavabo+inodoro)|195.38|040211|0|
+~D|D14ACCASEO|M01B0050\1\1\M01B0060\1\1\D14ACAA0020\1\8\D14ACAA0030\1\4\E24GC0420\1\1\E24GC0490\1\1\%3\1\0.03\|
+~C|D14ACCBAÑO|ud|Instalacion agua fria y caliente en baño (lavabo+inodoro+bañera)|440.88|040211|0|
+~D|D14ACCBAÑO|M01B0050\1\1\M01B0060\1\1\D14ACAA0020\1\10\D14ACAA0030\1\12\E02EC0012\1\2\E02EC0017\1\6\E24GC0420\1\2\E24GC0490\1\2\%3\1\0.03\|
+~C|D14ACCCOCINA|ud|Instalacion agua fria y caliente en cocina y solana|696.64|040211|0|
+~D|D14ACCCOCINA|M01B0050\1\1\M01B0060\1\1\D14ACAA0020\1\10\D14ACAA0030\1\24\E02EC0012\1\5\E02EC0017\1\12\E24GC0420\1\2\E24GC0490\1\2\%3\1\0.03\|
+~C|D14ACCDISTR|ud|Instalacion agua fria y caliente en distribución interior vivien|306.22|040211|0|
+~D|D14ACCDISTR|M01B0050\1\1\M01B0060\1\1\D14ACAA0030\1\15\E02EC0017\1\5\E24GC0420\1\1\E24GC0490\1\1\%3\1\0.03\|
+~C|D14BA0040|ud|Válvula retención 1 1/4" latón.|21.87|200524|0|
+~D|D14BA0040|M01B0050\1\0.45\E24GD0130\1\1\|
+~C|D14BA0060|ud|Válvula retención 2" latón|40.95|060213|0|
+~D|D14BA0060|M01B0050\1\0.45\E24GD0150\1\1\%3\1\0.03\|
+~C|D14BC0040|ud|Válvula compuerta 1 1/4" latón.|15.45|200524|0|
+~D|D14BC0040|M01B0050\1\0.45\E24GA0280\1\1\|
+~C|D14BD0240|ud|Válvula esfera 50 mm PPR-latón|107.55|060213|0|
+~D|D14BD0240|M01B0050\1\0.45\E24GB0485\1\1\%3\1\0.03\|
+~C|D14BF0010|ud|Válvula reductora presión 25b 1/2".|40.94|060213|0|
+~D|D14BF0010|M01B0050\1\0.45\E24GE0010\1\1\%3\1\0.03\|
+~C|D14BF0020|ud|Válvula reductora presión 25b 3/4".|45.04|060213|0|
+~D|D14BF0020|M01B0050\1\0.45\E24GE0020\1\1\%3\1\0.03\|
+~C|D14BF0060|ud|Válvula reductora presión 25b 2"|192.78|060213|0|
+~D|D14BF0060|M01B0050\1\0.45\E24GE0060\1\1\%3\1\0.03\|
+~C|D14CA0050|ud|Contador agua 16mm (1/2") en batería|80.32|280109|0|
+~D|D14CA0050|M01B0050\1\1\E24DCA0300\1\1\E24GH0010\1\1\E24GH0030\1\1\E24GH0050\1\1\E24HA0050\1\1\%3\1\0.03\|
+~C|D14CA0060|ud|Contador agua 20mm (3/4") en batería|97.34|280109|0|
+~D|D14CA0060|M01B0050\1\1\E24DCA0310\1\1\E24GH0020\1\1\E24GH0040\1\1\E24GH0060\1\1\E24HA0050\1\1\%3\1\0.03\|
+~C|D14CB0030|ud|Contador general agua 50 mm (2")|391.42|270607|0|
+~D|D14CB0030|M01B0050\1\1.5\E24DCA0350\1\1\E24GB0330\1\2\E24GD0150\1\1\E24AJA0290\1\1\E24HC0010\1\1\%3\1\0.03\|
+~C|D14CC0050|ud|Batería para 30 contador acero galv 2 1/2".|439.64|040608|0|
+~D|D14CC0050|M01B0050\1\0.5\E24DA0200\1\1\E24AB0250\1\1\%3\1\0.03\|
+~C|D14DA0380|ud|Depósito agua maleta PE 3000 l CABEL|987.63|060213|0|
+~D|D14DA0380|M01B0050\1\1.5\M01B0060\1\1.5\E24FA0480\1\1\E24GA0170\1\2\E24HA0020\1\1\E24GD0020\1\1\%3\1\0.03\|
+~C|D14FEA0030|ud|Cazoleta sumidero sifónico PVC 110mm S/V p/cubiertas, garajes...|131.93|060213|0|
+~D|D14FEA0030|M01A0010\1\0.35\M01A0030\1\0.35\M01B0050\1\0.2\M01B0060\1\0.2\E28JBB0070\1\1\E28CA0250\1\1\E01NA0020\1\0.02\E01NA0030\1\0.04\A02A0040\1\0.02\%3\1\0.03\|
+~C|D14FHC0030|m|Bajante visto o colector suspendido PVC-U 110 insonorizado ECO,|40.86|040309|0|
+~D|D14FHC0030|M01B0050\1\0.4\M01B0060\1\0.4\E28CA0250\1\1\E28CC0325\1\0.25\E28CC0515\1\0.25\E28CC0950\1\1\E01NA0020\1\0.015\E01NA0050\1\0.033\%3\1\0.03\|
+~C|D14FHC0040|m|Bajante visto o colector suspendido PVC-U 125 insonorizado ECO,|51.85|040309|0|
+~D|D14FHC0040|M01B0050\1\0.6\M01B0060\1\0.6\E28CA0260\1\1\E28CC0342\1\0.25\E28CC0532\1\0.25\E28CC0970\1\1\E01NA0020\1\0.015\E01NA0050\1\0.4\%3\1\0.03\|
+~C|D14FHC0045|m|Bajante visto o colector suspendido PVC-U 160 insonorizado ECO,|73.55|040309|0|
+~D|D14FHC0045|M01B0050\1\0.6\M01B0060\1\0.6\E28CA0270\1\1\E28CC0352\1\0.25\E28CC0542\1\0.25\E28CC0980\1\1\E01NA0020\1\0.015\E01NA0050\1\0.41\%3\1\0.03\|
+~C|D14FHC0050|m|Bajante visto o colector suspendido PVC-U 200 insonorizado ECO,|112.2|060510|0|
+~D|D14FHC0050|M01B0050\1\0.6\M01B0060\1\0.6\E28CA0280\1\1\E28CC0357\1\0.25\E28CC0550\1\0.25\E28CC0990\1\1\E01NA0020\1\0.015\E01NA0050\1\0.41\%3\1\0.03\|
+~C|D14GC0010|u|Anti-incrustado CILLIT Immuno 152 N|106.88|060213|0|
+~D|D14GC0010|M01B0050\1\1.5\M01B0060\1\1.5\5310.12\1\1\%3\1\0.03\|
+~C|D16D0030|ud|Grifo en paramento vertical|13.93|060213|0|
+~D|D16D0030|M01B0050\1\0.25\M01B0060\1\0.25\E15KD0010\1\1\%3\1\0.03\|
+~C|D19AECA0010|m|Conducto PVC ignifugado, colector campana extracción 90x180mm|30.59|060213|0|
+~D|D19AECA0010|M01B0110\1\0.2\M01B0120\1\0.2\PSIBSU-2002-3\1\1\%3\1\0.03\|
+~C|D19AG0021|ud|Sist. VMC simple flujo higrorregulable 1 dormitorio, 1 baño|1379.7|060213|0|
+~D|D19AG0021|M01B0110\1\8\M01B0120\1\8\PSIBBH15-75-1\1\1\PSIBBH05-45-1\1\1\PSIBSFECOH\1\1\PSIBDFI3-LCE\1\1\PSIBEA-ISO-HY\1\2\E29GDA0150\1\1\PSIB0501-3\1\1\PSIBT-P1002-3\1\6\PSIBSU-2002-3\1\8\E29GDA0430\1\1\%3\1\0.03\|
+~C|D19AG0022|ud|Sist. VMC simple flujo higrorregulable 2 dormitorios, 2 baños|1540.6|060213|0|
+~D|D19AG0022|M01B0110\1\8\M01B0120\1\8\PSIBBH15-75-1\1\1\PSIBBH05-45-1\1\2\PSIBSFECOH\1\1\PSIBDFI3-LCE\1\1\PSIBEA-ISO-HY\1\3\E29GDA0150\1\1\PSIB0501-3\1\3\PSIBT-P1002-3\1\6\PSIBSU-2002-3\1\8\E29GDA0430\1\1\%3\1\0.03\|
+~C|D19AG0023|ud|Sist. VMC simple flujo higrorregulable 3 dormitorios, 2 baños|1650.78|060213|0|
+~D|D19AG0023|M01B0110\1\8\M01B0120\1\8\PSIBBH15-75-1\1\1\PSIBBH05-45-1\1\2\PSIBSFECOH\1\1\PSIBDFI3-LCE\1\1\PSIBEA-ISO-HY\1\4\E29GDA0150\1\1\PSIB0501-3\1\10\PSIBT-P1002-3\1\6\PSIBSU-2002-3\1\8\E29GDA0430\1\1\%3\1\0.03\|
+~C|D21BAA003|u|Equipo de aerotermia ARISTON NUOS PLUS S2 WIFI 80 WH|1346.56|060213|0|
+~D|D21BAA003|M01B0050\1\3\M01B0060\1\3\3629145\1\1\1-MH1212-40\1\2\%3\1\0.03\|
+~C|D21BAA005|u|Equipo de aerotermia ARISTON NUOS PLUS S2 WIFI 110 WH|1398.06|060213|0|
+~D|D21BAA005|M01B0050\1\3\M01B0060\1\3\3629146\1\1\1-MH1212-40\1\2\%3\1\0.03\|
+~C|D29BCB0010|ud|Arqueta p/válv. compuerta 1 1/4" hasta 4" c/tapa y cerco fund. d|52.62|060213|0|
+~D|D29BCB0010|M01A0010\1\0.5\M01B0050\1\0.2\A06B0010\1\0.05\A03A0040\1\0.03\E28BA0220\1\1\%3\1\0.03\|
+~C|D29BD0040|ud|Acometida a red terciaria abast. con tub. PE AD, DN-50 mm, 16 at|138.11|060213|0|
+~D|D29BD0040|M01B0060\1\1\M01B0050\1\1\E24BAB0090\1\2.2\E24BE0130\1\1\E24BE0050\1\1\%3\1\0.03\|
+~C|D29EB0030|m|Canal drenante ACO MULTIDRAIN XTRADRAIN 100 H7,5, rej. entramada|87.51|110608|0|
+~D|D29EB0030|M01A0010\1\0.15\M01A0030\1\0.15\E28GB0500\1\1\E28GDB0210\1\1\A06B0010\1\0.065\A05AA0010\1\0.35\A03A0030\1\0.054\E18JB0190\1\0.15\%3\1\0.03\|
+~C|E.ARM.CONT|ud|Armario poliester reforzado con FV 850x600x300mm|580|060623|3|
+~C|E.ASI020|ud|Sumidero sifónico PVC salida vertical 40mm 105x105mm|15.92|250225|3|
+~C|E.ISD006|ud|Toma de desagüe para electrodoméstico PVC 40mm|12.44|250225|3|
+~C|E01BA0040|t|Cemento portland, CEM II/B-P 32,5 R, granel|173.71|240225|3|
+~C|E01CA0010|t|Arena seca|20.41|240225|3|
+~C|E01CA0020|m³|Arena seca|30.62|200524|3|
+~C|E01CB0050|t|Arido machaqueo 8-16 mm|17.5|240225|3|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|17.5|200524|3|
+~C|E01E0010|m³|Agua|2.33|240225|3|
+~C|E01IA0110|m³|Madera pino gallego|375|240225|3|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350|240225|3|
+~C|E01MA0020|kg|Clavos 2"|2.5|240225|3|
+~C|E01NA0020|l|Líquido limpiador PVC, Terrain|7.59|250225|3|
+~C|E01NA0030|l|Líquido soldador PVC, Terrain|16.05|250225|3|
+~C|E01NA0050|ud|Lubricante tubos PVC.j.elastica|2.97|200524|3|
+~C|E02EC0012|m|Coquilla de espuma elastomérica e=27 mm, ø=20 mm, SH/Armaflex|11.37|080119|3|
+~C|E02EC0017|m|Coquilla de espuma elastomérica e=27 mm, ø=25 mm, SH/Armaflex|12.68|080119|3|
+~C|E15KD0010|ud|Grifo bola con racor para manguera D 1/2.|4.91|250321|3|
+~C|E18JB0190|m²|Junta dilatación PS expandido 10 mm|0.9|110608|3|
+~C|E24AB0250|ud|Niple galvanizado 2 1/2 "|24.89|040608|3|
+~C|E24AIA0020|m|Tubería PP-RP, S 5 - SDR 11, 20x1,9 mm AQUATHERM GREEN PIPE S|1.82|200524|3|
+~C|E24AIA0030|m|Tubería PP-RP, S 5 - SDR 11, 25x2,3 mm AQUATHERM GREEN PIPE S|2.68|200524|3|
+~C|E24AIA0060|m|Tubería PP-RP, S 5 - SDR 11, 50x4,6 mm AQUATHERM GREEN PIPE S|11.42|200524|3|
+~C|E24AIA0070|m|Tubería PP-RP, S 5 - SDR 11, 63x5,8 mm AQUATHERM GREEN PIPE S|16.22|011214|3|
+~C|E24AJA0290|ud|Te PN 25, D 50 mm tub. PP-R, AQUATHERM|9.24|200524|3|
+~C|E24AJA0410|ud|Abrazadera de fijación isofónica AQUATHERM de 20 mm.|2.69|200524|3|
+~C|E24AJA0420|ud|Abrazadera de fijación isofónica AQUATHERM de 25 mm|2.82|200524|3|
+~C|E24AJA0450|ud|Abrazadera de fijación isofónica AQUATHERM de 50 mm.|3.67|180111|3|
+~C|E24AJA0460|ud|Abrazadera de fijación isofónica AQUATHERM de 63 mm.|5.37|180111|3|
+~C|E24AJA0610|ud|P.P. de accesorios AQUATHERM GREEN PIPE 20 mm. (137%)|1.35|041214|3|
+~C|E24AJA0620|ud|P.P. de accesorios AQUATHERM GREEN PIPE 25 mm. (134%)|2|041214|3|
+~C|E24AJA0650|ud|P.P. de accesorios AQUATHERM GREEN PIPE 50 mm. (61%)|8.45|041214|3|
+~C|E24AJA0660|ud|P.P. de accesorios AQUATHERM GREEN PIPE 63 mm. (61%)|13.6|041214|3|
+~C|E24BAB0090|m|Tubería PE-100, A.D. PN 16 D=50mm Tuplen|4.01|200524|3|
+~C|E24BE0050|ud|Codo de latón 90º p/PE D 50 mm, Itap|30.87|200524|3|
+~C|E24BE0130|ud|Collarín de toma de latón, Itap|60|240225|3|
+~C|E24DA0200|ud|Batería galv p/27 contad 3 pl conex 21/2"|393.12|200524|3|
+~C|E24DCA0300|ud|Contador agua fría 1/2", Sensus C 820|33.14|280109|3|
+~C|E24DCA0310|ud|Contador agua fría 3/4", Sensus C 820|49.1|280109|3|
+~C|E24DCA0350|ud|Contador agua fría 2", Sensus WPD|192.19|280109|3|
+~C|E24FA0480|ud|Depósito polietileno maleta y tapa 3000 l CABEL|870|230215|3|
+~C|E24GA0170|ud|Válvula de compuerta PN16 3/4", Itap|13.66|200524|3|
+~C|E24GA0280|ud|Válvula de compuerta 1 1/4" latón, Cimberio|7.5|200524|3|
+~C|E24GB0330|ud|Válvula de paso bola 2" latón, Cimberio|26.46|200524|3|
+~C|E24GB0485|ud|Válvula de esfera 50 mm para tub. PPR, Aquatechnik|96.47|010419|3|
+~C|E24GC0420|ud|Llave de corte esfera latón 25 mm|20.99|040211|3|
+~C|E24GC0490|ud|Mando maneta para llave de corte|5.86|040211|3|
+~C|E24GD0020|ud|Válvula de retención 3/4", York Itap|7.93|200524|3|
+~C|E24GD0130|ud|Válvula retención clapeta 1 1/4" latón, Cimberio|13.92|200524|3|
+~C|E24GD0150|ud|Válvula retención clapeta 2" latón, Cimberio|31.81|200524|3|
+~C|E24GE0010|ud|Válv reduct presión compensada latón 1/2", Itap|31.8|040219|3|
+~C|E24GE0020|ud|Válv reduct presión compensada latón 3/4", Itap|35.78|040219|3|
+~C|E24GE0060|ud|Válv reduct presión compensada latón 2", Itap|179.21|040219|3|
+~C|E24GH0010|ud|Llave entrada 13-15 (1/2") contador p/bat|9.5|200524|3|
+~C|E24GH0020|ud|Llave entrada 3/4" contador p/batería|7.39|200524|3|
+~C|E24GH0030|ud|Llave salida 13-15 (1/2") contador p/bat|7.17|200524|3|
+~C|E24GH0040|ud|Llave salida 3/4" contador p/batería|9.84|200524|3|
+~C|E24GH0050|ud|Llave purga 13-15 (1/2") contador p/bat|4.07|200524|3|
+~C|E24GH0060|ud|Llave purga 3/4" contador p/batería|4.07|200524|3|
+~C|E24HA0020|ud|Racor salida depósito 3/4"|2.01|200524|3|
+~C|E24HA0050|ud|Flexible p/batería contadores 50cm|6.44|200524|3|
+~C|E24HB0060|ud|Flotador latón y boya plástico 2"|86.38|200524|3|
+~C|E24HC0010|ud|Filtro tipo Y para agua potable ø 50 mm|67.37|270607|3|
+~C|E28BA0220|ud|Reg peat B-125 250x250mm tapa/marco fund dúctil EJ-Norinco HC|31.96|240225|3|
+~C|E28CA0220|m|Tub. PVC-U aguas resid. clase B D 40 mm, Terrain|5.73|250225|3|
+~C|E28CA0230|m|Tub. PVC-U aguas resid. clase B D 50 mm, Terrain|7.3|250225|3|
+~C|E28CA0250|m|Tub. PVC-U aguas resid. clase B D 110 mm, Terrain|16.93|250225|3|
+~C|E28CA0260|m|Tub. PVC-U aguas resid. clase B D 125 mm, TERRAIN|19.03|200524|3|
+~C|E28CA0270|m|Tub. PVC-U aguas resid. clase B D 160 mm, TERRAIN|24.86|200524|3|
+~C|E28CA0280|m|Tub. PVC-U aguas resid. clase B D 200 mm, TERRAIN|38.65|200524|3|
+~C|E28CC0325|ud|Codo 135° PVC-U, D 110 mm, insonorizado, TERRAIN|8.89|040309|3|
+~C|E28CC0342|ud|Codo 135° PVC-U, D 125 mm, insonorizado, TERRAIN|9.9|040309|3|
+~C|E28CC0352|ud|Codo 135° PVC-U, D 160 mm, insonorizado, TERRAIN|31.71|040309|3|
+~C|E28CC0357|ud|Codo 135° PVC-U, D 200 mm, insonorizado, TERRAIN|61.94|060510|3|
+~C|E28CC0515|ud|Empalme simple PVC-U 135º, D 110mm, insonorizado, TERRAIN|15.02|040309|3|
+~C|E28CC0532|ud|Empalme simple PVC-U 135º, D 125 mm, insonorizado, TERRAIN|16.21|040309|3|
+~C|E28CC0542|ud|Empalme simple PVC-U 135º, D 160 mm, insonorizado, TERRAIN|48.5|040309|3|
+~C|E28CC0550|ud|Empalme simple PVC-U 135º D 200mm, alto impacto, TERRAIN|112|200524|3|
+~C|E28CC0950|ud|Abrazadera isofónica p/tubo D 110 mm|2.79|200524|3|
+~C|E28CC0970|ud|Abrazadera isofónica p/tubo D 125 mm|2.84|200524|3|
+~C|E28CC0980|ud|Abrazadera isofónica p/tubo D 160 mm|4.52|200524|3|
+~C|E28CC0990|ud|Abrazadera isofónica p/tubo D 200 mm|4.82|200524|3|
+~C|E28GB0500|ud|Canal drenante ACO MULTIDRAIN XTRADRAIN 100 H7,5 C250|23.92|200524|3|
+~C|E28GDB0210|ud|Rejilla registrable, entramada, galv, C250, ACO MULTIDRAIN 100|43.29|280220|3|
+~C|E28IAA0040|ud|Bote sifónico Terrain 4 bocas tapa ciega acero inox registr D110|21.36|250225|3|
+~C|E28JBB0070|ud|Sumidero sifónico plano D 110 mm, alto impacto, TERRAIN|89.16|200524|3|
+~C|E29GDA0150|ud|Soportes antivibración, 4 ud, SIBER|6.42|230322|3|
+~C|E29GDA0430|ud|Cinta perforada galv. p/sujeción y soporte (10 m), SIBER|10.76|240322|3|
+~C|EMT36BSE020D|u|Electrobomba sumergible|417|250225|3|
+~C|EMT37BCE201PA|ud|Grupo de presión de agua 11m3h/ 40mca|4000|260225|3|
+~C|ET37TOA110ABD|m|Tubo de polipropileno copolímero random (PP-R), serie 5, de 32mm|4.47|240225|3|
+~C|ET37TOA400B|ud|Material auxiliar para montaje y sujección tuberia PP-R 32mm|0.11|240225|3|
+~C|FONT26VIV##|||215469.44|270607|0|
+~D|FONT26VIV##|C01\1\1\C02\1\1\C03\1\1\C04\1\1\|
+~C|M01A0010|h|Oficial primera|17.53|240225|1|
+~C|M01A0030|h|Peón|16.5|240225|1|
+~C|M01B0050|h|Oficial fontanero|17.66|240225|1|
+~C|M01B0060|h|Ayudante fontanero|16.74|240225|1|
+~C|M01B0110|h|Oficial instalador|17.66|200524|1|
+~C|M01B0120|h|Ayudante instalador|16.74|200524|1|
+~C|PSIB0501-3|m|Conducto rectangular 110x55x3000mm|7.72|241123|3|
+~C|PSIBBH05-45-1|u|Boca extracción higro. 5/45m3/h Ø100mm|87.85|241123|3|
+~C|PSIBBH15-75-1|u|Boca extracción higro. 15/75m3/h Ø100mm|118.34|241123|3|
+~C|PSIBDFI3-LCE|u|Interruptor 3 posic. emp. caja (sin ind. filt./cable conex.)|120|241123|3|
+~C|PSIBEA-ISO-HY|u|Entrada aire acústica higro 5/45m3/h RAL 9016|52.93|241123|3|
+~C|PSIBSFECOH|u|VMC COMPAC. HIGRO 1xØ160mm 1xØ125mm 4xØ80mm EC|304.44|241123|3|
+~C|PSIBSU-2002-3|m|Conducto rectangular 180x90x3000mm|22.82|241123|3|
+~C|PSIBT-P1002-3|m|Conducto rectangular 220x55x3000mm|20.06|241123|3|
+~C|QAA0020|h|Retroexcavadora 72 kW|37.87|240225|2|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.28|240225|2|
+~C|QBA0010|h|Vibrador eléctrico|7.55|240225|2|
+~T|1-MH1212-40|FLEXIB M-H 1/2-1/2 40 cm|
+~T|3629145|BOMBA DE CALOR ARISTON NUOS PLUS S2 80|
+~T|3629146|BOMBA DE CALOR ARISTON NUOS PLUS S2 110|
+~T|5310.12|ANTI-INCRUSTADOR CILLIT INMUNO 152 N|
+~T|A02A0040|Mortero 1:6 de cemento y arena, M 5, confeccionado con hormigonera, s/RC-08.|
+~T|A03A0030|Hormigón en masa de fck= 15 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~T|A03A0040|Hormigón en masa de fck= 15 N/mm², árido machaqueo 16 mm máx, colocado, i/encofrado.|
+~T|A05AA0010|Encofrado y desencof. en zunchos y pilaretes albañilería.|
+~T|A06B0010|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~T|D.ARM.CONT50|Armario previsto para alojar en su interior equipos de medida y regulación de conducciones de agua, fabricado en poliester prensado reforzado con fibra de vidrio, color gris claro, con puerta y cierre con llave homologado por la compañía suministradora. Instalada empotrada o adosada en pared. Incluso ayudas de albañilería. Instalado y probado s/normas de la empresa municipal de aguas y C.T.E. DB HS-4.
+|
+~T|D.BOMB.SUMERG|Electrobomba sumergible, para achique de aguas limpias o ligeramente cargadas, construida en acero inoxidable, modelo BEST ONE MA "EBARA" o equivalente, con una potencia de 0,25 kW y salida de impulsión roscada de 1 1/4", para una altura máxima de inmersión de 5 m, temperatura máxima del líquido conducido 35°C según UNE-EN 60335-2-41 para uso doméstico y 40°C para otras aplicaciones y tamaño máximo de paso de sólidos 10 mm, con cuerpo de impulsión, filtro, impulsor, carcasa, tapa de motor y eje motor de acero inoxidable AISI 304, cierre mecánico con doble retén en cámara de aceite, motor asíncrono de 2 polos, aislamiento clase F, para alimentación monofásica a 230 V y 50 Hz de frecuencia, condensador y protección termoamperimétrica de rearme automático incorporados, protección IP68, con regulador de nivel incorporado y cable eléctrico de conexión de 5 metros con enchufe tipo shuko; conectada a conducto de impulsión de aguas residuales realizado con tubo de PVC. Incluso accesorios, uniones y piezas especiales para la instalación de la electrobomba|
+~T|D.EVAC.CBAÑO|Red interior de evacuación, para cuarto de baño con dotación para: inodoro 110mm, lavabo sencillo 40mm, bañera 40mm, realizada con tubo de PVC, serie B para la red de desagües, UNE-EN 1329-1, TERRAIN o equivalente, empotrada o vista, según planos, incluso p.p. de tubería, accesorios, pequeño material, apertura y sellado de rozas y ayudas de albañilería. Totalmente terminada, probada y funcionando, según , según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~T|D.EVAC.COCINA|Red interior de evacuación, para cuarto de baño con dotación para: fregadero 40mm, toma de desagüe para lavavajillas 40mm, toma de desagüe para lavadora 40mm y sumidero sifónico PVC salida vertical 40/50mm con rejilla 105x105mm para la solana, realizada con tubo de PVC, serie B para la red de desagües, UNE-EN 1329-1, TERRAIN o equivalente, empotrada o vista, según planos, incluso p.p. de tubería, accesorios, pequeño material, apertura y sellado de rozas y ayudas de albañilería. Totalmente terminada, probada y funcionando, según , según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~T|D.FLOT.BOYA|Depósito maleta de polietileno, CABEL o equivalente, de 3000 l con tapa, de 220x75x188 cm (lxaxh), incluso racores de conexión, válvula de flotador D 3/4", llave de compuerta D 3/4" a la entrada y salida del mismo, llave de retención de 3/4", p.p. tubería de 22 mm (3/4") y pequeño material. Instalado. Según C.T.E. DB HS-4.|
+~T|D.IFD010|Grupo de presión de agua, de accionamiento regulable mediante tecnología Inverter, modelo MASTER HIDRO-INVERTER AP-HI-MASTER B/15-2 "EBARA" o equivalente, formado por: dos bombas centrífugas multicelulares, con una potencia de 2x1,1kW, cuerpos de aspiración e impulsión y contrabridas de hierro fundido, eje y camisa externa de acero inoxidable, impulsores de policarbonato con fibra de vidrio, cierre mecánico, motor asíncrono de 2 polos, eficiencia IE3, aislamiento clase F, protección IP44, para alimentación monofásica a 230 V, equipo de regulación y control con variador de frecuencia (presión constante), dos unidades de control Hidro-Inverter, las cuales permiten la rotación de las bombas, cada una de ellas con pantalla LCD (manómetro digital), pulsador para el control manual de las bombas, sistemas de protección, función de rearme automático, indicadores luminosos de tensión, funcionamiento y fallo de las bombas y teclado de acceso a menú de programación, bancada metálica, válvulas de corte, antirretorno y de aislamiento, manómetro, presostato, depósito de membrana, de chapa de acero de 20 l. Incluso tubos entre los distintos elementos y accesorios. Manguito antivibración, de goma, con rosca de 2". Juego de 4 amortiguadores antivibración para la bancada del grupo de presión. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento.|
+~T|D.IFM005|Tubería para montante de fontanería, colocada superficialmente y fijada al paramento, formada por tubo de polipropileno copolímero random (PP-R), serie 5, de 32 mm de diámetro exterior y 2,9 mm de espesor. Incluso material auxiliar para montaje y sujeción a la obra, accesorios y piezas especiales.|
+~T|D14ACAA0020|Tubería de polipropileno copolímero Random, PP-R, AQUATHERM GREEN PIPE S o equivalente, de diámetro 20x1,9 mm y S 5/SDR 11, fabricado s/UNE EN 15874/2004 (Partes 1, 2, 3 y 5) opaca, coeficiente de dilatación 0,15 mm/mºC y coeficiente de transmisión térmica 0,15 W/mºC de color verde RAL6018 y certificados AENOR de Tubería, Accesorios y Sistema, en instalaciones interiores para redes generales de agua fría con p.p. de piezas especiales, instalación no empotrada, sujeta mediante abrazaderas, totalmente instalada. Según C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~T|D14ACAA0030|Tubería de polipropileno copolímero Random, PP-R, AQUATHERM GREEN PIPE S o equivalente, de diámetro 25x2,3 mm y S 5/SDR 11, fabricado s/UNE EN 15874/2004 (Partes 1, 2, 3 y 5) opaca, coeficiente de dilatación 0,15 mm/mºC y coeficiente de transmisión térmica 0,15 W/mºC de color verde RAL6018 y certificados AENOR de Tubería, Accesorios y Sistema, en instalaciones interiores para redes generales de agua fría con p.p. de piezas especiales, instalación no empotrada, sujeta mediante abrazaderas, totalmente instalada. Según C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~T|D14ACAA0060|Tubería de polipropileno copolímero Random, PP-R, AQUATHERM GREEN PIPE S o equivalente, de diámetro 50x4,6 mm y S 5/SDR 11, fabricado s/UNE EN 15874/2004 (Partes 1, 2, 3 y 5) opaca, coeficiente de dilatación 0,15 mm/mºC y coeficiente de transmisión térmica 0,15 W/mºC de color verde RAL6018 y certificados AENOR de Tubería, Accesorios y Sistema, en instalaciones interiores para redes generales de agua fría con p.p. de piezas especiales, instalación no empotrada, sujeta mediante abrazaderas, totalmente instalada. Según C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~T|D14ACAA0070|Tubería de polipropileno copolímero Random, PP-R, AQUATHERM GREEN PIPE S o equivalente, de diámetro 63x5,8 mm y S 5/SDR 11, fabricado s/UNE EN 15874/2004 (Partes 1, 2, 3 y 5) opaca, coeficiente de dilatación 0,15 mm/mºC y coeficiente de transmisión térmica 0,15 W/mºC de color verde RAL6018 y certificados AENOR de Tubería, Accesorios y Sistema, en instalaciones interiores para redes generales de agua fría con p.p. de piezas especiales, instalación no empotrada, sujeta mediante abrazaderas, totalmente instalada. Según C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~T|D14ACCASEO|Instalación de agua fría y caliente para un baño dotado de lavabo, inodoro, bañera, con tubería de polipropileno copolímero Random, PP-R, AQUATHERM GREEN PIPE S o equivalente, calorifugada la de agua caliente, con coquilla de espuma elastomérica e=30 mm según RITE, vista o empotrada, según planos, apertura y sellado de rozas, pequeño material y ayudas de albañilería. Totalmente terminada, probada y funcionando. Según C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~T|D14ACCBAÑO|Instalación de agua fría y caliente para un baño dotado de lavabo, inodoro, bañera, con tubería de polipropileno copolímero Random, PP-R, AQUATHERM GREEN PIPE S o equivalente, calorifugada la de agua caliente, con coquilla de espuma elastomérica e=30 mm según RITE, vista o empotrada, según planos, apertura y sellado de rozas, pequeño material y ayudas de albañilería. Totalmente terminada, probada y funcionando. Según C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~T|D14ACCCOCINA|Instalación de agua fría y caliente para cocina y solana dotada de fregadero, lavavajillas en cocina y con lavadora y termo en solana, con tubería de polipropileno copolímero Random, PP-R, AQUATHERM GREEN PIPE S o equivalente, calorifugada la de agua caliente, con coquilla de espuma elastomérica e=30 mm según RITE, vista o empotrada, según planos, apertura y sellado de rozas, pequeño material y ayudas de albañilería. Totalmente terminada, probada y funcionando. Según C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~T|D14ACCDISTR|Instalación de agua fría y caliente para distribución interior de viviendas, con tubería de polipropileno copolímero Random, PP-R, AQUATHERM GREEN PIPE S o equivalente, calorifugada la de agua caliente, con coquilla de espuma elastomérica e=30 mm según RITE, vista o empotrada, según planos, apertura y sellado de rozas, pequeño material y ayudas de albañilería. Totalmente terminada, probada y funcionando. Según C.T.E. DB HS-4 y Decreto 134/2011 Consejería de Industria.|
+~T|D14BA0040|Válvula de retención D 1 1/4", de latón, roscada o soldada a tubo, i/ p.p. pequeño material. Instalada. Según C.T.E. DB HS-4.|
+~T|D14BA0060|Válvula de retención de D 2", de latón, roscada o soldada a tubo, i/ p.p. pequeño material. Instalada. Según C.T.E. DB HS-4.|
+~T|D14BC0040|Válvula o llave de paso de compuerta de D 1 1/4", de latón, roscada o soldada a tubo, i/p.p. pequeño material. Instalada. Según C.T.E. DB HS-4.|
+~T|D14BD0240|Válvula o llave de paso de esfera de D 50 mm, de PPR-latón de Aquatechnik o equivalente, i/p.p. pequeño material. Instalada. Según C.T.E. DB HS-4 y UNE-ENV 12108.|
+~T|D14BF0010|Válvula reductora de presión de latón 25 Bar compensada RBM o equivalente de D 1/2", incluso roscado a tubo y pequeño material. Instalada. Según C.T.E. DB HS-4.|
+~T|D14BF0020|Válvula reductora de presión de latón 25 Bar compensada RBM o equivalente de D 3/4", incluso roscado a tubo y pequeño material. Instalada. Según C.T.E. DB HS-4.|
+~T|D14BF0060|Válvula reductora de presión de latón 25 Bar compensada RBM de D 2", incluso roscado a tubo y pequeño material. Instalada. Según C.T.E. DB HS-4.|
+~T|D14CA0050|Contador de 16 mm (1/2") homologado, preequipado con salida de pulsos, Sensus C 820 o equivalente,  colocado en la batería de contadores, incluso instalación de válvulas de corte de 1/2" antes y después del contador, llave de purga de 1/2" y flexible, p.p. de pequeño material y conexión a la batería general. Instalado y probado s/normas de la empresa municipal de aguas y C.T.E. DB HS-4.|
+~T|D14CA0060|Contador de 20mm (3/4") homologado, preequipado con salida de pulsos, Sensus C 820 o equivalente,  colocado en la batería de contadores, incluso instalación de válvulas de corte de 3/4" antes y después del contador, llave de purga de 3/4" y flexible, p.p. de pequeño material y conexión a la batería general. Instalado y probado s/normas de la empresa municipal de aguas y C.T.E. DB HS-4.|
+~T|D14CB0030|Contador general de agua de 50 mm (2") homologado, Sensus WPD o equivalente, colocado en armario o junto a batería de contadores, incluso válvulas de corte de esfera antes y después del contador, filtro, válvula de retención y te de aforo de 2", p.p. de pequeño material y conexiones. Instalado y probado s/normas de la empresa municipal de aguas y C.T.E. DB HS-4.|
+~T|D14CC0050|Batería general para 30 contadores en 3 filas, de acero galvanizado de 2 1/2", alojada en cuarto o armario, incluso p.p. de piezas especiales, pequeño material y conexionado (sin incluir contadores). Instalada y probada s/normas de la empresa municipal de aguas y C.T.E. DB HS-4.|
+~T|D14DA0380|Depósito maleta de polietileno, CABEL o equivalente, de 3000 l con tapa, de 220x75x188 cm (lxaxh), incluso racores de conexión,llave de compuerta D 3/4" a la salida del mismo, llave de retención de 3/4", p.p. tubería de 22 mm (3/4") y pequeño material. Instalado. Según C.T.E. DB HS-4.|
+~T|D14FEA0030|Cazoleta con sumidero sifónico de alto impacto para cubiertas, garajes, terrazas... de PVC TERRAIN o equivalente, de D 110 mm, salida vertical, clase L 15, según UNE-EN 1253, caudal de evacuación mayor de 5 l/s y carga de rotura de 46 kN (4691 Kg), conexión estanca con la impermeabilización por medio de apriete mecánico, incluso acople, p.p. tubería PVC Terrain D 110 mm, recibido y remates de pavimento. Instalada, incluso ayudas de albañilería, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~T|D14FHC0030|Bajante visto o colector suspendido de tubería de PVC-U, serie B, UNE-EN 1329-1, TERRAIN o equivalente, insonorizado ECO, reacción al fuego B-s1,d0, D 110 mm, e=3,2 mm, anclado a fábrica o estructura con abrazaderas isofónicas, incluso p.p. de piezas especiales insonorizadas, pequeño material y registros en encuentros y derivaciones. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~T|D14FHC0040|Bajante visto o colector suspendido de tubería de PVC-U, serie B, UNE-EN 1329-1, TERRAIN o equivalente, insonorizado ECO, reacción al fuego B-s1,d0, D 125 mm, e=3,2 mm, anclado a fábrica o estructura con abrazaderas isofónicas, incluso p.p. de piezas especiales insonorizadas, pequeño material y registros en encuentros y derivaciones. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~T|D14FHC0045|Bajante visto o colector suspendido de tubería de PVC-U, serie B, UNE-EN 1329-1, TERRAIN o equivalente, insonorizado ECO, reacción al fuego B-s1,d0, D 160 mm, e=3,2 mm, anclado a fábrica o estructura con abrazaderas isofónicas, incluso p.p. de piezas especiales insonorizadas, pequeño material y registros en encuentros y derivaciones. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~T|D14FHC0050|Bajante visto o colector suspendido de tubería de PVC-U, serie B, UNE-EN 1329-1, TERRAIN o equivalente, insonorizado ECO, reacción al fuego B-s1,d0, D 200 mm, e=3,9 mm, anclado a fábrica o estructura con abrazaderas isofónicas, incluso p.p. de piezas especiales insonorizadas, pequeño material y registros en encuentros y derivaciones. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~T|D14GC0010|Suministro e instalación de anti-incrustador para dosificar proporcionalmente las sales naturales marca CILLIT Immuno 152 N o equivalente de 1,5 m³/h de caudal máximo, presión maxima de 10 bares, 80 gramos de carga y 20-40 m³ de autonomía. Cumple con RD 140, CTE y UNE EN 149101.
+Totalmente instalado y montado.|
+~T|D16D0030|Grifo en paramento vertical de latón cromado de calidad media, formado por llave de paso con cruceta cromada. Instalado, incluso p.p. de pequeño material.|
+~T|D19AECA0010|Tubería de PVC ignifugado, para ventilación, serie SUPRA de SIBER o equivalente, para colector de expulsión por vivienda de subida a cubierta, para un caudal de 235 m3/h, rectangular de dimensiones 90x180mm, sistema unión por pestaña para asegurar la estanqueidad del sistema, i/p.p. de sujeciones, codos, tés y accesorios necesarios. Instalada, según C.T.E. DB HS-3.
+|
+~T|D19AG0021|Sistema completo de ventilación mecánica controlada (VMC) de simple flujo higrorregulable, sistema SI-21-4221B de SIBER o equivalente, para vivienda compuesta por: un baño, solana, cocina, totalmente instalado.|
+~T|D19AG0022|Sistema completo de ventilación mecánica controlada (VMC) de simple flujo higrorregulable, sistema SI-21-4221B de SIBER o equivalente, para vivienda compuesta por: un baño, solana, cocina, totalmente instalado.|
+~T|D19AG0023|Sistema completo de ventilación mecánica controlada (VMC) de simple flujo higrorregulable, sistema SI-21-4221B de SIBER o equivalente, para vivienda compuesta por: un baño, solana, cocina, totalmente instalado.|
+~T|D21BAA003|Suministro e instalación de bomba de calor aerotérmica mural compacta para producción de ACS ARISTON NUOS PLUS S2 80 o equivalente con capacidad nominal de 80 litros. Rango de trabajo entre -10ºC y 42ºC de temperatura de aire,con carga de gas ecológico R290 de 150 gramos y GWP (potencia de calentamiento global)3.Potencia eléctrica absorvida de 280 W,SCOP 3,2 a temperatura del aire 14ºC y temperatura de agua fría 10ºC, tiempo de calentamiento 3h35min (temperatura de aire 14ºC). Calderín de acero vitrificado al titanio que incorpora doble ánodo para evitar la corrosión, uno activo PROTECH que no necesita mantenimiento y uno de magnesio además de una resistencia de apoyo de 1.200 W. Condensador exterior al depósito (no está en contacto directo con el agua). Display HMI para el control de la temperatura,la programación horaria y los diferentes modos de funcionamiento con botenes táctiles y conectividad Wifi.Potencia sonora de 45 dB(A)según EN12102. Incluye función "SILENT" que reduce el impacto sonoro sin influir practicamente en el rendimiento del equipo,sistema anticongelación para activación de la resistencia en caso de que la temperatura del depósito descienda por debajo de los 5ºC y sistema anti-legionela.
+Presión máxima de ejercicio 8 bar. Totalmente instalada y probada, incluso flexibles y pequeño material.|
+~T|D21BAA005|Suministro e instalación de bomba de calor aerotérmica mural compacta para producción de ACS ARISTON NUOS PLUS S2 110 o equivalente con capacidad nominal de 110 litros. Rango de trabajo entre -10ºC y 42ºC de temperatura de airecon carga de gas ecológico R290 de 150 gramos y GWP (potencia de calentamiento global) 3 .Potencia eléctrica absorvida de 280 W. SCOP 3,35 a temperatura del aire 14ºC y temperatura de agua fría 10ºC, tiempo de calentamiento 4h40min (temperatura de aire 14ºC). Calderín de acero vitrificado al titanio que incorpora doble ánodo para evitar la corrosión, uno activo PROTECH que no necesita mantenimiento y uno de magnesio además de una resistencia de apoyo de 1.200 W. Condensador exterior al depósito (no está en contacto directo con el agua). Display HMI para el control de la temperatura,la programación horaria y los diferentes modos de funcionamiento con botenes táctiles y conectividad Wifi.Potencia sonora de 45 dB(A) segun EN12102.Incluye función "SILENT" que reduce el impacto sonoro sin influir practicamente en el rendimiento del equipo,sistema anticongelación para activación de la resistencia en caso de que la temperatura del depósito descienda por debajo de los 5ºC y sistema anti-legionela.
+Presión máxima de ejercicio 8 bar. Totalmente instalada y probada, incluso flexibles y pequeño material.|
+~T|D29BCB0010|Arqueta en acera para alojamiento de válvula de compuerta de 1 1/4" hasta 4" (válvulas excluídas), en red terciaria de abastecimiento y acometida, constituída por paredes y solera de hormigón de fck=15 N/mm² y registro peatonal B-125 s/UNE EN 124, de fundición dúctil, de 250x250 mm, incluso p.p. de excavación, relleno, encofrado, carga y transporte de tierras sobrantes a vertedero.|
+~T|D29BD0040|Acometida a la red terciaria municipal de agua potable (sin incluir arqueta y válvula) con tubería de polietileno de alta densidad de 50 mm (2") de diámetro y 16 atm. de presión, con collarín de toma y piezas especiales de latón, totalmente terminada y probada, según C.T.E. DB HS-4.|
+~T|D29EB0030|Canal de drenaje de composite plástico ACO XTRADRAIN 100 H7,5 o equivalente, de clase de carga C250 según EN1433. Incluye reja entramada de acero galvanizado, de clase de carga C250 según EN1433, con sistema de fijación rápida de rejas Drainlock sobre bastidor, con preforma para accesorio de salida vertical DN/OD 110, sección interior de 30 cm². Sección transversal en V. Longitud total de 1000 mm, altura exterior 75 mm y ancho exterior 138 mm. Ancho interior nominal 100 mm. Peso canal de 1,1 kg y peso reja de 3,2 kg. Instalado sobre base de hormigón. Incluye excavación, p.p. encofrado, preparación y vertido de hormigón, junta de dilatación, pequeño material. Totalmente instalado|
+~T|E.ISD006|Toma de desagüe para electrodoméstico, con enlace mixto macho de PVC, de 40 mm de diámetro, pegada con adhesivo.|
+~T|E01BA0040|Cemento portland, CEM II/B-P 32,5 R, UNE-EN 197-1, tipo II/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~T|E01CA0010|Arena seca|
+~T|E01CA0020|Arena seca|
+~T|E01CB0050|Arido machaqueo 8-16 mm|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~T|E01E0010|Agua|
+~T|E01IA0110|Madera pino gallego|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~T|E01MA0020|Clavos 2"|
+~T|E01NA0020|Líquido limpiador PVC, Terrain|
+~T|E01NA0030|Líquido soldador PVC, Terrain|
+~T|E01NA0050|Tubo de lubricante de 70 g.|
+~T|E02EC0012|Coquilla de espuma elastomérica e=27 mm, p/diámetro ext. tubo ø=20 mm, para fluidos calientes en int. edif., equivalente a e=30 mm, s/RITE, SH/Armaflex de ARMACELL.|
+~T|E02EC0017|Coquilla de espuma elastomérica e=27 mm, p/diámetro ext. tubo ø=25 mm, para fluidos calientes en int. edif., equivalente a e=30 mm, s/RITE, SH/Armaflex de ARMACELL.|
+~T|E15KD0010|Grifo bola con racor para manguera D 1/2.|
+~T|E18JB0190|Junta dilatación PS expandido 10 mm|
+~T|E24AB0250|Niple galvanizado 2 1/2 "|
+~T|E24AIA0020|Tubería PP-RP, S 5 - SDR 11, 20x1,9 mm AQUATHERM GREEN PIPE S|
+~T|E24AIA0030|Tubería PP-RP, S 5 - SDR 11, 25x2,3 mm AQUATHERM GREEN PIPE S|
+~T|E24AIA0060|Tubería PP-RP, S 5 - SDR 11, 50x4,6 mm AQUATHERM GREEN PIPE S|
+~T|E24AIA0070|Tubería PP-RP, S 5 - SDR 11, 63x5,8 mm AQUATHERM GREEN PIPE S|
+~T|E24AJA0290|Te PN 25, D 50 mm, UNE EN ISO 15874-3, tub. PP-R, AQUATHERM|
+~T|E24AJA0410|Abrazadera de fijación isofónica AQUATHERM de 20 mm.|
+~T|E24AJA0420|Abrazadera de fijación isofónica AQUATHERM de 25 mm.|
+~T|E24AJA0450|Abrazadera de fijación isofónica AQUATHERM de 50 mm.|
+~T|E24AJA0460|Abrazadera de fijación isofónica AQUATHERM de 63 mm.|
+~T|E24AJA0610|P.P. de accesorios AQUATHERM GREEN PIPE 20 mm. (137%)|
+~T|E24AJA0620|P.P. de accesorios AQUATHERM GREEN PIPE 25 mm. (134%)|
+~T|E24AJA0650|P.P. de accesorios AQUATHERM GREEN PIPE 50 mm. (61%)|
+~T|E24AJA0660|P.P. de accesorios AQUATHERM GREEN PIPE 63 mm. (61%)|
+~T|E24BAB0090|Tubería polietileno A.D. PE-100, 16 atm, DN(exterior) 50 mm, e=4,6 mm, UNE EN 12201-2, Tuplen|
+~T|E24BE0050|Codo de latón 90º para PE D 50 mm, Itap|
+~T|E24BE0130|Collarín de toma de latón, UNE EN 1254, Itap|
+~T|E24DA0200|Batería galvaniz. para 27 contadores, 3 plantas, conexión 21/2", Bahisa|
+~T|E24DCA0300|Contador agua fría 1/2" (13 mm), preequipado con salida de pulsos, Sensus C 820|
+~T|E24DCA0310|Contador agua fría 3/4" (20 mm), preequipado con salida de pulsos, Sensus C 820|
+~T|E24DCA0350|Contador agua fría 2" (50 mm), preequipado con salida de pulsos, Sensus WPD|
+~T|E24FA0480|Depósito polietileno maleta y tapa 3000 l de 220x75x188 cm (lxaxh), CABEL|
+~T|E24GA0170|Válvula de compuerta PN16 3/4", Itap|
+~T|E24GA0280|Válvula de compuerta 1 1/4" de latón, Cimberio|
+~T|E24GB0330|Válvula de paso bola 2" de latón, Cimberio|
+~T|E24GB0485|Válvula de esfera 50 mm, cuerpo latón, para tub. PPR, ref. 40016, Aquatechnik|
+~T|E24GC0420|Llave de corte en esfera Ø25 mm, cuerpo de latón.|
+~T|E24GC0490|Mando maneta para colocar en las llaves de esfera, PushCheck normales y en las tipo "U". Es válido para los diámetros de 16 y 20 mm.|
+~T|E24GD0020|Válvula de retención 3/4", York Itap|
+~T|E24GD0130|Válvula retención clapeta 1 1/4" latón, Cimberio|
+~T|E24GD0150|Válvula retención clapeta 2" latón, Cimberio|
+~T|E24GE0010|Válvula reductora presión compensada latón 1/2", Itap|
+~T|E24GE0020|Válvula reductora presión compensada latón 3/4", Itap|
+~T|E24GE0060|Válvula reductora presión latón compensada 2", Itap|
+~T|E24GH0010|Llave entrada 13-15 (1/2") a contador p/batería|
+~T|E24GH0020|Llave entrada 3/4" a contador p/batería|
+~T|E24GH0030|Llave salida 13-15 (1/2") de contador p/batería|
+~T|E24GH0040|Llave salida 3/4" de contador p/batería|
+~T|E24GH0050|Llave purga 13-15 (1/2") de contador p/batería|
+~T|E24GH0060|Llave purga 3/4" contador p/batería|
+~T|E24HA0020|Racor salida depósito 3/4"|
+~T|E24HA0050|Flexible p/ batería contadores 50cm|
+~T|E24HB0060|Flotador latón y boya plástico 2"|
+~T|E24HC0010|Filtro tipo Y para agua potable ø 50 mm (2")|
+~T|E28BA0220|Registro peatonal 250x250 mm, tapa y marco, fundición dúctil, B-125, UNE-EN 124, EJ-Norinco HC|
+~T|E28CA0220|Tubería PVC-U aguas residuales DN(exterior) 40 mm e=3,0 mm, UNE EN 1329-1, clase B, Terrain|
+~T|E28CA0230|Tubería PVC-U aguas residuales DN(exterior) 50 mm e=3,0 mm, UNE EN 1329-1, clase B, Terrain|
+~T|E28CA0250|Tubería PVC-U aguas residuales DN(exterior) 110 mm e=3,2 mm, UNE EN 1329-1, clase B, Terrain|
+~T|E28CA0260|Tubería PVC-U aguas residuales DN(exterior) 125 mm e=3,2 mm, UNE EN 1329-1, clase B, TERRAIN|
+~T|E28CA0270|Tubería PVC-U aguas residuales DN(exterior) 160 mm e=3,2 mm, UNE EN 1329-1, clase B, TERRAIN|
+~T|E28CA0280|Tubería PVC-U aguas residuales DN(exterior) 200 mm e=3,9 mm, UNE EN 1329-1, clase B, TERRAIN|
+~T|E28CC0325|Codo 135° PVC-U D 110 mm, UNE EN 1329-1, insonorizado, TERRAIN|
+~T|E28CC0342|Codo 135° PVC-U D 125 mm, UNE EN 1329-1, insonorizado, TERRAIN|
+~T|E28CC0352|Codo 135° PVC-U D 160 mm, UNE EN 1329-1, insonorizado, TERRAIN|
+~T|E28CC0357|Codo 135° PVC-U D 200 mm, UNE EN 1329-1, insonorizado, TERRAIN|
+~T|E28CC0515|Empalme simple PVC-U 135º, D 110mm, UNE EN 1329-1, insonorizado, TERRAIN|
+~T|E28CC0532|Empalme simple PVC-U 135º, D 125 mm, UNE EN 1329-1, insonorizado, TERRAIN|
+~T|E28CC0542|Empalme simple PVC-U 135º, D 160 mm, UNE EN 1329-1, insonorizado, TERRAIN|
+~T|E28CC0550|Empalme simple PVC-U 135º, D 200mm, UNE EN 1329-1, alto impacto, TERRAIN|
+~T|E28CC0950|Abrazadera isofónica p/tubo D 110 mm|
+~T|E28CC0970|Abrazadera isofónica p/tubo D 125 mm|
+~T|E28CC0980|Abrazadera isofónica p/tubo D 160 mm|
+~T|E28CC0990|Abrazadera isofónica p/tubo D 200 mm|
+~T|E28GB0500|Canal drenante composite MULTIDRAIN XTRADRAIN 100 H7,5, clase de carga C250, según EN 1433, longitud 1000 mm, ref. 00011044, ACO|
+~T|E28GDB0210|Rejilla registrable longitud 100 cm, entramada, galvanizada, clase C250 según EN 1433, ref. 00132881, ACO MULTIDRAIN 100|
+~T|E28IAA0040|Bote sifónico Terrain 4 bocas tapa ciega acero inoxidable, registrable D 110 mm|
+~T|E28JBB0070|Sumidero sifónico plano D 110 mm, alto impacto, TERRAIN|
+~T|E29GDA0150|Soportes antivibración para grupos de ventilación SI-21-4221A VMC AMC, incluye 4 soportes, SI-21-4221A, SIBER|
+~T|E29GDA0430|Cinta perforada galvanizada de 10 m para sujeción y soporte de conductos termoplásticos, SI-21-4221A, SIBER|
+~T|M01A0010|Oficial primera|
+~T|M01A0030|Peón|
+~T|M01B0050|Oficial fontanero|
+~T|M01B0060|Ayudante fontanero|
+~T|M01B0110|Oficial instalador|
+~T|M01B0120|Ayudante instalador|
+~T|PSIB0501-3|Conducto rectangular termoplástico ignifugado de dimensiones 110x55x3000mm marca Siber.|
+~T|PSIBBH05-45-1|Boca de extracción higrorregulable con caudal de extracción entre 05 y 45 m3/h, con regulación de caudal sensible a la humedad, para instalación en locales húmedos. Incluye manguito de adaptación a D 100 mm, modelo BH 05/45-1, marca Siber. Según DIT 597R/18.|
+~T|PSIBBH15-75-1|Boca de extracción higrorregulable con caudal de extracción entre 15 y 75 m3/h, con regulación de caudal sensible a la humedad, para instalación en locales húmedos. Incluye manguito de adaptación a D 100 mm, modelo BH 15/75-1, marca Siber. Según DIT 597R/18.|
+~T|PSIBDFI3-LCE|Interruptor de 3 posiciones empotrable, marca Siber. No incluye indicador de filtros ni cable de conexión.|
+~T|PSIBEA-ISO-HY|Entrada de aire higrorregulable con atenuación acústica, con regulación de caudal sensible a la humedad de 6/45m3/h, marca Siber modelo EA ISO HY, para instalación en caja de persiana o carpintería de aluminio, previamente mecanizada, según DIT 597R/18.|
+~T|PSIBSFECOH|Central de ventilación Simple Flujo, marca Siber, modelo SIBER VMC ECO HIGRO. Concebido para la extracción del aire viciado con sistema VMC Higrorregulable según DIT 597R/18.
+. Prestaciones del flujo de aire:
+- Regulación del caudal de ventilación entre 0 y 400 m3/h
+- Pérdida de carga disponible hasta 200Pa
+. Potencia acústica Lwa de 50 dB(A)
+. Prestaciones de consumo de la máquina:
+- Tensión y frecuencia de trabajo: 230 V - 50 Hz
+- Índice de protección: IP X4
+- Potencia máxima: 33W
+- Clase energética B según Reglamento CE nº 1253/2014
+. Peso: 4 kg 
+. Dimensiones (lxhxp) en mm: 460x360x181
+. Fabricado mediante polímero técnico, garantizando el aislamiento acústico y la máxima estanqueidad del aire. Material altamente reciclable, reduciendo el consumo de recursos y la degradación ambiental.
+. Ventilador centrífugo EC a presión constante, con álabes inclinados adelante mediante alimentación a corriente continua.
+. Incluye una salida de expulsión de aire viciado de D.160mm y 5 entradas de recogida de aire viciado (4 entradas orientables 360º de D. 80mm y una entrada de D.125mm). 
+. El equipo es multiposición, se puede instalar tanto en horizontal como en vertical, siendo especialmente recomendado en falso techo gracias a su muy baja altura.
+. Sistema de fijación mediante Silentblocks Antivibratorios incluidos.
+. Control opcional:
+- Interruptor de 3 posiciones
+Se ejecutará según las especificaciones del fabricante.
+Incluye: Replanteo del conjunto. Colocación de la estructura soporte. Colocación y fijación. Pruebas y certificado de garantía de la instalación.|
+~T|PSIBSU-2002-3|Conducto termoplástico ignifugado, para redes de ventilación, rectangular de dimensiones 90x180 mm y 3000 mm de longitud, marca Siber serie SUPRA.|
+~T|PSIBT-P1002-3|Conducto termoplástico ignifugado, para redes de ventilación, rectangular de dimensiones 55x220 mm y 3000 mm de longitud, marca Siber serie DUPLA.|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~T|QAD0010|Hormigonera portátil 250 l|
+~T|QBA0010|Vibrador eléctrico|
+~M|C01#\D29BD0040|1\1\|1|\\1\\\\|
+~M|C01#\D29BCB0010|1\2\|1|\ACOMETIDA RED DISTRIBUCIÓN\1\\\\|
+~M|C01#\D.ARM.CONT50|1\3\|1|\CONTADOR GENERAL\1\\\\|
+~M|C01#\D14CB0030|1\4\|1|\\1\\\\|
+~M|C01#\D14BD0240|1\5\|5|\CONTADOR PATRON\2\\\\\BY-PASS CUARTO BOMBAS\3\\\\|
+~M|C01#\D14BA0060|1\6\|1|\CONTADOR PATRÓN\1\\\\|
+~M|C01#\D14ACAA0060|1\7\|40|\TUBERIA  ALIMENTACION SALA BOMBAS\40\\\\|
+~M|C01#\D14ACAA0070|1\8\|45|\TUBO ALIMENTACIÓN CONTADORES\45\\\\|
+~M|C01#\D14BF0060|1\9\|1|\BY-PASS CUARTO BOMBAS\1\\\\|
+~M|C01#\D.IFD010|1\10\|1|\\1\\\\|
+~M|C01#\D14CC0050|1\11\|1|\\1\\\\|
+~M|C01#\D14CA0050|1\12\|1|\\1\\\\|
+~M|C01#\D14CA0060|1\13\|26|\\26\\\\|
+~M|C01#\D14BF0010|1\14\|1|\\1\\\\|
+~M|C01#\D14BF0020|1\15\|26|\\26\\\\|
+~M|C01#\D.IFM005|1\16\|1107|\1A\1\55\\\\1B\1\55\\\\1C\1\40\\\\1D\1\40\\\\1E\1\40\\\\1F\1\40\\\\2A\1\59\\\\2B\1\58\\\\2C\1\58\\\\2D\1\43\\\\2E\1\43\\\\2F\1\43\\\\2G\1\43\\\\2H\1\17\\\\2I\1\31\\\\2J\1\31\\\\2K\1\44\\\\2L\1\44\\\\2M\1\59\\\\3A\1\20\\\\3B\1\20\\\\3C\1\34\\\\3D\1\34\\\\3E\1\47\\\\3F\1\47\\\\3G\1\62\\\|
+~M|C01#\D16D0030|1\17\|3|\CUARTOS RESIDUOS\3\\\\|
+~M|C01#\D14ACAA0030|1\18\|105|\ZONAS COMUNES\1\105\\\|
+~M|C01#\D14ACCBAÑO|1\19\|47|\VIVIENDAS 1 BAÑO\5\1\\\\VIVIENDAS 2 BAÑOS\21\2\\\|
+~M|C01#\D14ACCCOCINA|1\20\|26|\VIVIENDAS\26\1\\\|
+~M|C01#\D14ACCDISTR|1\21\|26|\VIVIENDAS\26\1\\\|
+~M|C01#\D14ACCASEO|1\22\|1|\LOCAL\1\\\\|
+~M|C01#\D21BAA003|1\23\|5|\\5\\\\|
+~M|C01#\D21BAA005|1\24\|21|\\21\\\\|
+~M|C01#\D14GC0010|1\25\|26|\Viviendas 2,3 y 4 dormitorios\26\\\\|
+~M|C01#\D14DA0380|1\26\|4|\ABASTECIMIENTO\4\\\\|
+~M|C01#\D.FLOT.BOYA|1\27\|1|\ABASTECIMIENTO\1\\\\|
+~M|C02#\D.EVAC.CBAÑO|2\1\|48|\VIVIENDA 1 BAÑO\5\1\\\\VIVIENDA 2 BAÑOS\21\2\\\\LOCAL\1\1\\\|
+~M|C02#\D.EVAC.COCINA|2\2\|26|\VIVIENDAS\26\\\\|
+~M|C02#\D14FHC0030|2\3\|301|\BAJANTES\12\8\\\\\14\8\\\\COLECTORES\1\38\\\\\1\55\\\|
+~M|C02#\D14FHC0040|2\4\|95|\COLECTOR\1\95\\\|
+~M|C02#\D14FHC0045|2\5\|5|\COLECTOR\1\5\\\|
+~M|C02#\D.BOMB.SUMERG|2\6\|1|\GARAJE\1\\\\|
+~M|C02#\D.IFM005|2\7\|4|\GARAJE\1\4\\\|
+~M|C02#\D29EB0030|2\8\|4.5|\GARAJE\1\4.5\\\|
+~M|C02#\D14FEA0030|2\9\|1|\GARAJE\1\\\\|
+~M|C03#\D14FEA0030|3\1\|33|\CUBIERTA\6\\\\\PLANTA SEGUNDA\8\\\\\PLANTA PRIMERA\10\\\\\PLANTA BAJA\9\\\\|
+~M|C03#\D14FHC0030|3\2\|179|\BAJANTES\4\7\\\\\5\7\\\\COLECTORES\1\85\\\\\1\31\\\|
+~M|C03#\D14FHC0040|3\3\|38|\COLECTORES\1\17\\\\\1\21\\\|
+~M|C03#\D14FHC0045|3\4\|13|\COLECTOR\1\13\\\|
+~M|C03#\D14FHC0050|3\5\|12|\COLECTOR\1\12\\\|
+~M|C04#\D19AG0021|4\1\|5|\\5\\\\|
+~M|C04#\D19AG0022|4\2\|16|\\16\\\\|
+~M|C04#\D19AG0023|4\3\|5|\\5\\\\|
+~M|C04#\D19AECA0010|4\4\|299|\\26\8\\\\\13\5\\\\\13\2\\\|

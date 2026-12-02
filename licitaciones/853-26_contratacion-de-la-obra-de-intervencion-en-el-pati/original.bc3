@@ -1,0 +1,799 @@
+~V|RIB Spain|FIEBDC-3/2024\30042026|Presto 26.00||ANSI||2||||
+~L||ESP\Especificación\TEC\Características técnicas\PRE\Condiciones previas\EJE\Ejecución\MED\Medición\CON\Control\SEG\Seguridad y salud\GMA\Gestión ambiental\NOR\Normas de aplicación\MAN\Mantenimiento\VAR\Varios\TEX\Texto sin faceta\|
+~K|\2\2\3\2\2\2\2\EUR\|5\17\6\0\21|3\2\\3\3\\2\2\2\2\2\2\2\2\EUR\|
+~X||H2O\Consumo de agua\m3\mp\Materia prima\%\eCO2\Emisión de CO2\kg\ce\Coste energético\MJ\INFORMACION_SEGSALUD_GENERADOR\Seguridad y salud\\pre\Contenido reciclado preconsumo\%\post\Contenido reciclado postconsumo\%\INFORMACION_GENERADOR\Parámetros de configuración del generador de precios\\ce\Coste energético\MJ\eCO2\Emisión de CO2\kg CO2eq\ler\Lista Europea de Residuos\\m\Masa\kg\v\Volumen\m3\|
+~C|%0200|%|Costes directos complementarios|2||0|
+~X|%0200|H2O\0\ce\0\eCO2\0\m\0\v\0\eCO2\0\ce\0\|
+~C|001#||DEMOLICIONES Y ACTUACIONES PREVIAS|3272.74|051222|0|
+~D|001#|01UPP00010A\1\11.2\01UPP0002A\1\38.88\01RSS0001A\1\20.16\DMX100A\1\168\01UAP00030\1\6\01ALH0006A\1\1\|
+~C|002#||MOVIMIENTO DE TIERRAS|3561.58|051222|0|
+~D|002#|02AVV0002A\1\474.06\02RCM00002A\1\948.12\02PMM00002\1\7.44\02ZMM00002\1\163.4\|
+~C|003#||CIMENTACIÓN Y SOLERAS|40217.97|281221|0|
+~D|003#|03WSS00131A\1\180.03\10SSS90001A\1\854.12\03WSS80000\1\183.2\03HRZ80000\1\8.35\03HRA80020\1\17.7\05ACW00001\1\239.62\|
+~C|004#||SANEAMIENTO Y EVACUACIÓN|3937.51|281221|0|
+~D|004#|04EAW00006\1\1\04EEE00102\1\1\04ECP90005\1\30\04ECP90007\1\6\04EAP90002A\1\12\|
+~C|005#||ESTRUCTURA Y PÉRGOLAS|28035.86|281221|0|
+~D|005#|05AFF80010A\1\2200.33\05MLV00001A\1\7.51\EMM020A\1\8\|
+~C|006#||ALBAÑILERIA E IMPERMEABILIZACIÓN|9218.68|030717|0|
+~D|006#|06LPC00001\1\9\129LSI8010A\1\1\10CEE00080A\1\114\09ISS0003A\1\114\04ECH90010A\1\38\|
+~C|007#||INSTALACIONES|20018.92|220211|0|
+~D|007#|07.01\1\1\07.02\1\1\07.03\1\1\07.04\1\1\|
+~X|007|eCO2\581.46\ce\9583.95\ce\8489.76\eCO2\659.46\|
+~C|008#||REVESTIMIENTOS Y ACABADOS|11890.06|281221|0|
+~D|008#|10CEE00003\1\18\10WRN00015A\1\1.3\21PEPP00001\1\34.5\21PEEE00006\1\10.8\13SWW0003A\1\90.2\RMA020\1\201.22\RLH020A\1\340.24\|
+~X|008|ce\1195.2468\eCO2\50.305\|
+~C|009#||PAVIMENTACIONES|63038.28|130409|0|
+~D|009#|10SWW00061\1\231.2\E10PA010A\1\306.1\E10PA013A\1\41.4\10SWW0031A\1\96\15PPP9011A\1\231.2\10SSS90010A\1\8\15PPP0002A\1\24.56\|
+~C|010#||JARDINERÍA|38588.05|281221|0|
+~D|010#|05HRM8010A\1\160.8\03WSS0002A\1\26.8\15JWW9003A\1\31.6\15JAA0000A\1\2\15JAA0001A\1\4\15JAA9013A\1\8\15JTT00002\1\86\15JTT00010A\1\48\|
+~C|011#||GESTIÓN DE RESIDUOS|8079.92|281221|0|
+~D|011#|17TTT00110\1\773.88\17RRR00520N\1\18\|
+~C|01ALH0006A|u|DEMOLICIÓN DE CHORRO-FUENTE DE L/H M. MANUALES Y PREPARADO RECIBIR CANAL MARMOL|152.75|051222|0|
+~D|01ALH0006A|ATC00100\1\1.21\TP00100\1\4\AGM00500\1\0.04\MK00300\1\1.2\|
+~T|01ALH0006A|Demolición de formación de chorro de fuente, de ladrillo hueco y enfoscada de mortero, con medios manuales, y preparado de parte superior para recibido de canal de mármol, ejecutando base soporte con emparchado y enfoscado de mortero de cemento M5; incluso transporte de material sobrante a punto de carga. Medida la unidad ejecutada.|
+~C|01ALM90001|m2|DEMOLICIÓN SELECTIVA M. MANUALES DE CITARA DE L/M|9.86|060226|0|
+~D|01ALM90001|TP00100\1\0.448\|
+~T|01ALM90001|Demolición selectiva con medios manuales de citara de ladrillo macizo. Medida la superficie inicial deduciendo huecos.|
+~C|01RSS0001A|m2|DEMOLICIÓN DE SOLERA DE HORMIGÓN LIG.ARMADO DE 15 cm CARGA MANUAL|23.71|051222|0|
+~D|01RSS0001A|TO02100\1\0.2\TP00100\1\0.7\MC00100\1\0.18\MS00120\1\0.2\|
+~T|01RSS0001A|Demolición de solera de hormigón armado de 15 cm de espesor, con medios mecánicos, previo corte de la solera para cajeado recto de la zona demolida, incluso transporte interior de escombros hasta punto de carga. Medida la superficie inicial.|
+~C|01UAP00030|u|DEMOLICIÓN DE ARQUETA DE FÁBRICA|36.73|051222|0|
+~D|01UAP00030|TP00100\1\0.75\TO02100\1\0.7\MC00100\1\0.402\|
+~T|01UAP00030|Demolición de arqueta de fábrica de ladrillo de hasta 250L de capacidad, con medios manuales y transporte interior hasta punto de carga sobre camión o contenedor. Medida la unidad ejecutada.|
+~C|01UPP00010A|m2|DEMOLICIÓN DE PAVIMENTOS DE LOSAS DE MARMOL/CALIZA GRIS 20X20|10.91|051222|0|
+~D|01UPP00010A|TO02100\1\0.135\TP00100\1\0.26\MC00100\1\0.214\|
+~T|01UPP00010A|Demolición de pavimento exterior de losas de mármol gris y capa de recibido con martillo neumático y transporte interior hasta punto de carga sobre camión o contenedor. Medida la superficie demolida.|
+~C|01UPP0002A|m2|DEMOLICIÓN DE PAVIMENTO DE LOSAS DE HORMIGÓN PREFABRICADO|17.1|051222|0|
+~D|01UPP0002A|TP00100\1\0.15\ME00500\1\0.15\|
+~T|01UPP0002A|Demolición de pavimento de losas de hormigón prefabricado con retroexcavadora y martillo rompedor. Y transporte interior hasta punto de carga sobre camión o contenedor. Medida la superficie demolida.|
+~C|02AVV0002A|m3|EXCAVACIÓN EN VACIADO, DE TIERRAS DE CONSIST. MEDIA|2|051222|0|
+~D|02AVV0002A|TP00100\1\0.02\ME00400\1\0.03\|
+~T|02AVV0002A|Excavación en vaciado, de tierras de consistencia media, realizada con medios mecánicos, incluso p.p. de perfilado de fondos y laterales. Medido el volumen en perfil natural.|
+~C|02PMM00002|m3|EXC. POZOS TIERRA C. MEDIA, M. MECÁNICOS, PROF. MAX. 4 m|9.41|051222|0|
+~D|02PMM00002|TP00100\1\0.12\ME00400\1\0.13\|
+~T|02PMM00002|Excavación, en pozos, de tierras de consistencia media realizada con medios mecánicos hasta una profundidad máxima de 4 m, incluso extracción a los bordes y perfilado de fondos y laterales. Medido el volumen en perfil natural.|
+~C|02RCM00002A|m2|COMPACTACIÓN CON MEDIOS MECÁNICOS AL 95% PROCTOR|0.85|051222|0|
+~D|02RCM00002A|GW00100\1\0.04\MK00200\1\0.002\MN00100\1\0.007\MR00400\1\0.007\|
+~T|02RCM00002A|Compactación realizada con medios mecánicos al 95% proctor, en 20 cm de profundidad, incluso p.p. de regado y refino de la superficie final. Medida la superficie en verdadera magnitud.|
+~C|02ZMM00002|m3|EXC. ZANJAS, TIERRAS C. MEDIA, M. MECÁNICOS, PROF. MÁX. 4 m|9.61|051222|0|
+~D|02ZMM00002|TP00100\1\0.2\ME00400\1\0.1\|
+~T|02ZMM00002|Excavación, en zanjas, de tierras de consistencia media, realizada con medios mecánicos hasta una profundidad máxima de 4 m, incluso extracción a los bordes y perfilado de fondos y laterales. Teniendo en cuenta trabajos entre elementos, arquetas y partes urbanizadas del patio. Medido el volumen en perfil natural.|
+~C|03ACC00010|kg|ACERO EN BARRAS CORRUGADAS B400S EN CIMENT.|1.36|160122|3|
+~D|03ACC00010|TO00600\1\0.02\CA00220\1\1.08\CA01700\1\0.005\WW00400\1\0.05\|
+~T|03ACC00010|Acero en barras corrugadas B 400 S en elementos de cimentación, incluso corte, labrado, colocación y p.p. de atado con alambre recocido, separadores, y puesta en obra; según CodE. Medido en peso nominal.|
+~C|03ACC0001A|kg|ACERO EN BARRAS CORRUGADAS B500S|1.36|160122|0|
+~D|03ACC0001A|TO00600\1\0.02\CA1022A\1\1.08\CA01700\1\0.005\WW00400\1\0.05\|
+~T|03ACC0001A|Acero en barras corrugadas B 500 S en elementos de cimentación, incluso corte, labrado, colocación y p.p. de atado con alambre recocido, separadores, y puesta en obra; según CodE. Medido en peso nominal.|
+~C|03ERM80080|m2|ENCOFRADO MAD. AGLOM. TRAT. FENOL. 2 C. EN MURO DE CONTENCIÓN|52.16|281221|0|
+~D|03ERM80080|TO00400\1\0.4\TP00100\1\0.4\CE80000\1\0.015\CM00200\1\0.02\CM00900\1\2.2\CW00600\1\0.8\WW00400\1\3\|
+~T|03ERM80080|Encofrado de aglomerado tratado en muro de contención a dos caras, incluso limpieza y humedecido del paramento, aplicación del desencofrante, desencofrado y p.p. de elementos complementarios para su estabilidad y adecuada ejecución; construido según CodE. Medida la superficie de encofrado útil.|
+~C|03HAA00010|m3|HORMIGÓN HA-25/P/20/XC2 EN VIGAS/ZUNCHOS DE CIMENT.|123.63|051222|3|
+~D|03HAA00010|TP00100\1\0.5\CH02920\1\1.03\MV00100\1\0.2\|
+~T|03HAA00010|Hormigón para armar HA-25/P/20/XC2, consistencia plástica y tamaño máximo del árido 20 mm, en vigas y/o zunchos de cimentación, suministrado y puesto en obra, incluso p.p. de limpieza de fondos, vibrado y curado; según CodE, NCSR-02 y CTE. Medido el volumen teórico ejecutado.|
+~C|03HAZ00002|m3|HORMIGÓN HA-25/P/40/XC2 EN ZAPATAS Y ENCEPADOS|122.44|051222|3|
+~D|03HAZ00002|TO02200\1\0.05\TP00100\1\0.4\CH03020\1\1.03\MV00100\1\0.13\|
+~T|03HAZ00002|Hormigón para armar HA-25/P/40/XC2, consistencia plástica y tamaño máximo del árido 40 mm, en zapatas y encepados, suministrado y puesto en obra, incluso p.p. de limpieza de fondos, vibrado y curado; según CodE y CTE. Medido el volumen teórico ejecutado.|
+~C|03HRA80020|m3|HORM. ARM. HA-25/P/20/XC2 B400S EN VIGAS/ZUNCHOS CIM. V/MAN.|184.83|160122|0|
+~D|03HRA80020|03ACC00010\1\45\03HAA00010\1\1\|
+~T|03HRA80020|Hormigón armado HA-25/P/20/XC2, consistencia plástica y tamaño máximo del árido 20 mm, en vigas y/o zunchos de cimentación, suministrado y puesta en obra, vertido manual, armadura de acero B 400 S con disposición según planos, incluso ferrallado, separadores, vibrado y curado; según CodE, NCSR-02 y CTE. Medido el volumen teórico ejecutado.|
+~C|03HRZ80000|m3|HORM. ARM. HA-25/P/40/XC2 B400S EN ZAPATAS Y ENCEPADOS V/MAN.|170.04|160122|0|
+~D|03HRZ80000|03ACC00010\1\35\03HAZ00002\1\1\|
+~T|03HRZ80000|Hormigón armado HA-25/P/40/XC2, consistencia plástica y tamaño máximo del árido 40 mm, en zapatas y encepados, suministrado y puesta en obra, vertido manual, armadura de acero B 400 S dispuesta en parrilla de D. 12 a 15x15 cm. según detalles en planos, incluso ferrallado, separadores, vibrado y curado; según CodE y CTE. Medido el volumen teórico ejecutado.|
+~C|03WSS0002A|m3|RELLENO DE GRAVA LIMPIA EN FONDO DRENAJE JARDINERÍA|42.21|051222|0|
+~D|03WSS0002A|TP00100\1\1.1\AG00100\1\1.1\GW00100\1\0.15\MR00200\1\0.3\|
+~T|03WSS0002A|Relleno de grava gruesa limpia en fondos para drenaje de jardinería, incluso compactado y extendido con medios manuales. Medido el volumen teórico ejecutado.|
+~C|03WSS00131A|m3|SUB-BASE DE ZAHORRA NATURAL|25.27|051222|0|
+~D|03WSS00131A|GW00100\1\0.1\ME00300\1\0.03\MR00400\1\0.09\AW00200\1\1.12\|
+~T|03WSS00131A|Subbase de zahorra natural, realizada con medios mecánicos, incluso compactado y refino, relleno en tongadas de 20 cm comprendido extendido, regado y compactado al 95% proctor. Medido el volumen teórico ejecutado.|
+~C|03WSS80000|m2|CAPA DE HORMIGÓN DE LIMPIEZA 10 cm ESP. MEDIO|14.22|150224|0|
+~D|03WSS80000|TO02200\1\0.05\TP00100\1\0.075\CH04020\1\0.11\|
+~T|03WSS80000|Capa de hormigón de limpieza HM-20/P/20/X0, consistencia plástica y tamaño máximo del árido 20 mm, de 10 cm de espesor mínimo, en elementos de cimentación, suministrado y puesto en obra, incluso p.p. de alisado de la superficie; según CodE y CTE. Medida la superficie ejecutada.|
+~C|04EAP90002A|u|REPOSICIÓN ARQUETA DE REGISTRO + TAPA PERFIL. ACERO RELLENABLE|215.23|281221|0|
+~D|04EAP90002A|ATC00100\1\2\TP00100\1\1.5\AGM00200\1\0.026\AGM00500\1\0.1\FL01300\1\0.15\SW0070A\1\1\|
+~T|04EAP90002A|Reposición de arqueta de registro, formada por fábrica de ladrillo perforado por tabla de 1/2 pie, enfoscada y bruñida por el interior; tapa de perfiles de acero rellenable del pavimento según disposición de solado acorde a proyecto, para vehículos rodadura media y conexión de tubos de entrada y salida, incluso excavación en tierras y relleno y/o reconstrucción de arqueta existente; construido según CTE. Medida la cantidad ejecutada.|
+~C|04EAW00006|u|ARQUETA SUMIDERO 38X38 cm Y 50 cm DE PROF. MEDIA|101.69|281221|0|
+~D|04EAW00006|ATC00100\1\1.5\TP00100\1\0.64\AGM00200\1\0.007\AGM00500\1\0.034\CH04020\1\0.054\FL01300\1\0.064\SA00700\1\0.15\|
+~T|04EAW00006|Arqueta para sumidero de 38x38 cm y 50 cm de profundidad media, formada por solera de hormigón HM-20 de 15 cm de espesor, fábrica de ladrillo perforado por tabla de 1/2 pie, enfoscada y bruñida por el interior, tapa de hormigón armado, con cerco de perfil laminado L 50.5 y conexión de tubo de salida, incluso excavación en tierras y relleno; construido según CTE Medida la cantidad ejecutada.|
+~C|04ECH90010A|m|DRENAJE CON TUBO DE PVC DOBLE PARED DN 160 MM|54.22|140122|0|
+~D|04ECH90010A|ATC00100\1\0.35\TP00100\1\0.84\AG00300\1\0.4\CH04020\1\0.032\U05AI011\1\1.01\QW00800\1\0.55\|
+~T|04ECH90010A|Drenaje con tubo de PVC doble pared DN, de 160 mm de diámetro nominal, colocado a 1 m. de altura media, sobre lecho de hormigón y bajo relleno de gravas, previo colocación de tejido geotextil separador de 100 gr/m2, incluso  relleno filtrante con grava gruesa y extendido-relleno de tierra hasta cota necesaria de remate jardinera y patio; construido según CTE. Medida la longitud ejecutada.|
+~C|04ECP90005|m|COLECTOR ENTERRADO TUBERIA PRES. PVC DIÁM. 125 mm.|27.1|160122|0|
+~D|04ECP90005|ATC00100\1\0.08\TO01900\1\0.08\TP00100\1\0.66\AA00300\1\0.09\SC00600\1\1.01\MR00200\1\0.125\WW00300\1\1\WW00400\1\1\|
+~T|04ECP90005|Colector enterrado de tubería presión de PVC 4 kg/cm2, de 125 mm de diámetro nominal, colocado sobre lecho de arena de 10 cm de espesor, incluso p.p. de cinta de señalización, apisonado, piezas especiales, excavación en tierras y relleno; construido según CTE. Medida la longitud entre ejes de arquetas.|
+~C|04ECP90007|m|COLECTOR ENTERRADO TUBERIA PRES. PVC DIÁM. 160 mm.|33.47|160122|0|
+~D|04ECP90007|ATC00100\1\0.1\TO01900\1\0.1\TP00100\1\0.8\AA00300\1\0.1\SC00800\1\1.01\MR00200\1\0.15\WW00300\1\1\WW00400\1\1\|
+~T|04ECP90007|Colector enterrado de tubería presión de PVC 4 kg/cm2, de 164 mm de diámetro nominal, colocado sobre lecho de arena de 10 cm de espesor, incluso p.p. de cinta de señalización, piezas especiales, apisonado, excavación en tierras y relleno; construido según CTE. Medida la longitud entre ejes de arquetas.|
+~C|04EEE00102|u|SUMIDERO SIFÓNICO PVC SALIDA DE DIÁM. 110 mm|51.64|160122|0|
+~D|04EEE00102|ATC00100\1\0.25\SS00300\1\1\WW00400\1\1\|
+~T|04EEE00102|Sumidero sifónico de PVC con salida de 110 mm de diámetro, con rejilla plana de PVC, incluso pequeño material de recibido y colocación; construido según CTE. Medida la cantidad ejecutada.|
+~C|05ACW00001|kg|ACERO S275JR EN PLACA DE ANCLAJE A CIMENTACIÓN|3.45|160122|0|
+~D|05ACW00001|TO02100\1\0.045\TP00100\1\0.045\CA00320\1\0.388\CA00700\1\0.692\WW00400\1\0.1\|
+~T|05ACW00001|Acero S 275 JR en placa de anclaje a la cimentación con ocho pernos-barras de acero B 500 S de 12 mm soldadas y placas base de espesor según detalles en planos, incluso corte elaboración y montaje, capa de imprimación antioxidante y p.p. de elementos de unión y ayudas de albañilería; construido según NCSR-02, EHE y CTE. Medido en peso nominal.|
+~C|05AFF80010A|kg|ACERO PERFILES LAMINADOS Y/O TUBULARES S 275 JR|3.2|160122|0|
+~D|05AFF80010A|TA00200\1\0.03\TO01600\1\0.03\CA80120A\1\1.1\WW00400\1\0.4\|
+~T|05AFF80010A|Acero en perfiles laminados y/o tubulares, tipo S 275 JR, en elementos estructurales varios, incluso corte, elaboración, montaje y p.p. de elementos de unión, lijado e imprimación; construido según CTE. Medido en peso nominal.|
+~C|05HHM0010A|m3|HORMIGÓN PARA ARMAR HA-30/F/20/XC3 EN MUROS/ZAPATA|132.18|160122|0|
+~D|05HHM0010A|TP00100\1\0.55\CH03145\1\1.03\MV00100\1\0.15\WW00400\1\1\|
+~T|05HHM0010A|Hormigón para armar HA-30/F/20/XC3, consistencia fluida y tamaño máximo del árido 20 mm, en muros/zapata, suministrado y puesto en obra, incluso p.p. de limpieza de fondos, vibrado, curado, pasos de tuberías, reservas necesarias y ejecución de juntas; construido según CodE y NCSR-02. Medido el volumen teórico ejecutado.|
+~C|05HRM8010A|m|JARDINERA Y/O BANCO HORM. ARM. HA-30/P/20/XC3 MURO/ZAPATA DE 40 cm. I/ENC.MAD.VISTA|168.43|281221|0|
+~D|05HRM8010A|03ACC0001A\1\35\03ERM80080\1\1.1\05HHM0010A\1\0.48\|
+~T|05HRM8010A|Formación de jardinera y/o poyo-banco de muretes de hormigón visto y armado HA-30/F/20/XC3, de 40 cm. de espesor formando una L entre murete y zapata de iguales características y dimensiones, según lo especificado en plano 07 detalles. Suministrado y puesto en obra, con armadura de acero B 500 con una cuantía según detalles planos y DF, incluso p.p. de encofrado de madera con tablero fenólico y berenjenos para matar aristas y/o presentar canales y rehundidos; construido según Código Estructural  y NCSR-02. Medida la cantidad ejecutada.|
+~C|05MLV00001A|m3|MADERA LAMINADA GL-24 VIGAS DIRECTRIZ RECTA HASTA 12 m|2487.95|281221|0|
+~D|05MLV00001A|TO01500\1\5.16\TP00100\1\2.58\CA02501A\1\20\CM05000A\1\1.1\WW00300\1\20\WW00400\1\20\|
+~T|05MLV00001A|Madera laminada GL-24 de coníferas con adhesivo tipo 1, en vigas de directriz recta, piezas de hasta 12 m, con uniones mecánicas de acero inoxidable en tornillos pasantes para cuelgue de vigas de forma oculta, siguiendo en todo caso las indicaciones del fabricante y el detalle del proyecto y la D.F., incluso tratamiento contra xilófagos y curada en autoclave para su uso en exteriores; según CTE. Medido el volumen ejecutado.|
+~C|06LPC00001|m2|CITARA L/PERF. TALADRO PEQUEÑO|22.68|281221|0|
+~D|06LPC00001|TO00100\1\0.435\TP00100\1\0.217\AGM00800\1\0.026\FL01300\1\0.07\|
+~T|06LPC00001|Citara de ladrillo perforado de 24x11,5x5 cm taladro pequeño, para revestir, recibido con mortero de cemento M5 (1:6), con plastificante; construida según CTE. Medida deduciendo huecos.|
+~C|07.01#||ELECTRICIDAD|6731.78|281221|0|
+~D|07.01#|15EPP0060A\1\1\15EPP0023A\1\60\15EPP00023A\1\65\08EPP00003A\1\1\08EPP00005\1\11\08EPP00152\1\123\|
+~C|07.02#||ILUMINACION|1425.4|091225|0|
+~D|07.02#|USIM81034000-984\1\30\PSIM81200233-039-1\1\30\PSIM81090024-139_P\1\5\|
+~C|07.03#||FONTANERÍA|5234.99|220211|0|
+~D|07.03#|08FVL00006\1\1\IFD005\1\2\D36OG500\1\10\D36OG505\1\95\D36OG510\1\50\dade\1\1\clorador.1\1\1\D36PA032\1\4\D25RY005GIC\1\1\|
+~X|07.03|eCO2\387.64\ce\6389.3\ce\5659.84\eCO2\439.64\|
+~C|07.04#||RIEGO|6626.75|220211|0|
+~D|07.04#|URA010\1\1\IFD005R\1\1\URD010\1\288\URD020\1\90.5\URM040A\1\30\URM010\1\3\URM020\1\1\URM030\1\1\URE010\1\3\URE025\1\2\URE020\1\2\|
+~X|07.04|eCO2\193.82\ce\3194.65\ce\2829.92\eCO2\219.82\|
+~C|08EPP00003A|u|ARQUETA DE CONEXIÓN DE PUESTA A TIERRA DE 38x50x25 cm|150.04|281221|0|
+~D|08EPP00003A|ATC00200\1\2.5\TO01800\1\0.5\AGM00500\1\0.005\CA00220\1\3.5\CA01600\1\3.5\CH04020\1\0.03\FL01300\1\0.032\IE11600\1\1\WW00300\1\1\WW00400\1\1\|
+~T|08EPP00003A|Arqueta de conexión de puesta a tierra de 38x50x25cm formada por fábrica de ladrillo macizo de medio pie de espesor, solera de hormigón HM-20 y tapa de hormigón HM-20 con cerco de perfil laminado L 60.6, tubo de fibrocemento de 60 mm de diámetro interior y punto de puesta a tierra, incluso excavación, relleno y conexiones; construida según REBT. Medida la cantidad ejecutada.|
+~C|08EPP00005|u|PICA DE PUESTA  A TIERRA|152.7|160122|0|
+~D|08EPP00005|ATC00200\1\2.5\TA00200\1\0.7\TO01800\1\0.05\IE11300\1\1\WW00300\1\3\|
+~T|08EPP00005|Pica de puesta a tierra formada por electrodo de acero recubierto de cobre de 14 mm de diámetro y 2 m de longitud, incluso hincado y conexiones, construida según REBT. Medida la cantidad ejecutada.|
+~C|08EPP00152|m|CONDUCCIÓN PUESTA TIERRA, COND. COBRE DESNUDO 35 mm2|13.4|051222|0|
+~D|08EPP00152|TO01800\1\0.3\TP00100\1\0.2\IE03800\1\0.31\|
+~T|08EPP00152|Conducción de puesta a tierra enterrada a una profundidad no menor de 0,8 m, instalada con conductor de cobre desnudo de 35 mm2 de sección nominal, incluso excavación, relleno, p.p. de ayudas de albañilería y conexiones; construida según REBT. Medida longitud ejecutada desde la arqueta de conexión hasta la ultima pica.|
+~C|08FVL00006|u|LLAVE PASO DIÁM. 1" (22/25 mm) CAL. MEDIA|22.86|160122|0|
+~D|08FVL00006|TO01900\1\0.3\IF22200\1\1\WW00400\1\1\|
+~T|08FVL00006|Llave de paso cromada a juego con grifería de calidad media, colocada en canalización de 1"(22/25 mm) de diámetro, incluso pequeño material; construida según CTE, e instrucciones del fabricante. Medida la cantidad ejecutada.|
+~C|09ISS0003A|m2|IMPERMEABILIZACIÓN DE PARAMENTOS, MEMBRANA BETÚN 4 mm|22.23|281221|0|
+~D|09ISS0003A|ATC00100\1\0.25\TO00700\1\0.1\XI01800\1\1.111\|
+~T|09ISS0003A|Impermeabilización de paramentos, formada por membrana de betún modificado IBM-48. sobre mortero hidrófugo de regularización (no incluido), en paredes exteriores de muro de sótano. Medida la superficie ejecutada.|
+~C|09ISS0040A|m2|IMPERMEAB. SUELOS, MEMBRANA BETÚN 4 mm|25.65|281221|0|
+~D|09ISS0040A|ATC00100\1\0.25\TO00700\1\0.1\AGM00800\1\0.041\XI01800\1\1.111\|
+~T|09ISS0040A|Impermeabilización de suelos formada por, membrana de betún modificado IBM-48, incluso capas de mortero de regularización y protección de 2 cm de espesor con mortero M5 (1:6) y p.p. de solapes. Medida la superficie ejecutada.|
+~C|10CEE00003|m2|ENFOSCADO MAESTREADO Y FRATASADO EN PAREDES|17.59|051222|0|
+~D|10CEE00003|ATC00100\1\0.35\AGM00500\1\0.021\|
+~T|10CEE00003|Enfoscado maestreado y fratasado en paredes con mortero M5 (1:6). Medido a cinta corrida.|
+~C|10CEE00080A|m2|ENFOSCADO FRATASADO CON MORTERO HIDRÓFUGO EXT. MURO SOTANO|27.27|090718|0|
+~D|10CEE00080A|ATC00100\1\0.265\AGM00500N\1\26.4\MALLAFVN\1\1.1\GW00100\1\0.263\|
+~T|10CEE00080A|Enfoscado maestreado y fratasado en paredes con mortero hidrofugado e impermeable en masa, a base de cemento y cal, previo limpieza y humedecido del soporte con agua. Espesor del mortero de 2 cms suministrado en sacos de 25 kg con menos de 12 meses de conservación desde su fecha de fabricación y condiciones de almacenamiento según fabricante. Tamaño máximo del grano 1 mm. Resistencia a Compresión CSIII según (UNE-en 1015-11). Adherencia baja tracción en soporte cerámico > ó = a 0,3 N/mm2 (tipo B) en soporte cerámico según (EN 1015-21). Reacción al fuego A1. Permeabilidad al vapor de agua < ó =16. Absorción de agua W2. Absorción Capilar <ó= 0,04 kg/m2min0,5. Conductividad Térmica (P=90%) 0,39 W/mk. Mezclado con una batidora manual de bajas revoluciones  (<500 rpm). Tiempo de mezcla durante al menos 3 minutos. Proporción de la mezcla 6 litro de agua por cada saco de 25 kg. Densidad de mortero fresco 1480 kg/litro. Consumo 13,2 kg/m2 por cm de espesor. Vida de la mezcla 60 minutos. Incluso armado con una malla antialcalina de fibra de vidrio de 10 x 10 mm de luz, con el objetivo de absorber ciertos movimientos o fisuras que eventualmente se puedan producir en el elemento sobre el que se aplican. Medido a cinta corrida.|
+~C|10SSS90001A|m2|SOLERA HORMIGÓN HA-25 #150x150x8 mm 15 cm ESP.|30.01|281221|0|
+~D|10SSS90001A|TO02200\1\0.15\TP00100\1\0.2\CA00620\1\3\CH02920\1\0.158\XI01100\1\1.111\XT14000\1\0.003\|
+~T|10SSS90001A|Solera de hormigón HA-25 formada por: lámina de polietileno, solera de 15 cm de espesor, mallazo electrosoldado 150*150*8 mm, y p.p. de junta de contorno. Incluso ejecución de unión con la solera existente colaborando con el mallazo, y/o realización de rebaje lateral para incrustar canal rigola de desagüe de fuente elevada. Medida la superficie deduciendo huecos mayores de 0,50 m2.|
+~C|10SSS90010A|m2|BASE-SOLERA HORMI. HA-25, 10 cm ESP. IMPERMEABILIZADA PARA EMPEDRADO|52.16|281221|0|
+~D|10SSS90010A|TO02200\1\0.15\TP00100\1\0.2\09ISS0040A\1\1.1\CA00620\1\3\CH02920\1\0.108\XI01100\1\1.111\|
+~T|10SSS90010A|Base-solera de hormigón HA-25 formada por: compactado de base, lámina de polietileno, solera de 10 cm de espesor, mallazo electrosoldado 150*150*6 mm, incluso impermeabilización con lámina de betún de 4 mm, protegida con capa de mortero; como base para recibir el empedrado artístico. Medida la superficie deduciendo huecos mayores de 0,50 m2.|
+~C|10SWW00061|m2|RECRECIDO DE SUELOS DE 4 cm ESP. CON MORTERO|10.82|051222|0|
+~D|10SWW00061|TO02200\1\0.15\TP00100\1\0.15\AGM00300\1\0.043\|
+~T|10SWW00061|Recrecido de suelos de 4 cm de espesor, con mortero M10 (1:4), incluso extendido, maestreado y fratasado superficial. Medida la superficie ejecutada.|
+~C|10SWW0031A|m|SEPARADOR DE LATÓN PULIDO ENTRE PAVIMENTOS|10.44|060226|0|
+~D|10SWW0031A|ATC00100\1\0.05\RS06800A\1\1\|
+~T|10SWW0031A|Separador entre pavimentos, de latón pulido; construido según CTE. Medida la longitud ejecutada.|
+~C|10WRN00015A|m|CANAL EVACUACIÓN FUENTE DE MARMOL GRIS, DE 30x15 cm CON REBAJE ACANALADO|237.42|051222|0|
+~D|10WRN00015A|ATC00100\1\1\AGL00100\1\0.002\AGM01600\1\0.015\RW03600A\1\1.08\|
+~T|10WRN00015A|Albardilla de piedra caliza de 30 cm de anchura y 5 cm de espesor, con goterón de al menos 5 mm de ancho, recibido con mortero bastardo M10 (1:0,5:4) sobre fábrica de ladrillo, incluso enlechado y limpieza. Medida la longitud ejecutada.|
+~C|129LSI8010A|u|ADECUACION REMATE DE POZO-ALJIBE Y TAPADO ACRIST. LAMI.SEG.2x6 mm|872.83|030717|0|
+~D|129LSI8010A|TO00100\1\3\TP00100\1\2\TO01700\1\2.25\VL00600\1\4.5\VW01500\1\12\01ALM90001\1\5\10CEE00003\1\18\|
+~T|129LSI8010A|Adecuación de hueco de pozo acceso aljibe con enfoscado, incluyendo desmontado de tabique separador, preparado y enfoscado de paramentos con mortero de cto. M5 (1:6), previa retirada de rejas para trabajos en interior, colocación de  acristalamiento laminar de seguridad, formado por dos lunas pulidas incoloras de 6 mm de espesor, unidas por doble lámina de butiral de polivinilo transparente, con un espesor total de 13 mm, clasificación: ataque manual, nivel B número de homologación DBT-2004 según Mº de I.E., colocado con perfil continuo, incluso perfil de neopreno, cortes y colocación de perfiles soporte para tapa horizontal de vidrio, terminado con la recolocación de rejas en laterales con sistema de atornillado a fábrica para desmontado de futuros trabajos de mantenimiento; construido según CTE e instrucciones del fabricante. Medida la unidad terminada y rematada.|
+~C|13SWW0003A|m2|PINTURA DUROPLÁSTICA DE RESINAS DE POLIURETANO S/PERFILES METÁLICOS|13.76|281221|0|
+~D|13SWW0003A|TO01000\1\0.4\PW00100\1\0.25\PX00600\1\0.55\WW00400\1\1\|
+~T|13SWW0003A|Pintura duroplástica con una capa de imprimación de pintura epoxi de capa gruesa y dos manos a base de resinas de poliuretano alifático, de dos componentes, sobre perfiles metálicos; previo raspado de óxido mediante cepillo metálico  y limpieza del soporte. Medida la superficie ejecutada según el desarrollo superficial de cada perfil.|
+~C|15EPP00023A|m|PREINSTALACIÓN CIRCUITO ALUMBRADO BAJO T. PVC|13.72|160122|0|
+~D|15EPP00023A|TO01800\1\0.035\TP00100\1\0.4\AA00300\1\0.06\IE02200\1\0\IE12400\1\1.01\ME00400\1\0.015\MR00200\1\0.264\WW00300\1\0.25\WW00400\1\0.25\|
+~T|15EPP00023A|Circuito para alumbrado público, instalado con cable de cobre de 4 conductores H07V-K de 6 mm2 de sección nominal mínima enterrado y aislado bajo tubo de PVC flexible, corrugado de 48 mm de diámetro, en zanja no menor de 60 cm de profundidad con lecho de arena, incluso conexiones, señalización, excavación y relleno; construido según Ordenanza Municipal y REBT. Medida la longitud ejecutada.|
+~C|15EPP0023A|m|CIRCUITO ALUMBRADO 4x6 mm2 BAJO T. PVC|23.26|160122|0|
+~D|15EPP0023A|TO01800\1\0.035\TP00100\1\0.45\AA00300\1\0.06\IE02200\1\4.04\IE12400\1\1.01\ME00400\1\0.015\MR00200\1\0.264\WW00300\1\0.25\WW00400\1\0.25\|
+~T|15EPP0023A|Circuito para alumbrado público, instalado con cable de cobre de 4 conductores H07V-K de 6 mm2 de sección nominal mínima enterrado y aislado bajo tubo de PVC flexible, corrugado de 48 mm de diámetro, en zanja no menor de 60 cm de profundidad con lecho de arena, incluso conexiones, señalización, excavación y relleno; construido según Ordenanza Municipal y REBT. Medida la longitud ejecutada.|
+~C|15EPP0060A|u|CUADRO DE ALUMBRADO PÚBLICO EMPOTRADO|645.75|281221|0|
+~D|15EPP0060A|TO01800\1\6\TP00100\1\0.1\IE08600\1\1\IE09900\1\1\IE10300\1\2\IE11200\1\1\IE11300\1\1\UE00200\1\1\WW00300\1\10\WW00400\1\2\|
+~T|15EPP0060A|Cuadro de alumbrado público empotrado, formado por: armario metálico equipado con perfilería porta-equipos, puerta con cerradura universal, módulos para alojamiento de contador, interruptor horario, diferencial y automáticos magnetotérmicos, incluso conexiones, pequeño material y ayudas de albañilería. Medida la cantidad ejecutada.|
+~C|15JAA0000A|u|TRANSPORTE Y PLANTACIÓN DE ARBOL DE DIVERSO PORTE s/D.F. SERVIDO CON CEPELLÓN|46.73|160122|0|
+~D|15JAA0000A|TO00800\1\0.5\TP00100\1\0.52\UJ00100\1\0.002\UJ01800\1\0.5\UJ02000\1\1\MK00100\1\0.15\ME00400\1\0.13\|
+~T|15JAA0000A|Transporte y Plantación de árbol, seleccionado por la Dirección Facultativa, según altura y grosor, servido con cepellón por el Centro Agropecuario Provincial, sin incluir este, solo la carga y transporte a obra, incluso apertura de hoyo de 1x1 m, extracción de tierras, plantación, relleno de tierra vegetal, suministro de abonos, tutor de madera de castaño de 2,75 m de altura, conservación y riegos. Medida la cantidad ejecutada.|
+~C|15JAA0001A|u|ÁRBOL GRAN PORTE, HOJA CADUCA, TIPO ALMEZ O EQUIVALENTE DE 16/17 cm. DIAM.TRONCO|1186.77|160122|0|
+~D|15JAA0001A|TO00800\1\0.4\TP00100\1\0.52\UJ00100\1\0.002\UJ00200A\1\1\UJ01800\1\1\ME00400\1\0.13\|
+~T|15JAA0001A|Árbol de gran porte de hoja caduca, servido a raíz desnuda protegida, con diámetro de tronco entre 16/17 cm. tipo Almez o equivalente a elegir por la DF, incluso apertura de hoyo de 1x1 m, extracción de tierras, plantación y relleno de tierra vegetal, suministro de abonos, conservación y riegos. Medida la cantidad ejecutada.|
+~C|15JAA9013A|u|ÁRBOL PEQUEÑO PORTE, HOJA PERENNE, TIPO MADROÑO O EQUIVALENTE DE 5/6 cm. DIAM.TRONCO|81.35|160122|0|
+~D|15JAA9013A|GW00100\1\0.5\ME00400\1\0.008\TO00800\1\0.072\TP00100\1\0.282\UJ00100\1\0.002\UJ01800\1\0.098\UJ01900\1\1\UJ0217A\1\1\|
+~T|15JAA9013A|Plantación de árbol de pequeño porte, de hoja perenne, con diámetro de tronco entre 5/6 cm. a elegir por la DF, tipo madroño, naranjo o equivalente, suministrado en contenedor o cepellón, en hoyo de plantación de forma de cubeta tronco-cónica, abierto en terreno compacto, por medios manuales incluido replanteo, presentación de la planta, retirada a acopio intermedio o extendido de la tierra existente según calidad de la misma, relleno y apisonado del fondo del hoyo, en su caso, para evitar asentamientos de la planta, relleno lateral y apisonado moderado , suministro de abonos, tutor de madera de castaño de 2m de altura, primer riego y mantenimiento hasta entrega de la obra. Medida la unidad ejecutada.|
+~C|15JTT00002|m2|SUMINISTRO DE "STENOTAPHRUM" PARA CESPED|13.64|160122|0|
+~D|15JTT00002|TO00800\1\0.1\TP00100\1\0.3\UJ00100\1\0.004\UJ01200\1\0.05\UJ01700\1\1\UJ01800\1\0.2\|
+~T|15JTT00002|Suministro de stenotaphrum y mezclas de semillas especiales para la formación de un césped permanente, incluso cava de las tierras y preparación del terreno, nivelación, refino, siembra, mantillo, abonos, conservación y riegos. Medida la superficie ejecutada.|
+~C|15JTT00010A|m2|VEGETACIÓN TAPIZANTE, TIPO HIEDRA Y ARBUSTO BAJO|22.52|160122|0|
+~D|15JTT00010A|TO00800\1\0.1\TP00100\1\0.3\UJ00100\1\0.004\UJ01200\1\0.05\UJ01800\1\0.2\UJ03100\1\1\|
+~T|15JTT00010A|Vegetación tapizante, coberturas, suculentas y trepadoras, tipo hiedra y arbusto bajo o equivalente, colocándose arbustos de 0.50 a 0.70cm de altura, 1 por m2 y los arbustos bajos 2 por m2, incluso malla geotextil de fibras sintéticas filtrante antirraices en su parte inferior y laterales. Medida la superficie ejecutada en proyección horizontal.|
+~C|15JWW9003A|m3|TIERRA VEGETAL EN FORMACION PARTERRE EXT. MANUAL|25.02|160122|0|
+~D|15JWW9003A|TO00800\1\0.2\TP00100\1\0.4\QW00805A\1\0.8\UJ01800\1\1.15\|
+~T|15JWW9003A|Tierra vegetal en formación de parterre con extendido manual, cribada y suministrada a granel para formación de capa uniforme, realizada sobre capa separadora de tejido antipunzonamiento de 150 gr/m2. Medido el volumen ejecutado.|
+~C|15PPP0002A|m2|EMPEDRADO ARTÍSTICO DE 6 cm CON CANTO RODADO DE 80 mm|114.66|130409|0|
+~D|15PPP0002A|ATC00100\1\2.3\P08PR010N\1\0.11\AGM00100\1\0.015\AGM00300\1\0.062\|
+~T|15PPP0002A|Empedrado artístico (con disposición geométrica) con canto rodado seleccionado de 80 mm de tamaño medio y de forma plana predominantemente, colocado a tizón, en dos tonos de gris a elegir por la DF, asentado sobre capa de mortero M10 (1:4), en seco, de 6 cm de espesor, incluso p.p. de enlechado con mortero (1:1). Medida la superficie ejecutada. Diseño conforme a planimetría del proyecto.|
+~C|15PPP9011A|m2|PAVIMENTO LOSAS DE CALIZA TINA o E.S.C.T.E. de 20x20x6 cm. PRECORTE TACOS 2X2|149.75|051222|0|
+~D|15PPP9011A|TO02100\1\0.5\TO02200\1\0.2\TP00100\1\0.4\AGM00100\1\0.025\AGM00300\1\0.01\LOSAC.TINA\1\1\|
+~T|15PPP9011A|Pavimento con losas de Caliza TINA o equivalente de similares características técnicas y estéticas, E.S.C.T.E.; de 20x20 cm y 6 cm de espesor, con precorte tacos 2x2, asentado sobre capa de mortero M10 (1:4), incluso p.p. de enlechado con mortero (1:1) y avitolado. Medida la superficie ejecutada.|
+~C|17RRR00520N|m3|RETIRADA DE RESIDUOS MIXTOS HORM. Y CERAM N.P. A PLANTA DE VALORIZ. 15 km|23.37|190122|0|
+~D|17RRR00520N|AER00100\1\1\ME00300\1\0.02\MK00100\1\0.3\EH00140N\1\1\|
+~T|17RRR00520N|Retirada de residuos mixtos de hormigón y cerámicos en obra de nueva planta a planta de valorización situada a una distancia máxima de 15 km, formada por: transporte interior, carga, transporte a planta, descarga y canon de gestión. Medido el volumen esponjado.|
+~C|17TTT00110|m3|RETIRADA DE TIERRAS INERTES N.P. A VERTEDERO AUTORIZADO 10 km|9.4|281221|0|
+~D|17TTT00110|ET00100\1\1\ME00300\1\0.02\MK00100\1\0.2\|
+~T|17TTT00110|Retirada de tierras inertes en obra de nueva planta a vertedero autorizado situado a una distancia máxima de 10 km, formada por: selección, carga, transporte, descarga y canon de vertido. Medido el volumen esponjado.|
+~C|21PEEE00006|m2|PINTURA ESMALTE SINTÉTICO S/CERRAJERÍA METÁLICA|7.48|160122|0|
+~D|21PEEE00006|TO01000\1\0.2\PE00200\1\0.15\PI00300\1\0.099\PW00100\1\0.033\WW00400\1\0.266\|
+~T|21PEEE00006|Pintura al esmalte sintético sobre cerrajería metálica, formada por: rascado y limpieza de óxidos, imprimación anticorrosiva y dos manos de color. Medida a tres caras.|
+~C|21PEPP00001|m2|PINTURA PÉTREA LISA AL CEMENTO|5.85|160122|0|
+~D|21PEPP00001|TO01000\1\0.15\PA00200\1\0.9\WW00400\1\0.4\|
+~T|21PEPP00001|Pintura pétrea lisa al cemento sobre paramentos verticales y horizontales de ladrillo o cemento, formada por: limpieza del soporte, mano de fondo y mano de acabado. Medida la superficie ejecutada.|
+~C|AA00200|m3|ARENA FINA|17.85|051222|3|
+~T|AA00200|Medido el volumen aparente útil descargado|
+~C|AA00300|m3|ARENA GRUESA|13.9|051222|3|
+~T|AA00300|Medido el volumen aparente útil descargado|
+~C|AER00100|m3|TRANSPORTE INTERIOR MECANICO DE RESIDUOS MIXTOS A 100 m|3.69|051222|0|
+~D|AER00100|ME00400\1\0.017\MK00300\1\0.11\TP00100\1\0.1\|
+~T|AER00100|Transporte interior mecánico de residuos mixtos a 100 m.|
+~C|AG00100|m3|GRAVA|15|051222|3|
+~T|AG00100|Medido el volumen aparente útil descargado|
+~C|AG00300|m3|GRAVA DIÁM. 30/40 mm|14.82|051222|3|
+~T|AG00300|Medido el volumen aparente útil descargado|
+~C|AGL00100|m3|LECHADA DE CEMENTO CEM II/A-L 32,5 N|163.38|051222|3|
+~D|AGL00100|TP00100\1\3.605\GC00200\1\0.515\GW00100\1\0.891\|
+~T|AGL00100|Lechada de cemento CEM II/A-L 32,5 N, envasado, confeccionada a mano, según UNE-EN 197-1:2000.|
+~C|AGM00100|m3|MORTERO DE CEMENTO CEM II/A-L 32,5 N (1:1)|188.34|051222|3|
+~D|AGM00100|TP00100\1\1.03\AA00200\1\0.7\GC00200\1\0.948\GW00100\1\0.278\|
+~T|AGM00100|Mortero de cemento CEM II/A-L 32,5 N (1:1), según UNE-EN 998-2:2004.|
+~C|AGM00200|m3|MORTERO DE CEMENTO M15 (1:3) CEM II/A-L 32,5 N|109.97|051222|3|
+~D|AGM00200|TP00100\1\1.03\AA00300\1\1.004\GC00200\1\0.453\GW00100\1\0.268\|
+~T|AGM00200|Mortero de cemento CEM II/A-L 32,5 N, tipo M15 (1:3), con una resistencia a compresión de 15 N/mm2, según UNE-EN 998-2:2004.|
+~C|AGM00300|m3|MORTERO DE CEMENTO M10 (1:4) CEM II/A-L 32,5 N|95.93|051222|3|
+~D|AGM00300|TP00100\1\1.03\AA00300\1\1.061\GC00200\1\0.361\GW00100\1\0.268\|
+~T|AGM00300|Mortero de cemento CEM II/A-L 32,5 N, tipo M10 (1:4), con una resistencia a compresión de 10 N/mm2, según UNE-EN 998-2:2004.|
+~C|AGM00500|m3|MORTERO DE CEMENTO M5 (1:6) CEM II/A-L 32,5 N|79.89|051222|3|
+~D|AGM00500|TP00100\1\1.03\AA00300\1\1.102\GC00200\1\0.258\GW00100\1\0.263\|
+~T|AGM00500|Mortero de cemento CEM II/A-L 32,5 N, tipo M5 (1:6), con una resistencia a compresión de 5 N/mm2, según UNE-EN 998-2:2004.|
+~C|AGM00500N|kg|MORTERO HIDRÓFUGO E IMPERMEABLE  DE CEMENTO Y CAL|0.5|090718|3|
+~C|AGM00800|m3|MORTERO DE CEMENTO M5 (1:6) CEM II/A-L 32,5 N + PLAST.|83.39|051222|3|
+~D|AGM00800|TP00100\1\1.03\AA00300\1\1.102\GA00200\1\1.288\GC00200\1\0.258\GW00100\1\0.263\|
+~T|AGM00800|Mortero de cemento CEM II/A-L 32,5 N, tipo M5 (1:6), con adición de plastificante, con una resistencia a compresión de 5 N/mm2, según UNE-EN 998-2:2004.|
+~C|AGM01600|m3|MORTERO BASTARDO M10 (1:0,5:4) CEM II/A-L 32,5 N Y CAL|174.78|051222|0|
+~D|AGM01600|TP00100\1\1.236\AA00300\1\1.38\GC00200\1\0.38\GK00100\1\0.19\GW00100\1\0.2\|
+~T|AGM01600|Mortero bastardo de cemento CEM II/A-L 32,5 N, cal aérea apagada y arena de río, tipo M10 (1:0,5:4), con una resistencia a compresión de 5 N/mm2, según UNE-EN 998-2:2004.|
+~C|ATC00100|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 1ª Y PEÓN ESP.|45.47|060226|1|
+~D|ATC00100|TO00100\1\1\TP00100\1\1\|
+~T|ATC00100|Cuadrilla albañilería, formada por oficial 1ª y peón especial.|
+~C|ATC00200|h|CUADRILLA ALBAÑILERÍA, FORMADA POR OFICIAL 2ª Y PEÓN ESP.|44.68|060226|1|
+~D|ATC00200|TO02200\1\1\TP00100\1\1\|
+~T|ATC00200|Cuadrilla albañilería, formada por oficial 2ª y peón especial.|
+~C|ATC00400|h|CUADRILLA FORMADA POR OFICIAL 1ª INSTALADOR Y AYUDANTE|45.58|150224|1|
+~D|ATC00400|TA00200\1\1\TO02000\1\1\|
+~T|ATC00400|Cuadrilla formada por un oficial 1ª instalador y ayudante especialista.|
+~C|AW00200|m3|ZAHORRA NATURAL|18.71|051222|3|
+~T|AW00200|Medido el volumen aparente útil descargado|
+~C|CA00220|kg|ACERO B 400 S|0.8|051222|3|
+~T|CA00220|Medido el peso real útil descargado|
+~C|CA00320|kg|ACERO B 500 S|0.95|051222|3|
+~T|CA00320|Medido el peso real útil descargado|
+~C|CA00620|kg|ACERO ELECTROSOLDADO ME B 500 T EN MALLA|1.2|051222|3|
+~T|CA00620|Medido el peso real útil descargado|
+~C|CA00700|kg|ACERO S 275 JR, EN CHAPA ELABORADO Y PINTADO|1.45|051222|3|
+~T|CA00700|Medido el peso real útil descargado|
+~C|CA01600|kg|ACERO PERFILES S 275 JR, SOPORTES SIMPLES|1.05|051222|3|
+~T|CA01600|Medido el peso real útil descargado|
+~C|CA01700|kg|ALAMBRE DE ATAR|1.5|051222|3|
+~T|CA01700|Medido el peso real útil descargado|
+~C|CA02501A|u|SOPORTE OCULTO ACERO INOX. TORNILLO PASANTE|25|021224|3|
+~T|CA02501A|Medido el peso real útil descargado|
+~C|CA1022A|kg|ACERO B 500|0.8|051222|3|
+~T|CA1022A|Medido el peso real útil descargado|
+~C|CA80120A|kg|ACERO PERFIL Y/O TUBULAR LAMINADO S 275 JR|1.55|060226|3|
+~T|CA80120A|Medido el peso real útil descargado|
+~C|CE80000|u|PUNTAL METÁLICO TELESC. HASTA 3 m (PARA 150 USOS)|21.87|051222|3|
+~T|CE80000|Medida la cantidad útil descargada|
+~C|CH02920|m3|HORMIGÓN HA-25/P/20/XC2, SUMINISTRADO|109|060226|3|
+~T|CH02920|Medido el volumen fresco útil descargado|
+~C|CH03020|m3|HORMIGÓN HA-25/P/40/XC2, SUMINISTRADO|109|150224|3|
+~T|CH03020|Medido el volumen fresco útil descargado|
+~C|CH03145|m3|HORMIGÓN HA-30/F/20/XC3, SUMINISTRADO|116|150224|3|
+~T|CH03145|Medido el volumen fresco útil descargado|
+~C|CH04020|m3|HORMIGÓN HM-20/P/20/X0, SUMINISTRADO|104|150224|3|
+~T|CH04020|Medido el volumen fresco útil descargado|
+~C|CH04120|m3|HORMIGÓN HM-20/P/40/X0, SUMINISTRADO|104|150224|3|
+~T|CH04120|Medido el volumen fresco útil descargado|
+~C|CM00200|m3|MADERA DE PINO EN TABLA|412.45|051222|3|
+~T|CM00200|Medido el volumen teórico útil descargado|
+~C|CM00900|m2|TABLERO AGLOMERADO PROTEGIDO|10.42|281221|3|
+~T|CM00900|Medida la superficie capaz útil descargada|
+~C|CM05000A|m3|MADERA LAMINADA TRATADA Y CURADA EN AUTOCLAVE|1628.62|281221|3|
+~T|CM05000A|Medido el volumen teórico útil descargado|
+~C|CW00600|l|DESENCOFRANTE|1.85|051222|3|
+~T|CW00600|Medida la cantidad útil descargada|
+~C|D25RY005GIC|u|PUNTO DE CONSUMO FRÍA TOMA DE AGUA|28.27|220211|0|
+~D|D25RY005GIC|TO01900\1\0.25\U24YA005\1\3\U24YD105\1\1\U24YD005\1\1\U25AA006\1\1\U25DA006\1\1\|
+~T|D25RY005GIC|Instalación de fontanería para una toma de agua genérica, realizada con tubería multicapa  PERT-AL-PERT para la red de agua fría, utilizando el sistema  M-Fitting para su conexión, totalmente terminada según CTE/ DB-HS 4 suministro de agua, sin incluir grifería.|
+~C|D36OG500|m|TUBERÍA POLIETILENO AD 20/10 ATM|8.8|220211|0|
+~D|D36OG500|TO00100\1\0.1\TA00100\1\0.1\U04AA001\1\0.21\U24RA001\1\1.05\|
+~T|D36OG500|Tubería de polietileno alta densidad de D=20 mm. apta para uso alimentario, para presión de trabajo de 10 atmósferas, incluso p.p. de piezas especiales, junta, excavación, cama de arena de 20 cm., rasanteo de la misma, colocación de la tubería, relleno de arena de 15 cm., y terminación de relleno con tierra procedente de excavación, totalmente colocada.|
+~C|D36OG505|m|TUBERÍA POLIETILENO AD 25/10 ATM|8.74|220211|0|
+~D|D36OG505|TO00100\1\0.1\TA00100\1\0.1\U04AA001\1\0.21\U37OG505\1\1.05\|
+~T|D36OG505|Tubería de polietileno alta densidad de D=25 mm. apta para uso alimentario, para presión de trabajo de 10 atmósferas, incluso p.p. de piezas especiales, junta, excavación, cama de arena de 20 cm., rasanteo de la misma, colocación de la tubería, relleno de arena de 15 cm., y terminación de relleno con tierra procedente de excavación, totalmente colocada.|
+~C|D36OG510|m|TUBERÍA POLIETILENO AD 32/10 ATM|8.97|220211|0|
+~D|D36OG510|TO00100\1\0.1\TA00100\1\0.1\U04AA001\1\0.21\U37OG510\1\1.05\|
+~T|D36OG510|Tubería de polietileno alta densidad de D=32 mm. apta para uso alimentario, para presión de trabajo de 10 atmósferas, incluso p.p. de piezas especiales, junta, excavación, cama de arena de 20 cm., rasanteo de la misma, colocación de la tubería, relleno de arena de 15 cm., y terminación de relleno con tierra procedente de excavación, totalmente colocada.|
+~C|D36PA032|u|VÁLVULA DE BOLA DN=32 mm.|209.58|220211|0|
+~D|D36PA032|ATC00400\1\2.1\U37PG032\1\1\CH04120\1\0.104\AGM00500\1\0.079\FL01300\1\0.13\AGM00200\1\0.007\U05DA090\1\1\|
+~T|D36PA032|Válvula de bola de bronce para tubería de polietileno de 40 mm., provista de cuadradillo de maniobra de 30x30, modelo BV-05-34 de BELGICAST o E.S.C.T.E., PN 25, DN = 32 mm., colocada en arqueta de registro de 30x30 cm. de medidas interiores, construida con fábrica de ladrillo macizo tosco de 1 pie de espesor, recibido con mortero de cemento M5 según UNE-EN 998-2, colocado sobre solera de hormigón HM-20 N/mm2., enfoscada y bruñida por el interior con mortero de cemento M15, cerco y tapa de fundición dúctil C-250, i/ excavación y relleno perimetral posterior, dado de anclaje y accesorios, colocada y probada.|
+~C|DMX010|m²|Demolición de pavimento exterior de adoquines.|10.13||0|
+~D|DMX010|mq05mai030\1\0.242\mq05pdm010a\1\0.121\mo112\1\0.127\mo113\1\0.238\%0200\1\0.02\|
+~T|DMX010|Demolición de pavimento exterior de adoquines y capa de mortero, con martillo neumático, y carga manual sobre camión o contenedor.
+Criterio de valoración económica: El precio no incluye la demolición de la base soporte.
+Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor.
+Criterio de medición de proyecto: Superficie medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente demolida según especificaciones de Proyecto.|
+~C|DMX021|m2|DEMOLICIÓN DE SOLERA O PAVIMENTO DE HORMIGÓN.|8.5|060226|0|
+~D|DMX021|TP00100\1\0.31\mq05mai030\1\0.186\mq05pdm010a\1\0.186\|
+~T|DMX021|Demolición de solera o pavimento de hormigón ligeramente armado de hasta 15 cm de espesor, con martillo neumático, y carga manual. Incluye: Demolición del elemento, Fragmentación de los escombros en piezas manejables, Retirada y acopio de escombros, Limpieza de los restos de obra, Carga manual de escombros. Medida la superficie realmente demolida según especificaciones de Proyecto.|
+~C|DMX100A|m2|DEMOLICIÓN DE PAVIMENTO EXTERIOR ABSORBEDOR DE IMPACTOS, DE CAUCHO|8.8|060226|0|
+~D|DMX100A|TP00100\1\0.4\|
+~T|DMX100A|Demolición de pavimento exterior absorbedor de impactos, realizado de caucho, con medios manuales, y transporte interior hasta punto de carga sobre camión o contenedor. Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Medida la superficie demolida según documentación gráfica de Proyecto.|
+~C|E10PA010A|m|PAVIMENTO PIEZA PREFABRICADA HORMIGÓN HA-25 EN PIEZAS DE 200 y 40 cm de 40x10 cm. SECCIÓN|49.71|051222|0|
+~D|E10PA010A|TO02100\1\0.25\TA00100\1\0.25\TP00100\1\0.1\P08J010A\1\1.08\AA00200\1\0.01\AGL00100\1\0.001\AGM00800\1\0.025\|
+~T|E10PA010A|Solado de pieza prefabricada de hormigón armado HA-25 acabado liso de 10 cm. de espesor en piezas de medidas 200x40 cm y 40x40 cm, recibido con mortero M10 (1:4), en seco, i/rejuntado con lechada de cemento cem. II/A-L 32,5 N y limpieza. Según condiciones del CTE, recogidas en el Pliego de Condiciones y en el plano correspondiente. Incluso piezas de formato especial en encuentros y taladros para arquetas y luminarias de suelo. Medida la superficie ejecutada.|
+~C|E10PA013A|m|CANAL RIGOLA PIEZA PREFABRICADA HORMIGÓN HA-25 EN PIEZAS DE 240 cm y 40x15 cm. SECCIÓN|83.56|051222|0|
+~D|E10PA013A|TO02100\1\0.25\TA00100\1\0.25\TP00100\1\0.1\P08J013A\1\1.08\AA00200\1\0.01\AGL00100\1\0.001\AGM00800\1\0.025\|
+~T|E10PA013A|Canal tipo rigola de pieza prefabricada de hormigón armado HA-25 acabado liso de 15 cm. de espesor en piezas de medidas 240x40 cm, con sección según detalles en planos, recibido con mortero M10 (1:4), en seco, i/rejuntado con lechada de cemento cem. II/A-L 32,5 N y limpieza. Según condiciones del CTE, recogidas en el Pliego de Condiciones y en el plano correspondiente. Incluso piezas de formato especial en encuentros y taladros para arquetas y elementos de suelo. Medida la superficie ejecutada.|
+~C|EH00140N|m³|CANON GESTION DE RESIDUOS HORMIGÓN Y CERÁMICOS|7.53|190122|3|
+~T|EH00140N|Medido el volumen aparente descargado en almacén|
+~C|EMM020|Ud|Pieza para unión a cortante de extremo de viga o vigueta de madera.|191.26|060226|0|
+~D|EMM020|mt07emr030A\1\1\mt26amr030ba\1\60\mt26aqr020aa\1\60\mt26pmr010a\1\1.307\mo048\1\0.31\mo095\1\0.29\%0200\1\0.02\|
+~T|EMM020|Pieza metálica oculta de aleación de aluminio EN AW-6005-A, de 240 mm de altura, con perforaciones para su fijación a la viga o vigueta, fijada a la estructura portante de hormigón armado con 60 anclajes químicos estructurales mediante perforaciones, relleno de los orificios con inyección de resina de viniléster, libre de estireno, de dos componentes, y posterior inserción de varillas roscadas con tuercas y arandelas, de acero galvanizado calidad 5.8, según UNE-EN ISO 898-1, de 8 mm de diámetro y 110 mm de longitud, y fijada a la viga o a la vigueta con 60 pasadores lisos de acero galvanizado, de 12 mm de diámetro y 60 mm de longitud; para unión a cortante de extremo de viga o vigueta de madera.
+Incluye: Replanteo. Señalización de los puntos de anclaje. Colocación y fijación provisional de la pieza. Aplomado y nivelación definitivos. Fijación de la pieza a la estructura portante. Fijación de la pieza a la viga o a la vigueta.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|EMM020A|u|PLACA FIJACIÓN PARA UNIÓN A CORTANTE DE EXTREMO DE VIGA DE MADERA|121.9|160122|0|
+~D|EMM020A|TO01550\1\0.5\TA00300\1\0.5\mt07emr030A\1\1\mt26amr030ba\1\10\mt26aqr020aa\1\20\WW00400\1\10\|
+~X|EMM020A|INFORMACION_GENERADOR\0d01010600454d4d30323001000000000001000000000c00656d6d5f3032305f7072657300200000000000000000000000000000000000000001000000000000000000000003000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003a0000000000000000000000000000000000000000000000000000000000000000000000000000003a0000000000000000000000295c8fc2f528044001000000000000000000000000000000e83f0000000000000000333333333333e33f0000000000000000333333333333e33f00000000000000009a9999999999f13f0000000000000000333333333333e33f000000000101000000000000000000000000000000000000000000000000000000000000000000\|
+~G|EMM020A|1m03dq8rdEG98b00RZBGM7Md.png\||
+~T|EMM020A|Placa fijación de pieza metálica oculta de aleación de aluminio EN AW-6005-A, de 240 mm de altura, tipo ROTHOBLAAS o E.S.C.T.E., con perforaciones para su fijación a la viga, fijada a la estructura portante con clavos de acero galvanizado de alta adherencia, y fijada a la viga con pasadores lisos de acero galvanizado, de 12 mm de diámetro; para unión a cortante de extremo de viga, o para anclaje lateral de viga, según encuentro con paramento. Incluye: Replanteo. Señalización de los puntos de anclaje. Colocación y fijación provisional de la pieza. Aplomado y nivelación definitivos. Fijación de la pieza a la estructura portante. Fijación de la pieza a la viga. Medida las unidades ejecutadas, según documentación gráfica de Proyecto y las directrices de la D.F.|
+~C|ET00100|m3|CANON VERTIDO TIERRAS INERTES|1.07|281221|3|
+~T|ET00100|Medido el volumen aparente descargado en almacén|
+~C|FL01300|mu|LADRILLO CERÁM. PERF. TALADRO PEQUEÑO REVESTIR 24x11,5x5 cm|78.93|281221|3|
+~T|FL01300|Medida la cantidad útil descargada|
+~C|GA00200|l|PLASTIFICANTE|2.72|051222|3|
+~T|GA00200|Medida la cantidad útil descargada|
+~C|GC00200|t|CEMENTO CEM II/A-L 32,5 N EN SACOS|161.24|051222|3|
+~T|GC00200|Medido el peso útil descargado|
+~C|GK00100|t|CAL AÉREA APAGADA EN POLVO EN SACOS|352.15|051222|3|
+~T|GK00100|Medido el peso útil descargado|
+~C|GW00100|m3|AGUA POTABLE|1.16|051222|3|
+~C|IE02200|m|CABLE COBRE 1x6 mm2 H07V-K|2.09|051222|3|
+~T|IE02200|Medida la longitud útil descargada|
+~C|IE03800|kg|CABLE DE COBRE DESNUDO|6.32|051222|3|
+~T|IE03800|Medido el peso real útil descargado|
+~C|IE08600|u|INTERRUPTOR DIFERENCIAL II 40 A/30 mA TIPO AC|62.04|051222|3|
+~T|IE08600|Medida la cantidad útil descargada|
+~C|IE09900|u|INTERRUPTOR HORARIO AUTOMÁTICO|83.88|051222|3|
+~T|IE09900|Medida la cantidad útil descargada|
+~C|IE10300|u|INTERRUPTOR MAGNETOTÉRMICO II, DE 10-32 A|60.94|051222|3|
+~T|IE10300|Medida la cantidad útil descargada|
+~C|IE11200|u|MODULO HOMOLOGADO PARA ALOJAMIENTO DE CONTADOR|57.97|281221|3|
+~T|IE11200|Medida la cantidad útil descargada|
+~C|IE11300|u|PICA DE ACERO COBRIZADO (2 m) GRA.|22.55|051222|3|
+~T|IE11300|Medida la cantidad útil descargada|
+~C|IE11600|u|PUNTO DE PUESTA A TIERRA|13.14|051222|3|
+~T|IE11600|Medida la cantidad útil descargada|
+~C|IE12400|m|TUBO PVC FLEXIBLE CORRUGADO DIÁM. 48 mm|1.07|051222|3|
+~T|IE12400|Medida la longitud útil descargada|
+~C|IF22200|u|LLAVE PASO CROMADA 1" (22/25 mm) CALIDAD MEDIA|15.71|060226|3|
+~T|IF22200|Medida la cantidad útil descargada|
+~C|IFD005|u|GRUPO DE PRESIÓN FUENTE|639.8|060226|0|
+~D|IFD005|TO01900\1\4.325\TA00200\1\2.163\mt37bce140pa\1\1\mt37sve010d\1\2\mt37svr010c\1\1\mt37www050c\1\1\mt37www010\1\4\|
+~X|IFD005|eCO2\184.59\ce\3042.522\ce\2695.16\eCO2\209.35\|
+~T|IFD005|Grupo de presión fuente, modelo COMPACT AM/8G "EBARA" o E.S.C.T.E. para suministro de agua en aspiración con carga, formado por: electrobomba centrífuga multietapa horizontal, COMPACT AM/8, con una potencia de 0,6 kW, para una presión máxima de trabajo de 10 bar, temperatura máxima del líquido conducido 35°C según UNE-EN 60335-2-41, cuerpo de impulsión y soporte de hierro fundido, camisa externa de acero inoxidable AISI 304, impulsor y difusor de tecnopolímero, eje de acero inoxidable AISI 416, cierre mecánico de carbón/cerámica/NBR, motor asíncrono de 2 polos, aislamiento clase F, protección IP44, para alimentación monofásica a 230 V a 230 V y 50 Hz de frecuencia, condensador y protección termoamperimétrica de rearme automático incorporados, con regulación automática de presión mediante presurizador electrónico Watercontrol, y cable eléctrico de conexión con enchufe tipo shuko. Incluso tubos entre los distintos elementos y accesorios. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento. Sin incluir la instalación eléctrica. Incluye: Replanteo. Colocación y fijación del grupo de presión. Colocación y fijación de tuberías y accesorios. Conexionado. Puesta en marcha. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|IFD005R|u|GRUPO DE PRESIÓN RIEGO|635.6|060226|0|
+~D|IFD005R|TO01900\1\4.325\TA00200\1\2.163\mt37bce140pa\1\1\mt37sve010d\1\2\mt37svr010c\1\1\mt37www050c\1\1\mt37www010\1\1\|
+~X|IFD005R|eCO2\184.59\ce\2695.16\ce\3042.522\eCO2\209.35\|
+~T|IFD005R|Grupo de presión riego, modelo COMPACT AM/8G "EBARA" ó E.S.C.T.E., para suministro de agua en aspiración con carga, formado por: electrobomba centrífuga multietapa horizontal, COMPACT AM/8 ó E.S.C.T.E., con una potencia de 0,6 kW, para una presión máxima de trabajo de 10 bar, temperatura máxima del líquido conducido 35°C según UNE-EN 60335-2-41, cuerpo de impulsión y soporte de hierro fundido, camisa externa de acero inoxidable AISI 304, impulsor y difusor de tecnopolímero, eje de acero inoxidable AISI 416, cierre mecánico de carbón/cerámica/NBR, motor asíncrono de 2 polos, aislamiento clase F, protección IP44, para alimentación monofásica a 230 V a 230 V y 50 Hz de frecuencia, condensador y protección termoamperimétrica de rearme automático incorporados, con regulación automática de presión mediante presurizador electrónico Watercontrol, y cable eléctrico de conexión con enchufe tipo shuko. Incluso tubos entre los distintos elementos y accesorios. Totalmente montado, conexionado y puesto en marcha por la empresa instaladora para la comprobación de su correcto funcionamiento. Sin incluir la instalación eléctrica. Incluye: Replanteo. Colocación y fijación del grupo de presión. Colocación y fijación de tuberías y accesorios. Conexionado. Puesta en marcha. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|LOSAC.TINA|m2|LOSA CALIZA TINA o E.S.C.T.E. AL CORTE c/ PRECORTE 2X2|119|060226|3|
+~C|MALLAFVN|m²|MALLA FIBRA DE VIDRIO TEJIDA, CON IMPREGNACIÓN DE PVC, DE 10x10 mm, ANTIÁLCALIS, de 125 g/m²|1.55|310523|3|
+~C|MC00100|h|COMPRESOR DOS MARTILLOS|9.46|051222|2|
+~T|MC00100|Medidas las horas trabajables|
+~C|ME00300|h|PALA CARGADORA|35.54|051222|2|
+~T|ME00300|Medidas las horas trabajadas|
+~C|ME00400|h|RETROEXCAVADORA|52.09|051222|2|
+~T|ME00400|Medidas las horas trabajadas|
+~C|ME00500|h|RETROEXCAVADORA CON MARTILLO|91.99|051222|2|
+~T|ME00500|Medidas las horas trabajadas|
+~C|MK00100|h|CAMIÓN BASCULANTE|38.12|051222|2|
+~T|MK00100|Medidas las horas trabajadas|
+~C|MK00200|h|CAMIÓN CISTERNA|45.12|051222|2|
+~T|MK00200|Medidas las horas trabajadas|
+~C|MK00300|h|CARRETILLA MECÁNICA BASCULANTE 1 m3|5.44|051222|2|
+~T|MK00300|Medidas las horas trabajadas|
+~C|MN00100|h|MOTONIVELADORA|67.17|051222|2|
+~T|MN00100|Medidas las horas trabajadas|
+~C|MR00200|h|PISÓN MECÁNICO MANUAL|4.48|051222|2|
+~T|MR00200|Medidas las horas trabajadas|
+~C|MR00400|h|RULO VIBRATORIO|34.64|051222|2|
+~T|MR00400|Medidas las horas trabajadas|
+~C|MS00120|h|EQUIPO DE CORTE DE JUNTAS EN SOLERA DE HORMIGÓN|9.62|051222|2|
+~C|MV00100|h|VIBRADOR|1.82|051222|2|
+~T|MV00100|Medidas las horas trabajadas|
+~C|P08J010A|m|PAV. PREFABRICADO HORMIGÓN ARMADO EN PIEZAS DE 200/40 Y 40x10 CM.|31.19|060226|3|
+~C|P08J013A|m|CANAL-RIGOLA PIEZA PREFABRICADA HORMIGÓN ARMADO DE 240 Y 40x15 CM.|62.54|060226|3|
+~C|P08PR010N|m3|CANTO RODADO SELECCIONADO PLANO DOS TONOS DE GRIS|11.86|130409|3|
+~C|PA00200|kg|PASTA PÉTREA LISA|2.44|051222|3|
+~T|PA00200|Medido el peso útil descargado|
+~C|PALACIO_DUCAL_III.F##||INTERVENCIÓN EN EL PATIO PALACIO DUCAL - FASE III. EL CARPIO|229859.57|130409|0|
+~D|PALACIO_DUCAL_III.F##|001\1\1\002\1\1\003\1\1\004\1\1\005\1\1\006\1\1\007\1\1\008\1\1\009\1\1\010\1\1\011\1\1\|
+~X|PALACIO_DUCAL_III.F|ce\10779.1968\eCO2\709.765\eCO2\581.46\ce\8489.76\|
+~C|PE00200|kg|ESMALTE SINTÉTICO|10.5|051222|3|
+~T|PE00200|Medido el peso útil descargado|
+~C|PI00300|kg|IMPRIMACIÓN ANTIOXIDANTE|10.75|051222|3|
+~T|PI00300|Medido el peso útil descargado|
+~C|PSIM81034000-984|u|LEDFLEX 810.34 4000K IP20|152|300326|3|
+~G|PSIM81034000-984|BjW0x55Qp6NJAKX8iJCNIC13.jpg\||
+~C|PSIM81090024-139|u|FUENTE DE TENSIÓN 18W-24V|16.5|091225|3|
+~G|PSIM81090024-139|0WNDCh8PQDfJ3oM31N20yAxB.jpg\||
+~C|PSIM81090024-139_P|u|FUENTE DE TENSIÓN 18W-24V|16.59|091225|0|
+~D|PSIM81090024-139_P|PSIM81090024-139\1\1\PSIMECOE0.09\1\1\|
+~T|PSIM81090024-139_P|Fuente de tensión 18W/24V , para las tiras LedFlex 810 de SIMON entrega una potencia máxima de 18 W. Con una regulación ON-OFF y protección IP 20. Presenta unas dimensiones de 115x45x21 (largo x ancho x alto).PF > 0.80C / 220-240V.|
+~C|PSIM81200133-039|u|PERFILERÍA DE SUPERFICIE PARA LEDFLEX, ALUMINIO ANODIZADO|18.5|091225|3|
+~G|PSIM81200133-039|B8O3i825b7ldEg985Q92y9f5.jpg\||
+~T|PSIM81200133-039|Perfilería de superficie para LedFlex de SIMON fabricada en aluminio anodizado. Con una longitud de 2m y un peso de 0,157Kg/m es capaz de disipar hasta 20W/m. Proporciona una protección eficaz contra polvo, humedad y golpes. Perfilería idónea para montar en superficie junto al clip accesorio y con posibilidad de incorporar difusores opales o transparentes para conseguir el resultado estético deseado, además de tapas laterales ciegas o con agujero para el paso de cableado. Posibilidad de empotrado en combinación del clip con accesorio grapa 81270000-239.|
+~C|PSIM81200233-039-1|m|PERFILERÍA ANGULAR PARA LEDFLEX, ALUMINIO ANODIZADO|10.66|091225|0|
+~D|PSIM81200233-039-1|TO01800\1\0.06\PSIM81200133-039\1\0.5\|
+~T|PSIM81200233-039-1|Perfilería angular para LedFlex  fabricada en aluminio anodizado. Con una longitud de 2m y un peso de 0,337Kg/m es capaz de disipar hasta 23W/m. Proporciona una protección eficaz contra polvo, humedad y golpes. Perfilería idónea para montar en esquinas y superficies junto al clip accesorio, con posibilidad de incorporar difusores opales o de lente para conseguir el resultado estético deseado, además de tapas laterales ciegas o con agujero para el paso de cableado.|
+~C|PSIMECOE0.09|u|ECORAE|0.09|091225|3|
+~C|PW00100|l|DISOLVENTE|1.96|051222|3|
+~T|PW00100|Medido el volumen útil descargado|
+~C|PX00600|kg|PINTURA RESINAS POLIURETANO, DOS COMPONENTES|6.45|281221|3|
+~T|PX00600|Medido el peso útil descargado|
+~C|QW00800|m2|TEJIDO ANTIPUNZONAMIENTO 100 gr/m2|0.97|140122|3|
+~T|QW00800|Medida la superficie útil descargada|
+~C|QW00805A|m2|TEJIDO ANTIPUNZONAMIENTO 150 gr/m2|1.85|221025|3|
+~T|QW00805A|Medida la superficie útil descargada|
+~C|RLH020A|m2|TRATAMIENTO HIDRÓFUGO TRANSPARENTE PARA PAVIMENTOS Y HORMIGÓN VISTO|16.87|060226|0|
+~D|RLH020A|TO01000\1\0.25\mt18tss010A\1\0.6\|
+~T|RLH020A|Aplicación de tratamiento superficial de protección hidrófuga para pavimentos y elementos de hormigón visto y/o piedra natural, mediante impregnación hidrófuga incolora, a base de polímeros orgánicos en dispersión acuosa, aplicada en dos manos (rendimiento cada mano: 0,3 kg/m²). Incluso limpieza de la superficie soporte. Se medirá la superficie realmente ejecutada.|
+~C|RMA020|m2|TRATAMIENTO PROTECTOR LASUR AL AGUA PARA MADERA.|17.08|060226|0|
+~D|RMA020|mt27prj020a\1\0.231\mt27lsa030b\1\0.166\TO01000\1\0.36\TA00200\1\0.05\|
+~X|RMA020|ce\5.65901\eCO2\0.2374\m\0\|
+~T|RMA020|Aplicación manual de dos manos de LASUR al agua hidrófugo de secado rápido para exterior, incoloro, acabado satinado, sin diluir, (rendimiento: 0,083 l/m² cada mano); sobre superficie de revestimiento de vigas de madera, en exteriores. Incluso líquido protector incoloro para tratamiento preventivo contra insectos xilófagos, polillas y hongos de pudrición. Incluye: Aplicación del tratamiento. Aplicación de dos manos de acabado. Medida la superficie realmente ejecutada según especificaciones de Proyecto.|
+~C|RS06800A|m|SEPARADOR DE LATÓN PULIDO PARA PAVIMENTOS|8.17|060226|3|
+~T|RS06800A|Medida la longitud útil descargada|
+~C|RW03600A|m|CANAL MARMOL GRIS 30x15 cm CON REBAJE-CANAL DE 5 cm.|175|060226|3|
+~T|RW03600A|Medida la longitud útil descargada|
+~C|SA00700|m2|TAPA DE HORMIGÓN ARMADO CON CERCO|34.9|051222|3|
+~T|SA00700|Medida la superficie útil descargada|
+~C|SC00600|m|TUBO PVC DIÁM. 125 mm 4 kg/cm2|4.34|051222|3|
+~T|SC00600|Medida la longitud útil descargada|
+~C|SC00800|m|TUBO PVC DIÁM. 160 mm 4 kg/cm2|6|051222|3|
+~T|SC00800|Medida la longitud útil descargada|
+~C|SS00300|u|SUMIDERO SIFÓNICO PVC DIÁM. 110 mm|39.94|051222|3|
+~T|SS00300|Medida la cantidad útil descargada|
+~C|SW0070A|u|TAPA PERFILES ACERO RELLENABLE DEL PAVIMENTO PROYECTADO ROD.MEDIA|68.6|140122|3|
+~T|SW0070A|Medida la cantidad útil descargada|
+~C|TA00100|h|AYUDANTE|22.11|060226|1|
+~T|TA00100|Medidas las horas trabajadas|
+~C|TA00200|h|AYUDANTE ESPECIALISTA|22.11|060226|1|
+~T|TA00200|Medidas las horas trabajadas|
+~C|TA00300|h|AYUDANTE CARPINTERÍA|22.11|060226|1|
+~T|TA00300|Medidas las horas trabajadas|
+~C|TO00100|h|OF. 1ª ALBAÑILERÍA|23.47|060226|1|
+~T|TO00100|Medidas las horas trabajadas|
+~C|TO00400|h|OF. 1ª ENCOFRADOR|23.47|060226|1|
+~T|TO00400|Medidas las horas trabajadas|
+~C|TO00600|h|OF. 1ª FERRALLISTA|23.47|060226|1|
+~T|TO00600|Medidas las horas trabajadas|
+~C|TO00700|h|OF. 1ª IMPERMEABILIZADOR|23.47|060226|1|
+~T|TO00700|Medidas las horas trabajadas|
+~C|TO00800|h|OF. 1ª JARDINERO|23.47|060226|1|
+~T|TO00800|Medidas las horas trabajadas|
+~C|TO01000|h|OF. 1ª PINTOR|23.47|060226|1|
+~T|TO01000|Medidas las horas trabajadas|
+~C|TO01500|h|OF. 1ª CARPINTERÍA|23.47|060226|1|
+~T|TO01500|Medidas las horas trabajadas|
+~C|TO01550|h|OF. 1ª MONTADOR CARPINTERÍA|23.47|060226|1|
+~T|TO01550|Medidas las horas trabajadas|
+~C|TO01600|h|OF. 1ª CERRAJERO-CHAPISTA|23.47|060226|1|
+~T|TO01600|Medidas las horas trabajadas|
+~C|TO01700|h|OF. 1ª CRISTALERO|23.47|060226|1|
+~T|TO01700|Medidas las horas trabajadas|
+~C|TO01800|h|OF. 1ª ELECTRICISTA|23.47|060226|1|
+~T|TO01800|Medidas las horas trabajadas|
+~C|TO01900|h|OF. 1ª FONTANERO|22.73|060226|1|
+~T|TO01900|Medidas las horas trabajadas|
+~C|TO02000|h|OF. 1ª INSTALADOR|23.47|150224|1|
+~T|TO02000|Medidas las horas trabajadas|
+~C|TO02100|h|OFICIAL 1ª|23.47|060226|1|
+~T|TO02100|Medidas las horas trabajadas|
+~C|TO02200|h|OFICIAL 2ª|22.68|060226|1|
+~T|TO02200|Medidas las horas trabajadas|
+~C|TP00100|h|PEÓN ESPECIAL|22|060226|1|
+~T|TP00100|Medidas las horas trabajadas|
+~C|U04AA001|m3|ARENA DE RÍO (0-5MM)|18|220211|3|
+~C|U05AI011|m|TUBERIA DRENAJE PVC DOBLE PARED DN 160 MM|9.94|140325|3|
+~C|U05DA090|u|TAPA Y CERCO FUNDIC.30X30|28|220211|3|
+~C|U24RA001|m|TUB. POLIETILENO 10ATM 20 MM|0.44|220211|3|
+~C|U24YA005|m|TUBO  16X2 MM.|1.76|220211|3|
+~C|U24YD005|u|TÉ REDUCIDA 20X16X16|7.32|220211|3|
+~C|U24YD105|u|CODO SALIDA HEMBRA 16X1/2"|4.1|220211|3|
+~C|U25AA006|m|TUB. PVC EVAC. 110 MM. UNE EN 1329|2.82|220211|3|
+~C|U25DA006|u|CODO 87º M-H PVC EVAC. 110 MM.|3.07|220211|3|
+~C|U37OG505|Ml|TUB.POLIETIL.AD25/10ATM|0.38|220211|3|
+~C|U37OG510|Ml|Tub.polietil.AD32/10Atm|0.6|220211|3|
+~C|U37PG032|u|LLAVE DE ESFERA  1 1/4"|57.7|220211|3|
+~C|UE00200|u|ARMARIO METÁLICO PARA ALUMBRADO PÚBLICO|147.75|281221|3|
+~T|UE00200|Medida la cantidad útil descargada|
+~C|UJ00100|t|ABONOS|214.13|160122|3|
+~T|UJ00100|Medido el peso útil descargado|
+~C|UJ00200A|u|ÁRBOL SOMBRA HOJA CADUCA GRAN PORTE, TIPO ALMEZ O EQUIVALENTE|1150|060226|3|
+~T|UJ00200A|Medida la cantidad útil descargada|
+~C|UJ01200|m3|MANTILLO|17.69|160122|3|
+~T|UJ01200|Medido el volumen útil descargado|
+~C|UJ01700|m2|STENOTAPHINM Y MEZCLA DE SEMILLAS ESPECIALES|1.2|051222|3|
+~T|UJ01700|Medida la superficie útil descargada|
+~C|UJ01800|m3|TIERRA VEGETAL|8.74|160122|3|
+~T|UJ01800|Medido el volumen útil descargado|
+~C|UJ01900|u|TUTOR DE MADERA DE CASTAÑO 2 m|6.17|160122|3|
+~T|UJ01900|Medida la cantidad útil descargada|
+~C|UJ02000|u|TUTOR DE MADERA DE CASTAÑO 2,75 m|6.26|160122|3|
+~T|UJ02000|Medida la cantidad útil descargada|
+~C|UJ0217A|u|ÁRBOL PEQUEÑO PORTE, EN CEPELLÓN|65|060226|3|
+~T|UJ0217A|Medida la cantidad útil descargada|
+~C|UJ03100|M2|SEMILLAS PARA VEGETACIÓN TAPIZANTE|10.08|051222|3|
+~C|URA010|u|ACOMETIDA A LA RED DE RIEGO|302.74|220211|0|
+~D|URA010|TO00100\1\0.1\TA00100\1\0.1\TO01900\1\3.4\TA00200\1\0.85\CH04020\1\0.111\mt11arp100a\1\1\mt11arp050c\1\1\U04AA001\1\0.212\mt37tpa009a\1\15\mt37sve030b\1\1\mt37www105a\1\1\|
+~T|URA010|Acometida enterrada a la red de riego de 15 m de longitud, que une la red general de distribución de agua de riego de la empresa suministradora con la red de abastecimiento y distribución interior, formada por tubo de polietileno PE 40, de 20 mm de diámetro exterior, PN=10 atm y 2,8 mm de espesor, colocada sobre lecho de arena de 15 cm de espesor, en el fondo de la zanja previamente excavada, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 10 cm por encima de la generatriz superior de la tubería; collarín de toma en carga colocado sobre la red general de distribución que sirve de enlace entre la acometida y la red; llave de corte de 1/2" de diámetro con mando de cuadradillo colocada mediante unión roscada, situada fuera de los límites de la propiedad, alojada en arqueta prefabricada de polipropileno de 30x30x30 cm, colocada sobre solera de hormigón en masa HM-20/P/20/X0 de 15 cm de espesor. Incluso accesorios, y conexión a la red. Sin incluir la rotura y restauración del firme existente, la excavación ni el posterior relleno principal. Incluye: Replanteo y trazado de la acometida, coordinado con el resto de instalaciones o elementos que puedan tener interferencias. Vertido y compactación del hormigón en formación de solera. Colocación de la arqueta prefabricada. Vertido de la arena en el fondo de la zanja. Colocación de la tubería. Montaje de la llave de corte sobre la acometida. Colocación de la tapa. Ejecución del relleno envolvente. Empalme de la acometida con la red general del municipio. Comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|URD010|m|TUBERÍA DE ABASTECIMIENTO Y DISTRIBUCIÓN|8.72|220211|0|
+~D|URD010|TO00100\1\0.055\TA00100\1\0.055\U04AA001\1\0.095\mt37tpa030dc\1\1\|
+~T|URD010|Tubería de abastecimiento y distribución de agua de riego, formada por tubo de polietileno PE 40 de color negro con bandas de color azul, de 40 mm de diámetro exterior y 5,5 mm de espesor, PN=10 atm, enterrada, colocada sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 10 cm por encima de la generatriz superior de la tubería. Incluso accesorios de conexión. Criterio de valoración económica: El precio no incluye la excavación ni el relleno principal. Incluye: Replanteo y trazado. Vertido de la arena en el fondo de la zanja. Colocación de la tubería. Conexionado y comprobación de su correcto funcionamiento. Ejecución del relleno envolvente. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~C|URD020|m|TUBERÍA DE RIEGO POR GOTEO|2.71|171212|0|
+~D|URD020|TO01900\1\0.02\TA00200\1\0.05\mt48tpg020edc\1\1\|
+~T|URD020|Tubería de riego por goteo, formada por tubo de polietileno, color negro, de 25 mm de diámetro exterior, con goteros integrados, situados cada 50 cm. Incluso accesorios de conexión. Incluye: Replanteo y trazado. Colocación de la tubería. Conexionado y comprobación de su correcto funcionamiento. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~C|URE010|u|BOCA DE RIEGO|155.84|171212|0|
+~D|URE010|TO01900\1\0.3\TA00200\1\0.3\mt48wwg100a\1\1\mt37tpj023fe\1\1\mt37tpa030da\1\1\|
+~T|URE010|Boca de riego, formada por cuerpo y tapa de fundición con cerradura de cuadradillo, brida de entrada, llave de corte y racor de salida roscado macho de latón de 1 1/2" de diámetro, enterrada. Incluso accesorios de conexión a la tubería de abastecimiento y distribución. Incluye: Instalación en el terreno y conexión hidráulica a la tubería de abastecimiento y distribución. Relleno de la zanja. Limpieza hidráulica de la unidad. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|URE020|u|ASPERSOR AÉREO DE GIRO POR IMPACTO|45.55|171212|0|
+~D|URE020|TO01900\1\0.12\TA00200\1\0.3\mt48asp010b\1\1\mt37tpj023cb\1\1\mt48wwg200b\1\1\|
+~T|URE020|Aspersor aéreo de giro por impacto, de latón, con arco ajustable, radio de 10 a 37 m regulable con tornillo, conexión de 3/4" de diámetro. Incluso accesorios de conexión a la tubería de abastecimiento y distribución. Incluye: Instalación en el terreno y conexión hidráulica a la tubería de abastecimiento y distribución. Limpieza hidráulica de la unidad. Ajuste del caudal de agua. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|URE025|u|DIFUSOR AÉREO DE 1/2"|18.77|171212|0|
+~D|URE025|TO01900\1\0.11\TA00200\1\0.11\mt48wwg210a\1\1\mt48wwg220a\1\1\mt48dif010a\1\1\mt37tpj023ca\1\1\|
+~T|URE025|Difusor aéreo, de 1/2" de diámetro, formado por tobera difusora con arco ajustable, con caudal proporcional al sector regado y alcance regulable, adaptador de tobera y tubo de acero galvanizado. Incluso accesorios de conexión a la tubería de abastecimiento y distribución. Incluye: Instalación en el terreno y conexión hidráulica a la tubería de abastecimiento y distribución. Limpieza hidráulica de la unidad. Ajuste del caudal de agua. Realización de pruebas de servicio. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|URM010|u|ELECTROVÁLVULA|123.61|171212|0|
+~D|URM010|TO01900\1\0.21\TA00200\1\0.21\TO01800\1\0.1\mt48ele010a\1\1\mt48wwg010a\1\1\|
+~T|URM010|Electroválvula para riego, cuerpo de PVC y polipropileno, conexiones roscadas, de 1" de diámetro, alimentación del solenoide a 24 Vca, con posibilidad de apertura manual y regulador de caudal, con arqueta de plástico provista de tapa. Incluso accesorios de conexión a la tubería de abastecimiento y distribución, excavación y relleno posterior. Totalmente montada y conexionada. Incluye: Replanteo de la arqueta. Excavación con medios manuales. Colocación de la arqueta prefabricada. Alojamiento de la electroválvula. Realización de conexiones hidráulicas de la electroválvula a la tubería de abastecimiento y distribución. Conexión eléctrica con el cable de alimentación. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|URM020|u|SENSORES Y ESTACIONES METEOROLÓGICAS|881.97|171212|0|
+~D|URM020|TO01800\1\1.125\TA00200\1\0.375\mt48hun470b\1\1\|
+~T|URM020|Estación meteorológica reprogramadora automática de los tiempos de riego en función de la evapotranspiración del césped y de las plantas, conectable a programadores y formada por: anemómetro; plataforma de sensores de radiación solar, temperatura del aire, humedad relativa y pluviometría; y módulo de control electrónico e interfaz de usuario. Incluso accesorios de montaje y conexión con el programador. Totalmente montada y conexionada. Incluye: Montaje sobre soporte exterior. Conexionado eléctrico con el programador. Ajuste de funcionamiento. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|URM030|u|PROGRAMADOR ELECTRÓNICO PARA RIEGO AUTOMÁTICO|334.64|171212|0|
+~D|URM030|TO01800\1\1.429\TA00200\1\1.429\mt48pro040c\1\1\|
+~T|URM030|Programador electrónico para riego automático, para 9 estaciones, con 3 programas y 4 arranques diarios por programa, alimentación por transformador 230/24 V interno, con capacidad para poner en funcionamiento varias electroválvulas simultáneamente y colocación mural en exterior en armario estanco con llave. Incluso programación. Totalmente montado y conexionado. Incluye: Instalación en la superficie de la pared. Conexionado eléctrico con las electroválvulas. Conexionado eléctrico con el transformador. Programación. Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~C|URM040A|m|LÍNEA ELÉCTRICA MONOFÁSICA ALIMENTACIÓN A RIEGO|14.37|220211|0|
+~D|URM040A|TO00100\1\0.051\TA00100\1\0.051\TO01800\1\0.065\TA00200\1\0.065\U04AA001\1\0.086\mt35aia080ab\1\1\mt35cun010e1\1\3\mt35www010\1\0.2\MK00300\1\0.02\MR00200\1\0.055\MK00100\1\0.004\|
+~T|URM040A|Línea eléctrica monofásica enterrada para alimentación de electroválvulas y automatismos de riego, formada por cables unipolares con conductores de cobre, RZ1-K (AS) Cca-s1b,d1,a1 3G6 mm², siendo su tensión asignada de 0,6/1 kV, bajo tubo protector de polietileno de doble pared, de 50 mm de diámetro, resistencia a compresión mayor de 250 N, suministrado en rollo, colocado sobre lecho de arena de 10 cm de espesor, debidamente compactada y nivelada con pisón vibrante de guiado manual, relleno lateral compactando hasta los riñones y posterior relleno con la misma arena hasta 10 cm por encima de la generatriz superior de la tubería, sin incluir la excavación ni el posterior relleno principal de las zanjas. Totalmente montada y conexionada. Incluye: Replanteo y trazado de la línea. Eliminación de las tierras sueltas del fondo de la excavación. Vertido de arena en el fondo de la excavación. Colocación del tubo en la zanja. Tendido de cables. Conexionado. Ejecución del relleno envolvente. Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto. Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~C|USIM81034000-984|m|LEDFLEX 810.34 4000K IP20|31.83|091225|0|
+~D|USIM81034000-984|TO01800\1\0.06\PSIM81034000-984\1\0.2\PSIMECOE0.09\1\0.2\|
+~T|USIM81034000-984|Tira de LED, de alta eficiencia que busca maximizar el ahorro, optimizando el consumo energético hasta una los 140 lm/W. 5m de longitud, con 7,2W/m y una temperatura de color de 4000K ofreciendo un flujo de 1000 lm/m. Tiene un índice de reproducción cromática CRI80, densidad de 128 LED/m y una protección IP20. Con una PCB de 3oz de espesor, es capaz de asegurar la correcta disipación térmica y evitar caídas de tensión, prolongando la vida útil hasta 50.000h. Control de regulación PWM. L70: 35.000 h a 25ºC.|
+~C|VL00600|m2|LAMR. SEG. 2 LUNAS, INCOLORAS, 6 mm DOBLE LAM. BUT. INC.|74.42|281221|3|
+~T|VL00600|Medida la superficie útil descargada|
+~C|VW01500|m|PERFIL EN "U" DE NEOPRENO|0.4|030717|3|
+~T|VW01500|Medida la longitud útil descargada|
+~C|WW00300|u|MATERIAL COMPLEMENTARIO O PZAS. ESPECIALES|0.6|160122|3|
+~C|WW00400|u|PEQUEÑO MATERIAL|0.33|160122|3|
+~C|XI01100|m2|LÁMINA POLIETILENO 0,2 mm|0.69|281221|3|
+~T|XI01100|Medida la superficie útil descargada|
+~C|XI01800|m2|MEMBRANA BETÚN MODIF. ARM. DOBLE POLIETILENO 4 mm|7.66|281221|3|
+~T|XI01800|Medida la superficie útil descargada|
+~C|XT14000|m3|POLIESTIRENO PLANCHAS RIGIDAS, DENS. 12 kg/m3|207.34|281221|3|
+~T|XT14000|Medido el volumen útil descargado|
+~C|clorador.1|u|CLORADOR FUENTE|579.56|190517|0|
+~D|clorador.1|ATC00200\1\0.5\TO01900\1\3.5\TA00200\1\3.5\dae\1\1\|
+~T|clorador.1|Equipo de cloración digital y configurable modelo Invicta Basic Pro o E.S.C.T.E., para Redox, 1,5 Litros/hora incluyendo instrumento regulador y bomba dosificadora peristáltica, display de fácil lectura, punto de consigna, autocalibración y control de calidad de los electrodos. con p.p. de ayudas de albañilería,  Incluso tapa panelable metálica para incorporar revestimiento de fachada|
+~C|dade|u|SISTEMA AUTOMATICO DE LLENADO SONDAS|869.95|190517|0|
+~D|dade|TO01900\1\3.5\TA00200\1\3.5\djuo\1\1\sondas\1\1\|
+~T|dade|Sistema automático de llenado para fuente, consistente en sondas eléctricas de regulación de caudal con nivel de vaciado, arranque de bomba y parada de bomba por llenado y electroválvula de corte, incluso conexiones eléctricas, mecánicas y de fontanería, con p.p. de medios auxiliares y sistemas complementarios. Medida la unidad totalmente instalada.|
+~C|dae|UD|EQUIPO 1.5 LITROS + KIT SONDA REDOX|400.27|190517|3|
+~C|djuo|u|ELECTOVALVULA|450|190517|3|
+~C|mo048|h|Oficial 1ª montador de estructura de madera.|24.95||1|
+~T|mo048|Oficial 1ª montador de estructura de madera.|
+~C|mo095|h|Ayudante montador de estructura de madera.|23.68||1|
+~T|mo095|Ayudante montador de estructura de madera.|
+~C|mo112|h|Peón especializado construcción.|22.88||1|
+~T|mo112|Peón especializado construcción.|
+~C|mo113|h|Peón ordinario construcción.|22.51||1|
+~T|mo113|Peón ordinario construcción.|
+~C|mq05mai030|h|Martillo neumático.|4.66||2|
+~T|mq05mai030|Martillo neumático.|
+~C|mq05pdm010a|h|Compresor portátil eléctrico 2 m³/min de caudal.|4.35||2|
+~T|mq05pdm010a|Compresor portátil eléctrico 2 m³/min de caudal.|
+~C|mt07emr030A|u|PIEZA METÁLICA OCULTA ALEACIÓN ALUMINIO EN AW-6005-A, 300 MM DE ALTURA, CON PERFORACIONES|85|060226|3|
+~T|mt07emr030A|Pieza metálica oculta de aleación de aluminio EN AW-6005-A, de 240 mm de altura, con perforaciones para su fijación a la viga o vigueta.|
+~C|mt11arp050c|u|TAPA DE PVC, ARQUETA DE FONTANERÍA, CON CIERRE HERMÉTICO AL PASO DE LOS OLORES MEFÍTICOS|30.86|171212|3|
+~T|mt11arp050c|Tapa de PVC, para arquetas de fontanería de 30x30 cm, con cierre hermético al paso de los olores mefíticos.|
+~C|mt11arp100a|u|ARQUETA DE POLIPROPILENO, 30X30X30 CM.|50.43|171212|3|
+~T|mt11arp100a|Arqueta de polipropileno, 30x30x30 cm.|
+~C|mt18tss010A|kg|IMPREGNACIÓN HIDRÓFUGA INCOLORA DE POLÍMEROS ORGÁ., REPELENTE AL AGUA Y SUCIEDAD|18.34|060226|3|
+~T|mt18tss010A|Impregnación hidrófuga incolora, a base de polímeros orgánicos en dispersión acuosa, repelente del agua y la suciedad, para aplicación sobre superficies de hormigón o piedra natural.|
+~C|mt26amr030ba|u|PASADOR LISO DE ACERO GALVANIZADO, DE 12 MM DE DIÁMETRO Y 60 MM DE LONGITUD.|0.76||3|
+~T|mt26amr030ba|Pasador liso de acero galvanizado, de 12 mm de diámetro y 60 mm de longitud.|
+~C|mt26aqr020aa|u|ANCLAJE DE VARILLA ROSCADA DE ACERO GALVANIZADO 8 MM DE DIÁMETRO, Y 100 MM LARGO|0.16||3|
+~T|mt26aqr020aa|Anclaje compuesto por varilla roscada de acero galvanizado calidad 5.8, según UNE-EN ISO 898-1, de 8 mm de diámetro, y 110 mm de longitud, tuerca y arandela, para fijaciones sobre estructuras de hormigón.|
+~C|mt26pmr010a|Ud|Cartucho de resina de viniléster, libre de estireno, de dos componentes, de 300 ml, para aplicaciones estructurales.|25.03||3|
+~T|mt26pmr010a|Cartucho de resina de viniléster, libre de estireno, de dos componentes, de 300 ml, para aplicaciones estructurales.|
+~C|mt27lsa030b|l|Lasur al agua hidrófugo de secado rápido para exterior, incoloro, acabado satinado, con un agente biocida, contra hongos de manc|18.92||3|
+~X|mt27lsa030b|ce\32.838\eCO2\1.38\ler\17 09 04\m\1.04\v\0.000693\|
+~T|mt27lsa030b|Lasur al agua hidrófugo de secado rápido para exterior, incoloro, acabado satinado, con un agente biocida, contra hongos de mancha azul y moho, permeable al vapor de agua, con resistencia a los rayos UV y a la intemperie, para aplicar con pincel, brocha, rodillo o pistola, como tratamiento protector y decorativo.|
+~C|mt27prj020a|l|Líquido protector incoloro para tratamiento preventivo contra insectos xilófagos, polillas y hongos de pudrición para interior y|18.98||3|
+~X|mt27prj020a|ce\0.9\eCO2\0.036\ler\17 09 04\m\1\v\0.000667\|
+~T|mt27prj020a|Líquido protector incoloro para tratamiento preventivo contra insectos xilófagos, polillas y hongos de pudrición para interior y exterior, transparente e incoloro, aplicado por pulverización, pincelado o inmersión.|
+~C|mt35aia080ab|m|TUBO CURVABLE, SUM. EN ROLLO, DE POLIETILENO DOBLE PARED, DE COLOR NARANJA, 50 mm DIAM.|2|171212|3|
+~T|mt35aia080ab|Tubo curvable, suministrado en rollo, de polietileno de doble pared (interior lisa y exterior corrugada), de color naranja, de 50 mm de diámetro nominal, para canalización enterrada, resistencia a la compresión 250 N, con grado de protección IP549 según UNE 20324, con hilo guía incorporado. Según UNE-EN 61386-1, UNE-EN 61386-22 y UNE-EN 50086-2-4.|
+~C|mt35cun010e1|m|CABLE UNIPOLAR RZ1-K (AS), TENSIÓN 0,6/1 KV, REACCIÓN AL FUEGO CLASE CCA-S1B,D1,A1 S/ UNE-EN 50575|1.57|171212|3|
+~T|mt35cun010e1|Cable unipolar RZ1-K (AS), siendo su tensión asignada de 0,6/1 kV, reacción al fuego clase Cca-s1b,d1,a1 según UNE-EN 50575, con conductor de cobre clase 5 (-K) de 6 mm² de sección, con aislamiento de polietileno reticulado (R) y cubierta de compuesto termoplástico a base de poliolefina libre de halógenos con baja emisión de humos y gases corrosivos (Z1). Según UNE 21123-4.|
+~C|mt35www010|u|MATERIAL AUXILIAR PARA INSTALACIONES ELÉCTRICAS.|1.48|171212|3|
+~T|mt35www010|Material auxiliar para instalaciones eléctricas.|
+~C|mt37bce140pa|Ud|GRUPO PRESIÓN MODELO COMPACT AM/8G "EBARA" O E.S.C.T.E., PARA SUMINISTRO DE AGUA|431||3|
+~X|mt37bce140pa|ce\347.362\eCO2\24.761\|
+~T|mt37bce140pa|Grupo de presión doméstico, modelo COMPACT AM/8G "EBARA", para suministro de agua en aspiración con carga, formado por: electrobomba centrífuga multietapa horizontal, COMPACT AM/8, con una potencia de 0,6 kW, para una presión máxima de trabajo de 10 bar, temperatura máxima del líquido conducido 35°C según UNE-EN 60335-2-41, cuerpo de impulsión y soporte de hierro fundido, camisa externa de acero inoxidable AISI 304, impulsor y difusor de tecnopolímero, eje de acero inoxidable AISI 416, cierre mecánico de carbón/cerámica/NBR, motor asíncrono de 2 polos, aislamiento clase F, protección IP44, para alimentación monofásica a 230 V a 230 V y 50 Hz de frecuencia, condensador y protección termoamperimétrica de rearme automático incorporados, con regulación automática de presión mediante presurizador electrónico Watercontrol, y cable eléctrico de conexión con enchufe tipo shuko.|
+~C|mt37sve010d|Ud|VÁLVULA DE ESFERA DE LATÓN NIQUELADO PARA ROSCAR DE 1".|12.15||3|
+~X|mt37sve010d|ce\843.399\eCO2\56.701\ce\843.399\eCO2\56.701\|
+~T|mt37sve010d|Válvula de esfera de latón niquelado para roscar de 1".|
+~C|mt37sve030b|u|VÁLVULA DE ESFERA DE LATÓN NIQUELADO PARA ROSCAR DE 1/2", CON MANDO DE CUADRADILLO|7.39|171212|3|
+~T|mt37sve030b|Válvula de esfera de latón niquelado para roscar de 1/2", con mando de cuadradillo.|
+~C|mt37svr010c|Ud|VÁLVULA DE RETENCIÓN DE LATÓN PARA ROSCAR DE 1".|8.08||3|
+~X|mt37svr010c|ce\852.184\eCO2\57.291\ce\852.184\eCO2\57.291\|
+~T|mt37svr010c|Válvula de retención de latón para roscar de 1".|
+~C|mt37tpa009a|m|ACOMETIDA POLIETILENO PE 40, 20 MM DIÁMETRO EXT., PN=10 ATM Y 2,8 MM ESP. S/UNE-EN 12201-2|1.08|171212|3|
+~T|mt37tpa009a|Acometida de polietileno PE 40, de 20 mm de diámetro exterior, PN=10 atm y 2,8 mm de espesor, según UNE-EN 12201-2, incluso accesorios de conexión y piezas especiales.|
+~C|mt37tpa030da|m|TUBO POLIETILENO PE 40 DE COLOR NEGRO, 40 MM DE DIÁM.EXTERIOR Y 5,5 MM DE ESPESOR, PN=10 ATM|4.09|171212|3|
+~C|mt37tpa030dc|m|TUBO DE POLIETILENO PE 40 COLOR NEGRO, DE 40 MM DIÁMETRO EXTERIOR Y 5,5 MM DE ESPESOR, PN=10 ATM|4.5|171212|3|
+~T|mt37tpa030dc|Tubo de polietileno PE 40 de color negro con bandas de color azul, de 40 mm de diámetro exterior y 5,5 mm de espesor, PN=10 atm, según UNE-EN 12201-2, con el precio incrementado el 10% en concepto de accesorios y piezas especiales.|
+~C|mt37tpj023ca|u|COLLARÍN DE TOMA PARA TUBO DE 32 MM DE DIÁMETRO EXTERIOR, CON TOMA ROSCADA DE 1/2"|2.6|171212|3|
+~T|mt37tpj023ca|Collarín de toma de PP con dos tornillos, para tubo de 32 mm de diámetro exterior, con toma para conexión roscada de 1/2" de diámetro, PN=16 atm, con juntas elásticas de EPDM, según UNE-EN ISO 15874-3.|
+~C|mt37tpj023cb|u|COLLARÍN DE TOMA PARA TUBO DE 32 MM DE DIÁMETRO EXTERIOR, CON TOMA ROSCADA DE 3/4"|2.62|171212|3|
+~T|mt37tpj023cb|Collarín de toma de PP con dos tornillos, para tubo de 32 mm de diámetro exterior, con toma para conexión roscada de 3/4" de diámetro, PN=16 atm, con juntas elásticas de EPDM, según UNE-EN ISO 15874-3.|
+~C|mt37tpj023fe|u|COLLARÍN DE TOMA, PARA TUBO DE 63 MM DE DIÁM.EXTERIOR, CONEXIÓN ROSCADA DE 1 1/2"|5.63|171212|3|
+~C|mt37www010|Ud|MATERIAL AUXILIAR PARA INSTALACIONES DE FONTANERÍA.|1.4||3|
+~T|mt37www010|Material auxiliar para instalaciones de fontanería.|
+~C|mt37www050c|Ud|MANGUITO ANTIVIBRACIÓN, DE GOMA, CON ROSCA DE 1", PARA PRESIÓN MÁXIMA DE 10 BAR.|24.69||3|
+~X|mt37www050c|ce\156.178\eCO2\13.896\ce\156.178\eCO2\13.896\|
+~T|mt37www050c|Manguito antivibración, de goma, con rosca de 1", para una presión máxima de trabajo de 10 bar.|
+~C|mt37www105a|u|COLLARÍN TOMA EN CARGA DE FUNDICIÓN DÚCTIL CON RECUBRIMIENTO EPOXI, PARA TUBOS DE 63 MM|81.87|171212|3|
+~T|mt37www105a|Collarín de toma en carga de fundición dúctil con recubrimiento de resina epoxi, para tubos de polietileno o de PVC de 63 mm de diámetro exterior, con toma para conexión roscada de 3/4" de diámetro, PN=16 atm, con juntas elásticas de EPDM.|
+~C|mt48asp010b|u|ASPERSOR AÉREO DE GIRO POR IMPACTO, DE LATÓN, RADIO DE 10 A 37 M REGULABLE, DE 3/4"|29.67|171212|3|
+~T|mt48asp010b|Aspersor aéreo de giro por impacto, de latón, con arco ajustable, radio de 10 a 37 m regulable con tornillo, conexión de 3/4" de diámetro, intervalo de presiones recomendado de 1,75 a 5 bar.|
+~C|mt48dif010a|u|TOBERA DIFUSORA ARCO AJUSTABLE, CAUDAL PROPORCIONAL AL SECTOR REGADO Y ALCANCE REGULABLE|2.65|171212|3|
+~T|mt48dif010a|Tobera difusora con arco ajustable, con caudal proporcional al sector regado y alcance regulable, conexión de 1/2" de diámetro.|
+~C|mt48ele010a|u|ELECTROVÁLVULA PARA RIEGO, CUERPO DE PVC Y POLIPROPILENO, 1" DE DIÁMETRO|30.56|171212|3|
+~T|mt48ele010a|Electroválvula para riego, cuerpo de PVC y polipropileno, conexiones roscadas, de 1" de diámetro, alimentación del solenoide a 24 Vca, con posibilidad de apertura manual y regulador de caudal.|
+~C|mt48hun470b|u|ESTACIÓN METEOROLÓGICA REPROGRAMADORA AUTOMÁTICA DE TIEMPOS DE RIEGO|847.28|171212|3|
+~T|mt48hun470b|Estación meteorológica reprogramadora automática de los tiempos de riego en función de la evapotranspiración del césped y de las plantas, conectable a programadores y formada por: anemómetro; plataforma de sensores de radiación solar, temperatura del aire, humedad relativa y pluviometría; y módulo de control electrónico e interfaz de usuario.|
+~C|mt48pro040c|u|PROGRAMADOR ELECTRÓNICO PARA RIEGO AUTOMÁTICO, 9 ESTACIONES, CON 3 PROGRAMAS Y 4 ARRANQUES|269.5|171212|3|
+~T|mt48pro040c|Programador electrónico para riego automático, para 9 estaciones, con 3 programas y 4 arranques diarios por programa, alimentación por transformador 230/24 V interno, con capacidad para poner en funcionamiento varias electroválvulas simultáneamente y colocación mural en exterior en armario estanco con llave.|
+~C|mt48tpg020edc|m|TUBO DE POLIETILENO, COLOR NEGRO, 25 MM DE DIÁMETRO EXTERIOR, CON GOTEROS INTEGRADOS c/50 CM|1.15|171212|3|
+~T|mt48tpg020edc|Tubo de polietileno, color negro, de 25 mm de diámetro exterior, con goteros integrados, situados cada 50 cm, suministrado en rollos, con el precio incrementado el 10% en concepto de accesorios y piezas especiales.|
+~C|mt48wwg010a|u|ARQUETA DE PLÁSTICO, CON TAPA Y SIN FONDO, 30X30X30 CM, PARA VÁLVULAS SISTEMAS RIEGO|81.29|171212|3|
+~T|mt48wwg010a|Arqueta de plástico, con tapa y sin fondo, de 30x30x30 cm, para alojamiento de válvulas en sistemas de riego.|
+~C|mt48wwg100a|u|BOCA DE RIEGO, CUERPO Y TAPA DE FUNDICIÓN, CERRADURA DE CUADRADILLO, DE 1 1/2"|132.67|171212|3|
+~C|mt48wwg200b|u|TUBERÍA DE LONGITUD REGULABLE CON DOS CODOS ARTICULADOS EN SUS EXTREMOS, DE 3/4"|3.9|171212|3|
+~T|mt48wwg200b|Tubería de longitud regulable con dos codos articulados en sus extremos, de 3/4" de diámetro.|
+~C|mt48wwg210a|u|TUBO DE ACERO GALVANIZADO, DE 1 M DE LONGITUD, CONEXIÓN DE 1/2" DE DIÁMETRO.|6.68|171212|3|
+~T|mt48wwg210a|Tubo de acero galvanizado, de 1 m de longitud, conexión de 1/2" de diámetro.|
+~C|mt48wwg220a|u|ADAPTADOR PARA TOBERA, DE ABS, CONEXIÓN DE 1/2" DE DIÁMETRO.|1.91|171212|3|
+~T|mt48wwg220a|Adaptador para tobera, de ABS, conexión de 1/2" de diámetro.|
+~C|re150101|kg|Envases de papel y cartón.|0||0|
+~X|re150101|ler\15 01 01\m\1\v\0.001333\|
+~T|re150101|Envases de papel y cartón.|
+~C|re150104|kg|Envases metálicos.|0||0|
+~X|re150104|ler\15 01 04\m\1\v\0.001667\|
+~T|re150104|Envases metálicos.|
+~C|re170201|kg|Madera.|0||0|
+~X|re170201|ler\17 02 01\m\1\v\0.000909\|
+~T|re170201|Madera.|
+~C|re170203|kg|Plástico.|0||0|
+~X|re170203|ler\17 02 03\m\1\v\0.001667\|
+~T|re170203|Plástico.|
+~C|re170604|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||0|
+~X|re170604|ler\17 06 04\m\1\v\0.001667\|
+~T|re170604|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|
+~C|ruo010408|kg|Residuos de grava y rocas trituradas distintos de los mencionados en el código 01 04 07.|0||0|
+~X|ruo010408|ler\01 04 08\m\1\v\0.000667\|
+~T|ruo010408|Residuos de grava y rocas trituradas distintos de los mencionados en el código 01 04 07.|
+~C|ruo170101|kg|Hormigón (hormigones, morteros y prefabricados).|0||0|
+~X|ruo170101|ler\17 01 01\m\1\v\0.000667\|
+~T|ruo170101|Hormigón (hormigones, morteros y prefabricados).|
+~C|ruo170203|kg|Plástico.|0||0|
+~X|ruo170203|ler\17 02 03\m\1\v\0.001667\|
+~T|ruo170203|Plástico.|
+~C|ruo170302|kg|Mezclas bituminosas distintas de las especificadas en el código 17 03 01.|0||0|
+~X|ruo170302|ler\17 03 02\m\1\v\0.001\|
+~T|ruo170302|Mezclas bituminosas distintas de las especificadas en el código 17 03 01.|
+~C|ruo170405|kg|Hierro y acero.|0||0|
+~X|ruo170405|ler\17 04 05\m\1\v\0.000476\|
+~T|ruo170405|Hierro y acero.|
+~C|ruo170604|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||0|
+~X|ruo170604|ler\17 06 04\m\1\v\0.001667\|
+~T|ruo170604|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|
+~C|sondas|u|SONDAS|263|190517|3|
+~M|001\01UPP00010A|1\1\|11.2|\\7\2\0.8\\|
+~M|001\01UPP0002A|1\2\|38.88|\encuentro obra con existente\14\2.4\0.4\\\\5\2.4\0.4\\\para canalizaciones\2\4\0.4\\\enmarcado zona juegos\2\16.8\0.4\\\\1\10\0.4\\|
+~M|001\01RSS0001A|1\3\|20.16|\canalizaciones\2\4\0.4\\\unión nueva a existente\1\33.4\0.4\\\\1\9\0.4\\|
+~M|001\DMX100A|1\4\|168|\zona de juegos\1\16.8\10\\|
+~M|001\01UAP00030|1\5\|6|\\6\\\\|
+~M|001\01ALH0006A|1\6\|1|\de pozo a fuente\1\\\\|
+~M|002\02AVV0002A|2\1\|474.06|\\1\49.2\23.7\0.5\\deducir -aljibe\-1\9.6\5.2\0.5\\-zona juegos\-1\16.8\10\0.5\|
+~M|002\02RCM00002A|2\2\|948.12|\\1\49.2\23.7\\\deducir -aljibe\-1\9.6\5.2\\\-zona juegos\-1\16.8\10\\|
+~M|002\02PMM00002|2\3\|7.44|\soportes pies pergolas\10\0.8\0.8\0.5\\\8\0.8\0.8\0.5\\\6\0.5\0.8\0.7\|
+~M|002\02ZMM00002|2\4\|163.4|\para drenaje muro\1\38\1.5\2.5\\canalizaciones\2\4\0.4\1\\riostras base pérgolas\8\4\0.4\0.4\\\5\4\0.4\0.5\\\4\4\0.4\0.4\\\2\8.8\0.4\0.4\\\4\4\0.4\0.5\|
+~M|003\03WSS00131A|3\1\|180.03|\\1\49.2\23.7\0.2\\deducir -aljibe\-1\9.6\5.2\0.2\\-zona juegos\-1\16.8\10\0.2\\jardineras\-12\2\2\0.2\|
+~M|003\10SSS90001A|3\2\|854.12|\\1\49.2\23.7\\\deducir -aljibe\-1\9.6\5.2\\\-zona juegos\-1\16.8\10\\\\10\2\2\\\jardineras\-30\2\2\\\\-7\2\1\\|
+~M|003\03WSS80000|3\3\|183.2|\zapatas pérgolas\10\0.8\0.8\\\\8\0.8\0.8\\\\6\0.5\0.8\\\riostras pérgolas\8\4\0.4\\\\5\4\0.4\\\\4\4\0.4\\\\2\8.8\0.4\\\\4\4\0.4\\\muretes jardineras\128.64\\\\|
+~M|003\03HRZ80000|3\4\|8.35|\soportes pies pergolas\10\0.8\0.8\0.6\\\8\0.8\0.8\0.6\\\6\0.5\0.8\0.6\|
+~M|003\03HRA80020|3\5\|17.7|\riostras base pérgolas\8\4\0.4\0.4\\\5\4\0.4\0.5\\\4\4\0.4\0.4\\\2\8.8\0.4\0.4\\\4\4\0.4\0.5\|
+~M|003\05ACW00001|3\6\|239.62|\base pilares pérgolas\\\\\\placas 8 mm. esp.\10\0.25\0.25\64\\pernos Ø 12\80\0.5\\0.89\\placas 13 mm. esp.\14\0.28\0.21\104\\pernos Ø 12\112\0.4\\0.89\\placas 10 mm. esp.\6\0.25\0.25\80\\pernos/espirros\48\0.2\\0.89\|
+~M|004\04EAW00006|4\1\|1|\\1\\\\|
+~M|004\04EEE00102|4\2\|1|\zona fondo dcha. cuartelillos\1\\\\|
+~M|004\04ECP90005|4\3\|30|\del sumidero trasero\1\15\\\\evacuación del drenaje\1\15\\\|
+~M|004\04ECP90007|4\4\|6|\conexiones arquetas\3\2\\\|
+~M|004\04EAP90002A|4\5\|12|\\12\\\\|
+~M|005\05AFF80010A|5\1\|2200.33|\pérgola entrada\\\\\\soportes - L 60x60.6\40\6.5\\5.42\\- # 80x40.4\10\6.5\\6.71\\pórtico plano # 140x60.4\5\5.2\\11.73\\uniones\10\5\\\|
+~M|005\05MLV00001A|5\2\|7.51|\pérgola entrada\8\23.7\0.08\0.4\\\5\3.2\0.3\0.3\|
+~M|005\EMM020A|5\3\|8|\frente acceso a patio\8\\\\|
+~M|006\06LPC00001|6\1\|9|\\2\3\\1.5\|
+~M|006\129LSI8010A|6\2\|1|\hueco pozo acceso aljibe\1\\\\|
+~M|006\10CEE00080A|6\3\|114|\base muro sótano edif.Biblioteca\1\38\\3\|
+~M|006\09ISS0003A|6\4\|114|\base muro sótano edif.Biblioteca\1\38\\3\|
+~M|006\04ECH90010A|6\5\|38|\base muro edif.Biblioteca\1\38\\\|
+~M|07.01\15EPP0060A|7\1\1\|1|\\1\\\\|
+~M|07.01\15EPP0023A|7\1\2\|60|\a pergola 1\1\40\\\\bomba\1\10\\\\fuente\1\10\\\|
+~M|07.01\15EPP00023A|7\1\3\|65|\a pergola 2\1\65\\\|
+~M|07.01\08EPP00003A|7\1\4\|1|\\1\\\\|
+~M|07.01\08EPP00005|7\1\5\|11|\pergola 1\5\\\\\pergola 2\5\\\\\cuadro\1\\\\|
+~M|07.01\08EPP00152|7\1\6\|123|\pergola 1\2\24\\\\\2\5\\\\pergola 2\2\24\\\\\2\3.5\\\\cuadro\1\10\\\|
+~M|07.02\USIM81034000-984|7\2\1\|30|\pérgola 1\5\\\6\|
+~M|07.02\PSIM81200233-039-1|7\2\2\|30|\pérgola 1\5\\\6\|
+~M|07.02\PSIM81090024-139_P|7\2\3\|5|\pérgola 1\5\\\\|
+~M|07.03\08FVL00006|7\3\1\|1|\\1\\\\|
+~M|07.03\IFD005|7\3\2\|2|\fuentes:\1\\\\\\1\\\\|
+~M|07.03\D36OG500|7\3\3\|10|\***\1\10\\\|
+~M|07.03\D36OG505|7\3\4\|95|\a salida 1\1\60\\\\a salida 2\1\35\\\|
+~M|07.03\D36OG510|7\3\5\|50|\red distribución a bomba\1\50\\\|
+~M|07.03\dade|7\3\6\|1|\\1\\\\|
+~M|07.03\clorador.1|7\3\7\|1|\\1\\\\|
+~M|07.03\D36PA032|7\3\8\|4|\\4\\\\|
+~M|07.03\D25RY005GIC|7\3\9\|1|\\1\\\\|
+~M|07.04\URA010|7\4\1\|1|\\1\\\\|
+~M|07.04\IFD005R|7\4\2\|1|\grupo presion para riego\1\\\\|
+~M|07.04\URD010|7\4\3\|288|\parterre\1\25\\\\linea a\1\65\\\\linea b\1\60\\\\linea c\1\58\\\\linea d\1\55\\\\salida\1\25\\\|
+~M|07.04\URD020|7\4\4\|90.5|\parterre\1\35\\\\\1\16\\\\\1\5\\\\alcorques\23\1.5\\\|
+~M|07.04\URM040A|7\4\5\|30|\a electrovalvulas\1\30\\\|
+~M|07.04\URM010|7\4\6\|3|\\3\\\\|
+~M|07.04\URM020|7\4\7\|1|\\1\\\\|
+~M|07.04\URM030|7\4\8\|1|\\1\\\\|
+~M|07.04\URE010|7\4\9\|3|\\3\\\\|
+~M|07.04\URE025|7\4\10\|2|\\2\\\\|
+~M|07.04\URE020|7\4\11\|2|\parterre grande\2\\\\|
+~M|008\10CEE00003|8\1\|18|\paredes zona cuadros control instalaciones\2\3\\3\|
+~M|008\10WRN00015A|8\2\|1.3|\de pozo a fuente\1\1.3\\\|
+~M|008\21PEPP00001|8\3\|34.5|\\2\3\\3\\zona pozo aljibe\2\2\\3\\\2\1.5\\1.5\|
+~M|008\21PEEE00006|8\4\|10.8|\rejas pozo/aljibe\6\1.2\\1.5\|
+~M|008\13SWW0003A|8\5\|90.2|\pérgola entrada\\\\\\soportes - L 60x60.6\40\6.5\\0.23\\- # 80x40.4\10\6.5\\0.24\\pórtico plano # 140x60.4\5\4.9\\0.4\\\10\0.5\\\|
+~M|008\RMA020|8\6\|201.22|\pérgola entrada\8\23.7\\0.96\\\5\3.2\\1.2\|
+~M|008\RLH020A|8\7\|340.24|\losas horm.prefabricado\122.44\\\\\canal-rigola horm.prefabricado\24.84\\\\\muretes hormigón visto\192.96\\\\|
+~M|009\10SWW00061|9\1\|231.2|\zona solado caliza gris\231.2\\\\|
+~M|009\E10PA010A|9\2\|306.1|\\8\23.3\\\\\1\10.5\\\\deducir\-12\2.4\\\\\-10\2.8\\\\\70\2\\\\\8\1\\\\\7\2\\\\deducir\-10\2\\\\reposición por demolicion\1\16\\\\\2\4\\\|
+~M|009\E10PA013A|9\3\|41.4|\desagüe fuentes elevadas\1\31.4\\\\\1\10\\\|
+~M|009\10SWW0031A|9\4\|96|\\80\1.2\\\|
+~M|009\15PPP9011A|9\5\|231.2|\\63\2\2\\\\10\2\2\\\deducir\-18\2\2\\\reposición por demolición\7\2\0.8\\|
+~M|009\10SSS90010A|9\6\|8|\bajo lámina de agua\2\2\2\\|
+~M|009\15PPP0002A|9\7\|24.56|\fuentes\2\2\2\\\\1\31.4\0.4\\\\1\10\0.4\\|
+~M|010\05HRM8010A|10\1\|160.8|\jardineras\12\2.5\4\\\fuentes elevadas x 1,3 por dificultad canales\26\\\\\poyo-escalón bajo pérgola\1\14.8\\\|
+~M|010\03WSS0002A|10\2\|26.8|\jardineras-bancos\12\2\2\0.2\\jardineras\6\2\2\0.2\\\15\2\1.6\0.2\\\7\2\1\0.2\|
+~M|010\15JWW9003A|10\3\|31.6|\jardineras-bancos\12\2\2\0.3\\jardineras\6\2\2\0.2\\\15\2\1.6\0.2\\\7\2\1\0.2\|
+~M|010\15JAA0000A|10\4\|2|\\2\\\\|
+~M|010\15JAA0001A|10\5\|4|\\4\\\\|
+~M|010\15JAA9013A|10\6\|8|\\8\\\\|
+~M|010\15JTT00002|10\7\|86|\\6\2\2\\\\15\2\1.6\\\\7\2\1\\|
+~M|010\15JTT00010A|10\8\|48|\\12\2\2\\|
+~M|011\17TTT00110|11\1\|773.88|\\568.87\\\\\\8.93\\\\\\196.08\\\\|
+~M|011\17RRR00520N|11\2\|18|\\1\3\\\\\1\9\\\\\3\2\\\|

@@ -1,0 +1,3078 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2016|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|0\16\6\\7|3\2\\3\3\\2\2\2\-9\3\3\3\2\EUR\||
+~X||ce\Coste energético\MJ\eCO2\Emisión de CO2\kg\ler\Código LER\\m\Masa del elemento\kg\v\Volumen\m3\|
+~C|24024_06_07_UTE_REHABILITACION_AÑAZA_LOTE_4_20250219##||24024_06_07_UTE_REHABILITACION AÑAZA_LOTE 4|2071610.53|150125|0|
+~D|24024_06_07_UTE_REHABILITACION_AÑAZA_LOTE_4_20250219##
+|1#\\1
+\2#\\1
+\3#\\1
+\4#\\1
+\5#\\1
+\6#\\1
+\7#\\1
+\8#\\1
+\9#\\1
+\|
+~C|1#||Mejoras de Eficiencia Energética, Sostenibilidad e Instalaciones|1174134.79||0|
+~D|1#
+|1.1#\\1
+\1.2#\\1
+\1.3#\\1
+\1.4#\\1
+\1.5#\\1
+\1.6#\\1
+\|
+~C|1.1#||Movimientos de tierra|2072.23|170225|0|
+~T|1.1#|Mejora de fachadas|
+~D|1.1#
+|D02C0040\\25.6
+\D02D0010\\20
+\D02D0030\\8
+\|
+~C|D02C0040|m³|Excav. manual en zanjas terreno duro.|68.62|190225|0|
+~T|D02C0040|Excavación manual en zanjas en terreno duro, hasta una profundidad de 1,5 m, con extracción de tierras al borde. La medición se hará sobre perfil.|
+~D|D02C0040
+|M01A0030\\1.9
+\QBB0010\\2.75
+\|
+~C|M01A0030|h|Peón|16.5||1|
+~T|M01A0030|Peón|
+~C|QBB0010|h|Compresor caudal 2,5 m³/min 2 martillos.|13.551|190225|2|
+~T|QBB0010|Compresor caudal 2,5 m³/min 2 martillos.|
+~C|D02D0010|m³|Relleno medios mecánicos productos de excavación|3.77|190225|0|
+~T|D02D0010|Relleno realizado con medios mecánicos, con productos seleccionados procedentes del desmonte y excavación, compactado por capas de 30 cm, al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0010
+|M01A0030\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 96 kW|44.832|190225|2|
+~T|QAA0070|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~C|QAA0160|h|Compactador de suelo 65 kW|43.132|190225|2|
+~T|QAA0160|Compactador de suelo 65 kW, peso en orden de trabajo 7210 kg|
+~C|QAF0010|h|Camión caja fija con cisterna/agua de 10 t|52.752|190225|2|
+~T|QAF0010|Camión de caja fija con cisterna para agua con carga máxima autorizada de 10 t|
+~C|D02D0030|m³|Relleno medios mecánicos con zahorra artificial|30.02|190225|0|
+~T|D02D0030|Relleno de zahorra artificial, con medios mecánicos, compactado por capas de 30 cm, al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0030
+|M01A0030\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\E01CG0060\\1
+\|
+~C|E01CG0060|m³|Zahorra artificial (todo en uno)|26.251|190225|3|
+~T|E01CG0060|Zahorra artificial (todo en uno)|
+~C|1.2#||Demoliciones|13625.47||0|
+~D|1.2#
+|D01F0010\\862
+\D01F0020\\24
+\DHE100\\685
+\D01E0010b\\52.5
+\D01E0090\\32.5
+\|
+~C|D01F0010|ud|Arranque carpintería de cualquier tipo.|11.67|190225|0|
+~T|D01F0010|Arranque carpintería de cualquier tipo en tabiques, con o sin recuperación, incluso cerco, hojas y tapajuntas, con superficie de hueco < 5,0 m², por medios manuales, incluso limpieza, apilado y acopio de material a pie de obra.|
+~D|D01F0010
+|M01A0030\\0.5
+\M01A0020\\0.2
+\|
+~C|M01A0020|h|Oficial segunda|17.11||1|
+~T|M01A0020|Oficial segunda|
+~C|D01F0020|m²|Arranque reja en muros.|11.67|190225|0|
+~T|D01F0020|Arranque de reja en muros, por medios manuales, con o sin recuperación, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01F0020
+|M01A0030\\0.5
+\M01A0020\\0.2
+\|
+~C|DHE100|m|Demolición de vierteaguas.|3.78|190225|0|
+~T|DHE100|Demolición de vierteaguas situado entre las jambas del hueco cubriendo los alféizares, con medios manuales, sin deteriorar los elementos constructivos contiguos, y carga manual sobre camión o contenedor.
+Incluye: Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente demolida según especificaciones de Proyecto.|
+~D|DHE100
+|mo020\\0.109
+\mo113\\0.109
+\%\\0.02
+\|
+~R|DHE100|1\170101_r1009\r\11.3\\|
+1\170904_r1009\r\10\\|
+|
+~C|mo020|h|Oficial 1ª construcción.|17.53|160125|1|
+~C|mo113|h|Peón ordinario construcción.|16.5|160125|1|
+~C|%|%|Costes directos complementarios|0||%|
+~C|D01E0010b|m²|Demolición solado de baldosas cerám. terrazos ..|9.9|190225|0|
+~T|D01E0010b|Demolición de solado de baldosa hidráulica, terrazo o cerámica y rodapié, por medios manuales, incluso retirada de atezado, limpieza y acopio de escombros a pie de obra.|
+~D|D01E0010b
+|M01A0030\\0.6
+\|
+~C|D01E0090|m²|Demolición pavim. horm. masa 10 cm espesor medios mecánicos.|5.44|190225|0|
+~T|D01E0090|Demolición de pavimento de hormigón en masa de hasta 10 cms. de espesor por medios mecánicos, incluso acopio de escombros junto al lugar de carga.|
+~D|D01E0090
+|M01A0030\\0.1
+\QAA0020\\0.1
+\|
+~C|QAA0020|h|Retroexcavadora 72 kW|37.871|190225|2|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~C|1.3#||Instalaciones|573956.35|170225|0|
+~T|1.3#|Partida nueva|
+~D|1.3#
+|PA_ACS\\1
+\PA_BT.1\\1
+\|
+~C|PA_ACS|ud|Unidad según proyecto en separata de ACS|464207.301|190225|0|
+~T|PA_ACS|Unidad según proyecto en separata de ACS definido redactado por el Ing. Justo López Palomo|
+~C|PA_BT.1|ud|Unidad según proyecto en separata de Baja Tensión (BT). Marquesinas Parking y Pérgola fotovoltaica|109749.053|190225|0|
+~T|PA_BT.1|Unidad según proyecto en separata de BT definido redactado por el Ing. Justo López Palomo|
+~C|1.4#||Carpintería, cerrajería, vidrios y protecciones solares|534722.69|170225|0|
+~T|1.4#|Carpintería, cerrajería, vidrios y protecciones solares|
+~D|1.4#
+|V01\\264
+\CCV01\\264
+\V02\\88
+\CCV02\\88
+\V03\\64
+\V04_P01\\88
+\V05\\24
+\CV\\1
+\V06\\30
+\D25IA0020\\2.2
+\HRP040\\680.2
+\|
+~C|V01|ud|Ventana V1 2H corredera y fijo inferior en alum anodizado natural grata y medidas según planos, SISTEMA 4900 Corredera y COR-70 de CORTIZO respectivamente, acrist. 6/16/4+4|650.02|131021|0|
+~T|V01|Ventana V1 2H corredera y fijo superior en alum anodizado Bronce acabado a definir por la DF medidas según planos, SISTEMA 4900 Corredera y COR-70 de CORTIZO respectivamente, acrist. 6/16/4+4, con marcado CE s/UNE-EN 14351-1. Suministro y colocación de ventanas  compuestas por perfiles de aleación de aluminio 6063 y tratamiento térmico T-5, incluso doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.
+
+Incluso precerco de aluminio sistema CORTIZO, carril inox tapajuntas, herrajes del propio sistema en color plata oscuro, manilla embutida escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios CORTIZO , recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+El marco tiene una sección de 70mm. (bicarril) o 126 mm (tricarril) y la hoja 48mm. El espesor medio de los perfiles de aluminio es de 1,6 mm. 
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida  de 34 mm. de profundidad reforzadas con un 25 % de fibra de vidrio, obteniendo una transmitancia de marco de 2,7 W/m2K. 
+
+Incluye manilla de cierre multipunto enrasada con el perfil para permitir el cruce de hojas, juntas de acristalamiento de EPDM de alta calidad, tornillería de acero inoxidable, elementos de estanqueidad, accesorios y utillajes de mecanizado homologado. 
+
+*Categorías alcanzadas en banco de ensayos:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000                               CLASE 4
+Estanqueidad al agua según Norma UNE-EN 12208:2000                             CLASE 7A
+Resistencia al viento según Norma UNE-EN 12210:2000                               CLASE C5 
+* Ensayo de referencia dos hojas 1,80 x 2,48 m
+
+Marco y hoja tienen una profundidad de 70 mm. y 78 mm. respectivamente tanto en ventanas como en balconeras. El espesor medio de los perfiles de aluminio es de 1,5 mm. en ventanas y 1,7 en balconeras.
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida 6.6 de 32 a 35 mm. de profundidad reforzadas con un 25 % de fibra de vidrio.
+
+Estanqueidad por un sistema de triple junta de EPDM.
+
+Categorías alcanzadas en banco de ensayos*:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000	 Clase  4
+Estanqueidad al agua según Norma UNE-EN 12208:2000              Clase  E1200
+Resistencia al viento según Norma UNE-EN 12210:2000                Clase  C5	
+
+* Ensayo de referencia ventana  de 1.20  x 1.76 m. 2 hojas
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|V01
+|m49011\\1.2
+\m73112\\1
+\E39ACABBB0030\\1.3
+\%003\\0.03
+\|
+~C|m49011|ud|Balconera/ventana 2H corred alum anodizado medidas según planos, SISTEMA 4900 Corredera de CORTIZO, acrist. 6/16/4+4, completa|265.01|190225|3|
+~T|m49011|Balconera/ventana 2H corred alum anodizado  medidas según planos, SISTEMA 4900 Corredera de CORTIZO, acrist. 6/16/4+4, completa|
+~C|m73112|ud|Fijo alum lacado anodizado según planos, SISTEMA COR 70 CORTIZO acrist. no contemplado, completa|225.859|190225|3|
+~T|m73112|Fijo alum lacado medidas según planos, SISTEMA COR 70 CORTIZO acrist. no contemplado, completa|
+~C|E39ACABBB0030|m²|Doble acristalamiento incoloro 6/10,12,16/4+4 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro|67.09|190225|3|
+~T|E39ACABBB0030|Doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.|
+~C|%003|%|Costes Indirectos|0||%|
+~C|CCV01|ud|Compacto incorporado V1 (monoblock) anodizado natural grata, persiana de lamas de aluminio perfiladas en color similar al cajón medidas según planos, con accionamiento manual. Cortizo Compact|122.82|120416|0|
+~T|CCV01|Compacto incorporado V1 (monoblock) anodizado natural grata, persiana de lamas de aluminio perfiladas en color similar al cajón medidas según planos, con accionamiento manual. Cortizo Compact
+
+Recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|CCV01
+|m10200\\1.44
+\%003\\0.03
+\|
+~C|m10200|ud|Compacto incorporado (monoblock)lacado/anodizado, persiana de lamas de aluminio perfiladas, con accionamiento manual, Cortizo Compact, completa|82.803|190225|3|
+~T|m10200|Compacto incorporado (monoblock)lacado/anodizado, persiana de lamas de aluminio perfiladas, con accionamiento manual, Cortizo Compact, completa|
+~C|V02|ud|Ventana V2 3H corredera y fijo inferior en alum anodizado natural grata y medidas según planos, SISTEMA 4900 Corredera y COR-70 de CORTIZO respectivamente, vidrio 6/16/4+4|1008.04|160125|0|
+~T|V02|Ventana V2 3H corredera y fijo superior en alum anodizado Bronce acabado a definir por la DF medidas según planos, SISTEMA 4900 Corredera y COR-70 de CORTIZO respectivamente, acrist. 6/16/4+4, con marcado CE s/UNE-EN 14351-1. Suministro y colocación de ventanas  compuestas por perfiles de aleación de aluminio 6063 y tratamiento térmico T-5, incluso doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.
+
+Incluso precerco de aluminio sistema CORTIZO, carril inox tapajuntas, herrajes del propio sistema en color plata oscuro, manilla embutida escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios CORTIZO , recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+El marco tiene una sección de 70mm. (bicarril) o 126 mm (tricarril) y la hoja 48mm. El espesor medio de los perfiles de aluminio es de 1,6 mm. 
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida  de 34 mm. de profundidad reforzadas con un 25 % de fibra de vidrio, obteniendo una transmitancia de marco de 2,7 W/m2K. 
+
+Incluye manilla de cierre multipunto enrasada con el perfil para permitir el cruce de hojas, juntas de acristalamiento de EPDM de alta calidad, tornillería de acero inoxidable, elementos de estanqueidad, accesorios y utillajes de mecanizado homologado. 
+
+*Categorías alcanzadas en banco de ensayos:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000                               CLASE 4
+Estanqueidad al agua según Norma UNE-EN 12208:2000                             CLASE 7A
+Resistencia al viento según Norma UNE-EN 12210:2000                               CLASE C5 
+* Ensayo de referencia dos hojas 1,80 x 2,48 m
+
+Marco y hoja tienen una profundidad de 70 mm. y 78 mm. respectivamente tanto en ventanas como en balconeras. El espesor medio de los perfiles de aluminio es de 1,5 mm. en ventanas y 1,7 en balconeras.
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida 6.6 de 32 a 35 mm. de profundidad reforzadas con un 25 % de fibra de vidrio.
+
+Estanqueidad por un sistema de triple junta de EPDM.
+
+Categorías alcanzadas en banco de ensayos*:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000     Clase  4
+Estanqueidad al agua según Norma UNE-EN 12208:2000              Clase  E1200
+Resistencia al viento según Norma UNE-EN 12210:2000                Clase  C5    
+
+* Ensayo de referencia ventana  de 1.20  x 1.76 m. 2 hojas
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|V02
+|m49011\\2.2
+\m73112\\1
+\E39ACABBB0030b\\2.3
+\%003\\0.03
+\|
+~C|E39ACABBB0030b|m²|Doble acristalamiento incoloro 6/10,12,16/4+4 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro|73.824|190225|3|
+~T|E39ACABBB0030b|Doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.|
+~C|CCV02|ud|Compacto incorporado V2 (monoblock) anodizado natural grata, persiana de lamas de aluminio perfiladas en color similar al cajón medidas según planos, con accionamiento manual. Cortizo Compact|225.16|160125|0|
+~T|CCV02|Compacto incorporado V2 (monoblock) anodizado natural grata, persiana de lamas de aluminio perfiladas en color similar al cajón medidas según planos, con accionamiento manual. Cortizo Compact
+
+Recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|CCV02
+|m10200\\2.64
+\%003\\0.03
+\|
+~C|V03|ud|V3 Conjunto de dos Ventanas 3H correderas una sobre la otra y fijo inferior en alum anodizado natural grata y medidas según planos, SISTEMA 4900 Corredera y COR-70 de CORTIZO respectivamente, vidrio 6/16/4+4|1225.05|160125|0|
+~T|V03|V3 Conjunto de dos Ventanas 3H correderas una sobre la otra y fijo inferior en alum anodizado natural grata y medidas según planos, SISTEMA 4900 Corredera y COR-70 de CORTIZO respectivamente, acrist. 6/16/4+4, con marcado CE s/UNE-EN 14351-1. Suministro y colocación de ventanas  compuestas por perfiles de aleación de aluminio 6063 y tratamiento térmico T-5, incluso doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.
+
+Incluso precerco de aluminio sistema CORTIZO, carril inox tapajuntas, herrajes del propio sistema en color plata oscuro, manilla embutida escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios CORTIZO , recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+El marco tiene una sección de 70mm. (bicarril) o 126 mm (tricarril) y la hoja 48mm. El espesor medio de los perfiles de aluminio es de 1,6 mm. 
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida  de 34 mm. de profundidad reforzadas con un 25 % de fibra de vidrio, obteniendo una transmitancia de marco de 2,7 W/m2K. 
+
+Incluye manilla de cierre multipunto enrasada con el perfil para permitir el cruce de hojas, juntas de acristalamiento de EPDM de alta calidad, tornillería de acero inoxidable, elementos de estanqueidad, accesorios y utillajes de mecanizado homologado. 
+
+*Categorías alcanzadas en banco de ensayos:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000                               CLASE 4
+Estanqueidad al agua según Norma UNE-EN 12208:2000                             CLASE 7A
+Resistencia al viento según Norma UNE-EN 12210:2000                               CLASE C5 
+* Ensayo de referencia dos hojas 1,80 x 2,48 m
+
+Marco y hoja tienen una profundidad de 70 mm. y 78 mm. respectivamente tanto en ventanas como en balconeras. El espesor medio de los perfiles de aluminio es de 1,5 mm. en ventanas y 1,7 en balconeras.
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida 6.6 de 32 a 35 mm. de profundidad reforzadas con un 25 % de fibra de vidrio.
+
+Estanqueidad por un sistema de triple junta de EPDM.
+
+Categorías alcanzadas en banco de ensayos*:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000     Clase  4
+Estanqueidad al agua según Norma UNE-EN 12208:2000              Clase  E1200
+Resistencia al viento según Norma UNE-EN 12210:2000                Clase  C5    
+
+* Ensayo de referencia ventana  de 1.20  x 1.76 m. 2 hojas
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|V03
+|m49011\\2.73
+\m73112\\1
+\E39ACABBB0030bb\\3.1
+\%003\\0.03
+\|
+~C|E39ACABBB0030bb|m²|Doble acristalamiento incoloro 6/10,12,16/4+4 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro|77.428|190225|3|
+~T|E39ACABBB0030bb|Doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.|
+~C|V04_P01|ud|V4-P1 Conjunto de Puerta peatonal de 1H y ventana 1H oscvilobatiente en bandera, de aluminio anodizado natural grata y de medidas según planos, SISTEMA 3500 CORTIZO acrist. no contemplado|1115.04|041115|0|
+~T|V04_P01|V4-P1 Conjunto de Puerta peatonal de 1H y ventana 1H oscvilobatiente en bandera, de aluminio anodizado natural grata y de medidas según planos, SISTEMA 3500 CORTIZO acrist. 6/16/4+4, con marcado CE s/UNE-EN 14351-1. Suministro y colocación de ventanas / puertas abisagradas de canal europeo compuestas por perfiles de aleación de aluminio 6063 y tratamiento térmico T-5, incluso doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.
+
+Incluso precerco de aluminio sistema CORTIZO , tapajuntas, herrajes del propio sistema en color de la carpinteria, doble manilla Stylish eb puerta y manilla Stylish en ventana, escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios CORTIZO , recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+
+Marco y hoja tienen una profundidad de 55  mm. y  63 mm. respectivamente tanto en ventanas como en puertas. El espesor medio de los perfiles de aluminio es de 1,5 mm. en ventanas y 1,7 mm. en puertas.
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida 6.6 de 24 mm. de profundidad reforzadas con un 25 % de fibra de vidrio.
+
+Estanqueidad por un sistema de triple junta de EPDM.
+
+
+Categorías alcanzadas en banco de ensayos*:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000	 Clase  4
+Estanqueidad al agua según Norma UNE-EN 12208:2000              Clase  E1200
+Resistencia al viento según Norma UNE-EN 12210:2000                Clase  C5	
+
+* Ensayo de referencia ventana  de 1.20  x 1.20  m. 2 hojas
+
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|V04_P01
+|m350081\\1.6
+\m350046\\1
+\E39ACABBB0030bbb\\1.6
+\%003\\0.03
+\|
+~C|m350081|ud|Puerta o ventana de 1 hoja aluminio anodizado medidas según planos, SISTEMA 3500 CORTIZO, completa|378.251|190225|3|
+~T|m350081|Puerta o ventana de 1 hoja aluminio anodizado medidas según planos, SISTEMA 3500 CORTIZO, completa|
+~C|m350046|ud|Ventana de 1H/2H oscilobatiente de aluminio en anodizado/lacado y medidas según planos, SISTEMA 3500 CORTIZO acrist. 6/16/4+4, completa|275.011|190225|3|
+~T|m350046|Ventana de 1H/2H oscilobatiente de aluminio en anodizado/lacado y medidas según planos, SISTEMA 3500 CORTIZO acrist. 6/16/4+4, completa|
+~C|E39ACABBB0030bbb|m²|Doble acristalamiento incoloro 6/10,12,16/4+4 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro|126.466|190225|3|
+~T|E39ACABBB0030bbb|Doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.|
+~C|V05|ud|V5 Ventana 2H corredera y fijo inferior en alum anodizado natural grata y medidas según planos, SISTEMA 4900 Corredera y COR-70 de CORTIZO respectivamente, acrist. 6/16/4+4|585.02|160125|0|
+~T|V05|V5 Ventana 2H corredera y fijo superior en alum anodizado Bronce acabado a definir por la DF medidas según planos, SISTEMA 4900 Corredera y COR-70 de CORTIZO respectivamente, acrist. 6/16/4+4, con marcado CE s/UNE-EN 14351-1. Suministro y colocación de ventanas  compuestas por perfiles de aleación de aluminio 6063 y tratamiento térmico T-5, incluso doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.
+
+Incluso precerco de aluminio sistema CORTIZO, carril inox tapajuntas, herrajes del propio sistema en color plata oscuro, manilla embutida escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios CORTIZO , recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+El marco tiene una sección de 70mm. (bicarril) o 126 mm (tricarril) y la hoja 48mm. El espesor medio de los perfiles de aluminio es de 1,6 mm. 
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida  de 34 mm. de profundidad reforzadas con un 25 % de fibra de vidrio, obteniendo una transmitancia de marco de 2,7 W/m2K. 
+
+Incluye manilla de cierre multipunto enrasada con el perfil para permitir el cruce de hojas, juntas de acristalamiento de EPDM de alta calidad, tornillería de acero inoxidable, elementos de estanqueidad, accesorios y utillajes de mecanizado homologado. 
+
+*Categorías alcanzadas en banco de ensayos:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000                               CLASE 4
+Estanqueidad al agua según Norma UNE-EN 12208:2000                             CLASE 7A
+Resistencia al viento según Norma UNE-EN 12210:2000                               CLASE C5 
+* Ensayo de referencia dos hojas 1,80 x 2,48 m
+
+Marco y hoja tienen una profundidad de 70 mm. y 78 mm. respectivamente tanto en ventanas como en balconeras. El espesor medio de los perfiles de aluminio es de 1,5 mm. en ventanas y 1,7 en balconeras.
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida 6.6 de 32 a 35 mm. de profundidad reforzadas con un 25 % de fibra de vidrio.
+
+Estanqueidad por un sistema de triple junta de EPDM.
+
+Categorías alcanzadas en banco de ensayos*:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000     Clase  4
+Estanqueidad al agua según Norma UNE-EN 12208:2000              Clase  E1200
+Resistencia al viento según Norma UNE-EN 12210:2000                Clase  C5    
+
+* Ensayo de referencia ventana  de 1.20  x 1.76 m. 2 hojas
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|V05
+|m49011\\1
+\m73112\\1
+\E39ACABBB0030bbbb\\1
+\%003\\0.03
+\|
+~C|E39ACABBB0030bbbb|m²|Doble acristalamiento incoloro 6/10,12,16/4+4 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro|77.112|190225|3|
+~T|E39ACABBB0030bbbb|Doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.|
+~C|CV|ud|Contrapuerta/ventana 2H corredera lama fija alum anodizado natural grata y medidas según planos, SISTEMA TAMIZ CORTIZO|350.01||0|
+~T|CV|Contrapuerta/ventana 2H corredera lama fija alum anodizado natural grata y medidas según planos, SISTEMA TAMIZ CORTIZO. Suministro y colocación de ventanas / puertas abisagradas de canal europeo compuestas por perfiles de aleación de aluminio 6063 y tratamiento térmico T-5.
+
+Incluso precerco de aluminio sistema CORTIZO , tapajuntas, herrajes del propio sistema, escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios CORTIZO , recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+
+Marco y hoja tienen una profundidad de 47 mm. y 40 mm. respectivamente tanto en ventanas como en puertas. El espesor medio de los perfiles de aluminio es de 1,3 mm. en ventanas y 1,5 en puertas.
+
+Lamas de extrusión de seguridad, fijas u orientables.
+
+
+Categorías alcanzadas en banco de ensayos*:
+
+Resistencia a la carga de viento según 
+Norma UNE-EN 13659:2004		               Clase 5
+
+* Ensayo de referencia 1.50 x 1.50  m.  2 hojas
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|CV
+|m50212\\1
+\%003\\0.03
+\|
+~C|m50212|ud|Contrapuerta/ventana XH corredera lama fija alum anodizado/Lacado y medidas según planos, SISTEMA TAMIZ CORTIZO, completa|339.819|190225|3|
+~T|m50212|Contrapuerta/ventana XH corredera lama fija alum anodizado/Lacado y medidas según planos, SISTEMA TAMIZ CORTIZO, completa|
+~C|V06|ud|V6 Ventana 1H oscilobatiente en bandera, de aluminio anodizado natural grata y de medidas según planos, SISTEMA 3500 CORTIZO acrist. 6/16/4+4|348.39|041115|0|
+~T|V06|V6 Ventana 1H osvilobatiente en bandera, de aluminio anodizado natural grata y de medidas según planos, SISTEMA 3500 CORTIZO acrist. 6/16/4+4, con marcado CE s/UNE-EN 14351-1. Suministro y colocación de ventanas / puertas abisagradas de canal europeo compuestas por perfiles de aleación de aluminio 6063 y tratamiento térmico T-5, incluso doble acristalamiento formado por un vidrio flotado incoloro de 6 mm con capa de control solar y baja emisividad en cara 2 y 1 vidrio laminar incoloro 4+4 de 8 mm, 2B2 según UNE-EN 12600 y cámara de 10, 12, 16 mm, SGG CLIMALIT PLUS COOL-LITE KNT 164 neutro de SAINT-GOBAIN GLASS.
+
+Incluso precerco de aluminio sistema CORTIZO , tapajuntas, herrajes del propio sistema en color de la carpinteria, doble manilla Stylish eb puerta y manilla Stylish en ventana, escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios CORTIZO , recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.
+
+
+Marco y hoja tienen una profundidad de 55  mm. y  63 mm. respectivamente tanto en ventanas como en puertas. El espesor medio de los perfiles de aluminio es de 1,5 mm. en ventanas y 1,7 mm. en puertas.
+
+Los perfiles de aluminio están provistos de rotura de puente térmico obtenida por inserción de varillas aislantes de poliamida 6.6 de 24 mm. de profundidad reforzadas con un 25 % de fibra de vidrio.
+
+Estanqueidad por un sistema de triple junta de EPDM.
+
+
+Categorías alcanzadas en banco de ensayos*:
+
+Permeabilidad al aire según Norma UNE-EN 12207:2000     Clase  4
+Estanqueidad al agua según Norma UNE-EN 12208:2000              Clase  E1200
+Resistencia al viento según Norma UNE-EN 12210:2000                Clase  C5    
+
+* Ensayo de referencia ventana  de 1.20  x 1.20  m. 2 hojas
+
+
+Acabado Superficial:
+
+-Anodizado, acabado natural grata efectuado en un ciclo completo que comprende las operaciones de desengrase, lavado, oxidación anódica, coloreado y sellado. El espesor y calidad de la capa anódica está garantizada por el sello EWAA-EURAS con un valor mínimo clase 15  micras.|
+~D|V06
+|m350046\\1
+\E39ACABBB0030bbb\\0.5
+\%003\\0.03
+\|
+~C|D25IA0020|m²|Barandilla, largueros perfiles laminados y barrotes vert. de pletinas|161.64|190225|0|
+~T|D25IA0020|Barandilla formada por tres largueros de perfiles laminados 30x20x1,5 mm, y barrotes verticales separados 12 cm, de pletinas de 30x3, incluso pequeño material, anclajes, mano de imprimación antioxidante, recibido y colocación.|
+~D|D25IA0020
+|M01B0010\\2.4
+\M01B0020\\2.4
+\E09EEC0020\\3
+\E09ED0020\\4.5
+\E35LAD0160\\1.54
+\E09F0020\\32
+\A02A0010\\0.015
+\M01A0010\\0.54
+\M01A0030\\0.54
+\|
+~C|M01B0010|h|Oficial cerrajero|17.66||1|
+~T|M01B0010|Oficial cerrajero|
+~C|M01B0020|h|Ayudante cerrajero|16.74||1|
+~T|M01B0020|Ayudante cerrajero|
+~C|E09EEC0020|m|Perfil chapa laminado en caliente 30x20x1,5|2.913|190225|3|
+~T|E09EEC0020|Perfil chapa laminado en caliente 30x20x1,5|
+~C|E09ED0020|kg|Pletina 30.3 mm|2.53|190225|3|
+~T|E09ED0020|Pletina 30.3 mm|
+~C|E35LAD0160|l|Imprim. antioxidante fosfocromatante, PALVEROL METAL PRIMER|20.281|190225|3|
+~T|E35LAD0160|Imprimación fosfocromatante, para superficies férricas y no férricas (galvanizado, acero inox), color gris, acabado semi-mate, con un rendimiento teórico por mano de 14-16 m²/l, PALVEROL METAL PRIMER, de Palcanarias|
+~C|E09F0020|ud|p.p. pequeño material (electrodos, discos)|0.22|190225|3|
+~T|E09F0020|p.p. pequeño material (electrodos, discos ..)|
+~C|A02A0010|m³|Mortero 1:3 de cemento|153.47|190225|0|
+~T|A02A0010|Mortero 1:3 de cemento y arena, M 15, confeccionado con hormigonera, s/RC-08.|
+~D|A02A0010
+|M01A0030\\2.4
+\E01BA0040\\0.44
+\E01CA0020\\0.98
+\E01E0010\\0.26
+\QAD0010\\0.5
+\|
+~C|E01BA0040|t|Cemento puzolánico, CEM VI/B (P) 32,5 R, granel|173.717|190225|3|
+~T|E01BA0040|Cemento puzolánico, CEM VI/B (P) 32,5 R, UNE-EN 197-1, tipo VI/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CA0020|m³|Arena seca|30.621|190225|3|
+~T|E01CA0020|Arena seca|
+~C|E01E0010|m³|Agua|4.613|190225|3|
+~T|E01E0010|Agua|
+~C|QAD0010|h|Hormigonera portátil 250 l|12.434|190225|2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|M01A0010|h|Oficial primera|17.53||1|
+~T|M01A0010|Oficial primera|
+~C|HRP040|m|Vierteaguas de hormigón polímero.|30.06|190225|0|
+~T|HRP040|Vierteaguas de hormigón polímero de superficie pulida, plano con tacón trasero para encastre de la carpintería, con goterón, de 225x25 mm, con anclaje metálico de acero inoxidable y grava adherida a la superficie en su cara inferior y empotrado en las jambas; colocación con adhesivo cementoso flexible y de gran adherencia, C2 S2 sobre una capa de regularización de mortero de cemento, industrial, con aditivo hidrófugo, M-15, sobre el que se introducen los anclajes metálicos; y sellado de las juntas entre piezas y de las uniones con los muros con masilla de poliuretano, previa aplicación de la imprimación.
+Incluye: Replanteo de las piezas. Corte de las piezas. Preparación y regularización del soporte. Colocación, aplomado, nivelación y alineación. Sellado de juntas y limpieza.
+Criterio de medición de proyecto: Longitud del ancho del hueco, medida según documentación gráfica de Proyecto, incrementada en 5 cm a cada lado.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo los empotramientos en las jambas.|
+~D|HRP040
+|mt08aaa010a\\0.006
+\mt09mif010la\\0.009
+\mt20wwa040\\1.35
+\mt20vho010s\\1.05
+\mt20wwa025\\0.225
+\mt20wwa035\\0.026
+\mt20wwa030\\0.051
+\mo020\\0.189
+\mo113\\0.21
+\%\\0.02
+\|
+~R|HRP040|0\mt09mif010la\rp\0.006784615\\|
+0\mt20wwa040\rp\0.07\\|
+0\mt20wwa025\rp\0.06010101010101\\|
+0\mt20wwa030\rp\0.06\\|
+|
+~C|mt08aaa010a|m³|Agua.|1.43|190225|3|
+~X|mt08aaa010a|ce\60\eCO2\30\|
+~C|mt09mif010la|t|Mortero industrial para albañilería, de cemento, color gris, con aditivo hidrófugo, categoría M-15 (resistencia a compresión 15 N/mm²), suministrado en sacos, según UNE-EN 998-2.|68.843|190225|3|
+~R|mt09mif010la|3\150101_e1030\r\14.066\\|
+3\170201_e1030\r\0.757\\|
+3\170203_e1030\r\0.299\\|
+|
+~X|mt09mif010la|ler\17 01 01\m\1000\v\0.666666666666667\ce\2099.39528368\eCO2\181.98452206\|
+~C|mt20wwa040|kg|Adhesivo cementoso flexible y de gran adherencia, C2 S2, según UNE-EN 12004.|0.471|190225|3|
+~R|mt20wwa040|3\170203_e1037\r\0.003\\|
+|
+~X|mt20wwa040|ler\17 09 04\m\1\v\0.000666666666667\ce\4.09064\eCO2\0.39443\|
+~C|mt20vho010s|m|Vierteaguas de hormigón polímero de superficie pulida, plano con tacón trasero para encastre de la carpintería, con goterón, de 225x25 mm, con anclaje metálico de acero inoxidable y grava adherida a la superficie en su cara inferior, suministrado en piezas de hasta 2 m de longitud.|19.862|190225|3|
+~R|mt20vho010s|3\170203_e1034\r\0.002\\|
+|
+~X|mt20vho010s|ce\112.7405475\eCO2\4.29085\|
+~C|mt20wwa025|m|Perfil de espuma de polietileno, de 6 mm de diámetro, para relleno de juntas.|0.37|190225|3|
+~R|mt20wwa025|3\170203_e1035\r\0.001\\|
+|
+~X|mt20wwa025|ler\17 06 04\m\0.00198\v\0.0000033\ce\0.3682192\eCO2\0.0144328\|
+~C|mt20wwa035|Ud|Cartucho de 250 cm³ de imprimación para masillas.|5.01|190225|3|
+~C|mt20wwa030|Ud|Cartucho de 310 cm³ de masilla de poliuretano impermeable.|6.85|190225|3|
+~R|mt20wwa030|3\170203_e1036\r\0.1\\|
+|
+~X|mt20wwa030|ler\17 09 04\m\0.021\v\0.000014\ce\12.71578\eCO2\0.628\|
+~C|1.5#||Mejora de cubierta|45545.2|170225|0|
+~T|1.5#|Mejora de cubierta|
+~D|1.5#
+|QAG021\\1240
+\|
+~C|QAG021|m²|Cubierta plana intransitable, no ventilada, con solado flotante aislante, tipo invertida.|36.73|190225|0|
+~T|QAG021|Cubierta plana intransitable, no ventilada, con solado flotante aislante, tipo invertida, CAPA DE PROTECCIÓN Y AISLAMIENTO TÉRMICO: pavimento flotante de baldosas aislantes, formadas por 35 mm de mortero y 40 mm de poliestireno extruido, de 600x600 mm, color gris, acabado poroso, colocadas directamente sobre la capa separadora.
+Criterio de valoración económica: El precio no incluye la ejecución y el sellado de las juntas ni la ejecución de remates en los encuentros con paramentos y desagües.
+Incluye: Replanteo de los puntos singulares. Replanteo de las pendientes y trazado de limatesas, limahoyas y juntas. Formación de pendientes mediante encintado de limatesas, limahoyas y juntas con maestras de ladrillo. Relleno de juntas con poliestireno expandido. Vertido en seco de la arcilla expandida hasta alcanzar el nivel de coronación de las maestras, y consolidación con lechada de cemento. Vertido, extendido y regleado del mortero de regularización según partida 4.2. Limpieza y preparación de la superficie. Aplicación de la emulsión asfáltica. Colocación de la impermeabilización. Colocación de la capa separadora bajo protección. Colocación del pavimento aislante.
+Criterio de medición de proyecto: Superficie medida en proyección horizontal, según documentación gráfica de Proyecto, desde las caras interiores de los antepechos o petos perimetrales que la limitan.
+Criterio de medición de obra: Se medirá, en proyección horizontal, la superficie realmente ejecutada según especificaciones de Proyecto, desde las caras interiores de los antepechos o petos perimetrales que la limitan.|
+~D|QAG021
+|mt14gsa020ce\\1.05
+\mt15lfs010a\\1.05
+\mo020\\0.19
+\mo113\\0.34
+\%\\0.02
+\|
+~R|QAG021|0\mt14gsa020ce\rp\0.07\\|
+|
+~C|mt14gsa020ce|m²|Geotextil no tejido compuesto por fibras de poliéster unidas por agujeteado, con una resistencia a la tracción longitudinal de 1,63 kN/m, una resistencia a la tracción transversal de 2,08 kN/m, una apertura de cono al ensayo de perforación dinámica según UNE-EN ISO 13433 inferior a 27 mm, resistencia CBR a punzonamiento 0,4 kN y una masa superficial de 200 g/m², según UNE-EN 13252.|0.93|190225|3|
+~R|mt14gsa020ce|3\170203_e1032\r\0.024\\|
+|
+~X|mt14gsa020ce|ler\17 06 04\m\0.2\v\0.000333333333333\ce\2.32512\eCO2\0.11544\|
+~C|mt15lfs010a|m²|Baldosa aislante, formada por 35 mm de mortero y 40 mm de poliestireno extruido, conductividad térmica 0,033 W/(mK).|24.851|190225|3|
+~C|1.6#||Pavimentos|4212.85|170225|0|
+~T|1.6#|Pavimentos|
+~D|1.6#
+|D29FA0010b\\40
+\D29GC0010b\\32.5
+\D29GB0010\\20
+\|
+~C|D29FA0010b|m²|Firme asfált. caliente, en calzadas, subbase+ECR-1+G-20+D-12|37.18|160125|0|
+~T|D29FA0010b|Firme asfáltico en caliente, en calzadas, constituído por riego de imprimación ECR-1 (1,2 kg/m²), capa intermedia G-20 de e=6 cm, riego de adherencia ECR-1 (0,6 kg/m²) y capa de rodadura D-12 de e=4 cm, incluso sub-base granular de zahorra artificial de e=30 cm, extendido y compactado.|
+~D|D29FA0010b
+|A09A0010\\0.3
+\A09B0010\\1
+\A09C0020\\0.142
+\A09B0020\\1
+\A09C0030\\0.096
+\|
+~C|A09A0010|m³|Sub-base granular de zahorra artificial.|39.2|190225|0|
+~T|A09A0010|Sub-base granular de zahorra artificial, incluso compactado, extendido con motoniveladora, regado y apisonado con rulo compactador.|
+~D|A09A0010
+|QAF0010\\0.01
+\QAF0020\\0.01
+\QAF0040\\0.01
+\E01CG0060\\1.4
+\E01E0010\\0.06
+\M01A0030\\0.03
+\|
+~C|QAF0020|h|Motoniveladora 103 kW|59.912|190225|2|
+~T|QAF0020|Motoniveladora 103 kW, peso en orden de trabajo 14093 kg|
+~C|QAF0040|h|Compactador de neumáticos, 98 kW|53.772|190225|2|
+~T|QAF0040|Compactador de neumáticos, 98 kW, peso en orden de trabajo lastre máximo 27000 kg|
+~C|A09B0010|m²|Riego de imprimación con emulsión ECR-1 (1,2 kg/m²)|1.88|190225|0|
+~T|A09B0010|Riego de imprimación realizado, incluso aportación de arena(3 tn por tn de riego), extendido.|
+~D|A09B0010
+|E01CB0010\\0.003
+\E01KA0030\\1.2
+\QAF0030\\0.003
+\M01A0010\\0.01
+\M01A0030\\0.01
+\|
+~C|E01CB0010|t|Arido machaqueo 0-4 mm|19.501|190225|3|
+~T|E01CB0010|Arido machaqueo 0-4 mm|
+~C|E01KA0030|kg|Emulsión bituminosa catiónica C60B3 ADH (ECR-1) a granel|1.1|190225|3|
+~T|E01KA0030|Emulsión bituminosa catiónica C60B3 ADH (antigua ECR-1), a granel, para riegos de adherencia s/UNE-EN 13808.|
+~C|QAF0030|h|Camión bituminador|50.012|190225|2|
+~T|QAF0030|Camión bituminador|
+~C|A09C0020|t|Mezcla asfáltica en caliente, AC 22 base G (antiguo G-20)|90.76|190225|0|
+~T|A09C0020|Mezcla asfáltica en caliente, AC 22 base G (antiguo G-20), extendida y compactada, incluso fabricación y transporte de planta a obra. Densidad media = 2,37 tm/m³|
+~D|A09C0020
+|E01CB0010\\0.35
+\E01CB0030\\0.25
+\E01CB0050\\0.2
+\E01CB0090\\0.15
+\E01KA0010\\0.06
+\QAF0060\\0.02
+\QAF0050\\0.02
+\QAA0070\\0.02
+\QAF0040\\0.02
+\QAF0070\\0.02
+\QAB0020\\1
+\M01A0030\\0.34
+\M01A0010\\0.34
+\|
+~C|E01CB0030|t|Arido machaqueo 4-8 mm|18.001|190225|3|
+~T|E01CB0030|Arido machaqueo 4-8 mm|
+~C|E01CB0050|t|Arido machaqueo 8-16 mm|17.501|190225|3|
+~T|E01CB0050|Arido machaqueo 8-16 mm|
+~C|E01CB0090|t|Arido machaqueo 16-32 mm|19.501|190225|3|
+~T|E01CB0090|Arido machaqueo 16-32 mm|
+~C|E01KA0010|t|Betún asfáltico B 50/70|740.289|190225|3|
+~T|E01KA0010|Betún asfáltico B 50/70, a granel, s/UNE-EN 12591.|
+~C|QAF0060|h|Planta de mezclas asfálticas en caliente|371.784|190225|2|
+~T|QAF0060|Planta de mezclas asfálticas en caliente|
+~C|QAF0050|h|Extendedora asfálticas de ruedas, 55 kW|75.913|190225|2|
+~T|QAF0050|Extendedora asfálticas de ruedas, 55 kW, peso en orden de trabajo 6600 kg|
+~C|QAF0070|h|Apisonadora estática.|31.841|190225|2|
+~T|QAF0070|Apisonadora estática.|
+~C|QAB0020|ud|Transporte t mezcla asfált. planta-tajo|5.43|190225|2|
+~T|QAB0020|Transporte t mezcla asfált. planta-tajo|
+~C|A09B0020|m²|Riego de adherencia con emulsión ECR-1 (0,6 kg/m²)|1.16|190225|0|
+~T|A09B0020|Riego de adherencia realizado con emulsión ECR-1 (0,6 kg/m²), extendido.|
+~D|A09B0020
+|E01KA0030\\0.6
+\QAF0030\\0.003
+\M01A0010\\0.01
+\M01A0030\\0.01
+\|
+~C|A09C0030|t|Mezcla asfáltica en caliente, AC 16 surf D (antiguo D-12)|98.84|190225|0|
+~T|A09C0030|Mezcla asfáltica en caliente, AC 16 surf D (antiguo D-12), extendida y compactada, incluso fabricación y transporte de planta a obra. Densidad media = 2,40 tm/m³|
+~D|A09C0030
+|E01CB0010\\0.6
+\E01CB0030\\0.25
+\E01CB0050\\0.1
+\E01BA0040\\0.04
+\E01KA0010\\0.07
+\QAF0060\\0.02
+\QAF0050\\0.02
+\QAA0070\\0.02
+\QAF0040\\0.02
+\QAF0070\\0.02
+\QAB0020\\1
+\M01A0030\\0.15
+\M01A0010\\0.15
+\|
+~C|D29GC0010b|m²|Pav. loseta hormigón, 33x33 cm|52.9|190225|0|
+~T|D29GC0010b|Pavimento de loseta de hormigón, de 33x33 cm, colocadas con mortero 1:6 de cemento y arena, incluso solera de hormigón de fck=10 N/mm² de 7 cm de espesor medio, cortes, formación de juntas de dilatación, rejuntado y limpieza.|
+~D|D29GC0010b
+|M01A0010\\0.7
+\M01A0030\\0.7
+\E33A0010\\1.05
+\A02A0040\\0.02
+\A01B0010\\0.001
+\A03A0010\\0.07
+\E01E0010\\0.001
+\|
+~C|E33A0010|m²|Baldosa de hormigón 33X33X3 cm|17.491|190225|3|
+~T|E33A0010|Baldosa de hormigón 33X33X3 cm, con marcado CE|
+~C|A02A0040|m³|Mortero 1:6 de cemento|124.08|190225|0|
+~T|A02A0040|Mortero 1:6 de cemento y arena, M 5, confeccionado con hormigonera, s/RC-08.|
+~D|A02A0040
+|M01A0030\\2.4
+\E01BA0040\\0.25
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|A01B0010|m³|Pasta de cemento|193.96|190225|0|
+~T|A01B0010|Pasta de cemento, amasada a mano, s/RC-08.|
+~D|A01B0010
+|M01A0030\\2
+\E01BA0040\\0.9
+\E01E0010\\1
+\|
+~C|A03A0010|m³|Hormigón en masa de fck= 10 N/mm²|114.88|190225|0|
+~T|A03A0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~D|A03A0010
+|M01A0030\\2
+\E01BA0040\\0.225
+\E01CA0010\\0.6
+\E01CB0090\\1.2
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01CA0010|t|Arena seca|20.411|190225|3|
+~T|E01CA0010|Arena seca|
+~C|D29GB0010|m²|Pavimento de terrazo exterior grano medio 33x33 cm|50.32|190225|0|
+~T|D29GB0010|Pavimento de terrazo exterior grano medio de 33x33 cm, colocadas con mortero 1:6 de cemento y arena, incluso solera de hormigón de fck=10 N/mm² de 7 cm de espesor medio, cortes, formación de juntas de dilatación, rejuntado y limpieza.|
+~D|D29GB0010
+|M01A0010\\0.63
+\M01A0030\\0.63
+\E33C0020\\1.05
+\A02A0040\\0.02
+\A01B0010\\0.001
+\A03A0010\\0.07
+\E01E0010\\0.001
+\|
+~C|E33C0020|m²|Baldosa de terrazo exterior grano medio 33x33x3 cm|17.301|190225|3|
+~T|E33C0020|Baldosa de terrazo exterior grano medio 33x33x3 cm, con marcado CE|
+~C|2#||Adecuación de Condiciones de Accesibilidad|149876.02||0|
+~D|2#
+|2.1#\\1
+\2.2#\\1
+\2.3#\\1
+\2.4#\\1
+\|
+~C|2.1#||Movimientos de tierra|353.58|170225|0|
+~T|2.1#|Teereno|
+~D|2.1#
+|D02A0010\\6
+\D02B0030\\6
+\D02E0010\\12
+\D29FB0020\\6
+\|
+~C|D02A0010|m²|Desbroce y limpieza medios mecánicos.|2.67|190225|0|
+~T|D02A0010|Desbroce y limpieza de terrenos con medios mecánicos, con carga sobre camión, sin transporte. La medición se hará sobre perfil.|
+~D|D02A0010
+|M01A0030\\0.03
+\QAA0080\\0.03
+\|
+~C|QAA0080|h|Pala cargadora sobre cadenas, 186 kW|72.423|190225|2|
+~T|QAA0080|Pala cargadora sobre cadenas, 186 kW, peso en orden de trabajo 20220 kg|
+~C|D02B0030|m³|Excav. mecánica a cielo abierto terreno duro.|6.32|190225|0|
+~T|D02B0030|Excavación mecánica a cielo abierto en terreno duro con carga sobre camión, sin transporte. La medición se hará sobre perfil.|
+~D|D02B0030
+|M01A0030\\0.08
+\QAA0100\\0.08
+\QAG0020\\0.08
+\|
+~C|QAA0100|h|Excavadora sobre neumáticos, 105 kW|57.812|190225|2|
+~T|QAA0100|Excavadoras sobre neumáticos, 105 kW, peso en orden de trabajo 15410 kg|
+~C|QAG0020|h|Martillo hidráulico 1480 kg|4.69|190225|2|
+~T|QAG0020|Martillo hidráulico 1480 kg|
+~C|D02E0010|m³|Carga mecánica y transporte tierras vertedero aut, camión.|5.37|180125|0|
+~T|D02E0010|Carga mecánica y transporte de tierras a vertedero autorizado, con camión de 15 t, con un recorrido máximo de 10 Km.|
+~D|D02E0010
+|QAA0070\\0.015
+\QAB0030\\0.12
+\|
+~C|QAB0030|h|Camión basculante 15 t|39.152|190225|2|
+~T|QAB0030|Camión basculante 15 t|
+~C|D29FB0020|m³|Sub-base granular de zahorra artificial|39.2|190225|0|
+~T|D29FB0020|Sub-base granular de zahorra artificial, incluso compactado, extendido con motoniveladora, regado, y apisonado con rulo compactador.|
+~D|D29FB0020
+|QAF0010\\0.01
+\QAF0020\\0.01
+\QAF0040\\0.01
+\E01CG0060\\1.4
+\E01E0010\\0.06
+\M01A0030\\0.03
+\|
+~C|2.2#||Demoliciones|7238.6|160125|0|
+~T|2.2#|Mejoras de accesibilidad|
+~D|2.2#
+|DIT010\\4
+\D01E0010\\89.625
+\D01E0100\\29.625
+\D01B0030\\4.2
+\D01E0040\\25.6
+\|
+~C|DIT010|Ud|Desmontaje de ascensor para personas.|1451.57|190225|0|
+~T|DIT010|Desmontaje de la instalación de un ascensor eléctrico, para 450 kg (6 personas) y 2 paradas, compuesto de puertas interiores, puertas exteriores, ganchos de fijación, lámparas de alumbrado del hueco, pasacables, grupo tractor, amortiguadores de foso, limitador de velocidad y paracaídas, cuadro y cable de maniobra, recorrido de guías y pistón, selector de paradas, botoneras de piso, chasis de cabina y contrapeso, línea telefónica y sistemas de seguridad; con medios manuales, y carga manual sobre camión o contenedor.
+Criterio de valoración económica: El precio incluye el desmontaje de la instalación eléctrica.
+Incluye: Desmontaje de la instalación eléctrica. Desmontaje del elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto.|
+~D|DIT010
+|mo020\\20.824
+\mo113\\20.824
+\mo018\\20.824
+\mo059\\20.824
+\%\\0.02
+\|
+~R|DIT010|1\170202_r1010\r\9.25\\|
+1\170203_r1010\r\92.5\\|
+1\170402_r1010\r\46.25\\|
+1\170405_r1010\r\1572.5\\|
+1\170411_r1010\r\5.55\\|
+1\170904_r1010\r\123.95\\|
+|
+~C|mo018|h|Oficial 1ª cerrajero.|17.66|160125|1|
+~C|mo059|h|Ayudante cerrajero.|16.65|160125|1|
+~C|D01E0010|m²|Demolición solado de baldosas cerám. terrazos ..|9.9|190225|0|
+~T|D01E0010|Demolición de solado de baldosa hidráulica, terrazo o cerámica y rodapié, por medios manuales, incluso retirada de atezado, limpieza y acopio de escombros a pie de obra.|
+~D|D01E0010
+|M01A0030\\0.6
+\|
+~C|D01E0100|m²|Demolición pavim. horm. masa 10 cm espesor compresor.|11|190225|0|
+~T|D01E0100|Demolición de pavimento de hormigón en masa de hasta 10 cms. de espesor con martillo compresor, incluso acopio de escombros junto al lugar de carga.|
+~D|D01E0100
+|M01A0030\\0.42
+\QBB0010\\0.3
+\|
+~C|D01B0030|m²|Demolición tabique bloque horm. 15 a 25 cm|10|190225|0|
+~T|D01B0030|Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01B0030
+|M01A0030\\0.5
+\QBC0010\\0.3
+\|
+~C|QBC0010|h|Martillo eléctrico manual picador.|5.84|190225|2|
+~T|QBC0010|Martillo eléctrico manual picador.|
+~C|D01E0040|m²|Demolición con compresor pavimento asfáltico.|6.92|190225|0|
+~T|D01E0040|Demolición con compresor de pavimento asfáltico y acopio de escombros a pie de obra.|
+~D|D01E0040
+|M01A0030\\0.23
+\QBB0010\\0.23
+\|
+~C|2.3#||Mejoras de accesibilidad|14803.56|160125|0|
+~T|2.3#|Mejoras de accesibilidad|
+~D|2.3#
+|D07AA0020\\0.7
+\D07I0050\\21
+\D29GC0010\\104.425
+\D29FA0010\\6
+\FDD040\\35.25
+\FDD160\\9
+\|
+~C|D07AA0020|m²|Fábrica bl.hueco sencillo 20x25x50 cm|32.03|190225|0|
+~T|D07AA0020|Fábrica de bloques huecos de hormigón vibrado de 20 cm de espesor (20x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso, aplomado, nivelado, replanteo humedecido del bloque, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de refuerzo con armaduras de acero B 500 SD en esquinas y cruces.|
+~D|D07AA0020
+|M01A0010\\0.4
+\M01A0030\\0.4
+\E10AB0020\\8.4
+\A02A0120\\0.02
+\E10CB0010\\0.5
+\A04A0040\\0.15
+\E31CD0030\\0.001
+\|
+~C|E10AB0020|ud|Bloque de hormigón de áridos de picón 20x25x50 cm, CE cat. I / II|1.414|190225|3|
+~T|E10AB0020|Bloque de hormigón de áridos de picón 20x25x50 cm, con marcado CE, categoría I / II s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|A02A0120|m³|Mortero industrial M 2,5|301.93|190225|0|
+~T|A02A0120|Mortero industrial seco M 2,5 (UNE-EN 998-2), confeccionado con hormigonera, s/RC-08.|
+~D|A02A0120
+|M01A0030\\2.4
+\E01FG0090\\1700
+\E01E0010\\0.24
+\QAD0010\\0.5
+\|
+~C|E01FG0090|kg|Mortero seco M 2,5 p/albañilería|0.15|190225|3|
+~T|E01FG0090|Mortero industrial seco M 2,5 (UNE-EN 998-2) p/albañilería, conductividad térmica 0,52-0,65 W/mK, reacción al fuego Clase A1, con marcado CE|
+~C|E10CB0010|m|Fleje metálico perforado.|0.37|190225|3|
+~T|E10CB0010|Fleje metálico perforado.|
+~C|A04A0040|kg|Acero corrugado B 500 SD, elaborado y colocado.|1.89|190225|0|
+~T|A04A0040|Acero corrugado B 500 SD, elaborado y colocado, con parte proporcional de despuntes.|
+~D|A04A0040
+|M01A0010\\0.02
+\M01A0030\\0.02
+\E01AA0220\\1.05
+\E09A0010\\0.02
+\|
+~C|E01AA0220|kg|Acero corrugado B 500 SD (precio medio)|1.11|190225|3|
+~T|E01AA0220|Acero corrugado B 500 SD, UNE 36065 (precio medio)|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|2|190225|3|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~C|E31CD0030|ud|Andamio para interiores verticales.|27.051|190225|3|
+~T|E31CD0030|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|D07I0050|m|Correa horm armado 25x20 HA-25/P/16/X0 4D12|47.72|190225|0|
+~T|D07I0050|Correa de hormigón armado de 25x20 cm, con hormigón HA-25/P/16/X0, armado con 4 D 12, estribos D 6 c/ 20 cm, incluso separadores, encofrado y desencofrado, vertido, vibrado y curado.|
+~D|D07I0050
+|M01A0010\\0.7
+\M01A0030\\0.6
+\A03A0080\\0.05
+\A04A0040\\4.5
+\A05AA0010\\0.6
+\QBA0010\\0.07
+\E13DA0030\\4
+\|
+~C|A03A0080|m³|Hormigón en masa HM-25/P/16/X0|136.45|190225|0|
+~T|A03A0080|Hormigón en masa HM-25/P/16/X0, confeccionado hormigonera.|
+~D|A03A0080
+|M01A0030\\2
+\E01BA0070\\0.333
+\E01CA0010\\1.261
+\E01CB0070\\0.532
+\E01E0010\\0.216
+\QAD0010\\0.5
+\|
+~C|E01BA0070|t|Cemento portland, CEM II/A-P 42,5 R, granel|183.717|190225|3|
+~T|E01BA0070|Cemento portland, CEM II/A-P 42,5 R, UNE-EN 197-1, tipo II/A, con puzolana natural (P), clase de resistencia 42,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|17.501|190225|3|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~C|A05AA0010|m²|Encofrado y desencof. en zunchos y pilaretes.|15.09|190225|0|
+~T|A05AA0010|Encofrado y desencof. en zunchos y pilaretes albañilería.|
+~D|A05AA0010
+|M01A0010\\0.4
+\M01A0030\\0.4
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350.014|190225|3|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~C|E01IA0110|m³|Madera pino gallego|375.015|190225|3|
+~T|E01IA0110|Madera pino gallego|
+~C|E01MA0020|kg|Clavos 2"|2.5|190225|3|
+~T|E01MA0020|Clavos 2"|
+~C|QBA0010|h|Vibrador eléctrico|7.55|190225|2|
+~T|QBA0010|Vibrador eléctrico|
+~C|E13DA0030|ud|Separ. plást. arm. horiz. D=0-30 r 30 mm|0.16|190225|3|
+~T|E13DA0030|Separador plástico armadura horizontal, D=0-30 tipo mesa, recub. 30 mm.|
+~C|D29GC0010|m²|Pav. loseta hormigón, 33x33 cm, color rojo|52.9|190225|0|
+~T|D29GC0010|Pavimento de loseta de hormigón, de 33x33 cm, color rojo, colocadas con mortero 1:6 de cemento y arena, incluso solera de hormigón de fck=10 N/mm² de 7 cm de espesor medio, cortes, formación de juntas de dilatación, rejuntado y limpieza.|
+~D|D29GC0010
+|M01A0010\\0.7
+\M01A0030\\0.7
+\E33A0010\\1.05
+\A02A0040\\0.02
+\A01B0010\\0.001
+\A03A0010\\0.07
+\E01E0010\\0.001
+\|
+~C|D29FA0010|m²|Firme asfált. caliente, en calzadas, subbase+ECR-1+G-20+D-12|37.18|160125|0|
+~T|D29FA0010|Firme asfáltico en caliente, en calzadas, constituído por riego de imprimación ECR-1 (1,2 kg/m²), capa intermedia G-20 de e=6 cm, riego de adherencia ECR-1 (0,6 kg/m²) y capa de rodadura D-12 de e=4 cm, incluso sub-base granular de zahorra artificial de e=30 cm, extendido y compactado.|
+~D|D29FA0010
+|A09A0010\\0.3
+\A09B0010\\1
+\A09C0020\\0.142
+\A09B0020\\1
+\A09C0030\\0.096
+\|
+~C|FDD040|m|Barandilla en rampa, de acero inoxidable con doble pasamano según norma de accesibilidad y planos.|212.53|190225|0|
+~T|FDD040|Barandilla de fachada en forma recta, de 90-70 cm de altura, de acero inoxidable AISI 304 acabado brillante, formada por: montantes verticales provistos de remate superior inclinado hacia el interior, respecto al plano vertical de la barandilla, para dificultar su escalada, de perfil rectangular de 40x10 mm con una separación de 120 cm entre sí; entrepaño de 3 barrotes horizontales de acero inoxidable de 16 mm de diámetro y pasamanos de perfil circular de 42 mm. En algunos casos sin entrepaño, a determianr por la DF en obra y según planos de proyecto. Incluso pletinas para fijación mediante atornillado en elemento de hormigón con tacos de expansión y tornillos de acero.
+Incluye: Presentación del tramo de barandilla. Aplomado y nivelación. Resolución de las uniones entre tramos de barandilla. Resolución de las uniones al paramento. Montaje de elementos complementarios.
+Criterio de medición de proyecto: Longitud medida a ejes, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, en la dirección del pasamanos, a ejes, la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|FDD040
+|mt26dbe330a\\1
+\mt26aaa023b\\2
+\mq08sol020\\0.098
+\mo018\\0.479
+\mo059\\0.302
+\%\\0.02
+\|
+~R|FDD040|0\mt26aaa023b\rp\0.0003\\|
+|
+~C|mt26dbe330a|m|Barandilla de acero inoxidable AISI 304 acabado brillante de 100 cm de altura, compuesta de pasamanos de 42 mm de diámetro, sujeto a montantes verticales provistos de remate superior inclinado hacia el interior, respecto al plano vertical de la barandilla, para dificultar su escalada de 40x10 mm dispuestos cada 120 cm y entrepaño de 3 barrotes horizontales de 16 mm de diámetro soldados a los montantes.|185.337|190225|3|
+~C|mt26aaa023b|Ud|Anclaje mecánico con taco de expansión de acero inoxidable AISI 316, tuerca y arandela.|4.604|190225|3|
+~R|mt26aaa023b|3\150101_e1038\r\0.002\\|
+3\170203_e1038\r\0.001\\|
+|
+~X|mt26aaa023b|ler\17 04 05\m\0.08\v\0.000038095238095\ce\3.90756\eCO2\0.56651\|
+~C|mq08sol020|h|Equipo y elementos auxiliares para soldadura eléctrica.|3.29|190225|2|
+~C|FDD160|m|Pasamanos de acero inoxidable.|60.02|190225|0|
+~T|FDD160|Pasamanos recto formado por tubo hueco de acero inoxidable AISI 316, acabado pulido brillante, de 43 mm de diámetro, con soportes del mismo material fijados al paramento mediante anclaje mecánico con tacos de nylon y tornillos de acero galvanizado. Incluso replanteo de los soportes, fijación de los soportes al paramento y fijación del pasamanos a los soportes. Elaborado en taller y montado en obra.
+Incluye: Replanteo de los soportes. Fijación de los soportes al paramento. Fijación del pasamanos a los soportes.
+Criterio de medición de proyecto: Longitud medida a ejes, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá, a ejes, la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|FDD160
+|mt26aaa033a\\2
+\mt26dpa030j\\1
+\mo018\\0.178
+\mo059\\0.178
+\%\\0.02
+\|
+~R|FDD160|0\mt26aaa033a\rp\0.004304347826087\\|
+|
+~C|mt26aaa033a|Ud|Anclaje mecánico con taco de nylon y tornillo de acero galvanizado, de cabeza avellanada.|0.284|190225|3|
+~R|mt26aaa033a|3\150101_e1039\r\0.001\\|
+|
+~X|mt26aaa033a|ler\17 04 05\m\0.046\v\0.000021904761905\ce\1.59860772\eCO2\0.13289136\|
+~C|mt26dpa030j|m|Pasamanos recto formado por tubo hueco de acero inoxidable AISI 316, acabado pulido brillante, de 43 mm de diámetro, con soportes del mismo material para su fijación al paramento.|52.17|190225|3|
+~R|mt26dpa030j|3\170203_e1040\r\0.003\\|
+|
+~X|mt26dpa030j|ce\22.70304\eCO2\1.17723\|
+~C|2.4#||Transporte|127480.28|170225|0|
+~T|2.4#|Transporte|
+~D|2.4#
+|ITA010\\4
+\|
+~C|ITA010|Ud|Ascensor para 6 personas con 6 paradas (embarque simple) 450kg.|31870.07|190225|0|
+~T|ITA010|Suministro e instalación completa de ascensor eléctrico de adherencia de 1 m/s de velocidad, 6 paradas, 450 kg de carga nominal, con capacidad para 6 personas, nivel alto de acabado en cabina de 1000x1250x2200 mm, con alumbrado eléctrico permanente de 50 lux como mínimo, maniobra universal simple, puertas interiores automáticas de acero inoxidable y puertas exteriores automáticas en acero inoxidable de 800x2000 mm. Incluso ganchos de fijación, lámparas de alumbrado del hueco, guías, cables de tracción y pasacables, amortiguadores de foso, contrapesos, puertas de acceso, grupo tractor, cuadro y cable de maniobra, bastidor, chasis y puertas de cabina con acabados, limitador de velocidad y paracaídas, botoneras de piso y de cabina, selector de paradas, instalación eléctrica, línea telefónica y sistemas de seguridad.
+Incluye: Replanteo de guías y niveles. Colocación de los puntos de fijación. Instalación de las lámparas de alumbrado del hueco. Montaje de guías, cables de tracción y pasacables. Colocación de los amortiguadores de foso. Colocación de contrapesos. Presentación de las puertas de acceso. Montaje del grupo tractor. Montaje del cuadro y conexión del cable de maniobra. Montaje del bastidor, el chasis y las puertas de cabina con sus acabados. Instalación del limitador de velocidad y el paracaídas. Instalación de las botoneras de piso y de cabina. Instalación del selector de paradas. Conexionado con la red eléctrica. Instalación de la línea telefónica y de los sistemas de seguridad. Comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|ITA010
+|mt39aec015k\\1
+\mt39aea010e\\1
+\mt39aab010g\\6
+\mt39aab020g\\1
+\mt39aeg010e\\1
+\mt39ael010e\\1
+\mt39aem010e\\1
+\mt39aap015b\\6
+\mt39aer010e\\1
+\mt39aes010b\\6
+\mt39aei010e\\2
+\mt39www010\\6
+\mt39www011\\1
+\mt39www030\\1
+\mo016\\200.008
+\mo085\\200.008
+\%\\0.02
+\|
+~C|mt39aec015k|Ud|Cabina con acabados de calidad alta, de 1000 mm de anchura, 1250 mm de profundidad y 2200 mm de altura, con alumbrado eléctrico permanente de 50 lux como mínimo, para ascensor eléctrico de pasajeros de 450 kg de carga nominal, con capacidad para 6 personas y 1 m/s de velocidad, incluso puerta de cabina corredera automática de acero inoxidable.|5000.193|190225|3|
+~R|mt39aec015k|3\150101_e1046\r\0.592\\|
+|
+~X|mt39aec015k|ce\12870.84443754\eCO2\1192.87681835\|
+~C|mt39aea010e|Ud|Amortiguadores de foso y contrapesos para ascensor eléctrico de pasajeros de 450 kg de carga nominal, con capacidad para 6 personas y 1 m/s de velocidad.|1000.039|190225|3|
+~R|mt39aea010e|3\150101_e1045\r\0.036\\|
+|
+~X|mt39aea010e|ce\4865.86944\eCO2\252.4806\|
+~C|mt39aab010g|Ud|Botonera de piso con acabados de calidad alta, para ascensor de pasajeros con maniobra universal simple.|15.991|190225|3|
+~R|mt39aab010g|3\150101_e1042\r\0.03\\|
+|
+~X|mt39aab010g|ce\5.4223\eCO2\0.47238\|
+~C|mt39aab020g|Ud|Botonera de cabina para ascensor de pasajeros con acabados de calidad alta y maniobra universal simple.|84.113|190225|3|
+~R|mt39aab020g|3\150101_e1043\r\0.036\\|
+|
+~X|mt39aab020g|ce\10.83164\eCO2\0.92436\|
+~C|mt39aeg010e|Ud|Grupo tractor para ascensor eléctrico de pasajeros de 450 kg de carga nominal, con capacidad para 6 personas y 1 m/s de velocidad.|4000.155|190225|3|
+~R|mt39aeg010e|3\150101_e1047\r\0.574\\|
+|
+~X|mt39aeg010e|ce\3428.29735146\eCO2\236.97397915\|
+~C|mt39ael010e|Ud|Limitador de velocidad y paracaídas para ascensor eléctrico de pasajeros de 450 kg de carga nominal, con capacidad para 6 personas y 1 m/s de velocidad.|1000.039|190225|3|
+~R|mt39ael010e|3\150101_e1049\r\0.18\\|
+3\170203_e1049\r\0.09\\|
+|
+~X|mt39ael010e|ce\1703.0664\eCO2\173.3859\|
+~C|mt39aem010e|Ud|Cuadro y cable de maniobra para ascensor eléctrico de pasajeros de 450 kg de carga nominal, con capacidad para 6 personas y 1 m/s de velocidad.|1500.058|190225|3|
+~R|mt39aem010e|3\150101_e1050\r\2.143\\|
+|
+~X|mt39aem010e|ce\279.50802\eCO2\13.39535\|
+~C|mt39aap015b|Ud|Puerta de ascensor de pasajeros de acceso a piso, con apertura automática, de acero inoxidable, de 800x2000 mm. Acristalamiento homologado como "Parallamas" 30 minutos (E 30).|800.041|190225|3|
+~R|mt39aap015b|3\170203_e1044\r\0.164\\|
+3\170604_e1044\r\0.033\\|
+|
+~X|mt39aap015b|ce\1631.10330095\eCO2\212.6848435\|
+~C|mt39aer010e|Ud|Recorrido de guías y cables de tracción para ascensor eléctrico de pasajeros de 450 kg de carga nominal, con capacidad para 6 personas y 1 m/s de velocidad.|2500.097|190225|3|
+~R|mt39aer010e|3\150101_e1051\r\0.533\\|
+|
+~X|mt39aer010e|ce\7820.20350306\eCO2\1141.96383815\|
+~C|mt39aes010b|Ud|Selector de paradas para ascensor eléctrico de pasajeros, 1 m/s de velocidad.|300.022|190225|3|
+~R|mt39aes010b|3\150101_e1052\r\0.035\\|
+|
+~X|mt39aes010b|ce\7.41539784\eCO2\0.4567466\|
+~C|mt39aei010e|Ud|Incremento por cada parada adicional en ascensor eléctrico de pasajeros de 450 kg de carga nominal, con capacidad para 6 personas y 1 m/s de velocidad.|500.05|190225|3|
+~R|mt39aei010e|3\150101_e1048\r\0.036\\|
+|
+~X|mt39aei010e|ce\0.01944\eCO2\0.0306\|
+~C|mt39www010|Ud|Lámpara de 40 W, incluso mecanismos de fijación y portalámparas.|3.95|190225|3|
+~C|mt39www011|Ud|Gancho adosado al techo, capaz de soportar suspendido el mecanismo tractor.|200.008|190225|3|
+~C|mt39www030|Ud|Instalación de línea telefónica en cabina de ascensor.|600.023|190225|3|
+~C|mo016|h|Oficial 1ª instalador de aparatos elevadores.|19.64|150125|1|
+~C|mo085|h|Ayudante instalador de aparatos elevadores.|18.56|150125|1|
+~C|3#||Estanqueidad en cubiertas y fachadas|478869.97||0|
+~D|3#
+|D07L0150\\8348.5
+\D28BA0020\\8348.5
+\|
+~C|D07L0150|m²|Enfosc maestread fratas vert ext. con mortero aislante termo-acústico ecológico de cal y corcho (e=2 cm) c/malla FV tipo Thermocal o similar.|49.69|190225|0|
+~T|D07L0150|Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero thermocal, con marcado CE, armado con malla de fibra de vidrio, incluso remate de huecos y aristas, limpieza y humedecido del soporte.
+
+Composición
+Conglomerantes:Cal hidráulica natural (NHL-5) y Cal hidratada de alto contenido en calcio (CL-90-S), ambas certificadas conforme a norma UNE-EN 459-1:2010
+Inertes: Granulados de corcho 100% natural, mineralizados sin adición de resinas ni aditivos.
+Aditivos: Aditivos biodegradables, fibras de celulosa e hidrofugantes a base de nanopartículas de silicio.
+
+Características Técnicas:
+Apariencia: Polvo blanquecino.
+Densidad del Polvo: 350 kg/m
+Densidad Endurecido: 375 kg/ m3
+Adhesión tras ciclos de acondicionamiento:  = 0,1 = 0,5 N/mm2 (UNE EN 1015-12)
+Resistencia a flexión: = 0,5 N/ mm2 (UNE EN 1015-11)
+Resistencia a Compresión: = 0,8 N/m m2 (UNE EN 1015-11)
+Retracción al secado: 0,622 mm/m (3 días); 0,995 mm/m (7 días); 1,138 mm/m (28 días) (UNE 80.112)
+Módulo de elasticidad dinámico, Cahier CSTB 2669: 581 MPa
+Determinación del coeficiente de dilatación térmica (-20º y 60ºC): 20,35 µm/m ºC (UNE-EN 1770)
+Absorción por capilaridad: = 0.07 Kg/ mm2*min 0.5. (UNE EN 1015-18)
+Coeficiente de resistencia a la difusión de vapor de agua (m): = 4,5 (UNE EN 1015-19)
+Calor especifico: 1,67 kj/kg ºC p
+Capacidad Calorífica: 626 kJ/m³ •K
+Difusividad térmica: (a 10 ºC): a = 0,71 x 10-7 m2/s
+Estabilidad dimensional: Completamente estable.
+Envejecimiento: Inalterable.
+Resistencia a insectos y roedores: Inatacable.
+Clasificación UNE EN 998/1 (Marcado CE): Mortero ligero e hidrófugo con propiedades térmicas y acústicas para revoco/enlucido de uso exterior (LW-CSI-W2-T1)|
+~D|D07L0150
+|M01A0010\\1.247
+\M01A0030\\1.247
+\A02A01001\\0.03
+\E37KB0030\\1.1
+\E01E0010\\0.005
+\|
+~C|A02A01001|m³|Mortero de Cal hidráulica natural (NHL-5) y Cal hidratada de alto contenido en calcio (CL-90-S), ambas certificadas conforme a norma UNE-EN 459-1:2010|21|190225|0|
+~T|A02A01001|Mortero de Cal hidráulica natural (NHL-5) y Cal hidratada de alto contenido en calcio (CL-90-S), ambas certificadas conforme a norma UNE-EN 459-1:2010, granulados de corcho 100% natural, mineralizados sin adición de resinas ni aditivos con aditivos biodegradables, fibras de celulosa e hidrofugantes a base de nanopartículas de silicio.|
+~D|A02A01001
+|M01A0030\\0.794
+\E01FG00701\\7.5
+\E01DA00201\\1
+\E01DA00201b\\1
+\E01E0010\\0.26
+\QAD0010\\0.5
+\|
+~C|E01FG00701|l|Mortero de Cal hidráulica natural (NHL-5) y Cal hidratada de alto contenido en calcio (CL-90-S), ambas certificadas conforme a norma UNE-EN 459-1:2010|0.05|190225|3|
+~T|E01FG00701|Mortero de Cal hidráulica natural (NHL-5) y Cal hidratada de alto contenido en calcio (CL-90-S), ambas certificadas conforme a norma UNE-EN 459-1:2010|
+~C|E01DA00201|kg|Aditivos biodegradables, fibras de celulosa e hidrofugantes a base de nanopartículas de silicio.|0.05|190225|3|
+~T|E01DA00201|Aditivos biodegradables, fibras de celulosa e hidrofugantes a base de nanopartículas de silicio.|
+~C|E01DA00201b|kg|Granulados de corcho 100% natural, mineralizados sin adición de resinas ni aditivos.|0.049|190225|3|
+~T|E01DA00201b|Granulados de corcho 100% natural, mineralizados sin adición de resinas ni aditivos.|
+~C|E37KB0030|m²|Malla fibra vidrio impregnada PVC, 10x10 mm (precio medio)|5.999|190225|3|
+~T|E37KB0030|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general (precio medio)|
+~C|D28BA0020|m²|Pintura látex acrovinílica mate, int/ext, UNIKAP, PALCANARIAS|7.67|190225|0|
+~T|D28BA0020|Pintura plástica monocapa a base de resina vinílica, para interior y exterior, resistente y estable a la luz, UNIKAP de PALCANARIAS o equivalente, previa imprimación con IMPACRIL BLANCO, lijado y empaste, acabado a 2 manos, colores.|
+~D|D28BA0020
+|M01B0090\\0.15
+\M01B0100\\0.15
+\E35AB0160\\0.2
+\E35LAA0070\\0.09
+\|
+~C|M01B0090|h|Oficial pintor|17.53||1|
+~T|M01B0090|Oficial pintor|
+~C|M01B0100|h|Ayudante pintor|16.64||1|
+~T|M01B0100|Ayudante pintor|
+~C|E35AB0160|l|Pintura plástica vinílica Extra Mate, ext./int. UNIKAP, PALCANARIAS|10.17|190225|3|
+~T|E35AB0160|Pintura plástica monocapa a base de resina vinílica colores para interior y exterior, resistente y estable a la luz, con un rendimiento teórico por mano de 9-11 m²/l, UNIKAP, de Palcanarias|
+~C|E35LAA0070|l|Imprimación acrílica, selladora blanca, IMPACRIL Blanco|5.69|190225|3|
+~T|E35LAA0070|Imprimación blanquecina a base de resinas acrílicas, para la fijación y consolidación de soportes débiles o caleados en interiores y exteriores, con un rendimiento teórico por mano de 10-12 m²/l IMPACRIL Blanco, de Palcanarias|
+~C|4#||Reparación y adecuación funcional de las instalaciones|139030.1||0|
+~D|4#
+|4.1#\\1
+\|
+~C|4.1#||Mejora de instalaciones existentes|139030.1|170225|0|
+~T|4.1#|Mejora de instalaciones de BT existentes|
+~D|4.1#
+|PA_BT\\1
+\PA_ICT\\1
+\PA_FON\\1
+\PA_PCI\\1
+\|
+~C|PA_BT|ud|Unidad según proyecto en separata de Baja Tensión (BT). Mejoras instalaciones existentes|54967.78|190225|0|
+~T|PA_BT|Unidad según proyecto en separata de BT definido redactado por el Ing. Justo López Palomo|
+~C|PA_ICT|ud|Unidad según proyecto en separata de Instalación Común de Telecomunicaciones|58063.479|190225|0|
+~T|PA_ICT|Unidad según proyecto en separata de ICT definido redactado por el Ing. José Luis Darias Perdomo|
+~C|PA_FON|ud|Unidad según proyecto en separata de fontanería (abastecimiento agua)|21030.07|190225|0|
+~T|PA_FON|Unidad según proyecto en separata de de fontanería (abastecimiento agua) definido redactado por el Ing. Ing. Justo López Palomo|
+~C|PA_PCI|ud|Unidad según proyecto en separata de Protección Contra Incendios (PCI)|4968.771|190225|0|
+~T|PA_PCI|Unidad según proyecto en separata de Protección Contra Incendios (PCI) definido redactado por el Ing. Justo López Palomo|
+~C|5#||Actuaciones de urbanización, reurbanización y mejoras entorno físico|45615.98||0|
+~D|5#
+|5.1#\\1
+\5.2#\\1
+\5.3#\\1
+\|
+~C|5.1#||Desplazamiento de farola existente en parking|2509.79|170225|0|
+~T|5.1#|Desplazamiento de farola existente|
+~D|5.1#
+|D01E0040b\\2.88
+\D01A0070\\0.72
+\D29FA0010bb\\12.88
+\DUI020\\4
+\DUI030\\1
+\D29JBA0040\\1
+\D29JCA0030\\2
+\D02C0040b\\5.664
+\IEH010\\25
+\D29JAB0010\\25
+\D02D0010b\\2.4
+\D02D0030b\\1.6
+\|
+~C|D01E0040b|m²|Demolición con compresor pavimento asfáltico.|6.92|190225|0|
+~T|D01E0040b|Demolición con compresor de pavimento asfáltico y acopio de escombros a pie de obra.|
+~D|D01E0040b
+|M01A0030\\0.23
+\QBB0010\\0.23
+\|
+~C|D01A0070|m³|Demolición elementos cimentac. horm armado.|113.53|190225|0|
+~T|D01A0070|Demolición de elementos de cimentación de hormigón armado con medios mecánicos, incluso p.p. de compresor, carga y transporte de escombros a vertedero autorizado, medido el volumen inicial a demoler.|
+~D|D01A0070
+|M01A0030\\3.3
+\QBB0010\\2.6
+\QAB0030\\0.6
+\QAA0070\\0.008
+\|
+~C|D29FA0010bb|m²|Firme asfált. caliente, en calzadas, subbase+ECR-1+G-20+D-12|37.18|160125|0|
+~T|D29FA0010bb|Firme asfáltico en caliente, en calzadas, constituído por riego de imprimación ECR-1 (1,2 kg/m²), capa intermedia G-20 de e=6 cm, riego de adherencia ECR-1 (0,6 kg/m²) y capa de rodadura D-12 de e=4 cm, incluso sub-base granular de zahorra artificial de e=30 cm, extendido y compactado.|
+~D|D29FA0010bb
+|A09A0010\\0.3
+\A09B0010\\1
+\A09C0020\\0.142
+\A09B0020\\1
+\A09C0030\\0.096
+\|
+~C|DUI020|Ud|Desmontaje de luminaria de farola.|15.96|190225|0|
+~T|DUI020|Desmontaje de luminaria de farola de hasta 12 m de altura, con recuperación del material para su posterior ubicación en otro emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, y carga manual sobre camión o contenedor.
+Criterio de valoración económica: El precio incluye el desmontaje de los accesorios y de los elementos de fijación.
+Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto.|
+~D|DUI020
+|mq07cce010a\\0.096
+\mo003\\0.331
+\mo102\\0.331
+\mo113\\0.065
+\%\\0.02
+\|
+~C|mq07cce010a|h|Camión con cesta elevadora de brazo articulado de 16 m de altura máxima de trabajo y 260 kg de carga máxima.|20.211|190225|2|
+~C|mo003|h|Oficial 1ª electricista.|19.64|170225|1|
+~C|mo102|h|Ayudante electricista.|18.56|170225|1|
+~C|DUI030|Ud|Desmontaje de farola.|281.01|190225|0|
+~T|DUI030|Desmontaje de farola con columna de acero, de entre 10 y 12 m de altura, con recuperación del material para su posterior ubicación en otro emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, y carga manual sobre camión o contenedor.
+Criterio de valoración económica: El precio incluye el desmontaje de los accesorios y de los elementos de fijación, pero no incluye la demolición de la cimentación.
+Incluye: Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto.|
+~D|DUI030
+|mq04cag010a\\3
+\mq07cce010a\\3
+\mo003\\0.501
+\mo102\\0.501
+\mo112\\1.5
+\mo113\\0.5
+\%\\0.02
+\|
+~C|mq04cag010a|h|Camión con grúa de hasta 6 t.|53.202|190225|2|
+~C|mo112|h|Peón especializado construcción.|18.58|170225|1|
+~C|D29JBA0040|ud|Base hormigón p/cimentación de báculo o columna de 8<h<10 m|342.84|190225|0|
+~T|D29JBA0040|Base para cimentación de báculo o columna de 8 a 10 m de altura, de 0,90x0,90x1,20 m, realizada con hormigón en masa de fck=17,5 N/mm², incluso encofrado, excavación precisa, recibido de pernos de anclaje y tubo doble pared DN 63 mm colocado.|
+~D|D29JBA0040
+|M01A0010\\0.32
+\M01A0030\\0.32
+\A03A0050\\0.972
+\A06B0020\\1.3
+\A05AA0020\\4.32
+\E22CAF0010\\2
+\E22CAC0010\\1
+\|
+~C|A03A0050|m³|Hormigón en masa de fck= 17.5 N/mm²|129.45|190225|0|
+~T|A03A0050|Hormigón en masa de fck= 17,5 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~D|A03A0050
+|M01A0030\\2
+\E01BA0040\\0.31
+\E01CA0010\\0.64
+\E01CB0070\\1.28
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|A06B0020|m³|Excavación manual en pozos.|76.6|190225|0|
+~T|A06B0020|Excavación manual en pozos en cualquier clase de terreno con acopio de escombros resultantes al borde.|
+~D|A06B0020
+|M01A0030\\3
+\QBB0010\\2
+\|
+~C|A05AA0020|m²|Encofrado y desencofrado de zapatas.|24.11|190225|0|
+~T|A05AA0020|Encofrado y desencofrado de zapatas. (8 puestas).|
+~D|A05AA0020
+|M01A0010\\0.665
+\M01A0030\\0.665
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E22CAF0010|m|Alambre guía 2 mm galvanizado|0.24|190225|3|
+~T|E22CAF0010|Alambre guía 2 mm galvanizado|
+~C|E22CAC0010|m|Tubería PE (rojo) doble pared DN 63 mm, p/canal. eléctr.|1.9|190225|3|
+~T|E22CAC0010|Tubo corrugado de doble pared, lisa interior y corrugado exterior, de polietileno de alta densidad, D=63 mm, para conducción de cables en instalaciones eléctricas enterradas, resistencia a la compresión Tipo 450N, resistencia al impacto Normal, s/UNE-EN 61386-24.|
+~C|D29JCA0030|ud|Arqueta registro inst. eléctr., de polipropileno, de 40x40x40 cm|92.53|190225|0|
+~T|D29JCA0030|Arqueta prefabricada de registro de instalaciones eléctricas de 40x40 y 40 cm de profundidad, Gewiss o equivalente, de polipropileno de una sola pieza, con marco en la parte superior y tapa de polipropileno reforzado de 40x40 cm, i/p.p. de material auxiliar, excavación, relleno y compactado de tierra, transporte del sobrante y acometida y remate de tubos.|
+~D|D29JCA0030
+|E22DA0040\\1
+\A06B0010\\0.252
+\M01A0010\\0.5
+\M01A0030\\0.5
+\QBE0010\\0.2
+\|
+~C|E22DA0040|ud|Arqueta poliprop 40x40x40 cm i/tapa PP reforz, Gewiss|70.013|190225|3|
+~T|E22DA0040|Arqueta de polipropileno 40x40x40 cm, incluso tapa PP reforzado y junta, DX59801 de Gewiss|
+~C|A06B0010|m³|Excavación en zanjas y pozos.|13.01|190225|0|
+~T|A06B0010|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~D|A06B0010
+|M01A0030\\0.1
+\QAA0020\\0.3
+\|
+~C|QBE0010|h|Pisón mecánico|11.08|190225|2|
+~T|QBE0010|Pisón mecánico|
+~C|D02C0040b|m³|Excav. manual en zanjas terreno duro.|68.62|190225|0|
+~T|D02C0040b|Excavación manual en zanjas en terreno duro, hasta una profundidad de 1,5 m, con extracción de tierras al borde. La medición se hará sobre perfil.|
+~D|D02C0040b
+|M01A0030\\1.9
+\QBB0010\\2.75
+\|
+~C|IEH010|m|Cable eléctrico de 450/750 V de tensión nominal.|8.23|190225|0|
+~T|IEH010|Cable multipolar H07ZZ-F (AS), siendo su tensión asignada de 450/750 V, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-F) de 3G6 mm² de sección, con aislamiento de compuesto reticulado a base de poliolefina libre de halógenos (Z) y cubierta de compuesto reticulado a base de poliolefina libre de halógenos (Z). Incluso accesorios y elementos de sujeción.
+Incluye: Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|IEH010
+|mt35cun090f\\1
+\mo003\\0.036
+\mo102\\0.036
+\%\\0.02
+\|
+~R|IEH010|0\mt35cun090f\rp\0.011\\|
+|
+~C|mt35cun090f|m|Cable multipolar H07ZZ-F (AS), siendo su tensión asignada de 450/750 V, reacción al fuego clase Cca-s1b,d1,a1 según UNE-EN 50575, con conductor de cobre clase 5 (-F) de 3G6 mm² de sección, con aislamiento de compuesto reticulado a base de poliolefina libre de halógenos (Z) y cubierta de compuesto reticulado a base de poliolefina libre de halógenos (Z). Según UNE-EN 50525-3-21.|6.69|190225|3|
+~R|mt35cun090f|3\150101_e1041\r\0.078\\|
+|
+~X|mt35cun090f|ler\17 04 11\m\0.415\v\0.000276666666667\ce\15.33902\eCO2\0.36095\|
+~C|D29JAB0010|m|Canalización con 1 tubo de PE D 63 mm, Tuyper|16.2|190225|0|
+~T|D29JAB0010|Canalización eléctrica formada por 1 tubo de polietileno (rojo), de doble pared, D 63 mm, Tuyper o equivalente, s/UNE-EN 50086, incluso alambre guía galvanizado, cinta de señalización, excavación en zanja, protección con hormigón, relleno y compactación del resto de la zanja con tierras saneadas. Instalada.|
+~D|D29JAB0010
+|M01A0010\\0.1
+\M01A0030\\0.1
+\E22CAC0010\\1
+\E22CAF0010\\1
+\E22CAF0020\\1
+\A06B0010\\0.28
+\A03A0010\\0.044
+\A06C0020\\0.22
+\|
+~C|E22CAF0020|m|Cinta señalizadora línea eléctrica|0.36|190225|3|
+~T|E22CAF0020|Cinta señalizadora línea eléctrica|
+~C|A06C0020|m³|Relleno de zanjas compactado con productos procedentes de las mismas.|7.31|190225|0|
+~T|A06C0020|Relleno de zanjas compactado por capas de 30 cm de espesor al proctor modificado del 95 %, con productos procedentes de las mismas, incluso riego, aportación de finos y material de préstamos si fuera necesario|
+~D|A06C0020
+|M01A0030\\0.32
+\E01E0010\\0.2
+\QAA0020\\0.02
+\QBD0020\\0.05
+\|
+~C|QBD0020|h|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|6.96|190225|2|
+~T|QBD0020|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|
+~C|D02D0010b|m³|Relleno medios mecánicos productos de excavación|3.77|190225|0|
+~T|D02D0010b|Relleno realizado con medios mecánicos, con productos seleccionados procedentes del desmonte y excavación, compactado por capas de 30 cm, al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0010b
+|M01A0030\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\|
+~C|D02D0030b|m³|Relleno medios mecánicos con zahorra artificial|30.02|190225|0|
+~T|D02D0030b|Relleno de zahorra artificial, con medios mecánicos, compactado por capas de 30 cm, al 95% del Proctor modificado, incluso regado y refino de taludes.|
+~D|D02D0030b
+|M01A0030\\0.01
+\QAA0070\\0.03
+\QAA0160\\0.04
+\QAF0010\\0.01
+\E01CG0060\\1
+\|
+~C|5.2#||Mejoras en fachada|35236.84|170225|0|
+~T|5.2#|Mejoras en fachada|
+~D|5.2#
+|0XA114\\1
+\0XA124\\1
+\0XA134\\1
+\0XA114b\\1
+\0XA124b\\1
+\0XA134b\\1
+\0XA110\\1
+\0XA120\\1
+\0XA130\\1
+\|
+~C|0XA114|Ud|Alquiler de plataforma motorizada BIMASTIL|2962.88|160125|0|
+~T|0XA114|Alquiler, durante 180 días naturales, de plataforma motorizada bimástil, de 30 m de longitud y 150 m de altura máxima, con capacidad de carga de 1500 kg, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 8,8 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada. Incluso revisión mensual de plataforma a cargo de la empresa instaladora, para garantizar su estabilidad y condiciones de seguridad.
+Incluye: Revisión periódica para garantizar su estabilidad y condiciones de seguridad.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Amortización en forma de alquiler diario, según condiciones definidas en el contrato suscrito con la empresa suministradora.|
+~D|0XA114
+|mt50spa315d\\6
+\mq13ats070d\\173.008
+\%\\0.02
+\|
+~C|mt50spa315d|Ud|Revisión mensual de plataforma motorizada bimástil, para fachada de 30 m y 150 m de altura máxima, para garantizar su estabilidad y condiciones de seguridad.|104.636|190225|3|
+~C|mq13ats070d|Ud|Alquiler diario de plataforma motorizada bimástil, de 30 m de longitud y 150 m de altura máxima de trabajo, con 1500 kg de capacidad de carga, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 8,8 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada; incluso mecanismo de final de carrera para limitar los mástiles finales, sistema de parada de emergencia con dispositivo manual de descenso y sirena acústica de maniobra.|13.161|190225|2|
+~C|0XA124|Ud|Transporte y retirada de plataforma motorizada. BIMASTIL|464.32|160125|0|
+~T|0XA124|Transporte y retirada de plataforma motorizada bimástil, de 30 m de longitud y 150 m de altura máxima, con capacidad de carga de 1500 kg, constituida por estructura de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, motor de doble accionamiento de 8,8 kW y plataforma metálica, independiente de la estructura de soporte; para ejecución de fachada.
+Incluye: Nada.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|0XA124
+|mq13ats073d\\0.961
+\%\\0.02
+\|
+~C|mq13ats073d|Ud|Transporte a obra y retirada de plataforma motorizada bimástil, de 30 m de longitud y 150 m de altura máxima de trabajo, con 1500 kg de capacidad de carga, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 8,8 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada; incluso mecanismo de final de carrera para limitar los mástiles finales, sistema de parada de emergencia con dispositivo manual de descenso y sirena acústica de maniobra.|473.698|190225|2|
+~C|0XA134|Ud|Montaje y desmontaje de plataforma motorizada. BIMASTIL|1305.93|160125|0|
+~T|0XA134|Montaje y desmontaje de plataforma motorizada, constituida por estructura de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, motor de doble accionamiento de 8,8 kW y plataforma metálica independiente de la estructura de soporte, para ejecución de fachada según planos de montaje. Incluso accesorios, sistemas de protección, anclajes y reposiciones.
+Incluye: Replanteo de los apoyos. Limpieza y preparación de la superficie de apoyo y protección de los espacios afectados. Montaje y colocación de los componentes. Colocación de la plataforma de trabajo. Colocación de los elementos de protección, acceso y señalización. Prueba de carga. Desmontaje y retirada del andamio.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.|
+~D|0XA134
+|mq13ats071d\\0.961
+\mq13ats072d\\0.961
+\%\\0.02
+\|
+~C|mq13ats071d|Ud|Montaje de plataforma motorizada bimástil, de 30 m de longitud y 150 m de altura máxima de trabajo, con 1500 kg de capacidad de carga, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 8,8 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada; incluso mecanismo de final de carrera para limitar los mástiles finales, sistema de parada de emergencia con dispositivo manual de descenso y sirena acústica de maniobra.|740.159|190225|2|
+~C|mq13ats072d|Ud|Desmontaje de plataforma motorizada bimástil, de 30 m de longitud y 150 m de altura máxima de trabajo, con 1500 kg de capacidad de carga, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 8,8 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada; incluso mecanismo de final de carrera para limitar los mástiles finales, sistema de parada de emergencia con dispositivo manual de descenso y sirena acústica de maniobra.|592.123|190225|2|
+~C|0XA114b|Ud|Alquiler de plataforma motorizada MONOMASTIL|1799.77|160125|0|
+~T|0XA114b|Alquiler, durante 180 días naturales, de plataforma motorizada monomástil, de 10 m de longitud y 150 m de altura máxima, con capacidad de carga de 1500 kg, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 4,4 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada. Incluso revisión mensual de plataforma a cargo de la empresa instaladora, para garantizar su estabilidad y condiciones de seguridad.
+Incluye: Revisión periódica para garantizar su estabilidad y condiciones de seguridad.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Amortización en forma de alquiler diario, según condiciones definidas en el contrato suscrito con la empresa suministradora.|
+~D|0XA114b
+|mt50spa315a\\6
+\mq13ats070a\\173.008
+\%\\0.02
+\|
+~C|mt50spa315a|Ud|Revisión mensual de plataforma motorizada monomástil, para fachada de 10 m y 150 m de altura máxima, para garantizar su estabilidad y condiciones de seguridad.|104.636|190225|3|
+~C|mq13ats070a|Ud|Alquiler diario de plataforma motorizada monomástil, de 10 m de longitud y 150 m de altura máxima de trabajo, con 1500 kg de capacidad de carga, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 4,4 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada; incluso mecanismo de final de carrera para limitar los mástiles finales, sistema de parada de emergencia con dispositivo manual de descenso y sirena acústica de maniobra.|6.57|190225|2|
+~C|0XA124b|Ud|Transporte y retirada de plataforma motorizada MONOMASTIL|348.25|160125|0|
+~T|0XA124b|Transporte y retirada de plataforma motorizada monomástil, de 10 m de longitud y 150 m de altura máxima, con capacidad de carga de 1500 kg, constituida por estructura de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, motor de doble accionamiento de 4,4 kW y plataforma metálica, independiente de la estructura de soporte; para ejecución de fachada.
+Incluye: Nada.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|0XA124b
+|mq13ats073a\\0.961
+\%\\0.02
+\|
+~C|mq13ats073a|Ud|Transporte a obra y retirada de plataforma motorizada monomástil, de 10 m de longitud y 150 m de altura máxima de trabajo, con 1500 kg de capacidad de carga, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 4,4 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada; incluso mecanismo de final de carrera para limitar los mástiles finales, sistema de parada de emergencia con dispositivo manual de descenso y sirena acústica de maniobra.|355.274|190225|2|
+~C|0XA134b|Ud|Montaje y desmontaje de plataforma motorizada MONOMASTIL|870.61|160125|0|
+~T|0XA134b|Montaje y desmontaje de plataforma motorizada, constituida por estructura de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, motor de doble accionamiento de 4,4 kW y plataforma metálica independiente de la estructura de soporte, para ejecución de fachada según planos de montaje. Incluso accesorios, sistemas de protección, anclajes y reposiciones.
+Incluye: Replanteo de los apoyos. Limpieza y preparación de la superficie de apoyo y protección de los espacios afectados. Montaje y colocación de los componentes. Colocación de la plataforma de trabajo. Colocación de los elementos de protección, acceso y señalización. Prueba de carga. Desmontaje y retirada del andamio.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.|
+~D|0XA134b
+|mq13ats071a\\0.961
+\mq13ats072a\\0.961
+\%\\0.02
+\|
+~C|mq13ats071a|Ud|Montaje de plataforma motorizada monomástil, de 10 m de longitud y 150 m de altura máxima de trabajo, con 1500 kg de capacidad de carga, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 4,4 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada; incluso mecanismo de final de carrera para limitar los mástiles finales, sistema de parada de emergencia con dispositivo manual de descenso y sirena acústica de maniobra.|493.439|190225|2|
+~C|mq13ats072a|Ud|Desmontaje de plataforma motorizada monomástil, de 10 m de longitud y 150 m de altura máxima de trabajo, con 1500 kg de capacidad de carga, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 4,4 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada; incluso mecanismo de final de carrera para limitar los mástiles finales, sistema de parada de emergencia con dispositivo manual de descenso y sirena acústica de maniobra.|394.745|190225|2|
+~C|0XA110|Ud|Alquiler de andamio tubular de fachada.|19567.44|160125|0|
+~T|0XA110|Alquiler, durante 360 días naturales, de andamio tubular normalizado, tipo multidireccional, hasta 20 m de altura máxima de trabajo, formado por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, sin duplicidad de elementos verticales, compuesto por plataformas de trabajo de 60 cm de ancho, dispuestas cada 2 m de altura, escalera interior con trampilla, barandilla trasera con dos barras y rodapié, y barandilla delantera con una barra; para la ejecución de fachada de 500 m², considerando como superficie de fachada la resultante del producto de la proyección en planta del perímetro más saliente de la fachada por la altura máxima de trabajo del andamio. Incluso red flexible, tipo mosquitera monofilamento, de polietileno 100% y revisión mensual de andamio a cargo de la empresa instaladora, según R.D. 2177/2004, para garantizar su estabilidad y condiciones de seguridad.
+Incluye: Revisión periódica para garantizar su estabilidad y condiciones de seguridad.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Amortización en forma de alquiler diario, según condiciones definidas en el contrato suscrito con la empresa suministradora, considerando un mínimo de 250 m² de fachada y 15 días naturales.|
+~D|0XA110
+|mt50spa310i\\12
+\mq13ats010j\\173007.72
+\%\\0.02
+\|
+~C|mt50spa310i|Ud|Revisión mensual de andamio tubular normalizado, tipo multidireccional, para fachada de entre 250 y 500 m², según R.D. 2177/2004, para garantizar su estabilidad y condiciones de seguridad.|156.916|190225|3|
+~C|mq13ats010j|Ud|Alquiler diario de m² de andamio tubular normalizado, tipo multidireccional, de 20 m de altura máxima de trabajo, constituido por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, sin duplicidad de elementos verticales, fabricado cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001, según UNE-EN 12810 y UNE-EN 12811; compuesto de plataformas de trabajo de 60 cm de ancho, dispuestas cada 2 m de altura, escalera interior con trampilla, barandilla trasera con dos barras y rodapié, y barandilla delantera con una barra; para ejecución de fachada; incluso red flexible, tipo mosquitera monofilamento, de polietileno 100%.|0.1|190225|2|
+~C|0XA120|Ud|Transporte y retirada de andamio tubular de fachada.|960.77|160125|0|
+~T|0XA120|Transporte y retirada de andamio tubular normalizado, tipo multidireccional, hasta 20 m de altura máxima de trabajo, formado por estructura tubular de acero galvanizado en caliente, sin duplicidad de elementos verticales y plataformas de trabajo de 60 cm de ancho; para ejecución de fachada de 500 m².
+Incluye: Nada.
+Criterio de medición de proyecto: Número de unidades previstas, según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.|
+~D|0XA120
+|mq13ats013j\\480.577
+\%\\0.02
+\|
+~C|mq13ats013j|Ud|Repercusión, por m², de transporte a obra y retirada de andamio tubular normalizado, tipo multidireccional, de 20 m de altura máxima de trabajo, constituido por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, sin duplicidad de elementos verticales, fabricado cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001, según UNE-EN 12810 y UNE-EN 12811; compuesto de plataformas de trabajo de 60 cm de ancho, dispuestas cada 2 m de altura, escalera interior con trampilla, barandilla trasera con dos barras y rodapié, y barandilla delantera con una barra; para ejecución de fachada; incluso red flexible, tipo mosquitera monofilamento, de polietileno 100%.|1.96|190225|2|
+~C|0XA130|Ud|Montaje y desmontaje de andamio tubular de fachada.|6956.87|160125|0|
+~T|0XA130|Montaje y desmontaje de andamio tubular normalizado, tipo multidireccional, hasta 20 m de altura máxima de trabajo, formado por estructura tubular de acero galvanizado en caliente, sin duplicidad de elementos verticales y plataformas de trabajo de 60 cm de ancho; para ejecución de fachada de 500 m², con voladizos dispuestos en un porcentaje menor del 50% de su perímetro y que sobresalen más de 30 cm del plano de fachada, según planos de montaje, considerando una distancia máxima de 60 m entre el punto de descarga de los materiales y el punto más alejado del montaje. Incluso montaje y desmontaje de red flexible, tipo mosquitera monofilamento, de polietileno 100%, accesorios, sistemas de protección, anclajes y reposiciones.
+Incluye: Replanteo de los apoyos. Limpieza y preparación de la superficie de apoyo y protección de los espacios afectados. Montaje y colocación de los componentes. Colocación de la plataforma de trabajo. Colocación de los elementos de protección, acceso y señalización. Prueba de carga. Desmontaje y retirada del andamio.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.|
+~D|0XA130
+|mt50spa300a\\500
+\mq13ats011k\\480.577
+\mq13ats012k\\480.577
+\%\\0.02
+\|
+~C|mt50spa300a|Ud|Incremento en el precio de montaje y desmontaje por m² de fachada, de andamio tubular normalizado, tipo multidireccional, por acarreo de material entre el punto de descarga del mismo y el punto más alejado del montaje, hasta una distancia máxima de 60 m.|2.48|190225|3|
+~C|mq13ats011k|Ud|Repercusión, por m², de montaje de andamio tubular normalizado, tipo multidireccional, de 20 m de altura máxima de trabajo, constituido por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, sin duplicidad de elementos verticales, fabricado cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001, según UNE-EN 12810 y UNE-EN 12811; compuesto de plataformas de trabajo de 60 cm de ancho, dispuestas cada 2 m de altura, escalera interior con trampilla, barandilla trasera con dos barras y rodapié, y barandilla delantera con una barra; para ejecución de fachada con voladizos en un porcentaje menor del 50% de su perímetro y que sobresalen más de 30 cm del plano de fachada; incluso red flexible, tipo mosquitera monofilamento, de polietileno 100%.|6.881|190225|2|
+~C|mq13ats012k|Ud|Repercusión, por m², de desmontaje de andamio tubular normalizado, tipo multidireccional, de 20 m de altura máxima de trabajo, constituido por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, sin duplicidad de elementos verticales, fabricado cumpliendo las exigencias de calidad recogidas en la norma UNE-EN ISO 9001, según UNE-EN 12810 y UNE-EN 12811; compuesto de plataformas de trabajo de 60 cm de ancho, dispuestas cada 2 m de altura, escalera interior con trampilla, barandilla trasera con dos barras y rodapié, y barandilla delantera con una barra; para ejecución de fachada con voladizos en un porcentaje menor del 50% de su perímetro y que sobresalen más de 30 cm del plano de fachada; incluso red flexible, tipo mosquitera monofilamento, de polietileno 100%.|4.731|190225|2|
+~C|5.3#||Cerramientos|7869.35|190225|0|
+~T|5.3#|Cerramientos|
+~D|5.3#
+|D25H0010\\31
+\|
+~C|D25H0010|m²|Reja metálica de protección, forma celosía, de perfil laminado|253.85|190225|0|
+~T|D25H0010|Reja metálica de protección en forma de celosía formada por marco en perfil laminado 20x20x1,5 y enrejillado en perfil 20x10x1,5 mm, incluso pequeño material, anclajes, mano de imprimación antioxidante, recibido y colocación.|
+~D|D25H0010
+|M01B0010\\3.8
+\M01B0020\\3.8
+\E09EEB0020\\4
+\E09EEC0010\\22
+\E35LAD0160\\1.54
+\E09F0020\\51
+\A02A0010\\0.015
+\M01A0010\\0.54
+\M01A0030\\0.54
+\|
+~C|E09EEB0020|m|Perfil chapa laminado en caliente 20x20x1,5|3.01|190225|3|
+~T|E09EEB0020|Perfil chapa laminado en caliente 20x20x1,5|
+~C|E09EEC0010|m|Perfil chapa laminado en caliente 20x10x1,5|2.18|190225|3|
+~T|E09EEC0010|Perfil chapa laminado en caliente 20x10x1,5|
+~C|6#||Remates y ayudas|51925.95||0|
+~D|6#
+|HSH010\\5139.2
+\HYA010\\1000
+\HYA010b\\1000
+\HYA010c\\1000
+\HYA010d\\1000
+\HYA010e\\1000
+\HYA010f\\1000
+\HYA010g\\1000
+\D07N0010\\1000
+\|
+~C|HSH010|m|Sellado de junta en ambientes húmedos.|3.06|190225|0|
+~T|HSH010|Sellado de junta en ambientes húmedos, en carpinterías, interior y exterior, de 10 mm de anchura y 10 mm de profundidad, con silicona acética monocomponente, antimoho, color transparente.
+Incluye: Preparación y limpieza de la junta. Sellado. Remates. Limpieza final.
+Criterio de medición de proyecto: Longitud medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.|
+~D|HSH010
+|mt15sja025b\\0.333
+\mo113\\0.053
+\%\\0.02
+\|
+~R|HSH010|0\mt15sja025b\rp\0.06\\|
+|
+~C|mt15sja025b|Ud|Cartucho de silicona acética monocomponente, antimoho, color transparente, de 310 ml.|6.41|190225|3|
+~R|mt15sja025b|3\170203_e1033\r\0.1\\|
+|
+~X|mt15sja025b|ler\17 09 04\m\0.45\v\0.0003\ce\87.088\eCO2\3.667\|
+~C|HYA010|m²|Ayudas de albañilería para ejecución de instalaciones de telecomunicaciones|4.47|190225|0|
+~T|HYA010|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la infraestructura común de telecomunicaciones (ICT) formada por: acometida, canalizaciones y registro de enlace, recintos, canalizaciones y registros principales y secundarios, registros de terminación de red, canalización interior de usuario, registros de paso y registros de toma, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010
+|mt09pye010b\\0.015
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.019
+\mq05per010\\0.005
+\mo020\\0.016
+\mo113\\0.041
+\%\\0.04
+\|
+~R|HYA010|1\010413_r1017\r\0.054\\|
+1\170101_r1017\r\0.049\\|
+1\170102_r1017\r\0.06\\|
+1\170103_r1017\r\0.015\\|
+0\mt09pye010b\rp\0.015\\|
+0\mt09mif010ia\rp\0.0189\\|
+|
+~C|mt09pye010b|m³|Pasta de yeso de construcción B1, según UNE-EN 13279-1.|145.116|190225|3|
+~R|mt09pye010b|3\150101_e1031\r\9\\|
+3\170201_e1031\r\0.421\\|
+3\170203_e1031\r\0.9\\|
+|
+~X|mt09pye010b|ler\17 08 02\m\1150\v\1.15\ce\3829.24064\eCO2\183.69594\|
+~C|mt09mif010ia|t|Mortero industrial para albañilería, de cemento, color gris, con aditivo hidrófugo, categoría M-5 (resistencia a compresión 5 N/mm²), suministrado en sacos, según UNE-EN 998-2.|53.802|190225|3|
+~R|mt09mif010ia|3\150101_e1029\r\8.571\\|
+3\170201_e1029\r\0.463\\|
+3\170203_e1029\r\0.241\\|
+|
+~X|mt09mif010ia|ler\17 01 01\m\1000\v\0.666666666666667\ce\2050.87034\eCO2\177.58338\|
+~C|mq05per010|h|Perforadora con corona diamantada y soporte, por vía húmeda.|26.621|190225|2|
+~C|HYA010b|m²|Ayudas de albañilería para ejecución de instalaciones de electricidad|7.14|190225|0|
+~T|HYA010b|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación eléctrica formada por: puesta a tierra, red de equipotencialidad, caja general de protección, línea general de alimentación, centralización de contadores, derivaciones individuales y red de distribución interior, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010b
+|mt09pye010b\\0.015
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.019
+\mq05per010\\0.005
+\mo020\\0.06
+\mo113\\0.15
+\%\\0.04
+\|
+~R|HYA010b|1\010413_r1018\r\0.199\\|
+1\170101_r1018\r\0.18\\|
+1\170102_r1018\r\0.218\\|
+1\170103_r1018\r\0.055\\|
+0\mt09pye010b\rp\0.015\\|
+0\mt09mif010ia\rp\0.0189\\|
+|
+~C|HYA010c|m²|Ayudas de albañilería para ejecución de instalaciones de ACS|4.09|190225|0|
+~T|HYA010c|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de energía solar formada por: tuberías de distribución de agua y cualquier otro elemento componente de la instalación, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010c
+|mt09pye010b\\0.015
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.019
+\mq05per010\\0.005
+\mo020\\0.01
+\mo113\\0.025
+\%\\0.04
+\|
+~R|HYA010c|1\010413_r1019\r\0.033\\|
+1\170101_r1019\r\0.03\\|
+1\170102_r1019\r\0.036\\|
+1\170103_r1019\r\0.009\\|
+0\mt09pye010b\rp\0.015\\|
+0\mt09mif010ia\rp\0.0189\\|
+|
+~C|HYA010d|m²|Ayudas de albañilería para ejecución de instalaciones de PCI|3.65|190225|0|
+~T|HYA010d|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de protección contra incendios formada por: equipos de detección y alarma, alumbrado de emergencia, equipos de extinción, ventilación, mecanismos y accesorios, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010d
+|mt09pye010b\\0.015
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.019
+\mq05per010\\0.005
+\mo020\\0.003
+\mo113\\0.007
+\%\\0.04
+\|
+~R|HYA010d|1\010413_r1020\r\0.009\\|
+1\170101_r1020\r\0.009\\|
+1\170102_r1020\r\0.01\\|
+1\170103_r1020\r\0.003\\|
+0\mt09pye010b\rp\0.015\\|
+0\mt09mif010ia\rp\0.0189\\|
+|
+~C|HYA010e|m²|Ayudas de albañilería para ejecución de instalaciones de fontanería|5.36|190225|0|
+~T|HYA010e|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de fontanería formada por: acometida, tubo de alimentación, batería de contadores, grupo de presión, depósito, montantes, instalación interior, cualquier otro elemento componente de la instalación, accesorios y piezas especiales, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010e
+|mt09pye010b\\0.015
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.019
+\mq05per010\\0.005
+\mo020\\0.031
+\mo113\\0.077
+\%\\0.04
+\|
+~R|HYA010e|1\010413_r1021\r\0.103\\|
+1\170101_r1021\r\0.093\\|
+1\170102_r1021\r\0.113\\|
+1\170103_r1021\r\0.029\\|
+0\mt09pye010b\rp\0.015\\|
+0\mt09mif010ia\rp\0.0189\\|
+|
+~C|HYA010f|m²|Ayudas de albañilería para ejecución de instalaciones de salubridad|4.99|190225|0|
+~T|HYA010f|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de salubridad formada por: sistema de evacuación (bajantes interiores y exteriores de aguas pluviales y residuales, canalones, botes sifónicos, colectores suspendidos, sistemas de elevación, derivaciones individuales y cualquier otro elemento componente de la instalación), con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Tapado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010f
+|mt09pye010b\\0.015
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.019
+\mq05per010\\0.015
+\mo020\\0.02
+\mo113\\0.051
+\%\\0.04
+\|
+~R|HYA010f|1\010413_r1022\r\0.067\\|
+1\170101_r1022\r\0.061\\|
+1\170102_r1022\r\0.074\\|
+1\170103_r1022\r\0.019\\|
+0\mt09pye010b\rp\0.015\\|
+0\mt09mif010ia\rp\0.0189\\|
+|
+~C|HYA010g|m²|Ayudas de albañilería para ejecución de instalaciones para ascensores y transporte|4.18|190225|0|
+~T|HYA010g|Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de ascensor formada por: equipos de montaje, ventilación, alumbrado, extinción de incendios y alarma a realizar sobre paredes, techo, foso del hueco, cuarto de máquinas y poleas, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+Incluye: Trabajos de fijación de soporte de guías. Recibido de puertas, luces de alumbrado del hueco, ganchos de fijación y línea telefónica. Apertura y tapado de rozas. Apertura de agujeros en paramentos, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+Criterio de medición de proyecto: Superficie construida, medida según documentación gráfica de Proyecto.
+Criterio de medición de obra: Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.|
+~D|HYA010g
+|mt09pye010b\\0.015
+\mt08aaa010a\\0.006
+\mt09mif010ia\\0.019
+\mq05per010\\0.01
+\mo020\\0.009
+\mo113\\0.023
+\%\\0.04
+\|
+~R|HYA010g|1\010413_r1023\r\0.031\\|
+1\170101_r1023\r\0.028\\|
+1\170102_r1023\r\0.034\\|
+1\170103_r1023\r\0.009\\|
+0\mt09pye010b\rp\0.015\\|
+0\mt09mif010ia\rp\0.0189\\|
+|
+~C|D07N0010|m²|Limpieza recepcion final obras c/ DESMOR|2.32|190225|0|
+~T|D07N0010|Limpieza para la recepción final de obras, en viviendas, locales.... Con DESMOR de Grupopuma o equivalente, comprendiendo lavado de pavimentos, rodapiés, alicatados, sanitarios, carpintería, cristalería... Y en general todo aquello que lo precise, desprendiendo las manchas de mortero, yeso, pintura... Incluso barrido y retirada de escombros a pie de carga.|
+~D|D07N0010
+|M01A0030\\0.12
+\E01NB0010\\0.2
+\E01E0010\\0.004
+\|
+~C|E01NB0010|l|Desincrustante de cemento, DESMOR|1.58|190225|3|
+~T|E01NB0010|Desincrustador de cemento, residuos de cola, yeso, pintura y estucados de cemento, para la limpieza de revestimientos y pavimentos de cerámica, DESMOR de GrupoPuma|
+~C|7#||Gestión de residuos|8938.19||0|
+~D|7#
+|7.1\\1
+\|
+~C|7.1|ud|Unidad de gestión de residuos según EGR de proyecto|8938.194|190225|0|
+~T|7.1|Unidad de gestión de residuos según EGR de proyecto|
+~C|8#||Control de calidad y ensayos (1% del PEM)|1||0|
+~D|8#
+|8.1\\1
+\|
+~C|8.1|ud|Control de calidad y ensayos|1|190225|0|
+~T|8.1|Control de calidad y ensayos
+
+Instalaciones de fontanería:
+Prueba de resistencia mecánica y de estanqueidad en red de fontanería, según CTE DB HS-4, agrupando un máximo de 22 viviendas.
+Prueba de servicio de la red de desagües en la instalación de fontanería, mediante el llenado y vaciado de las cubetas de los sanitarios y descarga de todos los aparatos, comprobando la correcta evacuación y ausencia de embalsamientos.
+Instalaciones de electricidad:
+Comprobación de cuadros de corte y protección (hasta 2 diferenciales y 8 PIA por cuadro) 1 x vivienda.
+Medida de la resistividad de la puesta a tierra, hasta 3 mediciones. En marquesina y pararrayos
+Ensayo termigráfico de paneles fotovoltáicos.
+Instalaciones de saneamiento:
+Prueba de estanqueidad del saneamiento vertical por medio de prueba hidráulica (altura máxima 30 m), según CTE DB HS-5.
+Estructuras:
+Ensayos para hormigón fresco, comprendiendo: fabricación en obra, transporte y rotura de una serie de 6 probetas de hormigón, incluyendo curado y refrentado de caras, determinación de la consistencia y resistencia a compresión, según UNE-EN 12350-1 y 2 y  UNE-EN 12390-2 y 3.
+Ensayos de tracción y características geométricas de barras de acero corrugado, según UNE-EN ISO 15630-1, UNE 36068 y UNE 36065.
+Ensayos de doblado-desdoblado a 90º, de barras de acero corrugado, según UNE-EN ISO 15630-1.|
+~C|9#||Seguridad y salud|23218.53||0|
+~D|9#
+|9.1#\\1
+\9.2#\\1
+\9.3#\\1
+\9.4#\\1
+\9.5#\\1
+\9.6#\\1
+\|
+~C|9.1#||Protecciones individuales|9188.63|061124|0|
+~T|9.1#|Protecciones individuales|
+~D|9.1#
+|D32AA0010\\120
+\D32AA0020\\120
+\D32AA0030\\120
+\D32AA0040\\20
+\D32AB0010\\20
+\D32AB0020\\20
+\D32AB0030\\10
+\D32AC0020\\10
+\D32AD0010\\10
+\D32AD0030\\5
+\D32AD0040\\5
+\D32AE0020\\5
+\D32AE0100\\5
+\D32AE0150\\2
+\YIX010\\1
+\|
+~C|D32AA0010|ud|Mascarilla desechable FFP1 autofiltrante, Würth|5.8|231111|0|
+~T|D32AA0010|Mascarilla desechable FFP1 autofiltrante básica, Würth o equivalente, contra partículas sólidas y líquidas nocivas, con marcado CE.|
+~D|D32AA0010
+|E38AA0300\\1
+\|
+~C|E38AA0300|ud|Mascarilla desechable FFP1 autofiltrante, 0899 110 520, Würth|5.8|190225|3|
+~T|E38AA0300|Mascarilla desechable FFP1 autofiltrante básica contra partículas sólidas y líquidas nocivas, con marcado CE, ref. 0899 110 520, Würth|
+~C|D32AA0020|ud|Mascarilla FFP2 autofiltrante, Würth|6.76|231111|0|
+~T|D32AA0020|Mascarilla FFP2 autofiltrante, Würth o equivalente, protección contra partículas sólidas y líquidas de mediana toxicidad, con marcado CE.|
+~D|D32AA0020
+|E38AA0310\\1
+\|
+~C|E38AA0310|ud|Mascarilla FFP2 autofiltrante, 0899 110 522, Würth|6.76|190225|3|
+~T|E38AA0310|Mascarilla FFP2 autofiltrante, protección contra partículas sólidas y líquidas de mediana toxicidad, con marcado CE, ref. 0899 110 522, Würth|
+~C|D32AA0030|ud|Tapones antirruidos , Würth|0.67|231111|0|
+~T|D32AA0030|Tapones antirruidos, Würth o equivalente, valor medio de protección 36dB, con marcado CE.|
+~D|D32AA0030
+|E38AA0340\\1
+\|
+~C|E38AA0340|ud|Tapones antirruidos, 0899 300 331, Würth|0.67|190225|3|
+~T|E38AA0340|Tapones antirruidos, CAT II, EN352-2:2003, valor medio de protección 36dB, con marcado CE, ref. 0899 300 331, Würth|
+~C|D32AA0040|ud|Casco seguridad SH 4, Würth|9.87|231111|0|
+~T|D32AA0040|Casco seguridad SH 4, Würth o equivalente, con marcado CE.|
+~D|D32AA0040
+|E38AA0370\\1
+\|
+~C|E38AA0370|ud|Casco seguridad SH 4, 0899 200 11x, Würth|9.87|190225|3|
+~T|E38AA0370|Casco seguridad SH 4, CAT II EN 397:1995, con marcado CE, ref. 0899 200 11x, Würth|
+~C|D32AB0010|ud|Guantes protección nitrilo amarillo, Würth|3.4|231111|0|
+~T|D32AB0010|Guantes protección amarillo, Würth o equivalente, con marcado CE.|
+~D|D32AB0010
+|E38AB0200\\1
+\|
+~C|E38AB0200|ud|Guantes protección nitrilo amarillo, 0899 410 xx, Würth|3.4|190225|3|
+~T|E38AB0200|Guantes protección nitrilo amarillo, 4111 s/EN388, con marcado CE, ref. 0899 410 xx, Würth.|
+~C|D32AB0020|ud|Guantes nylon/nitrilo gris, Würth|3.28|231111|0|
+~T|D32AB0020|Guantes nylon/nitrilo gris, Würth o equivalente, con marcado CE.|
+~D|D32AB0020
+|E38AB0210\\1
+\|
+~C|E38AB0210|ud|Guantes nylon/nitrilo gris, 0899 442 x, Würth|3.28|190225|3|
+~T|E38AB0210|Guantes nylon/nitrilo gris, EN420, 4121 s/EN388, con marcado CE, ref. 0899 442 x, Würth|
+~C|D32AB0030|ud|Guantes Tigerflex anticorte, Würth|11.25|231111|0|
+~T|D32AB0030|Guantes Tigerflex anticorte, Würth o equivalente, con marcado CE.|
+~D|D32AB0030
+|E38AB0220\\1
+\|
+~C|E38AB0220|ud|Guantes Tigerflex anticorte CUT5/300, 0899 451 3XX, Würth|11.25|190225|3|
+~T|E38AB0220|Guantes Tigerflex anticorte, CAT II s/EN420, 4543 s/EN388, con marcado CE, ref. 0899 451 3XX, Würth|
+~C|D32AC0020|ud|Zapatos Hercules S3, Würth|33.9|231111|0|
+~T|D32AC0020|Zapatos Hercules S3 (par), Würth o equivalente, con puntera y plantilla metálica, con marcado CE.|
+~D|D32AC0020
+|E38AC0120\\1
+\|
+~C|E38AC0120|ud|Zapatos Hercules S3, M418 016 XXX, Würth|33.901|190225|3|
+~T|E38AC0120|Zapatos Hercules S3 (par), con puntera y plantilla metálica, con marcado CE, ref. M418 016 XXX, Würth|
+~C|D32AD0010|ud|Cinturón portaherramientas|25.21||0|
+~T|D32AD0010|Cinturón portaherramientas CE s/normativa vigente.|
+~D|D32AD0010
+|E38AD0040\\1
+\|
+~C|E38AD0040|ud|Cinturón portaherramientas.|25.211|190225|3|
+~T|E38AD0040|Cinturón portaherramientas.|
+~C|D32AD0030|ud|Cinturón antilumbago, con velcro|17.75||0|
+~T|D32AD0030|Cinturón antilumbago, con velcro, homologado CE, s/normativa vigente.|
+~D|D32AD0030
+|E38AD0010\\1
+\|
+~C|E38AD0010|ud|Cinturón antilumbago, velcro|17.745|190225|3|
+~T|E38AD0010|Cinturón antilumbago, velcro|
+~C|D32AD0040|ud|Cinturón antilumbago, con hebillas|16.94||0|
+~T|D32AD0040|Cinturón antilumbago, con hebillas, homologado CE, s/normativa vigente.|
+~D|D32AD0040
+|E38AD0020\\1
+\|
+~C|E38AD0020|ud|Cinturón antilumbago, hebillas|16.941|190225|3|
+~T|E38AD0020|Cinturón antilumbago, hebillas|
+~C|D32AE0020|ud|Arnés Conford anticaidas p/trabajos en susp, Würth|222.51|231111|0|
+~T|D32AE0020|Arnés Conford anticaidas de seguridad especial para trabajos en suspensión, Würth o equivalente, con marcado CE.|
+~D|D32AE0020
+|E38AE0130\\1
+\|
+~C|E38AE0130|ud|Arnés Conford anticaidas p/trabajos en susp. 08922032 004, Würth|222.509|190225|3|
+~T|E38AE0130|Arnés Conford anticaidas de seguridad especial para trabajos en suspensión, Cat III EN358, EN 361, con marcado CE, ref. 08922032 004, Würth|
+~C|D32AE0100|ud|Anticaída c/absorbedor, pinza y mosq., Würth|114.65||0|
+~T|D32AE0100|Anticaída con absorbedor de energia con pinza y mosquetón, Würth o equivalente, especial para trabajos en andamios, con marcado CE.|
+~D|D32AE0100
+|E38AE0140\\1
+\|
+~C|E38AE0140|ud|Anticaída c/absorbedor, pinza y mosq., 0899 032 047, Würth|114.647|190225|3|
+~T|E38AE0140|Anticaída con absorbedor de energia con pinza y mosquetón, Cat. III EN354 y EN355, especial para trabajos en andamios, con marcado CE, ref. 0899 032 047, Würth, Würth|
+~C|D32AE0150|ud|Línea de vida movil 20 m, Würth|316.01|190221|0|
+~T|D32AE0150|Línea de vida movil, distancia máxima de trabajo de 20 m, Würth o equivalente, con marcado CE.|
+~D|D32AE0150
+|E38AE0180\\1
+\|
+~C|E38AE0180|ud|Línea de vida movil 20 m, 0899 032 960, Würth|316.012|190225|3|
+~T|E38AE0180|Línea de vida movil WLV-20, distancia máxima de trabajo de 20 m, Cat III s/EN795, con marcado CE, ref. 0899 032 960, Würth|
+~C|YIX010|Ud|Conjunto de equipos de protección individual.|4075.157|190225|0|
+~T|YIX010|Conjunto de equipos de protección individual, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo.
+Incluye: Nada.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~C|9.2#||Protecciones colectivas|8149.75|061124|0|
+~T|9.2#|Protecciones individuales|
+~D|9.2#
+|D32BA0030\\10
+\D32BB0050\\200
+\D32BC0010\\32
+\D32BD0010\\11.25
+\YCX010\\1
+\|
+~C|D32BA0030|m²|Red de seguridad vertical p/protección de huecos, Würth|4.05|190225|0|
+~T|D32BA0030|Red de seguridad vertical para protección de huecos, Würth o equivalente, de malla de polipropileno # 100 mm, con D de cuerda de malla 4,5 mm y cuerda perimetral D 12 mm, (amortización = 30 %), incluso colocación y desmontado.|
+~D|D32BA0030
+|M01A0020\\0.06
+\M01A0030\\0.061
+\E38BAB0120\\0.3
+\E38BAC0060\\1.5
+\|
+~C|E38BAB0120|m²|Red seguridad anticaída 5 x 10 m, 0899 299 010, Würth|3.54|190225|3|
+~T|E38BAB0120|Red de seguridad anticaída 5 x 10 m, sistema V (certificado vertical), de polipropileno, malla # 100 mm, cuerda de malla D=4,5 mm y cuerda perimetral D=12 mm,  con marcado CE, ref. 0899 299 010, Würth|
+~C|E38BAC0060|ud|Anclaje de red de seguridad a forjado.|0.63|190225|3|
+~T|E38BAC0060|Anclaje de red de seguridad a forjado.|
+~C|D32BB0050|m|Barandilla protec. realiz. c/sop. tipo sargento y 2 tablones madera|8.72|190225|0|
+~T|D32BB0050|Barandilla de protección realizada con soportes metálicos tipo sargento y dos tablones de madera de pino de 250 x 25 mm, (amortización = 30 %), incluso colocación y anclaje.|
+~D|D32BB0050
+|M01A0020\\0.1
+\M01A0030\\0.1
+\E38BB0030\\0.15
+\E01IB0010\\0.004
+\|
+~C|E38BB0030|ud|Anclaje metál. barandilla tipo sargento.|26.431|190225|3|
+~T|E38BB0030|Anclaje metálico de barandilla tipo sargento.|
+~C|D32BC0010|m|Marquesina protec. realiz. c/soportes de tubo y tablones madera|69.79|190225|0|
+~T|D32BC0010|Marquesina de protección realizada con soportes de tubo metálico de 3x3 anclados a forjado y plataforma realizada con tablones de madera de 250 x 25 mm, incluso colocación y desmontaje.|
+~D|D32BC0010
+|M01A0020\\1.5
+\M01A0030\\1.5
+\E01IB0010\\0.02
+\E38BC0010\\0.07
+\|
+~C|E38BC0010|ud|Soporte metál. p/marquesina de tubo|176.707|190225|3|
+~T|E38BC0010|Soporte metálico para marquesina de tubo|
+~C|D32BD0010|m²|Protección de huecos con mallazo electrosoldado|5.05|190225|0|
+~T|D32BD0010|Protección de huecos con mallazo electrosoldado # 15 x 15 cm y D 5 mm, (amortización = 100 %), incluso colocación y desmontaje.|
+~D|D32BD0010
+|M01A0020\\0.05
+\M01A0030\\0.051
+\E01AB0010\\1.3
+\E01MA0020\\0.1
+\|
+~C|E01AB0010|m²|Malla electros. cuadrícula 15x15 cm, ø 5-5 mm|2.382|190225|3|
+~T|E01AB0010|Malla electrosoldada ME 15x15 ø 5-5 B 500 T 6x2,20, UNE 36092|
+~C|YCX010|Ud|Conjunto de sistemas de protección colectiva.|4075.157|190225|0|
+~T|YCX010|Conjunto de sistemas de protección colectiva, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo. Incluso mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera, reparación o reposición y transporte hasta el lugar de almacenaje o retirada a contenedor.
+Incluye: Nada.
+Criterio de medición de proyecto: Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+Criterio de medición de obra: Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.|
+~C|9.3#||Señalización de seguridad y salud|672.42|061124|0|
+~T|9.3#|Protecciones individuales|
+~D|9.3#
+|D32CA0010\\10
+\D32CB0010\\200
+\D32CB0030\\20
+\D32CB0040\\4
+\D32CC0010\\10
+\|
+~C|D32CA0010|ud|Señal de cartel obras, PVC, sin soporte metálico|9.82|190225|0|
+~T|D32CA0010|Señal de cartel de obras, de PVC, sin soporte metálico, (amortización = 100 %), incluso colocación y desmontaje.|
+~D|D32CA0010
+|M01A0030\\0.201
+\E38CA0030\\1
+\|
+~C|E38CA0030|ud|Señal cartel obras, PVC, 45x30 cm|6.5|190225|3|
+~T|E38CA0030|Señal de cartel de obras, PVC, 45x30 cm|
+~C|D32CB0010|m|Cinta de balizamiento bicolor|0.9|190225|0|
+~T|D32CB0010|Cinta de balizamiento, bicolor (rojo y blanco), (amortización = 100 %), incluso colocación y desmontaje.|
+~D|D32CB0010
+|M01A0030\\0.05
+\E38CB0020\\1
+\|
+~C|E38CB0020|m|Cinta bicolor rojo-blanco, balizamiento, GEKO|0.07|190225|3|
+~T|E38CB0020|Cinta bicolor rojo-blanco, de balizamiento, 7 cm de ancho, en rollos de 200 m, de GEKO|
+~C|D32CB0030|ud|Cono de señalización reflectante|11.22|190225|0|
+~T|D32CB0030|Cono de señalización reflectante de 60 cm de altura, incluso colocación y posterior retirada.|
+~D|D32CB0030
+|M01A0030\\0.051
+\E38CB0060\\1
+\|
+~C|E38CB0060|ud|Cono de señalización reflectante 50 cm|10.38|190225|3|
+~T|E38CB0060|Cono de señalización reflectante 50 cm|
+~C|D32CB0040|ud|Lámpara para señalización de obras con soporte metálico|27.48|190225|0|
+~T|D32CB0040|Lámpara para señalización de obras con soporte metálico y pilas, i/colocación y desmontaje.|
+~D|D32CB0040
+|M01A0030\\0.05
+\E38CB0050\\1
+\|
+~C|E38CB0050|ud|Lámpara intermitente p/señaliz. obras|26.651|190225|3|
+~T|E38CB0050|Lámpara intermitente p/señalización de obras i/pilas y soporte metálico|
+~C|D32CC0010|ud|Chaleco reflectante|5.99|061124|0|
+~T|D32CC0010|Chaleco reflectante CE s/normativa vigente.|
+~D|D32CC0010
+|E38CC0020\\1
+\|
+~C|E38CC0020|ud|Chaleco reflectante|5.99|190225|3|
+~T|E38CC0020|Chaleco reflectante|
+~C|9.4#||Instalaciones provisionales|3654.55|061124|0|
+~T|9.4#|Protecciones individuales|
+~D|9.4#
+|D32DA0010\\1
+\D32DA0025\\1
+\D32DA0030\\2
+\|
+~C|D32DA0010|ud|Caseta prefabricada para oficina de obra|1380.46||0|
+~T|D32DA0010|Caseta prefabricada para oficina de obra, de 6,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de paneles sandwich de 35 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, 1 ud de puerta de aluminio de apertura exterior con cerradura, incluso instalación eléctrica interior con dos tomas de corriente, dos pantallas con dos tubos fluorescentes y cuadro de corte.|
+~D|D32DA0010
+|E38DA0010\\1
+\|
+~C|E38DA0010|ud|Caseta tipo oficina, 6,0 x 2,4 x 2,4 m.|1380.463|190225|3|
+~T|E38DA0010|Caseta tipo oficina de 6,0 x 2,4 x 2,4 m.|
+~C|D32DA0025|ud|Caseta prefabricada para sanitarios de obra|1800.07|270416|0|
+~T|D32DA0025|Caseta prefabricada sanitaria de 4,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de paneles sandwich de 35 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 1 ud de ventana de hojas correderas de aluminio con rejas y cristales armados, 1 ud de puerta de aluminio de apertura exterior con cerradura, incluso plato de ducha, inodoro, calentador eléctrico y lavabo, instalación eléctrica interior con dos tomas de corriente, dos pantallas con dos tubos fluorescentes y cuadro de corte.|
+~D|D32DA0025
+|E38DA0025\\1
+\|
+~C|E38DA0025|ud|Caseta tipo sanitaria, 4,0 x 2,4 x 2,4 m.|1800.07|190225|3|
+~T|E38DA0025|Caseta tipo sanitaria de 4,0 x 2,4 x 2,4 m.|
+~C|D32DA0030|ud|Transporte a obra, descarga y recogida caseta provisional obra.|237.01|190225|0|
+~T|D32DA0030|Transporte a obra, descarga y posterior recogida de caseta provisional de obra.|
+~D|D32DA0030
+|E38DA0030\\1
+\M01A0030\\2
+\|
+~C|E38DA0030|ud|Transp., descarga y post. recogida caseta obra|204.008|190225|3|
+~T|E38DA0030|Transporte, descarga y posterior recogida de caseta de obra.|
+~C|9.5#||Primeros auxilios|49.88|061124|0|
+~T|9.5#|Protecciones individuales|
+~D|9.5#
+|D32E0010\\1
+\|
+~C|D32E0010|ud|Botiquín metálico tipo maletín, con contenido sanitario|49.88|061124|0|
+~T|D32E0010|Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas.|
+~D|D32E0010
+|E38E0010\\1
+\|
+~C|E38E0010|ud|Botiquín metál. tipo maletín c/contenido|49.882|190225|3|
+~T|E38E0010|Botiquín metálico tipo maletín preparado para colgar en pared, con contenido.|
+~C|9.6#||Mano de obra de seguridad|1503.3|061124|0|
+~T|9.6#|Protecciones individuales|
+~D|9.6#
+|D32F0010\\30
+\D32F0020\\30
+\|
+~C|D32F0010|h|Hora de cuadrilla p/conservación y mantenimiento protecciones|33.61|190225|0|
+~T|D32F0010|Hora de cuadrilla de seguridad formada por un oficial de 1ª y un peón, para conservación y mantenimiento de protecciones.|
+~D|D32F0010
+|M01A0020\\1
+\M01A0030\\1
+\|
+~C|D32F0020|h|Hora de peón, p/conservación y limpieza de inst. personal|16.5|190225|0|
+~T|D32F0020|Hora de peón, para conservación y limpieza de instalaciones de personal.|
+~D|D32F0020
+|M01A0030\\1
+\|
+~M|1.1#\D02C0040|1\1\1\|25.6|
+\Apertura de zanjas para cableado de marquesinas\4\20.000\0.400\0.800\|
+~M|1.1#\D02D0010|1\1\2\|20|
+\Apertura de zanjas para cableado de marquesinas\4\20.000\0.500\0.500\|
+~M|1.1#\D02D0030|1\1\3\|8|
+\Apertura de zanjas para cableado de marquesinas\4\20.000\0.500\0.200\|
+~M|1.2#\D01F0010|1\2\1\|862|
+\Capinterias de fachada ventanas\685\\\\
+\Persinas de corredera\1\\\\
+\Puertas en solana\88\\\\
+\Ventanas en solana\88\\\\|
+~M|1.2#\D01F0020|1\2\2\|24|
+\Rejas en fachada (4P)\24\\\\|
+~M|1.2#\DHE100|1\2\3\|685|
+\Capinterias de fachada ventanas\685\\\\|
+~M|1.2#\D01E0010b|1\2\4\|52.5|
+\Apertura de zanjas para cableado de marquesinas\1\20.000\0.500\\
+\\3\15.000\0.500\\
+\Dentro de cada edificio\4\10.000\0.500\\|
+~M|1.2#\D01E0090|1\2\5\|32.5|
+\Apertura de zanjas para cableado de marquesinas\1\20.000\0.500\\
+\\3\15.000\0.500\\|
+~M|1.3#\PA_ACS|1\3\1\|1|
+\Unidad según proyecto anexo en separata de ACS definido redactado por el Ing. Justo López Palomo\1\\\\|
+~M|1.3#\PA_BT.1|1\3\2\|1|
+\Unidad según proyecto anexo en separata de BT definido redactado por el Ing. Justo López Palomo\\\\\
+\Unidad según proyecto en separata de Baja Tensión (BT). Marquesinas Parking y Pérgola fotovoltaica\1\\\\|
+~M|1.4#\V01|1\4\1\|264|
+\Ventanas de habitaciones\\\\\
+\PORTAL 1\\\\\
+\Planta baja\6\\\\
+\Plantas 1-5\12\\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\6\\\\
+\Plantas 1-5\12\\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\6\\\\
+\Plantas 1-5\12\\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\6\\\\
+\Plantas 1-5\12\\\5.000\|
+~M|1.4#\CCV01|1\4\2\|264|
+\PORTAL 1\\\\\
+\Planta baja\6\\\\
+\Plantas 1-5\12\\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\6\\\\
+\Plantas 1-5\12\\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\6\\\\
+\Plantas 1-5\12\\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\6\\\\
+\Plantas 1-5\12\\\5.000\|
+~M|1.4#\V02|1\4\3\|88|
+\Ventanas de salones\\\\\
+\PORTAL 1\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\|
+~M|1.4#\CCV02|1\4\4\|88|
+\PORTAL 1\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\|
+~M|1.4#\V03|1\4\5\|64|
+\Ventanas de solanas a fachada\\\\\
+\PORTAL 1\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\3\\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\3\\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\3\\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\3\\\5.000\|
+~M|1.4#\V04_P01|1\4\6\|88|
+\Ventana-Puerta de coina a solana \\\\\
+\PORTAL 1\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\4\\\5.000\|
+~M|1.4#\V05|1\4\7\|24|
+\PORTAL 1\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\1\\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\1\\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\1\\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\1\\\5.000\|
+~M|1.4#\CV|1\4\8\|1|
+\Contraventas (partida a justificar según propietarios)\1\\\\|
+~M|1.4#\V06|1\4\9\|30|
+\Ventanas V6 en baños\\\\\
+\PORTAL 1\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\2\\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\\\\\
+\PORTAL 3\\\\\
+\Planta baja\2\\\\
+\Plantas 1-5\\\\\
+\PORTAL 4\\\\\
+\Planta baja\1\\\\
+\Plantas 1-5\2\\\5.000\
+\Ventanas nuevas en vestíbulos de planta baja zona ascensor para ventilación y claridad (1 x portal)\4\\\\|
+~M|1.4#\D25IA0020|1\4\10\|2.2|
+\Protección de acceso peatonal hacia parking (SUA)\1\2.200\\1.000\|
+~M|1.4#\HRP040|1\4\11\|680.2|
+\Ventanas de habitaciones V1\\\\\
+\PORTAL 1\\\\\
+\Planta baja\6\1.200\\\
+\Plantas 1-5\12\1.200\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\6\1.200\\\
+\Plantas 1-5\12\1.200\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\6\1.200\\\
+\Plantas 1-5\12\1.200\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\6\1.200\\\
+\Plantas 1-5\12\1.200\\5.000\
+\Ventanas de salones V2\\\\\
+\PORTAL 1\\\\\
+\Planta baja\2\2.200\\\
+\Plantas 1-5\4\2.200\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\2\2.200\\\
+\Plantas 1-5\4\2.200\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\2\2.200\\\
+\Plantas 1-5\4\2.200\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\2\2.200\\\
+\Plantas 1-5\4\2.200\\5.000\
+\Ventanas de solanas a fachada V3\\\\\
+\PORTAL 1\\\\\
+\Planta baja\1\1.950\\\
+\Plantas 1-5\3\1.950\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\1\1.950\\\
+\Plantas 1-5\3\1.950\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\1\1.950\\\
+\Plantas 1-5\3\1.950\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\1\1.950\\\
+\Plantas 1-5\3\1.950\\5.000\
+\PORTAL 1 - Ventanas zonas comunes V5\\\\\
+\Planta baja\1\1.000\\\
+\Plantas 1-5\1\1.000\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\1\1.000\\\
+\Plantas 1-5\1\1.000\\5.000\
+\PORTAL 3\\\\\
+\Planta baja\1\1.000\\\
+\Plantas 1-5\1\1.000\\5.000\
+\PORTAL 4\\\\\
+\Planta baja\1\1.000\\\
+\Plantas 1-5\1\1.000\\5.000\
+\Ventanas V6 en baños\\\\\
+\PORTAL 1\\\\\
+\Planta baja\1\0.700\\\
+\Plantas 1-5\2\0.700\\5.000\
+\PORTAL 2\\\\\
+\Planta baja\2\0.700\\\
+\PORTAL 3\\\\\
+\Planta baja\2\0.700\\\
+\PORTAL 4\\\\\
+\Planta baja\1\0.700\\\
+\Plantas 1-5\2\0.700\\5.000\
+\Ventanas nuevas en vestíbulos de planta baja zona ascensor para ventilación y claridad (1 x portal)\4\0.700\\\|
+~M|1.5#\QAG021|1\5\1\|1240|
+\P1\1\\\310.000\
+\P2\1\\\310.000\
+\P3\1\\\310.000\
+\P4\1\\\310.000\|
+~M|1.6#\D29FA0010b|1\6\1\|40|
+\Apertura de zanjas para cableado de marquesinas\4\20.000\0.500\\|
+~M|1.6#\D29GC0010b|1\6\2\|32.5|
+\Pavimentos en zanjas\\\\\
+\Apertura de zanjas para cableado de marquesinas\1\20.000\0.500\\
+\\3\15.000\0.500\\|
+~M|1.6#\D29GB0010|1\6\3\|20|
+\Dentro de cada edificio\4\10.000\0.500\\|
+~M|2.1#\D02A0010|2\1\1\|6|
+\Zonas ajardinadas\1\6.000\1.000\\|
+~M|2.1#\D02B0030|2\1\2\|6|
+\Zonas ajardinadas\1\6.000\1.000\\|
+~M|2.1#\D02E0010|2\1\3\|12|
+\Zonas ajardinadas\2\6.000\1.000\\|
+~M|2.1#\D29FB0020|2\1\4\|6|
+\Para pavimentado de zonas ajardinadas ampliación plaza PMR\1\6.000\1.000\\|
+~M|2.2#\DIT010|2\2\1\|4|
+\Desmontaje de ascensores existentes (P1, P2, P3 y P4)\4\\\\|
+~M|2.2#\D01E0010|2\2\2\|89.625|
+\Portal 1\\\\\
+\Demolición de rampa existente\1\5.250\4.500\\
+\Demolición rampa pequeña norte\1\2.500\1.200\\
+\Acceso a edificio\1\2.000\1.500\\
+\Pavimentos en zonas de ejecución de rampas (aledaños a las rampas)\4\5.000\3.000\\|
+~M|2.2#\D01E0100|2\2\3\|29.625|
+\Portal 1\\\\\
+\Demolición de rampa existente\1\5.250\4.500\\
+\Demolición rampa pequeña norte\1\2.500\1.200\\
+\Acceso a edificio\1\2.000\1.500\\|
+~M|2.2#\D01B0030|2\2\4\|4.2|
+\Portal 1\\\\\
+\Muerete de jardinera para aprovechamiento de plaza de aparcamiento de PMR\1\6.000\\0.700\|
+~M|2.2#\D01E0040|2\2\5\|25.6|
+\Apertura de zanjas para cableado de marquesinas\4\20.000\0.400\0.800\|
+~M|2.3#\D07AA0020|2\3\1\|0.7|
+\Portal 1 \\\\\
+\Remate de jardinera para plaza de PMR\1\1.000\\0.700\|
+~M|2.3#\D07I0050|2\3\2\|21|
+\Portal 1 \\\\\
+\Remate de jardinera para plaza de PMR\1\1.000\\\
+\Bordes de rampas\4\5.000\\\|
+~M|2.3#\D29GC0010|2\3\3\|104.425|
+\Pavimento en rampas demolidas\1\5.250\4.500\\
+\Demolición rampa pequeña norte\1\2.500\1.200\\
+\Acceso a edificio\1\2.000\1.500\\
+\Pavimentos en zonas de ejecución de rampas (aledaños a las rampas)\4\5.000\3.000\\
+\En escaleras al comienzo y finalización\3\0.800\2.000\\
+\Demasías de pavimentos 10%\1\10.000\\\|
+~M|2.3#\D29FA0010|2\3\4\|6|
+\zona jardin aparcamiento PMR\1\6.000\1.000\\|
+~M|2.3#\FDD040|2\3\5\|35.25|
+\Barandillas en rampas\\\\\
+\\1\4.500\\\
+\\1\2.250\\\
+\\2\4.500\\\
+\\1\4.000\\\
+\\1\4.500\\\
+\\1\11.000\\\|
+~M|2.3#\FDD160|2\3\6\|9|
+\Pasamanos para escaleras\3\3.000\\\|
+~M|2.4#\ITA010|2\4\1\|4|
+\4 ascenosres (1 por edificio)\4\\\\|
+~M|3#\D07L0150|3\1\|8348.5|
+\Bloque 1\\\\\
+\Planta baja\1\83.000\\3.000\
+\Resto de plantas\5\94.000\\3.000\
+\Antepechos\1\94.000\\2.500\
+\Bloque 2\\\\\
+\Planta baja\1\78.000\\3.000\
+\Resto de plantas\5\89.000\\3.000\
+\Antepechos\1\89.000\\2.500\
+\Bloque 3\\\\\
+\Planta baja\1\75.000\\3.000\
+\Resto de plantas\5\85.000\\3.000\
+\Antepechos\1\85.000\\2.500\
+\Bloque 4\\\\\
+\Planta baja\1\76.000\\3.000\
+\Resto de plantas\5\87.000\\3.000\
+\Antepechos\1\87.000\\2.500\
+\Bajo ediificios\4\300.000\\\|
+~M|3#\D28BA0020|3\2\|8348.5|
+\Bloque 1\\\\\
+\Planta baja\1\83.000\\3.000\
+\Resto de plantas\5\94.000\\3.000\
+\Antepechos\1\94.000\\2.500\
+\Bloque 2\\\\\
+\Planta baja\1\78.000\\3.000\
+\Resto de plantas\5\89.000\\3.000\
+\Antepechos\1\89.000\\2.500\
+\Bloque 3\\\\\
+\Planta baja\1\75.000\\3.000\
+\Resto de plantas\5\85.000\\3.000\
+\Antepechos\1\85.000\\2.500\
+\Bloque 4\\\\\
+\Planta baja\1\76.000\\3.000\
+\Resto de plantas\5\87.000\\3.000\
+\Antepechos\1\87.000\\2.500\
+\Bajo ediificios\4\300.000\\\|
+~M|4.1#\PA_BT|4\1\1\|1|
+\Unidad según proyecto anexo en separata de BT definido redactado por el Ing. Justo López Palomo\1\\\\|
+~M|4.1#\PA_ICT|4\1\2\|1|
+\Unidad según proyecto anexo en separata de ICT definido redactado por el Ing. José Luis Darias Perdomo\1\\\\|
+~M|4.1#\PA_FON|4\1\3\|1|
+\Unidad según proyecto en separata de de fontanería (abastecimeinto agua) definido redactado por el Ing. Ing. Justo López Palomo\1\\\\|
+~M|4.1#\PA_PCI|4\1\4\|1|
+\Unidad según proyecto anexo en separata de Protección Contra Incendios (PCI) definido redactado por el Ing. Justo López Palomo\1\\\\|
+~M|5.1#\D01E0040b|5\1\1\|2.88|
+\En farola exitente\1\1.200\1.200\\
+\En nueva ubicación\1\1.200\1.200\\|
+~M|5.1#\D01A0070|5\1\2\|0.72|
+\\1\1.200\1.200\0.500\|
+~M|5.1#\D29FA0010bb|5\1\3\|12.88|
+\En zona de farola existente\1\1.200\1.200\\
+\En nueva ubicación\1\1.200\1.200\\
+\De la zanja nueva\1\20.000\0.500\\|
+~M|5.1#\DUI020|5\1\4\|4|
+\Desmontaje de focos con recuperación de material\4\\\\|
+~M|5.1#\DUI030|5\1\5\|1|
+\Dentro del parking\1\\\\|
+~M|5.1#\D29JBA0040|5\1\6\|1|
+\\1\\\\|
+~M|5.1#\D29JCA0030|5\1\7\|2|
+\\2\\\\|
+~M|5.1#\D02C0040b|5\1\8\|5.664|
+\En nueva ubicación de farola\1\1.200\1.200\0.600\
+\De zanja nueva\1\20.000\0.400\0.600\|
+~M|5.1#\IEH010|5\1\9\|25|
+\\1\25.000\\\|
+~M|5.1#\D29JAB0010|5\1\10\|25|
+\\1\25.000\\\|
+~M|5.1#\D02D0010b|5\1\11\|2.4|
+\De zanja nueva\1\20.000\0.400\0.300\|
+~M|5.1#\D02D0030b|5\1\12\|1.6|
+\De zanja nueva\1\20.000\0.400\0.200\|
+~M|5.2#\0XA114|5\2\1\|1|
+\\1\\\\|
+~M|5.2#\0XA124|5\2\2\|1|
+\\1\\\\|
+~M|5.2#\0XA134|5\2\3\|1|
+\\1\\\\|
+~M|5.2#\0XA114b|5\2\4\|1|
+\\1\\\\|
+~M|5.2#\0XA124b|5\2\5\|1|
+\\1\\\\|
+~M|5.2#\0XA134b|5\2\6\|1|
+\\1\\\\|
+~M|5.2#\0XA110|5\2\7\|1|
+\\1\\\\|
+~M|5.2#\0XA120|5\2\8\|1|
+\\1\\\\|
+~M|5.2#\0XA130|5\2\9\|1|
+\\1\\\\|
+~M|5.3#\D25H0010|5\3\1\|31|
+\Rejas bloque 1 similar a las existentes\1\15.500\\2.000\|
+~M|6#\HSH010|6\1\|5139.2|
+\Sellado de carpinterías interior y exterior\2\4.400\\584.000\|
+~M|6#\HYA010|6\2\|1000|
+\\1\\\1000.000\|
+~M|6#\HYA010b|6\3\|1000|
+\\1\\\1000.000\|
+~M|6#\HYA010c|6\4\|1000|
+\\1\\\1000.000\|
+~M|6#\HYA010d|6\5\|1000|
+\\1\\\1000.000\|
+~M|6#\HYA010e|6\6\|1000|
+\\1\\\1000.000\|
+~M|6#\HYA010f|6\7\|1000|
+\\1\\\1000.000\|
+~M|6#\HYA010g|6\8\|1000|
+\\1\\\1000.000\|
+~M|6#\D07N0010|6\9\|1000|
+\Limpieza de obra\4\\\250.000\|
+~M|7#\7.1|7\1\|1|
+\\1\\\\|
+~M|8#\8.1|8\1\|1|
+\Hasta 1% del PEM asimilado por el contratista\1\\\\|
+~M|9.1#\D32AA0010|9\1\1\|120|
+\\5\\\24.000\|
+~M|9.1#\D32AA0020|9\1\2\|120|
+\\5\\\24.000\|
+~M|9.1#\D32AA0030|9\1\3\|120|
+\\5\\\24.000\|
+~M|9.1#\D32AA0040|9\1\4\|20|
+\\10\\\2.000\|
+~M|9.1#\D32AB0010|9\1\5\|20|
+\\10\\\2.000\|
+~M|9.1#\D32AB0020|9\1\6\|20|
+\\10\\\2.000\|
+~M|9.1#\D32AB0030|9\1\7\|10|
+\\5\\\2.000\|
+~M|9.1#\D32AC0020|9\1\8\|10|
+\\5\\\2.000\|
+~M|9.1#\D32AD0010|9\1\9\|10|
+\\10\\\\|
+~M|9.1#\D32AD0030|9\1\10\|5|
+\\5\\\\|
+~M|9.1#\D32AD0040|9\1\11\|5|
+\\5\\\\|
+~M|9.1#\D32AE0020|9\1\12\|5|
+\\5\\\\|
+~M|9.1#\D32AE0100|9\1\13\|5|
+\\5\\\\|
+~M|9.1#\D32AE0150|9\1\14\|2|
+\\2\\\\|
+~M|9.1#\YIX010|9\1\15\|1|
+\Sistemas de protección individual según norma y CSS en obra durante la obra\1\\\\|
+~M|9.2#\D32BA0030|9\2\1\|10|
+\\2\\\5.000\|
+~M|9.2#\D32BB0050|9\2\2\|200|
+\Huecos lucernarios\10\20.000\\\|
+~M|9.2#\D32BC0010|9\2\3\|32|
+\En portales\4\8.000\\\|
+~M|9.2#\D32BD0010|9\2\4\|11.25|
+\En suelo arquetas y demás\5\1.500\1.500\\|
+~M|9.2#\YCX010|9\2\5\|1|
+\Sistemas de protección colectivas según norma y según CSS en obra durante la obra\1\\\\|
+~M|9.3#\D32CA0010|9\3\1\|10|
+\1 por portal\10\\\\|
+~M|9.3#\D32CB0010|9\3\2\|200|
+\\1\200.000\\\|
+~M|9.3#\D32CB0030|9\3\3\|20|
+\2 por portal\2\\\10.000\|
+~M|9.3#\D32CB0040|9\3\4\|4|
+\1 por esquina\4\\\\|
+~M|9.3#\D32CC0010|9\3\5\|10|
+\1 por trabajador\1\\\10.000\|
+~M|9.4#\D32DA0010|9\4\1\|1|
+\\1\\\\|
+~M|9.4#\D32DA0025|9\4\2\|1|
+\\1\\\\|
+~M|9.4#\D32DA0030|9\4\3\|2|
+\\2\\\\|
+~M|9.5#\D32E0010|9\5\1\|1|
+\\1\\\\|
+~M|9.6#\D32F0010|9\6\1\|30|
+\\10\\\3.000\|
+~M|9.6#\D32F0020|9\6\2\|30|
+\\10\\\3.000\|
+~L||MS\Medidas para asegurar la compatibilidad entre los diferentes productos, elementos y sistemas constructivos que componen la unidad de obra.
+\CT\Características técnicas
+\NA\Normativa de aplicación
+\CMP\Criterio de medición en Proyecto
+\CPS\Condiciones que ha de cumplir el soporte antes de comenzar la ejecución de la unidad de obra
+\CPA\Condiciones ambientales que han de cumplirse durante la ejecución de la unidad de obra
+\CPC\Condiciones a exigir al contratista antes de comenzar la ejecución de la unidad de obra
+\PEF\Fases del proceso de ejecución
+\PEC\Condiciones de terminación del proceso de ejecución
+\PS\Pruebas de servicio
+\EN\Ensayos
+\CM\Conservación y mantenimiento
+\CMO\Criterio de medición en obra y condiciones de abono
+\CVE\Criterio de valoración económica
+\|
+~L|0XA110
+|MS\
+\CT\Alquiler, durante 360 días naturales, de andamio tubular normalizado, tipo multidireccional, hasta 20 m de altura máxima de trabajo, formado por estructura tubular de acero galvanizado en caliente, de 48,3 mm de diámetro y 3,2 mm de espesor, sin duplicidad de elementos verticales, compuesto por plataformas de trabajo de 60 cm de ancho, dispuestas cada 2 m de altura, escalera interior con trampilla, barandilla trasera con dos barras y rodapié, y barandilla delantera con una barra; para la ejecución de fachada de 500 m², considerando como superficie de fachada la resultante del producto de la proyección en planta del perímetro más saliente de la fachada por la altura máxima de trabajo del andamio. Incluso red flexible, tipo mosquitera monofilamento, de polietileno 100% y revisión mensual de andamio a cargo de la empresa instaladora, según R.D. 2177/2004, para garantizar su estabilidad y condiciones de seguridad.
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\
+\PEF\Revisión periódica para garantizar su estabilidad y condiciones de seguridad.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Amortización en forma de alquiler diario, según condiciones definidas en el contrato suscrito con la empresa suministradora, considerando un mínimo de 250 m² de fachada y 15 días naturales.
+\CVE\
+\|
+~L|0XA114
+|MS\
+\CT\Alquiler, durante 180 días naturales, de plataforma motorizada bimástil, de 30 m de longitud y 150 m de altura máxima, con capacidad de carga de 1500 kg, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 8,8 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada. Incluso revisión mensual de plataforma a cargo de la empresa instaladora, para garantizar su estabilidad y condiciones de seguridad.
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\
+\PEF\Revisión periódica para garantizar su estabilidad y condiciones de seguridad.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Amortización en forma de alquiler diario, según condiciones definidas en el contrato suscrito con la empresa suministradora.
+\CVE\
+\|
+~L|0XA114b
+|MS\
+\CT\Alquiler, durante 180 días naturales, de plataforma motorizada monomástil, de 10 m de longitud y 150 m de altura máxima, con capacidad de carga de 1500 kg, constituida por estructura con perfiles de sección cuadrada, de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, con rodillos de guiado metálicos, de superficie de contacto plana, y motor de doble accionamiento de 4,4 kW; plataforma metálica, de acero galvanizado antideslizante y autodrenante, independiente de la estructura de soporte, con sistema de nivelación automática, y prolongaciones telescópicas que permiten ampliar el ancho de la plataforma de trabajo de 1,4 a 3,2 m, para ejecución de fachada. Incluso revisión mensual de plataforma a cargo de la empresa instaladora, para garantizar su estabilidad y condiciones de seguridad.
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\
+\PEF\Revisión periódica para garantizar su estabilidad y condiciones de seguridad.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Amortización en forma de alquiler diario, según condiciones definidas en el contrato suscrito con la empresa suministradora.
+\CVE\
+\|
+~L|0XA120
+|MS\
+\CT\Transporte y retirada de andamio tubular normalizado, tipo multidireccional, hasta 20 m de altura máxima de trabajo, formado por estructura tubular de acero galvanizado en caliente, sin duplicidad de elementos verticales y plataformas de trabajo de 60 cm de ancho; para ejecución de fachada de 500 m².
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\
+\PEF\
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+\CVE\
+\|
+~L|0XA124
+|MS\
+\CT\Transporte y retirada de plataforma motorizada bimástil, de 30 m de longitud y 150 m de altura máxima, con capacidad de carga de 1500 kg, constituida por estructura de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, motor de doble accionamiento de 8,8 kW y plataforma metálica, independiente de la estructura de soporte; para ejecución de fachada.
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\
+\PEF\
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+\CVE\
+\|
+~L|0XA124b
+|MS\
+\CT\Transporte y retirada de plataforma motorizada monomástil, de 10 m de longitud y 150 m de altura máxima, con capacidad de carga de 1500 kg, constituida por estructura de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, motor de doble accionamiento de 4,4 kW y plataforma metálica, independiente de la estructura de soporte; para ejecución de fachada.
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\
+\PEF\
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+\CVE\
+\|
+~L|0XA130
+|MS\
+\CT\Montaje y desmontaje de andamio tubular normalizado, tipo multidireccional, hasta 20 m de altura máxima de trabajo, formado por estructura tubular de acero galvanizado en caliente, sin duplicidad de elementos verticales y plataformas de trabajo de 60 cm de ancho; para ejecución de fachada de 500 m², con voladizos dispuestos en un porcentaje menor del 50% de su perímetro y que sobresalen más de 30 cm del plano de fachada, según planos de montaje, considerando una distancia máxima de 60 m entre el punto de descarga de los materiales y el punto más alejado del montaje. Incluso montaje y desmontaje de red flexible, tipo mosquitera monofilamento, de polietileno 100%, accesorios, sistemas de protección, anclajes y reposiciones.
+\NA\Montaje: UNE-EN 12810-1. Andamios de fachada de componentes prefabricados. Parte 1: Especificaciones de los productos.
+\CMP\Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+\CPS\
+\CPA\No se iniciarán los trabajos de montaje o desmontaje con lluvia, viento o nieve.
+\CPC\
+\PEF\Replanteo de los apoyos. Limpieza y preparación de la superficie de apoyo y protección de los espacios afectados. Montaje y colocación de los componentes. Colocación de la plataforma de trabajo. Colocación de los elementos de protección, acceso y señalización. Prueba de carga. Desmontaje y retirada del andamio.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\
+\CVE\
+\|
+~L|0XA134
+|MS\
+\CT\Montaje y desmontaje de plataforma motorizada, constituida por estructura de acero galvanizado en caliente, formando dos mástiles por tramos de 1,5 m, motor de doble accionamiento de 8,8 kW y plataforma metálica independiente de la estructura de soporte, para ejecución de fachada según planos de montaje. Incluso accesorios, sistemas de protección, anclajes y reposiciones.
+\NA\Montaje: UNE-EN 1495. Plataformas elevadoras. Plataformas de trabajo sobre mástil.
+\CMP\Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+\CPS\
+\CPA\No se iniciarán los trabajos de montaje o desmontaje con lluvia, viento o nieve.
+\CPC\
+\PEF\Replanteo de los apoyos. Limpieza y preparación de la superficie de apoyo y protección de los espacios afectados. Montaje y colocación de los componentes. Colocación de la plataforma de trabajo. Colocación de los elementos de protección, acceso y señalización. Prueba de carga. Desmontaje y retirada del andamio.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\
+\CVE\
+\|
+~L|0XA134b
+|MS\
+\CT\Montaje y desmontaje de plataforma motorizada, constituida por estructura de acero galvanizado en caliente, formando un mástil por tramos de 1,5 m, motor de doble accionamiento de 4,4 kW y plataforma metálica independiente de la estructura de soporte, para ejecución de fachada según planos de montaje. Incluso accesorios, sistemas de protección, anclajes y reposiciones.
+\NA\Montaje: UNE-EN 1495. Plataformas elevadoras. Plataformas de trabajo sobre mástil.
+\CMP\Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+\CPS\
+\CPA\No se iniciarán los trabajos de montaje o desmontaje con lluvia, viento o nieve.
+\CPC\
+\PEF\Replanteo de los apoyos. Limpieza y preparación de la superficie de apoyo y protección de los espacios afectados. Montaje y colocación de los componentes. Colocación de la plataforma de trabajo. Colocación de los elementos de protección, acceso y señalización. Prueba de carga. Desmontaje y retirada del andamio.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\
+\CVE\
+\|
+~L|DHE100
+|MS\
+\CT\Demolición de vierteaguas situado entre las jambas del hueco cubriendo los alféizares, con medios manuales, sin deteriorar los elementos constructivos contiguos, y carga manual sobre camión o contenedor.
+\NA\
+\CMP\Longitud medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\
+\PEF\Demolición del elemento. Fragmentación de los escombros en piezas manejables. Retirada y acopio de escombros. Limpieza de los restos de obra. Carga manual de escombros sobre camión o contenedor.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la longitud realmente demolida según especificaciones de Proyecto.
+\CVE\
+\|
+~L|DIT010
+|MS\
+\CT\Desmontaje de la instalación de un ascensor eléctrico, para 450 kg (6 personas) y 2 paradas, compuesto de puertas interiores, puertas exteriores, ganchos de fijación, lámparas de alumbrado del hueco, pasacables, grupo tractor, amortiguadores de foso, limitador de velocidad y paracaídas, cuadro y cable de maniobra, recorrido de guías y pistón, selector de paradas, botoneras de piso, chasis de cabina y contrapeso, línea telefónica y sistemas de seguridad; con medios manuales, y carga manual sobre camión o contenedor.
+\NA\Ejecución: NTE-ADD. Acondicionamiento del terreno. Desmontes: Demoliciones.
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que la red de alimentación eléctrica está desconectada y fuera de servicio.
+\CPA\
+\CPC\
+\PEF\Desmontaje de la instalación eléctrica. Desmontaje del elemento. Retirada y acopio del material desmontado. Limpieza de los restos de obra. Carga manual del material desmontado y restos de obra sobre camión o contenedor.
+\PEC\Los cables de conexión que no se retiren deberán quedar debidamente protegidos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto.
+\CVE\El precio incluye el desmontaje de la instalación eléctrica.
+\|
+~L|DUI020
+|MS\
+\CT\Desmontaje de luminaria de farola de hasta 6 m de altura, con recuperación del material para su posterior ubicación en otro emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, y carga manual sobre camión o contenedor.
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que la red de alimentación eléctrica está desconectada y fuera de servicio.
+\CPA\Se suspenderán los trabajos cuando llueva, nieve o la velocidad del viento sea superior a 60 km/h.
+\CPC\
+\PEF\Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor.
+\PEC\Los cables de conexión que no se retiren deberán quedar debidamente protegidos.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto.
+\CVE\El precio incluye el desmontaje de los accesorios y de los elementos de fijación.
+\|
+~L|DUI030
+|MS\
+\CT\Desmontaje de farola con columna de acero, de entre 10 y 12 m de altura, con recuperación del material para su posterior ubicación en otro emplazamiento, siendo el orden de ejecución del proceso inverso al de su instalación, y carga manual sobre camión o contenedor.
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que la red de alimentación eléctrica está desconectada y fuera de servicio.
+\CPA\Se suspenderán los trabajos cuando llueva, nieve o la velocidad del viento sea superior a 60 km/h.
+\CPC\
+\PEF\Desmontaje del elemento. Clasificación y etiquetado. Acopio de los materiales a reutilizar. Carga manual del material a reutilizar sobre camión. Retirada y acopio de los restos de obra. Limpieza de los restos de obra. Carga manual de los restos de obra sobre camión o contenedor.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente desmontadas según especificaciones de Proyecto.
+\CVE\El precio incluye el desmontaje de los accesorios y de los elementos de fijación, pero no incluye la demolición de la cimentación.
+\|
+~L|FDD040
+|MS\
+\CT\Barandilla de fachada en forma recta, de 100 cm de altura, de acero inoxidable AISI 304 acabado brillante, formada por: montantes verticales provistos de remate superior inclinado hacia el interior, respecto al plano vertical de la barandilla, para dificultar su escalada, de perfil rectangular de 40x10 mm con una separación de 120 cm entre sí; entrepaño de 3 barrotes horizontales de acero inoxidable de 16 mm de diámetro y pasamanos de perfil circular de 42 mm. Incluso pletinas para fijación mediante atornillado en elemento de hormigón con tacos de expansión y tornillos de acero.
+\NA\Montaje: 
+    - CTE. DB-SUA Seguridad de utilización y accesibilidad
+    - CTE. DB-HS Salubridad
+    - NTE-FDB. Fachadas. Defensas: Barandillas.
+\CMP\Longitud medida a ejes, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que el soporte al que se tienen que fijar los anclajes tiene la suficiente resistencia.
+\CPA\
+\CPC\
+\PEF\Presentación del tramo de barandilla. Aplomado y nivelación. Resolución de las uniones entre tramos de barandilla. Resolución de las uniones al paramento. Montaje de elementos complementarios.
+\PEC\El conjunto será monolítico y tendrá buen aspecto. El sistema de anclaje será estanco.
+\PS\
+\EN\
+\CM\Se protegerá contra golpes o cargas debidas al acarreo de materiales o a las actividades de obra.
+\CMO\Se medirá, en la dirección del pasamanos, a ejes, la longitud realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|FDD160
+|MS\
+\CT\Pasamanos recto formado por tubo hueco de acero inoxidable AISI 316, acabado pulido brillante, de 43 mm de diámetro, con soportes del mismo material fijados al paramento mediante anclaje mecánico con tacos de nylon y tornillos de acero galvanizado. Incluso replanteo de los soportes, fijación de los soportes al paramento y fijación del pasamanos a los soportes. Elaborado en taller y montado en obra.
+\NA\Montaje: CTE. DB-SUA Seguridad de utilización y accesibilidad.
+\CMP\Longitud medida a ejes, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que la superficie del paramento soporte está terminada y revestida.
+\CPA\
+\CPC\
+\PEF\Replanteo de los soportes. Fijación de los soportes al paramento. Fijación del pasamanos a los soportes.
+\PEC\La fijación será adecuada. Tendrá buen aspecto.
+\PS\
+\EN\
+\CM\Se protegerá contra golpes o cargas debidas al acarreo de materiales o a las actividades de la obra.
+\CMO\Se medirá, a ejes, la longitud realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|HRP040
+|MS\
+\CT\Vierteaguas de hormigón polímero de superficie pulida, plano con tacón trasero para encastre de la carpintería, con goterón, de 225x25 mm, con anclaje metálico de acero inoxidable y grava adherida a la superficie en su cara inferior y empotrado en las jambas; colocación con adhesivo cementoso flexible y de gran adherencia, C2 S2 sobre una capa de regularización de mortero de cemento, industrial, con aditivo hidrófugo, M-15, sobre el que se introducen los anclajes metálicos; y sellado de las juntas entre piezas y de las uniones con los muros con masilla de poliuretano, previa aplicación de la imprimación.
+\NA\Ejecución: CTE. DB-HS Salubridad.
+\CMP\Longitud del ancho del hueco, medida según documentación gráfica de Proyecto, incrementada en 5 cm a cada lado.
+\CPS\Se comprobará que los paramentos de apoyo están saneados, limpios y nivelados.
+\CPA\
+\CPC\
+\PEF\Replanteo de las piezas. Corte de las piezas. Preparación y regularización del soporte. Colocación, aplomado, nivelación y alineación. Sellado de juntas y limpieza.
+\PEC\La pendiente será la adecuada. Tendrá adherencia, planeidad y buen aspecto. El sellado de juntas será estanco al agua.
+\PS\
+\EN\
+\CM\Se protegerá frente a golpes. Se evitará la actuación sobre el elemento de acciones mecánicas no previstas en el cálculo.
+\CMO\Se medirá la longitud realmente ejecutada según especificaciones de Proyecto, incluyendo los empotramientos en las jambas.
+\CVE\
+\|
+~L|HSH010
+|MS\No se aplicará la silicona sobre superficies de mármol.
+\CT\Sellado de junta en ambientes húmedos, en aparatos sanitarios, de 10 mm de anchura y 10 mm de profundidad, con silicona acética monocomponente, antimoho, color transparente.
+\NA\Ejecución: CTE. DB-HS Salubridad.
+\CMP\Longitud medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\
+\PEF\Preparación y limpieza de la junta. Sellado. Remates. Limpieza final.
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|HYA010
+|MS\
+\CT\Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la infraestructura común de telecomunicaciones (ICT) formada por: acometida, canalizaciones y registro de enlace, recintos, canalizaciones y registros principales y secundarios, registros de terminación de red, canalización interior de usuario, registros de paso y registros de toma, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+\NA\
+\CMP\Superficie construida, medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\Antes de comenzar los trabajos, coordinará los diferentes oficios que han de intervenir.
+\PEF\Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+\PEC\Adecuada finalización de la unidad de obra.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|HYA010b
+|MS\
+\CT\Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación eléctrica formada por: puesta a tierra, red de equipotencialidad, caja general de protección, línea general de alimentación, centralización de contadores, derivaciones individuales y red de distribución interior, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+\NA\
+\CMP\Superficie construida, medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\Antes de comenzar los trabajos, coordinará los diferentes oficios que han de intervenir.
+\PEF\Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+\PEC\Adecuada finalización de la unidad de obra.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|HYA010c
+|MS\
+\CT\Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de energía solar formada por: tuberías de distribución de agua y cualquier otro elemento componente de la instalación, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+\NA\
+\CMP\Superficie construida, medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\Antes de comenzar los trabajos, coordinará los diferentes oficios que han de intervenir.
+\PEF\Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+\PEC\Adecuada finalización de la unidad de obra.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|HYA010d
+|MS\
+\CT\Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de protección contra incendios formada por: equipos de detección y alarma, alumbrado de emergencia, equipos de extinción, ventilación, mecanismos y accesorios, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+\NA\
+\CMP\Superficie construida, medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\Antes de comenzar los trabajos, coordinará los diferentes oficios que han de intervenir.
+\PEF\Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+\PEC\Adecuada finalización de la unidad de obra.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|HYA010e
+|MS\
+\CT\Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de fontanería formada por: acometida, tubo de alimentación, batería de contadores, grupo de presión, depósito, montantes, instalación interior, cualquier otro elemento componente de la instalación, accesorios y piezas especiales, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+\NA\
+\CMP\Superficie construida, medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\Antes de comenzar los trabajos, coordinará los diferentes oficios que han de intervenir.
+\PEF\Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+\PEC\Adecuada finalización de la unidad de obra.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|HYA010f
+|MS\
+\CT\Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de salubridad formada por: sistema de evacuación (bajantes interiores y exteriores de aguas pluviales y residuales, canalones, botes sifónicos, colectores suspendidos, sistemas de elevación, derivaciones individuales y cualquier otro elemento componente de la instalación), con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+\NA\
+\CMP\Superficie construida, medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\Antes de comenzar los trabajos, coordinará los diferentes oficios que han de intervenir.
+\PEF\Trabajos de apertura y tapado de rozas. Apertura de agujeros en paramentos, falsos techos, muros, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Tapado de agujeros y huecos de paso de instalaciones.
+\PEC\Adecuada finalización de la unidad de obra.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|HYA010g
+|MS\
+\CT\Repercusión por m² de superficie construida de obra, de ayudas de cualquier trabajo de albañilería, necesarias para la correcta ejecución de la instalación de ascensor formada por: equipos de montaje, ventilación, alumbrado, extinción de incendios y alarma a realizar sobre paredes, techo, foso del hueco, cuarto de máquinas y poleas, con un grado de complejidad medio, en edificio plurifamiliar, incluida p/p de elementos comunes. Incluso material auxiliar para la correcta ejecución de los trabajos.
+\NA\
+\CMP\Superficie construida, medida según documentación gráfica de Proyecto.
+\CPS\
+\CPA\
+\CPC\Antes de comenzar los trabajos, coordinará los diferentes oficios que han de intervenir.
+\PEF\Trabajos de fijación de soporte de guías. Recibido de puertas, luces de alumbrado del hueco, ganchos de fijación y línea telefónica. Apertura y tapado de rozas. Apertura de agujeros en paramentos, forjados y losas, para el paso de instalaciones. Colocación de pasamuros. Colocación y recibido de cajas para elementos empotrados. Sellado de agujeros y huecos de paso de instalaciones.
+\PEC\Adecuada finalización de la unidad de obra.
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá la superficie realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|IEH010
+|MS\
+\CT\Cable multipolar H07ZZ-F (AS), siendo su tensión asignada de 450/750 V, reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre clase 5 (-F) de 3G6 mm² de sección, con aislamiento de compuesto reticulado a base de poliolefina libre de halógenos (Z) y cubierta de compuesto reticulado a base de poliolefina libre de halógenos (Z). Incluso accesorios y elementos de sujeción.
+\NA\
+\CMP\Longitud medida según documentación gráfica de Proyecto.
+\CPS\Se comprobarán las separaciones mínimas de las conducciones con otras instalaciones.
+\CPA\
+\CPC\Las instalaciones eléctricas de baja tensión se ejecutarán por instaladores autorizados en baja tensión, autorizados para el ejercicio de la actividad.
+\PEF\Tendido del cable. Conexionado. Comprobación de su correcto funcionamiento.
+\PEC\
+\PS\
+\EN\
+\CM\Se protegerá de la humedad y del contacto con materiales agresivos.
+\CMO\Se medirá la longitud realmente ejecutada según especificaciones de Proyecto.
+\CVE\
+\|
+~L|ITA010
+|MS\El hueco del ascensor no contendrá canalizaciones ni elementos extraños al servicio del ascensor ni se utilizará para ventilar locales ajenos a su servicio. El cuadro de maniobra se colocará fuera del hueco del ascensor.
+\CT\Suministro e instalación completa de ascensor eléctrico de adherencia de 1 m/s de velocidad, 6 paradas, 450 kg de carga nominal, con capacidad para 6 personas, nivel alto de acabado en cabina de 1000x1250x2200 mm, con alumbrado eléctrico permanente de 50 lux como mínimo, maniobra universal simple, puertas interiores automáticas de acero inoxidable y puertas exteriores automáticas en acero inoxidable de 800x2000 mm. Incluso ganchos de fijación, lámparas de alumbrado del hueco, guías, cables de tracción y pasacables, amortiguadores de foso, contrapesos, puertas de acceso, grupo tractor, cuadro y cable de maniobra, bastidor, chasis y puertas de cabina con acabados, limitador de velocidad y paracaídas, botoneras de piso y de cabina, selector de paradas, instalación eléctrica, línea telefónica y sistemas de seguridad.
+\NA\
+\CMP\Número de unidades previstas, según documentación gráfica de Proyecto.
+\CPS\Se comprobará que los paramentos del hueco del ascensor tienen una resistencia mecánica suficiente para soportar las acciones debidas al funcionamiento de la maquinaria y que están construidos con materiales incombustibles y duraderos.
+\CPA\
+\CPC\
+\PEF\Replanteo de guías y niveles. Colocación de los puntos de fijación. Instalación de las lámparas de alumbrado del hueco. Montaje de guías, cables de tracción y pasacables. Colocación de los amortiguadores de foso. Colocación de contrapesos. Presentación de las puertas de acceso. Montaje del grupo tractor. Montaje del cuadro y conexión del cable de maniobra. Montaje del bastidor, el chasis y las puertas de cabina con sus acabados. Instalación del limitador de velocidad y el paracaídas. Instalación de las botoneras de piso y de cabina. Instalación del selector de paradas. Conexionado con la red eléctrica. Instalación de la línea telefónica y de los sistemas de seguridad. Comprobación de su correcto funcionamiento. Realización de pruebas de servicio.
+\PEC\
+\PS\Prueba de funcionamiento.
+Prueba de funcionamiento.
+\EN\
+\CM\Se protegerá frente a golpes.
+\CMO\Se medirá el número de unidades realmente ejecutadas según especificaciones de Proyecto.
+\CVE\
+\|
+~L|YCX010
+|MS\
+\CT\Conjunto de sistemas de protección colectiva, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo. Incluso mantenimiento en condiciones seguras durante todo el periodo de tiempo que se requiera, reparación o reposición y transporte hasta el lugar de almacenaje o retirada a contenedor.
+\NA\
+\CMP\Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+\CPS\
+\CPA\
+\CPC\
+\PEF\
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente colocadas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.
+\CVE\
+\|
+~L|YIX010
+|MS\
+\CT\Conjunto de equipos de protección individual, necesarios para el cumplimiento de la normativa vigente en materia de Seguridad y Salud en el Trabajo.
+\NA\
+\CMP\Número de unidades previstas, según Estudio o Estudio Básico de Seguridad y Salud.
+\CPS\
+\CPA\
+\CPC\
+\PEF\
+\PEC\
+\PS\
+\EN\
+\CM\
+\CMO\Se medirá el número de unidades realmente suministradas según especificaciones de Estudio o Estudio Básico de Seguridad y Salud.
+\CVE\
+\|
+~C|010413_r1017|kg|Residuos del corte y serrado de piedra distintos de los mencionados en el código 01 04 07.|0||4|
+~X|010413_r1017|ler\01 04 13\m\1\v\0.000666666666667\|
+~C|010413_r1018|kg|Residuos del corte y serrado de piedra distintos de los mencionados en el código 01 04 07.|0||4|
+~X|010413_r1018|ler\01 04 13\m\1\v\0.000666666666667\|
+~C|010413_r1019|kg|Residuos del corte y serrado de piedra distintos de los mencionados en el código 01 04 07.|0||4|
+~X|010413_r1019|ler\01 04 13\m\1\v\0.000666666666667\|
+~C|010413_r1020|kg|Residuos del corte y serrado de piedra distintos de los mencionados en el código 01 04 07.|0||4|
+~X|010413_r1020|ler\01 04 13\m\1\v\0.000666666666667\|
+~C|010413_r1021|kg|Residuos del corte y serrado de piedra distintos de los mencionados en el código 01 04 07.|0||4|
+~X|010413_r1021|ler\01 04 13\m\1\v\0.000666666666667\|
+~C|010413_r1022|kg|Residuos del corte y serrado de piedra distintos de los mencionados en el código 01 04 07.|0||4|
+~X|010413_r1022|ler\01 04 13\m\1\v\0.000666666666667\|
+~C|010413_r1023|kg|Residuos del corte y serrado de piedra distintos de los mencionados en el código 01 04 07.|0||4|
+~X|010413_r1023|ler\01 04 13\m\1\v\0.000666666666667\|
+~C|150101_e1029|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1029|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1030|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1030|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1031|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1031|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1038|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1038|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1039|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1039|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1041|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1041|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1042|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1042|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1043|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1043|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1045|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1045|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1046|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1046|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1047|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1047|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1048|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1048|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1049|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1049|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1050|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1050|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1051|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1051|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|150101_e1052|kg|Envases de papel y cartón.|0||4|
+~X|150101_e1052|ler\15 01 01\m\1\v\0.001333333333333\|
+~C|170101_r1009|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1009|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1017|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1017|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1018|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1018|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1019|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1019|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1020|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1020|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1021|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1021|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1022|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1022|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1023|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1023|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1029|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1029|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170101_r1030|kg|Hormigón (hormigones, morteros y prefabricados).|0||4|
+~X|170101_r1030|ler\17 01 01\m\1\v\0.000666666666667\|
+~C|170102_r1017|kg|Ladrillos.|0||4|
+~X|170102_r1017|ler\17 01 02\m\1\v\0.0008\|
+~C|170102_r1018|kg|Ladrillos.|0||4|
+~X|170102_r1018|ler\17 01 02\m\1\v\0.0008\|
+~C|170102_r1019|kg|Ladrillos.|0||4|
+~X|170102_r1019|ler\17 01 02\m\1\v\0.0008\|
+~C|170102_r1020|kg|Ladrillos.|0||4|
+~X|170102_r1020|ler\17 01 02\m\1\v\0.0008\|
+~C|170102_r1021|kg|Ladrillos.|0||4|
+~X|170102_r1021|ler\17 01 02\m\1\v\0.0008\|
+~C|170102_r1022|kg|Ladrillos.|0||4|
+~X|170102_r1022|ler\17 01 02\m\1\v\0.0008\|
+~C|170102_r1023|kg|Ladrillos.|0||4|
+~X|170102_r1023|ler\17 01 02\m\1\v\0.0008\|
+~C|170103_r1017|kg|Tejas y materiales cerámicos.|0||4|
+~X|170103_r1017|ler\17 01 03\m\1\v\0.0008\|
+~C|170103_r1018|kg|Tejas y materiales cerámicos.|0||4|
+~X|170103_r1018|ler\17 01 03\m\1\v\0.0008\|
+~C|170103_r1019|kg|Tejas y materiales cerámicos.|0||4|
+~X|170103_r1019|ler\17 01 03\m\1\v\0.0008\|
+~C|170103_r1020|kg|Tejas y materiales cerámicos.|0||4|
+~X|170103_r1020|ler\17 01 03\m\1\v\0.0008\|
+~C|170103_r1021|kg|Tejas y materiales cerámicos.|0||4|
+~X|170103_r1021|ler\17 01 03\m\1\v\0.0008\|
+~C|170103_r1022|kg|Tejas y materiales cerámicos.|0||4|
+~X|170103_r1022|ler\17 01 03\m\1\v\0.0008\|
+~C|170103_r1023|kg|Tejas y materiales cerámicos.|0||4|
+~X|170103_r1023|ler\17 01 03\m\1\v\0.0008\|
+~C|170201_e1029|kg|Madera.|0||4|
+~X|170201_e1029|ler\17 02 01\m\1\v\0.000909090909091\|
+~C|170201_e1030|kg|Madera.|0||4|
+~X|170201_e1030|ler\17 02 01\m\1\v\0.000909090909091\|
+~C|170201_e1031|kg|Madera.|0||4|
+~X|170201_e1031|ler\17 02 01\m\1\v\0.000909090909091\|
+~C|170202_r1010|kg|Vidrio.|0||4|
+~X|170202_r1010|ler\17 02 02\m\1\v\0.001\|
+~C|170203_e1029|kg|Plástico.|0||4|
+~X|170203_e1029|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1030|kg|Plástico.|0||4|
+~X|170203_e1030|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1031|kg|Plástico.|0||4|
+~X|170203_e1031|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1032|kg|Plástico.|0||4|
+~X|170203_e1032|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1033|kg|Plástico.|0||4|
+~X|170203_e1033|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1034|kg|Plástico.|0||4|
+~X|170203_e1034|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1035|kg|Plástico.|0||4|
+~X|170203_e1035|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1036|kg|Plástico.|0||4|
+~X|170203_e1036|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1037|kg|Plástico.|0||4|
+~X|170203_e1037|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1038|kg|Plástico.|0||4|
+~X|170203_e1038|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1040|kg|Plástico.|0||4|
+~X|170203_e1040|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1044|kg|Plástico.|0||4|
+~X|170203_e1044|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_e1049|kg|Plástico.|0||4|
+~X|170203_e1049|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170203_r1010|kg|Plástico.|0||4|
+~X|170203_r1010|ler\17 02 03\m\1\v\0.001666666666667\|
+~C|170402_r1010|kg|Aluminio.|0||4|
+~X|170402_r1010|ler\17 04 02\m\1\v\0.000666666666667\|
+~C|170405_r1010|kg|Hierro y acero.|0||4|
+~X|170405_r1010|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1038|kg|Hierro y acero.|0||4|
+~X|170405_r1038|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170405_r1039|kg|Hierro y acero.|0||4|
+~X|170405_r1039|ler\17 04 05\m\1\v\0.00047619047619\|
+~C|170411_r1010|kg|Cables distintos de los especificados en el código 17 04 10.|0||4|
+~X|170411_r1010|ler\17 04 11\m\1\v\0.000666666666667\|
+~C|170411_r1041|kg|Cables distintos de los especificados en el código 17 04 10.|0||4|
+~X|170411_r1041|ler\17 04 11\m\1\v\0.000666666666667\|
+~C|170604_e1044|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_e1044|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170604_r1032|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_r1032|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170604_r1035|kg|Materiales de aislamiento distintos de los especificados en los códigos 17 06 01 y 17 06 03.|0||4|
+~X|170604_r1035|ler\17 06 04\m\1\v\0.001666666666667\|
+~C|170802_r1031|kg|Materiales de construcción a partir de yeso distintos de los especificados en el código 17 08 01.|0||4|
+~X|170802_r1031|ler\17 08 02\m\1\v\0.001\|
+~C|170904_r1009|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1009|ler\17 09 04\m\1\v\0.000666666666667\|
+~C|170904_r1010|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1010|ler\17 09 04\m\1\v\0.000666666666667\|
+~C|170904_r1033|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1033|ler\17 09 04\m\1\v\0.000666666666667\|
+~C|170904_r1036|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1036|ler\17 09 04\m\1\v\0.000666666666667\|
+~C|170904_r1037|kg|Residuos mezclados de construcción y demolición distintos de los especificados en los códigos 17 09 01, 17 09 02 y 17 09 03.|0||4|
+~X|170904_r1037|ler\17 09 04\m\1\v\0.000666666666667\|

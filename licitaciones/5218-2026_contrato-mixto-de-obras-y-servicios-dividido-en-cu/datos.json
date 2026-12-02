@@ -1,0 +1,408 @@
+{
+ "expediente": "5218/2026",
+ "organismo": "Alcaldia-Presidencia del Ayuntamiento de Santa Brígida",
+ "titulo": "Contrato mixto de obras y servicios dividido en cuatro lotes: dos lotes de ejecución de obras de acondicionamiento y repavimentación y dos lotes de dirección de obra y coordinación de seguridad y salud",
+ "fecha": "2026-11-25",
+ "importe_anuncio": "181273 EUR",
+ "enlace_documento": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Bk5btqCODif0nQzWB7eBgzriVIUROhnGXwWi9BTAuu6lA7Z8VJd7yKPEpJblL4lcWHDRqwKRZu59K/AL47IISH2EBwVoqQIV6UtavSj2Fh7DdQD9RyhUmzT4jZ2In4zL",
+ "provincia": "Las Palmas",
+ "comunidad": "Canarias",
+ "archivo_origen": "5218_2026_REPAVIMENTACION_Y_MOV_PEATONAL_GONZALO_MEDINA_Y_OTRAS_ficher.bc3",
+ "total_bc3": 62653.45,
+ "suma_partidas": 62653.45,
+ "costes_indirectos_pct": 0.0,
+ "capitulos": [
+  {
+   "codigo": "1",
+   "resumen": "ACTUACIONES PREVIAS",
+   "importe": 1245.84
+  },
+  {
+   "codigo": "2",
+   "resumen": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "importe": 51349.08
+  },
+  {
+   "codigo": "3",
+   "resumen": "SEÑALIZACIÓN DEFINITIVA Y SEÑALIZACIÓN DE OBRAS DESVÍOS",
+   "importe": 4734.94
+  },
+  {
+   "codigo": "4",
+   "resumen": "SERVICIOS AFECTADOS",
+   "importe": 2816.95
+  },
+  {
+   "codigo": "5",
+   "resumen": "GESTION DE RESIDUOS DE CONSTRUCCION Y DEMOLICION",
+   "importe": 903.91
+  },
+  {
+   "codigo": "6",
+   "resumen": "SEGURIDAD Y SALUD",
+   "importe": 1602.73
+  }
+ ],
+ "partidas": [
+  {
+   "capitulo": "ACTUACIONES PREVIAS",
+   "codigo": "D01KA310",
+   "unidad": "m²",
+   "resumen": "CORTE PAVIMENTO C/DISCO",
+   "cantidad": 29.45,
+   "precio": 6.58,
+   "importe": 193.78,
+   "descripcion": "m2. Corte de pavimento de aglomerado asfáltico ó solera de hormigón (medidas de longitud por profundidad de corte), con cortadora de disco diamante, en suelo de calles ó calzadas, i/replanteo, y maquinaria auxiliar de obra."
+  },
+  {
+   "capitulo": "ACTUACIONES PREVIAS",
+   "codigo": "D01E0050",
+   "unidad": "m²",
+   "resumen": "DEMOLICIÓN MECÁNICA FIRMES ASFÁLTICOS.",
+   "cantidad": 58.89,
+   "precio": 6.25,
+   "importe": 368.06,
+   "descripcion": "Demolición mecánica de firmes asfálticos y carga de escombros sobre camión y transporte a GRC."
+  },
+  {
+   "capitulo": "ACTUACIONES PREVIAS",
+   "codigo": "D36AA030",
+   "unidad": "m",
+   "resumen": "DEMOLICIÓN DE BORDILLO",
+   "cantidad": 100.0,
+   "precio": 6.84,
+   "importe": 684.0,
+   "descripcion": "m. Demolición de bordillo existente por medios mecánicos o manuales, i/pp. de refuerzos de bordillos, retirada de productos, carga y transporte a lugar de empleo, gestor autorizado de residuos (incluido canon de vertido)."
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "C04.01",
+   "unidad": "P.A.",
+   "resumen": "TRANSPORTE DE MAQUINARIA DE ASFALTO",
+   "cantidad": 1.0,
+   "precio": 1150.45,
+   "importe": 1150.45,
+   "descripcion": "P.A. destinada al abono del transporte de la maquinaria necesaria para el asfaltado mediante mezclas bituminosas en caliente, incluye transporte y retirada a cualquier punto de la isla."
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "D38GJ010",
+   "unidad": "m3",
+   "resumen": "FRESADO DE PAVIMENTO",
+   "cantidad": 19.6,
+   "precio": 55.16,
+   "importe": 1081.14,
+   "descripcion": "m³. Fresado de firme asfáltico de mezcla bituminosa en caliente, incluso barrido carga y transporte de productos a gestor de residuos autorizado."
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "D02A0010",
+   "unidad": "m²",
+   "resumen": "DESBROCE Y LIMPIEZA MEDIOS MECÁNICOS.",
+   "cantidad": 1875.0,
+   "precio": 0.99,
+   "importe": 1856.25,
+   "descripcion": "Desbroce y limpieza de terrenos con medios mecánicos, con carga sobre camión y transporte. La medición se hará sobre perfil."
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "D29FC0030",
+   "unidad": "m2",
+   "resumen": "RIEGO DE ADHERENCIA REALIZADO CON EMULSIÓN C60B3 ADH (ECR-1)",
+   "cantidad": 2155.0,
+   "precio": 1.02,
+   "importe": 2198.1,
+   "descripcion": "m2. Riego de adherencia realizado con emulsión bituminosa C60B3 ADH, con una dotación de 0,6 kg/m², extendido."
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "CAP04_03",
+   "unidad": "t",
+   "resumen": "MBC EN CAPA DE RODADURA DE CALZADA, AC 16 SURF D (ANTIGUO D-12)",
+   "cantidad": 261.67,
+   "precio": 102.72,
+   "importe": 26878.74,
+   "descripcion": "MBC en Capa de rodadura de calzada,realizada con mezcla asfáltica en caliente tipo hormigón bituminoso, densa, AC 16 surf D (antiguo D-12), con marcado CE según UNE-EN 13108-1, puesta en obra, extendida y compactada. Densidad 2,35 t/m³"
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "D29GFA0040",
+   "unidad": "m",
+   "resumen": "BORDILLO ACERA HORMIGÓN 100X30X17-15 CM",
+   "cantidad": 96.0,
+   "precio": 35.62,
+   "importe": 3419.52,
+   "descripcion": "m. Bordillo para acera de hormigón, de 100x30x17-15 cm, colocado con mortero de cemento 1:5, incluso base y recalce de hormigón y rejuntado. Totalmente terminado."
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "D29GFA0120",
+   "unidad": "ud",
+   "resumen": "PASO DE MINUSVÁLIDO DE A=4,90 M",
+   "cantidad": 6.0,
+   "precio": 183.11,
+   "importe": 1098.66,
+   "descripcion": "Paso de minusválido de a=4,90 m de ancho realizado con 4 m de bordillo de hormigón rebajado y 2 piezas de bordillo de transición de 0,45 m, colocado con mortero 1:5, rejuntado y base y recalce de hormigón."
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "D36DC005",
+   "unidad": "m²",
+   "resumen": "ACERA LOSETA HIDRÁULICA",
+   "cantidad": 171.25,
+   "precio": 52.42,
+   "importe": 8976.93,
+   "descripcion": "m2. Acera de loseta hidráulica sobre pavimento de acera existente deformado (modelo gris fenollar o similar ya instalada en aceras acceso Santa Brígida) colocada sobre solera de hormigón en masa HM-20 de 10 cm. de espesor en regularización de base si fuera necesario, i/pp. cortes, formación de juntas de dilatación, rejuntado y limpieza. Totalmente terminada."
+  },
+  {
+   "capitulo": "REPAVIMENTACION DE CALZADA Y ACERA",
+   "codigo": "C02.04",
+   "unidad": "M3",
+   "resumen": "RESALTO REDUCTOR DE VELOCIDAD TIPO TRAPEZOIDAL ZONA 30",
+   "cantidad": 7.2,
+   "precio": 651.29,
+   "importe": 4689.29,
+   "descripcion": "Reductor de velocidad en vìas urbanas tipo \" LOMO DE ASNO \" o \"PASO PEATONAL SOBREELEVADO (REDUCTOR TRAPEZOIDAL)\" , formado por M.B.C. TIPO AC-16S en capa de 10 cm. de altura media en lor Reductores tipo \"Trapezoidal\" límite zona 30 km/h, (Rampa-meseta-Rampa: 1-4-1), comprendiendo el recorte del pavimento existente , limpieza , imprimaciòn con emulsiòn asfàltica , extendido y compactaciòn , realizado segùn orden FOM/3053/2008 del ministerio de Fomento . Medido el volumen compactado y ejecutado. Se incluye p.p. de tubo galvanizado de drenaje de D 3\" en ambos márgenes contra bordillo con previo fresado o recorte de pavimento en espesor de al menos 5 cm. a todo lo largo del márgen, con replanteo, instalación con cortes y remates. Toda la unidad totalmente terminada excepto marcas viales y señalización vertical."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN DEFINITIVA Y SEÑALIZACIÓN DE OBRAS DESVÍOS > MARCAS VIALES",
+   "codigo": "P_A_ABONOINT",
+   "unidad": "PA",
+   "resumen": "PARTIDA ALZADA DE ABONO ÍNTEGRO CONSISTENTE EN REPOSICIÓN MARCAS",
+   "cantidad": 1.0,
+   "precio": 2800.0,
+   "importe": 2800.0,
+   "descripcion": "Partida alzada de abono íntegro consistente en reposición marcas viales en calle concejal Antonio González Jiménez y transversal el Palmeral idéntica a previa existente, añadiendo señalización conforme normativa reductores de velocidad trapezoidal 2 unidades. Reposiciones de STOP, 6 unidades todas las calles y líneas de detencion además de limitaciones de 30 km/h tri-color hasta 6 unidades. Lineas discontinuas y continuas de 10 cm. conforme existente en calles a repavimentar, además de ceda el paso x 1. También se incluyen cebreados en reposición existentes afectados y 5 flecas direccionales. Totalmente terminada la undidad de obra, pintura doble componente, reflectante y microesferas de vídrio, con máquina autopropulsada y a mano. Medición no superior a 250 m2."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN DEFINITIVA Y SEÑALIZACIÓN DE OBRAS DESVÍOS > SEÑALIZACION VERTICAL",
+   "codigo": "TRI_90_II",
+   "unidad": "ud",
+   "resumen": "SEÑAL REFLEX. TRIANGULAR 90, CLASE RA 2",
+   "cantidad": 4.0,
+   "precio": 164.59,
+   "importe": 658.36,
+   "descripcion": "ud. Señal reflectante triangular de 90 cm. clase RA 2, incluso poste galvanizado de 80x40x2 mm., tornillería, cimentación y anclaje, totalmente colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN DEFINITIVA Y SEÑALIZACIÓN DE OBRAS DESVÍOS > SEÑALIZACION VERTICAL",
+   "codigo": "OCT_60_II",
+   "unidad": "ud",
+   "resumen": "SEÑAL REFLEX. OCTOGONAL 60, CLASE RA 2",
+   "cantidad": 1.0,
+   "precio": 161.27,
+   "importe": 161.27,
+   "descripcion": "ud. Señal reflectante octogonal de 60 cm. clase RA 2, incluso poste galvanizado de 80x40x2 mm., tornillería, cimentación y anclaje, totalmente colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN DEFINITIVA Y SEÑALIZACIÓN DE OBRAS DESVÍOS > SEÑALIZACION VERTICAL",
+   "codigo": "CUAD_60_II",
+   "unidad": "ud",
+   "resumen": "SEÑAL REFLEX. CUADRADA 60, CLASE RA 2",
+   "cantidad": 4.0,
+   "precio": 162.32,
+   "importe": 649.28,
+   "descripcion": "ud. Señal reflectante cuadrada de 60 cm. clase RA 2, incluso poste galvanizado de 80x40x2 mm., tornillería, cimentación y anclaje, totalmente colocada."
+  },
+  {
+   "capitulo": "SEÑALIZACIÓN DEFINITIVA Y SEÑALIZACIÓN DE OBRAS DESVÍOS > SEÑALIZACIÓN DE OBRAS",
+   "codigo": "C03.04",
+   "unidad": "P.A.",
+   "resumen": "SEÑALIZACIÓN DE OBRAS Y DESVIOS",
+   "cantidad": 1.0,
+   "precio": 466.03,
+   "importe": 466.03,
+   "descripcion": "Partida alzada de señalización y balizamiento, señalización vertical según esquema de desvío (Señalización de obras fijas, fig.A6/4), conos de balizamiento, balizamiento nocturno, paneles direccionales de desvíos, paneles direccionales y vallado de la obra. Esta unidad contempla su conservación, mantenimiento y reposición de estas actuaciones a lo largo de todo el periodo de la obra, asi como su retirada una vez finalizada la obra."
+  },
+  {
+   "capitulo": "SERVICIOS AFECTADOS",
+   "codigo": "repsev10",
+   "unidad": "ud",
+   "resumen": "SERVICIOS AFECTADOS EN REPOSICIÓN DE SERVICIOS URBANOS",
+   "cantidad": 1.0,
+   "precio": 1625.15,
+   "importe": 1625.15,
+   "descripcion": "Partida alzada a justificar en reposición y/o reordenación de servicios afectados urbanos: instalacones y redes urbanas existenes.Totalmente terminados."
+  },
+  {
+   "capitulo": "SERVICIOS AFECTADOS",
+   "codigo": "C03.03",
+   "unidad": "ud",
+   "resumen": "PUESTA EN RASANTE DE TAPAS ARQUETAS E IMBORNALES",
+   "cantidad": 10.0,
+   "precio": 119.18,
+   "importe": 1191.8,
+   "descripcion": "Puesta en nueva rasante de tapas de pozos de arquetas, incluso marco, con demolición o recrecido de hormigón prefabricado."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS DE CONSTRUCCION Y DEMOLICION",
+   "codigo": "170504",
+   "unidad": "tn",
+   "resumen": "RESIDUOS DE MATERIAL DE EXCAVACIÓN",
+   "cantidad": 12.48,
+   "precio": 5.0,
+   "importe": 62.4,
+   "descripcion": "Canon de vertido controlado en planta de gestor autorizado, de residuos de tierra inertes, procedentes de excavación, con códig 170504 según el Catalogo Europeo de Residuos (ORDEN MAM/304/2002)"
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS DE CONSTRUCCION Y DEMOLICION",
+   "codigo": "200201",
+   "unidad": "tn",
+   "resumen": "RESIDUOS BIODEGRADABLES O BASURAS",
+   "cantidad": 0.2,
+   "precio": 59.74,
+   "importe": 11.95,
+   "descripcion": "Transporte y vertido controlado en planta de gestor autorizado de residuos biodegradables o basuras municipales de código 200201, 200301, según el catálogo Europeo de Residuos (ORDEN MAM/304/2002)"
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS DE CONSTRUCCION Y DEMOLICION",
+   "codigo": "170302b",
+   "unidad": "t",
+   "resumen": "RESIDUOS DE MEZCLAS BITUMINOSAS",
+   "cantidad": 46.06,
+   "precio": 14.0,
+   "importe": 644.84,
+   "descripcion": "tn. Canon de vertido controlado en centro de gestor autorizado, de residuos de asfalto no peligrosos (no especiales), procedentes de demolición, con códig 170302 según el Catalogo Europeo de Residuos (ORDEN MAM/304/2002)."
+  },
+  {
+   "capitulo": "GESTION DE RESIDUOS DE CONSTRUCCION Y DEMOLICION",
+   "codigo": "170101",
+   "unidad": "t",
+   "resumen": "RESIDUOS DE HORMIGÓN",
+   "cantidad": 23.09,
+   "precio": 8.0,
+   "importe": 184.72,
+   "descripcion": "tn. Canon de vertido controlado en planta de gestor autorizado de residuos de hormigón limpio sin armadura de código 170101, según el catálogo Europeo de Residuos (ORDEN MAM/304/2002)."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES INDIVIDUALES",
+   "codigo": "D32AA0020",
+   "unidad": "ud",
+   "resumen": "MASCARILLA FFP2 AUTOFILTRANTE, WÜRTH",
+   "cantidad": 5.0,
+   "precio": 6.76,
+   "importe": 33.8,
+   "descripcion": "Mascarilla FFP2 autofiltrante, Würth o equivalente, protección contra partículas sólidas y líquidas de mediana toxicidad, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES INDIVIDUALES",
+   "codigo": "D32AA0030",
+   "unidad": "ud",
+   "resumen": "TAPONES ANTIRRUIDOS , WÜRTH",
+   "cantidad": 5.0,
+   "precio": 0.67,
+   "importe": 3.35,
+   "descripcion": "Tapones antirruidos, Würth o equivalente, valor medio de protección 36dB, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES INDIVIDUALES",
+   "codigo": "D32AA0040",
+   "unidad": "ud",
+   "resumen": "CASCO SEGURIDAD SH 4, WÜRTH",
+   "cantidad": 5.0,
+   "precio": 9.87,
+   "importe": 49.35,
+   "descripcion": "Casco seguridad SH 4, Würth o equivalente, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES INDIVIDUALES",
+   "codigo": "D32AB0020",
+   "unidad": "ud",
+   "resumen": "GUANTES NYLON/NITRILO GRIS, WÜRTH",
+   "cantidad": 55.0,
+   "precio": 3.28,
+   "importe": 180.4,
+   "descripcion": "Guantes nylon/nitrilo gris, Würth o equivalente, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES INDIVIDUALES",
+   "codigo": "D32AC0010",
+   "unidad": "ud",
+   "resumen": "BOTAS HERCULES S3, WÜRTH",
+   "cantidad": 5.0,
+   "precio": 35.9,
+   "importe": 179.5,
+   "descripcion": "Botas Hercules S3 (par), Würth o equivalente, con puntera y plantilla metálica, con marcado CE."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES INDIVIDUALES",
+   "codigo": "D32AD0010",
+   "unidad": "ud",
+   "resumen": "CINTURÓN PORTAHERRAMIENTAS",
+   "cantidad": 5.0,
+   "precio": 25.21,
+   "importe": 126.05,
+   "descripcion": "Cinturón portaherramientas CE s/normativa vigente."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES COLECTIVAS",
+   "codigo": "E31FIA050",
+   "unidad": "ud",
+   "resumen": "EXTINTOR POLVO ABC 12 kg.PR.IN",
+   "cantidad": 1.0,
+   "precio": 79.49,
+   "importe": 79.49,
+   "descripcion": "Extintor de polvo químico ABC polivalente antibrasa de eficacia 43A/233B, de 12 kg. de agente extintor, tipo Parsi modelo PI-12-U o similar, con soporte, manómetro comprobable y manguera con difusor, según norma UNE 23110. Medida la unidad instalada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES COLECTIVAS",
+   "codigo": "D32BB0040",
+   "unidad": "ud",
+   "resumen": "VALLA METÁLICA MODULAR, TIPO AYUNTAMIENTO, DE 2,50X1,10 M",
+   "cantidad": 10.0,
+   "precio": 6.39,
+   "importe": 63.9,
+   "descripcion": "Valla metálica modular, tipo Ayuntamiento, de 2,50 de largo y 1,10 m de altura, (amortización = 10 %), incluso colocación y posterior retirada."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES COLECTIVAS",
+   "codigo": "D32CA0030",
+   "unidad": "ud",
+   "resumen": "CARTEL INDICATIVO DE RIESGO DE PVC, CON SOPORTE METÁLICO",
+   "cantidad": 5.0,
+   "precio": 50.91,
+   "importe": 254.55,
+   "descripcion": "Cartel indicativo de riesgo, con soporte metálico de 1,3 m de altura, (amortización = 100 %) incluso colocación, apertura de pozo, hormigón de fijación, y desmontado."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PROTECCIONES COLECTIVAS",
+   "codigo": "D32CB0010",
+   "unidad": "m",
+   "resumen": "CINTA DE BALIZAMIENTO BICOLOR",
+   "cantidad": 100.0,
+   "precio": 0.9,
+   "importe": 90.0,
+   "descripcion": "Cinta de balizamiento, bicolor (rojo y blanco), (amortización = 100 %), incluso colocación y desmontaje."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INSTALACIONES PROVISIONALES",
+   "codigo": "D32DA0020M",
+   "unidad": "ud",
+   "resumen": "MES ALQUILER CASETA PREF. PARA VESTUARIO, COMEDOR O ALMACÉN OBRA",
+   "cantidad": 2.0,
+   "precio": 143.16,
+   "importe": 286.32,
+   "descripcion": "ud. Mes de alquiler de caseta prefabricada para vestuario, comedor o almacén de obra, de 6,00 x 2,40 x 2,40 m con estructura metálica de perfiles conformados en frio, con cerramiento y techo a base de chapa greca de 23 mm de espesor, prelacado a ambas caras, piso de plancha metálica acabado con PVC, 2 ud de ventanas de hojas correderas de aluminio con rejas y cristales armados, y 1 ud de puerta de perfilería soldada de apertura exterior con cerradura."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > INSTALACIONES PROVISIONALES",
+   "codigo": "D32DA0025M",
+   "unidad": "ud",
+   "resumen": "MES ALQUILER BAÑO QUÍMICO PARA OBRA",
+   "cantidad": 2.0,
+   "precio": 86.0,
+   "importe": 172.0,
+   "descripcion": "ud. Mes de alquiler de baño químico para obra, incluyendo limpiezas de desinfección y vaciado del depósito."
+  },
+  {
+   "capitulo": "SEGURIDAD Y SALUD > PRIMEROS AUXILIOS",
+   "codigo": "D32E0020",
+   "unidad": "ud",
+   "resumen": "BOTIQUÍN TIPO BOLSO CON CORREA, CON CONTENIDO SANITARIO",
+   "cantidad": 2.0,
+   "precio": 42.01,
+   "importe": 84.02,
+   "descripcion": "Botiquín tipo bolso con correa, con contenido sanitario completo según ordenanzas."
+  }
+ ]
+}

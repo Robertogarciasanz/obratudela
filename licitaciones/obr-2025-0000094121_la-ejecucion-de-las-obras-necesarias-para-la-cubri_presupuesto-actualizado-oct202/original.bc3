@@ -1,0 +1,228 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|3|
+~C|%0.01|%|Medios auxiliares|1|240504|0|
+~C|%0.03|%|Costes indirectos|3|240504|0|
+~C|%0200|%|Medios auxiliares|2|251022|0|
+~C|%CI|%|Costes indirectos..(s/total)|7|250220|0|
+~C|01#||MOVIMIENTO DE TIERRAS|6538.9|051020|0|
+~D|01#|C01A\1\70.62\C01B\1\209\RELLTRRPRP\1\159.5\VVB\1\120.12\|
+~C|021#||CIMENTACION|40264.35|140507|0|
+~D|021#|D03A0010\1\251.24\D03CB0030\1\35\D05AA0030\1\2.94\D03EB0030\1\7.52\D03D0030\1\39.39\|
+~C|03#||SANEAMIENTO|11739.24|240504|0|
+~D|03#|D04AB0490\1\88\D04BA0080\1\4\D14FHA0350\1\38\D03AG006\1\18\|
+~C|04#||ESTRUCTURA METÁLICA|312975.44|230420|0|
+~D|04#|EAM010\1\68038.14\|
+~C|05#||CUBIERTA|56429.83|160408|0|
+~D|05#|CHSICUBHDX\1\1126\LUCPOLIC1MM\1\126.8\CANSIMP2MM\1\61.8\REMCH06MM\1\170.5\|
+~C|A03A0010|m³|Hormigón en masa de fck= 10 N/mm²|78.72|240504|3|
+~D|A03A0010|M01A0030\1\2\E01BA0030\1\0.225\E01CA0010\1\0.6\E01CB0090\1\1.2\E01E0010\1\0.2\QAD0010\1\0.5\%0.01\1\0.01\|
+~C|A03A0030|m³|Hormigón en masa de fck= 15 N/mm²|105.26|030712|3|
+~D|A03A0030|M01A0030\1\2\E01BA0040\1\0.27\E01CA0010\1\0.62\E01CB0070\1\1.25\E01E0010\1\0.2\QAD0010\1\0.5\|
+~C|A04A0040|kg|Acero corrugado B 500 SD, elaborado y colocado.|2.1|140507|3|
+~D|A04A0040|M01A0010\1\0.02\M01A0030\1\0.02\E01AA0220\1\1.05\E09A0010\1\0.02\|
+~C|A05AA0020|m²|Encofrado y desencofrado de zapatas.|22.23|241022|3|
+~D|A05AA0020|M01A0010\1\0.665\M01A0030\1\0.665\E01IB0010\1\0.003\E01IA0110\1\0.001\E01MA0020\1\0.02\|
+~C|A05AA0030|m²|Encofrado y desencofrado en vigas riostras.|16.77|241022|3|
+~D|A05AA0030|M01A0010\1\0.49\M01A0030\1\0.49\E01IB0010\1\0.003\E01IA0110\1\0.001\E01MA0020\1\0.02\|
+~C|A05AB0020|m²|Encofrado y desencof. en muros a una cara y 3.5 m. alt.|17.85|110112|3|
+~D|A05AB0020|M01A0010\1\0.52\M01A0030\1\0.52\E01IB0010\1\0.003\E01IA0110\1\0.001\E01MA0020\1\0.02\E01DB0120\1\0.02\|
+~C|A05AD0030|m²|Encofrado y desencof. en pilares con paneles metálicos.|22.28|110112|3|
+~D|A05AD0030|M01A0010\1\0.665\M01A0030\1\0.665\E31BB0010\1\0.67\E31BB0020\1\0.67\E31BB0030\1\4\E01DB0120\1\0.02\|
+~C|A05G0020|m²|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|19.85|240504|3|
+~D|A05G0020|M01A0010\1\0.47\M01A0030\1\0.47\E01IB0010\1\0.013\E01IA0110\1\0.001\E01MA0020\1\0.02\%0.01\1\0.01\|
+~C|A06B0010|m³|Excavación en zanjas y pozos.|12.72|240504|3|
+~D|A06B0010|M01A0030\1\0.35\QAA0020\1\0.3\%0.01\1\0.01\|
+~C|A06D0020|m³|Carga mecánica, transporte tierras vertedero, camión, máx. 10 km|3.64|240504|3|
+~D|A06D0020|QAB0030\1\0.12\QAA0010\1\0.015\%0.01\1\0.01\|
+~C|C01A|M3|Excavación en zanjas y pozos hasta 0,4 m|13.2|211020|0|
+~C|C01B|M3|Excavación en zanjas y pozos hasta 6 m|18|211020|0|
+~C|CANSIMP2MM|m|Canalon Simple acero galvanizado 2 mm|70.32|160408|0|
+~C|CHSICUBHDX|m2|Chapa Simple de cubierta de acero 0,6 mm HDX|34.56|160408|0|
+~C|D03A0010|m²|Hormigón masa limpieza fck 15 N/mm², e=10 cm|12.98|030712|0|
+~D|D03A0010|M01A0030\1\0.16\A03A0030\1\0.1\E01E0010\1\0.015\|
+~C|D03AG006|m|TUBERÍA PVC 200 mm COLGADA|39.4|250220|0|
+~D|D03AG006|U01FY105\1\0.3\U01FY110\1\0.3\U05AG005\1\1.25\U05AG095\1\1\U05AG034\1\0.8\U05AG040\1\0.014\%CI\1\0.07\|
+~C|D03CB0030|m³|Horm.armado zapatas continuas HA-30/B/20/XC3, B500SD|349.67|140507|0|
+~D|D03CB0030|M01A0010\1\0.5\M01A0030\1\0.5\E01HCC0050\1\1.02\A04A0040\1\71\A05AA0020\1\3\QBA0010\1\0.3\E01E0010\1\0.045\E13DA0150\1\10\|
+~C|D03D0030|m³|Horm.armado vigas riostras HA-30/B/20/XC3, B500SD|420.66|140507|0|
+~D|D03D0030|M01A0010\1\0.5\M01A0030\1\0.5\E01HCC0050\1\1.02\A04A0040\1\88\A05AA0030\1\6\QBA0010\1\0.4\E01E0010\1\0.09\E13DA0040\1\16\|
+~C|D03EB0030|m³|Horm.armado muros HA-30/B/20/XC3, B500SD, encof. 2 caras.|644.17|140507|0|
+~D|D03EB0030|M01A0010\1\0.5\M01A0030\1\0.5\E01HCC0050\1\1.02\A04A0040\1\175\A05AB0020\1\7\QBA0010\1\0.5\E01E0010\1\0.105\E13DA0120\1\26\|
+~C|D04AB0490|m|Tub. saneam. exter. PVC-U, D315 e=7,7 Terrain s/excav.s/relleno|83.26|240504|0|
+~D|D04AB0490|M01A0010\1\0.2\M01A0030\1\0.2\E28EB0300\1\1.1\E01CA0020\1\0.09\%0.03\1\0.03\|
+~C|D04BA0080|ud|Arqueta 60x60x60 horm. fck 15 N/mm² tapa fund. dúctil|223.79|240504|0|
+~D|D04BA0080|M01A0010\1\3\M01A0030\1\3\A03A0030\1\0.17\A03A0010\1\0.071\A05G0020\1\1.44\E28BA0090\1\1\A06B0010\1\0.75\A06D0020\1\0.524\%0.03\1\0.03\|
+~C|D05AA0030|m³|Horm. arm pilares, HA-30/F/20/XC4, 170kg/m³ B500SD|740.79|140507|0|
+~D|D05AA0030|M01A0010\1\0.5\M01A0030\1\0.5\E01HFC0060\1\1.02\A04A0040\1\150\A05AD0030\1\12\QBA0010\1\0.5\E01E0010\1\0.18\E31CD0030\1\0.015\E13DA0120\1\25\|
+~C|D14FHA0350|m|Bajante visto o colgado PVC-U 200 serie B Terrain.|64.89|240504|0|
+~D|D14FHA0350|M01B0050\1\0.4\M01B0060\1\0.4\E28CA0280\1\1\E28CC0250\1\0.25\E28CC0990\1\1\E28CC0550\1\0.25\M01A0030\1\0.1\E01MB0020\1\0.02\E01MB0030\1\0.04\%0.03\1\0.03\|
+~C|E01AA0220|kg|Acero corrugado B 500 SD (precio medio)|1.37|140507|3|
+~C|E01BA0030|t|Cemento CEM IV/B-P 32.5 N, ensacado.|96.36|061106|3|
+~C|E01BA0040|t|Cemento portland, CEM II/B-P 32,5 R, granel|154.25|030712|3|
+~C|E01CA0010|t|Arena seca|18|241022|3|
+~C|E01CA0020|m³|Arena seca|20.82|081207|3|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|15|241022|3|
+~C|E01CB0090|t|Arido machaqueo 16-32 mm|9.8|061106|3|
+~C|E01DB0120|l|Desencofrante concentrado, D 120, Würth|6.85|110112|3|
+~C|E01E0010|m³|Agua|2.11|241022|3|
+~C|E01HCC0050|m³|Horm prep HA-30/B/20/XC3|112.84|280309|3|
+~C|E01HFC0060|m³|Horm prep HA-30/F/20/XC4|119.51|280309|3|
+~C|E01IA0110|m³|Madera pino gallego|375|241022|3|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350|241022|3|
+~C|E01MA0020|kg|Clavos 2"|2.5|241022|3|
+~C|E01MB0020|l|Líquido limpiador PVC, Terrain|7.68|270207|3|
+~C|E01MB0030|l|Líquido soldador PVC, Terrain|16.24|270207|3|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|2.1|241022|3|
+~C|E13DA0040|ud|Separ. plást. arm. horiz. D=12-20 r 40 mm|0.09|241022|3|
+~C|E13DA0120|ud|Separ plást arm vert r 40 mm D acero 12-20|0.66|241022|3|
+~C|E13DA0150|ud|Separ hormigón r 40-50 mm uso universal|0.09|241022|3|
+~C|E28BA0090|ud|Reg peat B-125 600x600mm tapa/marco fund dúctil Norinco HC|60.13|120707|3|
+~C|E28CA0280|m|Tub. PVC-U aguas resid. clase B D 200 mm, Terrain|20.77|120707|3|
+~C|E28CC0250|ud|Codo 92° PVC-U, D 200 mm, Terrain|39.98|120707|3|
+~C|E28CC0550|ud|Empalme simple PVC-U 135º D 200mm, Terrain|64.14|120707|3|
+~C|E28CC0990|ud|Abrazadera isofónica p/tubo D 200 mm|4.88|120707|3|
+~C|E28EB0300|m|Tub. PVC-U saneam. D 315 mm j. elást. Terrain|66.11|120707|3|
+~C|E31BB0010|ud|Escuadra, 50 usos|0.03|241022|3|
+~C|E31BB0020|ud|Cremallera, 50 usos|0.07|241022|3|
+~C|E31BB0030|ud|Panel metálico 50x50 cm, 50 usos|0.33|241022|3|
+~C|E31CD0030|ud|Andamio para interiores verticales.|27.05|241022|3|
+~C|E35LAD0160|l|Imprim. antioxidante fosfocromatante, PALVEROL METAL PRIMER|16.72|241022|3|
+~C|EAM010|kg|Estructura metálica para nave industrial, en acero S275JR, según|4.47|230420|0|
+~D|EAM010|mt07ala010deb\1\1.05\mq08sol010\1\0.011\mq08sol020\1\0.017\mq07ple010bg\1\0.011\mq07gte010a\1\0.01\mo047\1\0.025\mo094\1\0.025\E35LAD0160\1\0.015\%0200\1\0.02\|
+~C|LUCPOLIC1MM|m2|Lucernario Policarbonato compacto 1 mm|46.98|160408|0|
+~C|LUISCORTIREV1##||Cubrición CEIP LUIS CORTÍ|427947.76|240504|0|
+~D|LUISCORTIREV1##|01\1\1\021\1\1\03\1\1\04\1\1\05\1\1\|
+~C|M01A0010|h|Oficial primera|16.08|241022|1|
+~C|M01A0030|h|Peón|15.13|241022|1|
+~C|M01B0050|h|Oficial fontanero|11.5|061106|1|
+~C|M01B0060|h|Ayudante fontanero|11.01|061106|1|
+~C|QAA0010|h|Traxcavator Caterp. 955|38.18|061106|2|
+~C|QAA0020|h|Retroexcavadora M. F. con cazo.|24.3|061106|2|
+~C|QAB0030|h|Camión volquete 2 ejes > 15 t|25.24|061106|2|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.04|241022|2|
+~C|QBA0010|h|Vibrador eléctrico|7.26|241022|2|
+~C|RELLTRRPRP|M3|Relleno y apisonado de zanjas con tierras propias|7.2|211020|0|
+~C|REMCH06MM|m|Remate en chapa de acero prelacado HDX de 0,6 mm|32.64|160408|0|
+~C|U01FY105|h|Oficial 1ª fontanero|18.5|250220|1|
+~C|U01FY110|h|Ayudante fontanero|16.5|250220|1|
+~C|U05AG005|m|Tubería PVC evacuación compacta Adequa D=200|17.42|250220|3|
+~C|U05AG034|ud|Abrazadera tubo PVC D=200|3.07|250220|3|
+~C|U05AG040|kg|Pegamento PVC|12.52|250220|3|
+~C|U05AG095|ud|P.P. piezas especiales D=200|1.9|250220|0|
+~C|VVB|M3|Transporte material a vertedero|4.2|051020|0|
+~C|mo047|h|Oficial 1ª montador de estructura metálica.|18.07|230420|1|
+~C|mo094|h|Ayudante montador de estructura metálica.|17.19|230420|1|
+~C|mq07gte010a|h|Grúa autopropulsada de brazo telescópico con una capacidad de el|47.44|230420|2|
+~C|mq07ple010bg|Ud|Alquiler diario de cesta elevadora de brazo articulado, motor di|52|061022|2|
+~C|mq08sol010|h|Equipo de oxicorte, con acetileno como combustible y oxígeno com|7.14|230420|2|
+~C|mq08sol020|h|Equipo y elementos auxiliares para soldadura eléctrica.|3.1|230420|2|
+~C|mt07ala010deb|kg|Acero laminado UNE-EN 10025 S275JR, en perfiles laminados en cal|1.98|251022|3|
+~T|%0.01|Medios auxiliares|
+~T|%0.03|Costes indirectos|
+~T|A03A0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~T|A03A0030|Hormigón en masa de fck= 15 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~T|A04A0040|Acero corrugado B 500 SD, elaborado y colocado, con parte proporcional de despuntes.|
+~T|A05AA0020|Encofrado y desencofrado de zapatas. (8 puestas).|
+~T|A05AA0030|Encofrado y desencofrado en vigas riostras (8 puestas)|
+~T|A05AB0020|Encofrado y desencofrado en muros a una cara y 3.5 m. alt.(8 puestas) i/desencofrante.|
+~T|A05AD0030|Encofrado y desencof. en pilares con paneles metálicos i/desencofrante.|
+~T|A05G0020|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|
+~T|A06B0010|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~T|A06D0020|Carga mecánica y transporte de tierras a vertedero, con camión de 18 Tn, con un recorrido máximo de 10 Km.|
+~T|C01A|M3. excavación en zanjas, pozos o cimientos, terreno blando. El Perfil del terreno será definido por el Estudio Geotécnico que se realice en la parcela y, en función de este, se verá alterado o no el tipo de excavación que ha sido presupuestada en su importe.
+Se consideran 10 cm mas a cada lado para el encofrado y 10 cm en fondo para hormigón de limpieza	|
+~T|C01B|Excavación y retirada de material en profundidad hasta 5 metros con retroexcavadora		|
+~T|CANSIMP2MM|Canalón simple para recogida de aguas pluviales, conformado por chapa exterior en acero galvanizado de espesor 2 mm, revestido con pintiura anticorrosiva tipo VENALUM o similar.  Desarrollo aproximado 1000 mm, p.p. tapas laterales, boquillas de conexión a bajantes, solapes soldados. Totalmente instalado.|
+~T|CHSICUBHDX|Cubierta Chapa de acero galvanizado y prelacado, grecada,  de 0,6 mm. de espesor, acabado Granite HDX, color blanco, colocado sobre soporte, incluso p.p. de fijaciones ocultas y tornillos autorroscantes, perfil de drenaje, juntas, tapajuntas, y montaje (para una pendiente mínima de 5%). (incluido solapes) Totalmente terminado.|
+~T|D03A0010|Hormigón en masa de limpieza y nivelación, con hormigón de fck=15 N/mm², de 10 cm de espesor medio, en base de cimentaciones, incluso elaboración, puesta en obra, curado y nivelación de la superficie. Según C.T.E. DB SE y DB SE-C.|
+~T|D03AG006|m. Tubería de PVC Adequa evacuación compacta, de 200 mm de diámetro y 3,9 mm de espesor, unión por adhesivo, color gris, colocada en bajantes y red de saneamiento horizontal colgada, con una pendiente mínima del 1 %, i/ p.p. de piezas especiales según UNE EN 1329 y CTE/DB-HS 5.|
+~T|D03CB0030|Hormigón armado en zapatas contínuas, HA-30/B/20/XC3, armado con 71 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 3 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~T|D03D0030|Hormigón armado en vigas riostras de cimentación, HA-30/B/20/XC3, armado con 88 kg/m³ de acero B 500 SD, incluso elaboración, encofrado con una cuantía de 6 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~T|D03EB0030|Hormigón armado en muros de contención, HA-30/B/20/XC3, armado con 175 kg/m³ de acero B 500 SD, incluso elaboración, encofrado a dos caras (cuantía = 7 m²/m³), desencofrado, colocación de las armaduras, separadores, puesta en obra, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~T|D04AB0490|Tubería de saneamiento SN-4, de PVC-U, UNE-EN 1401-1, Terrain o similar, de D 315 mm y 7,7 mm de espesor, con junta elástica, enterrada en zanja, con p.p. de piezas especiales, incluso solera de arena de 15 cm de espesor sin incluir excavación ni relleno posterior de la zanja. Totalmente instalada y probada, según C.T.E. DB HS-5.|
+~T|D04BA0080|Arqueta de registro de 60x60x60 cm de dimensiones interiores, constituída por paredes de hormigón en masa de fck=15 N/mm² de 12 cm de espesor, solera de hormigón de fck=10 N/mm² de 10 cm de espesor, con aristas y rincones a media caña, y registro peatonal B-125 s/UNE EN 124, de fundición dúctil, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos, según C.T.E. DB HS-5.|
+~T|D05AA0030|Hormigón armado en pilares, HA-30/F/20/XC4, armado con 150 kg/m³ de acero B 500 SD, incluso elaboración, colocación de las armaduras, separadores, encofrado, desencofrado, vertido, vibrado y curado, s/Código Estructural y C.T.E. DB SE.|
+~T|D14FHA0350|Bajante visto o colector suspendido de tubería de PVC-U, clase B, UNE-EN 1329-1, Terrain o similar, D 200 mm, e=3,9 mm, anclado a fábrica o estructura con abrazaderas isofónicas, incluso p.p. de piezas especiales y pequeño material. Instalado, incluso ayudas de albañilería, según C.T.E. DB HS-5.|
+~T|E01AA0220|Acero corrugado B 500 SD, UNE 36065 (precio medio)|
+~T|E01BA0030|Cemento CEM IV/B-P 32.5 N, ensacado.|
+~T|E01BA0040|Cemento portland, CEM II/B-P 32,5 R, UNE-EN 197-1, tipo II/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~T|E01CA0010|Arena seca|
+~T|E01CA0020|Arena seca|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~T|E01CB0090|Arido machaqueo 16-32 mm|
+~T|E01DB0120|Desencofrante concentrado a base de aceites sintéticos y emulsionantes especiales para diluir con agua, consumo 80-120 m²/l, D 120, ref.- 0893 109 251, Würth|
+~T|E01E0010|Agua|
+~T|E01HCC0050|Hormigón preparado HA-30/B/20/XC3|
+~T|E01HFC0060|Hormigón preparado HA-30/F/20/XC4|
+~T|E01IA0110|Madera pino gallego|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~T|E01MA0020|Clavos 2"|
+~T|E01MB0020|Líquido limpiador PVC, Terrain|
+~T|E01MB0030|Líquido soldador PVC, Terrain|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~T|E13DA0040|Separador plástico arm. horizontal, D=12-20, recub. 40 mm|
+~T|E13DA0120|Separador plástico arm. vertical, r 40 mm, D acero 12-20.|
+~T|E13DA0150|Separador de hormigón, r 40-50 mm, de uso universal.|
+~T|E28BA0090|Registro peatonal 600x600 mm, tapa y marco, fundición dúctil, B-125, UNE-EN 124, Norinco HC|
+~T|E28CA0280|Tubería PVC-U aguas residuales DN(exterior) 200 mm e=3,9 mm, UNE EN 1329-1, clase B, Terrain|
+~T|E28CC0250|Codo 92° PVC-U, D 200 mm, UNE EN 1329-1, Terrain|
+~T|E28CC0550|Empalme simple PVC-U 135º, D 200mm, UNE EN 1329-1, Terrain|
+~T|E28CC0990|Abrazadera isofónica p/tubo D 200 mm|
+~T|E28EB0300|Tubería PVC-U saneamiento D 315 mm junta elástica e=7,7 mm, UNE EN 1401-1, serie SN-4, Terrain|
+~T|E31BB0010|Escuadra, 50 usos|
+~T|E31BB0020|Cremallera, 50 usos|
+~T|E31BB0030|Panel metálico 50x50 cm, 50 usos|
+~T|E31CD0030|Andamio (de borriquetas) para interior para superficies verticales.|
+~T|E35LAD0160|Imprimación fosfocromatante, para superficies férricas y no férricas (galvanizado, acero inox), color gris, acabado semi-mate, con un rendimiento teórico por mano de 14-16 m²/l, PALVEROL METAL PRIMER, de Palcanarias|
+~T|EAM010|Kg Estructura metálica para nave industrial, en acero S275JR, según normativa SE-A, SE-AE, Eurocódigos estructurales, con marcado CE, incluida mano de imprimación antioxidante base ignífuga, consistente en:
+.- 4 pórticos de inercia variable en perfil doble T, conformados en chapa armada mediante soldadura automática con arco sumergido. Las uniones y empalmes se realizarán con tornillos de alta resistencia.
+.- 1 pórtico hastial en perfiles laminados, pilares en serie HEA y dintel en serie IPE. Las uniones y empalmes se realizarán con tornillos de alta resistencia.
+.- 15 anclajes para pórticos
+.- Correas de cubierta en perfil tipo ZPF atornilladas sobre ejiones (galvanizadas), solapando formando vigas continuas.
+.- Atados longitudinales.
+.- Arriostramiento general en cubierta y elementos de arriostramiento vertical mediante pórticos de frenado y cruces de San Andrés superiores.
+
+Características principales:
+.- Pendiente: aprox 10%
+.- Luz:42,00 m.(exteriores de pilar) / 36,69 m (hastial grada)
+.- Longitud: 22,995 m (ejes de pilar) / 7,754 m (hastial grada)
+.- Modulación: 7,665 m.
+.- Altura: 7.50 m libre interior
+.- Superficie cubierta: 1250,35 m2
+
+Criterios de cálculo según DBSE-AE, Acción del viento, coeficiente de exposición Tabla 3.4, grado de aspereza IV
+
+Completamente montada en obra, incluyendo todas las medidas de seguridad obligatorias.
+|
+~T|LUCPOLIC1MM|traslúcido, realizado con chapa traslucida de policarbonato compacto de 1 mm., incluso p.p. de fijaciones y tornillería autoroscante. Totalmente terminado. Porcentaje aproximado 10%|
+~T|M01A0010|Oficial primera|
+~T|M01A0030|Peón|
+~T|M01B0050|Oficial fontanero|
+~T|M01B0060|Ayudante fontanero|
+~T|QAA0010|Traxcavator Caterp. 955|
+~T|QAA0020|Retroexcavadora M. F. con cazo.|
+~T|QAB0030|Camión volquete 2 ejes > 15 t|
+~T|QAD0010|Hormigonera portátil 250 l|
+~T|QBA0010|Vibrador eléctrico|
+~T|RELLTRRPRP|Relleno y compactado mecanico con tierras propias de la excavación, en tongadas de 25 cm. como maximo, con una compactacion maxima del 95% PN. 
+|
+~T|REMCH06MM|Remate en chapa de acero prelacado HDX de 0,6 mm de espesor, sujeto mediante tornillería autotaladrante, p.p. accesorios de fijación, sellado, cortes, Desarrollo medio 700 mm.Totalmente instalado.|
+~T|VVB|Retirada y Transporte de material sobrante de excavaciones a vertedero autorizado.|
+~M|01#\C01A|1\1\|70.62|\Viga grada\1\40.05\0.85\0.5\\Viga 2B - 3B\1\7.36\1\0.5\\Tirantes\4\41.6\0.6\0.5\|
+~M|01#\C01B|1\2\|209|\M1\1\25\2.2\1.9\\M2\1\25\2.2\1.9\|
+~M|01#\RELLTRRPRP|1\3\|159.5|\M1\1\25\2.2\1.45\\M2\1\25\2.2\1.45\|
+~M|01#\VVB|1\4\|120.12|\Viga grada\1\40.05\0.85\0.5\\Viga 2B - 3B\1\7.36\1\0.5\\Tirantes\4\41.6\0.6\0.5\\M1\1\25\2.2\1.9\\M2\1\25\2.2\1.9\\M1\-1\25\2.2\1.45\\M2\-1\25\2.2\1.45\|
+~M|021#\D03A0010|2\1\|251.24|\M1\1\25\2.2\\\M2\1\25\2.2\\\Viga grada\1\40.05\0.85\\\Viga 2B-3B\1\7.36\1\\\Tirantes\4\41.6\0.6\\|
+~M|021#\D03CB0030|2\2\|35|\M1\1\25\2\0.35\\M2\1\25\2\0.35\|
+~M|021#\D05AA0030|2\3\|2.94|\Pilares\8\1.15\0.8\0.4\|
+~M|021#\D03EB0030|2\4\|7.52|\M1\1\25\0.15\1.15\\M2\1\25\0.15\1.15\\Pilaretes\-8\0.8\0.15\1.15\|
+~M|021#\D03D0030|2\5\|39.39|\Viga grada\1\40.05\0.65\0.4\\Viga 2B - 3B\1\7.36\0.8\0.4\\Tirantes\4\41.6\0.4\0.4\|
+~M|03#\D04AB0490|3\1\|88|\Pluviales\1\44\\\\\2\22\\\|
+~M|03#\D04BA0080|3\2\|4|\Pluviales\4\\\\|
+~M|03#\D14FHA0350|3\3\|38|\Cancha\4\9.5\\\|
+~M|03#\D03AG006|3\4\|18|\Graderio\1\12\\\\\1\6\\\|
+~M|04#\EAM010|4\1\|68038.14|\Pórticos Tipo 1 (Armado)\35531.1\\\\\Pórticos Tipo 2 (Armado)\12367.3\\\\\Hastial Tipo 1 (HEA220+IPE220)\3289\\\\\Correas de Cubierta ZF250.5\2391.4844\\\\\\2442.4348\\\\\\2185.3364\\\\\\2506.1228\\\\\Conectores\74\24\\\\Vigas de atado #120.120.4\388.869\\\\\\388.869\\\\\\130.975\\\\\Arriostramientos\\\\\\Cubierta L60.6\1125\\\\\Fachada UPN80\634\\\\\Porticos de Frenado\2881.648\\\\|
+~M|05#\CHSICUBHDX|5\1\|1126|\Cancha\1\42\23.4\\\Graderío\1\7.5\36\\\Lucernarios\-7\16.6\1\\\\-2\5.3\1\\|
+~M|05#\LUCPOLIC1MM|5\2\|126.8|\Lucernarios\7\16.6\1\\\\2\5.3\1\\|
+~M|05#\CANSIMP2MM|5\3\|61.8|\Canalones\2\23.4\\\\\2\7.5\\\|
+~M|05#\REMCH06MM|5\4\|170.5|\Remate de cumbrera\1\30\\\\Remate de piñon\2\23.4\\\\\2\7.5\\\\\1\36.7\\\\\1\42\\\|

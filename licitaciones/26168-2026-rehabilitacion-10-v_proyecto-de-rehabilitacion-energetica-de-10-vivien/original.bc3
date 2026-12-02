@@ -1,0 +1,339 @@
+~V|SOFT S.A.|FIEBDC-3/2002|Presto 8.8||ANSI|
+~K|\2\2\3\2\2\2\2\EUR\|0|
+~C|%CI|%|Costes Indirectos|10|100626|0|
+~C|%MA0100|%|Medios auxiliares|1|310725|0|
+~C|%PM0100|%|Pequeño Material|1|310725|0|
+~C|%PM0200|%|Pequeño Material|2|310725|0|
+~C|%PM2000|%|Pequeño Material|20|310725|0|
+~C|%PS0500|%|Puntos singulares|5|310725|0|
+~C|01.01|m2|DEMOLICIÓN CUBIERTA TEJA CERÁMICA CURVA C/RECUPERACIÓN PARCIAL|9.75|310725|0|
+~D|01.01|A25_O01S040\1\0.2\A25_O01S070\1\0.2\%CI\1\0.1\|
+~C|01.02|m2|DEMOLICIÓN CUBIERTA CHAPA SIMPLE|9.66|310725|0|
+~D|01.02|A25_O01S050\1\0.2\A25_O01S070\1\0.2\%CI\1\0.1\|
+~C|01.03|m2|LEVANTADO CARPINTERIA METALICA EN TABIQUES A MANO|13.02|310725|0|
+~D|01.03|A25_O01S050\1\0.27\A25_O01S070\1\0.27\%CI\1\0.1\|
+~C|01.05|Ud|LEVANTADO DE TERMO EXISTENTE|67.41|310725|0|
+~D|01.05|A25_O01O200\1\3\|
+~C|01.06|Ud|AYUDAS DE ALBAÑILERIA A ACS|310.1|310725|0|
+~D|01.06|A25_O01S040\1\7\A25_O01S070\1\7\|
+~C|02.01|m2|FALDÓN TEJA CERÁMICA CURVA NUEVA ENCARGO 50x23x15 cm|17.85|310725|0|
+~D|02.01|A25_O01S030\1\0.05\A25_O01S050\1\0.05\A25_B05TC110\1\20\A25_X02G040\1\0.03\%CI\1\0.1\|
+~C|02.02|m2|AISLAMIENTO E IMPERMEABILIZACION CUBIERTA INCLINADA TEJA MIXTA|40.74|310725|0|
+~D|02.02|A25_O01S030\1\0.23\A25_O01S050\1\0.23\A25_B06BA060\1\1.1\A25_B07TX060\1\1.05\A25_B07AM030\1\1.1\%PS0500\1\0.05\%MA0100\1\0.01\%CI\1\0.1\|
+~C|02.03|m2|RECRECIDO 3 cm MORTERO CT-C2,5|10.91|310725|0|
+~D|02.03|A25_O01S030\1\0.16\A25_O01S050\1\0.16\A25_B01MEN020\1\0.018\%CI\1\0.1\|
+~C|04.01|U|TERMOS ELECTRICO 50 L|290|100626|0|
+~C|05.01|t|CARGA/TRANSPORTE PLANTA RCD <10 km MAQ/CAM. ESCOMBRO MIXTO|26.64|310725|0|
+~D|05.01|A25_Q05PN010\1\0.02\A25_Q07CB040\1\0.115\A25_Q07N110\1\1.088\%CI\1\0.1\|
+~C|07.01|u|CONFORMIDAD VIDRIOS|321|310725|0|
+~D|07.01|A25_B32CV010\1\1\A25_B32CV020\1\1\A25_B32CV030\1\1\%CI\1\0.1\|
+~C|07.02|u|CONFORMIDAD LÁMINAS BITUMINOSAS|279.17|310725|0|
+~D|07.02|A25_B32OAI010\1\1\A25_B32OAI020\1\1\A25_B32OAI030\1\1\A25_B32OAI040\1\1\A25_B32OAI050\1\1\A25_B32OAI060\1\1\%CI\1\0.1\|
+~C|07.03|u|ESPESOR AISLAMIENTO PROYECTADO|28.88|310725|0|
+~D|07.03|A25_B32OAA010\1\1\%CI\1\0.1\|
+~C|07.04|u|CONFORMIDAD TEJAS|410.65|310725|0|
+~D|07.04|A25_B32OCT010\1\1\A25_B32OCT020\1\1\A25_B32OCT030\1\1\A25_B32OCT040\1\1\A25_B32OCT050\1\1\%CI\1\0.1\|
+~C|07.05|u|CONTROL DE CALIDAD HERMETICIDAD ESTUDIO DE TERMOGRAFÍA|216.89|310725|0|
+~D|07.05|A25_B32RA010\1\1\%CI\1\0.1\|
+~C|A02A080|m3|MORTERO CEMENTO M-5|99.39|010110|3|
+~D|A02A080|O01OA070\1\1.7\M03HH020\1\0.4\P01CC020\1\0.27\P01AA020\1\1.09\P01DW050\1\0.255\|
+~A|A02A080|MORTERO\CEMENTO\ARENA\CORRIENTE\RESISTENCIA\COMPRESION\CONFECCIONADO\HORMIGONERA\|
+~C|A25_B01AA040|m3|Arena de río 0/6 mm|15.52|310725|3|
+~C|A25_B01CC030|t|Cemento CEM II/B-P 32.5 N sacos|79.13|310725|3|
+~C|A25_B01DV010|m3|Agua|0.95|310725|3|
+~C|A25_B01MEN020|t|Mortero recrecido CT-C2.5-F2|152.88|310725|3|
+~C|A25_B05TC110|u|Teja cerámica curva de encargo 50x23x15 cm|0.59|310725|3|
+~C|A25_B06BA060|m2|Lámina autoadhesiva armadura impregnada 2 mm|5.62|310725|3|
+~C|A25_B07AM030|m2|Compuesto multicapa sintético con fieltro poroso|9.13|310725|3|
+~C|A25_B07CE060|m|Coquilla de espuma elastomérica de diámetro interior 22 mm e=19|4.08|310725|3|
+~C|A25_B07EA020|l|Adhesivo coquilla espuma elastomérica|16.45|310725|3|
+~C|A25_B07TX060|m2|Panel XPS liso e=50 mm RC>300 kPa|8|150626|3|
+~C|A25_B12PE030|m2|Persiana cajón-lama PVC 40 mm|42.95|310725|3|
+~C|A25_B12PI010|m|Premarco aluminio|6.51|310725|3|
+~C|A25_B12PV050|m2|Ventana PVC corredera blanco 2 hojas|260|150626|3|
+~C|A25_B17LT050|u|Válvula retención latón roscar 3/4"|4.08|310725|3|
+~C|A25_B17OG030|m|Tubo cobre rígido 22 mm e=1 mm|4.32|310725|3|
+~C|A25_B17PC030|m|Tubo corrugado polipropileno protección (azul/rojo) M-23|0.46|310725|3|
+~C|A25_B20ECS040|u|Racor loco 3/4" - 18 mm|0.76|310725|3|
+~C|A25_B20EE020|u|Equipotermosifónico Manaut Select 150 L|784.3|100626|3|
+~C|A25_B20EIA060|m|Coquilla elastomérica alta temperatura revest. plástico 20 mm D=|8.88|310725|3|
+~C|A25_B20EIA100|l|Adhesivo coquilla elastomérica alta temperatura|16.03|310725|3|
+~C|A25_B20VAV020|u|Válvula de esfera 3/4"|7.29|310725|3|
+~C|A25_B31EA030|u|Arnés amarre dorsal y pectoral + cinturón|96.28|310725|3|
+~C|A25_B31EA270|u|Dispositivo anticaídas trabajo vertical/horizontal deslizante +|82.59|310725|3|
+~C|A25_B31EA380|m|Cuerda nailon 14 mm|1.4|310725|3|
+~C|A25_B31IC010|u|Alquiler mes caseta prefabricada aseo 1.36x1.36 m|56.86|150626|3|
+~C|A25_B31IC050|u|Transporte 150 km entrega y recogida de módulo|376.59|310725|3|
+~C|A25_B31PB010|u|Puntal metálico telescópico 3 m|11.12|310725|3|
+~C|A25_B31PB080|m|Valla enrejado móvil 3.5x2 m|13.72|310725|3|
+~C|A25_B31PB090|u|Pie de hormigón con 4 agujeros|2.52|310725|3|
+~C|A25_B31PJ020|u|Alquiler/mes bajante escombros PVC 1 m|19.65|310725|3|
+~C|A25_B31PJ030|u|Alquiler/mes boca carga bajante escombros PVC|29.85|310725|3|
+~C|A25_B32CV010|u|Planicidad vidrios|53.53|310725|3|
+~C|A25_B32CV020|u|Resistencia al impacto vidrios|147.98|150626|3|
+~C|A25_B32CV030|u|Resistencia al agua en ebullición|90.31|310725|3|
+~C|A25_B32OAA010|u|Espesor in situ|26.25|310725|3|
+~C|A25_B32OAI010|u|Características geométricas láminas bituminosas|25.98|150626|3|
+~C|A25_B32OAI020|u|Tracción y alargamiento rotura|71.06|150626|3|
+~C|A25_B32OAI030|u|Plegabilidad|45.01|310725|3|
+~C|A25_B32OAI040|u|Resistencia al calor láminas bituminosas|42.75|310725|3|
+~C|A25_B32OAI050|u|Absorción agua láminas bituminosas|37.15|310725|3|
+~C|A25_B32OAI060|u|Pérdida por calentamiento|31.84|310725|3|
+~C|A25_B32OCT010|u|Características geométricas tejas cerámicas|47.02|310725|3|
+~C|A25_B32OCT020|u|Permeabilidad|84.67|310725|3|
+~C|A25_B32OCT030|u|Heladicidad tejas cerámicas|100.57|150626|3|
+~C|A25_B32OCT040|u|Resistencia a flexión tejas cerámicas|70.53|310725|3|
+~C|A25_B32OCT050|u|Inclusiones calcáreas tejas cerámicas|70.53|310725|3|
+~C|A25_B32RA010|u|Control de calidad de hermeticidad Ensayo Termográfico por unida|197.17|310725|3|
+~C|A25_E14PR040|m2|CONJUNTO PERSIANA COMPACTO CAJÓN-LAMA PVC 40 mm|62.11|310725|0|
+~D|A25_E14PR040|A25_O01O150\1\0.4\A25_O01O160\1\0.2\A25_B12PE030\1\1\%CI\1\0.1\|
+~C|A25_E14PV050|m2|VENTANA CORREDERA PVC BLANCO 2H|322.08|310725|0|
+~D|A25_E14PV050|A25_O01O150\1\0.2\A25_O01O160\1\0.1\A25_B12PI010\1\4\A25_B12PV050\1\1\%CI\1\0.1\|
+~C|A25_E20TC030|m|TUBERÍA COBRE RÍGIDO DN22 mm 3/4"|12.29|310725|3|
+~D|A25_E20TC030|A25_O01O190\1\0.1\A25_O01O200\1\0.1\A25_B17OG030\1\1\A25_B17PC030\1\1\%PM2000\1\0.2\%CI\1\0.1\|
+~C|A25_E20VR010|u|VÁLVULA RETENCIÓN LATÓN PN-12 3/4"|9.68|310725|3|
+~D|A25_E20VR010|A25_O01O190\1\0.2\A25_B17LT050\1\1\%PM0200\1\0.02\%CI\1\0.1\|
+~C|A25_E22AI020|m|COQUILLA ESPUMA ELASTOMÉRICA e=19 mm D=22 mm|10.53|310725|3|
+~D|A25_E22AI020|A25_O01S050\1\0.225\A25_B07CE060\1\1.05\A25_B07EA020\1\0.02\%CI\1\0.1\|
+~C|A25_E22EE020|u|EQUIPO TERMOSIFÓN 150 l|1963.71|310725|0|
+~D|A25_E22EE020|A25_O01O190\1\7\A25_O01O200\1\7\A25_O01O210\1\5\A25_B20EE020\1\1\A25_E22ETA060\1\10\A25_E20VR010\1\1\A25_E20TC030\1\20\A25_E22AI020\1\15\A25_B20ECS040\1\2\A25_B20VAV020\1\2\%CI\1\0.1\|
+~C|A25_E22ETA060|m|COQUILLA ELASTOMÉRICA ALTA TEMPERATURA REVESTIDO PLÁSTICO e=20 m|14.45|310725|3|
+~D|A25_E22ETA060|A25_O01O200\1\0.15\A25_B20EIA060\1\1.05\A25_B20EIA100\1\0.02\%PM0100\1\0.01\%CI\1\0.1\|
+~C|A25_O01O150|h|Oficial 1º cerrajero|22.76|310725|1|
+~C|A25_O01O160|h|Ayudante cerrajero|22.05|310725|1|
+~C|A25_O01O190|h|Oficial 1ª fontanero calefactor|22.76|310725|1|
+~C|A25_O01O200|h|Oficial 2ª fontanero calefactor|22.47|310725|1|
+~C|A25_O01O210|h|Ayudante fontanero|22.05|310725|1|
+~C|A25_O01S030|h|Oficial primera|22.76|310725|1|
+~C|A25_O01S040|h|Oficial segunda|22.47|310725|1|
+~C|A25_O01S050|h|Ayudante|22.05|310725|1|
+~C|A25_O01S070|h|Peón ordinario|21.83|310725|1|
+~C|A25_Q03H020|h|Hormigonera 200 l gasolina|2.19|310725|2|
+~C|A25_Q05PN010|h|Pala cargadora neumáticos 85 CV - 1.2 m3|23.3|310725|2|
+~C|A25_Q07CB040|h|Camión basculante 4x4 de 14 t|27.99|310725|2|
+~C|A25_Q07N110|t|Canon escombro mixto a planta RCD|18.87|310725|2|
+~C|A25_S01B010|mes|ALQUILER CASETA ASEO 1,84 m2|99.8|310725|0|
+~D|A25_S01B010|A25_O01S070\1\0.085\A25_B31IC010\1\1\A25_B31IC050\1\0.085\%CI\1\0.1\|
+~C|A25_S02BV010|m|VALLA ENREJADO GALVANIZADO|6.35|310725|0|
+~D|A25_S02BV010|A25_O01S050\1\0.05\A25_O01S070\1\0.05\A25_B31PB080\1\0.2\A25_B31PB090\1\0.333\%CI\1\0.1\|
+~C|A25_S02J010|u|ALQUILER BAJANTE DE ESCOMBROS PVC|41.38|310725|0|
+~D|A25_S02J010|A25_O01S070\1\0.4\A25_B31PJ020\1\1\A25_B31PJ030\1\0.25\A25_B31PB010\1\0.16\%CI\1\0.1\|
+~C|A25_S03AA030|u|ARNÉS AMARRE DORSAL Y PECTORAL + CINTURÓN|21.19|310725|0|
+~D|A25_S03AA030|A25_B31EA030\1\0.2\%CI\1\0.1\|
+~C|A25_S03AL020|m|LÍNEA HORIZONTAL DE SEGURIDAD|12.88|310725|0|
+~D|A25_S03AL020|A25_O01S030\1\0.1\A25_O01S070\1\0.1\A25_B31EA270\1\0.07\A25_B31EA380\1\1.05\%CI\1\0.1\|
+~C|A25_X02G040|m3|MORTERO CEMENTO M-2,5 C/HORMIGONERA|72.87|310725|3|
+~D|A25_X02G040|A25_O01S070\1\1.7\A25_Q03H020\1\0.4\A25_B01CC030\1\0.22\A25_B01AA040\1\1.11\A25_B01DV010\1\0.25\|
+~C|C01#||ACTUACIONES PREVIAS Y AYUDAS|9199.1|310725|0|
+~D|C01#|01.01\1\253.76\01.02\1\260.49\01.03\1\64.36\01.05\1\4\01.06\1\10\|
+~C|C02#||CUBIERTA|35740.38|310725|0|
+~D|C02#|02.01\1\514.25\02.02\1\514.25\02.03\1\514.25\|
+~C|C03#||CARPINTERIA ALUMINIO|24634.26|310725|0|
+~D|C03#|A25_E14PV050\1\64.12\A25_E14PR040\1\64.12\|
+~C|C04#||INSTALACION TERMICA|20797.1|310725|0|
+~D|C04#|A25_E22EE020\1\10\04.01\1\4\|
+~C|C05#||GESTION DE RESIDUOS|2759.1|310725|0|
+~D|C05#|05.01\1\103.57\|
+~C|C06#||SEGURIDAD Y SALUD|2841.41|010110|0|
+~D|C06#|A25_S01B010\1\3\A25_S02J010\1\2\A25_S02BV010\1\60\S03A005\1\11\S03A070\1\3\S03A090\1\4\S03A120\1\5\S03A100\1\2\S03B090\1\3\S03B150\1\5\S03C020\1\5\S03D070\1\3\S02DC040\1\1\S02DT010\1\1\S02E010\1\1\S05A040\1\10\S05A010\1\500\S05C015\1\2\S01C120\1\1\A25_S03AL020\1\50.46\A25_S03AA030\1\4\|
+~C|C07#||CONTROL DE CALIDAD|1256.59|310725|0|
+~D|C07#|07.01\1\1\07.02\1\1\07.03\1\1\07.04\1\1\07.05\1\1\|
+~C|EFIENERGCHORR##||ACTUACIONES PARA MEJORA DE EFICIENCIA ENERGETICA EN EL CHORRO|97227.94|010110|0|
+~D|EFIENERGCHORR##|C01\1\1\C02\1\1\C03\1\1\C04\1\1\C05\1\1\C06\1\1\C07\1\1\|
+~C|M03HH020|h|Hormigonera 200 l gasolina|3.1|020116|2|
+~A|M03HH020|HORMIGONERA\GASOLINA\|
+~G|M03HH020|M03HH020.png\|
+~C|O01OA030|h|Oficial primera|23.1|090625|1|
+~A|O01OA030|OFICIAL\PRIMERA\|
+~C|O01OA050|h|Ayudante|22.17|020116|1|
+~A|O01OA050|AYUDANTE\|
+~C|O01OA070|h|Peón ordinario|21.94|090625|1|
+~A|O01OA070|ORDINARIO\|
+~C|O01OB200|h|Oficial 1ª electricista|23.74|090625|1|
+~A|O01OB200|OFICIAL\ELECTRICISTA\|
+~C|O01OB210|h|Oficial 2ª electricista|21.9|090625|1|
+~A|O01OB210|OFICIAL\ELECTRICISTA\|
+~C|P01AA020|m3|Arena de río 0/6 mm|22.4|110326|3|
+~A|P01AA020|ARENA\|
+~C|P01CC020|t|Cemento CEM II/B-P 32,5 N sacos|133.45|180326|3|
+~A|P01CC020|CEMENTO\SACOS\|
+~C|P01DW050|m3|Agua|1.55|010110|3|
+~C|P01LT040|Ud|Ladrillo perforado tosco 24x11,5x7 cm|0.17|110326|3|
+~A|P01LT040|LADRILLO\PERFORADO\TOSCO\|
+~C|P02EAT020|u|Tapa cuadrada HA e=6 cm 50x50 cm|19.24|010110|3|
+~A|P02EAT020|CUADRADA\|
+~C|P04RR070|m3|Mortero revoco CSIV-W2|75.14|090625|3|
+~A|P04RR070|MORTERO\REVOCO\|
+~C|P15EC020|u|Puente de prueba|47|090625|3|
+~A|P15EC020|PUENTE\PRUEBA\|
+~C|P17VPC040|u|Codo M-H 87º PVC serie B junta pegada 75 mm|2.26|020116|3|
+~A|P17VPC040|SERIE\JUNTA\PEGADA\|
+~C|P31BM130|u|Botiquín de urgencias|58.48|020116|3|
+~A|P31BM130|BOTIQUIN\URGENCIAS\|
+~C|P31BM170|u|Reposición de botiquín|19.88|020116|3|
+~A|P31BM170|REPOSICION\BOTIQUIN\|
+~C|P31CE020|m|Cable cobre desnudo D=35 mm|1.93|020116|3|
+~A|P31CE020|CABLE\COBRE\DESNUDO\|
+~C|P31CE040|m|Pica cobre para toma tierra 14,3 mm|14.96|020116|3|
+~A|P31CE040|COBRE\TIERRA\|
+~C|P31CE050|u|Grapa para pica|3.15|020116|3|
+~A|P31CE050|GRAPA\|
+~C|P31CE180|u|Cuadro de obra 63 A Modelo 2|2078.23|020116|3|
+~A|P31CE180|CUADRO\MODELO\|
+~C|P31CI020|u|Extintor polvo ABC 6 kg 21A/113B|27.5|120326|3|
+~A|P31CI020|EXTINTOR\POLVO\|
+~C|P31IA010|u|Casco seguridad básico|5.65|020116|3|
+~A|P31IA010|CASCO\SEGURIDAD\BASICO\|
+~C|P31IA120|u|Gafas protectoras|9.84|020116|3|
+~A|P31IA120|GAFAS\PROTECTORAS\|
+~C|P31IA140|u|Gafas antipolvo|9.61|020116|3|
+~A|P31IA140|GAFAS\ANTIPOLVO\|
+~C|P31IA150|u|Semi-mascarilla 1 filtro|20.05|020116|3|
+~A|P31IA150|MASCARILLA\FILTRO\|
+~C|P31IA190|u|Cascos protectores auditivos|13.38|020116|3|
+~A|P31IA190|CASCOS\PROTECTORES\AUDITIVOS\|
+~C|P31IC090|u|Traje impermeable 2 piezas PVC|10.58|020116|3|
+~A|P31IC090|TRAJE\IMPERMEABLE\PIEZAS\|
+~C|P31IC150|u|Peto reflectante amarillo/naranja|4.31|020116|3|
+~A|P31IC150|REFLECTANTE\AMARILLO\NARANJA\|
+~C|P31IM020|u|Par guantes lona reforzados|3.56|020116|3|
+~A|P31IM020|GUANTES\REFORZADOS\|
+~C|P31IP070|u|Par botas de seguridad|30.81|020116|3|
+~A|P31IP070|BOTAS\SEGURIDAD\|
+~C|P31SB010|m|Cinta balizamiento bicolor 8 cm|0.07|020116|3|
+~A|P31SB010|CINTA\BALIZAMIENTO\BICOLOR\|
+~C|P31SB060|u|Cono balizamiento estándar h=50 cm|7.23|020116|3|
+~A|P31SB060|BALIZAMIENTO\ESTANDAR\|
+~C|P31SV020|u|Señal triangular L=90 cm reflexivo E.G.|79.79|020116|3|
+~A|P31SV020|SEÑAL\TRIANGULAR\REFLEXIVO\|
+~C|P31SV150|u|Caballete para señal D=60 cm L=90,70 cm|38.76|020116|3|
+~A|P31SV150|CABALLETE\SEÑAL\|
+~C|S01C120|u|BOTIQUÍN DE URGENCIA|80.55|020116|0|
+~D|S01C120|O01OA070\1\0.1\P31BM130\1\1\P31BM170\1\1\|
+~A|S01C120|BOTIQUIN\URGENCIA\FABRICADO\CHAPA\ACERO\PINTADO\HORNO\TRATAMIENTO\ANTICORROSIVO\SERIGRAFIA\COLOR\BLANCO\CONTENIDOS\MINIMOS\OBLIGATORIOS\COLOCADO\|
+~C|S02DC040|u|CUADRO DE OBRA 63 A MODELO 2|444.14|020116|0|
+~D|S02DC040|O01OB200\1\1.2\P31CE180\1\0.2\|
+~A|S02DC040|CUADRO\TRIFASICO\COMPUESTO\ARMARIO\METALICO\REVESTIMIENTO\POLIESTER\SALIDA\LATERAL\CORRIENTE\INTERIOR\BORNES\FIJOS\SOPORTES\MANECILLA\SUJECION\ANILLOS\ELEVACION\CERRADURA\GENERAL\DIFERENCIALES\RESPECTIVAMENTE\INCLUYENDO\CABLEADO\ROTULOS\IDENTIFICACION\BASES\CONEXION\TIERRA\INSTALADO\AMORTIZABLE\OBRAS\MODELO\|
+~C|S02DT010|u|TOMA DE TIERRA R80 Ohm R=100 Ohm|261.14|010110|0|
+~D|S02DT010|O01OA030\1\1.5\O01OA050\1\0.75\O01OA070\1\0.5\O01OB200\1\0.75\O01OB210\1\0.75\P01LT040\1\0.045\A02A080\1\0.02\P04RR070\1\0.95\P02EAT020\1\1\P17VPC040\1\0.5\P31CE040\1\1\P31CE020\1\3\P31CE050\1\1\P15EC020\1\1\|
+~A|S02DT010|TIERRA\RESISTENCIA\OHMIOS\RESISTIVIDAD\FORMADA\ARQUETA\LADRILLO\MACIZO\HORMIGON\ARMADO\ELECTRODO\ACERO\COBRIZADO\PROFUNDIDAD\HINCADO\TERRENO\LINEA\COBRE\DESNUDO\ABRAZADERA\INSTALADO\|
+~C|S02E010|u|EXTINTOR POLVO ABC 6 kg PROTECCIÓN INCENDIOS|29.69|090625|0|
+~D|S02E010|O01OA070\1\0.1\P31CI020\1\1\|
+~A|S02E010|EXTINTOR\POLVO\QUIMICO\POLIVALENTE\ANTIBRASA\EFICACIA\AGENTE\SOPORTE\MANOMETRO\COMPROBABLE\BOQUILLA\DIFUSOR\MEDIDA\UNIDAD\INSTALADA\PROTECCION\INCENDIOS\|
+~C|S03A005|u|CASCO DE SEGURIDAD AJUSTABLE ATALAJES|5.65|020116|0|
+~D|S03A005|P31IA010\1\1\|
+~A|S03A005|CASCO\SEGURIDAD\ATALAJE\PROVISTO\PUNTOS\ANCLAJE\NORMAL\ELECTRICO\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\AJUSTABLE\ATALAJES\|
+~C|S03A070|u|GAFAS CONTRA IMPACTOS|3.28|020116|0|
+~D|S03A070|P31IA120\1\0.333\|
+~A|S03A070|GAFAS\PROTECTORAS\IMPACTOS\INCOLORAS\AMORTIZABLES\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\|
+~C|S03A090|u|GAFAS ANTIPOLVO|3.2|020116|0|
+~D|S03A090|P31IA140\1\0.333\|
+~A|S03A090|GAFAS\ANTIPOLVO\ANTIEMPAÑABLES\PANORAMICAS\AMORTIZABLES\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\|
+~C|S03A100|u|SEMI MÁSCARA ANTIPOLVO 1 FILTRO|6.68|020116|0|
+~D|S03A100|P31IA150\1\0.333\|
+~A|S03A100|MASCARILLA\ANTIPOLVO\FILTRO\AMORTIZABLE\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\MASCARA\|
+~C|S03A120|u|CASCOS PROTECTORES AUDITIVOS|4.46|020116|0|
+~D|S03A120|P31IA190\1\0.333\|
+~A|S03A120|PROTECTORES\AUDITIVOS\ARNES\AMORTIZABLES\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\CASCOS\|
+~C|S03B090|u|TRAJE IMPERMEABLE|10.58|020116|0|
+~D|S03B090|P31IC090\1\1\|
+~A|S03B090|TRAJE\IMPERMEABLE\TRABAJO\PIEZAS\AMORTIZABLE\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\|
+~C|S03B150|u|PETO REFLECTANTE DE SEGURIDAD|4.31|020116|0|
+~D|S03B150|P31IC150\1\1\|
+~A|S03B150|REFLECTANTE\SEGURIDAD\PERSONAL\COLORES\AMARILLO\NARANAJA\AMORTIZABLE\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\|
+~C|S03C020|u|PAR GUANTES LONA REFORZADOS|3.56|020116|0|
+~D|S03C020|P31IM020\1\1\|
+~A|S03C020|GUANTES\REFORZADOS\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\|
+~C|S03D070|u|PAR DE BOTAS DE SEGURIDAD|30.81|020116|0|
+~D|S03D070|P31IP070\1\1\|
+~A|S03D070|BOTAS\SEGURIDAD\PLANTILLA\PUNTERA\ACERO\AMORTIZABLES\EQUIPO\PROTECCION\INDIVIDUAL\MARCADO\CONFORMIDAD\|
+~C|S05A010|m|CINTA BALIZAMIENTO BICOLOR 8 cm|0.3|020116|0|
+~D|S05A010|O01OA070\1\0.01\P31SB010\1\1.1\|
+~A|S05A010|CINTA\BALIZAMIENTO\BICOLOR\BLANCO\MATERIAL\PLASTICO\COLOCACION\DESMONTAJE\|
+~C|S05A040|u|CONO BALIZAMIENTO REFLECTANTE h=50 cm|4|020116|0|
+~D|S05A040|O01OA070\1\0.1\P31SB060\1\0.25\|
+~A|S05A040|BALIZAMIENTO\REFLECTANTE\ALTURA\AMORTIZABLE\|
+~C|S05C015|u|SEÑAL TRIANGULAR L=90 cm SOBRE TRÍPODE|27.04|020116|0|
+~D|S05C015|O01OA050\1\0.15\P31SV020\1\0.2\P31SV150\1\0.2\|
+~A|S05C015|SEÑAL\SEGURIDAD\TRIANGULAR\NORMALIZADA\TRIPODE\TUBULAR\AMORTIZABLE\CINCO\INCLUIDO\COLOCACION\DESMONTAJE\|
+~T|01.01|Demolición de cubierta de teja cerámica curva hasta rasillón de formación de pendientes, por medios manuales, con recuperación y aprovechamiento de tejas para canales de ambos tejados, apilado y traslado a planta baja, incluso limpieza y retirada de escombros sobrantes a pie de carga, sin transporte al vertedero, y parte proporcional de medios auxiliares, sin medidas de protección colectivas. Según RD 105/2008 y NTE-ADD.|
+~T|01.02|Demolición de cobertura de placas nervadas de chapa simple, hasta rasillón de formación de pendientes, por medios manuales y sin aprovechamiento del material desmontado, incluso limpieza y retirada de escombros a pie de carga, sin transporte al vertedero, y con parte proporcional de medios auxiliares, sin medidas de protección colectivas. Según RD 105/2008 y NTE-ADD.|
+~T|01.03|Levantado de carpintería metálica, en cualquier tipo de tabiques, incluidos cercos, hojas y accesorios, por medios manuales, incluso limpieza, retirada de escombros a pie de carga, sin transporte a vertedero o planta de reciclaje y con parte proporcional de medios auxiliares. Según RD 105/2008 y NTE-ADD.|
+~T|02.01|Cobertura de teja cerámica curva nueva de encargo de 50x23x15 cm (según normas UNE-EN 1304:2020) recibida con mortero de cemento CEM II/B-P 32,5 N (según norma RC-16) y arena de río de tipo M-2,5 (según norma UNE-EN 998-2:2018), i/p.p. de limas, caballete y emboquillado, medios auxiliares y elementos de seguridad, s/NTE-QTT/1974-11-16-18 y UNE 136020:2004. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados. Medida en verdadera magnitud.|
+~T|02.02|aislamiento e impermeabilización de cubierta sobre base de mortero, constituida por una impermeabilización adherida por simple contacto, mediante lámina autoadhesiva por una cara compuesta de betún polimérico, recubierta en la cara superior por un film de polietileno (PE) coextrusionado y con tratamiento superficial que mejora el tránsito sobre la misma, con un espesor de 2 mm. Capa de complejo insonorizante sintético de base polimérica sin asfalto, de alta densidad, combinada con fieltro poroso de fibra textil, con una masa de 5,6 kg/m2 y un espesor de 10 mm. Aislamiento térmico formado por planchas de poliestireno extruido con laterales rectos sin mecanizar, resistencia a la compresión de 300 kPa, conductividad térmica de 0,033 W/mK y espesor de 50 mm, listo para recibir el acabado con teja fijada al soporte (no incluidos). Nivel de aislamiento acústico a ruido aéreo: RA = 48 dBA. Incluido parte proporcional de metros lineales de refuerzo mediante banda de 33 cm de desarrollo, previa ejecución de corte manual, solapando 8 cm en cada faldón. Metros lineales de formación de remate perimetral mediante suplemento estructural (de obra o mediante listón de madera tratada) para contrarrestar los esfuerzos de deslizamiento de las capas superiores, dejando en dicho tacón perimetral aberturas para permitir la posible evacuación de agua. Metros lineales de formación de entrega con paramento vertical, incluidas bandas de refuerzo autoadhesivas, previa imprimación del soporte con emulsión bituminosa (consumo estimado de 350 g/m2), para un desarrollo de perímetro de 33 cm (20 cm por encima del nivel de acabado), colocadas sobre el sistema general de cubierta. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|02.03|Recrecido en capa de limpieza y nivelación con mortero CT-C2,5 F-2 de cemento CEM II/B-P 32,5 N y arena de río (M-2,5) de 3 cm de espesor, maestreado. Conforme a norma UNE-EN 13813:2014. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados. Medido en superficie realmente ejecutada.|
+~T|05.01|Carga y transporte de escombros mixtos (con maderas, chatarra, plásticos...) a vertedero autorizado por transportista autorizado (por la Consejería de Medio Ambiente de la Comunidad Autónoma correspondiente), a una distancia menor de 10 km, considerando ida y vuelta, en camiones basculantes de hasta 15 t de peso, cargados con pala cargadora media, incluso canon de vertedero, sin medidas de protección colectivas. Según Real Decreto 105/2008, de 1 de febrero por el que se regula la producción y gestión de los residuos de construcción y demolición.|
+~T|07.01|Ensayo para la determinación de la conformidad de vidrios para carpinterías de cualquier tipo, con la determinación de la planicidad, s/UNE-EN 572-2:2012, la resistencia al impacto, s/UNE-EN 12600:2003, y la resistencia a la inmersión en agua en ebullición, s/UNE-EN 572-1:2012+A1:2017.|
+~T|07.02|Ensayo completo sobre láminas bituminosas, para su uso de acuerdo a los criterios de CTE DB-HS-1, comprendiendo la determinación del espesor y la masa s/UNE-EN 1849-1:2000, las propiedades de tracción y el alargamiento de rotura s/UNE-EN 12311-1:2000, la comprobación de la plegabilidad a baja temperatura s/UNE-EN 495-5:2013, la resistencia al calor y la pérdida por calentamiento s/UNE 104281-6-3:1990, y el grado de absorción de agua.|
+~T|07.03|Ensayo para determinación in situ del espesor de la capa de aislamiento proyectado de espuma de poliuretano, s/UNE-EN 14315-1:2013.|
+~T|07.04|Ensayo para el control de tejas cerámicas, comprobando características geométricas s/UNE-EN 1024:2013, inclusiones calcáreas s/UNE 67039:1993 EX, resistencia a flexión s/UNE-EN 538:1995, permeabilidad s/UNE-EN 539-1:2007 y heladicidad s/UNE-EN 539-2:2013.|
+~T|07.05|Estudio de calidad de hermeticidad mediante estudio termográfico por unidad de vivienda s/UNE-EN 13187:1998. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A02A080|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-5 para uso corriente (G), con resistencia a compresión a 28 días de 5,0 N/mm2, confeccionado con hormigonera de 200 l, s/RC-16 y UNE-EN 998-2:2004.|
+~T|A25_E14PR040|Conjunto de persiana enrollable de lamas normales de PVC, de 40 mm de anchura, y cajón de PVC, sistema compacto, completamente equipada con todos sus accesorios (eje, polea, cinta y recogedor), incluso p.p. de guías y remates, montada, incluso p.p. de medios auxiliares. Ejecución según NTE-FDP. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados. Medición mínima 1,50 m2.|
+~T|A25_E14PV050|Carpintería de perfiles de PVC blanco, con refuerzos interiores de acero galvanizado, en ventanas correderas de 2 hojas, con eje vertical, compuesta por cerco, hoja y herrajes bicromatados de deslizamiento y de seguridad, instalada sobre precerco de aluminio y ajustada, incluso p.p. de medios auxiliares. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_E20TC030|Tubería de cobre rígido, de 22 mm de diámetro nominal (3/4"), conforme a UNE-EN 1057:2007+A1:2010; para tuberías de alimentación, distribución e interiores, de agua fría y/o ACS. Totalmente montada, i/p.p. de piezas especiales (codos, manguitos, etc), protección de tubo corrugado de polipropileno (azul/rojo) y p.p. de medios auxiliares. Conforme a CTE DB-HS-4. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_E20VR010|Válvula de retención de latón, de diámetro 3/4", PN-12, para roscar, fabricada según UNE-EN 12165:2017. Totalmente instalada, probada y funcionando, i/p.p. de pequeño material y medios auxiliares. Conforme a CTE DB-HS-4. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_E22AI020|Aislamiento térmico para tuberías de cobre para calefacción realizado con coquilla flexible de espuma elastomérica de diámetro exterior máximo 22 mm y 19 mm de espesor, incluso colocación con adhesivo en uniones y medios auxiliares, conforme a RITE (RD 1027/2007) y CTE DB-HE, para tuberías de calefacción y ACS. Totalmente instalada, incluye cinta adhesiva. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_E22EE020|Equipo compacto termosifónico; formado por 1 panel solar plano de aluminio con superficie total 2.09 m2 y superficie útil de captación 1,80 m2, colector de cobre con tratamiento selectivo, un inter-acumulador solar de 150 l con doble envolvente, aislado con capa de espuma de poliuretano y revestido con acero galvanizado lacado. Acometida de agua fría y bajante de ACS solar en tubo de cobre de 22 mm revestido con coquilla elastomérica de 19 mm de espesor, revestido en la parte expuesta a la intemperie. Accesorios de acoplamiento, soporte base para cubierta inclinada, incluso energía auxiliar mediante resistencia eléctrica con termostato automático, interruptor termico de seguridad y marcado CE, totalmente instalado y funcionando. Equipo conforme a Normas UNE-EN 12976-1:2020 y UNE-EN 12975-1:2006+A1:2011. Conforme a RITE (RD 1027/2007) y CTE DB-HE-4. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_E22ETA060|Aislamiento térmico flexible de tubería para tubos de diámetro 22 mm, formado por coquilla de espuma elastomérica a base de caucho sintético EPDM, de estructura celular cerrada (FEF), baja conductividad térmica (<0,042 W/mK) y barrera de vapor incorporada. Revestimiento exterior plástico de copolímero de poliolefina, resistente a la degradación y a los rayos UV. Fabricada conforme a norma UNE-EN 14304:2017, autoextinguible, no propagador de llama (Euroclase B-s3, d0 s/ UNE-EN 13501-1:2019), resistente a temperaturas de hasta 150ºC. Espesor de aislamiento de 20 mm. Totalmente instalada, i/p.p. de material de sellado y medios auxiliares. Conforme a RITE (RD 1027/2007) y CTE DB-HE-4. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_S01B010|Mes de alquiler de caseta prefabricada para aseo en obra de 1,36x1,36x2,48 m. Estructura y cerramiento de chapa galvanizada pintada, aislamiento de poliestireno expandido. Inodoro y lavabo de porcelana vitrificada. Suelo contrachapado hidrófugo con capa fenolítica antideslizante y resistente al desgaste. Tubería de polibutileno aislante y resistente a incrustaciones, hielo y corrosiones, instalación eléctrica monofásica de 220 V con automático. Con transporte a 150 km (ida y vuelta). Entrega y recogida del módulo con camión grúa. Según R.D. 486/97 y R.D. 1627/97.|
+~T|A25_S02BV010|Valla metálica móvil de módulos prefabricados de 3,50x2,00 m de altura, enrejados de 330x70 mm y D=5 mm de espesor, bastidores horizontales de D=42 mm y 1,50 mm de espesor, todo ello galvanizado en caliente, sobre soporte de hormigón prefabricado de 230x600x150 mm, separados cada 3,50 m, accesorios de fijación, considerando 5 usos, incluso montaje y desmontaje, según R.D. 486/97 y R.D. 1627/97. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_S02J010|Mes de alquiler de bajante de escombros de PVC de D=38-51 cm, i/p.p. de bocas de vertido de PVC, arandelas de sujeción y puntales de acodalamiento, colocación y desmontaje.|
+~T|A25_S03AA030|Arnés de seguridad con amarre dorsal y pectoral, regulación en piernas y hebillas automáticas + cinturón de amarre lateral de doble regulación, fabricados con cinta de nailon de 45 mm y elementos metálicos de acero inoxidable (amortizable en 5 obras). Según UNE-EN 361, UNE-EN 358, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_S03AL020|Línea horizontal de seguridad para anclaje y desplazamiento de cinturones de seguridad con cuerda para dispositivo anticaída, D=14 mm, y anclaje autoblocante de fijación de mosquetones de los cinturones, i/desmontaje. Según UNE-EN 795, R.D. 773/97 y R.D. 1407/92. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|A25_X02G040|Mortero de cemento CEM II/B-P 32,5 N y arena de río de tipo M-2,5 para uso corriente (G), con resistencia a compresión a 28 días de 2,5 N/mm2, confeccionado con hormigonera de 200 l, s/RC-16 y UNE-EN 998-2:2004. Materiales con marcado CE, conforme al RPC y otros reglamentos o directivas europeas vigentes aplicables. Cuando el marcado CE no sea exigible, se seguirá lo establecido por la DF en relación con la idoneidad, certificaciones, evaluaciones técnicas, marcas de calidad o resultados de ensayos de los materiales empleados.|
+~T|S01C120|Botiquín de urgencia para obra fabricado en chapa de acero, pintado al horno con tratamiento anticorrosivo y serigrafía de cruz. Color blanco, con contenidos mínimos obligatorios, colocado.|
+~T|S02DC040|Cuadro de obra trifásico 63 A, compuesto por armario metálico con revestimiento de poliéster de 600x500 cm con salida lateral por toma de corriente y salida interior por bornes fijos, soportes, manecilla de sujeción y/o anillos de elevación, con cerradura, MT General de 4x63 A, 3 diferenciales de 2x40 A 30 mA, 4x63 A 30 mA y 4x40 A 300 mA, respectivamente, 6 MT por base, dos de 2x16 A, tres de 4x16 A y uno de 4x32 A, incluyendo cableado, rótulos de identificación, 6 bases de salida y p.p. de conexión a tierra, instalado (amortizable en 4 obras), según ITC-BT-33 del REBT (R.D. 842/2002), R.D. 614/2001 y UNE-EN 61439-4:2013.|
+~T|S02DT010|Toma de tierra para una resistencia de tierra R<=80 Ohmios y una resistividad R=100 Ohm formada por arqueta de ladrillo macizo de 24x11,5x7 cm, tapa de hormigón armado, tubo de PVC de D=75 mm, electrodo de acero cobrizado 14,3 mm y 100 cm, de profundidad hincado en el terreno, línea de t.t. de cobre desnudo de 35 mm2, con abrazadera a la pica, instalado. Según ITC-BT-18 y MIE-BT-039 del REBT (R.D. 842/2002) y R.D. 614/2001.|
+~T|S02E010|Extintor de polvo químico ABC polivalente antibrasa de eficacia 21A/113B, de 6 kg de agente extintor, con soporte, manómetro comprobable y boquilla con difusor. Medida la unidad instalada, según R.D. 486/97 y R.D. 1627/97.|
+~T|S03A005|Casco de seguridad con atalaje provisto de 6 puntos de anclaje, para uso normal y eléctrico hasta 440 V. Según R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S03A070|Gafas protectoras contra impactos, incoloras (amortizables en 3 usos). Según UNE-EN 172, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S03A090|Gafas antipolvo antiempañables, panorámicas (amortizables en 3 usos). Según UNE-EN 172, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S03A100|Semi-mascarilla antipolvo un filtro (amortizable en 3 usos). Según UNE-EN 140, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S03A120|Protectores auditivos con arnés a la nuca (amortizables en 3 usos). Según UNE-EN 458, UNE-EN 352, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S03B090|Traje impermeable de trabajo, 2 piezas de PVC (amortizable en un uso). Según UNE-EN 340, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S03B150|Peto reflectante de seguridad personal en colores amarillo o naranaja (amortizable en 1 usos). Según UNE-EN 471, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S03C020|Par de guantes de lona reforzados. Según UNE-EN 420, UNE-EN 388, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S03D070|Par de botas de seguridad con plantilla y puntera de acero (amortizables en 1 usos). Según UNE-EN ISO 20345, UNE-EN ISO 20346, UNE-EN ISO 20347, R.D. 773/97 y R.D. 1407/92. Equipo de Protección Individual (EPI) con marcado de conformidad CE.|
+~T|S05A010|Cinta de balizamiento bicolor rojo/blanco de material plástico, incluso colocación y desmontaje, según R.D. 485/97 y R.D. 1627/97.|
+~T|S05A040|Cono de balizamiento reflectante de 50 cm de altura (amortizable en 4 usos), según R.D. 485/97 y R.D. 1627/97.|
+~T|S05C015|Señal de seguridad triangular de L=90 cm, normalizada, con trípode tubular (amortizable en cinco usos), incluido colocación y desmontaje, según R.D. 485/97 y R.D. 1627/97.|
+~M|C01#\01.01|1\1\|253.76|\EDIFICIO A\1\26.91\9.43\\|
+~M|C01#\01.02|1\2\|260.49|\EDIFICIO B\1\26.91\9.68\\|
+~M|C01#\01.03|1\3\|64.36|\ventana tipo 1\8\\1.6\1.4\\ventana tipo 2\2\\1.6\1.4\\ventana tipo 3\10\\0.8\1.1\\ventana tipo 4\3\\0.6\1.1\\ventana tipo 5\1\\0.6\1.1\\ventana tipo 6\11\\0.8\1.1\\ventana tipo 7\19\\0.8\1.1\\ventana tipo 8\2\\0.6\0.8\\ventana tipo 9\4\\0.5\0.6\\ventana tipo 10\1\\0.6\0.8\\ventana tipo 11\2\\0.6\0.6\\Pv\1\\0.72\1.06\|
+~M|C01#\01.05|1\4\|4|\GRUPO DE VIVIENDAS\4\\\\|
+~M|C01#\01.06|1\5\|10|\GRUPO DE VIVIENDAS\10\\\\|
+~M|C02#\02.01|2\1\|514.25|\EDIFICIO A\1\26.91\9.43\\\EDIFICIO B\1\26.91\9.68\\|
+~M|C02#\02.02|2\2\|514.25|\EDIFICIO A\1\26.91\9.43\\\EDIFICIO B\1\26.91\9.68\\|
+~M|C02#\02.03|2\3\|514.25|\EDIFICIO A\1\26.91\9.43\\\EDIFICIO B\1\26.91\9.68\\|
+~M|C03#\A25_E14PV050|3\1\|64.12|\FACHADA PPAL\\\\\\Planta Baja\\\\\\Salon\10\\1.6\1.4\\Planta Alta\\\\\\Habitación\20\\0.8\1.1\\FACHADA TRASERA\\\\\\Planta Baja\\\\\\Cocina\10\\0.8\1.1\\\4\\0.6\1.1\\Baño\4\\0.6\0.8\\\4\\0.5\0.6\\\1\\0.72\1.06\\Planta Alta\\\\\\Habitacion\10\\0.8\1.1\|
+~M|C03#\A25_E14PR040|3\2\|64.12|\FACHADA PPAL\\\\\\Planta Baja\\\\\\Salon\10\\1.6\1.4\\Planta Alta\\\\\\Habitación\20\\0.8\1.1\\FACHADA TRASERA\\\\\\Planta Baja\\\\\\Cocina\10\\0.8\1.1\\\4\\0.6\1.1\\Baño\4\\0.6\0.8\\\4\\0.5\0.6\\\1\\0.72\1.06\\Planta Alta\\\\\\Habitacion\10\\0.8\1.1\|
+~M|C04#\A25_E22EE020|4\1\|10|\Viviendas\10\\\\|
+~M|C04#\04.01|4\2\|4||
+~M|C05#\05.01|5\1\|103.57|3\2.6\1\253.76\\0.15\3\1/1000\1\47.28\\5.4\3\1/1000\1\47.28\\20\3\1/1000\1\260.49\\13\|
+~M|C06#\A25_S01B010|6\1\|3|\PLANING\3\\\\|
+~M|C06#\A25_S02J010|6\2\|2|\\2\\\\|
+~M|C06#\A25_S02BV010|6\3\|60|\\1\60\\\|
+~M|C06#\S03A005|6\4\|11|\\11\\\\|
+~M|C06#\S03A070|6\5\|3|\\3\\\\|
+~M|C06#\S03A090|6\6\|4|\\4\\\\|
+~M|C06#\S03A120|6\7\|5|\\5\\\\|
+~M|C06#\S03A100|6\8\|2|\\2\\\\|
+~M|C06#\S03B090|6\9\|3|\\3\\\\|
+~M|C06#\S03B150|6\10\|5|\\5\\\\|
+~M|C06#\S03C020|6\11\|5|\\5\\\\|
+~M|C06#\S03D070|6\12\|3|\\3\\\\|
+~M|C06#\S02DC040|6\13\|1|\\1\\\\|
+~M|C06#\S02DT010|6\14\|1|\\1\\\\|
+~M|C06#\S02E010|6\15\|1|\\1\\\\|
+~M|C06#\S05A040|6\16\|10|\\10\\\\|
+~M|C06#\S05A010|6\17\|500|\\1\500\\\|
+~M|C06#\S05C015|6\18\|2|\\2\\\\|
+~M|C06#\S01C120|6\19\|1|\\1\\\\|
+~M|C06#\A25_S03AL020|6\20\|50.46|\\2\25.23\\\|
+~M|C06#\A25_S03AA030|6\21\|4|\\4\\\\|
+~M|C07#\07.01|7\1\|1|\\1\\\\|
+~M|C07#\07.02|7\2\|1|\\1\\\\|
+~M|C07#\07.03|7\3\|1|\\1\\\\|
+~M|C07#\07.04|7\4\|1|\\1\\\\|
+~M|C07#\07.05|7\5\|1|\\1\\\\|

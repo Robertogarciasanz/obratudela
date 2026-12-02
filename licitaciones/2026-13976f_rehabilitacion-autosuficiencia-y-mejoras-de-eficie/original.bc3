@@ -1,0 +1,1883 @@
+~V|CYPE INGENIEROS, S.A.|FIEBDC-3/2004|ARQUIMEDES||ANSI|Presupuesto|2|
+~K|-9\3\3\3\2\3\2\2\EUR\|3\13\6\\7|\2\\\3\\2\2\3\-9\3\3\EUR\||
+~C|LOCAL_SOCIAL_DE_LA_BANDA##||Local Social de La Banda|80958.94|160425|0|
+~D|LOCAL_SOCIAL_DE_LA_BANDA##
+|CAP_01#\\1
+\CAP_02#\\1
+\CAP_03#\\1
+\CAP_05#\\1
+\CAP_04#\\1
+\CAP_09#\\1
+\CAP_15#\\1
+\CAP_06#\\1
+\CAP_08#\\1
+\CAP_10#\\1
+\CAP_16#\\1
+\CAP_07#\\1
+\CAP_11#\\1
+\CAP_12#\\1
+\CAP_13#\\1
+\CAP_14#\\1
+\|
+~C|CAP_01#||TRABAJOS PREVIOS|69.24|160425|0|
+~T|CAP_01#|TRABAJOS PREVIOS|
+~D|CAP_01#
+|0002\\1
+\|
+~C|0002|ud|Desmontaje plataforma metálica|67.22|160425|0|
+~T|0002|Desmontaje de plataforma metálica existente como pasarela en planta baja, acceso escalera, consistente en desatornillado de la misma y corte para su extracción, hasta el lugar de carga.|
+~D|0002
+|M01A0030\\2
+\M01A0020\\2
+\|
+~C|M01A0030|h|Peón|16.5||1|
+~T|M01A0030|Peón|
+~C|M01A0020|h|Oficial segunda|17.11||1|
+~T|M01A0020|Oficial segunda|
+~C|CAP_02#||DEMOLICIONES|4500.6|160425|0|
+~T|CAP_02#|DEMOLICIONES|
+~D|CAP_02#
+|D01E0060\\158.749
+\D01A0120\\3.6
+\D01A0060\\1.96
+\D01B0030\\15.688
+\D01E0100\\123.86
+\D01F0010\\2
+\D01D0100\\58.63
+\D01E0010\\15.26
+\D01G0030\\2
+\D01G0040\\2
+\D01G0110\\2
+\D01G0070\\1
+\D01G0120\\1
+\|
+~C|D01E0060|m²|Demolición pavimento losetas de hormigón.|12.34||0|
+~T|D01E0060|Demolición pavimento losetas de hormigón sentado con mortero de cto. y arena, ejecutada con compresor, incluso acopio de escombros junto al lugar de carga.|
+~D|D01E0060
+|M01A0030\\0.44
+\QBB0010\\0.375
+\|
+~C|QBB0010|h|Compresor caudal 2,5 m³/min 2 martillos.|13.55||2|
+~T|QBB0010|Compresor caudal 2,5 m³/min 2 martillos.|
+~C|D01A0120|ml|Demolición con compresor peldañeado escalera hormigón en masa|46.55|290425|0|
+~T|D01A0120|Demolición con compresor de peldañeado de escalera de hormigón en masa, incluso rellano, limpieza y acopio de escombros a pie de obra.|
+~D|D01A0120
+|M01A0030\\2
+\QBB0010\\1
+\|
+~C|D01A0060|m²|Demolición losa en formación de banco.|20.95||0|
+~T|D01A0060|Demolición losa en formación de banco, de hormigón armado con compresor incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01A0060
+|M01A0030\\0.9
+\QBB0010\\0.45
+\|
+~C|D01B0030|m²|Demolición tabique bloque horm. 15 a 25 cm|10||0|
+~T|D01B0030|Demolición tabique de bloque hueco de hormigón, desde 15 a 25 cm de espesor, con martillo eléctrico, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01B0030
+|M01A0030\\0.5
+\QBC0010\\0.3
+\|
+~C|QBC0010|h|Martillo eléctrico manual picador.|5.84||2|
+~T|QBC0010|Martillo eléctrico manual picador.|
+~C|D01E0100|m²|Demolición pavim. horm. masa 10 cm espesor compresor.|11||0|
+~T|D01E0100|Demolición de pavimento de hormigón en masa de hasta 10 cms. de espesor con martillo compresor, incluso acopio de escombros junto al lugar de carga.|
+~D|D01E0100
+|M01A0030\\0.42
+\QBB0010\\0.3
+\|
+~C|D01F0010|ud|Arranque carpintería de cualquier tipo.|11.67||0|
+~T|D01F0010|Arranque carpintería de cualquier tipo en tabiques, con o sin recuperación, incluso cerco, hojas y tapajuntas, con superficie de hueco < 5,0 m², por medios manuales, incluso limpieza, apilado y acopio de material a pie de obra.|
+~D|D01F0010
+|M01A0030\\0.5
+\M01A0020\\0.2
+\|
+~C|D01D0100|m²|Demolición alicatado de azulejos/gresite.|6.66||0|
+~T|D01D0100|Demolición de alicatado de paramentos (azulejos.gresite...), con martillo eléctrico manual, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01D0100
+|M01A0030\\0.35
+\QBC0010\\0.15
+\|
+~C|D01E0010|m²|Demolición solado de baldosas cerám. terrazos ..|9.9||0|
+~T|D01E0010|Demolición de solado de baldosa hidráulica, terrazo o cerámica y rodapié, por medios manuales, incluso retirada de atezado, limpieza y acopio de escombros a pie de obra.|
+~D|D01E0010
+|M01A0030\\0.6
+\|
+~C|D01G0030|ud|Levantado de inodoro.|11.73||0|
+~T|D01G0030|Levantado de inodoro, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01G0030
+|M01A0030\\0.4
+\M01A0020\\0.3
+\|
+~C|D01G0040|ud|Levantado de lavabo y grifería.|11.73||0|
+~T|D01G0040|Levantado de lavabo y equipo de grifería, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01G0040
+|M01A0030\\0.4
+\M01A0020\\0.3
+\|
+~C|D01G0110|ud|Levantado de urinario y grifería.|11.73|050525|0|
+~T|D01G0110|Levantado de urinario y equipo de grifería, incluso limpieza y acopio de escombros a pie de obra.|
+~D|D01G0110
+|M01A0030\\0.4
+\M01A0020\\0.3
+\|
+~C|D01G0070|ud|Levantado de canalizaciones eléctricas.|21.07||0|
+~T|D01G0070|Levantado de canalizaciones eléctricas de baños existentes, hasta 15 m², por medios manuales, incluso desmontaje de lineas y mecanismos, limpieza y acopio de escombros a pie de obra.|
+~D|D01G0070
+|M01A0010\\0.43
+\M01A0030\\0.82
+\|
+~C|M01A0010|h|Oficial primera|17.53||1|
+~T|M01A0010|Oficial primera|
+~C|D01G0120|ud|Levantado de instalación de fontanería existente.|26.2|050525|0|
+~T|D01G0120|Levantado de instalación de fontanería existente en baños, hasta 15 m², por medios manuales, incluso extracción de canalizaciones y válvulas, limpieza y acopio de escombros a pie de obra.|
+~D|D01G0120
+|M01A0010\\0.55
+\M01A0030\\0.95
+\QBC0010\\0.15
+\|
+~C|CAP_03#||ALBAÑILERÍA|4475.53|160425|0|
+~T|CAP_03#|ALBAÑILERÍA|
+~D|CAP_03#
+|JAR001\\1
+\D07AA0040\\10.4
+\D07I0030\\1.1
+\ELEV01\\1
+\|
+~C|JAR001|ud|Ejecución de parterre hormigón visto|3485.03|300425|0|
+~T|JAR001|Ejecución de parterre en hormigón visto, diseño según plano de planta, ejecutada con muros de hormigón armado HA-25/B/20/X0, armado con 20 kg/m³ de acero B 500 SD, incluso elaboración, encofrado a dos caras (cuantía = 7 m²/m³), desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|JAR001
+|D03EB0010\\9.945
+\|
+~C|D03EB0010|m³|Horm.armado muros HA-25/B/20/X0, B500SD, encof. 2 caras.|350.43||0|
+~T|D03EB0010|Hormigón armado en muros de contención, HA-25/B/20/X0, armado con 50 kg/m³ de acero B 500 SD, incluso elaboración, encofrado a dos caras (cuantía = 7 m²/m³), desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido con bomba, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03EB0010
+|M01A0010\\0.5
+\M01A0030\\0.5
+\E01HAB0020\\1.02
+\A05AB0020\\7
+\A04A0040\\20
+\QBA0010\\0.5
+\E01E0010\\0.105
+\E13DA0110\\26
+\|
+~C|E01HAB0020|m³|Horm prep HA-25/B/20/X0, bombeado|142.58|280309|3|
+~T|E01HAB0020|Hormigón preparado HA-25/B/20/X0, bombeado|
+~C|A05AB0020|m²|Encofrado y desencof. en muros a una cara y 3.5 m. alt.|19.32||0|
+~T|A05AB0020|Encofrado y desencofrado en muros a una cara y 3.5 m. alt.(8 puestas) i/desencofrante.|
+~D|A05AB0020
+|M01A0010\\0.52
+\M01A0030\\0.52
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\E01DB0120\\0.02
+\|
+~C|E01IB0010|m³|Madera pino gallego en tablas 25 mm|350||3|
+~T|E01IB0010|Madera pino gallego en tablas 25 mm|
+~C|E01IA0110|m³|Madera pino gallego|375||3|
+~T|E01IA0110|Madera pino gallego|
+~C|E01MA0020|kg|Clavos 2"|2.5||3|
+~T|E01MA0020|Clavos 2"|
+~C|E01DB0120|l|Desencofrante concentrado, D 120, Würth|6.85|110112|3|
+~T|E01DB0120|Desencofrante concentrado a base de aceites sintéticos y emulsionantes especiales para diluir con agua, consumo 80-120 m²/l, D 120, ref.- 0893 109 251, Würth|
+~C|A04A0040|kg|Acero corrugado B 500 SD, elaborado y colocado.|1.89|070422|0|
+~T|A04A0040|Acero corrugado B 500 SD, elaborado y colocado, con parte proporcional de despuntes.|
+~D|A04A0040
+|M01A0010\\0.02
+\M01A0030\\0.02
+\E01AA0220\\1.05
+\E09A0010\\0.02
+\|
+~C|E01AA0220|kg|Acero corrugado B 500 SD (precio medio)|1.11|140507|3|
+~T|E01AA0220|Acero corrugado B 500 SD, UNE 36065 (precio medio)|
+~C|E09A0010|kg|Alambre de atar de 1,2 mm|2||3|
+~T|E09A0010|Alambre de atar de 1,2 mm|
+~C|QBA0010|h|Vibrador eléctrico|7.55||2|
+~T|QBA0010|Vibrador eléctrico|
+~C|E01E0010|m³|Agua|2.33||3|
+~T|E01E0010|Agua|
+~C|E13DA0110|ud|Separ plást arm vert r 35 mm D acero 10-20|0.42||3|
+~T|E13DA0110|Separador plástico arm. vertical, r 35 mm, D acero 10-20.|
+~C|D07AA0040|m²|Fábrica bl.hueco sencillo 12x25x50 cm|23.79||0|
+~T|D07AA0040|Fábrica de bloques huecos de hormigón vibrado de 12 cm de espesor (12x25x50), con marcado CE, según UNE-EN 771-3, recibidos con mortero industrial M 2,5, con marcado CE s/UNE-EN 998-2, incluso replanteo, aplomado, nivelado, humedecido, grapas metálicas de unión a la estructura, ejecución de jambas y encuentros y parte proporcional de armadura de refuerzo de acero B 500 SD.|
+~D|D07AA0040
+|M01A0010\\0.3
+\M01A0030\\0.3
+\E10AB0040\\8.4
+\A02A0120\\0.014
+\E10CB0010\\0.5
+\A04A0040\\0.15
+\E31CD0030\\0.001
+\|
+~C|E10AB0040|ud|Bloque de hormigón de áridos de picón 12x25x50 cm, CE cat. I / II|1.06||3|
+~T|E10AB0040|Bloque de hormigón de áridos de picón 12x25x50 cm, con marcado CE, categoría I / II s/UNE-EN 771-3, p=1300-2000 kg/m³, conductividad térmica 0,7 W/mk, Cp=800 J/kg.K, µ=10.|
+~C|A02A0120|m³|Mortero industrial M 2,5|298.3|280410|0|
+~T|A02A0120|Mortero industrial seco M 2,5 (UNE-EN 998-2), confeccionado con hormigonera, s/RC-08.|
+~D|A02A0120
+|M01A0030\\2.4
+\E01FG0090\\1700
+\E01E0010\\0.24
+\QAD0010\\0.5
+\|
+~C|E01FG0090|kg|Mortero seco M 2,5 p/albañilería|0.15|280410|3|
+~T|E01FG0090|Mortero industrial seco M 2,5 (UNE-EN 998-2) p/albañilería, conductividad térmica 0,52-0,65 W/mK, reacción al fuego Clase A1, con marcado CE|
+~C|QAD0010|h|Hormigonera portátil 250 l|6.28||2|
+~T|QAD0010|Hormigonera portátil 250 l|
+~C|E10CB0010|m|Fleje metálico perforado.|0.37||3|
+~T|E10CB0010|Fleje metálico perforado.|
+~C|E31CD0030|ud|Andamio para interiores verticales.|27.05||3|
+~T|E31CD0030|Andamio (de borriquetas) para interior para superficies verticales.|
+~C|D07I0030|m|Dintel horm armado 12x20 HA-25/P/16/X0 2D12|37.39||0|
+~T|D07I0030|Dintel de hormigón armado de 12x20 cm, con hormigón HA-25/P/16/X0, armado con 2 D 12, incluso separadores, encofrado y desencofrado, vertido, vibrado y curado.|
+~D|D07I0030
+|M01A0010\\0.62
+\M01A0030\\0.51
+\A03A0080\\0.024
+\A04A0040\\1.8
+\A05AG0040\\0.52
+\QBA0010\\0.07
+\E13DA0030\\4
+\|
+~C|A03A0080|m³|Hormigón en masa HM-25/P/16/X0|132.87||0|
+~T|A03A0080|Hormigón en masa HM-25/P/16/X0, confeccionado hormigonera.|
+~D|A03A0080
+|M01A0030\\2
+\E01BA0070\\0.333
+\E01CA0010\\1.261
+\E01CB0070\\0.532
+\E01E0010\\0.216
+\QAD0010\\0.5
+\|
+~C|E01BA0070|t|Cemento portland, CEM II/A-P 42,5 R, granel|183.71||3|
+~T|E01BA0070|Cemento portland, CEM II/A-P 42,5 R, UNE-EN 197-1, tipo II/A, con puzolana natural (P), clase de resistencia 42,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CA0010|t|Arena seca|20.41||3|
+~T|E01CA0010|Arena seca|
+~C|E01CB0070|t|Arido machaqueo 4-16 mm|17.5||3|
+~T|E01CB0070|Arido machaqueo 4-16 mm|
+~C|A05AG0040|m²|Encofrado y desencofrado dinteles|19.89|011013|0|
+~T|A05AG0040|Encofrado y desencofrado dinteles|
+~D|A05AG0040
+|M01A0010\\0.55
+\M01A0030\\0.55
+\E31AB0050\\1
+\E01IB0010\\0.002
+\E01MA0020\\0.02
+\E01DB0120\\0.02
+\|
+~C|E31AB0050|ud|Puntal metál 3 m (50 puestas)|0.28|221013|3|
+~T|E31AB0050|Puntal metálico 3 m (50 puestas).|
+~C|E13DA0030|ud|Separ. plást. arm. horiz. D=0-30 r 30 mm|0.16||3|
+~T|E13DA0030|Separador plástico armadura horizontal, D=0-30 tipo mesa, recub. 30 mm.|
+~C|ELEV01|ud|Elevación de pavimento 5 cm. en interior de sala y corte de la carpintería|571.64|010525|0|
+~T|ELEV01|Elevación de pavimento 5 cm. en interior de sala, consistente en:
+-Corte del pavimento existente, fonmando rectángulo según plano.
+-Demolición del pavimento incluso mortero de agarre y limpieza del tajo.
+-Ejecución de atezado horm aligerado 7 cm y capa mortero 2 cm.
+-Solado de la superficie con pavimento de gres porcelánico prensado, grupo BIa (absorción de agua E <=0,5%) según UNE-EN-14411, clase 3 según C.T.E. DB SUA-1 INOUT, Indeen Crassana STN o equivalente, incluso colocación de piezas especiales en canto del recrecido ejecutado.
+-Corte de las dos hojas de la puerta en su parte inferior, realizada cuidadosamente, incluso refuerzo de la misma en caso necesario.
+
+Totalmente ejecutado y funcionando.|
+~D|ELEV01
+|D01E0010\\4.713
+\D11A0030\\4.713
+\D11IBAC0100IO\\4.713
+\M01B0140\\3
+\M01B0150\\3
+\M01A0010\\2
+\|
+~C|D11A0030|m²|Atezado horm aligerado 10 cm y capa mortero 2 cm|21.44||0|
+~T|D11A0030|Atezado de hormigón ligero de 10 cm de espesor acabado con mortero de cemento y arena, e=2 cm, fratasado, para colocación de pavimentos, incluso realización de juntas y maestras.|
+~D|D11A0030
+|M01A0010\\0.3
+\M01A0030\\0.3
+\A03B0010\\0.1
+\A02A0030\\0.02
+\|
+~C|A03B0010|m³|Hormigón aligerado de cemento y picón.|86.46||0|
+~T|A03B0010|Hormigón aligerado de cemento y picón, con 115 kg de cemento, confeccionado con hormigonera.|
+~D|A03B0010
+|M01A0030\\2
+\E01BA0040\\0.115
+\E01CD0010\\0.94
+\E01CA0020\\0.3
+\E01E0010\\0.16
+\QAD0010\\0.5
+\|
+~C|E01BA0040|t|Cemento puzolánico, CEM VI/B (P) 32,5 R, granel|173.71|030712|3|
+~T|E01BA0040|Cemento puzolánico, CEM VI/B (P) 32,5 R, UNE-EN 197-1, tipo VI/B, con puzolana natural (P), clase de resistencia 32,5 N/mm² y alta resistencia inicial, a granel, con marcado CE.|
+~C|E01CD0010|m³|Picón fino avitolado/cribado (p/atezados...)|22.11||3|
+~T|E01CD0010|Picón fino avitolado/cribado (p/atezados...)|
+~C|E01CA0020|m³|Arena seca|30.62||3|
+~T|E01CA0020|Arena seca|
+~C|A02A0030|m³|Mortero 1:5 de cemento|129.11||0|
+~T|A02A0030|Mortero 1:5 de cemento y arena, M-7,5, confeccionado con hormigonera, s/RC-08
+.|
+~D|A02A0030
+|M01A0030\\2.4
+\E01BA0040\\0.3
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|D11IBAC0100IO|m²|Pav. gres porcel prens, Bla, INOUT, 60x60 rectif., Indeen Crassana STN|60.76|050315|0|
+~T|D11IBAC0100IO|Pavimento de gres porcelánico prensado, grupo BIa (absorción de agua E <=0,5%) según UNE-EN-14411, clase 3 según C.T.E. DB SUA-1 INOUT, Indeen Crassana STN o equivalente, color a elegir por D.F., de 60x60 cm rectificado, recibido con adhesivo cementoso, con marcado CE según UNE-EN 12004, incluso atezado de hormigón aligerado de 13 cm de espesor medio, rejuntado con mortero preparado flexible y limpieza.|
+~D|D11IBAC0100IO
+|M01A0010\\0.7
+\M01A0030\\0.5
+\E33EBAC0350\\1.05
+\E01FA0700\\4.5
+\E01FB0150\\0.14
+\E01E0010\\0.002
+\A03B0010\\0.13
+\|
+~C|E33EBAC0350|m²|Baldosa gres porcel prens, BIa, clase 3 INOUT, 60x60 cm. rect., Indeen Crassana|25|270612|3|
+~T|E33EBAC0350|Baldosa de gres porcelánico prensado, grupo BIa, UNE-EN-14411, absorción de agua E <=0,5%, clase 3 INOUT de 60x60 cm. rect., con marcado CE, Indeen Crassana STN|
+~C|E01FA0700|kg|Adhesivo cementoso C 2TE S1, blan, p/rev, pav int/ext, APLICACER|0.55|050315|3|
+~T|E01FA0700|Adhesivo cementoso C 2TE S1, (UNE-EN 12004), blan, p/rev, pav int/ext, adherencia mejorada, desliz. reducido, tiempo abierto ampliado y deformable, con marcado CE, APLICACER de Aplica|
+~C|E01FB0150|kg|Mortero rejuntado cementoso mejorado, coloreado, CG 2, Colorstuk 0-4, Butech|1.9||3|
+~T|E01FB0150|Mortero de rejuntado cementoso mejorado, coloreado, CG 2 (UNE-EN 13888), juntas 0 a 4 mm, para baldosas cerámicas y piedras naturales, recomendado para cerámicas rectificadas, pav. y rev. int./ext, Colorstuk 0-4, Butech de Porcelanosa|
+~C|M01B0140|h|Oficial carpintero|17.53||1|
+~T|M01B0140|Oficial carpintero|
+~C|M01B0150|h|Ayudante carpintero|16.64||1|
+~T|M01B0150|Ayudante carpintero|
+~C|CAP_05#||ELECTRICIDAD|3772.21|160425|0|
+~T|CAP_05#|ELECTRICIDAD|
+~D|CAP_05#
+|D18JAA0108\\2
+\D18JAA0010\\1
+\D18JEA0100\\2
+\D18NAAA0200\\3
+\D18NABA0010\\5
+\D18JHA0050\\1
+\amp_cuad\\1
+\D18NACA0160\\20
+\|
+~C|D18JAA0108|ud|Detector de presencia|60.04|180425|0|
+~T|D18JAA0108|Detector de presencia con 3 sensores PIR y un rango de funcionamiento de forma circular de° 360°, rango de detección de presencia máx.: de 4 a 8 m, rango de detección de movimiento máx.: de 10 a 16 m , instalación en el techo. con p.p. de tubo flexible corrugado (s/norma UNE-EN 61386-22)  D 20 mm, cableado con cable cobre H07Z1-K  (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 1,5 mm², pequeño material. Instalado s/RBT-02.
+
+con 3 sensores PIR y un rango de funcionamiento de forma circular de° 360°. Rango de detección de presencia máx.: de 4 a 8 m, rango de detección de movimiento máx.: de 10 a 16 m dependiendo de la altura de instalación y del tipo de aproximación (tangencial o radial). Instalación en el techo.|
+~D|D18JAA0108
+|M01B0070\\0.2
+\M01B0080\\0.2
+\E22CAD0410\\1
+\E22IA0020\\2
+\detGEWISS\\1
+\|
+~C|M01B0070|h|Oficial electricista|17.66||1|
+~T|M01B0070|Oficial electricista|
+~C|M01B0080|h|Ayudante electricista|16.74||1|
+~T|M01B0080|Ayudante electricista|
+~C|E22CAD0410|m|Tubo de PVC flexible, corrugado, reforzado D20 mm categ 2321|0.72|260220|3|
+~T|E22CAD0410|Tubo curvable de PVC, transversalmente elástico, corrugado, forrado, de color negro, de 20 mm de diámetro nominal, para canalización empotrada en obra de fábrica (paredes y techos). Resistencia a la compresión 320 N, resistencia al impacto 2 julios, temperatura de trabajo -5°C hasta 60°C, con grado de protección IP547 según UNE 20324, propiedades eléctricas: aislante, no propagador de la llama. Según UNE-EN 61386-1 y UNE-EN 61386-22.|
+~C|E22IA0020|m|Conductor cobre H07Z1-K(AS), 750 V, CPR Cca-s1b,d1,a1 unipolar 1,5 mm²|0.22||3|
+~T|E22IA0020|Cable eléctrico unipolar, de alta deslizabilidad, tipo H07Z1-K (AS), tensión nominal 450/750 V, de alta seguridad en caso de incendio (AS), reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre recocido, flexible (clase 5), de 1x1,5 mm² de sección, aislamiento material termoplástico libre de halógenos tipo TI-7. Norma diseño UNE 211002; UNE-EN 50525-3-31|
+~C|detGEWISS|ud|Detector GEWISS GWA9531A|52|180425|3|
+~T|detGEWISS|f|
+~C|D18JAA0010|ud|Punto de luz sencillo Gewiss Dahlia|66.84|070417|0|
+~T|D18JAA0010|Punto de luz sencillo en alumbrado interior, con caja, mecanismo y placa Gewiss Dahlia o equivalente, con p.p. de tubo flexible corrugado (s/norma UNE-EN 61386-22)  D 20 mm, cableado con cable cobre H07Z1-K  (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 1,5 mm², caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas. Instalado s/RBT-02.|
+~D|D18JAA0010
+|M01B0070\\0.4
+\M01B0080\\0.4
+\E22JAB0010\\1
+\E22FE0010\\1
+\E22CAD0410\\8
+\E22IA0020\\24
+\A07B0010\\8
+\E22JAA0010\\1
+\E22FD0020\\1
+\|
+~C|E22JAB0010|ud|Placa 2 mód blanco leche, Gewiss Dahlia|1.7|100311|3|
+~T|E22JAB0010|Placa 2 módulos Gewiss Dahlia, blanco leche, ref. GW35901W|
+~C|E22FE0010|ud|Caja empotrar universal enlazable 60 mm|0.61||3|
+~T|E22FE0010|Caja empotrar universal enlazable 60 mm|
+~C|A07B0010|m|Apertura y sellado de rozas en fábricas de bloques de hormigón|3.81||0|
+~T|A07B0010|Apertura de rozas en fábricas de bloques de hormigón, con rozadora eléctrica, incluso limpieza y acopio de escombros a pié de carga, sellado con mortero 1:5 de cemento y arena y p.p. de pequeño material.|
+~D|A07B0010
+|M01A0030\\0.17
+\QBH0010\\0.06
+\A02A0030\\0.005
+\|
+~C|QBH0010|h|Rozadora eléctrica 220 V|5.76||2|
+~T|QBH0010|Rozadora eléctrica 220 V|
+~C|E22JAA0010|ud|Interruptor 1P. 10 A, 2 mód blanco Gewiss Dahlia|3.4||3|
+~T|E22JAA0010|Interruptor 1P, 10 A, Gewiss Dahlia 2 módulos, blanco, ref. GW35001W|
+~C|E22FD0020|ud|Caja deriv 100x100x50 mm IP 55, Gewiss|5.85||3|
+~T|E22FD0020|Caja derivación 100x100x50 mm, IP 55, ref. GW44024 de Gewiss|
+~C|D18JEA0100|ud|Toma de corriente schuko c/seg 16 A Gewiss Dahlia|54.3|100417|0|
+~T|D18JEA0100|Toma de corriente empotrada schuko de 16 A toma de tierra lateral y dispositivo de seguridad, instalada con cable de cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1 de 2,5 mm² de sección nominal, empotrado y aislado bajo tubo flexible corrugado (s/norma UNE-EN 61386-22) D 20 mm, incluso caja, mecanismo y placa Gewiss Gewiss Dahlia o equivalente, caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas, s/RBT-02.|
+~D|D18JEA0100
+|M01B0070\\0.4
+\M01B0080\\0.4
+\E22JAB0010\\1
+\E22FE0010\\1
+\E22JAA0080\\1
+\E22CAD0410\\5
+\A07B0010\\5
+\E22IA0030\\15
+\E22FD0020\\1
+\|
+~C|E22JAA0080|ud|Toma corriente Schuko 16A 2 mód blanco Gewiss Dahlia|4.48||3|
+~T|E22JAA0080|Toma de corriente Schuko 16A 2P+T, Gewiss Dahlia 2 módulos, blanco, ref. GW35202W|
+~C|E22IA0030|m|Conductor cobre H07Z1-K(AS),750 V, CPR Cca-s1b,d1,a1 unipolar 2,5 mm²|0.35||3|
+~T|E22IA0030|Cable eléctrico unipolar, de alta deslizabilidad, tipo H07Z1-K (AS), tensión nominal 450/750 V, de alta seguridad en caso de incendio (AS), reacción al fuego clase Cca-s1b,d1,a1, con conductor de cobre recocido, flexible (clase 5), de 1x2,5 mm² de sección, aislamiento material termoplástico libre de halógenos tipo TI-7. Norma diseño UNE 211002; UNE-EN 50525-3-31|
+~C|D18NAAA0200|ud|Lumin permanente emerg autónoma, superf LED 1 h 90 lm ARGOS LD P3, DAISALUX|157.5|240214|0|
+~T|D18NAAA0200|Luminaria de emergencia de superficie simple, permanente, con tecnología LED, ARGOS LD P3 de DAISALUX o equivalente, con carcasa fabricada en material sintético y difusor de policarbonato, 90 lúmenes de flujo luminoso, 1 h de autonomía, grado de protección IP32 IK04, aislamiento eléctrico clase II, según UNE-EN 60598-2-22, incluso p.p. de línea de cable de cobre H07Z1-K, 750 V, CPR Cca-s1b,d1,a1 de 1,5 mm² de sección nominal, bajo tubo flexible reforzado D 20 mm, caja de derivación empotrada, totalmente equipada, incluso instalación y conexionado, según REBT-02|
+~D|D18NAAA0200
+|M01B0070\\0.5
+\M01B0080\\0.5
+\E17AAAB0020\\1
+\E22CAD0410\\7
+\E22IA0020\\14
+\E22FD0020\\1
+\|
+~C|E17AAAB0020|ud|Luminaria emerg autónoma LED 1 h 90 lm ARGOS LD P3, DAISALUX|126.33|200214|3|
+~T|E17AAAB0020|Luminaria de emergencia autónoma, permanente LED 1h 90 lm NiMH con piloto de carga LED ARGOS LD P3 de 330 x 145 mm y 94 mm, DAISALUX|
+~C|D18NABA0010|ud|Plafón Led redondo ø 250 mm, 12W, 1300 lm, 4000K, Gewiss Elia CL|59.39|210114|0|
+~T|D18NABA0010|Plafón Led redondo de pared y techo, de ø 250 mm, GEWISS Elia CL o equivalente, clase I, IP54, 12W, led flujo 1300 lm, temperatura color 4000K, totalmente equipado, incluso lámpara, instalación y conexionado, según REBT-02.|
+~D|D18NABA0010
+|M01B0070\\0.5
+\M01B0080\\0.5
+\E17ABA0020\\1
+\|
+~C|E17ABA0020|ud|Plafón Led ø 250 mm, 12W, 1300 lm, 4000K, Gewiss Elia CL|42.19|200114|3|
+~T|E17ABA0020|Plafón redondo de pared y techo, clase I, IP54, IK08, 12W, led flujo 1300 lm, temperatura color 4000K, diámetro 250 mm, ELIA CL, ref. GWF1310GA840 de Gewiss|
+~C|D18JHA0050|ud|Pulsador emergencia en aseo PMR, ind. luminoso, Gewiss|86.11|170425|0|
+~T|D18JHA0050|Pulsador de emergencia en aseo PMR, con indicador luminoso y acústico en el exterior del aseo y pulsador en el interior, con caja, mecanismo completo Gewiss serie Chorus y placa Gewiss LUX titanio o equivalente, con p.p de tubo flexible corrugado (s/norma UNE-EN 61386-22)  D 20 mm, cableado con cable cobre H07Z1-K (AS), 750 V, norma UNE 211002, CPR Cca-s1b,d1,a1  de 1,5 mm², caja de derivación empotrada y pequeño material, incluso apertura de rozas y recibido de tubos y cajas. Instalado s/RBT-02.|
+~D|D18JHA0050
+|M01B0070\\0.45
+\M01B0080\\0.45
+\E22JBF0050\\1
+\E22FE0020\\1
+\E22CAD0410\\8
+\E22IA0020\\16
+\A07B0010\\8
+\E22JBA0150\\1
+\E22FD0020\\1
+\|
+~C|E22JBF0050|ud|Placa Lux 2 mód titanio, Gewiss Chorus|15.4|100311|3|
+~T|E22JBF0050|Placa Lux 2 módulos Gewiss Chorus, titanio, ref. GW16202VT|
+~C|E22FE0020|ud|Caja empotrar rectang 1 a 3 mód, Gewiss|0.67||3|
+~T|E22FE0020|Caja empotrar rectangular, 1 a 3 módulos, ref. GW24403 Gewiss|
+~C|E22JBA0150|ud|Puls "luz" 1P, 16 A, ind lumin 1 mód titanio Gewiss Chorus|8.95|100311|3|
+~T|E22JBA0150|Pulsador "luz" 1P, 16 A, Gewiss Chorus, con indicador luminoso, 1 módulo, titanio, ref. GW14132|
+~C|amp_cuad|ud|Ampliación de cuadro existente para independizar baños y office|58.44|180425|0|
+~T|amp_cuad|Ampliación de cuadro existente para independizar baños y office, con los dispositivos siguientes:  
+   - 1 interruptor diferencial general de 2x40 A, sensibilidad 30 mA
+   - 1 interruptores automático magnetotérmico (PIA) de 1+Nx16 A (P.C. 6 kA)
+   - 1 interruptor automático magnetotérmico (PIA) de 1+Nx10 A (P.C. 6 kA), 
+incluso pequeño material, terminales, cableado de 6 mm², conexionado, señalización de los circuitos por medio de placas de plástico rígidas grabadas de forma indeleble, empotrado en paramento vertical e instalado según RBT-02.|
+~D|amp_cuad
+|M01B0070\\1
+\M01B0080\\1
+\E22HC0020\\1
+\E22HD0010\\1
+\E22HD0020\\1
+\|
+~C|E22HC0020|ud|Interruptor diferencial 2Px40A sensib 30 mA, Gewiss|16.54||3|
+~T|E22HC0020|Interruptor diferencial 2Px40A sensibilidad 30 mA, clase AC, 2 mód, p/viviendas, Gewiss, ref. GWD4456|
+~C|E22HD0010|ud|Interrupt automát magnet 1P+N x 10 A, 6kA, vdas, Gewiss|3.75||3|
+~T|E22HD0010|Interruptor automático magnetotérmico 1P+N x 10 A, 2 mód, curva C, 6kA, viviendas, Gewiss ref. GW91526|
+~C|E22HD0020|ud|Interrupt automát magnet 1P+N x 16 A, 6kA, vdas, Gewiss|3.75||3|
+~T|E22HD0020|Interruptor automático magnetotérmico 1P+N x 16 A, 2 mód, curva C, 6kA, viviendas, Gewiss ref. GW91527|
+~C|D18NACA0160|ud|Luminaria LED RONDA+LED 2X de GEWISS de superficie de baja luminancia 60 W|122.64|170425|0|
+~T|D18NACA0160|Luminaria LED de superficie de baja luminancia equipada con una rejilla de aluminio, modelo RONDA+LED 2X de GEWISS o equivalente, constituida por cuerpo en chapa de acero lacado, reflector de aluminio satinado sostenido por 4 muelles invisibles y luminaria equipada con alimentador, con las siguientes características:
+Flujo lumen real [lm]: 6200
+Potencia de luminaria [W]: 60 W
+Eficacia luminosa [lm/W]: 103
+CRI: 80
+Temperatura de color [K]: 4000
+Grado de protección IP: IP20
+Impact resistance / impact energy: IK07 2J xx5
+Clase de protección: I
+Óptica: S/W - Simétrica ancha
+Peso neto [kg]:
+4.299
+Longitud global [mm]: 1498
+Anchura global [mm]: 285
+Altura global [mm]: 57
+Características mecánicas
+Forma: Rectangular
+Material de la carcasa: Aluminio
+Material del difusor:
+Transparent plastic
+Características eléctricas
+Tipo de alimentación: AC
+Tensión de entrada [V AC]: 220/240
+Frecuencia de entrada [Hz]: 50/60
+Factor de potencia / COS F: >0.9
+Corriente de arranque [A/µs]: 50 / 280
+Incluso desmontaje de la luminaria existente, totalmente equipada, instalación y conexionado, según REBT-02.|
+~D|D18NACA0160
+|M01B0070\\0.6
+\M01B0080\\0.6
+\E17ACC0150\\1
+\|
+~C|E17ACC0150|ud|Luminaria LED RONDA+LED 2X de GEWISS|102|160114|3|
+~T|E17ACC0150|Luminaria LED RONDA+LED 2X de GEWISS|
+~C|CAP_04#||FONTANERÍA|3473.42|160425|0|
+~T|CAP_04#|FONTANERÍA|
+~D|CAP_04#
+|D14ABCA0040\\1
+\D14DA0010\\2
+\D15LC0010\\1
+\|
+~C|D14ABCA0040|ud|Instalac agua fría en BAÑO PMR y BAÑO 3 PB TERRAIN|1136.76|160425|0|
+~T|D14ABCA0040|Instalación de agua fría en BAÑO PMR y BAÑO 3, con tubería de polibutileno, PB, UNE-EN ISO 15876, TERRAIN o equivalente, clase 2, PN 10; empotrada, según planos, incluso accesorios, apertura y sellado de rozas, pequeño material y ayudas de albañilería. Totalmente terminada, probada y funcionando, según C.T.E. DB HS-4, Decreto 134/2011 Consejería de Industria y UNE-ENV 12108.|
+~D|D14ABCA0040
+|E24AEA0020\\14
+\E24AEA0040\\10
+\A10A0040\\1
+\A10A0050\\1
+\E01NA0040\\1
+\A07B0010\\17
+\M01B0050\\7.8
+\M01B0060\\7.8
+\|
+~C|E24AEA0020|m|Tuberia polibutileno TERRAIN D 16 mm|2.62||3|
+~T|E24AEA0020|Tuberia polibutileno DN(exterior) 16 mm, e=1,8 mm, serie 4, UNE EN ISO 15876-2, TERRAIN|
+~C|E24AEA0040|m|Tuberia polibutileno TERRAIN D 25 mm|5.02|280607|3|
+~T|E24AEA0040|Tuberia polibutileno DN(exterior) 25 mm, e=2,3 mm, serie 5, UNE EN ISO 15876-2, TERRAIN|
+~C|A10A0040|ud|Accesorios tub. polibutileno (PB) TERRAIN DN 16 mm vivienda tipo 2 dormit.|263.25||0|
+~T|A10A0040|Accesorios de tubería de polibutileno (PB) UNE EN ISO 15876-3, TERRAIN DN 16 mm en vivienda tipo 2 dormitorios (baño, cocina y solana).|
+~D|A10A0040
+|E24AFA0020\\27
+\E24AFA0410\\64
+\E24AFA0220\\11
+\E24AFA0340\\73
+\E24GC0045\\4
+\|
+~C|E24AFA0020|ud|Codo PB a 90º D 16 mm TERRAIN|2.75||3|
+~T|E24AFA0020|Codo PB a 90º D 16 mm, UNE EN ISO 15876-3, TERRAIN|
+~C|E24AFA0410|ud|Abraz. p/ tubo de PB de 16 mm con taco TERRAIN|0.37||3|
+~T|E24AFA0410|Abraz. p/ tubo de PB de 16 mm con taco TERRAIN|
+~C|E24AFA0220|ud|Codo latón niquel. transic. PB rosca hembra 16x1/2" TERRAIN|7.13||3|
+~T|E24AFA0220|Codo latón niquelado para transición PB a rosca hembra 16x1/2", UNE EN ISO 15876-3, TERRAIN|
+~C|E24AFA0340|ud|Casquillo de plástico D 16 mm TERRAIN|0.25||3|
+~T|E24AFA0340|Casquillo de plástico D 16 mm, UNE EN ISO 15876-3, TERRAIN|
+~C|E24GC0045|ud|LLave regul oculta 16 mm p/tub PB TERRAIN|17.16||3|
+~T|E24GC0045|LLave regulación oculta 16 mm para tub. polibutileno TERRAIN.|
+~C|A10A0050|ud|Accesorios tub. polibutileno (PB) TERRAIN DN 25 mm vivienda tipo 2 dormit.|443.44||0|
+~T|A10A0050|Accesorios de tubería de polibutileno (PB) UNE EN ISO 15876-3, TERRAIN DN 25 mm en vivienda tipo 2 dormitorios (baño, cocina y solana).|
+~D|A10A0050
+|E24AFA0040\\32
+\E24AFA0430\\36
+\E24AFA0250\\4
+\E24AFA0370\\105
+\E24AFA0150\\3
+\E24AFA0130\\9
+\E24GC0055\\5
+\E24AFA0460\\6
+\|
+~C|E24AFA0040|ud|Codo PB a 90º D 25 mm TERRAIN|4.03||3|
+~T|E24AFA0040|Codo PB a 90º D 25 mm, UNE EN ISO 15876-3, TERRAIN|
+~C|E24AFA0430|ud|Abraz. p/ tubo de PB de 25 mm con taco TERRAIN|0.45||3|
+~T|E24AFA0430|Abraz. p/ tubo de PB de 25 mm con taco TERRAIN|
+~C|E24AFA0250|ud|Codo latón niquel. transic. PB rosca hembra 25x1/2" TERRAIN|12.16||3|
+~T|E24AFA0250|Codo latón niquelado para transición PB a rosca hembra 25x1/2", UNE EN ISO 15876-3, TERRAIN|
+~C|E24AFA0370|ud|Casquillo de plástico D 25 mm TERRAIN|0.33||3|
+~T|E24AFA0370|Casquillo de plástico D 25 mm, UNE EN ISO 15876-3, TERRAIN|
+~C|E24AFA0150|ud|T a 90º de PB de bocas iguales D 25 mm TERRAIN|5.89||3|
+~T|E24AFA0150|T a 90º de PB de bocas iguales D 25 mm, UNE EN ISO 15876-3, TERRAIN|
+~C|E24AFA0130|ud|T a 90º de PB reducida 25x25x16 mm TERRAIN|5.84|290607|3|
+~T|E24AFA0130|T a 90º de PB reducida 25x25x16 mm, UNE EN ISO 15876-3, TERRAIN|
+~C|E24GC0055|ud|LLave regul oculta 25 mm p/tub PB TERRAIN|26.12||3|
+~T|E24GC0055|LLave regulación oculta 25 mm para tub. polibutileno TERRAIN.|
+~C|E24AFA0460|ud|Soporte guía para tes y codos de latón TERRAIN|2.36||3|
+~T|E24AFA0460|Soporte guía para tes y codos de latón TERRAIN|
+~C|E01NA0040|ud|Tubo de silicona de 50 g.|10.1||3|
+~T|E01NA0040|Tubo de silicona de 50 g.|
+~C|M01B0050|h|Oficial fontanero|17.66||1|
+~T|M01B0050|Oficial fontanero|
+~C|M01B0060|h|Ayudante fontanero|16.74||1|
+~T|M01B0060|Ayudante fontanero|
+~C|D14DA0010|ud|Depós. agua cilíndrico PEHD 230 l Cadeca|496.43||0|
+~T|D14DA0010|Depósito cilíndrico de polietileno, Cadeca o equivalente, de 230 l con tapa, incluso racores de conexión, válvula de flotador D 3/4", llaves de compuerta de D 3/4" a la entrada y salida del mismo, llave de retención de 3/4", p.p. de tubería de 22 mm (3/4") y pequeño material. Instalado. Según C.T.E. DB HS-4. La unidad incluye el desmontaje de los depósitos existentes y su retirada, así como la instalación necesaria hasta la nueva ubicación, ejecución de bancada para su asiente. Funcionando.|
+~D|D14DA0010
+|M01B0050\\5
+\M01B0060\\5
+\E24FA0010\\1
+\E24HB0020\\1
+\E24AEA0030\\1
+\E24GA0170\\2
+\E24HA0010\\1
+\E24HA0020\\1
+\E24GD0020\\1
+\M01A0010\\2
+\M01A0030\\2
+\A03A0080\\0.3
+\|
+~C|E24FA0010|ud|Depósito polietileno cilíndr y tapa 230 l Cadeca|161||3|
+~T|E24FA0010|Depósito polietileno (PEHD) cilínd. y tapa 230 l Cadeca|
+~C|E24HB0020|ud|Flotador latón y boya plástico 3/4 "|12.1||3|
+~T|E24HB0020|Flotador latón y boya plástico 3/4 "|
+~C|E24AEA0030|m|Tuberia polibutileno TERRAIN D 22 mm|4.17||3|
+~T|E24AEA0030|Tuberia polibutileno DN(exterior) 22 mm, e=2,0 mm, serie 5, UNE EN ISO 15876-2, TERRAIN|
+~C|E24GA0170|ud|Válvula de compuerta PN16 3/4", Itap|13.66||3|
+~T|E24GA0170|Válvula de compuerta PN16 3/4", Itap|
+~C|E24HA0010|ud|Racor 3/4" entrada depósito|1.98||3|
+~T|E24HA0010|Racor 3/4" entrada depósito|
+~C|E24HA0020|ud|Racor salida depósito 3/4"|2.01||3|
+~T|E24HA0020|Racor salida depósito 3/4"|
+~C|E24GD0020|ud|Válvula de retención 3/4", York Itap|7.93||3|
+~T|E24GD0020|Válvula de retención 3/4", York Itap|
+~C|D15LC0010|ud|Termo Híbrido LYDOS HYBRID 80 WiFi, ARISTON|1242.64|121121|0|
+~T|D15LC0010|Termo híbrido modelo LYDOS HYBRID 80 WiFi, ARISTON o equivalente, con tecnología híbrida resistencia eléctrica, formado por: bomba de calor que permite alcanzar una calificación energética A y un ahorro del 50% con respecto a un termo eléctrico convencional de la misma capacidad, calderín con capacidad 80 litros, con doble ánodo sin mantenimiento, potencia eléctrica del compresor 190W, resistencia eléctrica de 1.200W, dimensiones: altura 1009 mm, diámetro 465 mm, función WiFi para apagar, encender y regular desde cualquier lugar con la App, función i-Memory para memorizar los hábitos de consumo, para autoprogramarse y combinar dos energías utilizando las tecnologías de bomba de calor y resistencia eléctrica simultáneamente, para proporcionar la máxima eficiencia, función antilegionela, incluye depósito de recogida de condensados con display de notificación de nivel de llenado, grupo de seguridad hidraúlico, accesorios de montaje, instalado y probado.|
+~D|D15LC0010
+|M01B0050\\3
+\M01B0060\\3
+\E20CD0010\\1
+\E20CE0080\\1
+\E20CE0110\\1
+\E20CE0090\\1
+\E20CE0100\\1
+\E24HA0030\\2
+\E24GG0020\\2
+\|
+~C|E20CD0010|ud|Termo Híbrido, LYDOS HYBRID 80 WIFI, ARISTON|973|190110|3|
+~T|E20CD0010|Termo híbrido con tecnología híbrida resistencia eléctrica, con bomba de calor que permite alcanzar una calificación energética A y un ahorro del 50% con respecto a un termo eléctrico convencional de la misma capacidad, calderín de 80 litros, doble ánodo de protección del calderín, uno de magnesio y otro activo PROTECH que sin mantenimiento, potencia eléctrica absorbida media del compresor 190W, resistencia eléctrica de 1.200W, dimensiones: altura 1009 mm, diámetro 465 mm, función WiFi que permite apagar, encender y regular el termo híbrido desde cualquier lugar con la App, función i-Memory que memoriza los hábitos de consumo para autoprogramarse y combinar dos energías paa proporcionar confort y ahorro, modo de funcionamiento del equipo que trabajará con la bomba de calor y si es necesario, también con la resistencia eléctrica, modelo LYDOS HYBRID 80 WIFI, ref. 3629064, ARISTON|
+~C|E20CE0080|ud|Depósito recog. condensados LYDOS, ARISTON|67|121121|3|
+~T|E20CE0080|Depósito de recogida de condensados, LYDOS, ref. 3629055 de ARISTON|
+~C|E20CE0110|ud|Kit de 5 soportes universal INSTAFIX, ARISTON|50|121121|3|
+~T|E20CE0110|Kit de 5 soportes universal INSTAFIX, ref. 3208080 de ARISTON|
+~C|E20CE0090|ud|Grupo segurid. hidraúlico 1/2" LYDOS, ARISTON|34|121121|3|
+~T|E20CE0090|Grupo de seguridad hidraúlico 1/2", LYDOS, ref. 877084 de ARISTON|
+~C|E20CE0100|ud|Embudo sifón grupo seguridad 1", LYDOS, ARISTON|6|121121|3|
+~T|E20CE0100|Embudo sifón grupo seguridad 1", LYDOS, ref. 877086 de ARISTON|
+~C|E24HA0030|ud|Flexible de acero inox. 30 cm|1.72||3|
+~T|E24HA0030|Flexible de acero inox. 30 cm|
+~C|E24GG0020|ud|Llave de escuadra M/M 1/2x1/2 Arco|3|130214|3|
+~T|E24GG0020|Llave de escuadra M/M 1/2x1/2 Arco|
+~C|CAP_09#||SANEAMIENTO|2027.97|140525|0|
+~T|CAP_09#|SANEAMIENTO|
+~D|CAP_09#
+|D14FAA0040\\1
+\D04AB0070\\15
+\D04BA0050\\2
+\|
+~C|D14FAA0040|ud|Instalación desagües BAÑO PMR y BAÑO 3, PVC-U TERRAIN.|714.78|160425|0|
+~T|D14FAA0040|Instalación de desagües en interior de local (BAÑO PMR y BAÑO 3) con tubería PVC-U, clase B, UNE-EN 1329-1, TERRAIN o equivalente, empotrada, según planos, incluso p.p. de tubería, accesorios, pequeño material, apertura y sellado de rozas y ayudas de albañilería. Totalmente terminada, probada y funcionando, según , según C.T.E. DB HS-5 y UNE-ENV 13801. Se conectará con la existente en el exterior del edificio, justo a la salida de los aseos.|
+~D|D14FAA0040
+|E28CA0230\\11
+\E28CA0250\\9
+\A10A0030\\1
+\E28CC0890\\13
+\E28CC0900\\6
+\A07B0010\\6.5
+\E01NA0020\\0.6
+\E01NA0030\\1.2
+\M01B0050\\6
+\M01B0060\\6
+\|
+~C|E28CA0230|m|Tub. PVC-U aguas resid. clase B D 50 mm, TERRAIN|7.3||3|
+~T|E28CA0230|Tubería PVC-U aguas residuales DN(exterior) 50 mm e=3,0 mm, UNE EN 1329-1, clase B, TERRAIN|
+~C|E28CA0250|m|Tub. PVC-U aguas resid. clase B D 110 mm, TERRAIN|16.93||3|
+~T|E28CA0250|Tubería PVC-U aguas residuales DN(exterior) 110 mm e=3,2 mm, UNE EN 1329-1, clase B, TERRAIN|
+~C|A10A0030|ud|Accesorios tubería PVC TERRAIN.|210.93||0|
+~T|A10A0030|Accesorios de tubería de PVC TERRAIN, en vivienda tipo 4 dormitorios (dos baños, cocina y solana).|
+~D|A10A0030
+|E28CC0180\\18
+\E28CC0290\\7
+\E28CC0190\\8
+\E28CC0300\\5
+\E28IAA0040\\2
+\E28CC0590\\2
+\E28CC0210\\3
+\E28CC0480\\4
+\E28CC0370\\3
+\E28CC0490\\3
+\E28JBB0050\\1
+\|
+~C|E28CC0180|ud|Codo 92° PVC-U, D 40 mm, TERRAIN|1.76||3|
+~T|E28CC0180|Codo 92° PVC-U, D 40 mm, UNE EN 1329-1, TERRAIN|
+~C|E28CC0290|ud|Codo 135° PVC-U, D 40 mm, TERRAIN|1.45||3|
+~T|E28CC0290|Codo 135° PVC-U, D 40 mm, UNE EN 1329-1, TERRAIN|
+~C|E28CC0190|ud|Codo 92° PVC-U, D 50 mm, TERRAIN|2.27||3|
+~T|E28CC0190|Codo 92° PVC-U TERRAIN, D 50 mm, UNE EN 1329-1, TERRAIN|
+~C|E28CC0300|ud|Codo 135° PVC-U, D 50 mm, TERRAIN|1.92||3|
+~T|E28CC0300|Codo 135° PVC-U, D 50 mm, UNE EN 1329-1, TERRAIN|
+~C|E28IAA0040|ud|Bote sifónico TERRAIN 4 bocas tapa ciega acero inox registr D 110 mm|21.36||3|
+~T|E28IAA0040|Bote sifónico TERRAIN 4 bocas tapa ciega acero inoxidable, registrable D 110 mm|
+~C|E28CC0590|ud|Conect. recto inod. PVC-U, goma D 110 mm, TERRAIN|9.58||3|
+~T|E28CC0590|Conectador recto inodoro PVC-U y goma, D 110 mm, UNE EN 1329-1, TERRAIN|
+~C|E28CC0210|ud|Codo 92° PVC-U, D 110 mm, alto impacto, TERRAIN|8.28||3|
+~T|E28CC0210|Codo 92° PVC-U, D 110 mm, UNE EN 1329-1, alto impacto, TERRAIN|
+~C|E28CC0480|ud|Injerto PVC-U, 110x50 mm, TERRAIN|3.1||3|
+~T|E28CC0480|Injerto PVC-U, 110x50 mm, UNE EN 1329-1, TERRAIN|
+~C|E28CC0370|ud|Te 3 bocas PVC-U, D 50 mm, TERRAIN|2.92||3|
+~T|E28CC0370|Te 3 bocas PVC-U, D 50 mm, UNE EN 1329-1, TERRAIN|
+~C|E28CC0490|ud|Reducción de PVC-U, 50x40 mm, TERRAIN|1.29||3|
+~T|E28CC0490|Reducción de PVC-U, 50x40 mm, UNE EN 1329-1, TERRAIN|
+~C|E28JBB0050|ud|Sumidero sifónico plano D 50 mm, TERRAIN|29.59||3|
+~T|E28JBB0050|Sumidero sifónico plano D 50 mm, TERRAIN|
+~C|E28CC0890|ud|Abrazadera tubo D 40 mm|0.84||3|
+~T|E28CC0890|Abrazadera tubo D 40 mm|
+~C|E28CC0900|ud|Abrazadera tubo D 50 mm|0.88||3|
+~T|E28CC0900|Abrazadera tubo D 50 mm|
+~C|E01NA0020|ud|Líquido limpiador PVC, TERRAIN|7.59||3|
+~T|E01NA0020|Líquido limpiador PVC, 500 cc, TERRAIN|
+~C|E01NA0030|ud|Líquido soldador PVC, TERRAIN|16.05||3|
+~T|E01NA0030|Líquido soldador PVC, 500 cc, TERRAIN|
+~C|D04AB0070|m|Tub. saneam. exter. PVC-U, D160 e=4,0 TERRAIN i/excav. y relleno|47.58||0|
+~T|D04AB0070|Tubería de saneamiento SN-4, de PVC-U, UNE-EN 1401-1, TERRAIN o equivalente, de D 160 mm y 4,0 mm de espesor, con junta elástica, enterrada en zanja, con p.p. de piezas especiales, incluso excavación con extracción de tierras al borde, solera de arena de 10 cm de espesor, colocación de la tubería, relleno y compactación de la zanja con arena volcánica, carga y transporte de tierras a vertedero. Totalmente instalada y probada, según C.T.E. DB HS-5 y UNE-ENV 13801.|
+~D|D04AB0070
+|M01A0010\\0.2
+\M01A0030\\0.2
+\E28EBB0030\\1
+\E01CA0020\\0.066
+\A06B0010\\0.33
+\A06C0010\\0.28
+\A06D0020\\0.33
+\|
+~C|E28EBB0030|m|Tub. PVC-U saneam. D 160 mm j. elást. SN-4, TERRAIN|24.86||3|
+~T|E28EBB0030|Tubería PVC-U saneamiento D 160 mm junta elástica, e=4,0 mm, UNE EN 1401-1, serie SN-4, TERRAIN|
+~C|A06B0010|m³|Excavación en zanjas y pozos.|13.01||0|
+~T|A06B0010|Excavación en zanjas y pozos en cualquier clase de terreno con extracción de tierras al borde.|
+~D|A06B0010
+|M01A0030\\0.1
+\QAA0020\\0.3
+\|
+~C|QAA0020|h|Retroexcavadora 72 kW|37.87||2|
+~T|QAA0020|Retroexcavadora sobre ruedas, 72 kW, peso en orden de trabajo 8140 kg|
+~C|A06C0010|m³|Relleno de zanjas con arena volcánica.|27.98||0|
+~T|A06C0010|Relleno de zanjas con arena volcánica, compactado por capas de 30 cm de espesor al proctor modificado del 95 %, incluso extendido, refino y riego.|
+~D|A06C0010
+|M01A0030\\0.26
+\E01CD0030\\1
+\E01E0010\\0.2
+\QAA0020\\0.02
+\QBD0020\\0.05
+\|
+~C|E01CD0030|m³|Picón de relleno, garbancillo grueso|22.11||3|
+~T|E01CD0030|Picón de relleno, garbancillo grueso (trasdós de muros, jardines...)|
+~C|QBD0020|h|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|6.96||2|
+~T|QBD0020|Compactador manual, tipo pequeño de rodillo vibrante de 0,60 t|
+~C|A06D0020|m³|Carga mecánica, transporte tierras vertedero, camión, máx. 10 km|5.37||0|
+~T|A06D0020|Carga mecánica y transporte de tierras a vertedero, con camión de 18 Tn, con un recorrido máximo de 10 Km.|
+~D|A06D0020
+|QAA0070\\0.015
+\QAB0030\\0.12
+\|
+~C|QAA0070|h|Pala cargadora sobre neumáticos, 96 kW|44.83||2|
+~T|QAA0070|Pala cargadora sobre neumáticos, 96 kW, peso en orden de trabajo 10968 kg|
+~C|QAB0030|h|Camión basculante 15 t|39.15||2|
+~T|QAB0030|Camión basculante 15 t|
+~C|D04BA0050|ud|Arqueta 50x50 horm. fck 15 N/mm² tapa fund. dúctil|270.19||0|
+~T|D04BA0050|Arqueta de registro de 50x50 cm, de dimensiones interiores y altura variable entre 50 y 80 cm, constituída por paredes de hormigón en masa de fck=15 N/mm² de 12 cm de espesor, solera de hormigón en masa de fck=10 N/mm² de 10 cm de espesor, con aristas y rincones a media caña, y registro peatonal B-125 s/UNE EN 124, de fundición dúctil EJ-Norinco o equivalente, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos, según C.T.E. DB HS-5.|
+~D|D04BA0050
+|M01A0010\\3
+\M01A0030\\3
+\A03A0030\\0.195
+\A03A0010\\0.055
+\A05AG0020\\1.3
+\E28BAA0110\\1
+\A06B0010\\0.689
+\A06D0020\\0.471
+\|
+~C|A03A0030|m³|Hormigón en masa de fck= 15 N/mm²|118.04||0|
+~T|A03A0030|Hormigón en masa de fck= 15 N/mm², árido machaqueo 16 mm máx., confeccionado con hormigonera.|
+~D|A03A0030
+|M01A0030\\2
+\E01BA0040\\0.27
+\E01CA0010\\0.62
+\E01CB0070\\1.25
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|A03A0010|m³|Hormigón en masa de fck= 10 N/mm²|111.34||0|
+~T|A03A0010|Hormigón en masa de fck= 10 N/mm², árido machaqueo 32 mm máx., confeccionado con hormigonera.|
+~D|A03A0010
+|M01A0030\\2
+\E01BA0040\\0.225
+\E01CA0010\\0.6
+\E01CB0090\\1.2
+\E01E0010\\0.2
+\QAD0010\\0.5
+\|
+~C|E01CB0090|t|Arido machaqueo 16-32 mm|19.5||3|
+~T|E01CB0090|Arido machaqueo 16-32 mm|
+~C|A05AG0020|m²|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|20.98||0|
+~T|A05AG0020|Encofrado y desencof. en paredes de arquetas, cámaras y sótanos.|
+~D|A05AG0020
+|M01A0010\\0.47
+\M01A0030\\0.47
+\E01IB0010\\0.013
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E28BAA0110|ud|Tapa redonda y marco cuadrado Ø 350 mm, fundición dúctil, B-125, TC 500, EJ-NORINCO|100.2|300317|3|
+~T|E28BAA0110|Tapa redonda y marco cuadrado de fundición dúctil, clase B-125, cumpliendo norma EN-124, con medidas exteriores de marco 500x500x30 mm y hueco libre de Ø 350 mm, certificado AENOR, peso del conjunto tapa y marco de 19 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref TC 250, de EJ-NORINCO|
+~C|CAP_15#||SANITARIOS Y ACCESORIOS|6133.3|140525|0|
+~T|CAP_15#|SANITARIOS Y ACCESORIOS|
+~D|CAP_15#
+|D15DI0010\\1
+\D15FE0070\\1
+\D15DA0020\\2
+\D15FA0200\\1
+\D15PB0160\\2
+\D15PI0040\\3
+\D15PH0020\\2
+\D15PE0010\\2
+\ost1\\1
+\|
+~C|D15DI0010|ud|Lavab mural porcel bl y grifer monom p/PMR, Inda|307.46||0|
+~T|D15DI0010|Lavabo mural ergonómico de porcelana vitrificada, para personas con movilidad reducida, Inda o equivalente, color blanco, de 66x52 cm, incluso i/bastidor reclinable manual, sifón flexible, válvula de desagüe,  flexibles con llaves de escuadra. Instalado, con grifería monomando de lavabo, cromada, con palanca clínica para discapacitados, Inda o equivalente.|
+~D|D15DI0010
+|M01B0050\\1.5
+\M01B0060\\1.5
+\E03AJ0020\\1
+\E24GG0010\\2
+\E15IA0020\\1
+\|
+~C|E03AJ0020|ud|Lavabo gres p/PMR bl 64x55 cm, sin rebosadero, Blue, GALA|158||3|
+~T|E03AJ0020|Lavabo gres p/personas con movilidad reducida, blanco 64x55 cm, sin rebosadero y con juego de fijación, instalación mural, Blue de GALA|
+~C|E24GG0010|ud|Llave escuadra M/M 1/2x3/8" Arco|2.43|281213|3|
+~T|E24GG0010|Llave escuadra M/M 1/2x3/8" Arco|
+~C|E15IA0020|ud|Grifería monom lavabo cr p/PMR, Blue, Gala|93||3|
+~T|E15IA0020|Grifería monomando lavabo cromada c/palanca clínica p/personas con movilidad reducida, Blue de Gala|
+~C|D15FE0070|ud|Inod p/PMR, porcelana bl, 50x38 cm i/cist y asiento c/tapa, MEDICLINICS|565.27|130214|0|
+~T|D15FE0070|Inodoro de porcelana vitrificada p/discapacitados de 50x38 cm, con cisterna de alta, MEDICLINICS o equivalente, color blanco, incluso elementos de fijación y codo de evacuación, mecanismo, asiento y tapa, mando neumático de ubicación libre para accionamiento cisterna, incluso sellado con silicona, instalado y funcionando. Tapa e inodoro con abertura que permite la higiene íntima.|
+~D|D15FE0070
+|M01B0050\\1
+\M01B0060\\1
+\E03DG0420\\1
+\E24HA0080\\1
+\E24GG0010\\1
+\E18JA0305\\0.008
+\|
+~C|E03DG0420|ud|Inod p/PMR bl 50x38 cm i/cist y asiento c/tapa, MEDICLINICS|527|030114|3|
+~T|E03DG0420|Inodoro porcelana vitrificada p/personas con movilidad reducida, blanco 50x38 cm, salida vertical, ref.- D0204/01, cisterna (tanque alto, 9 litros, con pulsador y tubo de conexión) ref.- D0123/01 y asiento con tapa de madera en blanco, ref.- D0565/01, de MEDICLINICS.|
+~C|E24HA0080|ud|Flexible H-H 3/8x3/8 de 35 cm Tucai|1.38|281213|3|
+~T|E24HA0080|Flexible H-H 3/8x3/8 de 35 cm Tucai|
+~C|E18JA0305|l|Masilla poliuretano, PUMALASTIC-PU|7.6|240414|3|
+~T|E18JA0305|Masilla monocomponente en base poliuretano para sellar y pegar, de 600 ml, PUMALASTIC-PU, Grupopuma|
+~C|D15DA0020|ud|Lavab 60 cm pedest porcel bl DuraSyle, DURAVIT, i/grifer GRB|383.59|280416|0|
+~T|D15DA0020|Lavabo con pedestal de porcelana vitrificada DuraSyle, DURAVIT o equivalente, color blanco 60 cm, incluso elementos de fijación, válvula de desagüe, flexible con llave de escuadra, sin sifón, con grifería monomando de lavabo GRB Prime o equivalente.|
+~D|D15DA0020
+|M01B0050\\1
+\M01B0060\\1
+\E03AB0110\\1
+\E28ICA0100\\1
+\E24GG0010\\2
+\E15AD0025\\1
+\|
+~C|E03AB0110|ud|Lavabo y pedestal de porcelana DuraSyle, 60x44 cm|289|250416|3|
+~T|E03AB0110|Lavabo mural de porcelana DuraSyle, 60x44 cm, con set de fijación, de Duravit|
+~C|E28ICA0100|ud|Válvula lavabo-bidé 1 1/2x70 C-76 Clearplast|3.88|040114|3|
+~T|E28ICA0100|Válvula lavabo-bidé 1 1/2x70 C-76 Clearplast|
+~C|E15AD0025|ud|Grifería monom lavabo GRB Prime cr|51.45|220313|3|
+~T|E15AD0025|Grifería monomando lavabo GRB Prime ecológico, cromo|
+~C|D15FA0200|ud|Inodoro porcel blanco Elia, GALA|266.27|130214|0|
+~T|D15FA0200|Inodoro de porcelana vitrificada de tanque bajo, Elia GALA o equivalente, color blanco, incluso tanque y tapa, asiento con tapa ABS, mecanismo de descarga, juego de fijación y codo de evacuación, llave de escuadra y latiguillo flexible, colocado mediante tacos y tornillos al solado, incluso sellado con silicona, instalado y funcionando.|
+~D|D15FA0200
+|M01B0050\\1
+\M01B0060\\1
+\E03DA0705\\1
+\E24HA0080\\1
+\E24GG0010\\1
+\E18JA0305\\0.008
+\|
+~C|E03DA0705|ud|Inodoro Elia bl i/tanque, tapa, mecan, asiento y fij, GALA|228||3|
+~T|E03DA0705|Inodoro, Elia blanco, i/tanque, tapa, mecanismo de doble pulsador, asiento ABS y fijación, GALA|
+~C|D15PB0160|ud|Asidero abatible c/portarrollos 90º, p/PMR, acero inox., CAPIMORA|112|090913|0|
+~T|D15PB0160|Asidero abatible, Ø 30 mm, para personas de movildad reducida, sistema antideslizante y portarrollos con ángulo de 90º, acero inoxidable 70x16 cm, ref.- 4808000, de CAPIMORA o equivalente, colocado, incluso elementos de fijación.|
+~D|D15PB0160
+|E03RF0580\\1
+\M01A0010\\0.4
+\|
+~C|E03RF0580|ud|Asidero abatible con portarrollo 70 cm en acero inox pulido, ref.- 4808000, CAPIMORA|104.99||3|
+~T|E03RF0580|Asidero abatible, Ø 30 mm, sistema antideslizante y portarrollos con ángulo de 90º, acero inoxidable 70x16 cm, para derecha o izquierda ref.- 4808000 de CAPIMORA.|
+~C|D15PI0040|ud|Espejo reclinable-regulable p/PMR 500x700 mm cristal seguridad, CAPIMORA|159.4|090913|0|
+~T|D15PI0040|Espejo reclinable-regulable, sin marco inoxidable, para personas de movilidad reducida 500x700 mm en cristal de seguridad, ref.- 4901060, de CAPIMORA o equivalente, incluso elementos de fijación. Colocado.|
+~D|D15PI0040
+|E03RN0120\\1
+\M01A0010\\0.4
+\|
+~C|E03RN0120|ud|Espejo reclinable y regulable sin marco 50x70 cm, ref.- 4901060, CAPIMORA|152.39||3|
+~T|E03RN0120|Espejo reclinable-regulable sin marco inoxidable, para personas de movilidad reducida 500x700 mm en cristal de seguridad, ref.- 4901060 de CAPIMORA.|
+~C|D15PH0020|ud|Secadora manos aire caliente ABS MEDICLINICS.|98.46||0|
+~T|D15PH0020|Secadora de manos por aire caliente, modelo Smartflow de MEDICLINICS o equivalente, con carcasa de ABS y temporizador electrónico con pulsador, colocada incluso elementos de fijación.|
+~D|D15PH0020
+|E03RL0030\\1
+\M01A0010\\0.3
+\|
+~C|E03RL0030|ud|Secadora manos ABS, acab. blanco, mod smartflow, MEDICLINICS|93.2||3|
+~T|E03RL0030|Secadora de manos aire caliente, ABS, color blanco, temporizador y sensor de detección electrónico mod smartflow, ref.- M04A de MEDICLINICS.|
+~C|D15PE0010|ud|Dispensador papel higién industrial circular, acero inox, MEDICLINICS|73.88||0|
+~T|D15PE0010|Dispensador de papel higiénico industrial circular para adosar en pared, MEDICLINICS o equivalente, para rollo  de diámetro máximo 230 mm, acero inoxidable AISI 304 satinado, incluso elementos de fijación. Colocado.|
+~D|D15PE0010
+|E03RI0020\\1
+\M01A0010\\0.25
+\|
+~C|E03RI0020|ud|Dispens papel higién p/rollo d/ máximo 230 mm, acero inox, MEDICLINICS|69.5||3|
+~T|E03RI0020|Dispensador papel higiénico industrial para adosar a la pared, rollo diámetro máximo 230 mm, acero inoxidable AISI 304 satinado, ref.- PR2783CS de MEDICLINICS.|
+~C|ost1|ud|Suministro de baño ostomizado BañOstom|3001.6|180425|0|
+~T|ost1|Suministro de baño ostomizado BañOstom, o equivalente, de 725 mm de ancho x 640 mm de profundidad x 1645 de largo, fabricado con material sintético, solido y resistente, apto para uso sanitario, con ancho suficiente de apoyo para el material de reemplazo, altura de mostrador de encimera calculada para el vaciado y enjuage de la bolsa. Inodoro integrado de cerámica y la operacion es con un controlador neumático remoto de 3 o 6 litros de agua por descarga, colocado en la parte frontal de la encimera para facilitar el acceso. Se incluye cisterna empotrada, bastidor para la cisterna, pulsador remoto, taza de inodoro suspendida, mueble realizado en material sintético, enjuagador, espejo, piezas especiales de montaje, dos ganchos, dispensador de jabón y portarrollos de papel. Totalmente instalado y funcionando, incluso conección de agua fría y caliente sobrepuesta desde falso techo.|
+~D|ost1
+|ostom1\\1
+\M01B0050\\1.5
+\M01B0060\\1.5
+\|
+~C|ostom1|ud|Baño ostomizado BañOstom|2950|180425|3|
+~T|ostom1|Baño ostomizado BañOstom|
+~C|CAP_06#||CUBIERTAS E IMPERMEABILIZACIONES|13214.65|160425|0|
+~T|CAP_06#|CUBIERTA|
+~D|CAP_06#
+|D09KB0100\\123.86
+\D09AAB0200\\14.06
+\D09IAAB0050\\123.43
+\D09H0100\\9.945
+\|
+~C|D09KB0100|m²|Sistema p/cub. plana, invert. bicapa, adherida, transitable, acab.(no incluido), CHOVA|56.78|290416|0|
+~T|D09KB0100|Sistema para cubierta plana transitable, no ventilada, con solado fijo, tipo invertida, pendiente del 1% al 5%, para tráfico peatonal privado y público, CHOVA o equivalente, compuesta de: formación de pendientes: hormigón aligerado de cemento y picón fino, con espesor medio de 10 cm, acabado con 2 cm de mortero 1:6 de cemento fratasado; impermeabilización bicapa adherida: lámina de betún modificado con elastómero SBS, LBM(SBS)-30-FV, POLITABER VEL 30, colocada con emulsión asfáltica aniónica sin cargas, tipo EB, SUPERMUL, y lámina de betún modificado con elastómero SBS, LBM(SBS)-40-FP, POLITABER COMBI 40 adherida a la anterior con soplete, sin coincidir sus juntas; capa separadora bajo protección: geotextil no tejido compuesto por fibras de poliéster unidas por agujeteado, GEOFIM 200, (200 g/m²); capa de protección: mortero de cemento M-5 de 4 cm de espesor que servirá de base para el posterior solado fijo (no incluido). Queda incluido el remate con todos los paramentes verticales.|
+~D|D09KB0100
+|M01A0010\\0.35
+\M01A0040\\0.35
+\D08AA0010\\1
+\A02A0110\\0.04
+\E18AA0415\\1.1
+\E18AA0420\\1.1
+\E18LAA0200\\0.3
+\E18HB0610\\1.05
+\|
+~C|M01A0040|h|Peón especializado|16.64|270112|1|
+~T|M01A0040|Peón especializado|
+~C|D08AA0010|m²|Formac pendientes cubiert horm ligero 10cm+2cm mort|21.76||0|
+~T|D08AA0010|Formación de pendientes en cubiertas con hormigón ligero de 10 cm de espesor medio, acabado con 2 cm de mortero 1:6 de cemento fratasado. Incluso p.p. de separadores de poliestireno expandido con elementos verticales, realización de maestras y formación de juntas de dilatación.|
+~D|D08AA0010
+|M01A0010\\0.3
+\M01A0030\\0.3
+\A03B0010\\0.1
+\A02A0040\\0.02
+\E02AA0110\\0.1
+\|
+~C|A02A0040|m³|Mortero 1:6 de cemento|120.43||0|
+~T|A02A0040|Mortero 1:6 de cemento y arena, M 5, confeccionado con hormigonera, s/RC-08.|
+~D|A02A0040
+|M01A0030\\2.4
+\E01BA0040\\0.25
+\E01CA0020\\1.1
+\E01E0010\\0.25
+\QAD0010\\0.5
+\|
+~C|E02AA0110|m²|Placa poliestireno expandido 15 kg/m³, e=30 mm|4.89||3|
+~T|E02AA0110|Placa poliestireno expandido 15 kg/m³, UNE-EN 13163, de resistencia térmica 0,75 m²K/W, resist. a compresión 65 kPa, e=30 mm, con marcado CE.|
+~C|A02A0110|m³|Mortero industrial M 5/GP CS III W1|253.39||0|
+~T|A02A0110|Mortero industrial seco M 5 (UNE-EN 998-2) / GP CS III W1 (UNE-EN 998-1), confeccionado con hormigonera, s/RC-08.|
+~D|A02A0110
+|M01A0030\\2.4
+\E01FG0080\\1400
+\E01E0010\\0.28
+\QAD0010\\0.5
+\|
+~C|E01FG0080|kg|Mortero seco M 5/GP CS III W1, p/enfosc. capa fina y coloc. bloques|0.15||3|
+~T|E01FG0080|Mortero industrial seco M 5 (UNE-EN 998-2) / GP CS III W1 (UNE-EN 998-1) p/uso corriente, conductividad térmica 0,47 W/mK, reacción al fuego Clase A1, con marcado CE, p/enfoscado capa fina hasta 1,5 cm y colocación de bloques|
+~C|E18AA0415|m²|Lám betún LBM(SBS)-40-FP, 4,0 kg, POLITABER COMBI 40, CHOVA|6.24|161120|3|
+~T|E18AA0415|Lámina de betún modificado con elastómero SBS, LBM(SBS)-40 FP, , masa nominal 4,0 kg/m2, con armadura de fieltro de poliéster no tejido y reforzado y estabilizado de 150 g/m2, con acabado interior y exterior plástico y coeficiente de difusión frente al gas radón 7x10-12 m2/s. Espesor > 2mm, según UNE-EN 13707, con marcado CE, POLITABER COMBI 40 CHOVA|
+~C|E18AA0420|m²|Lám betún LBM(SBS)-30-FV, 3,0 kg, POLITABER VEL 30, CHOVA|4.22|280416|3|
+~T|E18AA0420|Lámina de betún modificado con elastómero SBS, LBM(SBS)-30-FV de 2,5 mm de espesor, masa nominal 3,0 kg/m², con armadura de fieltro de fibra de vidrio de 160 g/m², de superficie no protegida, según UNE-EN 13707, con marcado CE, POLITABER VEL 30, CHOVA|
+~C|E18LAA0200|kg|Emulsión bituminosa aniónica tipo EB, SUPERMUL 25, CHOVA|1.79|280416|3|
+~T|E18LAA0200|Emulsión asfáltica aniónica con cargas tipo EB, consistencia viscosa y aplicación en frío. Formada por la dispersión de partículas de betún asfáltico en agua, con un agente emulsionante de carácter aniónico e incorporación de cargas minerales, según norma UNE 104231,  SUPERMUL  25, CHOVA|
+~C|E18HB0610|m²|Geotextil no tejido, GEOFIM 200, CHOVA|0.84|280416|3|
+~T|E18HB0610|Geotextil no tejido compuesto por fibras de poliéster unidas por agujeteado, con una resistencia a la tracción longitudinal de 2,82 kN/m, una resistencia a la tracción transversal de 2,11 kN/m, una apertura de cono al ensayo de perforación dinámica según UNE-EN ISO 13433 inferior a 40 mm, resistencia CBR a punzonamiento 0,52 kN y una masa superficial de 200 g/m², según UNE-EN 13252, con marcado CE, GEOFIM 200, CHOVA|
+~C|D09AAB0200|m²|Imp. cub. prot. pesada, bicapa, invert. adher, no trans, MORTERPLAS SBS FV 3+MORTERPLAS SBS FP 4 , SOPREMA (NT-01-09),|43.13|300315|0|
+~T|D09AAB0200|Impermeabilización bicapa invertida adherida al soporte destinada a ser protegida, para cubierta no transitable, sistema SOPREMA o equivalente, formada por: imprimación asfáltica >300 gr/m2 tipo EMUFAL PRIMER,  lámina de betún modificado con elastómeros SBS con armadura de fieltro de fibra de vidrio (FV)  MORTERPLAS SBS FV 3 kg, lámina superior totalmente adherida a la inferior de lámina de betún modificado con elastómeros SBS con armadura de fieltro de poliéster reforzado y estabilizado (FP)  MORTERPLAS SBS FP 4 kg, capa separadora geotextil no-tejido de fibras de poliéster tipo ROOFTEX V 200, capa de protección: mortero de cemento M-5 de 4 cm de espesor que servirá de base para el posterior elemento. Previamente se realizará un repaso a posibles grietas y fisuras existentes, así como realizacón de media caña en el encuetro con el paramento.|
+~D|D09AAB0200
+|M01A0010\\0.23
+\M01A0040\\0.23
+\E18LAA0100\\0.3
+\E18AA0340\\1.1
+\E18AA0370\\1.1
+\E18HB0410\\1.1
+\D08AA0010\\1
+\|
+~C|E18LAA0100|kg|Emulsión bituminosa aniónica tipo ED, EMUFAL PRIMER, SOPREMA|2.13|260315|3|
+~T|E18LAA0100|Emulsión bituminosa aniónica, tipo ED s/ UNE 104231, p/imprimación, rendimiento 0,15 a 0,35 kg/m², EMUFAL PRIMER, SOPREMA|
+~C|E18AA0340|m²|Lám betún LBM-30-FV, MORTERPLAS SBS FV 3 kg, SOPREMA|4.45|221018|3|
+~T|E18AA0340|Lámina de betún elastomérico SBS, no auto protegida, de elevado punto de reblandecimiento, con armadura de fieltro de fibra de vidrio (FV) y acabado en film termo fusible por ambas caras, LBM-30-FV, 3 kg, UNE-EN 13707, con marcado CE, MORTERPLAS SBS FV 3 kg, SOPREMA|
+~C|E18AA0370|m²|Lám betún LBM-40-FP, MORTERPLAS SBS FP 4 kg RADON, SOPREMA|6.53|071118|3|
+~T|E18AA0370|Lámina de betún elastomérico SBS, no auto protegida, con una flexibilidad a bajas temperaturas = -15ºC (según UNE 104410:2013), certificada como barrera al gas radón bajo ensayo 21080 por el Laboratorio de Radiactividad Ambiental de la Universidad de Cantabria (LaRUC), con coeficiente de difusión D (m2s-1) < 10-13 según ISO/DTS 11665-13 de elevado punto de reblandecimiento, con armadura de fieltro de poliéster (FP) y acabado en film termo fusible por ambas caras, LBM-40-FP, 4 kg, UNE-EN 13707, con marcado CE, MORTERPLAS SBS FP 4 kg, SOPREMA|
+~C|E18HB0410|m²|Geotextil de fibras poliéster 200 g/m², ROOFTEX V 200, SOPREMA|0.72|250315|3|
+~T|E18HB0410|Geotextil no-tejido de fibras de poliéster, de color verde, gramaje 200 g/m²,como capa separadora, filtrante, drenante y protectora en edificación, con marcado CE, ROOFTEX V 200, SOPREMA|
+~C|D09IAAB0050|m²|Colocación losa FILTRÓN de hormigón con base poliestireno extruido.|40.33|170425|0|
+~T|D09IAAB0050|Colocación losa de hormigón con base poliestireno extruido (XPS) de 6 cm. de espesor unido a una capa superior de mortero de cemento de 3,5 cm.(espesor total 95 mm), color gris, , según UNE-EN 13164, de resistencia térmica 1,50 m²K/W, reacción al fuego E, resist. a compresión >= 250 kPa, instalado.|
+~D|D09IAAB0050
+|M01A0010\\0.08
+\M01A0040\\0.08
+\1256LP\\4
+\|
+~C|1256LP|m²|DANOLOSA 50x50 e=95 mm|9.4|170425|3|
+~T|1256LP|DANOLOSA 50x50 e=95 mm|
+~C|D09H0100|m²|Imp. jardineras lám. caucho EPDM, HIDROSTAN 100, e=1,0 mm, solape normal c/adhesivo|21.43||0|
+~T|D09H0100|Impermeabilización de jardineras realizada con láminas de caucho E.P.D.M. (Etileno- Propileno-Dieno Monomero), HIDROSTAN 100 de Cidac o equivalente, de 1 mm de espesor, resistente al envejecimiento y a los rayos UV, con marcado CE según UNE-EN 13956 y UNE-EN 13967, solapadas entre sí con adhesivo AC 221 CIDAC, de caucho sintético modificado con resinas especiales y sellado de las uniones con masilla de caucho, incluso realización de encuentro con petos, cazoletas y puntos singulares, instalada según instrucciones de la casa suministradora. Colocada, rematada y probada, según C.T.E. DB HS-1.|
+~D|D09H0100
+|M01A0010\\0.122
+\M01A0030\\0.122
+\E18C0010\\1
+\E18LCC0040\\0.3
+\E18JA0280\\0.1
+\|
+~C|E18C0010|m²|Lámina de caucho EPDM e=1,0 mm, HIDROSTAN 100|12.71||3|
+~T|E18C0010|Lámina de caucho EPDM (Etileno- Propileno-Dieno Monomero), con marcado CE según UNE-EN 13956 y UNE-EN 13967, de 1,0 mm de espesor, HIDROSTAN 100 de Cidac|
+~C|E18LCC0040|l|Adhesivo de caucho sintético AC 221, Cidac|10.59|161208|3|
+~T|E18LCC0040|Adhesivo de caucho sintético modificado con resinas especiales, para unir láminas entre sí y pegar al soporte (rend. solape: 12 a 24 m/l en junta a=80 a 100 mm; rend. soporte: 1,5 a 2 m²/l), AC 221, Cidac|
+~C|E18JA0280|ud|Masilla de caucho, para sellados, Cidac|13.86|161208|3|
+~T|E18JA0280|Masilla de caucho (monocomponente elastomérico a base de polímero MS), cartucho de 300 cc, para sellar uniones de solapes y entregas en soporte (rend. 6 m/ud), Cidac|
+~C|CAP_08#||SOLADOS, ALICATADOS Y REVESTIMIENTO|19861.08|160425|0|
+~T|CAP_08#|SOLADOS|
+~D|CAP_08#
+|D11IBAC0100IO\\14.25
+\D12A0100\\47.246
+\D07L0010\\24.969
+\MPH010c\\158.749
+\D12BAA0520\\38.888
+\|
+~C|D12A0100|m²|Alicat azulej cerám. 10x40 cm, Imagine Collage, Keraben|66.65||0|
+~T|D12A0100|Alicatado con azulejos cerámicos esmaltados, de 10x40 cm, mod. Imagine Collage, Keraben o equivalente, recibidos con adhesivo cementoso C 1TE, con marcado CE, según UNE-EN 12004, incluso enfoscado maestreado raspado, p.p. ingletes, cortes, rejuntado con mortero preparado flexible y limpieza, s/NTE RPA-4.|
+~D|D12A0100
+|M01A0010\\0.45
+\M01A0030\\0.45
+\E37CA0170\\1
+\E01FA0280\\4
+\E01FB0090\\0.7
+\E01E0010\\0.001
+\A07A0010\\1
+\|
+~C|E37CA0170|m²|Azulej cerám prensado esmalt 10x40 cm Imagine Collage Keraben|32.95||3|
+~T|E37CA0170|Azulejo cerámico prensado esmaltado, 10x40 cm, mod. Imagine Collage, Keraben|
+~C|E01FA0280|kg|Adhesivo cementoso C 1TE, Tixocem Plus, Butech|0.59||3|
+~T|E01FA0280|Adhesivo cementoso C 1TE (UNE-EN 12004), para coloc. baldosas cerámicas, pav. y rev. int./ext, adherencia normal, desliz. reducido, tiempo abierto ampliado, con marcado CE, Tixocem Plus, Butech de Porcelanosa|
+~C|E01FB0090|kg|Mortero de rejuntado cementoso mejorado, CG 2 W A, color, juntas 2-15 mm, MORCEMCOLOR PLUS FLEXIBLE|1.5||3|
+~T|E01FB0090|Mortero de rejuntado cementoso CG 2 W A(UNE-EN 13888), coloreado p/relleno de juntas de 2 a 15 mm, en interior y exterior, MORCEMCOLOR PLUS FLEXIBLE, Grupopuma.|
+~C|A07A0010|m²|Enfoscado maestreado raspado, para base de alicatados|14.97|081013|0|
+~T|A07A0010|Enfoscado de preparación de soportes, para recibir alicatados, en paramentos verticales, con mortero 1:5 de cemento y arena.|
+~D|A07A0010
+|M01A0010\\0.34
+\M01A0030\\0.34
+\A02A0030\\0.02
+\E37KB0030\\0.07
+\E31CD0030\\0.001
+\E01E0010\\0.25
+\|
+~C|E37KB0030|m²|Malla fibra vidrio impregnada PVC, 10x10 mm (precio medio)|3.03||3|
+~T|E37KB0030|Malla de fibra de vidrio impregnada de PVC, luz malla 10x10 mm, p/refuerzos de morteros en general (precio medio)|
+~C|D07L0010|m²|Enfosc maestread fratasado vert inter.acabd mort 1:5|22.81||0|
+~T|D07L0010|Enfoscado maestreado fratasado en paramentos verticales interiores con mortero 1:5 de cemento y arena, acabado con mortero de cemento y arena fina, incluso p.p. de malla en juntas de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte.|
+~D|D07L0010
+|M01A0010\\0.57
+\M01A0030\\0.57
+\A02A0030\\0.015
+\A02D0030\\0.005
+\E37KB0030\\0.2
+\E31CD0030\\0.001
+\E01E0010\\0.005
+\|
+~C|A02D0030|m³|Mortero bastardo 1:2:10, cemento, cal y arena fina|163.83||0|
+~T|A02D0030|Mortero bastardo 1:2:10 de cemento, cal y arena fina, M 1, confeccionado con hormigonera, s/RC-08.|
+~D|A02D0030
+|M01A0030\\2.4
+\E01BA0040\\0.195
+\E01CA0050\\0.75
+\E01BB0010\\207
+\E01E0010\\0.167
+\QAD0010\\0.8
+\|
+~C|E01CA0050|m³|Arena fina de picón.|24.95||3|
+~T|E01CA0050|Arena fina de picón.|
+~C|E01BB0010|kg|Cal hidratada|0.32||3|
+~T|E01BB0010|Cal hidratada, con marcado CE s/UNE-EN 459-1.|
+~C|MPH010c|m²|Solado de baldosas de hormigón para exteriores, tipo LLOSA VULCANO de BREINCO o equivalente, color a elegir, 30x20x8, al corte.|60.07|050221|0|
+~T|MPH010c|Solado de baldosas de hormigón para exteriores, tipo LLOSA VULCANO de BREINCO o equivalente, color a elegir por D.F., fabricado mediante maquinaria de la casa Masa modelo 9000XL con resistencia al fuego Euroclase A1,de textura superlisa sin bisel, con separadores de 4mm, fabricado con árido granítico y silícicos, hidrofugados y plastificante como aditivo, mínimo un 20% de árido reciclado, pigmentado en masa con óxidos de hierro de alta resistencia a la climatología y las radiaciones solares, de color a definir por D.F, clase 3 en deslizamiento/resbalamiento y un coeficiente de absorción de agua inferior al 6%, colocadas sobre capa de nivelación de mortero de cemento de consistencia blanda, con una pendiente de desagüe no inferior al 2%, incluso relleno de juntas con arena de sílice y compactado. H40 Gel de Kerakoll Spa, con llana dentada de 10 mm, doble encolado, aplicado en el suelo por la parte dentada y en la pieza por la lisa, con un rendimiento medio de 1,25 kg/m2 por mm de espesor. Se colocará con separadores para junta de 2 mm, rellena con arena natural superfina de granulometría comprendida entre 0,2 a 1,0 mm, lavada y seca (humedad máxima del 5%), de elevada pureza, exenta de sales y libre de cuerpos extraños. Acabando el relleno con mortero seco M 5 (UNE-EN 998-2) / GP CS III W1 (UNE-EN 998-1) de granulometría máxima 1,25 mm, hasta 1 cm de profundidad de junta y posterior pulverizado de agua. Incluye transporte a obra en contenedor jaula y la descarga y los medios mecánicos, personal para tal fin. Según especificaciones del proyecto y de la D.F.|
+~D|MPH010c
+|mt10hmf011rc\\0.05
+\mt08cem011a\\1
+\bexbicapa1\\1
+\mt01arp020\\1
+\mq04dua020b\\0.03
+\mq06vib020\\0.07
+\M01A0010\\0.31
+\M01A0030\\0.31
+\|
+~C|mt10hmf011rc|m³|Hormigón no estructural HNE-20/P/20, fabricado en central.|107.14|230718|3|
+~C|mt08cem011a|kg|Cemento Portland CEM II/B-L 32,5 R, en sacos, según UNE-EN 197-1.|0.11|230718|3|
+~C|bexbicapa1|m²|Baldosa de hormigón de medida 30x20x8, color a elegir, LLOSA VULCANO de BREINCO.|43|060221|3|
+~T|bexbicapa1|Baldosa de hormigón de medida 30x20x8, color a elegir, LLOSA VULCANO de BREINCO.|
+~C|mt01arp020|kg|Arena natural, fina y seca, de granulometría comprendida entre 0 y 2 mm de diámetro, exenta de sales perjudiciales, presentada en sacos.|0.45|260918|3|
+~C|mq04dua020b|h|Dumper de descarga frontal de 2 t de carga útil.|8.98|230718|2|
+~C|mq06vib020|h|Regla vibrante de 3 m.|4.73|230718|2|
+~C|D12BAA0520|m²|Aplacado piedra natural, pegado, lado < 300 mm + enf. GP CS III o IV W1 (precio medio)|132.76||0|
+~T|D12BAA0520|Aplacado de piedra natural con piezas de lado < 300 mm (marcado CE s/UNE-EN 1469), recibida con adhesivo cementoso C 2TE S1 (con marcado CE s/UNE-EN 12004), incluso enfoscado con mortero industrial de uso corriente tipo GP CS III o IV W1 (marcado CE s/UNE-EN 998-1) de espesor >= 15 mm, p.p. de cortes y limpieza. (precio medio)|
+~D|D12BAA0520
+|M01A0010\\1.25
+\M01A0030\\1.25
+\E34AAA0010\\1
+\E01FA0140\\6
+\E01E0010\\0.001
+\D07L0300\\1
+\|
+~C|E34AAA0010|m²|Piedra natural, lado < 300 mm (precio medio)|56.83||3|
+~T|E34AAA0010|Piedra natural, lado < 300 mm p/aplacado exterior, con marcado CE s/UNE-EN 1469 (precio medio)|
+~C|E01FA0140|kg|Adhesivo cementoso C 2TE S1, gris, p/rev y pav int/ext, PEGOLAND FLEX|0.58||3|
+~T|E01FA0140|Adhesivo cementoso C 2TE S1 (UNE-EN 12004), para la colocación de aplacados y pavimentos, int/ext, especial para fachadas (4 kg/m²), gris, adherencia mejorada, desliz. reducido, tiempo abierto ampliado y deformable, con marcado CE, PEGOLAND FLEX, Grupopuma.|
+~C|D07L0300|m²|Enfosc maestr fratas vert ext. GP CS III o IV W1 e >= 1,5 cm (precio medio)|29.91||0|
+~T|D07L0300|Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero industrial de uso corriente, tipo GP CS III o IV W1 (marcado CE s/UNE-EN 998-1) de espesor >= 15 mm, incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte. (precio medio)|
+~D|D07L0300
+|M01A0010\\0.6
+\M01A0030\\0.6
+\A02A0180\\0.02
+\E37KB0030\\0.2
+\E01E0010\\0.005
+\|
+~C|A02A0180|m³|Mortero industrial GP CS III o IV W1 (precio medio)|443.35||0|
+~T|A02A0180|Mortero industrial seco GP CS III o IV W1 (UNE-EN 998-1), confeccionado con hormigonera, s/RC-08. (precio medio)|
+~D|A02A0180
+|M01A0030\\2.4
+\E01FG0230\\1600
+\E01E0010\\0.26
+\QAD0010\\0.5
+\|
+~C|E01FG0230|kg|Mortero industrial seco GP CS III o IV W1 (precio medio)|0.25||3|
+~T|E01FG0230|Mortero industrial seco GP CS III o IV W1, con marcado CE s/UNE-EN 998-1 (precio medio)|
+~C|CAP_10#||PLUVIALES|867.12|160425|0|
+~T|CAP_10#|RED DE PLUVIALES|
+~D|CAP_10#
+|D29EB0010\\5.21
+\D04BA0010\\2
+\D29DAC0020\\4.5
+\|
+~C|D29EB0010|m|Canal drenante ACO MULTIDRAIN XTRADRAIN 100 H7,5, rej. pasarela, galv., A15|65.72||0|
+~T|D29EB0010|Canal drenante de composite plástico ACO XTRADRAIN 100 H7,5 o equivalente, de clase de carga hasta C250 según EN1433. Incluye reja pasarela de acero galvanizado, de clase de carga A15 según EN1433, con sistema de fijación rápida de rejas Drainlock sobre bastidor, con preforma para accesorio de salida vertical DN/OD 110, sección interior de 30 cm². Sección transversal en V. Longitud total de 1000 mm, altura exterior 75 mm y ancho exterior 138 mm. Ancho interior nominal 100 mm. Peso canal de 1,1 kg y peso reja de 1,95 kg. Instalado sobre base de hormigón. Incluye excavación, p.p. encofrado, preparación y vertido de hormigón, junta de dilatación, pequeño material. Totalmente instalado|
+~D|D29EB0010
+|M01A0010\\0.15
+\M01A0030\\0.15
+\E28GB0500\\1
+\E28GDB0200\\1
+\A06B0010\\0.065
+\A05AA0010\\0.35
+\A03A0030\\0.054
+\E18JB0190\\0.15
+\|
+~C|E28GB0500|ud|Canal drenante ACO MULTIDRAIN XTRADRAIN 100 H7,5 C250|23.92||3|
+~T|E28GB0500|Canal drenante composite MULTIDRAIN XTRADRAIN 100 H7,5, clase de carga C250, según EN 1433, longitud 1000 mm, ref. 00011044, ACO|
+~C|E28GDB0200|ud|Rejilla registrable, pasarela, galv, A15, ACO MULTIDRAIN 100|24.05|280220|3|
+~T|E28GDB0200|Rejilla registrable longitud 100 cm, pasarela, galvanizada, clase A15 según EN 1433, ref. 00012610, ACO MULTIDRAIN 100|
+~C|A05AA0010|m²|Encofrado y desencof. en zunchos y pilaretes.|15.09||0|
+~T|A05AA0010|Encofrado y desencof. en zunchos y pilaretes albañilería.|
+~D|A05AA0010
+|M01A0010\\0.4
+\M01A0030\\0.4
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|E18JB0190|m²|Junta dilatación PS expandido 10 mm|0.9|110608|3|
+~T|E18JB0190|Junta dilatación PS expandido 10 mm|
+~C|D04BA0010|ud|Arqueta 40x40x50 horm. fck 15 N/mm² tapa fund. dúctil|185.34||0|
+~T|D04BA0010|Arqueta de registro de 40x40x50 cm de dimensiones interiores, constituída por paredes de hormigón en masa de fck=15 N/mm² de 12 cm de espesor, solera de hormigón en masa de fck=10 N/mm² de 10 cm de espesor, con aristas y rincones a media caña, y registro peatonal B-125 s/UNE EN 124, de fundición dúctil, EJ-Norinco o equivalente, incluso excavación, relleno de trasdós con carga y transporte de tierras sobrantes a vertedero, encofrado y desencofrado, acometida y remate de tubos, según C.T.E. DB HS-5.|
+~D|D04BA0010
+|M01A0010\\2.5
+\M01A0030\\2.5
+\A03A0030\\0.12
+\A03A0010\\0.041
+\A05AG0020\\0.8
+\E28BAA0050\\1
+\A06B0010\\0.42
+\A06D0020\\0.24
+\|
+~C|E28BAA0050|ud|Tapa cuadrada 300x300 mm, fundición dúctil B-125, QUATTRO 400, EJ-NORINCO|58.01|300317|3|
+~T|E28BAA0050|Tapa cuadrada y marco monobloque con garganta hidráulica anti-olores de fundición dúctil, 4 patines de goma clipados sobre la tapa impidiendo el contacto metal/metal entre tapa y marco y anti-ruido, clase B-125, con medidas exteriores de marco 400x400x40 mm y hueco libre de 300x300 mm, certificado AENOR, peso del conjunto tapa y marco de 12 Kg, con marcado fundido en relieve antideslizante, s/ norma EN-124, ref QUATTRO 400, de EJ-NORINCO|
+~C|D29DAC0020|m|Tub. saneam. PVC-U, SN 4, DN 160 mm, TERRAIN|28.62|040512|0|
+~T|D29DAC0020|Tubería de saneamiento enterrada sin presión de PVC-U, TERRAIN o equivalente, con superficie interior y exterior lisa, de color teja y unión por junta elástica, de diámetro nominal DN 160 mm, e=4,0 mm, SN 4, según UNE EN 1401, colocada en fondo de zanja, incluso solera de arena de 10 cm de espesor, p.p. de pequeño material, nivelación del tubo, sin incluir excavación y relleno de la zanja, colocada s/ UNE-ENV 1046. Instalada y probada.|
+~D|D29DAC0020
+|M01A0010\\0.03
+\M01A0030\\0.05
+\QAC0010\\0.01
+\E28EBB0030\\1
+\E01CA0020\\0.066
+\|
+~C|QAC0010|h|Camión grúa 20 t|38.45||2|
+~T|QAC0010|Camión grúa de 20 t, pluma de 23 m|
+~C|CAP_16#||CARPINTERÍAS|2124.51|160425|0|
+~T|CAP_16#|CARPINTERÍA|
+~D|CAP_16#
+|D25IA0010\\1
+\D23DAAA0020\\2
+\D23DAAA0010\\1
+\|
+~C|D25IA0010|ud|Barandilla escalera h=1m, varios perfiles acero inox 316L|699.2||0|
+~T|D25IA0010|Barandilla rampa de 1 m de altura, en acero inoxidable 316 L, formada por larguero superior en perfil tipo T 100x80x2, largero inferior en doble pletina 80x5, y travesaños en doble pletina 80x5 y 50x5, incluso pequeño material, anclajes químicos con tueras ciegas, limpieza y repaso de uniones, recibido y colocación, según detalles en planos.|
+~D|D25IA0010
+|M01B0010\\8
+\M01B0020\\8
+\E09EEA0010\\10
+\E09EEA0020\\10
+\E09F0020\\200
+\|
+~C|M01B0010|h|Oficial cerrajero|17.66||1|
+~T|M01B0010|Oficial cerrajero|
+~C|M01B0020|h|Ayudante cerrajero|16.74||1|
+~T|M01B0020|Ayudante cerrajero|
+~C|E09EEA0010|m|Tubo acero inox 316 L D 1/2"|20||3|
+~T|E09EEA0010|Tubo negro D 1/2"|
+~C|E09EEA0020|m|Perfiles varios acero inox 316 L|18||3|
+~T|E09EEA0020|Tubo negro D 3/4 "|
+~C|E09F0020|ud|p.p. pequeño material (electrodos, discos)|0.22||3|
+~T|E09F0020|p.p. pequeño material (electrodos, discos ..)|
+~C|D23DAAA0020|ud|Puerta peatonal 1H abat eje vert alum anod natural 0,90x2,10 m, ALUCANSA AL-29, panelada|457.97||0|
+~T|D23DAAA0020|Puerta peatonal de una hoja abatible, de aluminio anodizado color natural, de 0,90x2,10 m, SISTEMA ALUCANSA AL-29 o equivalente, constituída por marco formado por perfiles de 1,3±0,05 mm de espesor. Anodizados realizados en ciclo continuo de desengrase, lavado y oxidación, según el sello EWAA-EURAS, licenciado por QUALANOD, que asegura el espesor de la capa protectora, la degradación del color y uniformidad de envejecimiento, en CLASE 15, 20 o 25 micras, con marcado CE s/UNE-EN 14351-1, con transmitancia térmica del marco 5,7 W/m²K, ancho del marco (fijo) de 40 mm, con panel ciego, incluso precerco de aluminio sistema ALUCANSA, tapajuntas, herrajes del propio sistema, escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios ALUCANSA, recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.|
+~D|D23DAAA0020
+|E05DAAA0020\\1
+\M01B0140\\4.02
+\M01B0150\\4.02
+\M01A0010\\1
+\|
+~C|E05DAAA0020|ud|Puerta peatonal 1H abat eje vert alum anod natural 0,90x2,10 m, sist. Al-29 ALUCANSA, completa.|303.08||3|
+~T|E05DAAA0020|Puerta peatonal 1H abat eje vert alum anod natural 0,90x2,10 m, compuesta de perfilería, herrajes y demás accesorios i/precerco, sist. Al-29 ALUCANSA, completa.|
+~C|D23DAAA0010|ud|Puerta peatonal 1H abat eje vert alum anod natural 0,80x2,10 m, ALUCANSA AL-29, panelada|447.49||0|
+~T|D23DAAA0010|Puerta peatonal de una hoja abatible, de aluminio anodizado color natural, de 0,80x2,10 m, SISTEMA ALUCANSA AL-29 o equivalente, constituída por marco formado por perfiles de 1,3±0,05 mm de espesor. Anodizados realizados en ciclo continuo de desengrase, lavado y oxidación, según el sello EWAA-EURAS, licenciado por QUALANOD, que asegura el espesor de la capa protectora, la degradación del color y uniformidad de envejecimiento, en CLASE 15, 20 o 25 micras, con marcado CE s/UNE-EN 14351-1, con transmitancia térmica del marco 5,7 W/m²K, ancho del marco (fijo) de 40 mm, con panel ciego, incluso precerco de aluminio sistema ALUCANSA, tapajuntas, herrajes del propio sistema, escuadras, juntas de EPDM, imprimación con liquido sellador en cortes y taladros, tornillos en acero inoxidable, sellado perimetral con masilla de poliuretano y demás accesorios ALUCANSA, recibido del precerco, montaje, ajuste, aplomado, nivelado, colocación y ayudas de albañilería, según C.T.E.|
+~D|D23DAAA0010
+|E05DAAA0010\\1
+\M01B0140\\4.02
+\M01B0150\\4.02
+\M01A0010\\1
+\|
+~C|E05DAAA0010|ud|Puerta peatonal 1H abat eje vert alum anod natural 0,80x2,10 m, sist. Al-29 ALUCANSA, completa.|292.6||3|
+~T|E05DAAA0010|Puerta peatonal 1H abat eje vert alum anod natural 0,80x2,10 m, compuesta de perfilería, herrajes y demás accesorios i/precerco, sist. Al-29 ALUCANSA, completa.|
+~C|CAP_07#||ESTRUCTURA|1441.33|180425|0|
+~T|CAP_07#|ACCESIBILIDAD|
+~D|CAP_07#
+|D05G0010\\4
+\D06A0010\\75.98
+\D03D0010\\1.208
+\|
+~C|D05G0010|m²|Forj.colabor chapa luz 0a2,5m 6cm de HA-25/F/20/X0|80.61||0|
+~T|D05G0010|Forjado colaborante formado por chapa de acero galvanizada de 0,7 mm de espesor, colocada sobre estructura metálica o de hormigón, para luces < ó = 2,5 m, con capa de compresión de hormigón HA-25/F/20/X0, de 6 cm de espesor, para una carga total de 650 kg/m², incluso p.p. de fijaciones mecánicas, malla de reparto de 200x200x5 mm, armadura de negativos de acero B 500 SD, separadores, hormigonado, vertido con bomba, vibrado y curado. Terminado, S/Código Estructural y C.T.E. DB SE.|
+~D|D05G0010
+|M01A0010\\0.4
+\M01A0030\\0.4
+\E13BA0030\\1
+\E13EB0010\\1
+\E01HEB0020\\0.095
+\D06A0010\\5
+\A04A0040\\1.2
+\E01AB0030\\1
+\E13DA0030\\4
+\QBA0010\\0.08
+\E01E0010\\0.05
+\|
+~C|E13BA0030|m²|Chapa colaborante e=0,7 mm, PL 76/383|24.51||3|
+~T|E13BA0030|Chapa colaborante e=0,7 mm, PL 76/383|
+~C|E13EB0010|ud|p.p. fijaciones mecánicas|0.95||3|
+~T|E13EB0010|p.p. fijaciones mecánicas|
+~C|E01HEB0020|m³|Horm prep HA-25/F/20/X0, bombeado|146.91|280309|3|
+~T|E01HEB0020|Hormigón preparado HA-25/F/20/X0, bombeado|
+~C|D06A0010|kg|Refuerzo forjado viga IPN200 acero S 275 JR laminado caliente|4.42||0|
+~T|D06A0010|Refuerzo de forjado en su cara inferior, adosando viga IPN 200 al mismo, empotrado en sus estremos, de acero S 275 JR, UNE-EN 10025, incluso corte, montaje, p.p. de piezas especiales y dos manos de imprimación antioxidante, según C.T.E. DB SE y DB SE-A.|
+~D|D06A0010
+|M01B0010\\0.05
+\M01B0020\\0.07
+\E01ACAK0010\\1.03
+\E09F0020\\2
+\E35LAD0160\\0.01
+\|
+~C|E01ACAK0010|kg|Acero perfil laminado HEB, UPN, IPE.|1.68|170608|3|
+~T|E01ACAK0010|Acero perfiles laminados en caliente: HEB, UPN, IPE...(precio medio), acero S 275 JR, UNE-EN 10025.|
+~C|E35LAD0160|l|Imprim. antioxidante fosfocromatante, PALVEROL METAL PRIMER|20.28||3|
+~T|E35LAD0160|Imprimación fosfocromatante, para superficies férricas y no férricas (galvanizado, acero inox), color gris, acabado semi-mate, con un rendimiento teórico por mano de 14-16 m²/l, PALVEROL METAL PRIMER, de Palcanarias|
+~C|E01AB0030|m²|Malla electros. cuadrícula 20x20 cm, ø 5-5 mm|1.85||3|
+~T|E01AB0030|Malla electrosoldada ME 20x20 ø 5-5 B 500 T 6x2,20, UNE 36092|
+~C|D03D0010|m³|Horm.armado correa borde forjado HA-25/B/20/X0, B500SD|613.63||0|
+~T|D03D0010|Hormigón armado en correa de borde de forjado, medidas 20x25, HA-25/B/20/X0, armado con 150 kg/m³ acero B 500 SD, incluso elaboración, previa eliminación de impermeabilización existente para anclaje de arranques con químico, encofrado con una cuantía de 6 m²/m³, desencofrado, colocación de las armaduras, separadores, puesta en obra, vertido, vibrado y curado, s/Código Estructural y C.T.E. DB SE y DB SE-C.|
+~D|D03D0010
+|M01A0010\\1.5
+\M01A0030\\1.5
+\E01HAB0020\\1.02
+\A04A0040\\160
+\A05AA0030\\6
+\QBA0010\\0.4
+\E01E0010\\0.09
+\E13DA0030\\16
+\|
+~C|A05AA0030|m²|Encofrado y desencofrado en vigas riostras.|18.16||0|
+~T|A05AA0030|Encofrado y desencofrado en vigas riostras (8 puestas)|
+~D|A05AA0030
+|M01A0010\\0.49
+\M01A0030\\0.49
+\E01IB0010\\0.003
+\E01IA0110\\0.001
+\E01MA0020\\0.02
+\|
+~C|CAP_11#||SANEADOS Y PINTURAS|14578.93|160425|0|
+~T|CAP_11#|PINTURAS|
+~D|CAP_11#
+|sane_canto\\60.18
+\D28CB0120\\2.2
+\D28AAA0020\\646.25
+\D28BA0035\\324.396
+\TRAT02\\72.864
+\|
+~C|sane_canto|ml|Reparación y saneado de fisuras en canto de forjado|65.97|180425|0|
+~T|sane_canto|Reparación y saneado de fisuras en canto de forjado exterior del edificio, consistente en la demolición de cascotes , saneado de armadura y reconstrucción del mismo, así como enfiscado maestreado final. Totalmente ejecutado.|
+~D|sane_canto
+|M01A0010\\0.7
+\M01A0030\\0.6
+\E41B0010\\12
+\D07L0040\\1.2
+\|
+~C|E41B0010|ud|p.p. pequeño material|1.1||3|
+~T|E41B0010|p.p. pequeño material|
+~C|D07L0040|m²|Enfosc maestread fratasado vert exter.acabd marmolina.|25.5||0|
+~T|D07L0040|Enfoscado maestreado fratasado en paramentos verticales exteriores, con mortero 1:5 de cemento y arena, acabado con mortero de cemento y polvo de mármol (marmolina), incluso p.p. de malla en unión de fábrica y estructura, remate de huecos y aristas, limpieza y humedecido del soporte.|
+~D|D07L0040
+|M01A0010\\0.62
+\M01A0030\\0.62
+\A02A0030\\0.015
+\A02D0040\\0.005
+\E37KB0030\\0.2
+\E01E0010\\0.005
+\|
+~C|A02D0040|m³|Mortero bastardo 1:2:10 cemento, cal y marmolina|367.12||0|
+~T|A02D0040|Mortero bastardo 1:2:10 de cemento, cal y polvo de mármol (marmolina), M 1, confeccionado con hormigonera, s/RC-08.|
+~D|A02D0040
+|M01A0030\\2.4
+\E01BA0040\\0.195
+\E01CF0050\\1.11
+\E01BB0010\\207
+\E01E0010\\0.167
+\QAD0010\\0.8
+\|
+~C|E01CF0050|t|Polvo mármol blanco 0-0,9 mm marmolina granel.|200||3|
+~T|E01CF0050|Polvo de mármol blanco 0-0,9 mm (marmolina) a granel|
+~C|D28CB0120|m²|Esmalte sintét. brillante SINTECIN bl/negro s/hierro y acero|9.09||0|
+~T|D28CB0120|Esmalte sintético brillante, SINTECIN de Cin o equivalente, aplicado a dos manos, a brocha, rodillo o pistola, s/hierro y acero, en interiores o exteriores, color blanco o negro, incluso rascado de óxidos mediante cepillado o lijado, limpieza del soporte e imprimación anticorrosiva con PRIMARIO SECADO RAPIDO.|
+~D|D28CB0120
+|M01B0090\\0.22
+\M01B0100\\0.22
+\E35EC0200\\0.09
+\E35LAD0010\\0.05
+\|
+~C|M01B0090|h|Oficial pintor|17.53||1|
+~T|M01B0090|Oficial pintor|
+~C|M01B0100|h|Ayudante pintor|16.64||1|
+~T|M01B0100|Ayudante pintor|
+~C|E35EC0200|l|Esmalte sintético liso brillante, bl/negro, anticorrosivo, SINTECIN|12.68|060417|3|
+~T|E35EC0200|Esmalte sintético liso brillante, anticorrosivo, especialmente para superficies de hierro a la intemperie, colores: blanco, negro, SINTECIN de Cin|
+~C|E35LAD0010|l|Imprimación p/superf. hierro, PRIMARIO SECADO RAPIDO|8.65||3|
+~T|E35LAD0010|Imprimación anticorrosiva para superficies de hierro, PRIMARIO SECADO RAPIDO de Cin|
+~C|D28AAA0020|m²|Pintura plástica Vinilica interior, blanco mate, FELIPLAST 2021|6.87||0|
+~T|D28AAA0020|Pintura plástica a base copolímeros vinilicos acrílicos, para interior, FELIPLAST 2021 de PALCANARIAS o equivalente, previa imprimación con IMPACRIL BLANCO, lijado y empaste, acabado a 2 manos, color blanco mate.|
+~D|D28AAA0020
+|M01B0090\\0.15
+\M01B0100\\0.15
+\E35AA0120\\0.2
+\E35LAA0070\\0.09
+\|
+~C|E35AA0120|l|Pintura plást. vinílica int., blanco mate, FELIPLAST 20.21|6.16||3|
+~T|E35AA0120|Pintura plástica a base copolímeros  vinílicos, estables a la luz, para interior, color blanco mate, con un rendimiento teórico por mano de 8-10 m²/l, FELIPLAST 20.21, de Palcanarias|
+~C|E35LAA0070|l|Imprimación acrílica, selladora blanca, IMPACRIL Blanco|5.69|241220|3|
+~T|E35LAA0070|Imprimación blanquecina a base de resinas acrílicas, para la fijación y consolidación de soportes débiles o caleados en interiores y exteriores, con un rendimiento teórico por mano de 10-12 m²/l IMPACRIL Blanco, de Palcanarias|
+~C|D28BA0035|m²|Pintura plástica acrílica, mate, int., FELIPLAST EXTRAMATE, PALCANARIAS|7.79|100123|0|
+~T|D28BA0035|Pintura plástica para Exterior e Interior, a base copolímeros acrilicos, con acabado Mate profundo, FELIPLAST EXTRAMATE de PALCANARIAS o equivalente, previa imprimación con IMPACRIL BLANCO, lijado y empaste, acabado a 2 manos, color blanco mate.|
+~D|D28BA0035
+|M01B0090\\0.15
+\M01B0100\\0.15
+\E35AB0195\\0.25
+\E35LAA0070\\0.09
+\|
+~C|E35AB0195|l|Pintura plást. acríl. extramate Blanco Mate p/ext/int FELIPLAST EXTRAMATE|8.6|281122|3|
+~T|E35AB0195|Pintura plástica para Exterior e Interior, a base copolímeros acrilicos, con acabado Mate profundo, sin rebrillos, color blanco mate, con un rendimiento teórico por mano de 8-10 m²/l, FELIPLAST EXTRAMATE, de Palcanarias|
+~C|TRAT02|m²|Tratamiento antihumedad con mortero transpirable WEBER HYDROMUR en paramentos|43.86|020525|0|
+~T|TRAT02|Tratamiento antihumedad en paramentos, consistente en lijado y raspado de la superficie eliminado pinturas y morteros no adheridos, aplicación de evestimiento transpirable para tratamiento de humedades por remonte capilar tipo WEBER HYDROMUR en espesor max. 20 mm. Totalmente ejecutado según indicaciones del fabricante.|
+~D|TRAT02
+|M01A0010\\0.6
+\M01A0030\\0.6
+\hydromur\\26
+\E01E0010\\0.005
+\E31CD0030\\0.001
+\|
+~C|hydromur|kg|WEBER hydromur|0.9|020525|3|
+~T|hydromur|WEBER hydromur|
+~C|CAP_12#||GESTIÓN DE RESIDUOS|1475.29|160425|0|
+~T|CAP_12#|GESTIÓN DE RESIDUOS|
+~D|CAP_12#
+|D37B0060\\34.356
+\D37CB0040\\58.139
+\|
+~C|D37B0060|m³|Transporte residuos a instalac. autorizada 20 km.|12.92||0|
+~T|D37B0060|Transporte de residuos a instalación autorizada de gestión de residuos (Consejería de Medio Ambiente), con camión de 15 t, con un recorrido hasta 20 km.|
+~D|D37B0060
+|QAB0030\\0.33
+\|
+~C|D37CB0040|t|Coste entrega residuos mezclados inertes a instalación de valorización|17|291013|0|
+~T|D37CB0040|Coste de entrega de residuos mezclados de hormigón, ladrillos, tejas y materiales cerámicos, (tasa vertido), con código 170107 según la Lista Europea de Residuos (LER), a gestor de residuos autorizado por la Consejería de Medio Ambiente, para operaciones de valorización o eliminación, según RD 105/2008 y la Ley 7/2022.|
+~D|D37CB0040
+|E41CA0040\\1
+\|
+~C|E41CA0040|t|Tasa gestor aut. valorización residuos mezclados inertes, LER 170107|17||3|
+~T|E41CA0040|Tasa de gestor autorizado valorización en residuos mezclados de hormigón, ladrillos, tejas y mat. cerámicos (inertes), distintas de las especificadas en el código 170106, sin sustancias peligrosas, LER 170107. (Densidad aproximada 1,50 t/m³)|
+~C|CAP_13#||SEGURIDAD Y SALUD|517.76|160425|0|
+~T|CAP_13#|SEGURIDAD Y SALUD|
+~D|CAP_13#
+|D32AA0010\\3
+\D32AA0040\\3
+\D32AB0020\\3
+\D32AC0020\\3
+\D32AD0080\\2
+\D32AE0010\\2
+\D32CA0020\\1
+\D32CC0010\\3
+\D32E0010\\1
+\D32F0020\\8
+\|
+~C|D32AA0010|ud|Mascarilla desechable FFP1 autofiltrante, Würth|5.8|231111|0|
+~T|D32AA0010|Mascarilla desechable FFP1 autofiltrante básica, Würth o equivalente, contra partículas sólidas y líquidas nocivas, con marcado CE.|
+~D|D32AA0010
+|E38AA0300\\1
+\|
+~C|E38AA0300|ud|Mascarilla desechable FFP1 autofiltrante, 0899 110 520, Würth|5.8|151111|3|
+~T|E38AA0300|Mascarilla desechable FFP1 autofiltrante básica contra partículas sólidas y líquidas nocivas, con marcado CE, ref. 0899 110 520, Würth|
+~C|D32AA0040|ud|Casco seguridad SH 4, Würth|9.87|231111|0|
+~T|D32AA0040|Casco seguridad SH 4, Würth o equivalente, con marcado CE.|
+~D|D32AA0040
+|E38AA0370\\1
+\|
+~C|E38AA0370|ud|Casco seguridad SH 4, 0899 200 11x, Würth|9.87|221111|3|
+~T|E38AA0370|Casco seguridad SH 4, CAT II EN 397:1995, con marcado CE, ref. 0899 200 11x, Würth|
+~C|D32AB0020|ud|Guantes nylon/nitrilo gris, Würth|3.28|231111|0|
+~T|D32AB0020|Guantes nylon/nitrilo gris, Würth o equivalente, con marcado CE.|
+~D|D32AB0020
+|E38AB0210\\1
+\|
+~C|E38AB0210|ud|Guantes nylon/nitrilo gris, 0899 442 x, Würth|3.28|161111|3|
+~T|E38AB0210|Guantes nylon/nitrilo gris, EN420, 4121 s/EN388, con marcado CE, ref. 0899 442 x, Würth|
+~C|D32AC0020|ud|Zapatos Hercules S3, Würth|33.9|231111|0|
+~T|D32AC0020|Zapatos Hercules S3 (par), Würth o equivalente, con puntera y plantilla metálica, con marcado CE.|
+~D|D32AC0020
+|E38AC0120\\1
+\|
+~C|E38AC0120|ud|Zapatos Hercules S3, M418 016 XXX, Würth|33.9|161111|3|
+~T|E38AC0120|Zapatos Hercules S3 (par), con puntera y plantilla metálica, con marcado CE, ref. M418 016 XXX, Würth|
+~C|D32AD0080|ud|Delantal en cuero, serraje especial soldador|10.85||0|
+~T|D32AD0080|Delantal en cuero, serraje especial soldador CE, s/normativa vigente.|
+~D|D32AD0080
+|E38AD0080\\1
+\|
+~C|E38AD0080|ud|Delantal cuero serraje especial soldador|10.85||3|
+~T|E38AD0080|Delantal en cuero serraje especial soldador. CE.|
+~C|D32AE0010|ud|Arnés anticaídas Basic, Würth|59.52|231111|0|
+~T|D32AE0010|Arnés anticaídas Basic, Würth o equivalente, con marcado CE.|
+~D|D32AE0010
+|E38AE0100\\1
+\|
+~C|E38AE0100|ud|Arnés Basic anticaídas, 0899 032 029, Würth|59.52|161111|3|
+~T|E38AE0100|Arnés Basic anticaídas, Cat III EN 361, con marcado CE, ref. 0899 032 029, Würth|
+~C|D32CA0020|ud|Cartel indicativo de riesgo de PVC, sin soporte metálico|3.47||0|
+~T|D32CA0020|Cartel indicativo de riesgo, de PVC, sin soporte metálico, (amortización = 100 %), incluso colocación y desmontado.|
+~D|D32CA0020
+|M01A0030\\0.05
+\E38CA0020\\1
+\|
+~C|E38CA0020|ud|Señal obligatoriedad, prohibición y peligro|2.64||3|
+~T|E38CA0020|Señal de obligatoriedad, prohibición y peligro p/señaliz. provisional, PVC, D=30 cm.|
+~C|D32CC0010|ud|Chaleco reflectante|5.99||0|
+~T|D32CC0010|Chaleco reflectante CE s/normativa vigente.|
+~D|D32CC0010
+|E38CC0020\\1
+\|
+~C|E38CC0020|ud|Chaleco reflectante|5.99||3|
+~T|E38CC0020|Chaleco reflectante|
+~C|D32E0010|ud|Botiquín metálico tipo maletín, con contenido sanitario|49.88||0|
+~T|D32E0010|Botiquín metálico tipo maletín, preparado para colgar en pared, con contenido sanitario completo según ordenanzas.|
+~D|D32E0010
+|E38E0010\\1
+\|
+~C|E38E0010|ud|Botiquín metál. tipo maletín c/contenido|49.88||3|
+~T|E38E0010|Botiquín metálico tipo maletín preparado para colgar en pared, con contenido.|
+~C|D32F0020|h|Hora de peón, p/conservación y limpieza de inst. personal|16.5||0|
+~T|D32F0020|Hora de peón, para conservación y limpieza de instalaciones de personal.|
+~D|D32F0020
+|M01A0030\\1
+\|
+~C|CAP_14#||VARIOS|2426|160425|0|
+~T|CAP_14#|VARIOS|
+~D|CAP_14#
+|limp1\\1
+\pa0001\\1
+\|
+~C|limp1|ud|Limpieza final de obra|66|180425|0|
+~T|limp1|Limpieza final de obra, para su entrega a la administración.|
+~D|limp1
+|M01A0030\\4
+\|
+~C|pa0001|pa|Partida alzada a justificar para imprevistos de obra|2289.34|180425|0|
+~T|pa0001|Partida alzada a justificar, para imprevistos surjidos durante la ejecución, correspondiente al 3% del P.E.M.|
+~M|CAP_01#\0002|1\1\|1|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\\\\|
+~M|CAP_02#\D01E0060|2\1\|158.749|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\\\29.950\
+\PLANTA ALTA\\\\\
+\Plaza\1\\\123.860\
+\Zona entrada a aseos\1\2.940\1.680\\|
+~M|CAP_02#\D01A0120|2\2\|3.6|
+\PLANTA BAJA\\\\\
+\Acceso escalera\2\1.800\\\|
+~M|CAP_02#\D01A0060|2\3\|1.96|
+\PLANTA ALTA\\\\\
+\Patio exterior\1\3.920\0.500\\|
+~M|CAP_02#\D01B0030|2\4\|15.688|
+\PLANTA ALTA\\\\\
+\Plaza\1\3.920\\2.600\
+\Baño 3\1\2.760\\2.600\
+\\-1\0.800\\2.100\|
+~M|CAP_02#\D01E0100|2\5\|123.86|
+\PLANTA ALTA\\\\\
+\Plaza\1\\\123.860\|
+~M|CAP_02#\D01F0010|2\6\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Baño PMR\1\\\\|
+~M|CAP_02#\D01D0100|2\7\|58.63|
+\PLANTA ALTA\\\\\
+\Plaza\\\\\
+\parapeto lucernario\1\5.500\\0.900\
+\\1\3.500\\0.900\
+\fachada local\1\6.100\\0.900\
+\\1\0.630\\0.900\
+\\1\4.010\\0.900\
+\Baño PMR\1\2.940\\2.600\
+\\1\3.350\\2.600\
+\\1\2.720\\2.600\
+\\1\2.030\\2.600\
+\\-1\0.980\\2.100\
+\Baño 3\2\1.750\\2.600\
+\\1\2.760\\2.600\
+\\-1\0.980\\2.100\|
+~M|CAP_02#\D01E0010|2\8\|15.26|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\5.100\
+\Baño PMR\1\\\7.220\
+\Distribuidor\1\\\2.940\|
+~M|CAP_02#\D01G0030|2\9\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Baño PMR\1\\\\|
+~M|CAP_02#\D01G0040|2\10\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Baño PMR\1\\\\|
+~M|CAP_02#\D01G0110|2\11\|2|
+\PLANTA ALTA\\\\\
+\Baño PMR\2\\\\|
+~M|CAP_02#\D01G0070|2\12\|1|
+\PLANTA ALTA\\\\\
+\Baño 3, Baño PMR y Distribuidor\1\\\\|
+~M|CAP_02#\D01G0120|2\13\|1|
+\PLANTA ALTA\\\\\
+\Baño 3, Baño PMR y Distribuidor\1\\\\|
+~M|CAP_03#\JAR001|3\1\|1|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\\\\|
+~M|CAP_03#\D07AA0040|3\2\|10.4|
+\PLANTA ALTA\\\\\
+\Baño 3\1\1.430\\2.600\
+\\1\1.310\\2.600\
+\Baño PMR\1\2.060\\2.600\
+\\-1\0.800\\2.600\|
+~M|CAP_03#\D07I0030|3\3\|1.1|
+\PLANTA ALTA\\\\\
+\Baño 3\1\1.100\\\|
+~M|CAP_03#\ELEV01|3\4\|1|
+\PLANTA ALTA\\\\\
+\Acceso a sala\1\\\\|
+~M|CAP_05#\D18JAA0108|4\1\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Distribuidor\1\\\\|
+~M|CAP_05#\D18JAA0010|4\2\|1|
+\PLANTA ALTA\\\\\
+\Baño PMR\1\\\\|
+~M|CAP_05#\D18JEA0100|4\3\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Baño PMR\1\\\\|
+~M|CAP_05#\D18NAAA0200|4\4\|3|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Baño PMR\1\\\\
+\Distribuidor\1\\\\|
+~M|CAP_05#\D18NABA0010|4\5\|5|
+\PLANTA ALTA\\\\\
+\Baño 3\2\\\\
+\Baño PMR\2\\\\
+\Distribuidor\1\\\\|
+~M|CAP_05#\D18JHA0050|4\6\|1|
+\PLANTA ALTA\\\\\
+\Baño PMR\1\\\\|
+~M|CAP_05#\amp_cuad|4\7\|1|
+\PLANTA ALTA\1\\\\
+\\\\\\|
+~M|CAP_05#\D18NACA0160|4\8\|20|
+\PLANTA BAJA\\\\\
+\Oficina\2\\\\
+\Salón de actos\6\\\\
+\Escenario\4\\\\
+\PLANTA ALTA\\\\\
+\Sala\6\\\\
+\Almacenamiento\2\\\\|
+~M|CAP_04#\D14ABCA0040|5\1\|1|
+\PLANTA ALTA\\\\\
+\\1\\\\|
+~M|CAP_04#\D14DA0010|5\2\|2|
+\PLANTA ALTA\\\\\
+\\2\\\\|
+~M|CAP_04#\D15LC0010|5\3\|1|
+\PLANTA ALTA\\\\\
+\Baño PMR\1\\\\|
+~M|CAP_09#\D14FAA0040|6\1\|1|
+\PLANTA ALTA\\\\\
+\\1\\\\|
+~M|CAP_09#\D04AB0070|6\2\|15|
+\Exterior\1\15.000\\\|
+~M|CAP_09#\D04BA0050|6\3\|2|
+\Exterior\2\\\\|
+~M|CAP_15#\D15DI0010|7\1\|1|
+\PLANTA ALTA\\\\\
+\Baño PMR\1\\\\|
+~M|CAP_15#\D15FE0070|7\2\|1|
+\PLANTA ALTA\\\\\
+\Baño PMR\1\\\\|
+~M|CAP_15#\D15DA0020|7\3\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\2\\\\|
+~M|CAP_15#\D15FA0200|7\4\|1|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\|
+~M|CAP_15#\D15PB0160|7\5\|2|
+\PLANTA ALTA\\\\\
+\Baño PMR\2\\\\|
+~M|CAP_15#\D15PI0040|7\6\|3|
+\PLANTA ALTA\\\\\
+\Baño 3\2\\\\
+\Baño PMR\1\\\\|
+~M|CAP_15#\D15PH0020|7\7\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Baño PMR\1\\\\|
+~M|CAP_15#\D15PE0010|7\8\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Baño PMR\1\\\\|
+~M|CAP_15#\ost1|7\9\|1|
+\PLANTA ALTA\\\\\
+\Baño PMR\1\\\\|
+~M|CAP_06#\D09KB0100|8\1\|123.86|
+\PLANTA ALTA\\\\\
+\Plaza\1\\\123.860\|
+~M|CAP_06#\D09AAB0200|8\2\|14.06|
+\PLANTA ALTA\\\\\
+\Cubierta (anterior ubicación depósitos)\1\\\4.000\
+\Remate en correa sobre cafetería\1\0.600\\0.500\
+\\1\5.780\\0.500\
+\\1\5.880\\0.500\
+\\1\6.110\\0.500\
+\\1\0.650\\0.500\
+\\1\1.100\\0.500\|
+~M|CAP_06#\D09IAAB0050|8\3\|123.43|
+\PLANTA ALTA\\\\\
+\Cubierta (anterior ubicación depósitos)\1\\\4.000\
+\Cubierta cafetería\1\\\41.370\
+\Cubierta almacenamiento\1\\\20.030\
+\Cubierta baños\1\\\20.710\
+\Cubierta escenario plaza\1\\\37.320\|
+~M|CAP_06#\D09H0100|8\4\|9.945|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\4.350\\1.120\
+\\1\2.460\\1.120\
+\\1\2.070\\1.120\|
+~M|CAP_08#\D11IBAC0100IO|9\1\|14.25|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\6.280\
+\Baño PMR\1\\\6.180\
+\Distribuidor\1\\\1.790\|
+~M|CAP_08#\D12A0100|9\2\|47.246|
+\PLANTA ALTA\\\\\
+\Baño 3\2\2.950\\2.200\
+\\2\2.800\\2.200\
+\Baño PMR\1\1.410\\2.200\
+\\1\1.040\\2.200\
+\\1\0.480\\2.200\
+\\1\1.260\\2.200\
+\\1\0.800\\2.200\
+\\1\2.330\\2.200\
+\\1\1.720\\2.200\
+\\1\2.030\\2.200\
+\\1\0.660\\2.200\
+\\-1\1.000\\2.100\
+\\-1\0.800\\2.200\|
+~M|CAP_08#\D07L0010|9\3\|24.969|
+\PLANTA ALTA\\\\\
+\Distribuidor\2\1.200\\2.600\
+\\2\1.310\\2.600\
+\\-1\1.000\\2.100\
+\\-1\0.990\\2.100\
+\PLANTA ALTA\\\\\
+\Correa en cubierta cafetería\1\0.600\\0.800\
+\\1\5.780\\0.800\
+\\1\5.880\\0.800\
+\\1\6.110\\0.800\
+\\1\0.650\\0.800\
+\\1\1.100\\0.800\|
+~M|CAP_08#\MPH010c|9\4\|158.749|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\\\29.950\
+\PLANTA ALTA\\\\\
+\Plaza\1\\\123.860\
+\Zona entrada a aseos\1\2.940\1.680\\|
+~M|CAP_08#\D12BAA0520|9\5\|38.888|
+\PLANTA BAJA\\\\\
+\Distribuidor\1\\\3.650\
+\\2\3.120\\2.800\
+\PLANTA ALTA\\\\\
+\Plaza\\\\\
+\parapeto lucernario\1\5.500\\0.900\
+\\1\3.500\\0.900\
+\fachada local\1\6.100\\0.900\
+\\1\0.630\\0.900\
+\\1\4.010\\0.900\|
+~M|CAP_10#\D29EB0010|10\1\|5.21|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\3.610\\\
+\PLANTA ALTA\\\\\
+\Zona entrada a aseos\1\1.600\\\|
+~M|CAP_10#\D04BA0010|10\2\|2|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\\\\
+\PLANTA ALTA\\\\\
+\Zona entrada a aseos\1\\\\|
+~M|CAP_10#\D29DAC0020|10\3\|4.5|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\2.000\\\
+\PLANTA ALTA\\\\\
+\Zona entrada a aseos\1\2.500\\\|
+~M|CAP_16#\D25IA0010|11\1\|1|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\\\\|
+~M|CAP_16#\D23DAAA0020|11\2\|2|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\
+\Baño PMR\1\\\\|
+~M|CAP_16#\D23DAAA0010|11\3\|1|
+\PLANTA ALTA\\\\\
+\Baño 3\1\\\\|
+~M|CAP_07#\D05G0010|12\1\|4|
+\PLANTA ALTA\\\\\
+\Cubierta (anterior ubicación depósitos)\1\\\4.000\|
+~M|CAP_07#\D06A0010|12\2\|75.98|
+\PLANTA ALTA\\\\\
+\Baño 3\\\\\
+\IPN 200\1\2.900\\26.200\|
+~M|CAP_07#\D03D0010|12\3\|1.208|
+\PLANTA ALTA\\\\\
+\Cubierta cafetería\1\0.600\0.200\0.300\
+\\1\5.780\0.200\0.300\
+\\1\5.880\0.200\0.300\
+\\1\6.110\0.200\0.300\
+\\1\0.650\0.200\0.300\
+\\1\1.100\0.200\0.300\|
+~M|CAP_11#\sane_canto|13\1\|60.18|
+\PLANTA BAJA\\\\\
+\Acceso escalera\1\18.000\\\
+\Fachada ESTE\1\11.580\\\
+\\1\9.250\\\
+\PLANTA ALTA\\\\\
+\Cubierta baños\1\6.240\\\
+\Cubierta cafetería\1\6.110\\\
+\Lucernario de la plaza hacia planta baja\1\3.500\\\
+\\1\5.500\\\|
+~M|CAP_11#\D28CB0120|13\2\|2.2|
+\PLANTA ALTA\\\\\
+\Puerta entrada a aseos\1\1.000\2.200\\|
+~M|CAP_11#\D28AAA0020|13\3\|646.25|
+\PLANTA BAJA\\\\\
+\\2\1.320\\2.800\
+\\-2\1.600\\2.100\
+\Oficina\1\\\18.000\
+\\1\5.860\\2.800\
+\\1\6.660\\2.800\
+\\1\4.800\\2.800\
+\Salon de actos\1\\\99.370\
+\\2\13.560\\2.800\
+\\1\7.430\\2.800\
+\Escenario\1\\\66.870\
+\\1\4.380\\2.600\
+\\1\2.570\\2.600\
+\\1\4.310\\2.600\
+\\1\4.560\\2.600\
+\\1\1.440\\2.600\
+\\1\4.480\\2.600\
+\\1\3.120\\2.600\
+\\1\3.260\\2.600\
+\Escalera a planta alta\1\\\45.600\
+\PLANTA ALTA\\\\\
+\Sala\2\9.250\\2.800\
+\\2\5.100\\2.800\
+\Almacenamiento\1\\\15.800\
+\\1\2.880\\2.600\
+\\1\2.450\\2.600\
+\\1\2.860\\2.600\
+\\1\1.930\\2.600\
+\\1\1.140\\2.600\
+\\1\2.980\\2.600\
+\\1\1.410\\2.600\
+\Distribuidor/almacenamiento\1\\\12.210\
+\\1\\\21.600\
+\Baño 3\1\\\6.280\
+\Baño PMR\1\\\6.180\
+\Distribuidor\1\\\1.790\
+\\4\1.200\\2.600\|
+~M|CAP_11#\D28BA0035|13\4\|324.396|
+\PLANTA BAJA\\\\\
+\Fachada ESTE\1\4.800\\2.800\
+\\1\3.650\\2.800\
+\\1\11.580\\2.800\
+\\1\9.280\\2.800\
+\\1\5.600\\2.800\
+\PLANTA ALTA\\\\\
+\Fachada ESTE\1\9.280\\2.800\
+\\1\5.600\\2.800\
+\Fachada NORTE\1\6.200\\2.700\
+\\1\2.400\\2.700\
+\\1\4.200\\2.700\
+\Fachada OESTE\1\4.300\\2.600\
+\\2\6.900\\2.600\
+\\2\5.690\\3.400\
+\\1\5.040\\3.100\
+\\2\6.060\\3.400\
+\\1\2.800\\2.800\|
+~M|CAP_11#\TRAT02|13\5\|72.864|
+\PLANTA BAJA\\\\\
+\Fachada ESTE\1\4.800\\2.800\
+\\1\3.650\\2.800\
+\PLANTA ALTA\\\\\
+\Fachada ESTE\1\9.280\\2.800\
+\Fachada NORTE\1\6.200\\2.700\
+\\1\2.400\\2.700\|
+~M|CAP_12#\D37B0060|14\1\|34.356|
+\Se estima un esponjamiento del 30%\\\\\
+\Demolición losetas\158.749\\0.050\1.300\
+\Demolición peldañeado\3.6\0.260\0.160\1.300\
+\Demolición losa banco\1.96\\0.150\1.300\
+\Demolición tabique\15.688\\0.200\1.300\
+\Demolición pavimento hgón. en masa\123.86\\0.100\1.300\
+\Demolición alicatados\58.63\\0.030\1.300\
+\Demolición solados\15.26\\0.050\1.300\|
+~M|CAP_12#\D37CB0040|14\2\|58.139|
+\Se estima una d=2,2 tn/m³\\\\\
+\Demolición losetas\158.749\\0.050\2.200\
+\Demolición peldañeado\3.6\0.260\0.160\2.200\
+\Demolición losa banco\1.96\\0.150\2.200\
+\Demolición tabique\15.688\\0.200\2.200\
+\Demolición pavimento hgón. en masa\123.86\\0.100\2.200\
+\Demolición alicatados\58.63\\0.030\2.200\
+\Demolición solados\15.26\\0.050\2.200\|
