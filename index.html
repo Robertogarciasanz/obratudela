@@ -251,7 +251,7 @@
     @font-face{font-family:'Open Sans';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/open-sans-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
   </style>
   <!-- Hojas de estilo: son pequeñas y definen la primera pantalla, se cargan sin diferir -->
-  <link rel="stylesheet" href="css/index.css?v=4">
+  <link rel="stylesheet" href="css/index.css?v=5">
   <link rel="stylesheet" href="css/header.css?v=2">
   <link rel="stylesheet" href="css/correcciones.css?v=2">
 </head>
@@ -339,12 +339,12 @@
 
     <!-- ── DESTACADO: RETIRADA DE ESCOMBROS ── -->
     <section id="escombros" class="destacado-escombros" aria-labelledby="escombrosTitulo">
-      <picture>
-        <source srcset="img/bobcat-400w.webp 400w, img/bobcat-800w.webp 800w" type="image/webp"
-          sizes="(max-width:900px) 100vw, 560px">
-        <img class="destacado-escombros-img" src="img/bobcat.png"
-          alt="Minicargadora cargando escombro con la pala" loading="lazy" width="800" height="447">
-      </picture>
+      <!-- El vídeo solo se descarga si se le da al play (preload="none") -->
+      <video class="destacado-escombros-img destacado-escombros-video" controls preload="none"
+        poster="img/bobcat-800w.webp" playsinline width="480" height="360"
+        aria-label="Vídeo de nuestros trabajos con minicargadora">
+        <source src="video/trabajos-excavaciones.mp4" type="video/mp4">
+      </video>
       <div class="destacado-escombros-texto">
         <p class="section-tag">Servicio destacado</p>
         <h2 id="escombrosTitulo" class="section-title">Retirada de escombros</h2>
@@ -434,10 +434,6 @@
           srcset="img/obra-molino-viga-400w.webp 400w, img/obra-molino-viga-800w.webp 800w"
           sizes="(max-width:600px) 100vw, 300px" alt="Viga de madera original de la cubierta"
           style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;" loading="lazy" decoding="async">
-        <video controls preload="none" poster="img/bobcat-800w.webp" playsinline aria-label="Trabajos de excavaciones"
-          style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; background: #000;">
-          <source src="video/trabajos-excavaciones.mp4" type="video/mp4">
-        </video>
       </div>
       <div style="text-align: center; margin-top: 40px;">
         <a href="pages/obras.html"

@@ -158,8 +158,12 @@
       align-items: center;
     }
     .destacado-escombros > picture,
+    .destacado-escombros > video,
     .destacado-escombros-texto { max-width: 560px; width: 100%; }
-    .destacado-escombros > picture { justify-self: end; }
+    .destacado-escombros > picture,
+    .destacado-escombros > video { justify-self: end; }
+    /* El vídeo es 4:3: se ve entero, sin recortar */
+    .destacado-escombros-video { aspect-ratio: 4 / 3; background: #000; }
     .destacado-escombros-img {
       width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover;
       display: block; border-radius: 4px; border-bottom: 4px solid var(--orange);
@@ -171,7 +175,8 @@
     .destacado-escombros-ctas { display: flex; gap: 16px; margin-top: 28px; flex-wrap: wrap; }
     @media (max-width: 900px) {
       .destacado-escombros { grid-template-columns: 1fr; gap: 32px; }
-      .destacado-escombros > picture { justify-self: stretch; max-width: none; }
+      .destacado-escombros > picture,
+      .destacado-escombros > video { justify-self: stretch; max-width: none; }
     }
     @media (max-width: 600px) {
       .destacado-escombros-ctas a { flex: 1 1 100%; text-align: center; }
