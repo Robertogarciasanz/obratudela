@@ -688,6 +688,14 @@
     font-size: 10px;
     color: var(--muted);
   }
+  /* Unidad de la cantidad (m³, m², h...), al lado de la casilla: solo en partidas de licitaciones */
+  .line-uni {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    margin-left: -2px;
+  }
 
   /* TOTALS */
   .pres-totals {
@@ -1232,6 +1240,7 @@ async function cargarLicitacionDesdeURL() {
         descLong,
         cat: p.capitulo || 'GENERAL',
         qty: Number(p.cantidad) || 0,
+        lic: true,   // viene de una licitación: la cantidad ya está medida
         id: ahora + i + Math.random(),
         textMode: (globalTextMode === 'long' && descLong) ? 'long' : 'short'
       };
@@ -1251,7 +1260,8 @@ async function cargarLicitacionDesdeURL() {
         if (!g) gruposLic.push(g = { num: String(gruposLic.length + 1), name: grupo.slice(0, 48), keys: [] });
         g.keys.push(it.cat);
       }
-      datosLic[it.cat].push({ cod: it.cod, uni: it.uni, res: it.res, precio: it.precio, descLong: it.descLong, cat: it.cat });
+      // licQty: la medición de la licitación, para que al volver a añadir la partida con + no se pierda
+      datosLic[it.cat].push({ cod: it.cod, uni: it.uni, res: it.res, precio: it.precio, descLong: it.descLong, cat: it.cat, licQty: it.qty });
     }
     allData = datosLic;
     dbSource = 'licitacion';
@@ -1466,6 +1476,11 @@ function escHtml(s) {
   return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 }
 
+// Unidad para mostrar en pantalla: m2 -> m², m3 -> m³ (el dato guardado no cambia)
+function verUni(u) {
+  return escHtml(String(u || '').trim().replace(/^(m|M)([23])\.?$/,(_, m, n) => m.toLowerCase() + (n === '2' ? '²' : '³')));
+}
+
 function renderTable() {
   const start = (page - 1) * PAGE_SIZE;
   const slice = filteredItems.slice(start, start + PAGE_SIZE);
@@ -1483,7 +1498,7 @@ function renderTable() {
     <tr onclick="rowClick(${start+i})" data-idx="${start+i}">
       <td class="cod">${highlight(item.cod)}</td>
       <td>${highlight(item.res)}</td>
-      <td class="uni">${escHtml(item.uni)}</td>
+      <td class="uni">${verUni(item.uni)}</td>
       <td class="precio">${item.precio.toFixed(2).replace('.',',')} €</td>
       <td class="add-btn"><button class="btn-add" onclick="event.stopPropagation();addItem(${start+i})" title="Añadir al presupuesto">+</button></td>
     </tr>
@@ -1540,9 +1555,11 @@ function addItem(idx) {
     toast('Cantidad actualizada: ' + item.cod);
   } else {
     const hasLong = !!(item.descLong && item.descLong.length);
+    const deLicitacion = typeof item.licQty === 'number';
     presupuesto.push({
       ...item,
-      qty: 1,
+      qty: deLicitacion ? item.licQty : 1,
+      lic: deLicitacion,
       id: Date.now() + Math.random(),
       textMode: (globalTextMode === 'long' && hasLong) ? 'long' : 'short'
     });
@@ -1600,7 +1617,7 @@ function renderPres() {
       <div class="line-top">
         <div class="line-desc">
           <div class="line-top-row">
-            <div class="code">${escHtml(item.cod)} · ${escHtml(item.uni)}</div>
+            <div class="code">${escHtml(item.cod)} · ${verUni(item.uni)}</div>
             ${toggleHtml}
           </div>
           ${descHtml}
@@ -1616,7 +1633,8 @@ function renderPres() {
           name="bc-qty-${item.id}"
           onchange="updateQty(${item.id}, this.value)"
           onkeydown="if(event.key==='Enter')this.blur()" />
-        <span class="line-unit">× ${item.precio.toFixed(2).replace('.',',')} €/${escHtml(item.uni)}</span>
+        ${item.lic ? `<span class="line-uni" title="Unidad de la cantidad">${verUni(item.uni) || 'ud'}</span>` : ''}
+        <span class="line-unit">× ${item.precio.toFixed(2).replace('.',',')} €/${verUni(item.uni)}</span>
         <span class="line-total">${subtotal} €</span>
       </div>
     </div>`;
@@ -1940,7 +1958,7 @@ function printPres() {
       <td>${i+1}</td>
       <td style="font-family:monospace;font-size:11px">${item.cod}</td>
       <td>${txt}</td>
-      <td style="text-align:center">${item.uni}</td>
+      <td style="text-align:center">${verUni(item.uni)}</td>
       <td style="text-align:right">${item.qty.toLocaleString('es-ES',{maximumFractionDigits:3})}</td>
       <td style="text-align:right">${item.precio.toFixed(2).replace('.',',')} €</td>
       <td style="text-align:right;font-weight:600">${fmt(item.qty*item.precio)}</td>
