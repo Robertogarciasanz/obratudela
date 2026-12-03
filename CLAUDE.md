@@ -80,6 +80,19 @@ y la página de anuncios no carga listados. Ya se intentó arreglar una vez
 (commit "Corregir página de anuncios") y se revirtió; antes de tocarlo,
 pregunta al dueño del negocio por qué se revirtió.
 
+## Licitaciones públicas
+
+Todo está en esta carpeta, que es la **única copia de la web**: no hay otras
+en F: ni en el pincho. Desde el 3/12/2026, `datos-licitaciones/` (no
+versionado, ~2 GB) guarda las descargas de la Plataforma de Contratación
+(`descargas/`, `descargas-2026/`) y los archivos de trabajo
+(`ordenadas/`, con `indice.csv` y `fichas.json`). `scripts/buscar-bc3-placsp.py`
+descarga allí y `python scripts/generar-licitaciones.py --copiar-en .`
+rehace `licitaciones/`, que solo lleva `indice.json` y las descargas de cada
+una. Ya no hay una página HTML por licitación: la lista la pinta
+`pages/licitaciones.html`, y `licitaciones/index.html` solo redirige a ella.
+`documentos/` (no versionado) guarda folletos, presentaciones y fotos sin usar.
+
 ## API para agentes de IA (`api-agentes/`) — ACTIVA CON DINERO REAL
 
 Cloudflare Worker sin dependencias que vende consultas a la base de precios

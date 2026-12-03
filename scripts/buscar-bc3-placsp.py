@@ -17,9 +17,10 @@ Uso:
   python scripts/buscar-bc3-placsp.py --verbose
   python scripts/buscar-bc3-placsp.py --dias 15 --max-expedientes 50 --verbose
 
-Los BC3 encontrados se guardan en data/placsp-descargas/ (no versionado,
-igual que el resto de archivos .bc3 del proyecto) junto con un resumen
-en data/placsp-descargas/resumen.json.
+Los BC3 encontrados se guardan en datos-licitaciones/descargas/ (dentro de
+la carpeta de la web, pero no versionado ni publicado) junto con un resumen
+en datos-licitaciones/descargas/resumen.json. Luego se ordenan con
+scripts/generar-licitaciones.py.
 """
 
 import argparse
@@ -38,7 +39,9 @@ FEED_ROOT = (
     'https://contrataciondelestado.es/sindicacion/sindicacion_643/'
     'licitacionesPerfilesContratanteCompleto3.atom'
 )
-OUT_DIR = os.path.join('data', 'placsp-descargas')
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # carpeta de la web
+SALIDA_DEFECTO = os.path.join(RAIZ, 'datos-licitaciones', 'descargas')
+OUT_DIR = SALIDA_DEFECTO
 MAX_PAGINAS = 400  # tope de seguridad para no recorrer el feed indefinidamente
 USER_AGENT = 'Mozilla/5.0 (compatible; ObraTudela-BuscadorBC3/1.0)'
 
@@ -194,6 +197,74 @@ def procesar_entrada(entry, cutoff, encontrados, max_expedientes, verbose, downl
     return 'encontrado', fecha
 
 
+def url_mes(mes):
+    """ZIP mensual de la Plataforma: licitacionesPerfilesContratanteCompleto3_AAAAMM.zip"""
+    return FEED_ROOT.replace('.atom', f'_{mes}.zip')
+
+
+def buscar_mes(mes, args):
+    """Busca un mes entero (p. ej. 202601) en el ZIP mensual de la Plataforma.
+
+    El listado en directo (.atom) solo llega a lo reciente; los meses anteriores
+    la Plataforma los publica en un ZIP por mes con todos sus .atom. Se descarga
+    el ZIP a la carpeta de salida (placsp-meses/), se recorren sus .atom y se
+    guardan los BC3 igual que en la busqueda normal. El resumen del mes queda en
+    resumen-AAAAMM.json (generar-licitaciones.py lee todos los resumen*.json).
+    """
+    import zipfile
+    carpeta_zip = os.path.join(OUT_DIR, 'placsp-meses')
+    os.makedirs(carpeta_zip, exist_ok=True)
+    ruta_zip = os.path.join(carpeta_zip, f'{mes}.zip')
+    if not (os.path.exists(ruta_zip) and zipfile.is_zipfile(ruta_zip)):
+        print(f'Descargando el archivo del mes {mes} de la Plataforma (puede tardar)...')
+        req = urllib.request.Request(url_mes(mes), headers={'User-Agent': USER_AGENT})
+        temporal = ruta_zip + '.part'
+        with urllib.request.urlopen(req, timeout=120) as resp, open(temporal, 'wb') as f:
+            leidos = 0
+            while True:
+                bloque = resp.read(1024 * 1024)
+                if not bloque:
+                    break
+                f.write(bloque)
+                leidos += len(bloque)
+                if leidos % (50 * 1024 * 1024) < 1024 * 1024:
+                    print(f'  {leidos // 2**20} MB...')
+        if not zipfile.is_zipfile(temporal):
+            os.remove(temporal)
+            sys.exit(f'La Plataforma no ha devuelto un ZIP para {mes} (quiza aun no esta publicado).')
+        os.replace(temporal, ruta_zip)
+    print(f'Archivo del mes: {ruta_zip} ({os.path.getsize(ruta_zip) // 2**20} MB)')
+
+    antiguo = datetime(1900, 1, 1, tzinfo=timezone.utc)
+    encontrados, vistos, entradas = [], set(), 0
+    with zipfile.ZipFile(ruta_zip) as z:
+        nombres = sorted(n for n in z.namelist() if n.lower().endswith('.atom'))
+        for i, nombre in enumerate(nombres, 1):
+            try:
+                root = ET.fromstring(z.read(nombre))
+            except ET.ParseError as err:
+                print(f'  {nombre}: no se pudo leer ({err}), se salta')
+                continue
+            for entry in root.findall('atom:entry', NS):
+                entradas += 1
+                # Una licitacion sale varias veces en el mes (cada vez que se actualiza)
+                clave = entry.findtext('atom:id', default='', namespaces=NS)
+                if clave in vistos:
+                    continue
+                antes = len(encontrados)
+                procesar_entrada(entry, antiguo, encontrados, 100000, args.verbose,
+                                 downloads_ok=not args.no_descargar)
+                if len(encontrados) > antes:
+                    vistos.add(clave)
+            if i % 20 == 0:
+                print(f'  {i} de {len(nombres)} partes del mes revisadas, {len(encontrados)} con BC3')
+    # resumen propio del mes; procesar_entrada tambien ha ido dejando resumen.json
+    with open(os.path.join(OUT_DIR, f'resumen-{mes}.json'), 'w', encoding='utf-8') as f:
+        json.dump(encontrados, f, ensure_ascii=False, indent=2)
+    print(f'Mes {mes}: {entradas} anuncios revisados, {len(encontrados)} licitaciones con BC3.')
+    print(f'Resumen del mes: {os.path.join(OUT_DIR, f"resumen-{mes}.json")}')
+
+
 def guardar_resumen(encontrados):
     """Se guarda tras cada licitacion encontrada: si la busqueda se corta, no se pierden las fichas."""
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -220,12 +291,21 @@ def main():
     ap.add_argument('--verbose', action='store_true', help='Muestra el progreso pagina a pagina.')
     ap.add_argument('--no-descargar', action='store_true',
                      help='Solo lista lo encontrado, sin descargar los archivos .bc3.')
-    ap.add_argument('--salida', default=r'F:\presupuestos\placsp-descargas',
-                     help='Carpeta donde se guardan los BC3 y resumen.json (por defecto F:\\presupuestos\\placsp-descargas).')
+    ap.add_argument('--salida', default=SALIDA_DEFECTO,
+                     help='Carpeta donde se guardan los BC3 y resumen.json (por defecto datos-licitaciones/descargas).')
+    ap.add_argument('--mes', help='Busca un mes entero en el archivo mensual de la Plataforma, p. ej. 2026-01 '
+                                  '(sirve para meses pasados, que ya no estan en el listado en directo).')
     args = ap.parse_args()
     global OUT_DIR
     OUT_DIR = args.salida
     print(f'Las licitaciones se guardan en: {os.path.abspath(OUT_DIR)}')
+
+    if args.mes:
+        mes = re.sub(r'[^0-9]', '', args.mes)
+        if len(mes) != 6:
+            sys.exit('Escribe el mes asi: 2026-01')
+        buscar_mes(mes, args)
+        return
 
     marca_ultima = os.path.join(OUT_DIR, 'ultima-busqueda.txt')
     if args.desde_ultima and not args.desde and os.path.exists(marca_ultima):

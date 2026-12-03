@@ -4,20 +4,22 @@
 Ordena los BC3 de licitaciones y prepara las paginas para la web.
 
 Uso:
-  python scripts/generar-licitaciones.py
-  python scripts/generar-licitaciones.py --origen F:\\presupuestos\\placsp-descargas --destino F:\\presupuestos\\licitaciones
+  python scripts/generar-licitaciones.py --copiar-en .
 
+Todo vive dentro de la carpeta de la web, en datos-licitaciones/ (no se sube: esta en .gitignore).
 Lee los .bc3 y resumen*.json de las carpetas de --origen (lo que deja buscar-bc3-placsp.py; por defecto
-placsp-descargas y placsp-2026, se pueden dar varias) y crea en --destino:
+datos-licitaciones/descargas y datos-licitaciones/descargas-2026, se pueden dar varias) y crea en --destino
+(por defecto datos-licitaciones/ordenadas):
   indice.csv                 control en Excel (todas, con la columna "estado")
   <ano>/<expediente_titulo>/ original.bc3, partidas.csv, datos.json
-  web/licitaciones/          lo unico que se subiria a la web (index.html, una pagina por licitacion y descargas)
+Con --copiar-en <carpeta de la web> deja en <web>/licitaciones/ lo que se publica: indice.json y las
+descargas de cada licitacion. No hay una pagina por licitacion: la lista la pinta pages/licitaciones.html
+leyendo indice.json, y licitaciones/index.html solo lleva a esa pagina.
 No modifica los originales ni sube nada. Solo van a la web las licitaciones con organismo, expediente y partidas.
 """
 import argparse
 import csv
 import hashlib
-import html
 import json
 import os
 import re
@@ -28,6 +30,9 @@ import unicodedata
 from provincias import provincia_de   # scripts/provincias.py
 
 URL_WEB = 'https://www.obratudela.com/licitaciones/'
+URL_PAGINA = 'https://www.obratudela.com/pages/licitaciones.html'
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # carpeta de la web
+DATOS = os.path.join(RAIZ, 'datos-licitaciones')
 # GitHub avisa a partir de 50 MB por archivo y rechaza los de mas de 100 MB: lo que pase de aqui no se sube
 MAX_WEB = 10 * 1024 * 1024   # con cientos de licitaciones, a 45 MB la web pasaria del limite de 1 GB de GitHub Pages
 DESCARGAS = (('original.bc3', 'BC3', 'text/plain'), ('partidas.csv', 'CSV', 'text/csv'),
@@ -144,10 +149,6 @@ def nombres_de_partes(nombres_bc3, fichas):
   return partes
 
 
-def euros(v):
-  return f'{v:,.2f}'.replace(',', ' ').replace('.', ',').replace(' ', '.') + ' €'
-
-
 def coma(v):
   return str(v).replace('.', ',')
 
@@ -157,59 +158,51 @@ def seguro_excel(s):
   return "'" + s if s[:1] in ('=', '+', '-', '@') else s
 
 
-def enlaces_descarga(prefijo, archivos):
-  # El JSON es de uso interno (lo leen la web y los agentes): no se ensena un boton para descargarlo
-  return ' · '.join(f'<a href="{prefijo}{f}" download>{etq}</a>' for f, etq, _ in DESCARGAS
-                    if f in archivos and etq != 'JSON')
-
-
-def pagina(titulo, descripcion, cuerpo, url, extra=''):
+def pagina_redireccion():
+  """licitaciones/index.html: los enlaces antiguos a /licitaciones/ llevan a la pagina de licitaciones."""
   return f'''<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(titulo[:90])}</title>
-<meta name="description" content="{html.escape(descripcion[:160])}">
-<link rel="canonical" href="{url}">{extra}
-<style>body{{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#222}}
-a{{color:#9a4d00}}li{{margin:.9rem 0}}small{{color:#666}}</style>
+<title>Licitaciones públicas</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=../pages/licitaciones.html">
 </head>
 <body>
-{cuerpo}
-<p><small>Datos reutilizados de la Plataforma de Contratación del Sector Público. No es una publicación oficial:
-compruebe siempre el anuncio del órgano de contratación.</small></p>
+<p><a href="../pages/licitaciones.html">Ir a las licitaciones públicas</a></p>
 </body>
 </html>
 '''
 
 
-def copiar_al_sitio(web, repo, urls):
-  """Copia las paginas a <repo>/licitaciones y las anota en sitemap.xml y llms.txt. No hace commit ni sube."""
+def copiar_al_sitio(web, repo):
+  """Copia las descargas a <repo>/licitaciones y deja sitemap.xml y llms.txt apuntando a la pagina de
+  licitaciones (las descargas no van al sitemap). No hace commit ni sube."""
   dest = os.path.join(repo, 'licitaciones')
   if os.path.isdir(dest):
     shutil.rmtree(dest)
-  shutil.copytree(web, dest, ignore=shutil.ignore_patterns('sitemap.xml'))
+  shutil.copytree(web, dest)
   ruta = os.path.join(repo, 'sitemap.xml')
   mapa = open(ruta, encoding='utf-8', newline='').read()
   mapa = re.sub(r'[ \t]*<url><loc>' + re.escape(URL_WEB) + r'[^<]*</loc></url>\r?\n', '', mapa)
-  nuevas = ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls)
-  open(ruta, 'w', encoding='utf-8', newline='').write(mapa.replace('</urlset>', nuevas + '</urlset>'))
+  open(ruta, 'w', encoding='utf-8', newline='').write(mapa)
   ruta = os.path.join(repo, 'llms.txt')
   txt = open(ruta, encoding='utf-8', newline='').read()
-  if URL_WEB not in txt:
-    seccion = ('## Licitaciones públicas (gratis)\n\n'
-               f'- [Presupuestos de licitaciones en BC3, CSV y JSON]({URL_WEB}) · [índice JSON]({URL_WEB}indice.json)\n\n')
-    txt = txt.replace('## Más información', seccion + '## Más información', 1)
-    open(ruta, 'w', encoding='utf-8', newline='').write(txt)
+  linea = (f'- [Presupuestos de licitaciones en BC3, CSV y JSON]({URL_PAGINA}) · '
+           f'[índice JSON]({URL_WEB}indice.json)\n')
+  if URL_WEB + 'indice.json' in txt:
+    txt = re.sub(r'- \[Presupuestos de licitaciones en BC3, CSV y JSON\][^\n]*\n', lambda _: linea, txt)
+  else:
+    txt = txt.replace('## Más información', '## Licitaciones públicas (gratis)\n\n' + linea + '\n## Más información', 1)
+  open(ruta, 'w', encoding='utf-8', newline='').write(txt)
   print('Copiado a', dest)
 
 
 def main():
   ap = argparse.ArgumentParser()
   # varias carpetas de descargas: cada busqueda de buscar-bc3-placsp.py puede haber guardado en una distinta
-  ap.add_argument('--origen', nargs='+', default=[r'F:\presupuestos\placsp-descargas', r'F:\presupuestos\placsp-2026'])
-  ap.add_argument('--destino', default=r'F:\presupuestos\licitaciones')
+  ap.add_argument('--origen', nargs='+', default=[os.path.join(DATOS, 'descargas'), os.path.join(DATOS, 'descargas-2026')])
+  ap.add_argument('--destino', default=os.path.join(DATOS, 'ordenadas'))
   ap.add_argument('--copiar-en', help='carpeta del repositorio de la web donde copiar las paginas')
   a = ap.parse_args()
   os.makedirs(a.destino, exist_ok=True)
@@ -321,36 +314,11 @@ def main():
         print(f'  {carpeta}/{f}: pasa de {MAX_WEB // 2**20} MB, no se sube a la web')
       else:
         archivos.append(f)
-    url = URL_WEB + carpeta + '/'
-    ld = {'@context': 'https://schema.org', '@type': 'Dataset', 'name': d['titulo'][:200],
-          'description': f"Presupuesto de la licitacion {d['expediente']} de {d['organismo']} en BC3, CSV y JSON.",
-          'url': url, 'identifier': d['expediente'], 'datePublished': d['fecha'], 'inLanguage': 'es',
-          'creator': {'@type': 'Organization', 'name': d['organismo']}, 'isAccessibleForFree': True,
-          'distribution': [{'@type': 'DataDownload', 'encodingFormat': m, 'contentUrl': url + f}
-                           for f, _, m in DESCARGAS if f in archivos]}
-    enlace = (f'<p><a href="{html.escape(d["enlace_documento"])}" rel="nofollow">Documento oficial</a></p>'
-              if d.get('enlace_documento', '').startswith('https://contrataciondelestado.es/') else '')
-    cuerpo = (f'<p><a href="../../">← Inicio</a> · <a href="../">Licitaciones</a></p>\n<h1>{html.escape(d["titulo"])}</h1>\n'
-              f'<p>{html.escape(d["organismo"])}<br>'
-              + (f'{html.escape(d["provincia"])} ({html.escape(d["comunidad"])})<br>' if d.get('provincia') else '')
-              + f'Expediente {html.escape(d["expediente"])} · {d["fecha"]}<br>'
-              f'{len(partidas)} partidas · presupuesto del BC3: {euros(suma)}</p>\n'
-              f'<p>Descargar: {enlaces_descarga("", archivos)}</p>\n{enlace}')
-    script = '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
-    with open(os.path.join(dest, 'index.html'), 'w', encoding='utf-8') as f:
-      f.write(pagina(d['titulo'], ld['description'], cuerpo, url, script))
     publicadas.append(dict(d, carpeta=carpeta, partidas=len(partidas), total=suma, archivos=archivos))
 
   publicadas.sort(key=lambda x: x['fecha'], reverse=True)
-  lis = ''.join(
-    f'<li><a href="{p["carpeta"]}/">{html.escape(p["titulo"][:160])}</a><br><small>{html.escape(p["organismo"])} · '
-    f'{p["fecha"]}</small><br>{enlaces_descarga(p["carpeta"] + "/", p["archivos"])}</li>\n'
-    for p in publicadas)
   with open(os.path.join(web, 'index.html'), 'w', encoding='utf-8') as f:
-    f.write(pagina('Licitaciones públicas: presupuestos en BC3 y CSV',
-                   'Presupuestos de licitaciones de obra ordenados y descargables en BC3 y CSV.',
-                   f'<p><a href="../">← Volver al inicio</a></p>\n'
-                   f'<h1>Licitaciones públicas</h1>\n<p>{len(publicadas)} presupuestos</p>\n<ul>\n{lis}</ul>', URL_WEB))
+    f.write(pagina_redireccion())
   with open(os.path.join(web, 'indice.json'), 'w', encoding='utf-8') as f:
     # "bc3": false si el original pasa de MAX_WEB (pages/licitaciones.html enlaza entonces el documento oficial)
     json.dump([dict({k: p.get(k, '') for k in ('expediente', 'organismo', 'titulo', 'fecha', 'partidas', 'total', 'provincia', 'comunidad')},
@@ -358,12 +326,10 @@ def main():
                     **({} if 'original.bc3' in p['archivos'] else
                        {'bc3': False, 'enlace_documento': p.get('enlace_documento', '')}))
                for p in publicadas], f, ensure_ascii=False, indent=1)
-  urls = [URL_WEB] + [URL_WEB + p['carpeta'] + '/' for p in publicadas]
-  with open(os.path.join(web, 'sitemap.xml'), 'w', encoding='utf-8') as f:
-    f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-            + ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
   if a.copiar_en:
-    copiar_al_sitio(web, a.copiar_en, urls)
+    copiar_al_sitio(web, a.copiar_en)
+    # una sola copia: lo publicado queda en <web>/licitaciones, no tambien aqui
+    shutil.rmtree(os.path.join(a.destino, 'web'))
   campos = ['archivo', 'estado', 'fecha', 'expediente', 'organismo', 'titulo', 'importe_anuncio', 'total_bc3',
             'suma_partidas', 'partidas', 'carpeta']
   try:

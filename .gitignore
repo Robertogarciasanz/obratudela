@@ -36,6 +36,8 @@ extraer-imagenes.js
 *.tmp
 precios-con-desgloses.json*
 data/placsp-descargas/
+# Licitaciones: descargas y archivos de trabajo (lo publicado va en licitaciones/)
+datos-licitaciones/
 __pycache__/
 
 # Archivos comprimidos generados
@@ -47,3 +49,6 @@ compressed/
 
 # Ofertas a clientes (no publicar en la web)
 ofertas/
+
+# Documentos de la empresa (folletos, presentaciones, fotos sin usar): no se publican
+documentos/

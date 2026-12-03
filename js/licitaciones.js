@@ -183,8 +183,8 @@
       pintar();
     })
     .catch(() => {
-      resumen.textContent = 'No se ha podido cargar la lista de licitaciones. Recarga la página; si sigue igual, entra en el listado sencillo.';
-      lista.innerHTML = '<li class="lic-vacio"><a href="../licitaciones/">Abrir el listado sencillo de licitaciones</a></li>';
+      resumen.textContent = 'No se ha podido cargar la lista de licitaciones. Recarga la página dentro de un momento.';
+      lista.innerHTML = '';
     });
 
   buscar.addEventListener('input', pintar);
