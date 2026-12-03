@@ -652,6 +652,60 @@
     gap: 8px;
     margin-top: 8px;
   }
+
+  /* Mediciones de partidas de licitaciones (como en Presto) */
+  .med-toggle {
+    margin-top: 8px;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--orange2);
+    border-radius: 3px;
+    padding: 4px 8px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    cursor: pointer;
+  }
+  .med-toggle:hover { border-color: var(--orange); color: var(--orange); }
+  .med-wrap {
+    margin-top: 6px;
+    max-height: 280px;
+    overflow: auto;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+  }
+  .med-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+  }
+  .med-tabla th, .med-tabla td {
+    padding: 4px 6px;
+    text-align: right;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  .med-tabla th {
+    position: sticky; top: 0;
+    background: var(--surface2);
+    color: var(--muted);
+    font-weight: 500;
+    font-size: 10px;
+  }
+  .med-tabla th:first-child, .med-tabla td.med-com, .med-tabla .med-sub td:first-child,
+  .med-tabla tfoot td:first-child { text-align: left; }
+  .med-tabla td.med-com { white-space: normal; color: var(--text); min-width: 120px; }
+  .med-tabla td { color: var(--muted); }
+  .med-tabla td.med-par { color: var(--text); }
+  .med-tabla .med-sub td { color: var(--orange2); font-style: italic; }
+  .med-tabla tfoot td {
+    position: sticky; bottom: 0;
+    background: var(--surface2);
+    color: var(--text);
+    font-weight: 600;
+    border-bottom: none;
+  }
+  .med-aviso { margin-top: 4px; font-size: 11px; color: var(--muted); line-height: 1.4; }
   .line-controls label {
     font-size: 10px;
     color: var(--muted);
@@ -1241,6 +1295,9 @@ async function cargarLicitacionDesdeURL() {
         cat: p.capitulo || 'GENERAL',
         qty: Number(p.cantidad) || 0,
         lic: true,   // viene de una licitación: la cantidad ya está medida
+        licQty: Number(p.cantidad) || 0,   // la cantidad de la licitación, aunque luego se cambie
+        // líneas de medición del BC3: [comentario, uds, largo, ancho, alto, parcial(, 'subtotal')]
+        med: Array.isArray(p.mediciones) && p.mediciones.length ? p.mediciones : null,
         id: ahora + i + Math.random(),
         textMode: (globalTextMode === 'long' && descLong) ? 'long' : 'short'
       };
@@ -1261,7 +1318,7 @@ async function cargarLicitacionDesdeURL() {
         g.keys.push(it.cat);
       }
       // licQty: la medición de la licitación, para que al volver a añadir la partida con + no se pierda
-      datosLic[it.cat].push({ cod: it.cod, uni: it.uni, res: it.res, precio: it.precio, descLong: it.descLong, cat: it.cat, licQty: it.qty });
+      datosLic[it.cat].push({ cod: it.cod, uni: it.uni, res: it.res, precio: it.precio, descLong: it.descLong, cat: it.cat, licQty: it.qty, med: it.med });
     }
     allData = datosLic;
     dbSource = 'licitacion';
@@ -1637,6 +1694,7 @@ function renderPres() {
         <span class="line-unit">× ${item.precio.toFixed(2).replace('.',',')} €/${verUni(item.uni)}</span>
         <span class="line-total">${subtotal} €</span>
       </div>
+      ${item.med ? htmlMediciones(item) : ''}
     </div>`;
   }).join('');
   updateTotals();
@@ -1856,8 +1914,22 @@ function exportBC3() {
   const base = presupuesto.reduce((s, i) => s + i.qty * i.precio, 0);
 
   const esc = s => String(s || '').replace(/[|\\]/g, ' ').replace(/[\r\n]+/g, ' ').trim();
-  const num = n => (Math.round(n * 100) / 100).toFixed(2).replace('.', ',');
-  const codeSafe = s => String(s || 'GENERAL').replace(/[^A-Za-z0-9]/g, '_').slice(0, 18);
+  // El formato BC3 usa punto decimal: con coma, Presto no entiende la cantidad y pone 1
+  const num = n => (Math.round(n * 100) / 100).toFixed(2);
+  // Presto recorta los códigos a 13 caracteres: si dos se quedan iguales, junta capítulos o
+  // partidas distintas. Los capítulos van como C01, C02... (el nombre va en su resumen) y los
+  // códigos de partida largos se acortan quedándose con el final (lo que los distingue), sin repetir.
+  const MAX_COD = 13;
+  const codigos = new Map(), usados = new Set();
+  const codBC3 = cod => {
+    cod = esc(cod);
+    if (codigos.has(cod)) return codigos.get(cod);
+    let c = cod.length <= MAX_COD ? cod : cod.slice(-MAX_COD);
+    for (let n = 1; usados.has(c); n++) c = 'P' + String(n).padStart(MAX_COD - 1, '0').slice(-(MAX_COD - 1));
+    codigos.set(cod, c);
+    usados.add(c);
+    return c;
+  };
 
   const [yy, mm, dd] = /^\d{4}-\d{2}-\d{2}$/.test(fecha)
     ? fecha.split('-')
@@ -1870,13 +1942,16 @@ function exportBC3() {
     const catKey = item.cat || 'GENERAL';
     if (!capitulos.has(catKey)) {
       capitulos.set(catKey, {
-        code: codeSafe(catKey) + '#',
+        code: 'C' + String(capitulos.size + 1).padStart(2, '0') + '#',
         label: CAT_LABELS[catKey] || catKey,
         items: []
       });
     }
     capitulos.get(catKey).items.push(item);
   }
+
+  // Los códigos de capítulo (C01#...) quedan reservados antes de acortar los de partida
+  for (const cap of capitulos.values()) usados.add(cap.code.replace('#', ''));
 
   const lineas = [];
 
@@ -1899,14 +1974,28 @@ function exportBC3() {
     lineas.push(`~C|${cap.code}|pa|${esc(cap.label)}|${num(totalCap)}||`);
 
     // Descomposición del capítulo: cada partida con FACTOR=1 y RENDIMIENTO=la medición real
-    const hijosPartidas = cap.items.map(item => `${esc(item.cod)}\\1\\${num(item.qty)}\\`).join('');
+    const hijosPartidas = cap.items.map(item => `${codBC3(item.cod)}\\1\\${num(item.qty)}\\`).join('');
     lineas.push(`~D|${cap.code}|${hijosPartidas}|`);
 
-    for (const item of cap.items) {
-      lineas.push(`~C|${esc(item.cod)}|${esc(item.uni)}|${esc(item.res)}|${num(item.precio)}||`);
+    cap.items.forEach((item, i) => {
+      const cod = codBC3(item.cod);
+      lineas.push(`~C|${cod}|${esc(item.uni)}|${esc(item.res)}|${num(item.precio)}||`);
       const desc = item.descLong || '';
-      if (desc) lineas.push(`~T|${esc(item.cod)}|${esc(desc)}|`);
-    }
+      if (desc) lineas.push(`~T|${cod}|${esc(desc)}|`);
+      // Mediciones de la licitación (~M), solo si la cantidad sigue siendo la de la licitación:
+      // si se ha cambiado, esas líneas ya no la explican
+      // ni si las líneas no suman la cantidad oficial (pasa en pocas licitaciones): Presto
+      // recalcularía con ellas y el total ya no cuadraría con el de la licitación
+      const sumaMed = item.med ? item.med.reduce((s, l) => s + (l[6] === 'subtotal' ? 0 : Number(l[5]) || 0), 0) : 0;
+      if (item.med && Math.abs(item.qty - item.licQty) < 0.0005 && Math.abs(sumaMed - item.qty) < 0.006) {
+        const n = v => (v === null || v === undefined) ? '' : String(v);
+        const med = item.med.map(l => l[6] === 'subtotal'
+          ? `1\\${esc(l[0])}\\\\\\\\\\`
+          : `\\${esc(l[0])}\\${n(l[1])}\\${n(l[2])}\\${n(l[3])}\\${n(l[4])}\\`).join('');
+        const pos = `${[...capitulos.values()].indexOf(cap) + 1}\\${i + 1}\\`;
+        lineas.push(`~M|${cap.code}\\${cod}|${pos}|${num(item.qty)}|${med}|`);
+      }
+    });
   }
 
   const texto = lineas.join('\r\n') + '\r\n';
@@ -2222,6 +2311,37 @@ function setGlobalText(mode) {
   document.getElementById('btn-global-long').classList.toggle('active', mode === 'long');
   try { localStorage.setItem('bcextrem_textmode', mode); } catch(_) {}
 }
+// ── Mediciones de las partidas de licitaciones (como en Presto) ──
+function fmtMed(v) {
+  return (v === null || v === undefined) ? '' : Number(v).toLocaleString('es-ES', { maximumFractionDigits: 3 });
+}
+function htmlMediciones(item) {
+  const lineas = item.med.filter(l => l[6] !== 'subtotal');
+  const boton = `<button class="med-toggle" onclick="toggleMed(${item.id})" aria-expanded="${item.verMed ? 'true' : 'false'}">
+      📐 Mediciones (${lineas.length}) ${item.verMed ? '▴' : '▾'}</button>`;
+  if (!item.verMed) return boton;
+  const filas = item.med.map(l => l[6] === 'subtotal'
+    ? `<tr class="med-sub"><td colspan="5">${escHtml(l[0] || 'Subtotal')}</td><td>${fmtMed(l[5])}</td></tr>`
+    : `<tr><td class="med-com">${escHtml(l[0])}</td><td>${fmtMed(l[1])}</td><td>${fmtMed(l[2])}</td>
+         <td>${fmtMed(l[3])}</td><td>${fmtMed(l[4])}</td><td class="med-par">${fmtMed(l[5])}</td></tr>`).join('');
+  const suma = lineas.reduce((s, l) => s + (Number(l[5]) || 0), 0);
+  const cuadra = Math.abs(suma - item.licQty) <= Math.max(0.011, Math.abs(item.licQty) * 0.001);
+  const aviso = cuadra ? '' :
+    `<div class="med-aviso">En el BC3 de la licitación estas líneas suman ${fmtMed(suma)} y la cantidad del presupuesto es ${fmtMed(item.licQty)}. Se usa la del presupuesto.</div>`;
+  return `${boton}
+    <div class="med-wrap"><table class="med-tabla">
+      <thead><tr><th>Comentario</th><th>Uds</th><th>Largo</th><th>Ancho</th><th>Alto</th><th>Parcial</th></tr></thead>
+      <tbody>${filas}</tbody>
+      <tfoot><tr><td colspan="5">Total medición (${verUni(item.uni)})</td><td>${fmtMed(suma)}</td></tr></tfoot>
+    </table></div>${aviso}`;
+}
+function toggleMed(id) {
+  const item = presupuesto.find(p => p.id === id);
+  if (!item) return;
+  item.verMed = !item.verMed;
+  renderPres();
+}
+
 function setTextMode(id, mode) {
   const item = presupuesto.find(p => p.id === id);
   if (!item) return;

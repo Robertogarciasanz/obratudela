@@ -40,8 +40,61 @@ DESCARGAS = (('original.bc3', 'BC3', 'text/plain'), ('partidas.csv', 'CSV', 'tex
 CORREO = re.compile(rb'[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9.-]{1,80}\.[A-Za-z]{2,10}')   # con tope: sin el se atasca
 
 
+def leer_mediciones(campo):
+  """Lineas de un registro ~M (TIPO\\COMENTARIO\\UDS\\LONGITUD\\LATITUD\\ALTURA\\ ...), como en Presto.
+  Devuelve [[comentario, uds, longitud, anchura, altura, parcial], ...]; las lineas de subtotal
+  llevan un septimo elemento 'subtotal'. Los huecos van como None."""
+  t = campo.replace('\n', '').split('\\')
+  lineas, desde_sub, acumulado = [], 0.0, 0.0
+  for i in range(0, len(t) - 5, 6):
+    tipo, coment = t[i].strip(), ' '.join(t[i + 1].split('#')[0].split())
+    dims = [numero(x, None) if x.strip() else None for x in t[i + 2:i + 6]]
+    # subtotal parcial (desde el anterior) o acumulado (desde el principio). Algunos programas marcan asi
+    # lineas que si llevan medidas: esas cuentan como una linea normal (Presto tambien las suma)
+    if tipo in ('1', '2') and all(d is None for d in dims):
+      lineas.append([coment, None, None, None, None, round(desde_sub if tipo == '1' else acumulado, 4), 'subtotal'])
+      desde_sub = 0.0
+      continue
+    if tipo == '3':   # expresion: el comentario es la formula con a, b, c, d = uds, longitud, anchura, altura
+      parcial = formula(coment, dims)
+    elif any(d is not None for d in dims):
+      parcial = 1.0
+      for d in dims:
+        if d is not None:
+          parcial *= d
+    else:
+      parcial = None   # solo texto (un titulo dentro de la medicion)
+    if parcial is not None:
+      parcial = round(parcial, 4)
+      desde_sub += parcial
+      acumulado += parcial
+    if coment or parcial is not None:
+      lineas.append([coment] + dims + [parcial])
+  return lineas
+
+
+def formula(expr, dims):
+  """Calcula una linea de tipo 3 (p. ej. '(b+c)/2'), como Presto: la formula, con a, b, c, d = uds,
+  longitud, anchura, altura, multiplicada por las casillas que la formula no usa ('(b+c)/2' con
+  1, 1.07, 1.08, 7.36 da (1.07+1.08)/2 * 1 * 7.36). Solo numeros, a-d, + - * / y ( ); si trae algo mas
+  (potencias incluidas, que con un BC3 malicioso podrian colgar el script), None."""
+  e = expr.lower().replace(',', '.')
+  if not e or len(e) > 120 or '**' in e or not re.fullmatch(r'[0-9abcd.+\-*/() ]+', e):
+    return None
+  valores = dict(zip('abcd', [d if d is not None else 0.0 for d in dims]))
+  try:
+    resultado = float(eval(e, {'__builtins__': {}}, valores))
+  except Exception:
+    return None
+  for letra, d in zip('abcd', dims):
+    if letra not in e and d is not None:
+      resultado *= d
+  return resultado
+
+
 def leer_bc3(ruta):
-  """Devuelve (conceptos, descomposicion, textos). conceptos: codigo -> (unidad, resumen, precio)."""
+  """Devuelve (conceptos, descomposicion, textos, mediciones). conceptos: codigo -> (unidad, resumen, precio);
+  mediciones: (capitulo, partida) -> lineas de leer_mediciones (capitulo sin '#'; '' si el BC3 no lo dice)."""
   crudo = open(ruta, 'rb').read()
   cab = crudo[:600].split(b'~', 2)
   juego = cab[1] if len(cab) > 1 and cab[1].startswith(b'V') else b''
@@ -52,7 +105,7 @@ def leer_bc3(ruta):
     texto = crudo.decode('utf-8')
   except UnicodeDecodeError:
     texto = crudo.decode(codif or 'cp1252', errors='replace')
-  conceptos, desc, textos = {}, {}, {}
+  conceptos, desc, textos, med = {}, {}, {}, {}
   for reg in texto.split('~'):
     reg = reg.replace('\r', '').rstrip('\n\x1a ')
     p = reg.split('|')
@@ -66,7 +119,13 @@ def leer_bc3(ruta):
       desc.setdefault(p[1].split('\\')[0].strip(), []).extend(hijos)
     elif p[0] == 'T' and len(p) >= 3:
       textos[p[1].split('\\')[0].strip()] = ' '.join(p[2].split())
-  return conceptos, desc, textos
+    elif p[0] == 'M' and len(p) >= 5:
+      codigos = p[1].split('\\')
+      padre, hijo = (codigos[0], codigos[1]) if len(codigos) > 1 else ('', codigos[0])
+      lineas = leer_mediciones(p[4])
+      if lineas:
+        med.setdefault((padre.strip().rstrip('#'), hijo.strip().rstrip('#')), []).extend(lineas)
+  return conceptos, desc, textos, med
 
 
 def numero(s, defecto=0.0):
@@ -83,8 +142,10 @@ def indirectos(ruta):
   return numero(m.group(1).decode('ascii', 'ignore')) if m else 0.0
 
 
-def arbol(conceptos, desc, textos, ci=0.0):
-  """Recorre desde la raiz (##) y devuelve (capitulos de primer nivel, partidas, total declarado)."""
+def arbol(conceptos, desc, textos, ci=0.0, med=None):
+  """Recorre desde la raiz (##) y devuelve (capitulos de primer nivel, partidas, total declarado).
+  Con med (de leer_bc3), cada partida que tenga lineas de medicion las lleva en 'mediciones'."""
+  med = med or {}
   def clave(c):
     for k in (c, c + '#', c.rstrip('#'), c + '##'):
       if k in conceptos or k in desc:
@@ -112,9 +173,13 @@ def arbol(conceptos, desc, textos, ci=0.0):
         if ci:   # Presto suma los indirectos al precio unitario de cada partida
           precio = round(precio * (1 + ci / 100) + 1e-9, 2)
         importe = round(cant * precio + 1e-9, 2) * mult
-        partidas.append({'capitulo': ' > '.join(ruta), 'codigo': k, 'unidad': uni, 'resumen': res,
-                         'cantidad': round(cant * mult, 4), 'precio': precio, 'importe': round(importe, 2),
-                         'descripcion': textos.get(k, '')})
+        partida = {'capitulo': ' > '.join(ruta), 'codigo': k, 'unidad': uni, 'resumen': res,
+                   'cantidad': round(cant * mult, 4), 'precio': precio, 'importe': round(importe, 2),
+                   'descripcion': textos.get(k, '')}
+        lineas = med.get((clave(cod).rstrip('#'), k.rstrip('#'))) or med.get(('', k.rstrip('#')))
+        if lineas:
+          partida['mediciones'] = lineas
+        partidas.append(partida)
         suma += importe
     return suma
 
@@ -250,13 +315,13 @@ def main():
     if nombre in partes:
       # una licitacion con varios BC3 (p. ej. uno por municipio): cada pagina lleva el nombre de su parte
       d = dict(d, parte=partes[nombre], titulo=f"{partes[nombre]} · {d.get('titulo', '')}")
-    conceptos, desc, textos = leer_bc3(ruta)
-    caps, partidas, total = arbol(conceptos, desc, textos)
+    conceptos, desc, textos, med = leer_bc3(ruta)
+    caps, partidas, total = arbol(conceptos, desc, textos, med=med)
     suma = round(sum(p['importe'] for p in partidas), 2)
     ci = indirectos(ruta)
     aplicado = 0.0
     if ci and total and abs(suma - total) > max(1.0, total * 0.005):
-      c2, p2, _ = arbol(conceptos, desc, textos, ci)
+      c2, p2, _ = arbol(conceptos, desc, textos, ci, med)
       s2 = round(sum(p['importe'] for p in p2), 2)
       if abs(s2 - total) < abs(suma - total):
         caps, partidas, suma, aplicado = c2, p2, s2, ci
@@ -289,7 +354,8 @@ def main():
     shutil.copy2(ruta, os.path.join(local, 'original.bc3'))
     datos = dict(d, archivo_origen=nombre, total_bc3=total, suma_partidas=suma, costes_indirectos_pct=aplicado, capitulos=caps, partidas=partidas)
     with open(os.path.join(local, 'datos.json'), 'w', encoding='utf-8') as f:
-      json.dump(datos, f, ensure_ascii=False, indent=1)
+      # compacto: con las lineas de medicion, con sangria ocupaba un tercio mas
+      json.dump(datos, f, ensure_ascii=False, separators=(',', ':'))
     with open(os.path.join(local, 'partidas.csv'), 'w', encoding='utf-8-sig', newline='') as f:
       w = csv.writer(f, delimiter=';')
       w.writerow(['capitulo', 'codigo', 'unidad', 'resumen', 'cantidad', 'precio', 'importe', 'descripcion'])
