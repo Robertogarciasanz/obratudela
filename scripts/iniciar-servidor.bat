@@ -9,7 +9,8 @@ echo Presiona Ctrl+C para detener el servidor
 echo ========================================
 echo.
 
-cd /d "%~dp0"
+rem Este archivo vive en scripts, asi que sube a la carpeta de la web
+cd /d "%~dp0.."
 python -m http.server 8080
 
 pause

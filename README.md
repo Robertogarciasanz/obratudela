@@ -32,46 +32,29 @@ Sitio web de **Excavaciones y Servicios Arturo S.L.**, empresa de excavaciones, 
 
 ```
 /
-├── index.html                      # Página principal
-├── anuncios.html                   # Portal de compraventa de maquinaria
-├── admin_anuncios.html            # Panel de administración de anuncios
-├── alquileres.html                 # Catálogo de alquiler de maquinaria
-├── presupuesto_v2.html             # ⭐ Gestor de presupuestos con desgloses
-├── obras.html                      # Galería de obras realizadas
-├── topografia.html                 # Servicios de topografía
-├── aviso-legal.html                # Aviso legal y política de privacidad
+├── index.html            # Portada
+├── anuncios.html         # Redirección antigua a pages/anuncios.html
+├── anuncios.json         # Anuncios de maquinaria (lo gestiona admin-server.js)
+├── manifest.json, sw.js  # App instalable (PWA): tienen que estar en la raíz
+├── robots.txt, sitemap.xml, llms.txt, CNAME
+├── BingSiteAuth.xml, google*.html, f7183483….txt   # Verificaciones de buscadores (no mover)
 │
-├── admin-server.js                 # Servidor Node.js con API REST
-├── convert-bc3-to-json.py          # Conversor de archivos BC3 (FIEBDC-3)
+├── pages/                # Páginas de la web (obras, anuncios, topografía, gestor, calculadora…)
+├── partidas/             # Páginas SEO de precios por oficio (generadas por scripts/)
+├── licitaciones/         # Licitaciones públicas (generado por scripts/generar-licitaciones.py)
+├── api/                  # Redirección antigua a pages/api-agentes.html
+├── api-agentes/          # Cloudflare Worker de la API de pago (se despliega aparte)
 │
-├── anuncios.json                   # Base de datos de anuncios
-├── precios.json                    # Base de precios BCEXTREM 2026 (19 MB)
-├── precios-con-desgloses.json      # Base con desgloses completos (28 MB)
-├── catalogo.json                   # Catálogo schema.org de maquinaria
-├── capitulos-map.json              # Mapeo de capítulos por oficios
+├── css/                  # Un CSS por página + global.css, header.css, correcciones.css
+├── js/                   # Un JS por página + compartidos
+├── fonts/                # Fuentes WOFF2 autoalojadas
+├── img/                  # Imágenes en WebP (400w/800w/1200w); img/anuncios/<id>/ por anuncio
+├── video/                # Vídeo de la portada (sin sonido)
+├── data/                 # Base de precios (JSON + .gz/.br) y datos que leen las páginas
 │
-├── package.json                    # Dependencias Node.js
-├── CNAME                           # Dominio personalizado
-├── robots.txt                      # Directivas para motores de búsqueda
-├── sitemap.xml                     # Mapa del sitio para SEO
-│
-├── fonts/                          # Fuentes autoalojadas
-│   ├── BebasNeue-Regular.woff2
-│   ├── IBMPlexSans-*.woff2
-│   └── IBMPlexMono-*.woff2
-│
-├── img/                            # Imágenes
-│   ├── hero/                       # Imágenes del hero
-│   ├── anuncios/                   # Fotos de anuncios
-│   ├── obras/                      # Galería de obras
-│   └── logo.jpg                    # Logo de la empresa
-│
-├── css/                            # Estilos (si existen)
-├── js/                             # Scripts del cliente (si existen)
-│
-└── .github/
-    └── workflows/
-        └── deploy.yml              # Despliegue automático a GitHub Pages
+├── scripts/              # Scripts de la oficina (Python/Node, iniciar-servidor.bat). NO se publican
+├── docs/                 # Documentación (docs/index.html redirige a la página de la API)
+└── .github/workflows/    # deploy.yml: push a main → GitHub Pages
 ```
 
 ---
@@ -334,8 +317,8 @@ Para probar la página y los servicios localmente antes de desplegar:
 * **Servidor web local (interfaz de usuario / frontend):**
   Puedes iniciar un servidor local rápido en Python usando el script automatizado o comando:
   ```bash
-  # Usando el script para Windows:
-  iniciar-servidor.bat
+  # Usando el script para Windows (doble clic):
+  scripts\iniciar-servidor.bat
 
   # O directamente en consola:
   python -m http.server 8080
@@ -418,8 +401,11 @@ git commit -m "feat: añade sección de comandos útiles al README y optimiza fl
 
 ## 📝 Documentación Adicional
 
-- **[ESTRUCTURA-CAPITULOS.md](ESTRUCTURA-CAPITULOS.md)** — Organización completa de la base de precios por oficios
-- **[AGENTS.md](AGENTS.md)** — Configuración de agentes de IA para desarrollo
+- **[CLAUDE.md](CLAUDE.md)** — Contexto técnico completo del proyecto
+- **[docs/DOCUMENTACION.md](docs/DOCUMENTACION.md)** — Documentación general
+- **[docs/README-BASE-DATOS.md](docs/README-BASE-DATOS.md)** — Base de precios
+- **[scripts/README.md](scripts/README.md)** — Qué hace cada script
+- **[api-agentes/LEEME.md](api-agentes/LEEME.md)** — API para agentes de IA
 
 ---
 
