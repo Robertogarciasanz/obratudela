@@ -53,3 +53,6 @@
 .cmp-sube { color: var(--orange2); }
 .cmp-baja { color: #6fcf97; }
 .cmp-mas { margin-top: 18px; text-align: center; }
+
+/* Lo que está oculto con el atributo hidden no debe verse aunque tenga display propio */
+[hidden] { display: none !important; }

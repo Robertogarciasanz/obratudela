@@ -121,6 +121,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   font-size: .82rem; font-weight: 600; text-decoration: none; color: var(--text);
   padding: 4px 10px; border: 1px solid var(--border); border-radius: 3px; background: var(--surface);
 }
+.lic-descargas a.lic-analisis { border-color: var(--orange); color: var(--orange2); }
 .lic-descargas a:hover { border-color: var(--orange); color: var(--orange2); }
 
 /* Importe y regla */
