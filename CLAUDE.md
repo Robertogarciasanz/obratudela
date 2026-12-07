@@ -32,7 +32,7 @@ tocar los archivos si hace falta.
 ## Herramientas de presupuestos
 
 Hay dos herramientas de presupuestos, pero **una sola fuente de verdad**:
-**`data/base-precios.json`** (88.518 partidas, array plano: 63.447 del banco BC3 + 25.071 sacadas de licitaciones públicas 2026, con código `LIC26xxxxx` y precio = mediana de las licitaciones en que aparecen). El HTML del
+**`data/base-precios.json`** (63.447 partidas, array plano). El HTML del
 gestor se **genera a partir de ese JSON**, no se edita a mano:
 
 - **`data/base-precios.json`** — fuente de verdad única. Cada partida lleva
@@ -91,6 +91,15 @@ descarga allí y `python scripts/generar-licitaciones.py --copiar-en .`
 rehace `licitaciones/`, que solo lleva `indice.json` y las descargas de cada
 una. Ya no hay una página HTML por licitación: la lista la pinta
 `pages/licitaciones.html`, y `licitaciones/index.html` solo redirige a ella.
+Las partidas de licitaciones que no están en la base van **aparte**, en
+`data/partidas-licitaciones.json` (25.071, código `LIC26xxxxx`, precio =
+mediana entre licitaciones; mismo formato que `base-precios.json`), para no
+duplicar el peso del gestor: este solo las descarga si se pulsa «Incluir
+partidas de licitaciones 2026» (`data/partidas-licitaciones.json.gz`, se
+regenera con `python scripts/generar-partidas-licitaciones.py`).
+`pages/comparativa-licitaciones.html` compara precios de licitaciones y base
+para las partidas con el mismo código (datos en
+`data/comparativa-licitaciones.json`).
 `documentos/` (no versionado) guarda folletos, presentaciones y fotos sin usar.
 
 ## API para agentes de IA (`api-agentes/`) — ACTIVA CON DINERO REAL

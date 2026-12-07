@@ -12,12 +12,12 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Base de Precios de la Construcción - BCEXTREM + BCCA + licitaciones públicas 2026 con 88.518 partidas. Listado completo con descripciones técnicas detalladas.">
+    <meta name="description" content="Base de Precios de la Construcción - BCEXTREM + BCCA con 63.447 partidas. Listado completo con descripciones técnicas detalladas.">
     <meta name="keywords" content="precios construcción, bcextrem, bcca, presupuestos, partidas construcción, extremadura, andalucía">
     <meta name="robots" content="index, follow">
-    <title>Base de Precios de la Construcción - 88.518 Partidas | ObraTudela</title>
-    <meta property="og:title" content="Base de Precios de la Construcción - 88.518 Partidas | ObraTudela">
-    <meta property="og:description" content="Base de Precios de la Construcción - BCEXTREM + BCCA + licitaciones públicas 2026 con 88.518 partidas. Listado completo con descripciones técnicas detalladas.">
+    <title>Base de Precios de la Construcción - 63.447 Partidas | ObraTudela</title>
+    <meta property="og:title" content="Base de Precios de la Construcción - 63.447 Partidas | ObraTudela">
+    <meta property="og:description" content="Base de Precios de la Construcción - BCEXTREM + BCCA con 63.447 partidas. Listado completo con descripciones técnicas detalladas.">
     <meta property="og:url" content="https://www.obratudela.com/pages/base-precios-listado.html">
     <meta property="og:image" content="https://www.obratudela.com/img/excavadora-800w.webp">
     <meta property="og:type" content="website">
@@ -231,7 +231,7 @@
     <header>
         <a href="../index.html" class="btn-volver">← Volver al inicio</a>
         <h1>Base de Precios de la Construcción</h1>
-        <p>BCEXTREM + BCCA + licitaciones 2026 · 88.518 Partidas con Descripciones Técnicas</p>
+        <p>BCEXTREM + BCCA · 63.447 Partidas con Descripciones Técnicas</p>
     </header>
 
     <div class="container">
@@ -240,7 +240,7 @@
             <p>
                 Esta base de precios combina <strong>BCEXTREM</strong> (Banco de Costes de Extremadura) y
                 <strong>BCCA</strong> (Base de Costes de la Construcción de Andalucía) en un único listado
-                con <strong>88.518 partidas</strong> actualizadas. Cada partida incluye código, descripción
+                con <strong>63.447 partidas</strong> actualizadas. Cada partida incluye código, descripción
                 técnica detallada, unidad de medida y precio unitario.
             </p>
             <p style="margin-top: 1rem;">
@@ -251,7 +251,7 @@
 
         <div class="stats">
             <div class="stat-card">
-                <div class="stat-number" id="stat-total">88.518</div>
+                <div class="stat-number" id="stat-total">63.447</div>
                 <div class="stat-label">Partidas Totales</div>
             </div>
             <div class="stat-card">
@@ -296,7 +296,7 @@
 
         <div class="intro" style="margin-top: 1.5rem;">
             <h2>Todas las categorías (cobertura completa)</h2>
-            <p>Las 88.518 partidas están repartidas sin excepción en estas 17 categorías, así que cualquier partida de la base de datos aparece en alguna de estas páginas:</p>
+            <p>Las 63.447 partidas están repartidas sin excepción en estas 17 categorías, así que cualquier partida de la base de datos aparece en alguna de estas páginas:</p>
             <p>
                 <a href="../partidas/movimiento-de-tierras.html">Movimiento de Tierras</a> ·
                 <a href="../partidas/todas-las-demoliciones.html">Demolición</a> ·
@@ -327,7 +327,7 @@
 
         async function cargarPrecios() {
             try {
-                const response = await fetch('../data/base-precios.json?v=2026.5');
+                const response = await fetch('../data/base-precios.json?v=2026.2');
                 precios = await response.json();
 
                 document.getElementById('loading').style.display = 'none';

@@ -97,7 +97,7 @@ def main():
     for hoja in nuevas_hojas:
         nuevas_hojas[hoja] = sorted(nuevas_hojas[hoja], key=lambda r: r[0])
 
-    total_antes = len(partidas)
+    total_antes = sum(len(v) for v in gestor.values())
     total_despues = sum(len(v) for v in nuevas_hojas.values())
     assert total_antes == total_despues, (
         f'Se ha perdido o duplicado alguna partida! antes={total_antes} despues={total_despues}'
