@@ -329,3 +329,61 @@
     }
 
     .section-cta { text-align: center; }
+
+    /* ── INFORMACIÓN PRÁCTICA (antes de pedir presupuesto) ── */
+    .info-practica { background: var(--surface2); }
+    .info-practica-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .info-practica-bloque {
+      background: var(--surface);
+      border-top: 3px solid var(--orange);
+      padding: 28px 28px 24px;
+      border-radius: 3px;
+    }
+    .info-practica-bloque h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800; font-size: 1.4rem; letter-spacing: 1px;
+      margin-bottom: 14px;
+    }
+    .info-practica-bloque ul { list-style: none; }
+    .info-practica-bloque li {
+      font-size: 0.92rem; color: var(--muted); line-height: 1.6;
+      padding-left: 16px; position: relative; margin-bottom: 8px;
+    }
+    .info-practica-bloque li::before { content: '–'; position: absolute; left: 0; color: var(--orange); }
+    .info-practica-bloque strong { color: var(--text); }
+    .info-practica-bloque a { color: var(--orange2); }
+    .info-practica-ctas {
+      display: flex; gap: 16px; flex-wrap: wrap; justify-content: center;
+      max-width: 1200px; margin: 40px auto 0;
+    }
+    .info-practica .btn-outline { color: var(--text); }
+    .info-practica .btn-outline:hover { color: #000; }
+    .info-practica-nota { text-align: center; margin-top: 16px; font-size: 0.85rem; color: var(--muted); }
+    @media (max-width: 600px) {
+      .info-practica-ctas a { flex: 1 1 100%; text-align: center; }
+    }
+
+    /* ── BLOQUES APARTE: compraventa y herramientas (no son servicios de obra) ── */
+    .bloque-aparte { border-top: 1px solid var(--border); }
+    .bloque-aparte .section-desc a { color: var(--orange2); }
+    .servicios-grid-estrecha { max-width: 420px; margin: 0; }
+    .bloque-herramientas { background: var(--surface2); }
+    .herramientas-lista {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      max-width: 1200px; margin: 0 auto;
+    }
+    .herramientas-lista a {
+      display: block; padding: 18px 20px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 3px;
+      text-decoration: none; transition: border-color 0.2s;
+    }
+    .herramientas-lista a:hover { border-color: var(--orange); }
+    .herramientas-lista strong { display: block; font-size: 0.98rem; margin-bottom: 4px; }
+    .herramientas-lista span { font-size: 0.82rem; color: var(--muted); }
