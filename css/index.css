@@ -74,9 +74,9 @@
     #inicio {
       min-height: 70vh;
       background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.70)),
-                  url('../img/bobcat.png') center/cover no-repeat;
+                  url('../img/bobcat.jpg') center/cover no-repeat;
       background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.70)),
-                  image-set(url('../img/bobcat-1200w.webp') type("image/webp"), url('../img/bobcat.png') type("image/png")) center/cover no-repeat;
+                  image-set(url('../img/bobcat-1200w.webp') type("image/webp"), url('../img/bobcat.jpg') type("image/jpeg")) center/cover no-repeat;
       display: flex; flex-direction: column;
       justify-content: center; align-items: center;
       text-align: center;
