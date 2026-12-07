@@ -32,7 +32,7 @@ tocar los archivos si hace falta.
 ## Herramientas de presupuestos
 
 Hay dos herramientas de presupuestos, pero **una sola fuente de verdad**:
-**`data/base-precios.json`** (63.447 partidas, array plano). El HTML del
+**`data/base-precios.json`** (88.518 partidas, array plano: 63.447 del banco BC3 + 25.071 sacadas de licitaciones públicas 2026, con código `LIC26xxxxx` y precio = mediana de las licitaciones en que aparecen). El HTML del
 gestor se **genera a partir de ese JSON**, no se edita a mano:
 
 - **`data/base-precios.json`** — fuente de verdad única. Cada partida lleva
