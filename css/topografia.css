@@ -13,7 +13,6 @@ body { display: flex; flex-direction: column; }
 .btn { border: 1px solid transparent; padding: 12px 5px; border-radius: 6px; font-weight: bold; font-size: 12px; flex: 1; min-width: 80px; text-align: center; cursor: pointer; transition: background 0.2s, color 0.2s; }
 .btn-seguir  { background: #e6f7f4; color: #0f766e; border-color: #16a085; }
 .btn-seguir.activo { background: #16a085; color: #fff; box-shadow: 0 0 0 3px rgba(22,160,133,0.35); }
-.btn-coord   { background: #fdf3e3; color: #b9770e; border-color: #f39c12; }
 .btn-add     { background: #e8f2fc; color: #1b6fa8; border-color: #3498db; }
 .btn-catastro { background: #fff4e0; color: #b45f06; border-color: #e69138; }
 .btn-catastro.activo { background: #e69138; color: #fff; box-shadow: 0 0 0 3px rgba(230,145,56,0.35); }

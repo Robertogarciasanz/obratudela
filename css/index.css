@@ -16,15 +16,6 @@
       flex-direction: column;
       z-index: 1001;
     }
-    .nav-dropdown-menu-inner {
-      background: #ffffff;
-      border: 1px solid #e0e0e0;
-      border-top: 2px solid var(--orange);
-      border-radius: 0 0 6px 6px;
-      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
-      display: flex;
-      flex-direction: column;
-    }
     .nav-dropdown:hover .nav-dropdown-menu,
     .nav-dropdown.open .nav-dropdown-menu { display: flex; }
     .nav-dropdown-menu a {
@@ -40,18 +31,6 @@
       background: var(--surface2);
     }
     .nav-dropdown-menu a:last-child { border-bottom: none; }
-    .nav-links .btn-presupuesto {
-      background: var(--orange);
-      color: #000;
-      padding: 8px 20px;
-      border-radius: 3px;
-      font-family: 'Barlow Condensed', sans-serif;
-      font-weight: 800;
-      font-size: 1rem;
-      letter-spacing: 1px;
-      transition: background 0.2s, transform 0.15s;
-    }
-    .nav-links .btn-presupuesto:hover { background: var(--orange2); transform: scale(1.03); }
 
     /* hamburger */
     .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
@@ -74,9 +53,9 @@
     #inicio {
       min-height: 70vh;
       background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.70)),
-                  url('../img/bobcat.png') center/cover no-repeat;
+                  url('../img/bobcat.jpg') center/cover no-repeat;
       background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.70)),
-                  image-set(url('../img/bobcat-1200w.webp') type("image/webp"), url('../img/bobcat.png') type("image/png")) center/cover no-repeat;
+                  image-set(url('../img/bobcat-1200w.webp') type("image/webp"), url('../img/bobcat.jpg') type("image/jpeg")) center/cover no-repeat;
       display: flex; flex-direction: column;
       justify-content: center; align-items: center;
       text-align: center;
@@ -88,7 +67,6 @@
         background-position: 60% center;
       }
     }
-    .hero-logo { width: 150px; height: auto; border: 2px solid var(--orange); border-radius: 10px; margin-bottom: 24px; }
     .hero-title {
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 800;
@@ -199,7 +177,6 @@
     }
     .servicio-card:hover { border-left-color: var(--orange); background: var(--surface2); }
     a.servicio-card { text-decoration: none; color: inherit; display: block; cursor: pointer; }
-    .servicio-icon { font-size: 2.2rem; margin-bottom: 16px; }
     .servicio-card h3 {
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 800;
@@ -215,9 +192,6 @@
       width: calc(100% + 64px); height: 130px; object-fit: cover;
       display: block; margin: -40px -32px 20px;
     }
-
-    .servicio-card-img-clicable { cursor: pointer; transition: filter 0.2s; }
-    .servicio-card-img-clicable:hover { filter: brightness(0.85); }
 
     /* ── LIGHTBOX FOTOS OBRA ── */
     .lightbox-overlay {
@@ -318,7 +292,6 @@
 
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
-      .nav-links { display: none; }
       .hamburger { display: flex; }
       .contacto-layout { grid-template-columns: 1fr; gap: 40px; }
     }
@@ -327,8 +300,6 @@
       nav { padding: 0 20px; }
       footer { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
     }
-
-    .section-cta { text-align: center; }
 
     /* ── INFORMACIÓN PRÁCTICA (antes de pedir presupuesto) ── */
     .info-practica { background: var(--surface2); }
