@@ -21,8 +21,8 @@
 <meta property="og:image" content="https://www.obratudela.com/img/excavadora-800w.webp">
 <meta property="og:type" content="website">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pako/2.1.0/pako.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js"></script>
-<script src="https://unpkg.com/fuse.js@6.6.2/dist/fuse.min.js"></script>
+<!-- ExcelJS (~1 MB) ya no se carga al abrir la página: se descarga solo al pulsar "Exportar Excel" (ver cargarExcelJS) -->
+<script src="https://unpkg.com/fuse.js@6.6.2/dist/fuse.min.js" defer></script>
 <style>
   @font-face {
     font-family: 'Open Sans';
@@ -1744,9 +1744,25 @@ function logoComoPNG() {
   });
 }
 
+// Descarga ExcelJS solo cuando hace falta (la primera vez que se exporta a Excel)
+let promesaExcelJS = null;
+function cargarExcelJS() {
+  if (typeof ExcelJS !== 'undefined') return Promise.resolve(true);
+  if (!promesaExcelJS) {
+    promesaExcelJS = new Promise(resolve => {
+      const s = document.createElement('script');
+      s.src = 'https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js';
+      s.onload = () => resolve(typeof ExcelJS !== 'undefined');
+      s.onerror = () => { promesaExcelJS = null; resolve(false); };
+      document.head.appendChild(s);
+    });
+  }
+  return promesaExcelJS;
+}
+
 async function exportExcel() {
   if (presupuesto.length === 0) { toast('El presupuesto está vacío'); return; }
-  if (typeof ExcelJS === 'undefined') { toast('No se pudo cargar el generador de Excel. Revisa tu conexión.'); return; }
+  if (!(await cargarExcelJS())) { toast('No se pudo cargar el generador de Excel. Revisa tu conexión.'); return; }
 
   const titulo = document.getElementById('pres-titulo').value || 'Presupuesto';
   const cliente = document.getElementById('pres-cliente').value || '';

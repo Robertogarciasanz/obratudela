@@ -203,10 +203,6 @@
     transform: rotate(-45deg) translate(6px, -6px);
 }
 
-.mobile-menu-backdrop {
-    display: none;
-}
-
 .mobile-menu {
     display: none;
     /* Oculto por defecto */
@@ -263,17 +259,5 @@
         text-decoration: none;
         color: var(--text);
         font-weight: 600;
-    }
-
-    /* Backdrop para cerrar el menú al hacer clic fuera */
-    .mobile-menu-backdrop.open {
-        display: block;
-        position: fixed;
-        top: var(--header-height);
-        left: 0;
-        right: 0;
-        bottom: 0;
-        z-index: 999;
-        /* Detrás del menú pero por encima del contenido */
     }
 }
