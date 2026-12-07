@@ -38,28 +38,6 @@ nav {
   height: 64px;
   display: flex; align-items: center; justify-content: space-between;
 }
-.nav-left { display: flex; align-items: center; gap: 20px; }
-.nav-back {
-  display: flex; align-items: center; gap: 6px;
-  color: var(--muted); text-decoration: none;
-  font-size: 13px; border: 1px solid var(--border);
-  border-radius: 6px; padding: 5px 12px;
-  transition: color 0.2s, border-color 0.2s;
-}
-.nav-back:hover { color: var(--orange); border-color: var(--orange); }
-.nav-title {
-  font-family: 'Bebas Neue', cursive;
-  font-size: 1.5rem; color: var(--orange); letter-spacing: 2px;
-}
-.nav-contact {
-  color: var(--muted); text-decoration: none;
-  font-size: 13px; transition: color 0.2s;
-}
-.nav-contact:hover { color: var(--orange); }
-.nav-link {
-  color: var(--muted); text-decoration: none; font-size: 13px; transition: color 0.2s;
-}
-.nav-link:hover { color: var(--orange); }
 
 @media (max-width: 600px) {
   nav { padding: 0 16px; }
