@@ -137,6 +137,7 @@
           </p>
           <p class="lic-descargas">
             <a class="lic-ver" href="gestor-presupuestos.html?licitacion=${encodeURIComponent(l._carpeta)}">Ver en presupuestos</a>
+            <a class="lic-analisis" href="analisis-licitacion.html?licitacion=${encodeURIComponent(l._carpeta)}">Análisis frente a la base</a>
             ${enlaceBC3(l, base)}
             <a href="${base}partidas.csv" download>Hoja CSV</a>
           </p>

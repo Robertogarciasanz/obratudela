@@ -85,3 +85,16 @@ python scripts/buscar-bc3-placsp.py --no-descargar                     # solo li
 3. Si ha cambiado el número total de partidas, revisa los textos que lo
    mencionan (`pages/gestor-presupuestos.html`, `pages/calculadora-ia.html`,
    `CLAUDE.md`).
+
+### actualizar-precios-licitaciones.py ⭐
+Compara las licitaciones de `licitaciones/` con `data/base-precios.json` y
+regenera la comparativa (`data/comparativa-licitaciones.json` y las cifras de
+`pages/comparativa-licitaciones.html`) y las partidas de licitaciones que no
+están en la base (`data/partidas-licitaciones.json` y `.json.gz`, las que carga
+el botón del gestor). Las partidas que ya existían conservan su código `LIC26`.
+Ejecútalo cada vez que descargues licitaciones nuevas, después de
+`generar-licitaciones.py --copiar-en .`. Solo usa la biblioteca estándar.
+
+```bash
+python scripts/actualizar-precios-licitaciones.py
+```

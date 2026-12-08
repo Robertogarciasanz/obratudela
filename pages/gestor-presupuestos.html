@@ -257,6 +257,23 @@
     border-top: 1px solid var(--border);
   }
   .sidebar-section-title:first-child { border-top: none; }
+  /* Botón para añadir a la base las partidas de licitaciones (archivo aparte) */
+  .btn-extra-lic {
+    display: block;
+    width: calc(100% - 24px);
+    margin: 8px 12px;
+    padding: 8px 10px;
+    background: var(--surface2);
+    border: 1px dashed var(--green);
+    border-radius: 4px;
+    color: var(--green);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 11px;
+    text-align: left;
+    cursor: pointer;
+  }
+  .btn-extra-lic small { display: block; color: var(--muted); font-size: 10px; margin-top: 2px; }
+  .btn-extra-lic:disabled { cursor: wait; opacity: 0.7; }
 
   .cat-item {
     display: flex;
@@ -1041,6 +1058,10 @@
     <!-- SIDEBAR -->
     <div class="sidebar">
       <div class="sidebar-title">Capítulos</div>
+      <button type="button" id="btn-extra-lic" class="btn-extra-lic" onclick="cargarPartidasLicitaciones()" hidden>
+        ➕ Incluir partidas de licitaciones 2026
+        <small>Partidas sacadas de licitaciones públicas que no están en la base</small>
+      </button>
       <div id="categories"></div>
     </div>
 
@@ -1238,6 +1259,53 @@ async function cargarBaseGeneral() {
   buildCategories();
   const first = firstChapterKey();
   if (first) selectCat(first);
+  document.getElementById('btn-extra-lic').hidden = false;
+}
+
+// Partidas de licitaciones públicas 2026 que no están en la base. Van en un
+// archivo aparte (data/partidas-licitaciones.json.gz, mismo formato que
+// DATA_B64) para que el gestor no pese el doble: solo se descargan si el
+// usuario pulsa el botón. Se regenera con
+// python scripts/actualizar-precios-licitaciones.py
+let licitacionesCargadas = false;
+async function cargarPartidasLicitaciones() {
+  const btn = document.getElementById('btn-extra-lic');
+  if (licitacionesCargadas || dbSource !== 'embedded') return;
+  btn.disabled = true;
+  btn.textContent = 'Cargando partidas de licitaciones...';
+  try {
+    const resp = await fetch('../data/partidas-licitaciones.json.gz?v=2026.1');
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    const bytes = new Uint8Array(await resp.arrayBuffer());
+    // Si el servidor ya lo ha descomprimido, llega como texto normal
+    const texto = (bytes[0] === 0x1f && bytes[1] === 0x8b)
+      ? pako.ungzip(bytes, { to: 'string' })
+      : new TextDecoder('utf-8').decode(bytes);
+    const raw = JSON.parse(texto);
+    if (dbSource !== 'embedded') return; // se cargó otra base mientras tanto
+    let nuevas = 0;
+    for (const [sheet, rows] of Object.entries(raw)) {
+      const items = rows.map(r => ({
+        cod: r[0], uni: r[1], res: r[2], precio: r[3], descLong: r[4] || '', cat: sheet
+      }));
+      allData[sheet] = (allData[sheet] || []).concat(items);
+      nuevas += items.length;
+    }
+    licitacionesCargadas = true;
+    const total = Object.values(allData).reduce((a, b) => a + b.length, 0);
+    document.getElementById('db-info').textContent =
+      `BASE DE PRECIOS + LICITACIONES · ${total.toLocaleString('es-ES')} PARTIDAS`;
+    btn.hidden = true;
+    const cat = currentCat;
+    buildCategories();
+    selectCat(cat && (cat === 'ALL' || allData[cat]) ? cat : firstChapterKey());
+    toast(`Añadidas ${nuevas.toLocaleString('es-ES')} partidas de licitaciones (código LIC26)`);
+  } catch (err) {
+    console.error('No se pudieron cargar las partidas de licitaciones', err);
+    btn.disabled = false;
+    btn.textContent = '➕ Incluir partidas de licitaciones 2026';
+    toast('No se pudieron cargar las partidas de licitaciones. Inténtalo de nuevo.');
+  }
 }
 
 // Lo que se prepara siempre, venga la base general o una licitación
@@ -2452,6 +2520,7 @@ async function loadBC3AsDatabase(ev) {
 
       allData = data;
       dbSource = 'bc3';
+      document.getElementById('btn-extra-lic').hidden = true;
       CAT_GROUPS = rebuildGroupsFromBC3(Object.keys(data), labels);
 
       buildCategories();
