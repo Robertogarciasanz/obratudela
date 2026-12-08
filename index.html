@@ -251,7 +251,7 @@
     @font-face{font-family:'Open Sans';font-style:normal;font-weight:600;font-display:swap;src:url('fonts/open-sans-600-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
   </style>
   <!-- Hojas de estilo: son pequeñas y definen la primera pantalla, se cargan sin diferir -->
-  <link rel="stylesheet" href="css/index.css?v=7">
+  <link rel="stylesheet" href="css/index.css?v=6">
   <link rel="stylesheet" href="css/header.css?v=2">
   <link rel="stylesheet" href="css/correcciones.css?v=2">
 </head>
@@ -273,22 +273,21 @@
       <nav class="main-nav">
         <a href="index.html#inicio">Inicio</a>
         <div class="nav-dropdown">
-          <a href="index.html#servicios" class="nav-dropdown-toggle">Servicios de obra</a>
+          <a href="index.html#servicios" class="nav-dropdown-toggle">Servicios</a>
           <div class="nav-dropdown-menu">
-            <a href="index.html#servicios">Excavaciones, demoliciones y escombros</a>
             <a href="pages/obras.html">Obras y Reformas</a>
-            <a href="https://www.mqduero.es/">Alquiler de maquinaria</a>
-            <a href="index.html#info-practica">Antes de pedir presupuesto</a>
+            <a href="https://www.mqduero.es/">Alquileres</a>
+            <a href="pages/anuncios.html">Anuncios</a>
+            <a href="pages/topografia.html">Topografía</a>
           </div>
         </div>
-        <a href="pages/anuncios.html">Compraventa</a>
         <a href="index.html#contacto">Contacto</a>
-        <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Herramientas ▾</button>
+        <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Presupuestos ▾</button>
       </nav>
 
       <!-- Menú Desplegable Presupuestos -->
       <div id="presupuestosDropdown" class="presupuestos-dropdown">
-        <div class="dropdown-title">Herramientas gratuitas de consulta</div>
+        <div class="dropdown-title">Herramientas de Presupuestos</div>
         <a href="pages/gestor-presupuestos.html">
           📋 Gestor Básico
           <small>63.447 partidas BCEXTREM</small>
@@ -301,14 +300,6 @@
           🏛️ Licitaciones públicas
           <small>Presupuestos de obra pública en BC3</small>
         </a>
-        <a href="pages/topografia.html">
-          📐 Medir una parcela
-          <small>Topografía con GPS y plano en PDF</small>
-        </a>
-        <a href="pages/api-agentes.html">
-          🤖 API para agentes de IA
-          <small>Precios de obra para programas</small>
-        </a>
       </div>
 
       <button class="hamburger-menu" id="hamburgerMenu" aria-label="Abrir menú" aria-expanded="false">
@@ -320,13 +311,13 @@
   <!-- PANEL MENÚ MÓVIL -->
   <div class="mobile-menu" id="mobileMenuPanel">
     <a href="index.html#inicio">Inicio</a>
-    <a href="index.html#servicios">Servicios de obra</a>
+    <a href="index.html#servicios">Servicios</a>
     <a href="pages/obras.html" style="padding-left: 20px;">&ndash; Obras y Reformas</a>
-    <a href="https://www.mqduero.es/" style="padding-left: 20px;">&ndash; Alquiler de maquinaria</a>
-    <a href="index.html#info-practica" style="padding-left: 20px;">&ndash; Antes de pedir presupuesto</a>
-    <a href="pages/anuncios.html">Compraventa</a>
+    <a href="https://www.mqduero.es/" style="padding-left: 20px;">&ndash; Alquileres</a>
+    <a href="pages/anuncios.html" style="padding-left: 20px;">&ndash; Anuncios</a>
+    <a href="pages/topografia.html" style="padding-left: 20px;">&ndash; Topografía</a>
     <a href="index.html#contacto">Contacto</a>
-    <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Herramientas ▾</button>
+    <button type="button" data-presupuestos aria-expanded="false" aria-controls="presupuestosDropdown">Presupuestos ▾</button>
   </div>
 
 
@@ -369,8 +360,8 @@
     <!-- ── SERVICIOS ── -->
     <section id="servicios">
       <div class="section-header">
-        <p class="section-tag">Para tu obra</p>
-        <h2 class="section-title">Servicios de Obra</h2>
+        <p class="section-tag">Lo que hacemos</p>
+        <h2 class="section-title">Nuestros Servicios</h2>
         <p class="section-desc">Maquinaria propia y operarios especializados para todo tipo de trabajos de movimiento de
           tierras y obra civil.</p>
       </div>
@@ -394,6 +385,18 @@
           <p>Los alquileres de maquinaria los lleva Maquiduero, en Tudela de Duero: con o sin operario.
             Pulsa para ir a MQDuero.es.</p>
           <span style="display:inline-block;margin-top:12px;font-size:0.8rem;color:var(--orange);">Ver catálogo →</span>
+        </a>
+        <a href="pages/anuncios.html" class="servicio-card">
+          <picture>
+            <source srcset="img/bobcat-400w.webp 400w, img/bobcat-800w.webp 800w" type="image/webp"
+              sizes="(max-width:600px) 100vw, 360px">
+            <img class="servicio-card-img" src="img/bobcat.jpg" alt="Anuncios de compraventa de maquinaria de obra"
+              loading="lazy" width="360" height="240">
+          </picture>
+          <h3>Anuncios de Compraventa</h3>
+          <p>Portal gratuito de compra y venta de maquinaria, herramientas y materiales en
+            Castilla y León.</p>
+          <span style="display:inline-block;margin-top:12px;font-size:0.8rem;color:var(--orange);">Ver anuncios →</span>
         </a>
         <div class="servicio-card">
           <img class="servicio-card-img" src="img/obra-demolicion-suelo-800w.webp"
@@ -439,52 +442,6 @@
       </div>
     </section>
 
-    <!-- ── INFORMACIÓN PRÁCTICA (antes de llamar) ── -->
-    <section id="info-practica" class="info-practica" aria-labelledby="infoPracticaTitulo">
-      <div class="section-header">
-        <p class="section-tag">Antes de pedir presupuesto</p>
-        <h2 id="infoPracticaTitulo" class="section-title">Lo que necesitas saber</h2>
-        <p class="section-desc">Dónde trabajamos, con qué maquinaria y qué datos nos ayudan a darte un precio
-          rápido y ajustado, sin llamadas de ida y vuelta.</p>
-      </div>
-      <div class="info-practica-grid">
-        <div class="info-practica-bloque">
-          <h3>📍 Zonas de actuación</h3>
-          <ul>
-            <li><strong>Tudela de Duero</strong> y pueblos de alrededor.</li>
-            <li><strong>Valladolid capital</strong> y toda la <strong>provincia de Valladolid</strong>.</li>
-            <li>Resto de <strong>Castilla y León</strong>: consúltanos según el trabajo.</li>
-          </ul>
-        </div>
-        <div class="info-practica-bloque">
-          <h3>🚜 Maquinaria y disponibilidad</h3>
-          <ul>
-            <li><strong>Maquinaria propia</strong>: minicargadora, excavadora y contenedores de 8 m³ para
-              escombros y tierras.</li>
-            <li>La fecha depende de las obras en curso: dinos cuándo lo necesitas y te la confirmamos con el
-              presupuesto.</li>
-            <li>¿Solo quieres la máquina? El <a href="https://www.mqduero.es/">alquiler con o sin operario</a>
-              lo lleva Maquiduero, también en Tudela de Duero.</li>
-          </ul>
-        </div>
-        <div class="info-practica-bloque">
-          <h3>📝 Qué tener a mano</h3>
-          <ul>
-            <li>Dirección o municipio de la obra.</li>
-            <li>Qué hay que hacer y medidas aproximadas (m², m³ o metros de zanja y profundidad).</li>
-            <li>Cómo es el acceso: ancho de paso para la máquina y si el camión puede llegar.</li>
-            <li>Fecha deseada y unas fotos del sitio.</li>
-          </ul>
-        </div>
-      </div>
-      <div class="info-practica-ctas">
-        <a href="https://wa.me/34607444903" class="btn-primary">Enviar fotos por WhatsApp</a>
-        <a href="tel:+34607444903" class="btn-outline">Llamar 607 444 903</a>
-        <a href="mailto:excavacionesart@gmail.com" class="btn-outline">Escribir un email</a>
-      </div>
-      <p class="info-practica-nota">Presupuesto sin compromiso. Respondemos en menos de 24 horas.</p>
-    </section>
-
     <!-- ── CONTACTO ── -->
     <section id="contacto">
       <div class="section-header">
@@ -525,57 +482,12 @@
               <p><span>Excavaciones y Servicios Arturo S.L.</span></p>
             </div>
           </div>
-          <div class="contacto-item">
-            <div class="contacto-icon">💬</div>
-            <div>
-              <h3>WhatsApp</h3>
-              <a href="https://wa.me/34607444903">Enviar fotos y medidas</a>
-            </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="pages/gestor-presupuestos.html" class="btn-primary contacto-cta">📋 Gestor Básico<br><small style="font-size: 0.75em; opacity: 0.8;">63.447 partidas</small></a>
+            <a href="pages/calculadora-ia.html" class="btn-primary contacto-cta">🧮 Presupuesto IA<br><small style="font-size: 0.75em; opacity: 0.8;">Cálculo inteligente</small></a>
+            <a href="pages/licitaciones.html" class="btn-primary contacto-cta">🏛️ Licitaciones<br><small style="font-size: 0.75em; opacity: 0.8;">Obra pública en BC3</small></a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ── COMPRAVENTA (separada de los servicios de obra) ── -->
-    <section id="compraventa" class="bloque-aparte" aria-labelledby="compraventaTitulo">
-      <div class="section-header">
-        <p class="section-tag">Compraventa</p>
-        <h2 id="compraventaTitulo" class="section-title">Maquinaria y Materiales</h2>
-        <p class="section-desc">Si no buscas una obra sino comprar o vender maquinaria, herramientas o materiales,
-          este es tu sitio.</p>
-      </div>
-      <div class="servicios-grid servicios-grid-estrecha">
-        <a href="pages/anuncios.html" class="servicio-card tarjeta-horizontal">
-          <picture>
-            <source srcset="img/bobcat-400w.webp 400w, img/bobcat-800w.webp 800w" type="image/webp"
-              sizes="(max-width:600px) 100vw, 360px">
-            <img class="servicio-card-img" src="img/bobcat.jpg" alt="Anuncios de compraventa de maquinaria de obra"
-              loading="lazy" width="360" height="240">
-          </picture>
-          <div class="tarjeta-texto">
-            <h3>Anuncios de Compraventa</h3>
-            <p>Portal gratuito de compra y venta de maquinaria, herramientas y materiales en
-              Castilla y León.</p>
-            <span style="display:inline-block;margin-top:12px;font-size:0.8rem;color:var(--orange);">Ver anuncios →</span>
-          </div>
-        </a>
-      </div>
-    </section>
-
-    <!-- ── HERRAMIENTAS DE CONSULTA (para profesionales) ── -->
-    <section id="herramientas" class="bloque-aparte bloque-herramientas" aria-labelledby="herramientasTitulo">
-      <div class="section-header">
-        <p class="section-tag">Herramientas gratuitas</p>
-        <h2 id="herramientasTitulo" class="section-title">Consulta de Precios y Datos</h2>
-        <p class="section-desc">Para profesionales y curiosos que quieren hacer números por su cuenta. Para un precio
-          real de tu obra, mejor <a href="#info-practica">pídenos presupuesto</a>.</p>
-      </div>
-      <div class="herramientas-lista">
-        <a href="pages/gestor-presupuestos.html"><strong>📋 Gestor de presupuestos</strong><span>63.447 partidas con precio</span></a>
-        <a href="pages/calculadora-ia.html"><strong>🧮 Presupuesto con IA</strong><span>Describe la obra y obtén una estimación</span></a>
-        <a href="pages/licitaciones.html"><strong>🏛️ Licitaciones públicas</strong><span>Presupuestos de obra pública en BC3</span></a>
-        <a href="pages/topografia.html"><strong>📐 Medir una parcela</strong><span>Con GPS y plano en PDF</span></a>
-        <a href="pages/api-agentes.html"><strong>🤖 API para agentes de IA</strong><span>Precios de obra para programas</span></a>
       </div>
     </section>
 
