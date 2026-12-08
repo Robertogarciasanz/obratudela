@@ -58,23 +58,37 @@ Generan las versiones comprimidas `.gz`/`.br` de `data/base-precios.json`
 `unificar-bases-precios.py` al tocar el JSON).
 
 ### buscar-bc3-placsp.py
-Busca en el feed público de sindicación de la Plataforma de Contratación del
-Sector Público (PLACSP) licitaciones que lleven adjunto un banco de precios
-en formato BC3, y los descarga a `data/placsp-descargas/` (no versionado)
-junto con un `resumen.json` con expediente, órgano, importe y título de cada
-una. Es un descubrimiento pasivo (no hay API de búsqueda por palabra clave
-en PLACSP): recorre las licitaciones más recientes y se queda con las que
-tengan algún documento `.bc3`. Independiente de la base de precios del
-sitio — no toca nada de `data/base-precios.json`.
+Busca en la Plataforma de Contratación del Sector Público (PLACSP) —la
+plataforma única del Estado, y de la práctica totalidad de CCAA/diputaciones/
+ayuntamientos que publican en ella— licitaciones que lleven adjunto un banco
+de precios en formato BC3, y los descarga a `datos-licitaciones/descargas/`
+(no versionado) junto con un `resumen*.json` con expediente, órgano, importe
+y título de cada una. Es un descubrimiento pasivo (PLACSP no tiene API de
+búsqueda por palabra clave): recorre las licitaciones y se queda con las que
+tengan algún documento BC3 (por extensión `.bc3` del nombre o por su tipo de
+documento declarado, bajo cualquier etiqueta `*DocumentReference`).
+Independiente de la base de precios del sitio — no toca
+`data/base-precios.json`.
 
-Probado en vivo contra PLACSP (no es una versión teórica): encuentra y
-descarga bancos de precios BC3 reales de licitaciones de obra pública.
+No cubre comunidades autónomas con plataforma de contratación propia e
+independiente de PLACSP (p. ej. Catalunya, Euskadi) — eso necesitaría un
+conector por plataforma, no este mismo script.
+
+Probado en vivo contra PLACSP (no es una versión teórica) para el feed en
+vivo y los archivos mensuales: encuentra y descarga bancos de precios BC3
+reales de licitaciones de obra pública. El archivo **anual** (`--anio`) es
+una extrapolación del mismo patrón de nombre que el mensual, sin confirmar
+contra el sitio real — si falla, `--todos` lo avisa y sigue sin detenerse.
 
 ```bash
-python scripts/buscar-bc3-placsp.py                                    # valores por defecto
+python scripts/buscar-bc3-placsp.py                                    # ultimos 30 dias, feed en vivo
 python scripts/buscar-bc3-placsp.py --verbose                          # con detalle
 python scripts/buscar-bc3-placsp.py --dias 15 --max-expedientes 50 --verbose
 python scripts/buscar-bc3-placsp.py --no-descargar                     # solo listar, sin bajar archivos
+python scripts/buscar-bc3-placsp.py --desde-ultima                     # continua desde la ultima vez
+python scripts/buscar-bc3-placsp.py --mes 2026-01                      # un mes concreto (archivo mensual)
+python scripts/buscar-bc3-placsp.py --anio 2022                        # un anio cerrado (archivo anual)
+python scripts/buscar-bc3-placsp.py --todos                            # barrido historico completo (tarda, pesa)
 ```
 
 ## Después de regenerar `data/base-precios.json`
