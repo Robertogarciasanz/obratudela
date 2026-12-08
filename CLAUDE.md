@@ -14,7 +14,8 @@ tocar los archivos si hace falta.
 
 - HTML/CSS/JS "vanilla", sin frameworks ni bundler. Cada página tiene su
   propio `css/<page>.css` y, si necesita interactividad, `js/<page>.js`.
-- `admin-server.js`: servidor Node con `http` puro (sin Express), solo para
+- `admin-server.js` (no está en el repo: lo ignora git y lo tiene el dueño en
+  la oficina): servidor Node con `http` puro (sin Express), solo para
   uso **local** del dueño del negocio vía `iniciar-admin.bat` — gestiona
   `anuncios.json` y sube cambios a git. No es un backend de producción.
 - Sin tests automatizados ni linter configurado. La verificación es manual:
@@ -52,7 +53,7 @@ gestor se **genera a partir de ese JSON**, no se edita a mano:
   script lee `data/base-precios.json` y reescribe el `DATA_B64` del gestor
   agrupando por `grupo`.
 - **`data/precios-con-desgloses.json`** (no versionado, ver `.gitignore`) —
-  para las partidas compuestas (~24.200 de 61.447), el desglose real de
+  para las partidas compuestas (~24.200 de las 63.447), el desglose real de
   recursos (mano de obra, maquinaria, materiales) que forman su precio:
   `{cod_partida: [{cod, res, uni, precio, cantidad, importe}, ...]}`.
   Generado, no consumido todavía por ninguna página — pensado para una
@@ -75,10 +76,9 @@ parámetro `?v=` de los imports en `js/main.js` (cache-busting), o quien ya
 haya visitado la calculadora seguirá viendo la base antigua.
 
 `anuncios.json` (compraventa de maquinaria, gestionado por `admin-server.js`)
-no existe actualmente en el repo — `js/anuncios.js` hace `fetch('anuncios.json')`
-y la página de anuncios no carga listados. Ya se intentó arreglar una vez
-(commit "Corregir página de anuncios") y se revirtió; antes de tocarlo,
-pregunta al dueño del negocio por qué se revirtió.
+está en la raíz del repo con los anuncios activos (10 a 8/12/2026) y lo lee
+`js/anuncios.js` desde `pages/anuncios.html`. Son anuncios reales: no lo
+vacíes ni lo regeneres sin los datos del dueño.
 
 ## Licitaciones públicas
 

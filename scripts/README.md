@@ -112,3 +112,21 @@ Ejecútalo cada vez que descargues licitaciones nuevas, después de
 ```bash
 python scripts/actualizar-precios-licitaciones.py
 ```
+
+## Otros scripts
+
+- `generar-licitaciones.py` — ordena los BC3 descargados en
+  `datos-licitaciones/` y rehace `licitaciones/` (`--copiar-en .`). Usa
+  `provincias.py` para deducir la provincia de cada licitación.
+- `generar-base-ligera.py` — regenera `data/base-precios-ligero.json`, la
+  base reducida que usa la API de `api-agentes/`. Ejecútalo si cambia
+  `data/base-precios.json`.
+- `generar-superficies-bici.py` — calcula `api-agentes/bici-superficies.js`
+  a partir de las piezas de la bici de cenital.org (para la API).
+- `avisar-buscadores.py` — avisa a Bing y otros buscadores (IndexNow) de las
+  páginas cambiadas, después de publicar.
+- `iniciar-servidor.bat` — servidor local en http://localhost:8080.
+
+Históricos (sirvieron para una migración ya hecha; no hace falta volver a
+ejecutarlos): `actualizar-gestor-2026.py`, `reclasificar-oficios.py` y
+`recuperar-descripciones-perdidas.py`.

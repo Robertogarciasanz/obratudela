@@ -42,7 +42,7 @@ BCEXTREM26.bc3                 # Banco de precios original FIEBDC-3 (NO en git, 
   `pages/gestor-presupuestos.html` (ver `scripts/reclasificar-oficios.py`).
 - `capitulo`/`subcapitulo`: jerarquía real del banco de precios BC3 (24
   capítulos), presente solo en las partidas cuyo código existe en
-  `BCEXTREM26.bc3` (~54.600 de 61.447; el resto son partidas heredadas de
+  `BCEXTREM26.bc3` (56.045 de 63.447; el resto son partidas heredadas de
   versiones anteriores del banco de precios).
 
 ## Actualización
