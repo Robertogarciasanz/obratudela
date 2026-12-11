@@ -91,6 +91,18 @@ descarga allí y `python scripts/generar-licitaciones.py --copiar-en .`
 rehace `licitaciones/`, que solo lleva `indice.json` y las descargas de cada
 una. Ya no hay una página HTML por licitación: la lista la pinta
 `pages/licitaciones.html`, y `licitaciones/index.html` solo redirige a ella.
+Las partidas de licitaciones que no están en la base van **aparte**, en
+`data/partidas-licitaciones.json` (25.071, código `LIC26xxxxx`, precio =
+mediana entre licitaciones; mismo formato que `base-precios.json`), para no
+duplicar el peso del gestor: este solo las descarga si se pulsa «Incluir
+partidas de licitaciones 2026» (`data/partidas-licitaciones.json.gz`, se
+regenera con `python scripts/actualizar-precios-licitaciones.py`, que hay
+que ejecutar después de `generar-licitaciones.py`: rehace también la comparativa).
+`pages/comparativa-licitaciones.html` compara precios de licitaciones y base
+para las partidas con el mismo código (datos en
+`data/comparativa-licitaciones.json`). `pages/analisis-licitacion.html?licitacion=<carpeta>`
+(botón «Análisis frente a la base» de cada licitación) compara una obra con la
+base en el navegador, sin datos precalculados.
 `documentos/` (no versionado) guarda folletos, presentaciones y fotos sin usar.
 
 ## API para agentes de IA (`api-agentes/`) — ACTIVA CON DINERO REAL

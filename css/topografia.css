@@ -106,3 +106,6 @@ th, td { border: 1px solid var(--border); padding: 4px; text-align: left; }
     #status { font-size: 0.85em; }
     #areaDisplay { font-size: 1.2em; }
 }
+
+/* Botón «Volver a mi posición» sobre el mapa (aparece al moverlo a mano) */
+.btn-centrar { background: #16a085; color: #fff; border: 2px solid #fff; border-radius: 20px; padding: 10px 14px; font-size: 14px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,.35); cursor: pointer; }

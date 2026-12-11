@@ -1,0 +1,58 @@
+/* Comparativa licitaciones / base de precios (pages/comparativa-licitaciones.html).
+   Se apoya en css/licitaciones.css (colores, barra, filtros, pie) y solo
+   añade las cifras destacadas y las tablas. */
+
+.cmp-cifras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin: 36px 0 0;
+}
+.cmp-cifra {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 18px 18px 16px;
+}
+.cmp-cifra strong {
+  display: block;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  color: var(--text);
+  line-height: 1.1;
+}
+.cmp-cifra span { display: block; margin-top: 6px; font-size: .85rem; color: var(--muted); }
+.cmp-destacada { border-color: var(--orange); }
+.cmp-destacada strong { color: var(--orange); }
+
+.cmp-bloque { margin-top: 48px; }
+.cmp-bloque h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: .5px;
+  margin-bottom: 14px;
+}
+
+.cmp-scroll { overflow-x: auto; margin-top: 16px; }
+.cmp-tabla { width: 100%; border-collapse: collapse; font-size: .88rem; }
+.cmp-tabla th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--muted);
+  border-bottom: 2px solid var(--border);
+  padding: 8px 10px;
+  white-space: nowrap;
+}
+.cmp-tabla td { border-bottom: 1px solid var(--border); padding: 8px 10px; vertical-align: top; }
+.cmp-tabla .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.cmp-tabla .cod { white-space: nowrap; color: var(--muted); font-size: .8rem; }
+.cmp-tabla .obra { display: block; font-size: .78rem; color: var(--muted); margin-top: 2px; }
+.cmp-oficios { max-width: 560px; }
+.cmp-sube { color: var(--orange2); }
+.cmp-baja { color: #6fcf97; }
+.cmp-mas { margin-top: 18px; text-align: center; }
+
+/* Lo que está oculto con el atributo hidden no debe verse aunque tenga display propio */
+[hidden] { display: none !important; }

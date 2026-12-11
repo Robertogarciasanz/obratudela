@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-T26SL49M');</script>
+  <!-- End Google Tag Manager -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Análisis de una licitación frente a la base de precios | ObraTudela</title>
+  <meta name="description" content="Compara el presupuesto de una licitación pública, partida a partida, con los precios de la base de precios de la construcción de ObraTudela.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="../img/logo.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="../css/licitaciones.css">
+  <link rel="stylesheet" href="../css/comparativa-licitaciones.css">
+  <!-- App instalable (PWA) -->
+  <link rel="manifest" href="../manifest.json">
+  <meta name="theme-color" content="#ff6b00">
+  <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="ObraTudela">
+  <script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('../sw.js').catch(() => {}); }); }</script>
+</head>
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T26SL49M"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+
+<nav class="barra">
+  <a href="../index.html" class="barra-logo">
+    <img src="../img/logo.jpg" alt="ObraTudela">
+    <span>ObraTudela</span>
+  </a>
+  <span class="barra-enlaces">
+    <a href="licitaciones.html" class="barra-volver">Licitaciones</a>
+    <a href="gestor-presupuestos.html" class="barra-volver">Gestor de presupuestos</a>
+    <a href="../index.html" class="barra-volver barra-inicio">← Volver al inicio</a>
+  </span>
+</nav>
+
+<main class="lic">
+  <header class="lic-cabecera">
+    <h1>Análisis de la licitación</h1>
+    <p class="lic-intro" id="titulo">Cargando la licitación…</p>
+    <p class="lic-resumen" id="organismo"></p>
+    <p class="lic-acciones" id="acciones" hidden>
+      <a class="boton boton-principal" id="ver-gestor" href="#">Ver en presupuestos</a>
+      <a class="boton" href="licitaciones.html">← Todas las licitaciones</a>
+    </p>
+  </header>
+
+  <section class="cmp-cifras" id="cifras" aria-label="Resultado del análisis" hidden>
+    <div class="cmp-cifra"><strong id="c-comparadas"></strong><span id="c-comparadas-txt"></span></div>
+    <div class="cmp-cifra"><strong id="c-lic"></strong><span>importe de esas partidas en la licitación</span></div>
+    <div class="cmp-cifra"><strong id="c-base"></strong><span>las mismas partidas con los precios de la base</span></div>
+    <div class="cmp-cifra cmp-destacada"><strong id="c-dif"></strong><span id="c-dif-txt"></span></div>
+  </section>
+
+  <section class="cmp-bloque" id="bloque-tabla" hidden>
+    <h2>Partidas comparadas</h2>
+    <p class="lic-nota">Ordenadas por la diferencia de importe (cantidad × precio), de mayor a menor. Se comparan las partidas con el mismo código y la misma unidad que la base, o con la misma descripción y unidad.</p>
+    <div class="cmp-scroll">
+      <table class="cmp-tabla">
+        <thead><tr><th>Código</th><th>Partida</th><th>Ud</th><th class="num">Cantidad</th><th class="num">Base</th><th class="num">Licitación</th><th class="num">Dif.</th><th class="num">Dif. importe</th></tr></thead>
+        <tbody id="filas"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="lic-vacio" id="vacio" hidden></p>
+
+  <p class="lic-nota">
+    Los precios de licitación son los del presupuesto del proyecto (sin IVA), antes de la baja de adjudicación.
+    Las partidas propias del proyecto, que no están en la base, no se pueden comparar y no cuentan en los importes.
+    Resumen de todas las licitaciones: <a href="comparativa-licitaciones.html">comparativa licitaciones / base de precios</a>.
+  </p>
+</main>
+
+<footer class="pie">
+  <span>© Excavaciones y Servicios Arturo S.L. — Tudela de Duero (Valladolid)</span>
+  <span class="pie-enlaces">
+    <a href="../index.html">Inicio</a>
+    <a href="gestor-presupuestos.html">Gestor de presupuestos</a>
+    <a href="aviso-legal.html">Aviso legal</a>
+  </span>
+</footer>
+
+<script src="../js/analisis-licitacion.js"></script>
+</body>
+</html>

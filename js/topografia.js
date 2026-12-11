@@ -56,6 +56,58 @@
     var marcadores = [], poligono = null;
     var seguirActivo = false, watchId = null;
     var marcadorGPS = null, circuloGPS = null, gpsCongelado = false;
+    // Si el usuario mueve el mapa con el dedo, deja de recentrarse en el GPS
+    // (para poder ir a una parcela lejana); el punto azul se sigue actualizando.
+    var centrarEnGPS = true;
+
+    // Botón flotante «Volver a mi posición» (solo visible si el mapa va libre)
+    var ControlCentrar = L.Control.extend({
+        options: { position: 'bottomright' },
+        onAdd: function() {
+            var b = L.DomUtil.create('button', 'btn-centrar');
+            b.type = 'button';
+            b.id = 'btnCentrar';
+            b.innerHTML = '📍 Volver a mi posición';
+            b.style.display = 'none';
+            L.DomEvent.disableClickPropagation(b);
+            L.DomEvent.on(b, 'click', recentrar);
+            return b;
+        }
+    });
+    map.addControl(new ControlCentrar());
+
+    function actualizarBotones() {
+        var libre = seguirActivo && !centrarEnGPS;
+        var bc = document.getElementById('btnCentrar');
+        if (bc) bc.style.display = libre ? 'block' : 'none';
+        var bs = document.getElementById('btnSeguir');
+        if (!bs) return;
+        if (!seguirActivo) bs.innerText = '📍 DÓNDE ESTOY';
+        else bs.innerText = libre ? '📍 VOLVER A MÍ' : '📍 UBICACIÓN ACTIVA';
+    }
+
+    // El usuario arrastra el mapa: modo libre
+    map.on('dragstart', function() { pasarALibre(); });
+
+    // Zoom a mano (pellizco con dos dedos, rueda del ratón, doble toque o botones +/−): también modo libre
+    function pasarALibre() {
+        if (seguirActivo && centrarEnGPS) {
+            centrarEnGPS = false;
+            actualizarBotones();
+        }
+    }
+    var contMapa = map.getContainer();
+    contMapa.addEventListener('touchstart', function(e) { if (e.touches.length > 1) pasarALibre(); }, { passive: true });
+    contMapa.addEventListener('wheel', pasarALibre, { passive: true });
+    contMapa.addEventListener('dblclick', pasarALibre);
+    var zoomBtns = contMapa.querySelector('.leaflet-control-zoom');
+    if (zoomBtns) zoomBtns.addEventListener('click', pasarALibre);
+
+    function recentrar() {
+        centrarEnGPS = true;
+        actualizarBotones();
+        if (marcadorGPS) map.setView(marcadorGPS.getLatLng(), Math.max(map.getZoom(), 19));
+    }
     var modoCatastro = false, refCatastral = null, areaCatastral = null, fichaCat = null;
 
     // Olvida la parcela catastral cargada (al mover/añadir/borrar puntos o reiniciar)
@@ -130,6 +182,8 @@
     }
 
     function toggleSeguir() {
+        // Si el mapa va libre, el primer toque vuelve a centrar en vez de apagar el GPS
+        if (seguirActivo && !centrarEnGPS) { recentrar(); return; }
         seguirActivo ? desactivarSeguir() : activarSeguir();
     }
 
@@ -140,8 +194,9 @@
         }
         seguirActivo = true;
         gpsCongelado = false;
+        centrarEnGPS = true;
         document.getElementById('btnSeguir').classList.add('activo');
-        document.getElementById('btnSeguir').innerText = '📍 UBICACIÓN ACTIVA';
+        actualizarBotones();
         document.getElementById('status').innerText = '📡 Buscando señal GPS…';
 
         watchId = navigator.geolocation.watchPosition(
@@ -168,7 +223,8 @@
                         document.getElementById('status').innerText = '📌 Posición ajustada · Pulsa ➕ PUNTO para fijar el vértice';
                     });
                     // Si solo están las 4 esquinas sin tocar, se vuelven a poner alrededor de la ubicación
-                    if (soloEsquinasSinTocar()) {
+                    // (la posición cuenta como esquina A)
+                    if (centrarEnGPS && soloEsquinasSinTocar()) {
                         marcadores.forEach(function(m) { map.removeLayer(m); });
                         marcadores = [];
                         map.off('moveend', ponerEsquinas); // que no ponga el cuadrado centrado antes
@@ -180,16 +236,22 @@
                     marcadorGPS.setLatLng([lat, lon]);
                     circuloGPS.setLatLng([lat, lon]);
                     circuloGPS.setRadius(acc);
-                    // Eligiendo parcela del Catastro, el mapa no se recentra para poder moverse
-                    if (!modoCatastro) map.setView([lat, lon], Math.max(map.getZoom(), 19));
+                    // Mapa libre o eligiendo parcela del Catastro: no se recentra para poder moverse
+                    if (centrarEnGPS && !modoCatastro) map.setView([lat, lon], Math.max(map.getZoom(), 19));
                 }
                 if (!gpsCongelado) {
                     document.getElementById('status').innerText = '📡 GPS activo · Precisión: ±' + Math.round(acc) + ' m · Arrastra el punto azul para ajustar';
                 }
             },
             function(err) {
-                document.getElementById('status').innerText = '⚠️ Error GPS: ' + err.message;
-                desactivarSeguir();
+                // Solo se apaga si se deniega el permiso; un corte de señal
+                // momentáneo (sin cobertura, tiempo agotado) no detiene el seguimiento
+                if (err.code === 1) {
+                    desactivarSeguir();
+                    document.getElementById('status').innerText = '⚠️ GPS sin permiso: ' + err.message;
+                } else {
+                    document.getElementById('status').innerText = '⚠️ GPS sin señal, reintentando…';
+                }
             },
             { enableHighAccuracy: true, maximumAge: 2000, timeout: 10000 }
         );
@@ -201,7 +263,8 @@
         if (marcadorGPS) { map.removeLayer(marcadorGPS); marcadorGPS = null; }
         if (circuloGPS)  { map.removeLayer(circuloGPS);  circuloGPS  = null; }
         document.getElementById('btnSeguir').classList.remove('activo');
-        document.getElementById('btnSeguir').innerText = '📍 DÓNDE ESTOY';
+        centrarEnGPS = true;
+        actualizarBotones();
         document.getElementById('status').innerText = 'Ubicación GPS desactivada.';
     }
 
