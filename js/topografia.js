@@ -31,10 +31,20 @@
     var dlgAlert   = function(msg)            { return _dlg(msg, false, false, ''); };
     var dlgConfirm = function(msg)            { return _dlg(msg, false, true,  ''); };
     var dlgPrompt  = function(msg, hint)      { return _dlg(msg, true,  true,  hint || ''); };
+    // Pregunta sí/no con el texto que se quiera en el botón de aceptar
+    var dlgElegir  = function(msg, okTxt) {
+        var ok = document.getElementById('dlgOk'), antes = ok.textContent;
+        var ov = document.getElementById('dlgOverlay');
+        ok.textContent = okTxt;
+        ov.classList.add('dialog-tarjeta');
+        return _dlg(msg, false, true, '').then(function(r) { ok.textContent = antes; ov.classList.remove('dialog-tarjeta'); return r; });
+    };
 
     // ── MAPA ──
     var map = L.map('map', { maxZoom: 22 }).setView([40, -3], 5);
     L.tileLayer('https://mt1.google.com/vt/lyrs=s&x={x}&y={y}&z={z}', { maxZoom: 22, maxNativeZoom: 20 }).addTo(map);
+    // Si el hueco del mapa cambia de tamaño (en el móvil pasa al salir los textos de abajo), se vuelve a medir
+    if (window.ResizeObserver) new ResizeObserver(function() { map.invalidateSize(); }).observe(document.getElementById('map'));
 
     // Capa opcional del Catastro (límites de parcela y referencias) para superponer al satélite
     var capaCatastro = L.tileLayer.wms('https://ovc.catastro.meh.es/Cartografia/WMS/ServidorWMS.aspx', {
@@ -68,6 +78,57 @@
         nuevoMarcador(e.latlng.lat, e.latlng.lng, "Mapa");
     });
 
+    // ── 4 ESQUINAS DE PARTIDA ──
+    // Al acercarse a una zona sin puntos, se ponen 4 esquinas en cuadrado en el centro
+    // del mapa para que la gente solo tenga que arrastrarlas hasta su parcela.
+    var timerAvisoEsquinas = null;
+    // Con "desde" (la posición GPS), esa es la esquina A y se añaden 3 más: 4 en total.
+    var poniendoEsquinas = false;
+    function ponerEsquinas(desde) {
+        if (poniendoEsquinas || marcadores.length || modoCatastro || map.getZoom() < 16) return;
+        // En el móvil el mapa cambia de tamaño al cargar: se mide de nuevo antes de dibujar
+        poniendoEsquinas = true;
+        map.invalidateSize({ pan: false });
+        poniendoEsquinas = false;
+        var c = map.getSize(), lado = Math.min(c.x, c.y) * 0.15;
+        var cx = c.x / 2, cy = c.y / 2;
+        var pasos = [[-1, -1], [1, -1], [1, 1], [-1, 1]];
+        if (desde && desde.lat !== undefined) {
+            var a = map.latLngToContainerPoint(desde);
+            cx = a.x + lado; cy = a.y + lado;
+        }
+        pasos.forEach(function(d) {
+            var ll = map.containerPointToLatLng([cx + d[0] * lado, cy + d[1] * lado]);
+            nuevoMarcador(ll.lat, ll.lng, 'Esquina', true);
+        });
+        if (desde && desde.lat !== undefined) {
+            marcadores[0]._fuente = 'Tu posición';
+            calcularTodo();
+        }
+        document.getElementById('status').innerText = 'Mueve las 4 esquinas hasta tu parcela. Pincha en un lado para añadir otra esquina.';
+        aviso('✋ Mueve las 4 esquinas hasta tu parcela');
+        clearTimeout(timerAvisoEsquinas);
+        timerAvisoEsquinas = setTimeout(function() { aviso(''); }, 5000);
+    }
+    map.on('moveend', ponerEsquinas);
+
+    // ¿Solo están las esquinas de partida, sin que nadie las haya movido?
+    function soloEsquinasSinTocar() {
+        return marcadores.every(function(m) { return (m._fuente === 'Esquina' || m._fuente === 'Tu posición') && !m._movido; });
+    }
+
+    // Lado del polígono más cercano a un punto (para meter ahí la esquina nueva)
+    function ladoMasCercano(ll) {
+        var q = map.latLngToLayerPoint(ll), mejor = marcadores.length, dMin = Infinity;
+        for (var i = 0; i < marcadores.length; i++) {
+            var a = map.latLngToLayerPoint(marcadores[i].getLatLng());
+            var b = map.latLngToLayerPoint(marcadores[(i + 1) % marcadores.length].getLatLng());
+            var d = L.LineUtil.pointToSegmentDistance(q, a, b);
+            if (d < dMin) { dMin = d; mejor = i + 1; }
+        }
+        return mejor;
+    }
+
     function toggleSeguir() {
         seguirActivo ? desactivarSeguir() : activarSeguir();
     }
@@ -80,7 +141,7 @@
         seguirActivo = true;
         gpsCongelado = false;
         document.getElementById('btnSeguir').classList.add('activo');
-        document.getElementById('btnSeguir').innerText = '🎯 SIGUIENDO…';
+        document.getElementById('btnSeguir').innerText = '📍 UBICACIÓN ACTIVA';
         document.getElementById('status').innerText = '📡 Buscando señal GPS…';
 
         watchId = navigator.geolocation.watchPosition(
@@ -106,14 +167,21 @@
                         circuloGPS.setLatLng(marcadorGPS.getLatLng());
                         document.getElementById('status').innerText = '📌 Posición ajustada · Pulsa ➕ PUNTO para fijar el vértice';
                     });
-                    map.setView([lat, lon], Math.max(map.getZoom(), 19));
-                    nuevoMarcador(lat, lon, "GPS");
-                    document.getElementById('status').innerText = '📍 Punto A fijado · Toca el mapa para añadir cada vértice siguiente';
+                    // Si solo están las 4 esquinas sin tocar, se vuelven a poner alrededor de la ubicación
+                    if (soloEsquinasSinTocar()) {
+                        marcadores.forEach(function(m) { map.removeLayer(m); });
+                        marcadores = [];
+                        map.off('moveend', ponerEsquinas); // que no ponga el cuadrado centrado antes
+                        map.setView([lat, lon], Math.max(map.getZoom(), 19), { animate: false });
+                        map.on('moveend', ponerEsquinas);
+                        ponerEsquinas(L.latLng(lat, lon));
+                    }
                 } else if (!gpsCongelado) {
                     marcadorGPS.setLatLng([lat, lon]);
                     circuloGPS.setLatLng([lat, lon]);
                     circuloGPS.setRadius(acc);
-                    map.setView([lat, lon], Math.max(map.getZoom(), 19));
+                    // Eligiendo parcela del Catastro, el mapa no se recentra para poder moverse
+                    if (!modoCatastro) map.setView([lat, lon], Math.max(map.getZoom(), 19));
                 }
                 if (!gpsCongelado) {
                     document.getElementById('status').innerText = '📡 GPS activo · Precisión: ±' + Math.round(acc) + ' m · Arrastra el punto azul para ajustar';
@@ -133,8 +201,8 @@
         if (marcadorGPS) { map.removeLayer(marcadorGPS); marcadorGPS = null; }
         if (circuloGPS)  { map.removeLayer(circuloGPS);  circuloGPS  = null; }
         document.getElementById('btnSeguir').classList.remove('activo');
-        document.getElementById('btnSeguir').innerText = '🎯 POSICIÓN';
-        document.getElementById('status').innerText = 'Seguimiento GPS desactivado.';
+        document.getElementById('btnSeguir').innerText = '📍 DÓNDE ESTOY';
+        document.getElementById('status').innerText = 'Ubicación GPS desactivada.';
     }
 
     function manualPunto() {
@@ -148,8 +216,9 @@
         nuevoMarcador(centro.lat, centro.lng, "Pantalla");
     }
 
-    function nuevoMarcador(lat, lon, fuente) {
-        var idx = marcadores.length;
+    function nuevoMarcador(lat, lon, fuente, sinMover) {
+        // Con 3 o más puntos, el que se pincha en el mapa va en el lado más cercano
+        var idx = (fuente === 'Mapa' && marcadores.length > 2) ? ladoMasCercano(L.latLng(lat, lon)) : marcadores.length;
         var label = String.fromCharCode(65 + idx);
         var mkIcon = function(lbl) {
             return L.divIcon({
@@ -162,7 +231,8 @@
         m._fuente = fuente;
         // Si se añade o mueve un punto a mano, deja de ser la parcela catastral exacta
         if (fuente !== 'Catastro') olvidarCatastro();
-        m.on('dragend', function() { olvidarCatastro(); calcularTodo(); });
+        m.on('dragstart', function() { aviso(''); });
+        m.on('dragend', function() { m._movido = true; olvidarCatastro(); calcularTodo(); });
         m.on('click', function(e) {
             L.DomEvent.stopPropagation(e);
             (async function() {
@@ -177,10 +247,12 @@
                 }
             })();
         });
-        marcadores.push(m);
+        marcadores.splice(idx, 0, m);
+        if (idx < marcadores.length - 1) reconstruirIconos();
         calcularTodo();
-        map.flyTo([lat, lon], 19);
-        document.getElementById('status').innerText = 'Punto ' + label + ' añadido.';
+        if (sinMover) return;
+        if (fuente !== 'Mapa') map.flyTo([lat, lon], 19);
+        document.getElementById('status').innerText = 'Punto ' + String.fromCharCode(65 + idx) + ' añadido.';
     }
 
     function reconstruirIconos() {
@@ -221,23 +293,33 @@
     // ── CATASTRO: carga la parcela catastral que se toque en el mapa (servicio INSPIRE de la Dirección General del Catastro) ──
     var WFS_CATASTRO = 'https://ovc.catastro.meh.es/INSPIRE/wfsCP.aspx';
 
+    // Modo "elegir parcela": el mapa se queda quieto (el GPS deja de centrarlo), se ven las
+    // lindes del Catastro y la persona se mueve libremente y pincha en la parcela que quiera.
+    var catastroPuestoPorModo = false, timerAvisoCatastro = null;
     function toggleCatastro() {
-        var b = document.getElementById('btnCatastro');
         if (modoCatastro) {
-            modoCatastro = false; b.classList.remove('activo');
-            aviso('');
+            salirCatastro();
             document.getElementById('status').innerText = 'Catastro cancelado.';
             return;
         }
+        var b = document.getElementById('btnCatastro');
         modoCatastro = true; b.classList.add('activo');
-        aviso('📍 Ahora toca sobre tu parcela en el mapa');
-        document.getElementById('status').innerText = '📍 Toca sobre tu parcela en el mapa (acércate antes lo suficiente)';
+        b.innerText = '✕ CANCELAR';
+        if (!map.hasLayer(capaCatastro)) { capaCatastro.addTo(map); catastroPuestoPorModo = true; }
+        aviso(map.getZoom() >= 16 ? '👆 Pincha en la parcela que quieras' : '🔍 Acércate y pincha en la parcela que quieras');
+        clearTimeout(timerAvisoCatastro);
+        timerAvisoCatastro = setTimeout(function() { aviso(''); }, 3500);
+        document.getElementById('status').innerText = '👆 Muévete por el mapa y pincha en la parcela que quieras (se ven las lindes del Catastro). Pulsa CANCELAR para salir.';
     }
 
     function salirCatastro() {
         modoCatastro = false;
         aviso('');
-        document.getElementById('btnCatastro').classList.remove('activo');
+        clearTimeout(timerAvisoCatastro);
+        var b = document.getElementById('btnCatastro');
+        b.classList.remove('activo');
+        b.innerText = '📍 CATASTRO';
+        if (catastroPuestoPorModo) { map.removeLayer(capaCatastro); catastroPuestoPorModo = false; }
     }
 
     // Simplifica el contorno (Douglas-Peucker, en metros) para no pasar de 26 vértices (A-Z)
@@ -343,7 +425,21 @@
                 dlgAlert("No hay ninguna parcela del Catastro en ese punto. Toca dentro de la parcela, no en la calle.\n(El Catastro estatal no incluye Navarra ni el País Vasco.)");
                 return;
             }
-            cargarParcelaCatastro(elegida);
+            // Se enseña la parcela y su referencia antes de tocar los puntos
+            aviso('');
+            var vista = L.polygon(elegida.pts, { color: '#ff8c00', weight: 3, dashArray: '6 6', fillOpacity: 0.15 }).addTo(map);
+            var conTiempo = new Promise(function(r) { setTimeout(function() { r(null); }, 4000); });
+            Promise.race([consultarFicha(elegida.ref).catch(function() { return null; }), conTiempo]).then(function(f) {
+                var txt = 'Referencia catastral: ' + elegida.ref +
+                    (elegida.area ? '\nSuperficie: ' + elegida.area.toLocaleString('es-ES') + ' m²' : '') +
+                    (f && f.direccion ? '\n' + f.direccion : '') +
+                    (marcadores.length && !soloEsquinasSinTocar() ? '\n\nSi la usas, se sustituyen los puntos que tienes ahora.' : '');
+                return dlgElegir(txt, 'Usar esta parcela');
+            }).then(function(usar) {
+                map.removeLayer(vista);
+                if (usar) { cargarParcelaCatastro(elegida, true); return; }
+                document.getElementById('status').innerText = '👆 Pincha en otra parcela o pulsa CANCELAR para salir.';
+            });
         }).catch(function(err) {
             aviso('');
             var msg = err.name === 'AbortError' ? 'El Catastro tarda demasiado en responder.' : err.message;
@@ -432,8 +528,8 @@
         f.style.display = 'block';
     }
 
-    async function cargarParcelaCatastro(pc) {
-        if (marcadores.length && !(await dlgConfirm("Se borrarán los puntos actuales y se cargará la parcela del Catastro. ¿Continuar?"))) {
+    async function cargarParcelaCatastro(pc, yaConfirmado) {
+        if (!yaConfirmado && marcadores.length && !soloEsquinasSinTocar() && !(await dlgConfirm("Se borrarán los puntos actuales y se cargará la parcela del Catastro. ¿Continuar?"))) {
             salirCatastro();
             return;
         }
@@ -537,7 +633,7 @@
         if (capaCurvas) { map.removeLayer(capaCurvas); capaCurvas = null; }
         curvasInfo = null;
         var b = document.getElementById('btnCurvas');
-        if (b) { b.classList.remove('activo'); b.innerText = '⛰️ CURVAS'; }
+        if (b) { b.classList.remove('activo'); b.innerText = '⛰️ TOPOGRAFÍA'; }
     }
 
     // Dibujo limpio (SVG) con perímetro, curvas, cotas, norte y escala. Sirve para la vista en pantalla y la descarga.
@@ -610,7 +706,7 @@
         t.push('<line x1="' + mg + '" y1="' + (H - pie + 8) + '" x2="' + (W - mg) + '" y2="' + (H - pie + 8) + '" stroke="#d0d0d0"/>');
         t.push('<g font-size="15" fill="#2c3e50">');
         t.push('<text x="' + mg + '" y="' + py + '" font-weight="bold">Superficie: ' + document.getElementById('areaDisplay').innerText.replace(/&/g, '&amp;') + '</text>');
-        t.push('<text x="' + mg + '" y="' + (py + 22) + '">Curvas cada ' + curvasInfo.eq + ' m · cotas de ' + curvasInfo.zmin.toFixed(1) + ' a ' + curvasInfo.zmax.toFixed(1) + ' m · desnivel ' + (curvasInfo.zmax - curvasInfo.zmin).toFixed(1) + ' m</text>');
+        t.push('<text x="' + mg + '" y="' + (py + 22) + '">Curvas de nivel cada ' + curvasInfo.eq + ' m · cotas de ' + curvasInfo.zmin.toFixed(1) + ' a ' + curvasInfo.zmax.toFixed(1) + ' m · desnivel ' + (curvasInfo.zmax - curvasInfo.zmin).toFixed(1) + ' m</text>');
         t.push('</g><text x="' + mg + '" y="' + (py + 42) + '" font-size="11" fill="#888">Aproximado: MDT05 (rejilla de 5 m) del IGN-CNIG, CC BY 4.0. No sustituye a un levantamiento topográfico.</text>');
         var largo = [5, 10, 20, 50, 100, 200, 500].filter(function(l) { return l * esc <= 200; }).pop() || 5;
         var sx = W - mg - largo * esc - 130, sy = py + 12;
@@ -645,7 +741,13 @@
             var doc = new window.jspdf.jsPDF({ orientation: 'landscape', unit: 'mm', format: 'a4' });
             _paginaTopografica(doc, 297, 210, 8);
             doc.deletePage(1); // _paginaTopografica añade su propia hoja; se quita la primera, vacía
-            doc.save('curvas_nivel_' + new Date().toISOString().slice(0, 10) + '.pdf');
+            var nombre = 'topografia_' + new Date().toISOString().slice(0, 10) + '.pdf';
+            // Igual que PLANO: abre el PDF en una pestaña nueva, desde donde se imprime
+            // o se guarda y se manda a cualquier aplicación. Si el navegador lo bloquea, se descarga.
+            var url = URL.createObjectURL(doc.output('blob'));
+            var win = window.open(url, '_blank');
+            if (!win) { var a = document.createElement('a'); a.href = url; a.download = nombre; a.click(); }
+            setTimeout(function() { URL.revokeObjectURL(url); }, 60000);
         }
         if (typeof window.jspdf !== 'undefined') { crear(); return; }
         var s = document.createElement('script');
@@ -678,7 +780,7 @@
         }).catch(function(err) {
             aviso('');
             var msg = err.name === 'AbortError' ? 'El servidor del IGN tarda demasiado en responder.' : err.message;
-            document.getElementById('status').innerText = '⚠️ No se pudieron calcular las curvas.';
+            document.getElementById('status').innerText = '⚠️ No se pudieron calcular las curvas de nivel.';
             dlgAlert(msg + '\nInténtalo de nuevo en unos minutos.');
         });
     }
@@ -810,8 +912,8 @@
         // Cota de cada punto en la tabla de coordenadas
         var celdasCota = document.querySelectorAll('#cuerpoTabla td.cota');
         cotasVertices.forEach(function(cv, i) { if (celdasCota[i]) celdasCota[i].innerText = isNaN(cv) ? '—' : cv.toFixed(1) + ' m'; });
-        b.classList.add('activo'); b.innerText = '⛰️ VER CURVAS';
-        document.getElementById('status').innerText = '⛰️ Curvas cada ' + eq + ' m · cotas de ' + zmin.toFixed(1) + ' a ' + zmax.toFixed(1) + ' m (MDT05 IGN, aproximado)';
+        b.classList.add('activo'); b.innerText = '⛰️ VER TOPOGRAFÍA';
+        document.getElementById('status').innerText = '⛰️ Curvas de nivel cada ' + eq + ' m · cotas de ' + zmin.toFixed(1) + ' a ' + zmax.toFixed(1) + ' m (MDT05 IGN, aproximado)';
         abrirDibujo();
     }
 
@@ -1198,7 +1300,7 @@
         }
         py += 4;
         doc.setFontSize(7); doc.setTextColor(120,120,120);
-        doc.text('Curvas aproximadas a partir del MDT05', px, py); py += 3.5;
+        doc.text('Curvas de nivel aproximadas a partir del MDT05', px, py); py += 3.5;
         doc.text('(rejilla de 5 m) del IGN-CNIG, CC BY 4.0.', px, py); py += 3.5;
         doc.text('No sustituye a un levantamiento topográfico.', px, py); py += 12;
 

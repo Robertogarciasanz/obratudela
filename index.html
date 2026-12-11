@@ -31,7 +31,7 @@
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Excavaciones y Servicios Arturo S.L.",
+    "name": "ObraTudela",
     "alternateName": "ObraTudela",
     "legalName": "Excavaciones y Servicios Arturo S.L.",
     "description": "Empresa de referencia en excavaciones, movimiento de tierras, demoliciones y alquiler de maquinaria en Tudela de Duero, Valladolid. Maquinaria propia y herramientas gratuitas de presupuestos con precios de referencia de construcción.",
@@ -104,7 +104,7 @@
         ],
         "publisher": {
           "@type": "Organization",
-          "name": "Excavaciones y Servicios Arturo S.L."
+          "name": "ObraTudela"
         },
         "isBasedOn": [
           "Base de Precios de la Construcción de Extremadura (BCEXTREM) 2026",
@@ -143,7 +143,7 @@
             "@type": "Service",
             "name": "Excavaciones y movimiento de tierras",
             "description": "Excavaciones en todo tipo de terreno, desmontes y movimiento de tierras con maquinaria propia.",
-            "provider": {"@type": "Organization", "name": "Excavaciones y Servicios Arturo S.L."}
+            "provider": {"@type": "Organization", "name": "ObraTudela"}
           }
         },
         {
@@ -179,6 +179,25 @@
           }
         }
       ]
+    }
+  }
+  </script>
+  <!-- Datos del vídeo de la galería para que Google lo pueda indexar -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Trabajos de excavación en Tudela de Duero (Valladolid)",
+    "description": "Vídeo de trabajos de excavación y movimiento de tierras con maquinaria propia de ObraTudela en Tudela de Duero, Valladolid.",
+    "thumbnailUrl": "https://www.obratudela.com/img/bobcat-800w.webp",
+    "uploadDate": "2026-11-03T00:00:00+01:00",
+    "duration": "PT40S",
+    "contentUrl": "https://www.obratudela.com/video/trabajos-excavaciones.mp4",
+    "inLanguage": "es",
+    "publisher": {
+      "@type": "Organization",
+      "name": "ObraTudela",
+      "logo": {"@type": "ImageObject", "url": "https://www.obratudela.com/img/logo.jpg"}
     }
   }
   </script>
@@ -276,7 +295,7 @@
           <a href="index.html#servicios" class="nav-dropdown-toggle">Servicios</a>
           <div class="nav-dropdown-menu">
             <a href="pages/obras.html">Obras y Reformas</a>
-            <a href="https://www.mqduero.es/">Alquileres</a>
+            <a href="https://www.mqduero.es/alquiler">Alquileres</a>
             <a href="pages/anuncios.html">Anuncios</a>
             <a href="pages/topografia.html">Topografía</a>
           </div>
@@ -313,7 +332,7 @@
     <a href="index.html#inicio">Inicio</a>
     <a href="index.html#servicios">Servicios</a>
     <a href="pages/obras.html" style="padding-left: 20px;">&ndash; Obras y Reformas</a>
-    <a href="https://www.mqduero.es/" style="padding-left: 20px;">&ndash; Alquileres</a>
+    <a href="https://www.mqduero.es/alquiler" style="padding-left: 20px;">&ndash; Alquileres</a>
     <a href="pages/anuncios.html" style="padding-left: 20px;">&ndash; Anuncios</a>
     <a href="pages/topografia.html" style="padding-left: 20px;">&ndash; Topografía</a>
     <a href="index.html#contacto">Contacto</a>
@@ -367,14 +386,14 @@
       </div>
       <div class="servicios-grid">
         <div class="servicio-card">
-          <img class="servicio-card-img" src="img/gemini-400w.webp" alt="Máquina realizando una demolición controlada"
+          <img class="servicio-card-img" src="img/bobcat-400w.webp" srcset="img/bobcat-400w.webp 400w, img/bobcat-800w.webp 800w" sizes="(max-width:600px) 100vw, 360px" alt="Minicargadora Bobcat retirando escombro en una obra"
             loading="lazy" width="400" height="223">
           <h3>Demoliciones y Movimiento de Tierras</h3>
           <p>Derribo controlado de edificaciones, muros y estructuras. Zanjas, pozos, desmontes,
             rellenos y nivelación de terrenos. Con maquinaria propia y gestión completa de escombros.</p>
         </div>
         <!-- Los alquileres los lleva Maquiduero: la tarjeta lleva a MQDuero.es -->
-        <a href="https://www.mqduero.es/" class="servicio-card">
+        <a href="https://www.mqduero.es/alquiler" class="servicio-card">
           <picture>
             <source srcset="img/retrogrande-400w.webp 400w, img/retrogrande-800w.webp 800w" type="image/webp"
               sizes="(max-width:600px) 100vw, 360px">
@@ -388,9 +407,8 @@
         </a>
         <a href="pages/anuncios.html" class="servicio-card">
           <picture>
-            <source srcset="img/bobcat-400w.webp 400w, img/bobcat-800w.webp 800w" type="image/webp"
-              sizes="(max-width:600px) 100vw, 360px">
-            <img class="servicio-card-img" src="img/bobcat.jpg" alt="Anuncios de compraventa de maquinaria de obra"
+            <source srcset="img/soldadora-mig.webp" type="image/webp">
+            <img class="servicio-card-img" src="img/soldadora-mig.webp" alt="Anuncios de compraventa de maquinaria y herramientas: soldadora MIG"
               loading="lazy" width="360" height="240">
           </picture>
           <h3>Anuncios de Compraventa</h3>
@@ -475,13 +493,6 @@
               <a href="mailto:excavacionesart@gmail.com">excavacionesart@gmail.com</a>
             </div>
           </div>
-          <div class="contacto-item">
-            <div class="contacto-icon">🏢</div>
-            <div>
-              <h3>Empresa</h3>
-              <p><span>Excavaciones y Servicios Arturo S.L.</span></p>
-            </div>
-          </div>
           <div style="display: flex; gap: 10px; flex-wrap: wrap;">
             <a href="pages/gestor-presupuestos.html" class="btn-primary contacto-cta">📋 Gestor Básico<br><small style="font-size: 0.75em; opacity: 0.8;">63.447 partidas</small></a>
             <a href="pages/calculadora-ia.html" class="btn-primary contacto-cta">🧮 Presupuesto IA<br><small style="font-size: 0.75em; opacity: 0.8;">Cálculo inteligente</small></a>
@@ -499,7 +510,7 @@
       <img src="img/logo.jpg" alt="ObraTudela" width="43" height="32" decoding="async" loading="lazy">
       <span>ObraTudela</span>
     </div>
-    <p class="footer-copy">© 2026 Excavaciones y Servicios Arturo S.L. · Tudela de Duero, Valladolid</p>
+    <p class="footer-copy">© 2026 ObraTudela · Tudela de Duero, Valladolid</p>
     <div class="footer-links">
       <a href="pages/aviso-legal.html">Aviso legal</a>
       <a href="pages/api-agentes.html">API para agentes de IA</a>

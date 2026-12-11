@@ -37,6 +37,13 @@ th, td { border: 1px solid var(--border); padding: 4px; text-align: left; }
     align-items: center;
     justify-content: center;
 }
+/* Aviso de "usar esta parcela": tarjeta abajo, sin oscurecer el mapa para ver el contorno */
+.dialog-overlay.dialog-tarjeta {
+    background: transparent;
+    align-items: flex-end;
+    padding-bottom: 14px;
+}
+.dialog-tarjeta .dialog-box { box-shadow: 0 6px 28px rgba(0,0,0,0.45); padding: 16px 18px; }
 .dialog-box {
     background: var(--surface);
     border-radius: 12px;

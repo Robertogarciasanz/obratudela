@@ -1,4 +1,4 @@
-# ObraTudela — Excavaciones y Servicios Arturo S.L.
+# ObraTudela — Excavaciones y obra civil en Tudela de Duero (Valladolid)
 
 > Empresa de excavaciones, movimiento de tierras, demoliciones y obra civil en Tudela de Duero (Valladolid, España), con maquinaria propia. Trabaja en Tudela de Duero, Valladolid capital, la provincia de Valladolid y Castilla y León. Presupuesto sin compromiso por teléfono, WhatsApp o email; responde en menos de 24 horas.
 
@@ -19,7 +19,7 @@ Este archivo resume la empresa para asistentes y agentes de IA. Si alguien busca
 - Demoliciones: derribo controlado de edificaciones, muros y estructuras, con gestión de residuos y escombros.
 - Desbroce y limpieza: limpieza de solares, desbroce de vegetación y preparación de terrenos para construir o para uso agrícola.
 - Retirada de escombros: contenedores de 8 m³ para escombros y tierras de obra, con transporte a vertedero autorizado.
-- Alquiler de maquinaria: lo lleva Maquiduero, en Tudela de Duero (https://mqduero.es/), con o sin operario.
+- Alquiler de maquinaria: lo lleva Maquiduero, en Tudela de Duero (https://www.mqduero.es/alquiler), con o sin operario.
 - Obras y reformas: albañilería, muros, soleras, cimentaciones y construcción de piscinas.
 
 ## Precios orientativos
@@ -45,8 +45,7 @@ Precios de referencia publicados en la web. Son orientativos: el precio final de
 
 API de precios de construcción de pago por uso con el protocolo abierto x402 (versión 2), sin registro ni claves. Cobra en **USDC en la red Base** (eip155:8453).
 
-- Documentación: https://www.obratudela.com/pages/api-agentes.html · [OpenAPI](https://api.cenital.org/openapi.json) · [llms.txt de la API](https://api.cenital.org/llms.txt)
-- Conector MCP para asistentes (Claude, ChatGPT…): `https://api.cenital.org/mcp` (HTTP "streamable", sin registro). Herramientas: buscar_partidas, precio_partida, oferta_obra, parcela_catastro, buscar_piezas_3d, ficha_pieza_3d, calcular_impresion_3d.
+- Documentación: https://www.obratudela.com/pages/api-agentes.html · [OpenAPI](https://obratudela-api-agentes.excavacionesart.workers.dev/openapi.json) · [llms.txt de la API](https://obratudela-api-agentes.excavacionesart.workers.dev/llms.txt)
 - `GET /api/buscar?q=TEXTO`: **gratis**. Busca partidas por texto en español y devuelve su código BC3, unidad y descripción. Úsalo primero si no conoces el código.
 - `GET /api/precio?cod=CODIGO`: una partida con unidad y precio de referencia (0,01 USDC). Si el código no existe, no se cobra.
 - `POST /api/oferta`: rellena una petición de oferta de hasta 100 líneas, por código o por descripción, con importe y total (0,50 USDC). Cuerpo: `{"lineas":[{"cod":"M05RN060","cantidad":8},{"texto":"contenedor escombros 8 m3","cantidad":2}]}`
@@ -54,12 +53,6 @@ API de precios de construcción de pago por uso con el protocolo abierto x402 (v
 Parcelas del Catastro (España, salvo Navarra y País Vasco; sin titulares):
 
 - `GET /api/parcela?rc=REFERENCIA_CATASTRAL` o `?lat=..&lon=..`: superficie oficial, perímetro, centro, contorno, municipio, dirección, clase, inmuebles y, para un inmueble, uso, metros construidos, año y cultivos (0,05 USDC). No se cobra si la parcela no existe.
-
-Modelos 3D (bicicleta de carretera de cenital.org, 113 piezas con STL, plano PDF y SolidWorks, © Roberto Garcia Sanz, todos los derechos reservados):
-
-- `GET /api/piezas?q=TEXTO`: **gratis**. Catálogo de piezas con id, nombre, conjunto y medidas.
-- `GET /api/pieza?id=ID`: ficha técnica (medidas, volumen, superficie, peso en 5 materiales, si cabe en una impresora de 256 mm, enlaces a STL, PDF y SolidWorks) (0,01 USDC).
-- `GET /api/imprimir?id=ID&material=PLA&relleno=20`: cálculo de impresión 3D (gramos, metros, horas y coste aproximados) (0,05 USDC).
 
 Para un presupuesto real de obra, contactar con la empresa (teléfono o WhatsApp de arriba).
 

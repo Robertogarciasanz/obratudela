@@ -32,7 +32,7 @@ function inyectarSchemaProductos(items) {
         "price": a.precio > 0 ? String(a.precio) : undefined,
         "priceCurrency": "EUR",
         "availability": "https://schema.org/InStock",
-        "seller": {"@type": "Organization", "name": "Excavaciones y Servicios Arturo S.L.", "telephone": "+34607444903"}
+        "seller": {"@type": "Organization", "name": "ObraTudela", "telephone": "+34607444903"}
       }
     }
   }));
