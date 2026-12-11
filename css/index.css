@@ -51,7 +51,7 @@
 
     /* ── HERO ── */
     #inicio {
-      min-height: 70vh;
+      min-height: 46vh;
       background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.70)),
                   url('../img/bobcat.jpg') center/cover no-repeat;
       background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.70)),
@@ -59,11 +59,11 @@
       display: flex; flex-direction: column;
       justify-content: center; align-items: center;
       text-align: center;
-      padding: 104px 24px 40px;
+      padding: 96px 24px 32px;
     }
     @media (max-width: 600px) {
       #inicio {
-        min-height: 55vh;
+        min-height: 40vh;
         background-position: 60% center;
       }
     }
