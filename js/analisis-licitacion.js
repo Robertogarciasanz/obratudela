@@ -289,6 +289,12 @@
     const todas = leerCSV(csv).filter(p => num(p.precio) > 0);
     const partidas = todas.filter(p => !esAlzada(p));
     const alzadas = todas.length - partidas.length;
+    const seguridad = todas.filter(esSeguridadGlobal);
+    if (seguridad.length) {
+      const total = seguridad.reduce((t, p) => t + num(p.precio) * (num(p.cantidad) || 1), 0);
+      $('aviso-seguridad').textContent = `Ojo: la seguridad y salud viene como una partida única sin desglose (${eurosCorto.format(total)}). No se compara con la base.`;
+      $('aviso-seguridad').hidden = false;
+    }
     const buscar = crearBuscador(ligera);
     const comparadas = [];
     for (const p of partidas) {
