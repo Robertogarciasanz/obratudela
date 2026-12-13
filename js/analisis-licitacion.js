@@ -141,6 +141,7 @@
       w = SINONIMOS[w] || w;
       const e = esqueleto(w);
       if (e.length >= 2) out.push(e.slice(0, 6));
+      else if (w.length >= 3) out.push(w.slice(0, 6));  // siglas cortas de vocales (PoE, UPS…): se guardan enteras
     }
     return out;
   }
@@ -225,7 +226,7 @@
         let sim = s / Math.sqrt(pesoQ * pesoDoc[i]);
         // Aproximada: misma unidad, la licitación nombra la primera palabra de la base y la base la primera de la licitación
         const mismoTipo = !primera[i] || letras.some(w => equivalentes(w).includes(primera[i]));
-        if (mismoTipo && (casa(clave, d) || !rara[i] || letras.some(w => equivalentes(w).includes(rara[i]))) && sim > parecidoAprox) { aprox = ligera[i]; parecidoAprox = sim; }
+        if (mismoTipo && (casa(clave, d) || ((!rara[i] || letras.some(w => equivalentes(w).includes(rara[i]))) && casa(p2, d))) && sim > parecidoAprox) { aprox = ligera[i]; parecidoAprox = sim; }
         // Medidas distintas (DN 125 frente a DN 200): se parecen menos
         if (medidas.length && [...d].some(tieneCifra) && !medidas.some(w => d.has(w))) sim *= 0.75;
         // Si se parecen mucho, se perdona que falte la segunda palabra o que la base empiece distinto
