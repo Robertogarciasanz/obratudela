@@ -56,3 +56,6 @@
 
 /* Lo que está oculto con el atributo hidden no debe verse aunque tenga display propio */
 [hidden] { display: none !important; }
+
+/* Análisis de una licitación: parejas con precio más de 3 veces distinto (no cuentan) */
+.cmp-tabla tr.cmp-dudosa td { opacity: .55; }

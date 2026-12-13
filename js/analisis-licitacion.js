@@ -4,9 +4,13 @@
 //   1. lee licitaciones/<carpeta>/datos.json y partidas.csv
 //   2. lee la base de precios ligera (data/base-precios-ligero.json:
 //      [código, unidad, precio, resumen, oficio])
-//   3. empareja cada partida con la base por código (si la unidad es la misma
-//      y la descripción se parece) o por descripción + unidad idénticas, y
-//      compara precios.
+//   3. empareja cada partida con la base, por este orden:
+//      - mismo código (si la unidad es la misma y la descripción se parece)
+//      - misma descripción y unidad
+//      - descripción parecida y misma unidad (ver «Emparejar por parecido»)
+//      y compara precios. Las parejas con un precio más de 3 veces mayor o
+//      menor se enseñan pero no cuentan en los totales: casi siempre es que
+//      miden distinto (un día frente a un mes, una unidad frente a un conjunto).
 
 (function () {
   const euros = new Intl.NumberFormat('es-ES', { style: 'currency', currency: 'EUR' });
@@ -70,6 +74,118 @@
     return comunes / Math.min(pa.size, pb.size) >= 0.5;
   }
 
+  // ── Emparejar por parecido ──
+  // Las licitaciones usan códigos y redacciones propias, muy abreviadas
+  // («Excv znj mmec», «Horm. arm pilares»). Cada palabra se reduce a su
+  // «esqueleto» (primera letra + consonantes: excavación → excvcn, excv → excv)
+  // y dos palabras casan si una es el principio de la otra. Luego se elige la
+  // partida de la base con la misma unidad que más palabras raras comparte
+  // (las palabras frecuentes pesan menos), con estas condiciones:
+  //   - la primera palabra de la licitación está en la de la base
+  //   - la segunda también, y la primera de la base está en la de la
+  //     licitación, salvo que se parezcan mucho (0,6 o más)
+  //   - si las dos llevan medidas (DN 125, 20x20, 1/2") y no coincide ninguna, cuenta menos
+  //   - el parecido es de al menos PARECIDO_MINIMO (0 a 1)
+  const PARECIDO_MINIMO = 0.45;
+  const VACIAS = new Set(('de del la las el los en con y o a al por para sin incluso incl i p segun s n su sus tipo ' +
+    'medio medios medida totalmente terminado terminada formado formada mediante incluido incluida incluye ' +
+    'necesarios necesario cualquier hasta desde como').split(' '));
+  const SINONIMOS = { ha: 'hormigon', hm: 'hormigon', hl: 'hormigon', pyl: 'placa', rcd: 'residuos', rcds: 'residuos' };
+  const tieneCifra = w => /[0-9]/.test(w);
+
+  function esqueleto(w) {
+    if (tieneCifra(w)) return w;
+    return w[0] + w.slice(1).replace(/[aeiouh]/g, '');
+  }
+
+  function palabras(texto) {
+    const t = String(texto || '').toLowerCase().replace(/([a-z])[./]([a-z])/g, '$1 $2');
+    const out = [];
+    for (let w of plano(t).split(' ')) {
+      if (!w || VACIAS.has(w)) continue;
+      w = SINONIMOS[w] || w;
+      const e = esqueleto(w);
+      if (e.length >= 2) out.push(e.slice(0, 6));
+    }
+    return out;
+  }
+
+  function crearBuscador(ligera) {
+    const docs = [], primera = [], frec = new Map();
+    for (const p of ligera) {
+      const ps = palabras(p[3]);
+      const d = new Set(ps);
+      docs.push(d);
+      primera.push(ps.find(w => !tieneCifra(w)) || null);
+      d.forEach(w => frec.set(w, (frec.get(w) || 0) + 1));
+    }
+    const N = ligera.length;
+    const peso = new Map();
+    frec.forEach((c, w) => peso.set(w, Math.log(N / c)));
+    const indice = new Map();
+    docs.forEach((d, i) => d.forEach(w => { if (!indice.has(w)) indice.set(w, []); indice.get(w).push(i); }));
+    const porPrefijo = new Map();
+    frec.forEach((c, w) => {
+      const k = w.slice(0, 3);
+      if (!porPrefijo.has(k)) porPrefijo.set(k, []);
+      porPrefijo.get(k).push(w);
+    });
+    const pesoDoc = docs.map(d => { let s = 0; d.forEach(w => { s += peso.get(w); }); return s; });
+    const unidades = ligera.map(p => unidad(p[1]));
+    const cacheEq = new Map();
+
+    // Palabras de la base que casan con q
+    function equivalentes(q) {
+      if (cacheEq.has(q)) return cacheEq.get(q);
+      let r;
+      if (tieneCifra(q) || q.length < 3) r = frec.has(q) ? [q] : [];
+      else r = (porPrefijo.get(q.slice(0, 3)) || []).filter(w => w.startsWith(q) || (w.length >= 3 && q.startsWith(w)));
+      cacheEq.set(q, r);
+      return r;
+    }
+    const casa = (q, d) => !q || equivalentes(q).some(w => d.has(w));
+
+    return function buscar(resumen, uni) {
+      const q = [...new Set(palabras(resumen))];
+      if (!q.length) return null;
+      const letras = q.filter(w => !tieneCifra(w));
+      const medidas = q.filter(tieneCifra);
+      const p1 = letras[0], p2 = letras[1];
+      const puntos = new Map();
+      let pesoQ = 0;
+      for (const w of q) {
+        const eq = equivalentes(w);
+        if (!eq.length) continue;  // palabra que no sale en la base (marcas, modelos): no cuenta
+        // Peso de la palabra: el de su forma más frecuente en la base (horm → hormigón)
+        const pw = Math.min(...eq.map(e => peso.get(e)));
+        pesoQ += pw;
+        const vistos = new Set();
+        for (const e of eq) {
+          for (const i of indice.get(e)) {
+            if (vistos.has(i)) continue;
+            vistos.add(i);
+            puntos.set(i, (puntos.get(i) || 0) + pw);
+          }
+        }
+      }
+      const candidatos = [...puntos].sort((a, b) => b[1] - a[1]).slice(0, 600);
+      let mejor = null, parecido = 0;
+      for (const [i, s] of candidatos) {
+        if (uni && unidades[i] !== uni) continue;
+        const d = docs[i];
+        if (!casa(p1, d)) continue;
+        let sim = s / Math.sqrt(pesoQ * pesoDoc[i]);
+        // Medidas distintas (DN 125 frente a DN 200): se parecen menos
+        if (medidas.length && [...d].some(tieneCifra) && !medidas.some(w => d.has(w))) sim *= 0.75;
+        // Si se parecen mucho, se perdona que falte la segunda palabra o que la base empiece distinto
+        if (sim < 0.6 && !casa(p2, d)) continue;
+        if (sim < 0.6 && primera[i] && !letras.some(w => equivalentes(w).includes(primera[i]))) continue;
+        if (sim > parecido) { mejor = ligera[i]; parecido = sim; }
+      }
+      return parecido >= PARECIDO_MINIMO ? mejor : null;
+    };
+  }
+
   function avisar(texto) {
     $('vacio').textContent = texto;
     $('vacio').hidden = false;
@@ -109,16 +225,21 @@
     }
 
     const partidas = leerCSV(csv).filter(p => num(p.precio) > 0);
+    const buscar = crearBuscador(ligera);
     const comparadas = [];
     for (const p of partidas) {
+      let como = 'codigo';
       let b = porCodigo.get(p.codigo);
       if (b && (unidad(b[1]) !== unidad(p.unidad) || !parecidas(p.resumen, b[3]))) b = null;
-      if (!b) b = porTexto.get(unidad(p.unidad) + '|' + plano(p.resumen));
+      if (!b) { b = porTexto.get(unidad(p.unidad) + '|' + plano(p.resumen)); como = 'igual'; }
+      if (!b) { b = buscar(p.resumen, unidad(p.unidad)); como = 'parecida'; }
       if (!b || !b[2]) continue;
       const cantidad = num(p.cantidad);
       const precioLic = num(p.precio);
+      const veces = precioLic / b[2];
       comparadas.push({
         cod: p.codigo, uni: p.unidad, res: p.resumen, cantidad, precioLic, precioBase: b[2],
+        codBase: b[0], resBase: b[3], como, dudosa: veces > 3 || veces < 1 / 3,
         impLic: cantidad * precioLic, impBase: cantidad * b[2]
       });
     }
@@ -128,11 +249,14 @@
       return;
     }
 
-    const impLic = comparadas.reduce((s, p) => s + p.impLic, 0);
-    const impBase = comparadas.reduce((s, p) => s + p.impBase, 0);
+    const validas = comparadas.filter(p => !p.dudosa);
+    const dudosas = comparadas.length - validas.length;
+    const impLic = validas.reduce((s, p) => s + p.impLic, 0);
+    const impBase = validas.reduce((s, p) => s + p.impBase, 0);
     const dif = impBase ? (impLic / impBase - 1) * 100 : 0;
     $('c-comparadas').textContent = `${comparadas.length} de ${partidas.length}`;
-    $('c-comparadas-txt').textContent = `partidas comparadas (${Math.round(comparadas.length / partidas.length * 100)} %)`;
+    $('c-comparadas-txt').textContent = `partidas comparadas (${Math.round(comparadas.length / partidas.length * 100)} %)` +
+      (dudosas ? `; ${dudosas} con el precio más de 3 veces distinto no cuentan en los importes` : '');
     $('c-lic').textContent = eurosCorto.format(impLic);
     $('c-base').textContent = eurosCorto.format(impBase);
     $('c-dif').textContent = `${dif > 0 ? '+' : ''}${dif.toFixed(1).replace('.', ',')} %`;
@@ -141,14 +265,17 @@
       : 'la licitación es más barata que la base en esas partidas';
     $('cifras').hidden = false;
 
-    comparadas.sort((a, b) => Math.abs(b.impLic - b.impBase) - Math.abs(a.impLic - a.impBase));
+    // Primero las que cuentan, ordenadas por diferencia de importe; al final las dudosas
+    comparadas.sort((a, b) => (a.dudosa - b.dudosa) ||
+      Math.abs(b.impLic - b.impBase) - Math.abs(a.impLic - a.impBase));
+    const etiqueta = { codigo: 'mismo código', igual: 'misma descripción', parecida: 'parecida' };
     $('filas').innerHTML = comparadas.map(p => {
       const d = (p.precioLic / p.precioBase - 1) * 100;
       const clase = d > 0.5 ? 'cmp-sube' : (d < -0.5 ? 'cmp-baja' : '');
       const di = p.impLic - p.impBase;
-      return `<tr>
+      return `<tr${p.dudosa ? ' class="cmp-dudosa"' : ''}>
         <td class="cod">${esc(p.cod)}</td>
-        <td>${esc(p.res)}</td>
+        <td>${esc(p.res)}<span class="obra">Base ${esc(p.codBase)} (${etiqueta[p.como]}): ${esc(p.resBase)}${p.dudosa ? ' · <strong>no cuenta: precio más de 3 veces distinto, puede que midan distinto</strong>' : ''}</span></td>
         <td>${esc(p.uni)}</td>
         <td class="num">${numero.format(p.cantidad)}</td>
         <td class="num">${euros.format(p.precioBase)}</td>
