@@ -87,6 +87,8 @@
   //   - si las dos llevan medidas (DN 125, 20x20, 1/2") y no coincide ninguna, cuenta menos
   //   - el parecido es de al menos PARECIDO_MINIMO (0 a 1)
   const PARECIDO_MINIMO = 0.45;
+  // Por debajo, hasta este valor, se acepta como «aproximada» (misma unidad y mismo tipo de partida)
+  const APROXIMADA_MINIMO = 0.3;
   const VACIAS = new Set(('de del la las el los en con y o a al por para sin incluso incl i p segun s n su sus tipo ' +
     'medio medios medida totalmente terminado terminada formado formada mediante incluido incluida incluye ' +
     'necesarios necesario cualquier hasta desde como').split(' '));
@@ -169,20 +171,25 @@
         }
       }
       const candidatos = [...puntos].sort((a, b) => b[1] - a[1]).slice(0, 600);
-      let mejor = null, parecido = 0;
+      let mejor = null, parecido = 0, aprox = null, parecidoAprox = 0;
       for (const [i, s] of candidatos) {
         if (uni && unidades[i] !== uni) continue;
         const d = docs[i];
         if (!casa(p1, d)) continue;
         let sim = s / Math.sqrt(pesoQ * pesoDoc[i]);
+        // Aproximada: misma unidad, la licitación nombra la primera palabra de la base y la base la primera de la licitación
+        const mismoTipo = !primera[i] || letras.some(w => equivalentes(w).includes(primera[i]));
+        if (mismoTipo && sim > parecidoAprox) { aprox = ligera[i]; parecidoAprox = sim; }
         // Medidas distintas (DN 125 frente a DN 200): se parecen menos
         if (medidas.length && [...d].some(tieneCifra) && !medidas.some(w => d.has(w))) sim *= 0.75;
         // Si se parecen mucho, se perdona que falte la segunda palabra o que la base empiece distinto
         if (sim < 0.6 && !casa(p2, d)) continue;
-        if (sim < 0.6 && primera[i] && !letras.some(w => equivalentes(w).includes(primera[i]))) continue;
+        if (sim < 0.6 && !mismoTipo) continue;
         if (sim > parecido) { mejor = ligera[i]; parecido = sim; }
       }
-      return parecido >= PARECIDO_MINIMO ? mejor : null;
+      if (parecido >= PARECIDO_MINIMO) return { p: mejor, como: 'parecida' };
+      if (parecidoAprox >= APROXIMADA_MINIMO) return { p: aprox, como: 'aproximada' };
+      return null;
     };
   }
 
@@ -232,7 +239,7 @@
       let b = porCodigo.get(p.codigo);
       if (b && (unidad(b[1]) !== unidad(p.unidad) || !parecidas(p.resumen, b[3]))) b = null;
       if (!b) { b = porTexto.get(unidad(p.unidad) + '|' + plano(p.resumen)); como = 'igual'; }
-      if (!b) { b = buscar(p.resumen, unidad(p.unidad)); como = 'parecida'; }
+      if (!b) { const r = buscar(p.resumen, unidad(p.unidad)); if (r) { b = r.p; como = r.como; } }
       if (!b || !b[2]) continue;
       const cantidad = num(p.cantidad);
       const precioLic = num(p.precio);
@@ -268,7 +275,7 @@
     // Primero las que cuentan, ordenadas por diferencia de importe; al final las dudosas
     comparadas.sort((a, b) => (a.dudosa - b.dudosa) ||
       Math.abs(b.impLic - b.impBase) - Math.abs(a.impLic - a.impBase));
-    const etiqueta = { codigo: 'mismo código', igual: 'misma descripción', parecida: 'parecida' };
+    const etiqueta = { codigo: 'mismo código', igual: 'misma descripción', parecida: 'parecida', aproximada: 'aproximada, revisar' };
     $('filas').innerHTML = comparadas.map(p => {
       const d = (p.precioLic / p.precioBase - 1) * 100;
       const clase = d > 0.5 ? 'cmp-sube' : (d < -0.5 ? 'cmp-baja' : '');
