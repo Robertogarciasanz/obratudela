@@ -288,8 +288,10 @@
     };
     const esAlzada = p => /^p\.?a\.?$/.test(unidad(p.unidad)) || /\balzada\b/.test(plano(p.resumen)) || esSeguridadGlobal(p);
     const todas = leerCSV(csv).filter(p => num(p.precio) > 0);
-    const partidas = todas.filter(p => !esAlzada(p));
-    const alzadas = todas.length - partidas.length;
+    // Partidas con medición 0: no entran en la obra, no hay nada que comparar
+    const sinMedicion = todas.filter(p => !esAlzada(p) && !(num(p.cantidad) > 0)).length;
+    const partidas = todas.filter(p => !esAlzada(p) && num(p.cantidad) > 0);
+    const alzadas = todas.length - partidas.length - sinMedicion;
     const seguridad = todas.filter(esSeguridadGlobal);
     if (seguridad.length) {
       const total = seguridad.reduce((t, p) => t + num(p.precio) * (num(p.cantidad) || 1), 0);
@@ -330,7 +332,8 @@
     $('c-comparadas').textContent = `${comparadas.length} de ${partidas.length}`;
     $('c-comparadas-txt').textContent = `partidas comparadas (${Math.round(comparadas.length / partidas.length * 100)} %)` +
       (dudosas ? `; ${dudosas} con el precio más de 3 veces distinto no cuentan en los importes` : '') +
-      (alzadas ? `; ${alzadas} partidas alzadas no se comparan` : '');
+      (alzadas ? `; ${alzadas} partidas alzadas no se comparan` : '') +
+      (sinMedicion ? `; ${sinMedicion} con medición 0 no se comparan` : '');
     $('c-lic').textContent = eurosCorto.format(impLic);
     $('c-base').textContent = eurosCorto.format(impBase);
     $('c-dif').textContent = `${dif > 0 ? '+' : ''}${dif.toFixed(1).replace('.', ',')} %`;
