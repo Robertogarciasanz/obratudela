@@ -132,6 +132,8 @@
       if (!porPrefijo.has(k)) porPrefijo.set(k, []);
       porPrefijo.get(k).push(w);
     });
+    // Palabra más rara de cada partida de la base (sin cifras)
+    const rara = docs.map(d => { let r = null, m = 0; d.forEach(w => { if (!tieneCifra(w) && peso.get(w) > m) { r = w; m = peso.get(w); } }); return r; });
     const pesoDoc = docs.map(d => { let s = 0; d.forEach(w => { s += peso.get(w); }); return s; });
     const unidades = ligera.map(p => unidad(p[1]));
     const cacheEq = new Map();
@@ -170,6 +172,14 @@
           }
         }
       }
+      // Palabra más rara de la descripción (la que más la distingue: «solera» frente a «muro»)
+      let clave = null, pesoClave = 0;
+      for (const w of letras.filter(w => w.length >= 3)) {
+        const eq = equivalentes(w);
+        if (!eq.length) continue;
+        const pw = Math.min(...eq.map(e => peso.get(e)));
+        if (pw > pesoClave) { clave = w; pesoClave = pw; }
+      }
       const candidatos = [...puntos].sort((a, b) => b[1] - a[1]).slice(0, 600);
       let mejor = null, parecido = 0, aprox = null, parecidoAprox = 0;
       for (const [i, s] of candidatos) {
@@ -179,7 +189,7 @@
         let sim = s / Math.sqrt(pesoQ * pesoDoc[i]);
         // Aproximada: misma unidad, la licitación nombra la primera palabra de la base y la base la primera de la licitación
         const mismoTipo = !primera[i] || letras.some(w => equivalentes(w).includes(primera[i]));
-        if (mismoTipo && sim > parecidoAprox) { aprox = ligera[i]; parecidoAprox = sim; }
+        if (mismoTipo && (casa(clave, d) || !rara[i] || letras.some(w => equivalentes(w).includes(rara[i]))) && sim > parecidoAprox) { aprox = ligera[i]; parecidoAprox = sim; }
         // Medidas distintas (DN 125 frente a DN 200): se parecen menos
         if (medidas.length && [...d].some(tieneCifra) && !medidas.some(w => d.has(w))) sim *= 0.75;
         // Si se parecen mucho, se perdona que falte la segunda palabra o que la base empiece distinto
