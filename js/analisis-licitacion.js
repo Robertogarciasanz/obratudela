@@ -312,7 +312,7 @@
       const veces = precioLic / b[2];
       comparadas.push({
         cod: p.codigo, uni: p.unidad, res: p.resumen, cantidad, precioLic, precioBase: b[2],
-        codBase: b[0], resBase: b[3], como, dudosa: veces > 3 || veces < 1 / 3,
+        codBase: b[0], resBase: b[3], como, dudosa: veces > 3 || veces < 1 / 3, sinMed: !(cantidad > 0),
         impLic: cantidad * precioLic, impBase: cantidad * b[2]
       });
     }
@@ -324,13 +324,16 @@
 
     const validas = comparadas.filter(p => !p.dudosa);
     const dudosas = comparadas.length - validas.length;
+    // Medición 0: el precio se ve, pero su importe es 0 y no suma
+    const sinMedicion = comparadas.filter(p => p.sinMed).length;
     const impLic = validas.reduce((s, p) => s + p.impLic, 0);
     const impBase = validas.reduce((s, p) => s + p.impBase, 0);
     const dif = impBase ? (impLic / impBase - 1) * 100 : 0;
     $('c-comparadas').textContent = `${comparadas.length} de ${partidas.length}`;
     $('c-comparadas-txt').textContent = `partidas comparadas (${Math.round(comparadas.length / partidas.length * 100)} %)` +
       (dudosas ? `; ${dudosas} con el precio más de 3 veces distinto no cuentan en los importes` : '') +
-      (alzadas ? `; ${alzadas} partidas alzadas no se comparan` : '');
+      (alzadas ? `; ${alzadas} partidas alzadas no se comparan` : '') +
+      (sinMedicion ? `; ${sinMedicion} con medición 0 se comparan solo por precio (no suman importe)` : '');
     $('c-lic').textContent = eurosCorto.format(impLic);
     $('c-base').textContent = eurosCorto.format(impBase);
     $('c-dif').textContent = `${dif > 0 ? '+' : ''}${dif.toFixed(1).replace('.', ',')} %`;
@@ -340,7 +343,7 @@
     $('cifras').hidden = false;
 
     // Primero las que cuentan, ordenadas por diferencia de importe; al final las dudosas
-    comparadas.sort((a, b) => (a.dudosa - b.dudosa) ||
+    comparadas.sort((a, b) => (a.dudosa - b.dudosa) || (a.sinMed - b.sinMed) ||
       Math.abs(b.impLic - b.impBase) - Math.abs(a.impLic - a.impBase));
     const etiqueta = { codigo: 'mismo código', igual: 'misma descripción', parecida: 'parecida', aproximada: 'aproximada, revisar' };
     $('filas').innerHTML = comparadas.map(p => {
@@ -349,7 +352,7 @@
       const di = p.impLic - p.impBase;
       return `<tr${p.dudosa ? ' class="cmp-dudosa"' : ''}>
         <td class="cod">${esc(p.cod)}</td>
-        <td>${esc(p.res)}<span class="obra">Base ${esc(p.codBase)} (${etiqueta[p.como]}): ${esc(p.resBase)}${p.dudosa ? ' · <strong>no cuenta: precio más de 3 veces distinto, puede que midan distinto</strong>' : ''}</span></td>
+        <td>${esc(p.res)}<span class="obra">Base ${esc(p.codBase)} (${etiqueta[p.como]}): ${esc(p.resBase)}${p.sinMed ? ' · <strong>sin medición: el proyecto la deja a 0, solo se compara el precio</strong>' : ''}${p.dudosa ? ' · <strong>no cuenta: precio más de 3 veces distinto, puede que midan distinto</strong>' : ''}</span></td>
         <td>${esc(p.uni)}</td>
         <td class="num">${numero.format(p.cantidad)}</td>
         <td class="num">${euros.format(p.precioBase)}</td>
