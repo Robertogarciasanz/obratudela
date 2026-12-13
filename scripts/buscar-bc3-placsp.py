@@ -32,6 +32,16 @@ Uso:
   python scripts/buscar-bc3-placsp.py --anio 2022             # un anio cerrado (archivo anual)
   python scripts/buscar-bc3-placsp.py --todos                 # barrido historico completo (tarda)
   python scripts/buscar-bc3-placsp.py --desde-ultima           # desde donde se quedo la ultima vez
+  python scripts/buscar-bc3-placsp.py --pendientes             # reintenta los BC3 que la Plataforma rechazo
+  python scripts/buscar-bc3-placsp.py --continuar              # sigue el feed en la pagina donde se corto
+
+Para no enfadar a la Plataforma (tiene un cortafuegos que corta a quien pide
+demasiado rapido): hay una pausa entre peticiones (--pausa, 3 s por defecto);
+si rechaza una peticion se espera 5, 10 y 20 minutos antes de rendirse; los BC3
+que no se pudieron bajar quedan en pendientes.json y la pagina del feed donde se
+corto en continuar.json, para seguir otro dia sin repetir nada. Con
+--desde-ultima, los meses ya cerrados se leen del ZIP mensual (una sola descarga)
+en vez de pagina a pagina.
 
 Los BC3 encontrados se guardan en datos-licitaciones/descargas/ (dentro de
 la carpeta de la web, pero no versionado ni publicado) junto con un resumen
@@ -80,10 +90,52 @@ def log(msg, verbose, force=False):
         print(msg)
 
 
+PAUSA = 3.0            # segundos minimos entre dos peticiones a la Plataforma (--pausa)
+ESPERAS_BLOQUEO = (5, 10, 20)   # minutos de espera si la Plataforma rechaza una peticion
+_ultima_peticion = 0.0
+
+
+class Bloqueado(Exception):
+    """La Plataforma sigue rechazando las peticiones tras todas las esperas."""
+
+
+def rechazado(data):
+    """La Plataforma, cuando frena, devuelve una pagina HTML de su cortafuegos en vez del archivo."""
+    cabeza = (data or b'')[:2000]
+    return (b'Request Rejected' in cabeza or b'Web Application Firewall' in cabeza
+            or b'violation of policy' in cabeza)
+
+
 def fetch(url, timeout=30):
+    """Una peticion, respetando la pausa minima con la anterior."""
+    global _ultima_peticion
+    espera = _ultima_peticion + PAUSA - time.monotonic()
+    if espera > 0:
+        time.sleep(espera)
     req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return resp.read()
+    finally:
+        _ultima_peticion = time.monotonic()
+
+
+def fetch_paciente(url, timeout=30):
+    """Como fetch, pero si la Plataforma rechaza o corta la conexion espera 5, 10 y 20 minutos
+    antes de volver a pedir. Si sigue sin dejar, lanza Bloqueado (no se insiste mas)."""
+    for intento, minutos in enumerate((0,) + ESPERAS_BLOQUEO):
+        if minutos:
+            print(f'  La Plataforma no deja pasar; se espera {minutos} min antes de reintentar '
+                  f'({intento} de {len(ESPERAS_BLOQUEO)}).')
+            time.sleep(minutos * 60)
+        try:
+            data = fetch(url, timeout)
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as err:
+            print(f'  Fallo de conexion: {err}')
+            continue
+        if not rechazado(data):
+            return data
+    raise Bloqueado(url)
 
 
 def es_bc3(data):
@@ -91,15 +143,62 @@ def es_bc3(data):
     return data.lstrip(b'\xef\xbb\xbf \t\r\n').startswith(b'~')
 
 
-def descargar_bc3(url, espera=5):
-    """Descarga el BC3; si no lo es (peticion rechazada...), espera y lo intenta una vez mas. None si falla."""
-    for intento in (1, 2):
-        data = fetch(url)
-        if es_bc3(data):
-            return data
-        if intento == 1:
-            time.sleep(espera)
-    return None
+def descargar_bc3(url):
+    """Descarga el BC3 con paciencia. None si la Plataforma devuelve otra cosa que no es un BC3."""
+    data = fetch_paciente(url, timeout=60)
+    return data if es_bc3(data) else None
+
+
+def _ruta_pendientes():
+    return os.path.join(OUT_DIR, 'pendientes.json')
+
+
+def leer_pendientes():
+    try:
+        with open(_ruta_pendientes(), encoding='utf-8') as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return []
+
+
+def guardar_pendientes(lista):
+    os.makedirs(OUT_DIR, exist_ok=True)
+    if not lista:
+        if os.path.exists(_ruta_pendientes()):
+            os.remove(_ruta_pendientes())
+        return
+    with open(_ruta_pendientes(), 'w', encoding='utf-8') as f:
+        json.dump(lista, f, ensure_ascii=False, indent=2)
+
+
+def anotar_pendiente(destino, url, expediente):
+    lista = [p for p in leer_pendientes() if p['destino'] != destino]
+    lista.append({'destino': destino, 'url': url, 'expediente': expediente})
+    guardar_pendientes(lista)
+
+
+def reintentar_pendientes():
+    """--pendientes: vuelve a pedir los BC3 que la Plataforma rechazo en busquedas anteriores."""
+    lista = leer_pendientes()
+    print(f'BC3 pendientes: {len(lista)}')
+    quedan = []
+    for i, p in enumerate(lista):
+        if os.path.exists(p['destino']):
+            continue
+        try:
+            data = descargar_bc3(p['url'])
+        except Bloqueado:
+            print('La Plataforma sigue bloqueando. Se deja para otro dia.')
+            quedan.extend(lista[i:])
+            break
+        if data is None:
+            print(f'  {p["expediente"]}: no es un BC3, se descarta')
+            continue
+        with open(p['destino'], 'wb') as f:
+            f.write(data)
+        print(f'  descargado: {p["destino"]} ({len(data)/1024:.0f} KB)')
+    guardar_pendientes(quedan)
+    print(f'Quedan pendientes: {len(quedan)}')
 
 
 def sanitizar(nombre, max_len=60):
@@ -203,15 +302,18 @@ def procesar_entrada(entry, cutoff, encontrados, max_expedientes, verbose, downl
                 continue
             try:
                 data = descargar_bc3(doc['url'])
-                if data is None:
-                    log(f'     RECHAZADO {doc["nombre"]}: la Plataforma no devolvio un BC3; no se guarda', verbose, force=True)
-                    continue
-                with open(destino, 'wb') as f:
-                    f.write(data)
-                archivos_guardados.append(destino)
-                log(f'     descargado: {destino} ({len(data)/1024:.0f} KB)', verbose, force=True)
-            except (urllib.error.URLError, TimeoutError) as err:
-                log(f'     ERROR descargando {doc["nombre"]}: {err}', verbose, force=True)
+            except Bloqueado:
+                anotar_pendiente(destino, doc['url'], expediente)
+                log(f'     PENDIENTE {doc["nombre"]}: la Plataforma bloquea; queda en pendientes.json',
+                    verbose, force=True)
+                continue
+            if data is None:
+                log(f'     RECHAZADO {doc["nombre"]}: la Plataforma no devolvio un BC3; no se guarda', verbose, force=True)
+                continue
+            with open(destino, 'wb') as f:
+                f.write(data)
+            archivos_guardados.append(destino)
+            log(f'     descargado: {destino} ({len(data)/1024:.0f} KB)', verbose, force=True)
 
     encontrados.append({
         'expediente': expediente,
@@ -226,12 +328,16 @@ def procesar_entrada(entry, cutoff, encontrados, max_expedientes, verbose, downl
     return 'encontrado', fecha
 
 
-def buscar_en_vivo(cutoff, hasta, tope, max_paginas, args):
+def _ruta_continuar():
+    return os.path.join(OUT_DIR, 'continuar.json')
+
+
+def buscar_en_vivo(cutoff, hasta, tope, max_paginas, args, url_inicial=None):
     """Recorre el feed en vivo (paginado) desde hoy hacia atras hasta `cutoff`,
     devolviendo las licitaciones con BC3 adjunto. Para cuando llega a `cutoff`,
     al llenar `tope`, o cuando la Plataforma deja de responder."""
     encontrados = []
-    url = FEED_ROOT
+    url = url_inicial or FEED_ROOT
     pagina = 0
     entradas_vistas = 0
     ultima_fecha = None
@@ -241,23 +347,16 @@ def buscar_en_vivo(cutoff, hasta, tope, max_paginas, args):
         pagina += 1
         log(f'[pagina {pagina}] llegado hasta {ultima_fecha.date() if ultima_fecha else "hoy"}',
             args.verbose, force=(pagina % 20 == 0))
-        raw = None
-        for intento in range(1, 5):
-            try:
-                raw = fetch(url)
-            except (urllib.error.URLError, TimeoutError) as err:
-                print(f'Fallo de red en la pagina {pagina} ({err}); intento {intento} de 4.')
-                raw = None
-            # Si la Plataforma nos frena devuelve una pagina "Request Rejected" en vez del XML
-            if raw and b'Request Rejected' not in raw[:400]:
-                break
-            if raw:
-                print(f'La Plataforma ha rechazado la pagina {pagina}; intento {intento} de 4.')
-            raw = None
-            if intento < 4:
-                time.sleep(60 * intento)
-        if raw is None:
-            print(f'No se pudo leer la pagina {pagina}. Se detiene la busqueda aqui.')
+        try:
+            raw = fetch_paciente(url)
+        except Bloqueado:
+            # Se apunta donde se quedo para seguir otro dia con --continuar
+            os.makedirs(OUT_DIR, exist_ok=True)
+            with open(_ruta_continuar(), 'w', encoding='utf-8') as f:
+                json.dump({'url': url, 'desde': cutoff.isoformat(),
+                           'hasta': hasta.isoformat() if hasta else None}, f)
+            print(f'La Plataforma sigue bloqueando en la pagina {pagina}. Se para aqui; '
+                  f'otro dia sigue con --continuar.')
             break
 
         try:
@@ -296,7 +395,6 @@ def buscar_en_vivo(cutoff, hasta, tope, max_paginas, args):
                 next_link = link.get('href')
                 break
         url = next_link
-        time.sleep(0.2)  # cortesia con el servidor
 
     return encontrados, entradas_vistas, pagina, completo, ultima_fecha
 
@@ -318,6 +416,7 @@ def _descargar_zip(url, ruta_zip):
         return
     os.makedirs(os.path.dirname(ruta_zip), exist_ok=True)
     print(f'Descargando {os.path.basename(ruta_zip)} de la Plataforma (puede tardar)...')
+    time.sleep(PAUSA)
     req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT})
     temporal = ruta_zip + '.part'
     try:
@@ -488,12 +587,23 @@ def main():
     ap.add_argument('--verbose', action='store_true', help='Muestra el progreso pagina a pagina.')
     ap.add_argument('--no-descargar', action='store_true',
                      help='Solo lista lo encontrado, sin descargar los archivos .bc3.')
+    ap.add_argument('--pausa', type=float, default=3.0,
+                     help='Segundos minimos entre peticiones a la Plataforma (por defecto 3).')
+    ap.add_argument('--pendientes', action='store_true',
+                     help='Solo reintenta los BC3 que quedaron en pendientes.json.')
+    ap.add_argument('--continuar', action='store_true',
+                     help='Sigue el feed en la pagina donde se corto la ultima vez (continuar.json).')
     ap.add_argument('--salida', default=SALIDA_DEFECTO,
                      help='Carpeta donde se guardan los BC3 y resumen.json (por defecto datos-licitaciones/descargas).')
     args = ap.parse_args()
-    global OUT_DIR
+    global OUT_DIR, PAUSA
     OUT_DIR = args.salida
+    PAUSA = max(1.0, args.pausa)
     print(f'Las licitaciones se guardan en: {os.path.abspath(OUT_DIR)}')
+
+    if args.pendientes:
+        reintentar_pendientes()
+        return
 
     if args.todos:
         barrido_completo(args)
@@ -547,8 +657,35 @@ def main():
     print(f'Buscando licitaciones con BC3 del {cutoff.date()} al {hasta or "dia de hoy"}'
           + ('' if tope >= 100000 else f', hasta {tope} expedientes') + '...')
 
+    url_inicial = None
+    if args.continuar and os.path.exists(_ruta_continuar()):
+        with open(_ruta_continuar(), encoding='utf-8') as f:
+            estado = json.load(f)
+        url_inicial = estado['url']
+        cutoff = datetime.fromisoformat(estado['desde'])
+        print(f'Se sigue donde se corto la ultima vez (hasta el {cutoff.date()}).')
+    elif args.desde_ultima and not hasta:
+        # Meses ya cerrados: un solo ZIP por mes en vez de cientos de paginas del feed
+        hoy = datetime.now()
+        inicio_mes = datetime(hoy.year, hoy.month, 1).astimezone()
+        if cutoff < inicio_mes:
+            m = datetime(cutoff.year, cutoff.month, 1)
+            while m < datetime(hoy.year, hoy.month, 1):
+                mes = f'{m.year}{m.month:02d}'
+                print(f'\n=== Mes {mes} (archivo mensual) ===')
+                try:
+                    buscar_mes(mes, args)
+                except ZipNoDisponible as err:
+                    print(f'  Mes {mes} no disponible ({err}); se busca en el feed en vivo.')
+                    break
+                m = datetime(m.year + (m.month == 12), m.month % 12 + 1, 1)
+            else:
+                cutoff = inicio_mes
+
     encontrados, entradas_vistas, pagina, completo, ultima_fecha = buscar_en_vivo(
-        cutoff, hasta, tope, max_paginas, args)
+        cutoff, hasta, tope, max_paginas, args, url_inicial)
+    if completo and os.path.exists(_ruta_continuar()):
+        os.remove(_ruta_continuar())
 
     print()
     if not completo:
@@ -559,7 +696,7 @@ def main():
 
     # Solo se anota si se llego a la fecha inicial: si la busqueda se corto (red, bloqueo de la
     # Plataforma), la siguiente vuelve a empezar desde el mismo dia y no se pierde nada.
-    if completo and not hasta:
+    if completo and not hasta and not url_inicial:
         os.makedirs(OUT_DIR, exist_ok=True)
         with open(marca_ultima, 'w', encoding='utf-8') as f:
             f.write(datetime.now().strftime('%d/%m/%Y'))
