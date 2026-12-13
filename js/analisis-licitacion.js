@@ -94,6 +94,10 @@
     'necesarios necesario cualquier hasta desde como').split(' '));
   const SINONIMOS = { ha: 'hormigon', hm: 'hormigon', hl: 'hormigon', pyl: 'placa', rcd: 'residuos', rcds: 'residuos' };
   const tieneCifra = w => /[0-9]/.test(w);
+  // Alquiler (por día, mes, usos, amortización) frente a compra: vallas, señales, casetas, andamios...
+  // no se comparan entre sí
+  const RE_ALQUILER = /\b(alquiler|alq|amortizacion|amort|usos|duracion|durac|dia|dias|mes|meses|semana|semanas)\b/;
+  const esAlquiler = (texto, uni) => RE_ALQUILER.test(plano(texto)) || /^(dia|mes|semana)$/.test(unidad(uni));
 
   function esqueleto(w) {
     if (tieneCifra(w)) return w;
@@ -136,6 +140,7 @@
     const rara = docs.map(d => { let r = null, m = 0; d.forEach(w => { if (!tieneCifra(w) && peso.get(w) > m) { r = w; m = peso.get(w); } }); return r; });
     const pesoDoc = docs.map(d => { let s = 0; d.forEach(w => { s += peso.get(w); }); return s; });
     const unidades = ligera.map(p => unidad(p[1]));
+    const alquiler = ligera.map(p => esAlquiler(p[3], p[1]));
     const cacheEq = new Map();
 
     // Palabras de la base que casan con q
@@ -151,6 +156,7 @@
 
     return function buscar(resumen, uni) {
       const q = [...new Set(palabras(resumen))];
+      const alq = esAlquiler(resumen, uni);
       if (!q.length) return null;
       const letras = q.filter(w => !tieneCifra(w));
       const medidas = q.filter(tieneCifra);
@@ -184,6 +190,7 @@
       let mejor = null, parecido = 0, aprox = null, parecidoAprox = 0;
       for (const [i, s] of candidatos) {
         if (uni && unidades[i] !== uni) continue;
+        if (alquiler[i] !== alq) continue;
         const d = docs[i];
         if (!casa(p1, d)) continue;
         let sim = s / Math.sqrt(pesoQ * pesoDoc[i]);
@@ -251,7 +258,8 @@
     for (const p of partidas) {
       let como = 'codigo';
       let b = porCodigo.get(p.codigo);
-      if (b && (unidad(b[1]) !== unidad(p.unidad) || !parecidas(p.resumen, b[3]))) b = null;
+      const alq = esAlquiler(p.resumen, p.unidad);
+      if (b && (unidad(b[1]) !== unidad(p.unidad) || !parecidas(p.resumen, b[3]) || esAlquiler(b[3], b[1]) !== alq)) b = null;
       if (!b) { b = porTexto.get(unidad(p.unidad) + '|' + plano(p.resumen)); como = 'igual'; }
       if (!b) { const r = buscar(p.resumen, unidad(p.unidad)); if (r) { b = r.p; como = r.como; } }
       if (!b || !b[2]) continue;
