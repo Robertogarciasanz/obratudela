@@ -25,6 +25,27 @@
       .replace(/[^a-z0-9]+/g, ' ').trim();
   }
 
+  // Unidad real de partidas «por tiempo» que vienen como «ud»: «Hora de limpieza de caseta» (ud) es
+  // por hora y «Coste mensual de limpieza» (ud) es por mes. Se mira el resumen y, si no dice nada,
+  // el principio de la descripción. «Duración de 6 a 9 meses» no cuenta: es el total.
+  const PERIODOS = [[/\b(hora|horas)\b/, 'h'], [/\b(mes|meses|mensual|mensuales)\b/, 'mes'],
+    [/\b(dia|dias|diario|diaria)\b/, 'dia'], [/\b(semana|semanas|semanal)\b/, 'semana']];
+  function periodo(texto) {
+    const t = plano(texto);
+    if (/\bdurac/.test(t)) return null;
+    let mejor = null, pos = Infinity;
+    for (const [re, u] of PERIODOS) {
+      const m = re.exec(t);
+      if (m && m.index < pos) { mejor = u; pos = m.index; }
+    }
+    return mejor;
+  }
+  function unidadReal(uni, resumen, desc) {
+    const u = unidad(uni);
+    if (!['ud', 'u', '', 'h', 'mes', 'dia', 'semana'].includes(u)) return u;
+    return periodo(resumen) || (desc ? periodo(String(desc).slice(0, 150)) : null) || u;
+  }
+
   function unidad(u) {
     const p = plano(String(u || '').replace('²', '2').replace('³', '3')).replace(/ /g, '');
     return { ml: 'm', u: 'ud', un: 'ud', uds: 'ud' }[p] || p;
@@ -94,16 +115,16 @@
     'necesarios necesario cualquier hasta desde como').split(' '));
   const SINONIMOS = { ha: 'hormigon', hm: 'hormigon', hl: 'hormigon', pyl: 'placa', rcd: 'residuos', rcds: 'residuos' };
   const tieneCifra = w => /[0-9]/.test(w);
-  // Alquiler (por día, mes, usos, amortización) frente a compra: vallas, señales, casetas, andamios...
+  // Alquiler (alquiler, usos, amortización, duración) frente a compra: vallas, señales, casetas, andamios...
   // no se comparan entre sí
-  const RE_ALQUILER = /\b(alquiler|alq|amortizacion|amort|usos|duracion|durac|dia|dias|mes|meses|semana|semanas)\b/;
+  const RE_ALQUILER = /\b(alquiler|alq|amortizacion|amort|usos|duracion|durac)\b/;
   // Las casetas de obra (oficina, vestuario, aseo, comedor, almacén) casi siempre son de alquiler,
   // aunque no lo diga; su transporte, acometidas o aparatos no
   const RE_CASETA_OBRA = /\bcaseta\b.*\b(obra|oficina|despacho|vestuarios?|aseos?|comedor|almacen|provisional)\b/;
-  const RE_NO_ALQUILER = /\b(transporte|acometida|inodoro|plato|ducha|lavabo|compra|adquisicion|desmontaje|montaje|recogida)\b/;
+  const RE_NO_ALQUILER = /\b(limpieza|desinfeccion|conservacion|mantenimiento|transporte|acometida|inodoro|plato|ducha|lavabo|compra|adquisicion|desmontaje|montaje|recogida)\b/;
   const esAlquiler = (texto, uni) => {
     const t = plano(texto);
-    return RE_ALQUILER.test(t) || /^(dia|mes|semana)$/.test(unidad(uni)) ||
+    return RE_ALQUILER.test(t) ||
       (RE_CASETA_OBRA.test(t) && !RE_NO_ALQUILER.test(t));
   };
 
@@ -147,7 +168,7 @@
     // Palabra más rara de cada partida de la base (sin cifras)
     const rara = docs.map(d => { let r = null, m = 0; d.forEach(w => { if (!tieneCifra(w) && peso.get(w) > m) { r = w; m = peso.get(w); } }); return r; });
     const pesoDoc = docs.map(d => { let s = 0; d.forEach(w => { s += peso.get(w); }); return s; });
-    const unidades = ligera.map(p => unidad(p[1]));
+    const unidades = ligera.map(p => unidadReal(p[1], p[3]));
     const alquiler = ligera.map(p => esAlquiler(p[3], p[1]));
     const cacheEq = new Map();
 
@@ -252,7 +273,7 @@
     const porTexto = new Map();
     for (const p of ligera) {
       porCodigo.set(p[0], p);
-      const clave = unidad(p[1]) + '|' + plano(p[3]);
+      const clave = unidadReal(p[1], p[3]) + '|' + plano(p[3]);
       if (!porTexto.has(clave)) porTexto.set(clave, p);
     }
 
@@ -267,9 +288,10 @@
       let como = 'codigo';
       let b = porCodigo.get(p.codigo);
       const alq = esAlquiler(p.resumen, p.unidad);
-      if (b && (unidad(b[1]) !== unidad(p.unidad) || !parecidas(p.resumen, b[3]) || esAlquiler(b[3], b[1]) !== alq)) b = null;
-      if (!b) { b = porTexto.get(unidad(p.unidad) + '|' + plano(p.resumen)); como = 'igual'; }
-      if (!b) { const r = buscar(p.resumen, unidad(p.unidad)); if (r) { b = r.p; como = r.como; } }
+      const uni = unidadReal(p.unidad, p.resumen, p.descripcion);
+      if (b && (unidadReal(b[1], b[3]) !== uni || !parecidas(p.resumen, b[3]) || esAlquiler(b[3], b[1]) !== alq)) b = null;
+      if (!b) { b = porTexto.get(uni + '|' + plano(p.resumen)); como = 'igual'; }
+      if (!b) { const r = buscar(p.resumen, uni); if (r) { b = r.p; como = r.como; } }
       if (!b || !b[2]) continue;
       const cantidad = num(p.cantidad);
       const precioLic = num(p.precio);
