@@ -1007,7 +1007,7 @@
 
         setTimeout(function() {
             var bounds = group.getBounds();
-            var zoom = Math.min(map.getBoundsZoom(bounds.pad(0.25)), 20);
+            var zoom = Math.min(map.getBoundsZoom(bounds.pad(0.08)), 20);
 
             function ll2tile(lat, lng, z) {
                 var n = Math.pow(2, z);
@@ -1132,7 +1132,8 @@
                 var mapaY = 18, mapaH = PH-mapaY-M, tablaW = 80;
                 var mapaW = PW-M*2-tablaW-4;
                 var pxNW = ll2px(nw.lat, nw.lng), pxSE = ll2px(se.lat, se.lng);
-                var pad = Math.round(TILE*0.4);
+                // Margen pequeño alrededor de la parcela (6 % de su tamaño, mínimo 24 px) para que ocupe casi toda la hoja
+                var pad = Math.max(24, Math.round(Math.max(pxSE.x - pxNW.x, pxSE.y - pxNW.y) * 0.06));
                 var cx = Math.max(0, pxNW.x-pad), cy = Math.max(0, pxNW.y-pad);
                 var cw = Math.min(mc.width, pxSE.x+pad)-cx, ch = Math.min(mc.height, pxSE.y+pad)-cy;
                 var crop = document.createElement('canvas');
@@ -1261,7 +1262,8 @@
 
         var areaX = M + 8, areaY = 28, areaW = PW - M * 2 - 70 - 16, areaH = PH - areaY - M - 8;
         // Escala estándar (la mayor que cabe en la hoja): impreso al 100 %, 1 mm de la hoja = N mm del terreno
-        var escalasStd = [100, 200, 250, 500, 1000, 1500, 2000, 2500, 5000, 10000, 25000, 50000];
+        var escalasStd = [100, 125, 150, 200, 250, 300, 400, 500, 600, 750, 800, 1000, 1250, 1500, 2000, 2500, 3000, 4000, 5000,
+            6000, 7500, 10000, 12500, 15000, 20000, 25000, 30000, 40000, 50000];
         var minN = Math.max(anchoM * 1000 / areaW, altoM * 1000 / areaH);
         var escalaN = escalasStd.filter(function(n) { return n >= minN; })[0] || Math.ceil(minN / 1000) * 1000;
         var esc = 1000 / escalaN; // mm de hoja por metro de terreno
