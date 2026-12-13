@@ -278,7 +278,14 @@
     }
 
     // Las partidas alzadas (PA, «a mano alzada») son una cantidad global puesta a ojo: no se comparan
-    const esAlzada = p => /^p\.?a\.?$/.test(unidad(p.unidad)) || /\balzada\b/.test(plano(p.resumen));
+    // Seguridad y salud metida entera en una sola línea («SEGURIDAD Y SALUD», «Estudio de Seguridad
+    // y Salud (1%)», «P.A. de abono íntegro...»): es un capítulo global, tampoco se compara
+    const esSeguridadGlobal = p => {
+      const t = plano(p.resumen);
+      return /seguridad y salud/.test(t) && t.split(' ').length <= 12 &&
+        !/\b(senal|senales|reunion|comite|coordinador|coordinacion|formacion|botiquin|extintor|casco|cartel|valla|hora|horas|mes|meses)\b/.test(t.replace(/\(\d+ meses\)/, ''));
+    };
+    const esAlzada = p => /^p\.?a\.?$/.test(unidad(p.unidad)) || /\balzada\b/.test(plano(p.resumen)) || esSeguridadGlobal(p);
     const todas = leerCSV(csv).filter(p => num(p.precio) > 0);
     const partidas = todas.filter(p => !esAlzada(p));
     const alzadas = todas.length - partidas.length;
