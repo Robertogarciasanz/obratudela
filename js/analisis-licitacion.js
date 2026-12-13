@@ -231,7 +231,11 @@
       if (!porTexto.has(clave)) porTexto.set(clave, p);
     }
 
-    const partidas = leerCSV(csv).filter(p => num(p.precio) > 0);
+    // Las partidas alzadas (PA, «a mano alzada») son una cantidad global puesta a ojo: no se comparan
+    const esAlzada = p => /^p\.?a\.?$/.test(unidad(p.unidad)) || /\balzada\b/.test(plano(p.resumen));
+    const todas = leerCSV(csv).filter(p => num(p.precio) > 0);
+    const partidas = todas.filter(p => !esAlzada(p));
+    const alzadas = todas.length - partidas.length;
     const buscar = crearBuscador(ligera);
     const comparadas = [];
     for (const p of partidas) {
@@ -263,7 +267,8 @@
     const dif = impBase ? (impLic / impBase - 1) * 100 : 0;
     $('c-comparadas').textContent = `${comparadas.length} de ${partidas.length}`;
     $('c-comparadas-txt').textContent = `partidas comparadas (${Math.round(comparadas.length / partidas.length * 100)} %)` +
-      (dudosas ? `; ${dudosas} con el precio más de 3 veces distinto no cuentan en los importes` : '');
+      (dudosas ? `; ${dudosas} con el precio más de 3 veces distinto no cuentan en los importes` : '') +
+      (alzadas ? `; ${alzadas} partidas alzadas no se comparan` : '');
     $('c-lic').textContent = eurosCorto.format(impLic);
     $('c-base').textContent = eurosCorto.format(impBase);
     $('c-dif').textContent = `${dif > 0 ? '+' : ''}${dif.toFixed(1).replace('.', ',')} %`;
