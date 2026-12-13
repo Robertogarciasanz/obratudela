@@ -97,7 +97,15 @@
   // Alquiler (por día, mes, usos, amortización) frente a compra: vallas, señales, casetas, andamios...
   // no se comparan entre sí
   const RE_ALQUILER = /\b(alquiler|alq|amortizacion|amort|usos|duracion|durac|dia|dias|mes|meses|semana|semanas)\b/;
-  const esAlquiler = (texto, uni) => RE_ALQUILER.test(plano(texto)) || /^(dia|mes|semana)$/.test(unidad(uni));
+  // Las casetas de obra (oficina, vestuario, aseo, comedor, almacén) casi siempre son de alquiler,
+  // aunque no lo diga; su transporte, acometidas o aparatos no
+  const RE_CASETA_OBRA = /\bcaseta\b.*\b(obra|oficina|despacho|vestuarios?|aseos?|comedor|almacen|provisional)\b/;
+  const RE_NO_ALQUILER = /\b(transporte|acometida|inodoro|plato|ducha|lavabo|compra|adquisicion|desmontaje|montaje|recogida)\b/;
+  const esAlquiler = (texto, uni) => {
+    const t = plano(texto);
+    return RE_ALQUILER.test(t) || /^(dia|mes|semana)$/.test(unidad(uni)) ||
+      (RE_CASETA_OBRA.test(t) && !RE_NO_ALQUILER.test(t));
+  };
 
   function esqueleto(w) {
     if (tieneCifra(w)) return w;
