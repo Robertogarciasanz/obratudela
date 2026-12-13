@@ -53,7 +53,7 @@ export const PARTIDAS_FALLBACK = [
 ];
 
 // Configuración de caché
-const CACHE_VERSION = '2026.4';  // Actualizar al cambiar base-precios.json
+const CACHE_VERSION = '2026.5';  // Actualizar al cambiar base-precios.json
 // Caché del navegador (Cache API) donde se guarda la base ya descomprimida.
 // sessionStorage no sirve: admite ~5 MB y la base ocupa ~30 MB.
 // No caduca: se sustituye sola cuando cambia CACHE_VERSION.
