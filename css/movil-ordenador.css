@@ -1,0 +1,46 @@
+/* Portada distinta en ordenador (empresas) y en móvil (particulares).
+   Misma página: lo que cambia es qué se ve y en qué orden. */
+
+/* ── Herramientas ── */
+#herramientas { padding: 40px; background: var(--surface2); }
+.herramientas-grid {
+  display: flex; gap: 12px; flex-wrap: wrap; justify-content: center;
+  max-width: 1100px; margin: 0 auto;
+}
+.herramientas-grid .contacto-cta { margin-top: 0; text-align: center; }
+.herramientas-grid small { font-size: 0.75em; opacity: 0.8; }
+.solo-movil { display: none; }
+
+/* ── Móvil: lo que hace la empresa y cómo contactar, sin fotos ── */
+@media (max-width: 700px) {
+  .solo-movil { display: block; }
+  main { display: flex; flex-direction: column; }
+  #inicio { order: 1; }
+  #escombros { order: 2; }
+  #servicios { order: 3; }
+  #herramientas { order: 4; }
+  #contacto { order: 5; }
+
+  #galeria,
+  .servicio-card-img,
+  .servicio-card picture,
+  .destacado-escombros-video,
+  .hero-scroll { display: none !important; }
+
+  /* Herramientas: solo topografía como botón; el resto, en el menú */
+  .herr-pc { display: none !important; }
+  #herramientas { padding: 24px 20px; text-align: center; }
+  .herr-aviso { margin-top: 12px; font-size: 0.85rem; color: var(--muted); }
+
+  /* Barra fija abajo con llamar y WhatsApp */
+  body { padding-bottom: 64px; }
+  .barra-movil {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 900;
+    background: var(--surface2); border-top: 1px solid var(--border);
+  }
+  .barra-movil a {
+    flex: 1; text-align: center; padding: 16px 0; font-weight: 700;
+    text-decoration: none; color: #000; background: var(--orange);
+  }
+  .barra-movil a + a { background: #25d366; }
+}

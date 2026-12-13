@@ -273,6 +273,7 @@
   <link rel="stylesheet" href="css/index.css?v=6">
   <link rel="stylesheet" href="css/header.css?v=2">
   <link rel="stylesheet" href="css/correcciones.css?v=2">
+  <link rel="stylesheet" href="css/movil-ordenador.css?v=1">
 </head>
 
 <body>
@@ -353,6 +354,17 @@
         <a href="tel:+34607444903" class="btn-outline">Llamar 607 444 903</a>
       </div>
       <a href="#servicios" class="hero-scroll" aria-label="Bajar">↓</a>
+    </section>
+
+    <!-- ── HERRAMIENTAS (ordenador: arriba, para empresas; móvil: abajo, con aviso) ── -->
+    <section id="herramientas">
+      <div class="herramientas-grid">
+        <a href="pages/gestor-presupuestos.html" class="btn-primary contacto-cta herr-pc">📋 Gestor Básico<br><small>63.447 partidas</small></a>
+        <a href="pages/calculadora-ia.html" class="btn-primary contacto-cta herr-pc">🧮 Presupuesto IA<br><small>Cálculo inteligente</small></a>
+        <a href="pages/licitaciones.html" class="btn-primary contacto-cta herr-pc">🏛️ Licitaciones<br><small>Obra pública en BC3</small></a>
+        <a href="pages/topografia.html" class="btn-primary contacto-cta">📐 Topografía<br><small>Mediciones y catastro</small></a>
+      </div>
+      <p class="solo-movil herr-aviso">Presupuestos y licitaciones: mejor en ordenador.</p>
     </section>
 
     <!-- ── DESTACADO: RETIRADA DE ESCOMBROS ── -->
@@ -491,16 +503,17 @@
               <a href="mailto:excavacionesart@gmail.com">excavacionesart@gmail.com</a>
             </div>
           </div>
-          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-            <a href="pages/gestor-presupuestos.html" class="btn-primary contacto-cta">📋 Gestor Básico<br><small style="font-size: 0.75em; opacity: 0.8;">63.447 partidas</small></a>
-            <a href="pages/calculadora-ia.html" class="btn-primary contacto-cta">🧮 Presupuesto IA<br><small style="font-size: 0.75em; opacity: 0.8;">Cálculo inteligente</small></a>
-            <a href="pages/licitaciones.html" class="btn-primary contacto-cta">🏛️ Licitaciones<br><small style="font-size: 0.75em; opacity: 0.8;">Obra pública en BC3</small></a>
-          </div>
         </div>
       </div>
     </section>
 
   </main>
+
+  <!-- Solo en el móvil: llamar o WhatsApp siempre a mano -->
+  <div class="barra-movil solo-movil">
+    <a href="tel:+34607444903">📞 Llamar</a>
+    <a href="https://wa.me/34607444903">WhatsApp</a>
+  </div>
 
   <!-- ── FOOTER ── -->
   <footer>
