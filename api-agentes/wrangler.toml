@@ -3,17 +3,22 @@ name = "obratudela-api-agentes"
 main = "worker.js"
 compatibility_date = "2026-11-01"
 
-# Dirección actual de la API: obratudela-api-agentes.excavacionesart.workers.dev
-# (tiene que quedarse en true aunque se añada una dirección propia)
+# Dirección de la API: api.obratudela.com (obratudela.com ya está en esta
+# misma cuenta de Cloudflare). La dirección workers.dev se mantiene también.
+# api.cenital.org es ahora del worker de la bici (repositorio visorstl,
+# carpeta api-cenital).
 workers_dev = true
 
-# Dirección propia: api.cenital.org (cenital.org está en esta misma cuenta).
-# api.obratudela.com queda PENDIENTE: obratudela.com está en otra cuenta de
-# Cloudflare. Cuando se mueva a esta, añadir aquí:
-#   { pattern = "api.obratudela.com", custom_domain = true }
 routes = [
-  { pattern = "api.cenital.org", custom_domain = true }
+  { pattern = "api.obratudela.com", custom_domain = true }
 ]
+
+# Registro de peticiones (Workers Logs): se ve en Cloudflare → Workers →
+# obratudela-api-agentes → Registros. Sirve para distinguir los robots de los
+# directorios MCP de los agentes que intentan pagar.
+[observability]
+enabled = true
+head_sampling_rate = 1
 
 [vars]
 # Interruptor general. "no" = no cobra ni sirve datos de pago.
@@ -44,10 +49,6 @@ FACILITADOR = "https://facilitator.payai.network"
 # Precios en dólares (USDC)
 PRECIO_CONSULTA = "0.01"
 PRECIO_OFERTA = "0.50"
-# Bici en 3D de cenital.org
-PRECIO_PIEZA = "0.01"
-PRECIO_IMPRESION = "0.05"
-URL_BICI = "https://cenital.org/bici/datos.json"
 # Parcelas del Catastro
 PRECIO_PARCELA = "0.05"
 

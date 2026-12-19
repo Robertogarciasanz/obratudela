@@ -6,7 +6,8 @@ pagando céntimos, sin registrarse ni pedir claves. Usa el protocolo abierto
 (una moneda digital que vale siempre 1 dólar).
 
 > **Estado: ACTIVO CON DINERO REAL** desde el 25/11/2026. Desplegado en
-> https://obratudela-api-agentes.excavacionesart.workers.dev, en la red real
+> https://api.obratudela.com (y en
+> https://obratudela-api-agentes.excavacionesart.workers.dev), en la red real
 > Base (`RED = "eip155:8453"`), con el facilitador de PayAI (sin clave,
 > gratis hasta 10.000 cobros al mes). Antes se probó de principio a fin en la
 > red de pruebas con tres facilitadores: los pagos de USDC ficticio llegaron a
@@ -41,11 +42,16 @@ Ejemplo de cuerpo para `/api/oferta`:
 ## Conector MCP (`POST /mcp`, desde el 25/11/2026)
 
 Servidor MCP remoto (HTTP "streamable", sin sesiones, respuestas JSON) para
-Claude, ChatGPT y otros asistentes: `https://api.cenital.org/mcp`. Siete
+Claude, ChatGPT y otros asistentes: `https://api.obratudela.com/mcp`. Cuatro
 herramientas que llaman por dentro a las rutas de arriba (validan y cobran
-igual): `buscar_partidas` y `buscar_piezas_3d` gratis; `precio_partida`,
-`oferta_obra`, `parcela_catastro`, `ficha_pieza_3d` y `calcular_impresion_3d`
-de pago. Sin pago devuelven `isError` con el precio y los requisitos x402; con
+igual): `buscar_partidas` gratis; `precio_partida`, `oferta_obra` y
+`parcela_catastro` de pago.
+
+> **Separación (19/12/2026):** hasta esta fecha este worker también servía la
+> bici en 3D de cenital.org y colgaba de `api.cenital.org`. Ahora la bici
+> tiene su propio worker (`cenital-api-bici`, en el repositorio `visorstl`,
+> carpeta `api-cenital`) en `api.cenital.org`, y este queda solo para
+> obratudela en `api.obratudela.com`. Sin pago devuelven `isError` con el precio y los requisitos x402; con
 el pago en el argumento `pago_x402` (base64) o en `_meta["x402/payment"]`
 devuelven los datos y el justificante en `_meta["x402/payment-response"]`.
 
@@ -120,8 +126,8 @@ enviar por una red que no admite puede hacer perder el dinero.
   de dar este paso.
 - Comprobar en la documentación de x402 que la dirección de USDC y el
   `extra` de la red real que hay en `worker.js` (`REDES`) siguen vigentes.
-- Opcional: poner la API en `api.obratudela.com` (en Cloudflare: Workers →
-  el Worker → Dominios).
+- Hecho (19/12/2026): la API está en `api.obratudela.com` (ruta en
+  `wrangler.toml`).
 
 ### 5. Darlo a conocer
 - Añadir una sección "API para agentes" en `/llms.txt` con la dirección del
