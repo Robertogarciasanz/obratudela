@@ -523,6 +523,11 @@ async function cobrar(request, env, precio, servir) {
     return json(requisitos, 402, { 'PAYMENT-REQUIRED': aBase64(requisitos) });
   }
 
+  // HEAD no entrega contenido: nunca se cobra (se responde el 402 sin cuerpo)
+  if (request.method === 'HEAD') {
+    return new Response(null, { status: 402, headers: { ...CORS, 'PAYMENT-REQUIRED': aBase64(requisitos) } });
+  }
+
   let pago;
   try {
     pago = deBase64(firma);
