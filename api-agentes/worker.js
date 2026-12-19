@@ -539,6 +539,7 @@ async function cobrar(request, env, precio, servir) {
 
   const verificacion = await llamarFacilitador(env, '/verify', peticion);
   if (!verificacion.isValid) {
+    console.log(JSON.stringify({ cobro: 'rechazado', ruta: url.pathname, motivo: verificacion.invalidReason || 'pago_no_valido' }));
     const r = { ...requisitos, error: verificacion.invalidReason || 'pago_no_valido' };
     return json(r, 402, { 'PAYMENT-REQUIRED': aBase64(r) });
   }
@@ -551,6 +552,7 @@ async function cobrar(request, env, precio, servir) {
     return json(r, 402, { 'PAYMENT-REQUIRED': aBase64(r) });
   }
 
+  console.log(JSON.stringify({ cobro: 'hecho', ruta: url.pathname, precio }));
   return json(respuesta, 200, { 'PAYMENT-RESPONSE': aBase64(liquidacion) });
 }
 
@@ -1556,6 +1558,14 @@ async function atenderMcp(request, env, mensaje) {
   const fallo = (code, message) => ({ jsonrpc: '2.0', id: esNotificacion ? null : id, error: { code, message } });
 
   if (!mensaje || mensaje.jsonrpc !== '2.0' || typeof method !== 'string') return fallo(-32600, 'Petición JSON-RPC no válida');
+
+  // Registro (Workers Logs): método, herramienta, si trae pago y quién llama
+  console.log(JSON.stringify({
+    mcp: method,
+    herramienta: method === 'tools/call' && params ? params.name : undefined,
+    con_pago: !!(params && ((params.arguments && params.arguments.pago_x402) || (params._meta && params._meta['x402/payment']))),
+    agente: (request.headers.get('User-Agent') || '').slice(0, 120)
+  }));
   if (esNotificacion) return null; // notifications/initialized y demás: nada que responder
 
   if (method === 'initialize') {
