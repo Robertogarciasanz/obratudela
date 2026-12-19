@@ -15,6 +15,13 @@ routes = [
   { pattern = "api.cenital.org", custom_domain = true }
 ]
 
+# Registro de peticiones (Workers Logs): se ve en Cloudflare → Workers →
+# obratudela-api-agentes → Registros. Sirve para distinguir los robots de los
+# directorios MCP de los agentes que intentan pagar.
+[observability]
+enabled = true
+head_sampling_rate = 1
+
 [vars]
 # Interruptor general. "no" = no cobra ni sirve datos de pago.
 PAGOS_ACTIVOS = "si"
