@@ -109,7 +109,7 @@ base en el navegador, sin datos precalculados.
 
 Cloudflare Worker sin dependencias que vende consultas a la base de precios
 por céntimos con el protocolo x402 v2 (USDC). Desplegado aparte con
-`npx wrangler deploy` (no con GitHub Pages) en
+`npx wrangler deploy` (no con GitHub Pages) en `api.obratudela.com` y
 `obratudela-api-agentes.excavacionesart.workers.dev`, en la **red real** Base
 desde el 25/11/2026 (el dueño lo consultó con su gestor) y con el facilitador
 de PayAI. Los cambios en `worker.js` o `wrangler.toml` afectan a cobros

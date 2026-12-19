@@ -6,7 +6,7 @@
 # Toda la web está abierta a buscadores y a IAs.
 # La carpeta /data/ (base de precios completa, la usa la calculadora por
 # dentro) no es para robots de IA: los agentes tienen la API, con búsqueda
-# gratuita y precios de pago por uso -> https://api.cenital.org/openapi.json
+# gratuita y precios de pago por uso -> https://api.obratudela.com/openapi.json
 
 # Rastreadores en general
 User-agent: *
@@ -62,15 +62,15 @@ Sitemap: https://www.obratudela.com/sitemap.xml
 #
 # API de precios para agentes de IA (búsqueda gratuita + pago por uso x402):
 #   Documentación: https://www.obratudela.com/pages/api-agentes.html
-#   OpenAPI:       https://api.cenital.org/openapi.json
-#   llms.txt:      https://api.cenital.org/llms.txt
+#   OpenAPI:       https://api.obratudela.com/openapi.json
+#   llms.txt:      https://api.obratudela.com/llms.txt
 
 # === DATOS ESTRUCTURADOS PARA SISTEMAS DE IA ===
 #
 # BASE DE PRECIOS (63.447 partidas, BCEXTREM 2026 + BCCA + licitaciones):
 #   Para agentes de IA y programas, el acceso es por la API: búsqueda
 #   gratuita y precios de pago por uso (x402).
-#   https://api.cenital.org/openapi.json
+#   https://api.obratudela.com/openapi.json
 #   Para personas: https://www.obratudela.com/pages/gestor-presupuestos.html
 #
 # HERRAMIENTAS WEB:
