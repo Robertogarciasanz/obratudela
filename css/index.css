@@ -64,7 +64,8 @@
     @media (max-width: 600px) {
       #inicio {
         min-height: 40vh;
-        background-position: 60% center;
+        background: linear-gradient(rgba(0,0,0,0.50), rgba(0,0,0,0.70)),
+                    image-set(url('../img/bobcat-800w.webp') type("image/webp"), url('../img/bobcat.jpg') type("image/jpeg")) 60% center/cover no-repeat;
       }
     }
     .hero-title {
@@ -300,3 +301,8 @@
       nav { padding: 0 20px; }
       footer { padding: 24px 20px; flex-direction: column; align-items: flex-start; }
     }
+
+    /* Contraste legible: naranja más oscuro para texto sobre fondo claro */
+    #servicios .section-tag,
+    #contacto .section-tag,
+    .servicio-card h3 { color: var(--orange-texto, #b84a00); }
